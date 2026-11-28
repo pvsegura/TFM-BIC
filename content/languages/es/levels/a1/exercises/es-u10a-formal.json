@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-formal",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "structure"
+  },
+  "prompt": "Mówisz do starszej pani na stacji. Które zdanie jest spójne?",
+  "explanation": "Per usted od początku do końca: perdone + me dice.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Perdone, señora, ¿me dice dónde está la salida?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Perdona, señora, ¿me dice dónde está la salida?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Perdone, señora, ¿me dices dónde está la salida?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

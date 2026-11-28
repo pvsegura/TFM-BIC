@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-sound-intonation",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 34,
+    "phase": "sound"
+  },
+  "prompt": "Gira a la derecha wymówione z intonacją opadającą na końcu to…",
+  "explanation": "Rozkaz opada, pytanie (¿Giras a la derecha?) idzie w górę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "polecenie: skręć w prawo."
+      },
+      {
+        "id": "opt-b",
+        "text": "pytanie: skręcasz w prawo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "zdziwienie: skręca w prawo!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

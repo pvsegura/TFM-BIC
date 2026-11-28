@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-vaya",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 25,
+    "phase": "structure"
+  },
+  "prompt": "Policjant mówi do turysty per usted: „___ todo recto y gire a la izquierda.”",
+  "explanation": "Ir: tú → ve, usted → vaya.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vaya"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ve"
+      },
+      {
+        "id": "opt-c",
+        "text": "Va"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-reading-buho",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: czym jest „búho” w Madrycie?",
+  "explanation": "Po zamknięciu metra jeżdżą nocne autobusy, nazywane búhos (sowy).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nocnym autobusem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rowerem miejskim."
+      },
+      {
+        "id": "opt-c",
+        "text": "Biletem miesięcznym."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-gap-usted",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 400,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą trybu rozkazującego dla usted.",
+  "explanation": "-ar → -e: tome, baje; cruzar → cruce (z przed e pisze się c).",
+  "configuration": {
+    "text": "___ (tomar) el autobús 27, ___ (bajar) en la tercera parada y ___ (cruzar) la calle.",
+    "gaps": [
+      {
+        "accepted": ["tome"]
+      },
+      {
+        "accepted": ["baje"]
+      },
+      {
+        "accepted": ["cruce"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

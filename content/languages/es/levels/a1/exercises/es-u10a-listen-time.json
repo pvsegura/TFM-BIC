@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-listen-time",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile jedzie się z Sol do Plaza de Castilla?",
+  "explanation": "Se tarda unos veinte minutos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około dwudziestu minut."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pięć minut."
+      },
+      {
+        "id": "opt-c",
+        "text": "Prawie godzinę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

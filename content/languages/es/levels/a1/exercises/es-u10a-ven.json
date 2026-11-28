@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-ven",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 23,
+    "phase": "structure"
+  },
+  "prompt": "Powiedz koledze: Przyjdź jutro o dziewiątej.",
+  "explanation": "Do kolegi forma tú, a venir ma formę nieregularną: ven.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ven mañana a las nueve."
+      },
+      {
+        "id": "opt-b",
+        "text": "Viene mañana a las nueve."
+      },
+      {
+        "id": "opt-c",
+        "text": "Venga mañana a las nueve."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

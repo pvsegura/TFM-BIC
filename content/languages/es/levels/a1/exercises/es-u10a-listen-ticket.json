@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-listen-ticket",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki bilet kupuje Marek?",
+  "explanation": "Marek mówi: Diez viajes, entonces.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziesięć przejazdów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bilet jednorazowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilet miesięczny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

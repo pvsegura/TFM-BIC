@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-gap-prepositions",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 28,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimki (pamiętaj o a + el = al).",
+  "explanation": "Subir a (do pojazdu), bajar en (na stacji), ir a pie (pieszo).",
+  "configuration": {
+    "text": "Subo ___ autobús en la plaza, bajo ___ la estación de tren y después voy ___ pie.",
+    "gaps": [
+      {
+        "accepted": ["al"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

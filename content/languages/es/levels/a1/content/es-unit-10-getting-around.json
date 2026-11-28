@@ -8,67 +8,343 @@
   "order": 190,
   "unit": 10,
   "instructionLanguage": "pl",
-  "title": "Jednostka 10. Moverse por la ciudad — transport i wskazówki",
-  "description": "Pytasz o drogę, rozumiesz wskazówki i kupujesz bilet: tryb rozkazujący na co dzień.",
+  "title": "Jednostka 10A. ¿Cómo llego en metro? — metro, bilety i tryb rozkazujący",
+  "description": "Kupujesz bilet, jeździsz metrem i autobusem, pytasz o drogę i ją wskazujesz: coge la línea uno, baje en Sol, haz transbordo, sal por aquí, ¿cuánto se tarda? Tryb rozkazujący dla tú i usted.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Pierwszy raz w madryckim metrze" },
     {
       "type": "explanation",
-      "text": "Transport: el autobús, el metro, el tren, el taxi, la bicicleta, a pie (pieszo). Uwaga na przyimki: en autobús, en metro, en tren (środek transportu), ale a pie (pieszo)."
+      "text": "Marek jest w Madrycie na szkoleniu. Rano ma spotkanie w biurze przy Plaza de Castilla, ale pierwszy raz jedzie madryckim metrem. Na stacji Sol prosi o pomoc starszą panią, a potem dzwoni do niego koleżanka z pracy, Lucía. Za pierwszym razem posłuchaj, jak Marek kupuje bilet i dokąd jedzie. Za drugim zaznacz linię, kierunek, stację, na której wysiada, i czy musi się przesiadać. Za trzecim wyłap polecenia: pani mówi do Marka per usted (compre, coja, baje, cruce), a Lucía per tú (sal, llámame, cruza, sigue, ven, ten)."
     },
     {
-      "type": "example",
-      "text": "Voy al trabajo en metro, pero vuelvo a pie.",
-      "translation": "Jeżdżę do pracy metrem, ale wracam pieszo."
-    },
-    {
-      "type": "explanation",
-      "text": "Wskazówki: sigue todo recto (idź prosto), gira a la derecha / a la izquierda (skręć w prawo / w lewo), toma la segunda calle (weź drugą ulicę), cruza la plaza (przejdź przez plac), está al final de la calle (jest na końcu ulicy)."
-    },
-    {
-      "type": "explanation",
-      "text": "Buduj zdania — tryb rozkazujący dla tú to zwykle forma 3. osoby czasu teraźniejszego: tú tomas → ¡toma!, sigues → ¡sigue!, giras → ¡gira!, cruzas → ¡cruza! Dla usted forma się zmienia: tome, siga, gire, cruce — usłyszysz ją od nieznajomych i w informacjach."
-    },
-    {
-      "type": "example",
-      "text": "Perdone, ¿cómo llego a la catedral? — Siga todo recto y gire la segunda a la izquierda.",
-      "translation": "Przepraszam, jak dojść do katedry? — Proszę iść prosto i skręcić w drugą w lewo."
-    },
-    {
-      "type": "explanation",
-      "text": "Bilety: un billete sencillo (bilet w jedną stronę), de ida y vuelta (w obie strony), un abono (bilet okresowy). ¿Cuánto cuesta un billete a Toledo? ¿A qué hora sale el próximo tren?"
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — skojarzenie: GIRA — „żyroskop”, coś się obraca: skręcasz. SIGUE — „sygnał”, który każe iść dalej prosto."
+      "type": "image",
+      "asset": "a1-u10-metro.png",
+      "alt": "Młody mężczyzna z plecakiem stoi przy automacie biletowym na stacji metra, a starsza pani pokazuje mu ręką ekran."
     },
     {
       "type": "dialogue",
       "lines": [
         {
-          "speaker": "Turista",
-          "text": "Perdone, ¿la estación de tren está lejos?",
-          "translation": "Przepraszam, czy dworzec kolejowy jest daleko?"
+          "speaker": "Marek",
+          "text": "Perdone, señora, ¿cómo compro un billete? Es la primera vez que tomo el metro en Madrid.",
+          "translation": "Przepraszam panią, jak kupić bilet? Pierwszy raz jadę metrem w Madrycie."
         },
         {
-          "speaker": "Señor",
-          "text": "No mucho. Siga recto hasta la plaza, cruce la plaza y gire a la derecha.",
-          "translation": "Niezbyt. Proszę iść prosto do placu, przejść przez plac i skręcić w prawo."
+          "speaker": "Señora",
+          "text": "Mire, es muy fácil. Primero compre una tarjeta de transporte. Después elija «billete sencillo» o «diez viajes» y pague con tarjeta o en efectivo.",
+          "translation": "Proszę spojrzeć, to bardzo proste. Najpierw proszę kupić kartę miejską. Potem wybrać „bilet jednorazowy” albo „dziesięć przejazdów” i zapłacić kartą albo gotówką."
         },
         {
-          "speaker": "Turista",
-          "text": "¿Puedo ir a pie?",
-          "translation": "Mogę iść pieszo?"
+          "speaker": "Marek",
+          "text": "Diez viajes, entonces. ¿Y para ir a Plaza de Castilla? Tengo una reunión a las diez.",
+          "translation": "To dziesięć przejazdów. A żeby dojechać na Plaza de Castilla? Mam spotkanie o dziesiątej."
         },
         {
-          "speaker": "Señor",
-          "text": "Sí, son diez minutos. O puede tomar el autobús número cinco.",
-          "translation": "Tak, to dziesięć minut. Albo może Pan wsiąść do autobusu numer pięć."
+          "speaker": "Señora",
+          "text": "Coja la línea uno, la azul clara, dirección Pinar de Chamartín, y baje en Plaza de Castilla.",
+          "translation": "Proszę wsiąść do linii jeden, jasnoniebieskiej, w kierunku Pinar de Chamartín, i wysiąść na Plaza de Castilla."
+        },
+        {
+          "speaker": "Marek",
+          "text": "¿Tengo que hacer transbordo?",
+          "translation": "Muszę się przesiadać?"
+        },
+        {
+          "speaker": "Señora",
+          "text": "No, es directo. Se tarda unos veinte minutos. Al salir, cruce la plaza: las dos torres inclinadas están enfrente.",
+          "translation": "Nie, to bezpośrednio. Jedzie się jakieś dwadzieścia minut. Po wyjściu proszę przejść przez plac: dwie pochylone wieże są naprzeciwko."
+        },
+        {
+          "speaker": "Marek",
+          "text": "Muchísimas gracias, es usted muy amable.",
+          "translation": "Bardzo dziękuję, jest pani bardzo uprzejma."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "¡Hola, Marek! ¿Dónde estás? ¿Ya estás en el metro?",
+          "translation": "Cześć, Marek! Gdzie jesteś? Jesteś już w metrze?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Sí, estoy en Sol, en el andén. Voy en la línea uno hasta Plaza de Castilla.",
+          "translation": "Tak, jestem na Sol, na peronie. Jadę linią jeden do Plaza de Castilla."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Perfecto. Sal por la salida de la plaza y llámame. La oficina está a cinco minutos a pie: cruza la plaza, sigue todo recto y gira la primera a la derecha.",
+          "translation": "Świetnie. Wyjdź wyjściem na plac i zadzwoń do mnie. Biuro jest pięć minut pieszo: przejdź przez plac, idź prosto i skręć w pierwszą w prawo."
+        },
+        {
+          "speaker": "Marek",
+          "text": "Vale. ¿Llego a tiempo? Ya son las diez menos cuarto.",
+          "translation": "Dobra. Zdążę? Jest już za kwadrans dziesiąta."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Sí, tranquilo. La reunión empieza a las diez y cuarto. Ven sin prisa.",
+          "translation": "Tak, spokojnie. Spotkanie zaczyna się kwadrans po dziesiątej. Przyjdź bez pośpiechu."
+        },
+        {
+          "speaker": "Marek",
+          "text": "¡Genial! Ah, ya viene el metro. ¡Hasta ahora!",
+          "translation": "Super! O, już jedzie metro. Do zobaczenia za chwilę!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "¡Hasta ahora! Y ten cuidado con la mochila: a esta hora hay mucha gente.",
+          "translation": "Do zobaczenia! I uważaj na plecak: o tej porze jest dużo ludzi."
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Metro, autobus i bilety" },
+    {
+      "type": "table",
+      "caption": "Środki transportu i miejsca",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el metro", "metro", "el autobús", "autobus"],
+        ["el tranvía", "tramwaj", "el tren de cercanías", "pociąg podmiejski"],
+        ["el taxi", "taksówka", "la bici (la bicicleta)", "rower"],
+        ["la estación", "stacja, dworzec", "la parada (de autobús)", "przystanek"],
+        ["el andén", "peron", "la línea", "linia"],
+        ["la entrada", "wejście", "la salida", "wyjście"],
+        ["la hora punta", "godzina szczytu", "la dirección", "kierunek"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Bilety",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "el billete sencillo",
+          "bilet jednorazowy, w jedną stronę",
+          "el billete de ida y vuelta",
+          "bilet w obie strony"
+        ],
+        [
+          "el abono (mensual)",
+          "bilet okresowy (miesięczny)",
+          "la tarjeta de transporte",
+          "karta miejska"
+        ],
+        ["la máquina de billetes", "automat biletowy", "la taquilla", "kasa biletowa"],
+        ["en efectivo", "gotówką", "con tarjeta", "kartą"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Czasowniki w podróży po mieście",
+      "columns": ["Hiszpański", "Polski", "Przykład"],
+      "rows": [
+        ["coger / tomar (el metro)", "wsiąść do, pojechać (metrem)", "Cojo el autobús 27."],
+        ["subir a", "wsiąść do", "Subo al autobús."],
+        ["bajar(se) de / en", "wysiąść z / na", "Me bajo en Sol."],
+        ["hacer transbordo", "przesiąść się", "Haz transbordo en Sol."],
+        ["cambiar de línea", "zmienić linię", "Cambia a la línea diez."],
+        ["tardar", "jechać, zajmować (czas)", "Tardo media hora."],
+        ["pasar", "kursować, przejeżdżać", "El autobús pasa cada diez minutos."],
+        ["perder (el autobús)", "spóźnić się (na autobus)", "¡Corre, vamos a perder el tren!"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Przypomnienie: droga (jednostka 3B)",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["todo recto", "prosto", "hasta la plaza", "aż do placu"],
+        ["a la derecha", "w prawo, po prawej", "a la izquierda", "w lewo, po lewej"],
+        [
+          "la primera / segunda calle",
+          "pierwsza / druga ulica",
+          "cruzar la calle",
+          "przejść przez ulicę"
+        ],
+        ["al final de la calle", "na końcu ulicy", "enfrente de", "naprzeciwko"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja: wytłumacz po hiszpańsku drogę od swojego domu do najbliższego sklepu (sigue, gira, cruza…)."
+      "text": "Łącz i zapamiętuj — ANDÉN kojarz z andar (chodzić): po peronie chodzisz tam i z powrotem, czekając na pociąg. TRANSBORDO to „trans-” + „a bordo” (na pokładzie): przechodzisz na pokład innego pociągu. PARADA — autobus „paraduje” i staje. TARDAR ma ten sam rdzeń co tarde (późno): ile ci zejdzie, zanim dotrzesz. SUBIR i BAJAR to „w górę” i „w dół”: do autobusu się wchodzi po stopniach w górę, a wysiada w dół. COGER brzmi jak „chwytać”: chwytasz autobus w biegu. A pochylone wieże z dialogu to Puerta de Europa — od nich w Madrycie łatwo trafić na Plaza de Castilla."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Tryb rozkazujący: tú i usted; przyimki w komunikacji"
+    },
+    {
+      "type": "explanation",
+      "text": "W jednostce 3B wskazywałeś drogę czasem teraźniejszym: sigues recto, giras a la derecha. Teraz poznasz tryb rozkazujący (el imperativo), którego Hiszpanie używają na co dzień: w instrukcjach, przepisach, wskazówkach i między znajomymi. Forma dla tú jest prosta: to 3. osoba liczby pojedynczej czasu teraźniejszego. Él toma → ¡toma!; él coge → ¡coge!; él sube → ¡sube! Zmiany w temacie zostają: él sigue → ¡sigue!, él vuelve → ¡vuelve!, él cierra → ¡cierra!"
+    },
+    {
+      "type": "explanation",
+      "text": "Forma dla usted (i dla ustedes) ma „zamienioną” samogłoskę: czasowniki na -ar dostają -e, a na -er i -ir dostają -a. Tomar → tome, girar → gire, bajar → baje; coger → coja, subir → suba. Najpewniejszy sposób: weź formę yo czasu teraźniejszego, odetnij -o i dodaj tę „odwrotną” samogłoskę. Sigo → siga, tengo → tenga, salgo → salga, vengo → venga, hago → haga, cojo → coja. Dla ustedes dodaj -n: tomen, sigan, bajen."
+    },
+    {
+      "type": "table",
+      "caption": "Tryb rozkazujący: czasowniki regularne i ze zmianą tematu",
+      "columns": ["Bezokolicznik", "tú", "usted", "Polski (ty / pan, pani)"],
+      "rows": [
+        ["tomar", "toma", "tome", "weź / proszę wziąć"],
+        ["girar", "gira", "gire", "skręć / proszę skręcić"],
+        ["bajar", "baja", "baje", "wysiądź, zejdź / proszę wysiąść"],
+        ["cruzar", "cruza", "cruce", "przejdź / proszę przejść"],
+        ["coger", "coge", "coja", "wsiądź, weź / proszę wsiąść"],
+        ["subir", "sube", "suba", "wsiądź, wejdź / proszę wsiąść"],
+        ["seguir", "sigue", "siga", "idź dalej / proszę iść dalej"],
+        ["volver", "vuelve", "vuelva", "wróć / proszę wrócić"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Pisownia w formie usted pilnuje wymowy: cruzar → cruce (z przed e zmienia się w c), pagar → pague (u zachowuje twarde g), buscar → busque (c → qu), coger → coja i elegir → elija (j zachowuje dźwięk [x]). Wymowa tematu się nie zmienia, zmienia się tylko litera."
+    },
+    {
+      "type": "explanation",
+      "text": "Kilka bardzo częstych czasowników ma krótką, nieregularną formę dla tú. Warto nauczyć się ich na pamięć, bo słyszysz je ciągle: ven (przyjdź), ten (miej, trzymaj), sal (wyjdź), pon (połóż, włącz), haz (zrób), di (powiedz), ve (idź). Formy usted tworzysz jak zwykle od yo: venga, tenga, salga, ponga, haga, diga, a od ir — vaya."
+    },
+    {
+      "type": "table",
+      "caption": "Najczęstsze formy nieregularne",
+      "columns": ["Bezokolicznik", "tú", "usted", "Przykład"],
+      "rows": [
+        ["venir", "ven", "venga", "Ven sin prisa. / Venga mañana."],
+        ["tener", "ten", "tenga", "Ten cuidado. / Tenga, su billete."],
+        ["salir", "sal", "salga", "Sal por aquí. / Salga por la salida dos."],
+        ["poner", "pon", "ponga", "Pon la mochila delante."],
+        ["hacer", "haz", "haga", "Haz transbordo en Sol."],
+        ["decir", "di", "diga", "Di «hola». / ¿Dígame?"],
+        ["ir", "ve", "vaya", "Ve a la parada. / Vaya todo recto."]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Skręć w prawo. — Proszę skręcić w prawo.",
+      "target": "Gira a la derecha. — Gire a la derecha.",
+      "note": "Polskie „proszę + bezokolicznik” to forma usted. Hiszpański rozkaz nie brzmi niegrzecznie: w barze mówi się „Pon un café” czy „Dime”. Grzeczności dodaje ton, por favor albo pytanie: ¿Me dice dónde está la salida?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Señora, perdona, ¿me dices cómo llego? … Sí, gira a la derecha.",
+      "right": "Señora, perdone, ¿me dice cómo llego? … Sí, gire a la derecha.",
+      "explanation": "Wybierz jedną formę i trzymaj się jej: do starszej osoby, w urzędzie czy w kasie — usted (perdone, gire, baje); do kolegi — tú (perdona, gira, baja). Mieszanie brzmi dziwnie. Młodzi Hiszpanie często mówią sobie tú od razu, ale do starszej pani na stacji lepiej per usted."
+    },
+    {
+      "type": "explanation",
+      "text": "Zaimki (me, te, lo, la…) w trybie rozkazującym doklejasz na końcu czasownika: llama + me → llámame (zadzwoń do mnie), espera + me → espérame (poczekaj na mnie), diga + me → dígame (proszę mi powiedzieć). Akcent zostaje na tej samej sylabie, dlatego często trzeba dopisać tildę — więcej w części o wymowie."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Me llama al llegar. / Me espera en la salida.",
+      "right": "Llámame al llegar. / Espérame en la salida.",
+      "explanation": "Me llama to „dzwoni do mnie” (opis), a nie polecenie. W rozkazie zaimek stoi na końcu i łączy się z czasownikiem w jedno słowo: llámame (zadzwoń do mnie), espérame (poczekaj na mnie). Al llegar znaczy „po przyjeździe, kiedy dotrzesz”."
+    },
+    {
+      "type": "explanation",
+      "text": "Przyimki w komunikacji. Czym? — en: en metro, en autobús, en taxi, ale a pie. Do pojazdu — subir a: subo al autobús. Z pojazdu — bajar de: bajo del tren. Na jakiej stacji — bajar en: me bajo en Sol. Dokąd — a albo hasta (aż do): voy hasta Plaza de Castilla. Przez co — por: el autobús pasa por la Gran Vía. Linię i kierunek podajesz bez przyimka: la línea uno, dirección Pinar de Chamartín. Ile czasu — tardar: ¿Cuánto tardas en llegar? Tardo veinte minutos. Bezosobowo: ¿Cuánto se tarda?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Subo en el autobús y bajo de Sol.",
+      "right": "Subo al autobús y bajo en Sol.",
+      "explanation": "Subir a = wsiadać do (dokąd), bajar de = wysiadać z (skąd), bajar en = wysiadać na (gdzie). Bajo de Sol znaczyłoby, że wychodzisz z jakiegoś miejsca o nazwie Sol."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Cuánto tiempo toma a Plaza de Castilla? / ¿Cuánto tiempo se necesita?",
+      "right": "¿Cuánto se tarda en llegar a Plaza de Castilla? / ¿Cuánto tardas?",
+      "explanation": "Polskie „ile to zajmuje?” i angielskie „how long does it take?” po hiszpańsku wyraża czasownik tardar: Se tarda veinte minutos. Tardo media hora en llegar al trabajo."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Akcent w trybie rozkazującym: llámame, dígame, espérame"
+    },
+    {
+      "type": "explanation",
+      "text": "W trybie rozkazującym akcent pada tam, gdzie w samym czasowniku: LLA-ma, DI-ga, es-PE-ra. Gdy doklejasz zaimek, słowo robi się dłuższe, a akcent zostaje na swoim miejscu — teraz na trzeciej sylabie od końca. Takie słowa (esdrújulas) zawsze mają tildę: llámame, dígame, espérame, perdóneme. Gdy forma jest jednosylabowa, tildy nie ma: dime, ponlo, hazlo. Uważaj też na intonację: rozkaz ¡Gira a la derecha! opada na końcu, a pytanie ¿Giras a la derecha? idzie w górę."
+    },
+    {
+      "type": "table",
+      "caption": "Akcent zostaje na miejscu",
+      "columns": ["Forma", "Z zaimkiem", "Wymowa", "Polski"],
+      "rows": [
+        ["llama", "llámame", "[ˈʎa-ma-me]", "zadzwoń do mnie"],
+        ["espera", "espérame", "[es-ˈpe-ra-me]", "poczekaj na mnie"],
+        ["diga", "dígame", "[ˈdi-ɣa-me]", "proszę mówić (przez telefon)"],
+        ["perdone", "perdóneme", "[per-ˈðo-ne-me]", "proszę mi wybaczyć"],
+        ["di", "dime", "[ˈdi-me]", "powiedz mi"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Jak poruszać się po Madrycie" },
+    {
+      "type": "reading",
+      "title": "Consejos para moverse por Madrid",
+      "paragraphs": [
+        "¿Vas a vivir o a trabajar en Madrid? Aquí tienes unos consejos. Primero, compra una tarjeta de transporte: sirve para el metro y para el autobús. Si vas a usar mucho el transporte, saca un abono mensual: es más barato que comprar billetes.",
+        "El metro es la forma más rápida de moverse por la ciudad. Cada línea tiene un número y un color. Mira bien la dirección: es el nombre de la última estación. Para cambiar de línea, sigue los carteles de «correspondencia».",
+        "En hora punta, de ocho a nueve y media de la mañana, el metro va lleno. Ten cuidado con la mochila y ponla delante. En las escaleras mecánicas, ponte a la derecha: la izquierda es para la gente con prisa.",
+        "El metro cierra hacia la una y media de la noche. Después, toma un «búho», el autobús nocturno. Y si hace buen tiempo, prueba BiciMAD, las bicicletas públicas: ¡Madrid es más bonito en bici!"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Madryckie metro otwarto w 1919 roku. Pierwsza linia łączyła Sol z Cuatro Caminos — to dziś fragment linii 1, którą jedzie Marek. Dziś to jedna z największych sieci metra w Europie, a każda linia ma swój numer i kolor.",
+        "Sol to dosłownie środek Hiszpanii: na chodniku przed dawnym budynkiem poczty leży płyta z napisem Kilómetro Cero, od której liczy się odległości na drogach krajowych. W Barcelonie i Walencji też jest metro, a w wielu miastach — tramwaje i rowery miejskie (w Barcelonie Bicing, w Walencji Valenbisi).",
+        "Uwaga na coger: w Hiszpanii to zwykłe „wziąć, wsiąść” (coger el autobús), ale w niektórych krajach Ameryki Łacińskiej, na przykład w Meksyku i Argentynie, ma znaczenie wulgarne. Tam mówi się tomar el autobús. Tomar zrozumieją wszędzie.",
+        "Hiszpanie odbierają telefon słowem ¿Dígame? albo ¿Sí?, a kończą krótką rozmowę przed spotkaniem słowami ¡Hasta ahora! (do zobaczenia za chwilę). W autobusie miejskim wsiada się przednimi drzwiami i często mówi się kierowcy buenos días."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: pomóż komuś dojechać na spotkanie" },
+    {
+      "type": "mission",
+      "title": "Wytłumacz drogę metrem i pieszo",
+      "steps": [
+        "Wybierz dwa miejsca w swoim mieście (albo w Madrycie): stację, na której ktoś wsiada, i biuro albo hotel, do którego jedzie.",
+        "Powiedz, jaki bilet kupić i gdzie: compra un billete sencillo en la máquina…",
+        "Wytłumacz trasę: linia, kierunek, stacja przesiadki i stacja, na której trzeba wysiąść (coge la línea…, haz transbordo en…, bájate en…).",
+        "Dodaj ile czasu się jedzie: se tarda… / tardas…",
+        "Opisz drogę pieszo od wyjścia z metra do celu: sal por…, cruza…, sigue…, gira…",
+        "Powtórz te same wskazówki per usted, jakbyś mówił do starszej osoby (coja, baje, salga, cruce), i nagraj obie wersje."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Perdone, ¿cómo llego a Plaza de Castilla?",
+          "translation": "Przepraszam, jak dojechać na Plaza de Castilla?"
+        },
+        {
+          "text": "Coja la línea uno, dirección Pinar de Chamartín, y baje en Plaza de Castilla.",
+          "translation": "Proszę wsiąść do linii jeden w kierunku Pinar de Chamartín i wysiąść na Plaza de Castilla."
+        },
+        { "text": "¿Tengo que hacer transbordo?", "translation": "Muszę się przesiadać?" },
+        {
+          "text": "¿Cuánto se tarda? — Unos veinte minutos.",
+          "translation": "Ile się jedzie? — Jakieś dwadzieścia minut."
+        },
+        { "text": "Un billete sencillo, por favor.", "translation": "Poproszę bilet jednorazowy." },
+        {
+          "text": "Sal por la salida de la plaza y llámame.",
+          "translation": "Wyjdź wyjściem na plac i zadzwoń do mnie."
+        },
+        {
+          "text": "Cruza la plaza, sigue todo recto y gira la primera a la derecha.",
+          "translation": "Przejdź przez plac, idź prosto i skręć w pierwszą w prawo."
+        },
+        { "text": "Ven sin prisa y ten cuidado.", "translation": "Przyjdź bez pośpiechu i uważaj." }
+      ],
+      "canDo": [
+        "kupić bilet i zapytać o połączenie metrem lub autobusem",
+        "zrozumieć wskazówki: linia, kierunek, przesiadka, stacja",
+        "tworzyć tryb rozkazujący dla tú i dla usted",
+        "używać form nieregularnych: ven, ten, sal, pon, haz, di, ve",
+        "używać przyimków subir a, bajar de / en, en metro, a pie, por, hasta",
+        "zapytać, ile się jedzie (¿cuánto se tarda?), i wymówić llámame, dígame"
+      ]
     }
   ]
 }

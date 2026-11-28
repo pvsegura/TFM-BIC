@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-translate-ticket",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Poproszę bilet w obie strony.",
+  "explanation": "Un billete de ida y vuelta, por favor.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Un billete de ida y vuelta, por favor.",
+      "Me da un billete de ida y vuelta, por favor.",
+      "Quería un billete de ida y vuelta, por favor."
+    ],
+    "caseSensitive": false
+  }
+}

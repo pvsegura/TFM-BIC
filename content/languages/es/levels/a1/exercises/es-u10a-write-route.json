@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-write-route",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 48,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Kolega z Hiszpanii przyjeżdża do twojego miasta. Napisz mu wiadomość (per tú): jaki bilet kupić, czym i którą linią jechać od dworca, gdzie wysiąść, ile się jedzie i jak dojść pieszo do twojego biura albo domu.",
+  "explanation": "Sprawdź: compra, coge, baja(te) en, haz transbordo, se tarda, sal, cruza, sigue, gira.",
+  "configuration": {
+    "modelAnswer": "¡Hola, Diego! Cuando llegas a la estación, compra un billete sencillo en la máquina. Coge el tranvía número 52 y bájate en la parada Plac Wszystkich Świętych. Se tarda unos quince minutos. Sal de la parada, cruza la plaza y sigue todo recto. Gira la segunda a la izquierda: mi oficina está al final de la calle. Llámame al llegar.",
+    "checklist": [
+      "bilet",
+      "linia i przystanek",
+      "czas przejazdu",
+      "droga pieszo",
+      "co najmniej 4 formy tú"
+    ],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

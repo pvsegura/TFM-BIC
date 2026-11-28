@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-tardar",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 29,
+    "phase": "structure"
+  },
+  "prompt": "Jak zapytasz, ile się jedzie na lotnisko?",
+  "explanation": "Ile to zajmuje = tardar; bezosobowo: se tarda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cuánto se tarda en llegar al aeropuerto?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cuánto tiempo toma al aeropuerto?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cuánto es al aeropuerto?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

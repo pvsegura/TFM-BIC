@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-sound-tilde",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 32,
+    "phase": "sound"
+  },
+  "prompt": "Która forma jest zapisana poprawnie?",
+  "explanation": "Akcent zostaje na LLA, czyli na trzeciej sylabie od końca: trzeba tildy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "llámame"
+      },
+      {
+        "id": "opt-b",
+        "text": "llamame"
+      },
+      {
+        "id": "opt-c",
+        "text": "llamáme"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

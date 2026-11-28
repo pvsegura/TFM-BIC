@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-listen-line",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: którą linią jedzie Marek?",
+  "explanation": "Coja la línea uno, la azul clara, dirección Pinar de Chamartín.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Linią 1, jasnoniebieską."
+      },
+      {
+        "id": "opt-b",
+        "text": "Linią 10, ciemnoniebieską."
+      },
+      {
+        "id": "opt-c",
+        "text": "Linią 2, czerwoną."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

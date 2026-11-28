@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-gap-tu",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 390,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą trybu rozkazującego dla tú.",
+  "explanation": "Tú = 3. osoba czasu teraźniejszego: coge, sube, sigue (zmiana e → i zostaje).",
+  "configuration": {
+    "text": "___ (coger) la línea dos, ___ (subir) al primer tren y ___ (seguir) hasta Sol.",
+    "gaps": [
+      {
+        "accepted": ["coge"]
+      },
+      {
+        "accepted": ["sube"]
+      },
+      {
+        "accepted": ["sigue"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

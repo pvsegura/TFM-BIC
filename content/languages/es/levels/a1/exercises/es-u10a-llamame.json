@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-llamame",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 26,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz koledze: Zadzwoń do mnie?",
+  "explanation": "W rozkazie zaimek doklejasz na końcu: llama + me, z tildą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llámame."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me llama."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me llamas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

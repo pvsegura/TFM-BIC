@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-listen-meeting",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o której zaczyna się spotkanie?",
+  "explanation": "La reunión empieza a las diez y cuarto; a las diez menos cuarto Marek jest jeszcze na Sol.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kwadrans po dziesiątej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Punktualnie o dziesiątej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Za kwadrans dziesiąta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

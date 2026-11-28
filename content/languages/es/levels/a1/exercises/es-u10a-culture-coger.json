@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-culture-coger",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak bezpiecznie powiedzieć w Meksyku „wsiąść do autobusu”?",
+  "explanation": "W Meksyku i w Argentynie coger jest wulgarne; tomar rozumieją wszędzie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tomar el autobús."
+      },
+      {
+        "id": "opt-b",
+        "text": "Coger el autobús."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bajar el autobús."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

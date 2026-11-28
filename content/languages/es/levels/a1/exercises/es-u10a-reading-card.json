@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-reading-card",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: do czego służy karta miejska w Madrycie?",
+  "explanation": "Sirve para el metro y para el autobús.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do metra i do autobusu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko do metra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do pociągów dalekobieżnych."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

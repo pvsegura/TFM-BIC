@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-order-tu",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 30,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Wsiądź do linii jeden i wysiądź na Sol.",
+  "explanation": "Coge (tú) + la línea uno + baja en + stacja.",
+  "configuration": {
+    "items": ["Coge", "la línea uno", "y", "baja", "en Sol."],
+    "joiner": " "
+  }
+}

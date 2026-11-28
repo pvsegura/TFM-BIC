@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10a-abono",
+  "lessonId": "es-unit-10-getting-around",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 380,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "connect"
+  },
+  "prompt": "Przez cały miesiąc codziennie jeździsz metrem do pracy. Co kupujesz?",
+  "explanation": "Abono mensual = bilet miesięczny; wychodzi taniej niż pojedyncze bilety.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un abono mensual."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un billete sencillo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un billete de ida y vuelta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
