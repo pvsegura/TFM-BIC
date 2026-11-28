@@ -176,7 +176,9 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   me gustaría, a / en / de en viajes, -ísimo. Unidad 9: 80 ejercicios.
 - **Unidad 10A** «¿Cómo llego en metro?» (`es-unit-10-getting-around` reescrita, order 190): metro de Madrid, billetes,
   imperativo tú/usted (regular e irregular), llámame/dígame, subir a / bajar en, tardar. 37 ejercicios nuevos + 12 antiguos.
-- Libros A1: Podręcznik **158 páginas** y Zeszyt **134**. Objetivo: unas 170–190 y 160–180.
+- **Unidad 10B** «Un billete para Sevilla» (`es-unit-10-train`, order 195): taquilla de Atocha y taxi en Sevilla, horas de
+  24 h, salir de / llegar a / durar, imperativo + lo/la/los/las/me (guárdelo, lléveme), por/para, sinalefa. Unidad 10: 87 ejercicios.
+- Libros A1: Podręcznik **164 páginas** y Zeszyt **138**. Objetivo: unas 170–190 y 160–180.
 
 ### Polaco para hispanohablantes (pl-es)
 
@@ -199,16 +201,20 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     na wakacje?» (1165: nad morze / w góry, futuro perfectivo, na + duración, jechać/jeździć); unidad 9: 68.
   - 10A «Którym tramwajem dojadę?» (`pl-es-unit-10-transport`, 1170: tranvía de Cracovia, billetes y kasownik,
     wsiąść do / wysiąść przy / przesiąść się na, imperativo perfectivo, niech pan/pani + futuro, ą/ę ante consonante); 36 ejercicios.
+    10B «Dwa bilety do Warszawy» (`pl-es-unit-10-train`, 1175: Pendolino Cracovia–Varsovia, horario 24 h, z peronu
+    trzeciego / przy peronie trzecim, opóźniony o, números con godzina/minuta/bilet, wziąć taksówkę, rz → sz tras p/t/k);
+    unidad 10: 73 ejercicios.
   - Personajes fijos: Javier (español en una oficina de Cracovia), Kasia, Tomek, Ola, Lucía.
   - Ejercicios por unidad: 1 = 55, 2 = 76, 3 = 95 (con repaso), 4 = 73, 5 = 71, 6 = 72.
 - **Apéndices explicados en español:** vocabulario temático (15 categorías `es-*`, 389 entradas,
   `pl-es-vocabulary-a1.mjs`) y gramática (20 temas `pl-es-ref-*`, `pl-es-grammar-a1.mjs`).
   Los crucigramas de polaco mantienen Ą, Ę, Ł… (`CROSSWORD_KEEPS_LETTERS` en `book-i18n.mts`).
-- **Libros pl-es A1 (para Lulu):** Podręcznik **156 páginas** y Zeszyt **132**.
+- **Libros pl-es A1 (para Lulu):** Podręcznik **162 páginas** y Zeszyt **138**.
 - **Repasos hechos** en los dos cursos: 1–3, 4–6 (con la 6B) y 7–9 (con la 9B), fase review; scripts
   `a1-review-*.mjs` y `pl-es-a1-review-*.mjs`. En español los repasos usan order desde 1000 para no chocar.
   La explicación de un ejercicio no puede coincidir con el texto de una opción (test de presentación).
-- Siguiente: 10B de español (nueva lección, order 195; p. ej. estación de tren / viaje en tren o taxi) y 10B de polaco (order 1175).
+- Siguiente: 11A de español (reescribir `es-unit-11-health`, order 200) y 11A de polaco (order 1180).
+- Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
 - Después: unidades 8–12 en los dos cursos (en español hay que reescribir las lecciones finas),
   repasos tras las unidades 6, 9 y 12, unidad 0 y examen final.
 - Diálogos de la 1A (recepción de hotel) y la 1B (primer día en la oficina) ya están en contextos
