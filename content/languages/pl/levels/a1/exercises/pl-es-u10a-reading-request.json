@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-reading-request",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuándo para el autobús en un «przystanek na żądanie»?",
+  "explanation": "Tylko wtedy, gdy ktoś naciśnie przycisk albo podniesie rękę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo si alguien pulsa el botón o levanta la mano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siempre, en todas las horas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo por la noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

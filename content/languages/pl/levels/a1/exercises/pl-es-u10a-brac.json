@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-brac",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «Cojo el tranvía para ir al trabajo»?",
+  "explanation": "El tranvía no se «coge»: jechać + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jadę tramwajem do pracy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Biorę tramwaj do pracy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jadę tramwaj do pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

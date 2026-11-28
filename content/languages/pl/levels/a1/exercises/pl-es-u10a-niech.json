@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-niech",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta para hablar de usted a un señor?",
+  "explanation": "Niech pan + tercera persona del futuro (wysiądzie); proszę + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Niech pan wysiądzie przy teatrze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Niech pan wysiąść przy teatrze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę pan wysiąść przy teatrze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-culture-metro",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10370,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué ciudad polaca tiene metro?",
+  "explanation": "Metro solo hay en Varsovia, con dos líneas; las demás ciudades usan sobre todo el tranvía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdańsk."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

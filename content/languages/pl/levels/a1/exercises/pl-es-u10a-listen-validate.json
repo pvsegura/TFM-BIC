@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-listen-validate",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tiene que hacer Lucía dentro del tranvía?",
+  "explanation": "W tramwaju trzeba skasować bilet w kasowniku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Validar el billete."
+      },
+      {
+        "id": "opt-b",
+        "text": "Comprar el billete al conductor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Enseñar el billete al subir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

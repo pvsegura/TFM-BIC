@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-listen-ticket",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué billete le recomienda el señor a Lucía?",
+  "explanation": "Proszę wybrać bilet na dwadzieścia minut i zapłacić kartą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uno de veinte minutos, pagado con tarjeta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un abono mensual."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uno sencillo en efectivo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

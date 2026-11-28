@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-trzeba",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa «Nie wolno jeździć bez biletu»?",
+  "explanation": "Nie wolno + infinitivo = está prohibido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está prohibido viajar sin billete."
+      },
+      {
+        "id": "opt-b",
+        "text": "No hace falta billete."
+      },
+      {
+        "id": "opt-c",
+        "text": "No se puede comprar el billete aquí."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

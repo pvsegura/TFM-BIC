@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-czworka",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se llama coloquialmente la línea 8?",
+  "explanation": "Las líneas tienen nombre: jedynka, dwójka, trójka, czwórka… ósemka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ósemka"
+      },
+      {
+        "id": "opt-b",
+        "text": "ósma"
+      },
+      {
+        "id": "opt-c",
+        "text": "ósmy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

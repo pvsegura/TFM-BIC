@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-culture-wysiada",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10380,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: el tranvía va lleno y quieres bajar. ¿Qué preguntas a la señora que está delante de la puerta?",
+  "explanation": "Pani wysiada? = ¿Se baja usted? Si no se baja, te deja pasar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pani wysiada?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pani wsiada?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pani się przesiada?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

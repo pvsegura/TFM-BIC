@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1170,
+  "unit": 10,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 10A. Którym tramwajem dojadę? — el tranvía, los billetes y las instrucciones",
+  "description": "Compras un billete, validas, subes, bajas y haces transbordo; entiendes y das instrucciones: wsiądź do czwórki, niech pani wysiądzie przy teatrze, skasuj bilet, trzeba się przesiąść, ile się jedzie?",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Primer viaje en el tranvía de Cracovia" },
+    {
+      "type": "explanation",
+      "text": "Lucía, la amiga española de Javier, acaba de llegar en tren a la estación central de Cracovia (Kraków Główny). Tiene que ir a la oficina de Javier, cerca del teatro Bagatela, pero no sabe cómo funciona el tranvía. Pide ayuda a un señor en la parada y después la llama Javier. Primera escucha: ¿qué billete compra y adónde va? Segunda: anota la línea, la dirección, dónde se baja y si tiene que hacer transbordo. Tercera: fíjate en las instrucciones. El señor le habla de usted (proszę wybrać, niech pani wsiądzie) y Javier de tú (wysiądź, zadzwoń, przejdź, skasuj)."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u10-tram.png",
+      "alt": "Una mujer joven con una maleta pequeña habla con un señor mayor en una parada de tranvía; detrás se acerca un tranvía moderno."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Lucía",
+          "text": "Przepraszam pana, jak kupić bilet? Pierwszy raz jestem w Krakowie.",
+          "translation": "Perdone, ¿cómo compro un billete? Es la primera vez que estoy en Cracovia."
+        },
+        {
+          "speaker": "Pan",
+          "text": "To proste. Biletomat jest tam, na przystanku. Proszę wybrać bilet na dwadzieścia minut i zapłacić kartą.",
+          "translation": "Es fácil. La máquina está allí, en la parada. Elija un billete de veinte minutos y pague con tarjeta."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dziękuję. A którym tramwajem dojadę do Teatru Bagatela?",
+          "translation": "Gracias. ¿Y qué tranvía me lleva al teatro Bagatela?"
+        },
+        {
+          "speaker": "Pan",
+          "text": "Niech pani wsiądzie do czwórki w kierunku Bronowic. To niedaleko, jedzie się jakieś dziesięć minut.",
+          "translation": "Suba al cuatro, dirección Bronowice. No está lejos: se tarda unos diez minutos."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Muszę się przesiadać?",
+          "translation": "¿Tengo que hacer transbordo?"
+        },
+        {
+          "speaker": "Pan",
+          "text": "Nie, czwórka jedzie bezpośrednio. Tylko proszę pamiętać: w tramwaju trzeba skasować bilet w kasowniku.",
+          "translation": "No, el cuatro va directo. Pero recuerde: en el tranvía hay que validar el billete en la máquina."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dziękuję bardzo, jest pan bardzo miły.",
+          "translation": "Muchas gracias, es usted muy amable."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Cześć, Lucía! Gdzie jesteś? Już w tramwaju?",
+          "translation": "¡Hola, Lucía! ¿Dónde estás? ¿Ya estás en el tranvía?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Jeszcze nie, czekam na przystanku. Jadę czwórką do Bagateli.",
+          "translation": "Todavía no, estoy esperando en la parada. Voy en el cuatro hasta el Bagatela."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Super. Wysiądź przy Teatrze Bagatela i zadzwoń do mnie. Biuro jest blisko: przejdź przez ulicę, idź prosto i skręć w pierwszą w prawo.",
+          "translation": "Genial. Bájate en el teatro Bagatela y llámame. La oficina está cerca: cruza la calle, sigue recto y gira la primera a la derecha."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dobrze. A jeśli przejadę przystanek?",
+          "translation": "Vale. ¿Y si me paso la parada?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Spokojnie. Wtedy wysiądź na następnym przystanku i wróć pieszo. To tylko pięć minut.",
+          "translation": "Tranquila. Entonces bájate en la parada siguiente y vuelve andando. Son solo cinco minutos."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "O, tramwaj już jedzie. Do zobaczenia!",
+          "translation": "Ah, ya viene el tranvía. ¡Hasta ahora!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Na razie! I skasuj bilet od razu, bo w tramwajach są kontrole.",
+          "translation": "¡Hasta luego! Y valida el billete enseguida, que en los tranvías hay revisores."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "El tranvía, el autobús y los billetes" },
+    {
+      "type": "table",
+      "caption": "Medios de transporte y lugares",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["tramwaj", "el tranvía", "autobus", "el autobús"],
+        ["metro", "el metro", "pociąg", "el tren"],
+        ["taksówka", "el taxi", "rower miejski", "la bici pública"],
+        ["przystanek", "la parada", "dworzec", "la estación (de tren, de autobuses)"],
+        ["pętla", "la parada final, la cabecera", "kierunek", "la dirección"],
+        ["linia", "la línea", "rozkład jazdy", "el horario"],
+        ["godziny szczytu", "la hora punta", "przystanek na żądanie", "la parada a petición"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Billetes",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        [
+          "bilet jednorazowy",
+          "el billete sencillo",
+          "bilet czasowy (na 20 minut)",
+          "el billete por tiempo (de 20 minutos)"
+        ],
+        ["bilet miesięczny", "el abono mensual", "bilet ulgowy", "el billete reducido"],
+        ["bilet normalny", "el billete normal (entero)", "biletomat", "la máquina de billetes"],
+        ["kasownik", "la validadora", "kontroler biletów", "el revisor"],
+        ["kartą", "con tarjeta", "gotówką", "en efectivo"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Verbos para moverse (imperfectivo / perfectivo)",
+      "columns": ["Imperfectivo", "Perfectivo", "Español", "Ejemplo"],
+      "rows": [
+        ["wsiadać", "wsiąść", "subir (a un vehículo)", "Wsiadam do tramwaju."],
+        ["wysiadać", "wysiąść", "bajar (de un vehículo)", "Wysiądę przy teatrze."],
+        ["przesiadać się", "przesiąść się", "hacer transbordo", "Przesiądź się na autobus."],
+        ["kasować", "skasować", "validar (el billete)", "Skasuj bilet!"],
+        ["dojeżdżać", "dojechać", "llegar (en vehículo)", "Jak dojadę do centrum?"],
+        ["przejeżdżać", "przejechać", "pasarse (la parada)", "Przejechałem przystanek."],
+        ["zdążać", "zdążyć", "llegar a tiempo", "Zdążę na tramwaj?"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Las líneas tienen nombre: jedynka, dwójka…",
+      "columns": ["Línea", "Nombre", "Línea", "Nombre"],
+      "rows": [
+        ["1", "jedynka", "6", "szóstka"],
+        ["2", "dwójka", "7", "siódemka"],
+        ["3", "trójka", "8", "ósemka"],
+        ["4", "czwórka", "9", "dziewiątka"],
+        ["5", "piątka", "10", "dziesiątka"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — WSIĄŚĆ, WYSIĄŚĆ y PRZESIĄŚĆ SIĘ salen de siąść, «sentarse»: wsiąść es «sentarse dentro» (subir), wysiąść «salir del asiento» (bajar) y przesiąść się «cambiar de asiento» (hacer transbordo). Los prefijos son como piezas: w- = dentro, wy- = fuera, prze- = de un lado a otro. KASOWNIK viene de kasować, «anular»: la máquina «anula» el billete para que no lo uses dos veces. PĘTLA es «lazo»: en la última parada el tranvía da la vuelta en un lazo de vías. Y CZWÓRKA es «el cuatro», como cuando en español dices «coge el cuatro»."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Subir, bajar, transbordar; el imperativo perfectivo y niech pan…"
+    },
+    {
+      "type": "explanation",
+      "text": "En la unidad 3 aprendiste jechać + instrumental (jadę tramwajem). Ahora vas a subir y bajar del vehículo, y cada verbo pide su preposición y su caso. Wsiąść do + genitivo: wsiadam do tramwaju, do autobusu, do metra. Wysiąść z + genitivo (de dónde sales): wysiadam z tramwaju; y el lugar donde bajas con na + locativo o przy + locativo: wysiadam na przystanku Bagatela, przy Teatrze Bagatela, na następnym przystanku. Przesiąść się na + acusativo (al vehículo nuevo): przesiadam się na autobus, na czwórkę."
+    },
+    {
+      "type": "table",
+      "caption": "Cada verbo con su caso",
+      "columns": ["Verbo", "Preposición + caso", "Ejemplo", "Español"],
+      "rows": [
+        ["wsiąść", "do + genitivo", "do tramwaju, do czwórki", "subir al tranvía, al cuatro"],
+        ["wysiąść", "z + genitivo", "z autobusu", "bajar del autobús"],
+        [
+          "wysiąść",
+          "na / przy + locativo",
+          "na trzecim przystanku, przy teatrze",
+          "en la tercera parada, en el teatro"
+        ],
+        [
+          "przesiąść się",
+          "na + acusativo",
+          "na autobus, na czwórkę",
+          "cambiar al autobús, al cuatro"
+        ],
+        ["jechać", "instrumental", "tramwajem, czwórką", "ir en tranvía, en el cuatro"],
+        ["czekać", "na + acusativo", "na tramwaj, na czwórkę", "esperar el tranvía, el cuatro"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Biorę tramwaj. / Biorę czwórkę do centrum.",
+      "right": "Jadę tramwajem. / Jadę czwórką do centrum. / Wsiadam do czwórki.",
+      "explanation": "No traduzcas «coger» o «tomar» el tranvía con brać: en polaco el tranvía no se coge, se va en él (jechać + instrumental) o se sube a él (wsiąść do + genitivo). Brać se usa para cosas que tomas con la mano: biorę bilet, biorę parasol."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Wysiadam w Teatrze Bagatela. / Wysiadam na trzeci przystanek.",
+      "right": "Wysiadam przy Teatrze Bagatela. / Wysiadam na trzecim przystanku.",
+      "explanation": "W teatrze significa «dentro del teatro». Para la parada se dice przy (junto a) o na przystanku, siempre con locativo, también el ordinal: na pierwszym, drugim, trzecim przystanku. Y para «dentro de dos paradas»: za dwa przystanki."
+    },
+    {
+      "type": "explanation",
+      "text": "Para dar una instrucción concreta (hazlo una vez) se usa el imperativo del verbo perfectivo. Se forma como en la unidad 8: tercera persona del futuro perfectivo sin la vocal final. Wsiądzie → wsiądź, wysiądzie → wysiądź, przesiądzie się → przesiądź się, kupi → kup, skasuje → skasuj, sprawdzi → sprawdź, zadzwoni → zadzwoń, wróci → wróć. Para wy se añade -cie: wsiądźcie, kupcie, skasujcie."
+    },
+    {
+      "type": "table",
+      "caption": "Imperativos para el transporte",
+      "columns": ["Infinitivo", "Ty", "Wy", "Español (tú)"],
+      "rows": [
+        ["wsiąść", "wsiądź", "wsiądźcie", "sube"],
+        ["wysiąść", "wysiądź", "wysiądźcie", "baja"],
+        ["przesiąść się", "przesiądź się", "przesiądźcie się", "haz transbordo"],
+        ["kupić", "kup", "kupcie", "compra"],
+        ["skasować", "skasuj", "skasujcie", "valida"],
+        ["sprawdzić", "sprawdź", "sprawdźcie", "comprueba, mira"],
+        ["zadzwonić", "zadzwoń", "zadzwońcie", "llama"],
+        ["wrócić", "wróć", "wróćcie", "vuelve"],
+        ["przejść", "przejdź", "przejdźcie", "cruza"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Con pan y pani ya conoces proszę + infinitivo: Proszę wysiąść przy teatrze (bájese en el teatro). Hay otra forma muy frecuente: niech pan / niech pani + tercera persona del futuro perfectivo. Niech pani wsiądzie do czwórki (suba usted al cuatro), niech pan skasuje bilet (valide usted el billete). Niech significa «que»: literalmente «que la señora suba». Para varias personas: niech państwo wsiądą."
+    },
+    {
+      "type": "comparison",
+      "source": "Suba al cuatro y bájese en el teatro.",
+      "target": "Niech pani wsiądzie do czwórki i wysiądzie przy teatrze. / Proszę wsiąść do czwórki i wysiąść przy teatrze.",
+      "note": "El «usted» del imperativo español tiene dos equivalentes: proszę + infinitivo (muy cómodo, sirve siempre) y niech pan / pani + futuro (algo más directo, típico al dar indicaciones)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Proszę pan wysiąść. / Niech pani wysiąść.",
+      "right": "Proszę wysiąść. / Niech pani wysiądzie.",
+      "explanation": "No mezcles las dos fórmulas. Proszę va con el infinitivo y sin pan ni pani detrás. Niech pan / pani va con la forma de tercera persona (wysiądzie, skasuje, kupi), nunca con el infinitivo."
+    },
+    {
+      "type": "explanation",
+      "text": "Las normas del transporte se dicen con trzeba (hay que), można (se puede) y nie wolno (no se puede, está prohibido) + infinitivo: Trzeba skasować bilet. Można kupić bilet w tramwaju. Nie wolno jeździć bez biletu. Y para el tiempo del viaje: Ile się jedzie do centrum? — Jedzie się dziesięć minut. Con persona: Ile jedziesz do pracy? — Jadę pół godziny."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La ą y la ę dentro de la palabra: wsiąść, będzie, dziękuję"
+    },
+    {
+      "type": "explanation",
+      "text": "Al final de palabra, la ę casi suena como e (idę) y la ą como «om» suave (jadą). Dentro de la palabra depende de la consonante siguiente. Ante t, d, c, dz, cz se convierten en vocal + n: będzie [bendźe], tędy [tendy], wysiądę [wyśonde]. Ante k y g, en vocal + n como la de «banco»: dziękuję [dźenkuje]. Ante p y b, en vocal + m: kąpiel [kompiel], zęby [zemby]. Ante s, z, ś, ź, sz, ż, w, f, ch siguen nasales, sin cerrar la boca: wsiąść, mięso, wąs. Y ante l, ł se pierde la nasal: wziął [wźoł]. Es la misma idea que la n española de «un beso» [um beso]: el sonido se adapta al siguiente."
+    },
+    {
+      "type": "table",
+      "caption": "La ą y la ę se adaptan (pronunciación aproximada)",
+      "columns": ["Palabra", "Delante de", "Suena", "Español"],
+      "rows": [
+        ["będzie", "d", "[bendźe]", "será, habrá"],
+        ["wysiądę", "d", "[wyśonde]", "me bajaré"],
+        ["dziękuję", "k", "[dźenkuje]", "gracias"],
+        ["kąpiel", "p", "[kompiel]", "el baño"],
+        ["wsiąść", "ś", "[fśõść], nasal", "subir"],
+        ["wziął", "ł", "[wźoł]", "cogió"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Moverse por una ciudad polaca" },
+    {
+      "type": "reading",
+      "title": "Rady dla nowych mieszkańców",
+      "paragraphs": [
+        "Mieszkasz w Krakowie od niedawna? Oto kilka rad. Najpierw kup bilet: w biletomacie na przystanku, w tramwaju albo w aplikacji w telefonie. Jeśli jeździsz codziennie, kup bilet miesięczny. To taniej.",
+        "Papierowy bilet trzeba skasować w kasowniku zaraz po wejściu do tramwaju. Bilet z aplikacji jest ważny od razu. W tramwajach i autobusach są kontrolerzy, a jazda bez biletu kosztuje dużo.",
+        "Drzwi w tramwaju często otwiera się przyciskiem. Na przystanku na żądanie autobus zatrzymuje się tylko wtedy, gdy ktoś naciśnie przycisk albo stoi na przystanku i podniesie rękę.",
+        "Zawsze sprawdź połączenie w aplikacji, bo trasy czasem się zmieniają, na przykład w czasie remontu. W nocy jeżdżą autobusy i tramwaje nocne. I pamiętaj: ustąp miejsca starszej osobie albo kobiecie w ciąży."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "En Polonia el tranvía es el rey de la ciudad: hay tranvías en Cracovia, Varsovia, Breslavia, Poznań, Gdańsk y muchas otras ciudades. En Cracovia empezó a funcionar en 1882 un tranvía tirado por caballos, y en 1901 llegó el eléctrico. Metro solo hay en Varsovia, con dos líneas.",
+        "Los billetes suelen ser por tiempo (20, 60 o 90 minutos, por ejemplo) y no por viaje: con un mismo billete puedes hacer transbordo mientras no se acabe el tiempo. Estudiantes y jubilados pagan billete reducido (ulgowy), pero hay que llevar el carné. Los precios y los tipos cambian según la ciudad.",
+        "Casi todo el mundo consulta las rutas con una aplicación de móvil, como Jakdojade («cómo llego»). Las rutas cambian a menudo por obras, así que no te fíes de un mapa viejo.",
+        "En el transporte se espera cortesía: los asientos marcados son para personas mayores, con discapacidad, embarazadas o con niños pequeños, y es normal ceder el sitio. Si bajas y hay mucha gente, se pregunta: Pan wysiada? / Pani wysiada? (¿usted se baja?)."
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: guía a una visita hasta tu oficina"
+    },
+    {
+      "type": "mission",
+      "title": "Explica el camino en tranvía y a pie",
+      "steps": [
+        "Elige dos lugares de tu ciudad (o de Cracovia): la estación donde llega alguien y la oficina o el hotel adonde va.",
+        "Di qué billete comprar y dónde: kup bilet na dwadzieścia minut w biletomacie…",
+        "Explica el trayecto: línea, dirección, transbordo y parada donde bajar (wsiądź do…, przesiądź się na…, wysiądź przy… / na… przystanku).",
+        "Añade cuánto se tarda: jedzie się… minut.",
+        "Describe el camino a pie desde la parada: przejdź przez ulicę, idź prosto, skręć w…",
+        "Repite las mismas instrucciones de usted a una señora mayor (niech pani wsiądzie…, proszę wysiąść…) y grábate en las dos versiones."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Przepraszam, którym tramwajem dojadę do centrum?",
+          "translation": "Perdone, ¿qué tranvía me lleva al centro?"
+        },
+        {
+          "text": "Niech pani wsiądzie do czwórki w kierunku Bronowic.",
+          "translation": "Suba usted al cuatro, dirección Bronowice."
+        },
+        { "text": "Muszę się przesiadać?", "translation": "¿Tengo que hacer transbordo?" },
+        {
+          "text": "Ile się jedzie? — Jakieś dziesięć minut.",
+          "translation": "¿Cuánto se tarda? — Unos diez minutos."
+        },
+        {
+          "text": "Poproszę bilet na dwadzieścia minut.",
+          "translation": "Un billete de veinte minutos, por favor."
+        },
+        {
+          "text": "Trzeba skasować bilet w kasowniku.",
+          "translation": "Hay que validar el billete en la máquina."
+        },
+        {
+          "text": "Wysiądź przy teatrze i zadzwoń do mnie.",
+          "translation": "Bájate en el teatro y llámame."
+        },
+        { "text": "Pan wysiada?", "translation": "¿Se baja usted?" }
+      ],
+      "canDo": [
+        "comprar y validar un billete y preguntar por una conexión",
+        "entender indicaciones: línea, dirección, transbordo, parada",
+        "usar wsiąść do, wysiąść z / przy / na y przesiąść się na con su caso",
+        "dar instrucciones con el imperativo perfectivo (wsiądź, wysiądź, skasuj)",
+        "hablar de usted con proszę + infinitivo y niech pan / pani + futuro",
+        "pronunciar la ą y la ę dentro de la palabra (będzie, dziękuję, wsiąść)"
+      ]
+    }
+  ]
+}

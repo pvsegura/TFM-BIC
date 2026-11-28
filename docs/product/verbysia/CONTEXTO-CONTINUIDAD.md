@@ -174,7 +174,9 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   tengo frío, ir a + infinitivo, acentos regionales.
 - **Unidad 9B** «¿Qué vas a hacer en vacaciones?» (`es-unit-9-holidays`, order 185): pensar / tener ganas de /
   me gustaría, a / en / de en viajes, -ísimo. Unidad 9: 80 ejercicios.
-- Libros A1: Podręcznik **152 páginas** y Zeszyt **128**. Objetivo: unas 170–190 y 160–180.
+- **Unidad 10A** «¿Cómo llego en metro?» (`es-unit-10-getting-around` reescrita, order 190): metro de Madrid, billetes,
+  imperativo tú/usted (regular e irregular), llámame/dígame, subir a / bajar en, tardar. 37 ejercicios nuevos + 12 antiguos.
+- Libros A1: Podręcznik **158 páginas** y Zeszyt **134**. Objetivo: unas 170–190 y 160–180.
 
 ### Polaco para hispanohablantes (pl-es)
 
@@ -195,16 +197,18 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     właśnie + presente); unidad 8: 70 ejercicios.
   - 9A «Jaka będzie pogoda?» (1160: pogoda, jest mi zimno, będzie + infinitivo, gwara góralska) y 9B «Gdzie jedziesz
     na wakacje?» (1165: nad morze / w góry, futuro perfectivo, na + duración, jechać/jeździć); unidad 9: 68.
+  - 10A «Którym tramwajem dojadę?» (`pl-es-unit-10-transport`, 1170: tranvía de Cracovia, billetes y kasownik,
+    wsiąść do / wysiąść przy / przesiąść się na, imperativo perfectivo, niech pan/pani + futuro, ą/ę ante consonante); 36 ejercicios.
   - Personajes fijos: Javier (español en una oficina de Cracovia), Kasia, Tomek, Ola, Lucía.
   - Ejercicios por unidad: 1 = 55, 2 = 76, 3 = 95 (con repaso), 4 = 73, 5 = 71, 6 = 72.
 - **Apéndices explicados en español:** vocabulario temático (15 categorías `es-*`, 389 entradas,
   `pl-es-vocabulary-a1.mjs`) y gramática (20 temas `pl-es-ref-*`, `pl-es-grammar-a1.mjs`).
   Los crucigramas de polaco mantienen Ą, Ę, Ł… (`CROSSWORD_KEEPS_LETTERS` en `book-i18n.mts`).
-- **Libros pl-es A1 (para Lulu):** Podręcznik **148 páginas** y Zeszyt **126**.
+- **Libros pl-es A1 (para Lulu):** Podręcznik **156 páginas** y Zeszyt **132**.
 - **Repasos hechos** en los dos cursos: 1–3, 4–6 (con la 6B) y 7–9 (con la 9B), fase review; scripts
   `a1-review-*.mjs` y `pl-es-a1-review-*.mjs`. En español los repasos usan order desde 1000 para no chocar.
   La explicación de un ejercicio no puede coincidir con el texto de una opción (test de presentación).
-- Siguiente: 10A de español (reescribir `es-unit-10-getting-around`, order 190) y 10A de polaco (order 1170).
+- Siguiente: 10B de español (nueva lección, order 195; p. ej. estación de tren / viaje en tren o taxi) y 10B de polaco (order 1175).
 - Después: unidades 8–12 en los dos cursos (en español hay que reescribir las lecciones finas),
   repasos tras las unidades 6, 9 y 12, unidad 0 y examen final.
 - Diálogos de la 1A (recepción de hotel) y la 1B (primer día en la oficina) ya están en contextos

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-order-pani",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 10300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Haga usted transbordo al autobús en la tercera parada.",
+  "explanation": "Niech pani + przesiądzie się; na + acusativo (vehículo) y na + locativo (parada).",
+  "configuration": {
+    "items": ["Niech pani", "przesiądzie się", "na autobus", "na trzecim przystanku."],
+    "joiner": " "
+  }
+}

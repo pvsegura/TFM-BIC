@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-gap-imperative",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Javier le escribe a Lucía. Completa con el imperativo (ty).",
+  "explanation": "Kupić → kup, skasować → skasuj, wysiąść → wysiądź.",
+  "configuration": {
+    "text": "___ (kupić) bilet, ___ (skasować) go w tramwaju i ___ (wysiąść) przy teatrze.",
+    "gaps": [
+      {
+        "accepted": ["kup"]
+      },
+      {
+        "accepted": ["skasuj"]
+      },
+      {
+        "accepted": ["wysiądź"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

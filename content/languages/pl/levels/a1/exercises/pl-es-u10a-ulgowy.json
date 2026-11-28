@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-ulgowy",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Eres estudiante y tienes carné. ¿Qué billete compras?",
+  "explanation": "Bilet ulgowy = billete con descuento para estudiantes, jubilados…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bilet ulgowy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bilet normalny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilet miesięczny dla firm."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

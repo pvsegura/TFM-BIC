@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-listen-missed",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué debe hacer Lucía si se pasa la parada?",
+  "explanation": "Wysiądź na następnym przystanku i wróć pieszo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bajar en la siguiente y volver andando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llamar a un taxi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Seguir hasta la parada final."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

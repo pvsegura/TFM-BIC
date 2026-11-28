@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-listen-line",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué tranvía tiene que subir Lucía?",
+  "explanation": "Niech pani wsiądzie do czwórki w kierunku Bronowic.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En el 4, dirección Bronowice."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el 1, dirección centro."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el 8, dirección estación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

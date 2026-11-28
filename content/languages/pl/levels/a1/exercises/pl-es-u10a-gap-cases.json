@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-gap-cases",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la preposición correcta.",
+  "explanation": "Wsiąść do + genitivo, wysiąść przy / na + locativo, przesiąść się na + acusativo.",
+  "configuration": {
+    "text": "Wsiadam ___ tramwaju, wysiadam ___ teatrze i przesiadam się ___ autobus.",
+    "gaps": [
+      {
+        "accepted": ["do"]
+      },
+      {
+        "accepted": ["przy"]
+      },
+      {
+        "accepted": ["na"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

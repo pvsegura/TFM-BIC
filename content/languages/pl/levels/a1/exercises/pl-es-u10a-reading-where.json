@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10a-reading-where",
+  "lessonId": "pl-es-unit-10-transport",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 24,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿dónde se puede comprar el billete?",
+  "explanation": "W biletomacie na przystanku, w tramwaju albo w aplikacji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la máquina, en el tranvía o en una app."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo en la estación de tren."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo al conductor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
