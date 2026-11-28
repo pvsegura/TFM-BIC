@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-sound-va-a",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 940,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 58,
+    "phase": "sound"
+  },
+  "prompt": "Jak w szybkim komunikacie brzmi va a salir?",
+  "explanation": "Synalefa: dwie a zlewają się w jedną.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[ba-sa-lir]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[ba-a-sa-lir] z przerwą"
+      },
+      {
+        "id": "opt-c",
+        "text": "[bal-sa-lir]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

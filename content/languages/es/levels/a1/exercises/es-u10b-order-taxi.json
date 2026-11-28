@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-order-taxi",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 930,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 54,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Proszę mnie zawieźć na dworzec Atocha.",
+  "explanation": "Lléveme + a + miejsce.",
+  "configuration": {
+    "items": ["Lléveme", "a la estación", "de Atocha,", "por favor."],
+    "joiner": " "
+  }
+}

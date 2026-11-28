@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-match-station",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 770,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Połącz słowa z tłumaczeniem.",
+  "explanation": "Vía (łac. droga) = tor; consigna = przechowalnia bagażu.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "la vía",
+        "right": "tor"
+      },
+      {
+        "left": "la taquilla",
+        "right": "kasa biletowa"
+      },
+      {
+        "left": "el retraso",
+        "right": "opóźnienie"
+      },
+      {
+        "left": "la llegada",
+        "right": "przyjazd"
+      },
+      {
+        "left": "la consigna",
+        "right": "przechowalnia bagażu"
+      },
+      {
+        "left": "la sala de espera",
+        "right": "poczekalnia"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-libre",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 790,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 24,
+    "phase": "connect"
+  },
+  "prompt": "Co oznacza zielone światełko z napisem „libre” na dachu taksówki?",
+  "explanation": "Libre = wolna, możesz ją zatrzymać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Taksówka jest wolna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Taksówka jest zajęta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przejazd jest za darmo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

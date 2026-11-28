@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-read-time",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 820,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Jak przeczyta tę godzinę komunikat na dworcu: 20:50?",
+  "explanation": "System 24-godzinny czyta się jak liczby: veinte + cincuenta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las veinte cincuenta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las diez menos diez."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las veinte y media."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

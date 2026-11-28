@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-durar",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 840,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: El viaje ___ tres horas.",
+  "explanation": "O podróży mówi się durar: el viaje dura…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dura"
+      },
+      {
+        "id": "opt-b",
+        "text": "tarda en"
+      },
+      {
+        "id": "opt-c",
+        "text": "es"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

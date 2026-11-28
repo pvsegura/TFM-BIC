@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-sound-para-en",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 960,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 60,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab słychać w para en w szybkiej mowie?",
+  "explanation": "Ra + en łączą się w jedną sylabę: [pa-raen].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwie: [pa-raen]."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzy: [pa-ra-en]."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jedną: [praen]."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

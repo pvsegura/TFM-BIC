@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-culture-ave",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 70,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: dokąd jechała pierwsza linia AVE w 1992 roku?",
+  "explanation": "AVE Madryt–Sewilla na Expo 1992.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z Madrytu do Sewilli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z Madrytu do Barcelony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z Walencji do Madrytu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

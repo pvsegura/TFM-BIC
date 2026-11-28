@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-culture-taxi",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1000,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 69,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak wyglądają taksówki w Madrycie?",
+  "explanation": "Białe z czerwonym ukośnym pasem; w Barcelonie czarno-żółte.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Są białe z czerwonym pasem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Są czarno-żółte."
+      },
+      {
+        "id": "opt-c",
+        "text": "Są całe zielone."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

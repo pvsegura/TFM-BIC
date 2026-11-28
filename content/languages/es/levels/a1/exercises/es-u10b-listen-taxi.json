@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-listen-taxi",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile jedzie się taksówką do Triany?",
+  "explanation": "Con este tráfico, unos quince minutos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około kwadransa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pięć minut."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-translate-ticket",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 79,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (grzecznie, w kasie): Chciałbym bilet do Toledo na jutro.",
+  "explanation": "Quería un billete para Toledo para mañana.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Quería un billete para Toledo para mañana.",
+      "Quería un billete para mañana para Toledo.",
+      "Quería un billete a Toledo para mañana."
+    ],
+    "caseSensitive": false
+  }
+}

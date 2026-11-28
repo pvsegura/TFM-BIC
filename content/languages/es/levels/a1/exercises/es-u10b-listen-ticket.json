@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-listen-ticket",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki bilet kupuje Marek?",
+  "explanation": "Quería un billete de ida y vuelta para Sevilla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W obie strony do Sewilli."
+      },
+      {
+        "id": "opt-b",
+        "text": "W jedną stronę do Sewilli."
+      },
+      {
+        "id": "opt-c",
+        "text": "W obie strony do Kordoby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

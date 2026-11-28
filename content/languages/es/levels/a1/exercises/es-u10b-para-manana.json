@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-para-manana",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 900,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 51,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz w kasie „bilet na jutro”?",
+  "explanation": "Termin, na kiedy coś jest: para.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un billete para mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un billete por mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un billete a mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

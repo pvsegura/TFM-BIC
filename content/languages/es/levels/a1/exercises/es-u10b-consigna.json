@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-consigna",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 800,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 25,
+    "phase": "connect"
+  },
+  "prompt": "Masz dwie godziny do pociągu i ciężką walizkę. Czego szukasz na dworcu?",
+  "explanation": "W consigna zostawiasz bagaż na przechowanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La consigna."
+      },
+      {
+        "id": "opt-b",
+        "text": "La taquilla."
+      },
+      {
+        "id": "opt-c",
+        "text": "El andén."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

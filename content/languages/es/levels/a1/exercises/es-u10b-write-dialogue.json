@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-write-dialogue",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 87,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz krótki dialog w kasie biletowej (6–8 kwestii): klient kupuje bilet w obie strony, pyta o godziny, o bezpośrednie połączenie i o tor, a kasjer wydaje bilety z poleceniem z zaimkiem.",
+  "explanation": "Quería…, ¿a qué hora sale / llega?, ¿es directo?, ¿de qué vía…?, tome…, guárdelos…",
+  "configuration": {
+    "modelAnswer": "—Buenos días. Quería un billete de ida y vuelta para Valencia. —¿Para cuándo? —Para el viernes por la mañana. ¿A qué hora sale el primer tren? —A las siete cuarenta. Llega a las nueve y media. —¿Es directo? —Sí. —¿De qué vía sale? —Mírelo en la pantalla. Tome sus billetes: guárdelos bien.",
+    "checklist": ["bilet w obie strony", "godziny", "pytanie o tor", "rozkaz z zaimkiem"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-reading-seat",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 990,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 68,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: gdzie siadasz w pociągu dużej prędkości?",
+  "explanation": "En el billete están el vagón y el asiento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na miejscu podanym na bilecie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdziekolwiek, jeśli jest wolne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tam, gdzie wskaże taksówkarz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

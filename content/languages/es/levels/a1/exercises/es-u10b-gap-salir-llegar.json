@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-gap-salir-llegar",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 850,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 46,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimki.",
+  "explanation": "Salir de (skąd), llegar a (dokąd), parar en (gdzie).",
+  "configuration": {
+    "text": "El AVE sale ___ Madrid, para ___ Córdoba y llega ___ Sevilla.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

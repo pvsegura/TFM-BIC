@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-guardelo",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 860,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 47,
+    "phase": "structure"
+  },
+  "prompt": "Kasjer daje ci bilet i mówi (usted): „Schowaj go dobrze.” Co mówi?",
+  "explanation": "Zaimek lo doklejasz do formy usted: guarde + lo, z tildą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Guárdelo bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo guarde bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Guárdela bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

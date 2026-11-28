@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-reading-speed",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 970,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 66,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ile jedzie się szybkim pociągiem z Madrytu do Barcelony?",
+  "explanation": "De Madrid a Sevilla o a Barcelona se tarda unas dos horas y media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około dwóch i pół godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około pięciu godzin."
+      },
+      {
+        "id": "opt-c",
+        "text": "Godzinę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

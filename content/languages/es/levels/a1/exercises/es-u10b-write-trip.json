@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-write-trip",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 86,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz do kolegi z Hiszpanii wiadomość o swoim weekendowym wyjeździe pociągiem: dokąd jedziesz, o której odjeżdża i przyjeżdża pociąg (podaj obie formy godziny), ile trwa podróż, przez jakie miasto przejeżdża i jak dojedziesz z dworca do hotelu.",
+  "explanation": "Sprawdź: sale a las… / llega a las…, dura…, pasa por…, un billete para…, taxi: lléveme a…",
+  "configuration": {
+    "modelAnswer": "¡Hola, Pablo! Este sábado voy a Sevilla en AVE. El tren sale de Atocha a las ocho y media y llega a Sevilla a las once: el viaje dura dos horas y media. Para en Córdoba. Vuelvo el domingo en el tren de las dieciocho cuarenta y cinco, es decir, de las siete menos cuarto de la tarde. De la estación voy a tomar un taxi al hotel, en Triana.",
+    "checklist": [
+      "cel i bilet",
+      "godziny odjazdu i przyjazdu",
+      "czas podróży",
+      "taksówka lub dojazd do hotelu"
+    ],
+    "minWords": 35,
+    "maxWords": 110
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-listen-track",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd Marek dowie się, z którego toru odjeżdża pociąg?",
+  "explanation": "Mírelo en las pantallas media hora antes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z tablic, pół godziny przed odjazdem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z biletu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od konduktora w pociągu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

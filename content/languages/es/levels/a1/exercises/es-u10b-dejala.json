@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-dejala",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 870,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 48,
+    "phase": "structure"
+  },
+  "prompt": "Mówisz koledze o walizce (la maleta): „Zostaw ją tutaj.”",
+  "explanation": "La maleta → la; tú → deja + la.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Déjala aquí."
+      },
+      {
+        "id": "opt-b",
+        "text": "Déjalo aquí."
+      },
+      {
+        "id": "opt-c",
+        "text": "La deja aquí."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

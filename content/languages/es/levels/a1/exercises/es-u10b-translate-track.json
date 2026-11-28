@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-translate-track",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 81,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Z którego toru odjeżdża pociąg?",
+  "explanation": "¿De qué vía sale el tren?",
+  "configuration": {
+    "acceptedAnswers": ["¿De qué vía sale el tren?", "¿De qué vía sale?"],
+    "caseSensitive": false
+  }
+}

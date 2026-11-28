@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-match-hours",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 810,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Połącz godzinę oficjalną z potoczną.",
+  "explanation": "Od 13:00 odejmij 12 i dodaj de la tarde / de la noche.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "las trece quince",
+        "right": "la una y cuarto"
+      },
+      {
+        "left": "las dieciocho cuarenta y cinco",
+        "right": "las siete menos cuarto"
+      },
+      {
+        "left": "las veintiuna treinta",
+        "right": "las nueve y media"
+      },
+      {
+        "left": "las diecisiete veinte",
+        "right": "las cinco y veinte"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-hay-que",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 910,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 52,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Hay que llegar con tiempo?",
+  "explanation": "Hay que + bezokolicznik = trzeba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzeba przyjść z zapasem czasu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Można przyjść później."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wolno się spóźnić na pociąg."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

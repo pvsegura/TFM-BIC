@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-listen-duration",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile trwa podróż do Sewilli?",
+  "explanation": "Llega a las once: el viaje dura dos horas y media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwie i pół godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Półtorej godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzy godziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-listen-departure",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: którym pociągiem jedzie Marek w sobotę?",
+  "explanation": "El de las ocho y media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tym o 8:30."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tym o 9:35."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tym o 18:45."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 195,
+  "unit": 10,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 10B. Un billete para Sevilla — pociąg, rozkład jazdy i taksówka",
+  "description": "Kupujesz bilet na pociąg w kasie, rozumiesz godziny odjazdu i przyjazdu, pytasz o peron i jedziesz taksówką: ¿A qué hora sale?, ¿de qué vía?, el viaje dura…, guárdelos, lléveme a…, para Sevilla, por Córdoba.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "W kasie na dworcu Atocha" },
+    {
+      "type": "explanation",
+      "text": "Po szkoleniu w Madrycie Marek ma wolny weekend i chce wreszcie zobaczyć Sewillę. W piątek po pracy idzie do kasy na dworcu Atocha, a w sobotę z dworca w Sewilli jedzie taksówką do hotelu. Za pierwszym razem posłuchaj, jaki bilet kupuje i na kiedy. Za drugim zapisz godziny: odjazd, przyjazd, powrót, i ile trwa podróż. Za trzecim wyłap polecenia z zaimkami: mírelo, guárdelos, lléveme, déjeme."
+    },
+    {
+      "type": "image",
+      "asset": "a1-u10-train.png",
+      "alt": "Młody mężczyzna z plecakiem stoi przy okienku kasy biletowej na dużym dworcu, a kasjerka podaje mu bilety; w tle pociąg dużej prędkości."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Empleada",
+          "text": "Buenas tardes, ¿qué desea?",
+          "translation": "Dzień dobry, czym mogę służyć?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Buenas tardes. Quería un billete de ida y vuelta para Sevilla. Voy mañana por la mañana y vuelvo el domingo.",
+          "translation": "Dzień dobry. Chciałbym bilet w obie strony do Sewilli. Jadę jutro rano i wracam w niedzielę."
+        },
+        {
+          "speaker": "Empleada",
+          "text": "Mañana hay un AVE a las ocho y media y otro a las nueve treinta y cinco.",
+          "translation": "Jutro jest AVE o wpół do dziewiątej i drugi o dziewiątej trzydzieści pięć."
+        },
+        {
+          "speaker": "Marek",
+          "text": "El de las ocho y media. ¿A qué hora llega a Sevilla? ¿Es directo?",
+          "translation": "Ten o wpół do dziewiątej. O której przyjeżdża do Sewilli? Jest bezpośredni?"
+        },
+        {
+          "speaker": "Empleada",
+          "text": "Sí, es directo, pero para en Córdoba. Llega a las once: el viaje dura dos horas y media. ¿Ventanilla o pasillo?",
+          "translation": "Tak, bezpośredni, ale zatrzymuje się w Kordobie. Przyjeżdża o jedenastej: podróż trwa dwie i pół godziny. Przy oknie czy przy przejściu?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Ventanilla, por favor. ¿Y para volver el domingo por la tarde?",
+          "translation": "Przy oknie, poproszę. A żeby wrócić w niedzielę po południu?"
+        },
+        {
+          "speaker": "Empleada",
+          "text": "Hay uno a las dieciocho cuarenta y cinco que llega a Madrid a las veintiuna quince.",
+          "translation": "Jest jeden o osiemnastej czterdzieści pięć, który przyjeżdża do Madrytu o dwudziestej pierwszej piętnaście."
+        },
+        {
+          "speaker": "Marek",
+          "text": "Perfecto. ¿Y de qué vía sale mañana el tren?",
+          "translation": "Świetnie. A z którego toru odjeżdża jutro pociąg?"
+        },
+        {
+          "speaker": "Empleada",
+          "text": "Todavía no se sabe. Mírelo en las pantallas media hora antes y llegue con tiempo, porque hay control de equipaje. Tome, sus billetes: guárdelos bien.",
+          "translation": "Jeszcze nie wiadomo. Proszę to sprawdzić na tablicach pół godziny wcześniej i przyjść z zapasem czasu, bo jest kontrola bagażu. Proszę, pana bilety: niech je pan dobrze schowa."
+        },
+        {
+          "speaker": "Taxista",
+          "text": "Buenos días. ¿Adónde vamos?",
+          "translation": "Dzień dobry. Dokąd jedziemy?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Buenos días. Lléveme a la calle Betis, en Triana, por favor. ¿Tardamos mucho?",
+          "translation": "Dzień dobry. Proszę mnie zawieźć na ulicę Betis, w Trianie. Długo będziemy jechać?"
+        },
+        {
+          "speaker": "Taxista",
+          "text": "Con este tráfico, unos quince minutos. Déjeme la maleta, que la pongo en el maletero. ¿Es la primera vez que viene a Sevilla?",
+          "translation": "Przy takim ruchu jakieś piętnaście minut. Proszę mi dać walizkę, włożę ją do bagażnika. Pierwszy raz jest pan w Sewilli?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Sí, ¡y ya me encanta! Aquí hace sol y buen tiempo hasta en noviembre.",
+          "translation": "Tak, i już mi się podoba! Tu nawet w listopadzie świeci słońce i jest ładna pogoda."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Dworzec, pociąg i taksówka" },
+    {
+      "type": "table",
+      "caption": "Na dworcu",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["la estación de tren", "dworzec kolejowy", "la taquilla", "kasa biletowa"],
+        ["la vía", "tor", "el andén", "peron"],
+        ["el horario", "rozkład jazdy", "la pantalla, el panel", "tablica, ekran"],
+        ["la salida", "odjazd; wyjście", "la llegada", "przyjazd"],
+        ["el retraso", "opóźnienie", "el control de equipaje", "kontrola bagażu"],
+        ["la consigna", "przechowalnia bagażu", "la sala de espera", "poczekalnia"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "W pociągu i w taksówce",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el vagón, el coche", "wagon", "el asiento", "miejsce, siedzenie"],
+        ["ventanilla", "przy oknie", "pasillo", "przy przejściu"],
+        ["el revisor", "konduktor", "la maleta", "walizka"],
+        ["directo", "bezpośredni", "parar en", "zatrzymywać się w"],
+        ["el taxista", "taksówkarz", "el maletero", "bagażnik"],
+        ["libre", "wolny (taksówka)", "el recibo", "paragon, rachunek"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Pytania w podróży",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["¿A qué hora sale el tren para Sevilla?", "O której odjeżdża pociąg do Sewilli?"],
+        ["¿A qué hora llega a Córdoba?", "O której przyjeżdża do Kordoby?"],
+        ["¿De qué vía sale?", "Z którego toru odjeżdża?"],
+        ["¿Cuánto dura el viaje?", "Ile trwa podróż?"],
+        ["¿Es directo o hay que cambiar de tren?", "Jest bezpośredni czy trzeba się przesiadać?"],
+        ["¿Cuánto es? / ¿Me da un recibo?", "Ile płacę? / Poproszę paragon."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — VÍA to „droga” (jak via po łacinie, Via Appia): tor, po którym jedzie pociąg. W Hiszpanii na tablicach podaje się zwykle numer toru (vía), a nie peronu. VENTANILLA to „małe okienko” (ventana = okno): miejsce przy oknie. PASILLO kojarz z „pasem” przejścia między fotelami. CONSIGNA brzmi jak „konsygnacja”: zostawiasz bagaż na przechowanie. A MALETERO pochodzi od maleta: miejsce na walizki w samochodzie."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Godziny w rozkładzie, imperatyw z zaimkiem, por i para"
+    },
+    {
+      "type": "explanation",
+      "text": "W rozkładach jazdy, na biletach i w komunikatach godziny podaje się w systemie 24-godzinnym i czyta jak liczby: 18:45 — las dieciocho cuarenta y cinco, 21:15 — las veintiuna quince, 09:35 — las nueve treinta y cinco. W rozmowie częściej słyszysz system 12-godzinny z de la mañana / de la tarde / de la noche: las siete menos cuarto de la tarde. Jedno i drugie zaczyna się od a las…: El tren sale a las dieciocho cuarenta y cinco."
+    },
+    {
+      "type": "table",
+      "caption": "Ta sama godzina na dwa sposoby",
+      "columns": ["Zapis", "Oficjalnie (rozkład)", "Na co dzień", "Polski"],
+      "rows": [
+        ["08:30", "las ocho treinta", "las ocho y media", "wpół do dziewiątej"],
+        ["13:15", "las trece quince", "la una y cuarto de la tarde", "kwadrans po pierwszej"],
+        [
+          "18:45",
+          "las dieciocho cuarenta y cinco",
+          "las siete menos cuarto de la tarde",
+          "za kwadrans siódma"
+        ],
+        [
+          "21:15",
+          "las veintiuna quince",
+          "las nueve y cuarto de la noche",
+          "kwadrans po dziewiątej"
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "El tren sale en las dieciocho. / Llega a dieciocho cuarenta.",
+      "right": "El tren sale a las dieciocho. / Llega a las dieciocho cuarenta.",
+      "explanation": "Godzinę zawsze poprzedza a las (a la przy pierwszej: a la una). Nawet w systemie 24-godzinnym rodzajnik zostaje, bo chodzi o „godziny” (las horas): a las veintiuna, a las veintidós."
+    },
+    {
+      "type": "explanation",
+      "text": "Salir de — wyjeżdżać skąd (sale de Madrid, sale de la vía cinco), llegar a — przyjeżdżać dokąd (llega a Sevilla). O czasie podróży mówisz durar: el viaje dura dos horas y media (podróż trwa). O tym, ile czasu zajmuje komuś albo pojazdowi, mówisz tardar (z jednostki 10A): el tren tarda dos horas y media, ¿tardamos mucho? Parar en to „zatrzymywać się w”: el AVE para en Córdoba."
+    },
+    {
+      "type": "explanation",
+      "text": "W jednostce 10A doklejałeś do trybu rozkazującego me (llámame). Tak samo doklejasz zaimki dopełnienia lo, la, los, las: ¿El billete? — Guárdalo (tú) / Guárdelo (usted). ¿La maleta? — Déjala / Déjela aquí. ¿Los billetes? — Míralos / Mírelos. Me też się dokleja: Lléveme a la calle Betis (proszę mnie zawieźć). Zaimek pasuje do rzeczy: el billete → lo, la maleta → la, los billetes → los, las llaves → las."
+    },
+    {
+      "type": "table",
+      "caption": "Rozkaz z zaimkiem",
+      "columns": ["Rzecz", "tú", "usted", "Polski (ty)"],
+      "rows": [
+        ["el billete", "Guárdalo.", "Guárdelo.", "Schowaj go."],
+        ["la maleta", "Déjala aquí.", "Déjela aquí.", "Zostaw ją tutaj."],
+        ["los horarios", "Míralos.", "Mírelos.", "Spójrz na nie."],
+        ["las llaves", "Tómalas.", "Tómelas.", "Weź je."],
+        ["a mí", "Llévame.", "Lléveme.", "Zawieź mnie."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Lo guarde bien. / Me lleve a la estación, por favor.",
+      "right": "Guárdelo bien. / Lléveme a la estación, por favor.",
+      "explanation": "W twierdzącym rozkazie zaimek nie stoi przed czasownikiem, tylko się do niego dokleja. Lo guarde i me lleve to formy z innych konstrukcji, które poznasz później. Pamiętaj o tildzie: słowo się wydłuża, a akcent zostaje na miejscu (GUAR-de → GUÁR-de-lo)."
+    },
+    {
+      "type": "explanation",
+      "text": "Para i por na razie w podróży. Para pokazuje cel i przeznaczenie: el tren para Sevilla (pociąg do Sewilli), un billete para Sevilla, un billete para mañana (na jutro). Por pokazuje drogę przez jakieś miejsce i porę dnia: el AVE pasa por Córdoba (przez Kordobę), un paseo por Triana (spacer po Trianie), por la mañana (rano). Kierunek z czasownikiem ruchu to dalej a: voy a Sevilla."
+    },
+    {
+      "type": "comparison",
+      "source": "Pociąg do Sewilli przejeżdża przez Kordobę. Bilet na jutro.",
+      "target": "El tren para Sevilla pasa por Córdoba. Un billete para mañana.",
+      "note": "Polskie „do” w nazwie pociągu i biletu to para, „przez” to por, a „na” (termin) to znowu para. Po czasowniku ruchu zostaje a: voy a Sevilla, llego a Sevilla."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Un billete por Sevilla. / El tren pasa para Córdoba.",
+      "right": "Un billete para Sevilla. / El tren pasa por Córdoba.",
+      "explanation": "Para = dokąd, dla czego, na kiedy (cel). Por = przez, po (droga). Zapamiętaj parę z dialogu: el tren para Sevilla para en Córdoba — tu drugie para to czasownik parar (zatrzymywać się)!"
+    },
+    {
+      "type": "explanation",
+      "text": "Zasady na dworcu i w pociągu podaje się konstrukcjami hay que (trzeba), se puede (można) i no se puede (nie wolno) + bezokolicznik: Hay que llegar con tiempo. Se puede comer en el tren. No se puede fumar en la estación."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Synalefa: samogłoski się łączą — va a salir, de Atocha"
+    },
+    {
+      "type": "explanation",
+      "text": "W płynnej mowie samogłoska na końcu słowa łączy się z samogłoską na początku następnego w jedną sylabę (sinalefa). Va a salir brzmi prawie jak [ba-sa-lir], de Atocha jak [dea-to-cha], llega a Atocha jak [ye-ga-to-cha], para en Córdoba jak [pa-raen-kor-do-ba]. Dwie takie same samogłoski zlewają się w jedną, nieco dłuższą. W komunikatach na dworcu mówi się szybko, więc warto to rozpoznawać. Ty możesz mówić wolniej, ale nie rób przerw ani „zwarcia” krtani między samogłoskami, jak w polskim „na_Atochę”."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi w komunikacie",
+      "columns": ["Napisane", "Brzmi mniej więcej", "Polski"],
+      "rows": [
+        ["El tren va a salir.", "[el tren ba-sa-lir]", "Pociąg zaraz odjedzie."],
+        ["Llega a Atocha.", "[ye-ga-to-cha]", "Przyjeżdża na Atochę."],
+        ["Para en Córdoba.", "[pa-raen-kor-do-ba]", "Zatrzymuje się w Kordobie."],
+        ["Sale de la vía ocho.", "[sa-le-de-la-bia-o-cho]", "Odjeżdża z toru ósmego."]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Pociągiem po Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "Viajar en tren por España",
+      "paragraphs": [
+        "España tiene una de las redes de alta velocidad más grandes del mundo. Los trenes rápidos van a unos trescientos kilómetros por hora: de Madrid a Sevilla o a Barcelona se tarda unas dos horas y media.",
+        "Compra el billete en la taquilla, en las máquinas de la estación o en internet. Con antelación es más barato. En el billete están el vagón (o coche) y el asiento: busca tu sitio y no te sientes en otro.",
+        "En las estaciones de alta velocidad hay control de equipaje, como en el aeropuerto. Por eso hay que llegar con tiempo, unos veinte o treinta minutos antes. La vía aparece en las pantallas poco antes de la salida.",
+        "Al llegar, si tienes mucho equipaje, toma un taxi. En la parada de taxis espera tu turno. Di la dirección, por ejemplo: «Lléveme a esta dirección, por favor», y al final pregunta: «¿Cuánto es?»."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Pierwsza hiszpańska linia dużej prędkości, AVE Madryt–Sewilla, ruszyła w 1992 roku, na wystawę światową Expo w Sewilli. Dziś szybkie pociągi łączą większość dużych miast, a oprócz państwowego Renfe jeżdżą też prywatni przewoźnicy, na przykład Ouigo i Iryo.",
+        "Madrycki dworzec Atocha ma w starej hali z żelaza i szkła prawdziwy ogród tropikalny z palmami. Wiele osób przychodzi tam tylko po to, żeby na niego popatrzeć.",
+        "Taksówki w każdym mieście mają swój kolor: w Madrycie są białe z czerwonym ukośnym pasem na drzwiach, w Barcelonie czarno-żółte. Zielone światełko na dachu oznacza, że taksówka jest wolna (libre). Napiwki nie są obowiązkowe; zwykle zaokrągla się kwotę w górę.",
+        "Hiszpanie przy okienku mówią często Quería… (chciałem / chciałbym) zamiast quiero — to grzeczna forma prośby, tak jak polskie „chciałbym”."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: weekendowy wyjazd pociągiem" },
+    {
+      "type": "mission",
+      "title": "Kup bilet, sprawdź rozkład i dojedź do hotelu",
+      "steps": [
+        "Wybierz miasto w Hiszpanii albo w Polsce i sprawdź w internecie prawdziwy rozkład pociągów na sobotę.",
+        "Odegraj rozmowę w kasie: Quería un billete de ida y vuelta para…, ¿a qué hora sale…?, ¿es directo?",
+        "Zapisz godziny odjazdu i przyjazdu po oficjalnemu (las dieciocho cuarenta y cinco) i po potocznemu (las siete menos cuarto).",
+        "Powiedz, ile trwa podróż i przez jakie miasta przejeżdża pociąg (dura…, pasa por…).",
+        "Na dworcu docelowym weź taksówkę: Lléveme a…, ¿tardamos mucho?, ¿cuánto es?",
+        "Nagraj komunikat dworcowy z synalefą: El tren para… va a salir de la vía…"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Quería un billete de ida y vuelta para Sevilla.",
+          "translation": "Chciałbym bilet w obie strony do Sewilli."
+        },
+        {
+          "text": "¿A qué hora sale? ¿Es directo?",
+          "translation": "O której odjeżdża? Jest bezpośredni?"
+        },
+        {
+          "text": "El viaje dura dos horas y media.",
+          "translation": "Podróż trwa dwie i pół godziny."
+        },
+        { "text": "Ventanilla, por favor.", "translation": "Przy oknie, poproszę." },
+        {
+          "text": "El tren llega a las veintiuna quince.",
+          "translation": "Pociąg przyjeżdża o dwudziestej pierwszej piętnaście."
+        },
+        { "text": "¿De qué vía sale el tren?", "translation": "Z którego toru odjeżdża pociąg?" },
+        {
+          "text": "Lléveme a la calle Betis, por favor.",
+          "translation": "Proszę mnie zawieźć na ulicę Betis."
+        },
+        {
+          "text": "Tome sus billetes: guárdelos bien.",
+          "translation": "Proszę, pana bilety: niech je pan dobrze schowa."
+        }
+      ],
+      "canDo": [
+        "kupić bilet na pociąg w kasie i wybrać miejsce",
+        "zrozumieć godziny w systemie 24-godzinnym i podać je potocznie",
+        "zapytać o tor, przesiadkę i czas podróży (durar, tardar)",
+        "używać trybu rozkazującego z zaimkami lo, la, los, las, me",
+        "odróżnić para (cel) i por (droga) w podróży",
+        "pojechać taksówką i zapłacić; rozpoznać synalefę w komunikatach"
+      ]
+    }
+  ]
+}

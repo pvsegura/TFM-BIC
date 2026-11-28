@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-order-question",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 920,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 53,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: O której odjeżdża pociąg do Walencji?",
+  "explanation": "¿A qué hora + sale + el tren para + miasto?",
+  "configuration": {
+    "items": ["¿A qué hora", "sale", "el tren", "para Valencia?"],
+    "joiner": " "
+  }
+}

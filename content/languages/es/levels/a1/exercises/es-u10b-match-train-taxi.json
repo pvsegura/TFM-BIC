@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-match-train-taxi",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 780,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Połącz słowa z tłumaczeniem.",
+  "explanation": "Ventanilla = małe okienko, czyli miejsce przy oknie; maletero = miejsce na walizki.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "ventanilla",
+        "right": "przy oknie"
+      },
+      {
+        "left": "pasillo",
+        "right": "przy przejściu"
+      },
+      {
+        "left": "el revisor",
+        "right": "konduktor"
+      },
+      {
+        "left": "el maletero",
+        "right": "bagażnik"
+      },
+      {
+        "left": "el asiento",
+        "right": "miejsce, siedzenie"
+      }
+    ]
+  }
+}

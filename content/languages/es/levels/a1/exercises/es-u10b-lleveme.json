@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u10b-lleveme",
+  "lessonId": "es-unit-10-train",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 880,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 49,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz taksówkarzowi: „Proszę mnie zawieźć na dworzec”?",
+  "explanation": "Usted: lleve + me; zaimek na końcu i tilda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lléveme a la estación, por favor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me lleve a la estación, por favor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llévame en la estación, por favor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
