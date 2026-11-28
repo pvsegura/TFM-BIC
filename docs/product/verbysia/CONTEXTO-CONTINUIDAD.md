@@ -180,7 +180,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   24 h, salir de / llegar a / durar, imperativo + lo/la/los/las/me (guárdelo, lléveme), por/para, sinalefa. Unidad 10: 87 ejercicios.
 - **Unidad 11A** «¿Qué le pasa?» (`es-unit-11-health` reescrita, order 200): Ola en el centro de salud con gripe; cuerpo,
   doler, tener/estar con síntomas, desde / desde hace, tener que / deber, ¡que se mejore!, médico/medico. 37 nuevos + 12 antiguos.
-- Libros A1: Podręcznik **170 páginas** y Zeszyt **144**. Objetivo: unas 170–190 y 160–180.
+- **Unidad 11B** «¿Tiene algo para la garganta?» (`es-unit-11-pharmacy`, order 205): farmacia y hábitos sanos; ¿tiene algo
+  para…?, se impersonal (se toma, se necesita receta), deberías / te recomiendo / lo mejor es, dejar de / empezar a, acento de
+  paracetamol/hospital/doctor. Unidad 11: 85 ejercicios.
+- Libros A1: Podręcznik **176 páginas** y Zeszyt **148**. Objetivo: unas 170–190 y 160–180.
 
 ### Polaco para hispanohablantes (pl-es)
 
@@ -208,16 +211,19 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     unidad 10: 73 ejercicios.
   - 11A «Co panu dolega?» (`pl-es-unit-11-health`, 1180: Javier con gripe, boli / bolą mnie, mieć/być con síntomas,
     od + genitivo, powinien/powinna, dosis, e-recepta y L4, acento klinika/muzyka); 37 ejercicios.
+    11B «Czy jest coś na gardło?» (`pl-es-unit-11-pharmacy`, 1185: farmacia y vida sana, envases + genitivo, bierze się +
+    acusativo, radzę ci / warto / lepiej, zacząć / przestać + imperfectivo, morsowanie y działka, w → f tras sorda); unidad 11: 73.
   - Personajes fijos: Javier (español en una oficina de Cracovia), Kasia, Tomek, Ola, Lucía.
   - Ejercicios por unidad: 1 = 55, 2 = 76, 3 = 95 (con repaso), 4 = 73, 5 = 71, 6 = 72.
 - **Apéndices explicados en español:** vocabulario temático (15 categorías `es-*`, 389 entradas,
   `pl-es-vocabulary-a1.mjs`) y gramática (20 temas `pl-es-ref-*`, `pl-es-grammar-a1.mjs`).
   Los crucigramas de polaco mantienen Ą, Ę, Ł… (`CROSSWORD_KEEPS_LETTERS` en `book-i18n.mts`).
-- **Libros pl-es A1 (para Lulu):** Podręcznik **170 páginas** y Zeszyt **146**.
+- **Libros pl-es A1 (para Lulu):** Podręcznik **176 páginas** y Zeszyt **150**.
 - **Repasos hechos** en los dos cursos: 1–3, 4–6 (con la 6B) y 7–9 (con la 9B), fase review; scripts
   `a1-review-*.mjs` y `pl-es-a1-review-*.mjs`. En español los repasos usan order desde 1000 para no chocar.
   La explicación de un ejercicio no puede coincidir con el texto de una opción (test de presentación).
-- Siguiente: 11B de español (nueva, order 205: farmacia y hábitos sanos) y 11B de polaco (order 1185).
+- Siguiente: unidad 12 (repaso y evaluación A1, tarea final «organizar un fin de semana»): en español reescribir
+  `es-unit-12-review` (order 210); en polaco crear la 12 (order 1190). Además, repasos 10–12 en los dos cursos.
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
 - Después: unidades 8–12 en los dos cursos (en español hay que reescribir las lecciones finas),
   repasos tras las unidades 6, 9 y 12, unidad 0 y examen final.
