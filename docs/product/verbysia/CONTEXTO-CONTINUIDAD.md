@@ -1,4 +1,4 @@
-# Verbysia — contexto para continuar el proyecto (2026-11-26)
+# Verbysia — contexto para continuar el proyecto (2026-11-28)
 
 Documento de traspaso para retomar el trabajo en otra sesión de Claude Code (app de escritorio o
 CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
@@ -214,8 +214,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
 
 ### Git
 
-- Commits locales sin subir en `chore/rename-to-verbysia` desde el último push (2026-11-26):
-  unidades 2A–6B de polaco, repaso 1–3, vocabulario, gramática y crucigramas.
+- Todo subido y desplegado el 2026-11-28 (`main` = `chore/rename-to-verbysia` = `3a9db9b`). No hay commits
+  locales pendientes.
 - Para verlos en la web: el usuario debe decir «sube con --no-verify». Después se hace
   fast-forward de `main` y se sube `main` para que Render despliegue.
 
@@ -234,6 +234,12 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
 6. Adaptar el curso antiguo pl-en a PUENTE.
 7. Decidir si el curso pl-es será de pago.
 8. Niveles A2–C2: 12 unidades cada uno y 2 libros por nivel (12 libros en total).
+
+9. **Google Search Console:** el sitio está verificado (`apps/web/public/googlea53f7c6145a78fde.html`) y el
+   sitemap es https://www.verbysia.com/sitemap.xml. La inspección de URL dijo «Bloqueada por robots.txt» el
+   2026-11-27, pero el robots.txt servido permite `/` y Googlebot recibe 200. Sospecha: copia antigua de
+   robots.txt en Google o Cloudflare (que está delante de Render) desafiando a Googlebot. El usuario debe
+   pedir un nuevo rastreo de robots.txt en Search Console y revisar Seguridad → Bots en Cloudflare.
 
 ## 8. Situación fiscal y de negocio (orientativa, no es asesoría)
 
@@ -255,6 +261,7 @@ documento resume lo esencial por si la nueva sesión no las ve.
 
 Pega esto como primer mensaje:
 
-> Lee `docs/product/verbysia/CONTEXTO-CONTINUIDAD.md` y la memoria del proyecto. Seguimos
-> alternando lecciones: toca la 6B de español (y antes respóndeme si pasamos el diálogo de la 1A
-> de polaco al hotel). Commits locales; no subas hasta que te diga «sube con --no-verify».
+> Lee `docs/product/verbysia/CONTEXTO-CONTINUIDAD.md` y la memoria del proyecto. Seguimos alternando
+> lecciones (una de español para polacos y otra de polaco para hispanohablantes, los dos cursos con libros
+> para Lulu): toca la 10A de español (reescribir `es-unit-10-getting-around`) y después la 10A de polaco.
+> Commits locales; no subas hasta que te diga «sube con --no-verify».
