@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-order-symptoms",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 31,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Od wczoraj bolą mnie oczy.",
+  "explanation": "Me duelen + los ojos + desde ayer.",
+  "configuration": {
+    "items": ["Me", "duelen", "los ojos", "desde ayer."],
+    "joiner": " "
+  }
+}

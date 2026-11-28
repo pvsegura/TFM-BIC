@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-desde-hace",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz „Boli mnie ząb od tygodnia”?",
+  "explanation": "Okres czasu: desde hace una semana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me duele la muela desde hace una semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me duele la muela desde una semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me duele la muela hace desde una semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-listen-syrup",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak często Ola ma brać syrop?",
+  "explanation": "Este jarabe para la tos tres veces al día, después de las comidas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy razy dziennie, po posiłkach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Co osiem godzin."
+      },
+      {
+        "id": "opt-c",
+        "text": "Raz dziennie, rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

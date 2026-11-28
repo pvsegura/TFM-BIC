@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-translate-sick",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 44,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (jesteś kobietą): Jestem chora i zmęczona.",
+  "explanation": "Estoy enferma y cansada.",
+  "configuration": {
+    "acceptedAnswers": ["Estoy enferma y cansada."],
+    "caseSensitive": false
+  }
+}

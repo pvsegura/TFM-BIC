@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-listen-pain",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co boli Olę na początku wizyty?",
+  "explanation": "Me duele mucho la garganta y también me duele la cabeza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gardło i głowa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Brzuch i plecy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ząb i ucho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

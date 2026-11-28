@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-reading-appointment",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jak umówić się do lekarza rodzinnego w Hiszpanii?",
+  "explanation": "Puedes llamar por teléfono o usar la aplicación de tu comunidad autónoma.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Telefonicznie albo w aplikacji regionu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko osobiście w szpitalu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przez aptekę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

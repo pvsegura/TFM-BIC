@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-listen-fever",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką temperaturę ma Ola?",
+  "explanation": "Tengo treinta y ocho y medio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "38,5 stopnia."
+      },
+      {
+        "id": "opt-b",
+        "text": "37 stopni."
+      },
+      {
+        "id": "opt-c",
+        "text": "39,8 stopnia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

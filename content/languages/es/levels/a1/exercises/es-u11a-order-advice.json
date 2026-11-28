@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-order-advice",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 32,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Proszę brać jedną tabletkę co osiem godzin.",
+  "explanation": "Tome + una pastilla + cada ocho horas.",
+  "configuration": {
+    "items": ["Tome", "una pastilla", "cada", "ocho horas."],
+    "joiner": " "
+  }
+}

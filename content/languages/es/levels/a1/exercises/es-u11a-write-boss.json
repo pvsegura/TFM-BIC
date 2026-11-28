@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-write-boss",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 48,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Jesteś chory/chora. Napisz wiadomość do szefa albo szefowej: co ci jest, od kiedy, co powiedział lekarz i kiedy wrócisz do pracy.",
+  "explanation": "Sprawdź: me duele / me duelen, tengo…, estoy…, desde hace…, el médico dice que tengo que…",
+  "configuration": {
+    "modelAnswer": "Buenos días, Carmen: hoy no puedo ir a trabajar. Estoy enfermo: tengo fiebre y me duele mucho la garganta desde hace dos días. El médico dice que tengo gripe y que tengo que quedarme en casa tres días. Tengo un justificante. Vuelvo el jueves. Un saludo, Marek.",
+    "checklist": ["co ci jest", "od kiedy", "zalecenia lekarza", "kiedy wrócisz"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

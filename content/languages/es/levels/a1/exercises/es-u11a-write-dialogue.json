@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-write-dialogue",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 49,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz krótki dialog u lekarza (6–8 kwestii): pacjent mówi, co go boli i od kiedy, opisuje objawy, a lekarz daje rady (tiene que…, debe…, tome…).",
+  "explanation": "¿Qué le pasa?, me duele…, desde hace…, ¿tiene fiebre?, tiene que…, tome… cada… horas, ¡que se mejore!",
+  "configuration": {
+    "modelAnswer": "—¿Qué le pasa? —Me duele el estómago y tengo náuseas. —¿Desde cuándo? —Desde ayer por la noche. —¿Tiene fiebre? —No, pero estoy muy cansado. —Tiene que comer poco y beber mucha agua. Tome esta pastilla cada ocho horas. —Gracias, doctor. —¡Que se mejore!",
+    "checklist": ["objawy", "od kiedy", "rady lekarza", "pożegnanie"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

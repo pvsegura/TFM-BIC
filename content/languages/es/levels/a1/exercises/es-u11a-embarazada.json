@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-embarazada",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 400,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 14,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy estoy embarazada?",
+  "explanation": "Fałszywy przyjaciel: embarazada to kobieta, która spodziewa się dziecka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem w ciąży."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem zażenowana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem zmęczona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

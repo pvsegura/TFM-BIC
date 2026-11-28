@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-sound-tome",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 34,
+    "phase": "sound"
+  },
+  "prompt": "Lekarka mówi: „___ una pastilla.” (proszę wziąć)",
+  "explanation": "Tryb rozkazujący: TO-me, bez tildy; tomé to czas przeszły.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tome"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tomé"
+      },
+      {
+        "id": "opt-c",
+        "text": "Tomó"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

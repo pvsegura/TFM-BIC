@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-constipado",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 390,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "connect"
+  },
+  "prompt": "Hiszpanka mówi: Estoy constipada. Co jej jest?",
+  "explanation": "Fałszywy przyjaciel: constipado znaczy przeziębiony.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest przeziębiona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ma zaparcie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest w ciąży."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

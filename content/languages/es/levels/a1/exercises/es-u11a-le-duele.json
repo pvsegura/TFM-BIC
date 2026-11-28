@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-le-duele",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Lekarz pyta pacjenta (usted), czy boli go tutaj. Co mówi?",
+  "explanation": "Usted → le: ¿Le duele…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Le duele aquí?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Te duele aquí?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Se duele aquí?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

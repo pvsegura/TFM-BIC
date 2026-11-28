@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-gap-tener-estar",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 23,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą tener albo estar (yo).",
+  "explanation": "Tener + rzeczownik (fiebre, tos); estar + przymiotnik (cansada, mareada).",
+  "configuration": {
+    "text": "___ fiebre y tos, ___ muy cansada y un poco mareada.",
+    "gaps": [
+      {
+        "accepted": ["tengo"]
+      },
+      {
+        "accepted": ["estoy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

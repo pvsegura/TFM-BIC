@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-listen-since",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od kiedy Ola jest chora?",
+  "explanation": "Desde hace tres días, desde el lunes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od trzech dni, od poniedziałku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od wczoraj."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od tygodnia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

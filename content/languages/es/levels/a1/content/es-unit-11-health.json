@@ -8,72 +8,329 @@
   "order": 200,
   "unit": 11,
   "instructionLanguage": "pl",
-  "title": "Jednostka 11. La salud — u lekarza i w aptece",
-  "description": "Mówisz, co cię boli, opisujesz objawy i radzisz sobie w aptece.",
+  "title": "Jednostka 11A. ¿Qué le pasa? — u lekarza: ciało, objawy i rady",
+  "description": "Mówisz, co cię boli i od kiedy, opisujesz objawy i rozumiesz zalecenia lekarza: me duele la garganta, me duelen los ojos, tengo fiebre, estoy cansada, desde hace tres días, tiene que descansar, debe beber agua, ¡que se mejore!",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "W przychodni w Walencji" },
     {
       "type": "explanation",
-      "text": "Części ciała: la cabeza (głowa), la garganta (gardło), el estómago (żołądek), la espalda (plecy), el brazo (ręka/ramię), la pierna (noga), el pie (stopa), los ojos (oczy), los oídos (uszy — wewnątrz)."
+      "text": "Po weekendzie w górach Ola źle się czuje. Rano dzwoni do pracy, że nie przyjdzie, i idzie do przychodni (centro de salud) do swojej lekarki rodzinnej. Za pierwszym razem posłuchaj, co Olę boli i od kiedy. Za drugim zaznacz objawy, diagnozę i to, czy może iść jutro do pracy. Za trzecim wyłap zalecenia: tiene que descansar, debe quedarse en casa, tome…, vuelva…"
     },
     {
-      "type": "explanation",
-      "text": "Buduj zdania — doler działa jak gustar: zgadza się z tym, co boli. Me duele la cabeza (boli mnie głowa), me duelen los pies (bolą mnie stopy). Z rodzajnikiem, nie z „mi”: me duele la espalda, nie „me duele mi espalda”."
-    },
-    {
-      "type": "example",
-      "text": "Me duele mucho la garganta y tengo fiebre.",
-      "translation": "Bardzo boli mnie gardło i mam gorączkę."
-    },
-    {
-      "type": "explanation",
-      "text": "Objawy z tener: tengo fiebre (mam gorączkę), tengo tos (mam kaszel), tengo gripe (mam grypę), tengo un resfriado (jestem przeziębiony). Ze estar: estoy enfermo/enferma (jestem chory/chora), estoy mareado (kręci mi się w głowie)."
-    },
-    {
-      "type": "explanation",
-      "text": "W aptece: ¿Tiene algo para el dolor de cabeza? (Ma Pan coś na ból głowy?), ¿Cada cuántas horas? (Co ile godzin?), Tres veces al día (trzy razy dziennie). Numer alarmowy w Hiszpanii i w całej UE: 112."
-    },
-    {
-      "type": "example",
-      "text": "Tome una pastilla cada ocho horas.",
-      "translation": "Proszę brać jedną tabletkę co osiem godzin."
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — skojarzenie: DUELE — „duel”, pojedynek: ktoś cię uderzył i boli. GARGANTA — „gargantuiczne” gardło, przez które przechodzi całe jedzenie."
+      "type": "image",
+      "asset": "a1-u11-doctor.png",
+      "alt": "Lekarka w białym fartuchu ze stetoskopem rozmawia w gabinecie z młodą kobietą, która trzyma się za gardło."
     },
     {
       "type": "dialogue",
       "lines": [
         {
-          "speaker": "Farmacéutica",
-          "text": "Buenos días, ¿qué le pasa?",
-          "translation": "Dzień dobry, co Panu dolega?"
+          "speaker": "Médica",
+          "text": "Buenos días. Siéntese, por favor. ¿Qué le pasa?",
+          "translation": "Dzień dobry. Proszę usiąść. Co pani dolega?"
         },
         {
-          "speaker": "Adam",
-          "text": "Me duele la garganta y tengo un poco de fiebre.",
-          "translation": "Boli mnie gardło i mam lekką gorączkę."
+          "speaker": "Ola",
+          "text": "Buenos días, doctora. Me encuentro fatal. Me duele mucho la garganta y también me duele la cabeza.",
+          "translation": "Dzień dobry, pani doktor. Czuję się okropnie. Bardzo boli mnie gardło i boli mnie też głowa."
         },
         {
-          "speaker": "Farmacéutica",
+          "speaker": "Médica",
           "text": "¿Desde cuándo?",
           "translation": "Od kiedy?"
         },
         {
-          "speaker": "Adam",
-          "text": "Desde ayer.",
-          "translation": "Od wczoraj."
+          "speaker": "Ola",
+          "text": "Desde hace tres días, desde el lunes. Creo que es por el frío de la montaña.",
+          "translation": "Od trzech dni, od poniedziałku. Myślę, że to przez zimno w górach."
         },
         {
-          "speaker": "Farmacéutica",
-          "text": "Tome estas pastillas tres veces al día. Si no mejora, vaya al médico.",
-          "translation": "Proszę brać te tabletki trzy razy dziennie. Jeśli się nie poprawi, proszę iść do lekarza."
+          "speaker": "Médica",
+          "text": "¿Tiene fiebre?",
+          "translation": "Ma pani gorączkę?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, tengo treinta y ocho y medio. Y también tengo tos, me duelen los ojos y estoy muy cansada.",
+          "translation": "Tak, mam trzydzieści osiem i pół. Mam też kaszel, bolą mnie oczy i jestem bardzo zmęczona."
+        },
+        {
+          "speaker": "Médica",
+          "text": "A ver… Abra la boca y diga «aaa». Sí, tiene la garganta muy roja. Ahora respire hondo. Los pulmones están bien.",
+          "translation": "Zobaczmy… Proszę otworzyć usta i powiedzieć „aaa”. Tak, ma pani bardzo czerwone gardło. Teraz proszę głęboko oddychać. Płuca są w porządku."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Es algo grave?",
+          "translation": "Czy to coś poważnego?"
+        },
+        {
+          "speaker": "Médica",
+          "text": "No, tranquila, no es grave: es una gripe. Tiene que descansar y beber mucha agua.",
+          "translation": "Nie, spokojnie, to nic poważnego: to grypa. Musi pani odpoczywać i pić dużo wody."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Puedo ir a trabajar mañana?",
+          "translation": "Mogę jutro iść do pracy?"
+        },
+        {
+          "speaker": "Médica",
+          "text": "Mejor no. Debe quedarse en casa dos o tres días. Le doy un justificante para el trabajo.",
+          "translation": "Lepiej nie. Powinna pani zostać w domu dwa albo trzy dni. Dam pani zaświadczenie do pracy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Vale. ¿Y tengo que tomar algún medicamento?",
+          "translation": "Dobrze. A czy muszę brać jakieś lekarstwo?"
+        },
+        {
+          "speaker": "Médica",
+          "text": "Tome paracetamol cada ocho horas si tiene fiebre, y este jarabe para la tos tres veces al día, después de las comidas. Si el viernes no está mejor, vuelva.",
+          "translation": "Proszę brać paracetamol co osiem godzin, jeśli ma pani gorączkę, i ten syrop na kaszel trzy razy dziennie, po posiłkach. Jeśli w piątek nie będzie lepiej, proszę wrócić."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Muchas gracias, doctora.",
+          "translation": "Bardzo dziękuję, pani doktor."
+        },
+        {
+          "speaker": "Médica",
+          "text": "De nada. ¡Que se mejore!",
+          "translation": "Nie ma za co. Proszę wracać do zdrowia!"
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Ciało, objawy i lekarz" },
+    {
+      "type": "table",
+      "caption": "Części ciała",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["la cabeza", "głowa", "la garganta", "gardło"],
+        ["los ojos", "oczy", "los oídos / las orejas", "uszy (w środku / na zewnątrz)"],
+        ["la nariz", "nos", "la boca", "usta"],
+        ["la muela / el diente", "ząb trzonowy / ząb", "el cuello", "szyja"],
+        ["la espalda", "plecy", "el pecho", "klatka piersiowa"],
+        ["el estómago", "żołądek, brzuch", "la tripa", "brzuch (potocznie)"],
+        ["el brazo", "ręka (ramię)", "la mano", "dłoń, ręka"],
+        ["la pierna", "noga", "el pie", "stopa"],
+        ["la rodilla", "kolano", "los pulmones", "płuca"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Objawy i choroby",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["tengo fiebre", "mam gorączkę", "tengo tos", "mam kaszel"],
+        ["tengo gripe", "mam grypę", "tengo un resfriado", "jestem przeziębiony/a"],
+        ["tengo dolor de cabeza", "boli mnie głowa", "tengo náuseas", "mam mdłości"],
+        [
+          "tengo alergia (al polen)",
+          "mam alergię (na pyłki)",
+          "tengo la nariz tapada",
+          "mam zatkany nos"
+        ],
+        ["estoy enfermo/a", "jestem chory/a", "estoy mareado/a", "kręci mi się w głowie"],
+        ["estoy cansado/a", "jestem zmęczony/a", "estoy mejor / peor", "czuję się lepiej / gorzej"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "U lekarza i w aptece",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el centro de salud", "przychodnia", "el médico de cabecera", "lekarz rodzinny"],
+        ["la cita", "wizyta (termin)", "las urgencias", "pogotowie, SOR"],
+        ["la receta", "recepta", "el justificante", "zaświadczenie"],
+        ["el medicamento", "lekarstwo", "la pastilla", "tabletka"],
+        ["el jarabe", "syrop", "la farmacia", "apteka"],
+        ["cada ocho horas", "co osiem godzin", "tres veces al día", "trzy razy dziennie"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja: powiedz farmaceucie, co cię boli i od kiedy, i zapytaj, jak często brać lekarstwo."
+      "text": "Łącz i zapamiętuj — DUELE kojarz z „duelem”, pojedynkiem: po pojedynku wszystko boli. GARGANTA — wielkie gardło Gargantui, olbrzyma, który wszystko połykał. JARABE brzmi jak „syrop” po arabsku (szarab = napój) — i tak jest: słowo przyszło z arabskiego. Uwaga na fałszywych przyjaciół: CONSTIPADO to „przeziębiony”, a nie „z zaparciem”; RECETA to recepta, ale też przepis kulinarny; EMBARAZADA znaczy „w ciąży”, a nie „zażenowana”."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Doler, tener i estar, desde hace, rady lekarza"
+    },
+    {
+      "type": "explanation",
+      "text": "Doler (boleć) działa jak gustar z jednostki 6: zgadza się z tym, co boli, a osoba stoi przed nim jako zaimek. Me duele la cabeza (jedna rzecz) — me duelen los pies (kilka rzeczy). Te duele, le duele (jemu, jej, panu, pani), nos duele, os duele, les duele. W temacie o zmienia się w ue: doler → duele. Lekarz zapyta: ¿Le duele aquí? (Boli tutaj?), ¿Dónde le duele? (Gdzie boli?)."
+    },
+    {
+      "type": "table",
+      "caption": "Doler jak gustar",
+      "columns": ["Kogo boli", "Zaimek", "Jedna rzecz", "Kilka rzeczy"],
+      "rows": [
+        ["(a mí)", "me", "me duele la cabeza", "me duelen los ojos"],
+        ["(a ti)", "te", "te duele la espalda", "te duelen las piernas"],
+        ["(a él / ella / usted)", "le", "le duele el estómago", "le duelen los oídos"],
+        ["(a nosotros)", "nos", "nos duele la garganta", "nos duelen los pies"],
+        ["(a ellos / ustedes)", "les", "les duele la muela", "les duelen las rodillas"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Me duele mi cabeza. / Yo duelo la espalda. / Me duele los pies.",
+      "right": "Me duele la cabeza. / Me duele la espalda. / Me duelen los pies.",
+      "explanation": "Przy częściach ciała używasz rodzajnika, nie zaimka dzierżawczego: me już mówi, że chodzi o ciebie. Czasownik zgadza się z częścią ciała: duele (jedna), duelen (kilka)."
+    },
+    {
+      "type": "explanation",
+      "text": "Objawy podajesz dwoma czasownikami. Tener + rzeczownik: tengo fiebre, tengo tos, tengo gripe, tengo dolor de cabeza (tak jak w jednostce 9: tengo frío). Estar + przymiotnik, który mówi o stanie: estoy enfermo / enferma, estoy cansada, estoy mareado, estoy resfriado. Często da się powiedzieć to samo na dwa sposoby: tengo un resfriado = estoy resfriado. Jak się czujesz, mówisz też z encontrarse (o → ue): me encuentro bien, mal, fatal."
+    },
+    {
+      "type": "comparison",
+      "source": "Jestem chora. Jestem przeziębiona. Mam gorączkę.",
+      "target": "Estoy enferma. Estoy resfriada / Tengo un resfriado. Tengo fiebre.",
+      "note": "Polskie „jestem” + stan to po hiszpańsku estar (nie ser), bo choroba mija. Polskie „mam” zostaje jako tener. Przymiotnik zgadza się z osobą: enfermo / enferma, cansado / cansada."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Soy enferma. / Estoy fiebre. / Tengo cansado.",
+      "right": "Estoy enferma. / Tengo fiebre. / Estoy cansado.",
+      "explanation": "Stan, który mija (chory, zmęczony, przeziębiony) — estar + przymiotnik. Rzeczownik (fiebre, tos, gripe, dolor) — tener. Soy enfermo brzmiałoby jak „jestem chorowity” z natury."
+    },
+    {
+      "type": "explanation",
+      "text": "„Od kiedy?” to ¿Desde cuándo? Po hiszpańsku są dwie odpowiedzi tam, gdzie po polsku jest jedno „od”. Desde + moment: desde el lunes (od poniedziałku), desde ayer (od wczoraj), desde las tres. Desde hace + okres: desde hace tres días (od trzech dni), desde hace una semana (od tygodnia). Czasownik zostaje w czasie teraźniejszym: Me duele desde hace tres días (boli mnie od trzech dni)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Me duele desde tres días. / Tengo tos desde hace el lunes.",
+      "right": "Me duele desde hace tres días. / Tengo tos desde el lunes.",
+      "explanation": "Okres czasu (tres días, una semana, un mes) — desde hace. Konkretny moment (el lunes, ayer, las ocho, enero) — samo desde."
+    },
+    {
+      "type": "explanation",
+      "text": "Rady i polecenia lekarza. Tener que + bezokolicznik — musieć (tiene que descansar). Deber + bezokolicznik — powinien, zalecenie (debe beber mucha agua). Hay que + bezokolicznik — trzeba, ogólnie (hay que tomar el jarabe después de comer). Do tego tryb rozkazujący z jednostki 10: tome, beba, descanse, vuelva (usted) albo toma, bebe, descansa, vuelve (tú). Na pożegnanie choremu mówi się stałą formułą: ¡Que se mejore! (do pana / pani) albo ¡Que te mejores! (do ciebie) — proszę wracać do zdrowia."
+    },
+    {
+      "type": "table",
+      "caption": "Jak lekarz daje rady",
+      "columns": ["Konstrukcja", "Przykład", "Polski"],
+      "rows": [
+        ["tener que + bezokolicznik", "Tiene que descansar.", "Musi pan / pani odpoczywać."],
+        [
+          "deber + bezokolicznik",
+          "Debe beber mucha agua.",
+          "Powinien pan / powinna pani pić dużo wody."
+        ],
+        [
+          "hay que + bezokolicznik",
+          "Hay que tomarlo después de comer.",
+          "Trzeba go brać po jedzeniu."
+        ],
+        [
+          "imperativo (usted)",
+          "Tome una pastilla cada ocho horas.",
+          "Proszę brać tabletkę co osiem godzin."
+        ],
+        ["imperativo (tú)", "Bebe mucha agua y descansa.", "Pij dużo wody i odpoczywaj."]
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Akcent, który zmienia znaczenie: médico / medico, tome / tomé"
+    },
+    {
+      "type": "explanation",
+      "text": "W hiszpańskim przesunięcie akcentu może zmienić słowo. Médico (akcent na pierwszej sylabie, z tildą) to lekarz, a medico (akcent na przedostatniej) to „leczę”. Tome (TO-me) to „proszę wziąć” — tak mówi lekarka — a tomé (to-MÉ) to „wziąłem, wzięłam” (czas przeszły poznasz na poziomie A2). Está (es-TÁ) to „jest”, a esta (ES-ta) to „ta”: ¿Está mejor? — Czy jest pani lepiej?; esta pastilla — ta tabletka. Dlatego tilde trzeba pisać i słyszeć."
+    },
+    {
+      "type": "table",
+      "caption": "Pary, które różni akcent",
+      "columns": ["Słowo", "Akcent", "Znaczenie"],
+      "rows": [
+        ["médico", "MÉ-di-co", "lekarz"],
+        ["medico", "me-DI-co", "(ja) leczę"],
+        ["tome", "TO-me", "proszę wziąć (usted)"],
+        ["tomé", "to-MÉ", "wziąłem / wzięłam"],
+        ["está", "es-TÁ", "jest (estar)"],
+        ["esta", "ES-ta", "ta (esta pastilla)"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Zdrowie w Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "¿Estás enfermo en España? Qué hacer",
+      "paragraphs": [
+        "Si vives en España y estás enfermo, pide cita en tu centro de salud. Puedes llamar por teléfono o usar la aplicación de tu comunidad autónoma. Normalmente vas a tu médico de cabecera.",
+        "Si estás de viaje y eres de otro país de la Unión Europea, lleva siempre tu tarjeta sanitaria europea. Con ella puedes ir al médico en la sanidad pública.",
+        "Para algo pequeño, como un resfriado o un dolor de cabeza, ve a la farmacia: se reconoce por la cruz verde. Por la noche y los domingos, busca la farmacia de guardia. Algunos medicamentos, como los antibióticos, solo se venden con receta.",
+        "En caso de urgencia, ve a urgencias del hospital o llama al 112. Es gratis y funciona en toda la Unión Europea, también en Polonia."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii publiczna służba zdrowia (la sanidad pública) jest organizowana przez wspólnoty autonomiczne, więc w każdym regionie są trochę inne aplikacje i numery do umawiania wizyt. Pierwszy kontakt to zwykle lekarz rodzinny w centro de salud.",
+        "Polak na wyjeździe w Hiszpanii korzysta z publicznej opieki zdrowotnej na podstawie EKUZ (Europejskiej Karty Ubezpieczenia Zdrowotnego), po hiszpańsku tarjeta sanitaria europea. Warto ją mieć w portfelu przed każdym wyjazdem.",
+        "Hiszpańskie apteki łatwo poznać po zielonym, często świecącym krzyżu. Farmaceuci chętnie doradzają przy drobnych dolegliwościach, ale antybiotyki wydaje się tylko na receptę.",
+        "Gdy ktoś kichnie, Hiszpanie mówią ¡Jesús! albo ¡Salud! (na zdrowie). Choremu życzy się ¡Que te mejores! albo ¡Que se mejore!, a kiedy wraca do pracy, pyta się: ¿Ya estás mejor?"
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: wizyta u lekarza" },
+    {
+      "type": "mission",
+      "title": "Opisz objawy i zrozum zalecenia",
+      "steps": [
+        "Zadzwoń do przychodni i poproś o wizytę: Quería pedir cita con el médico, por favor.",
+        "Powiedz, co cię boli (me duele / me duelen…) i jakie masz objawy (tengo…, estoy…).",
+        "Powiedz, od kiedy: desde el… / desde hace…",
+        "Zapytaj, czy to poważne, czy możesz iść do pracy i co masz brać.",
+        "Powtórz zalecenia lekarza własnymi słowami: tengo que…, debo…, cada… horas, … veces al día.",
+        "Napisz wiadomość do szefa albo kolegi, że jesteś chory/chora i nie przyjdziesz, i odpowiedz na życzenia: ¡Gracias!"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Qué le pasa? — Me encuentro fatal.",
+          "translation": "Co panu / pani dolega? — Czuję się okropnie."
+        },
+        {
+          "text": "Me duele la garganta y me duelen los ojos.",
+          "translation": "Boli mnie gardło i bolą mnie oczy."
+        },
+        { "text": "Tengo fiebre y tos.", "translation": "Mam gorączkę i kaszel." },
+        {
+          "text": "Estoy enferma y muy cansada.",
+          "translation": "Jestem chora i bardzo zmęczona."
+        },
+        {
+          "text": "Me duele desde hace tres días.",
+          "translation": "Boli mnie od trzech dni."
+        },
+        {
+          "text": "Tiene que descansar y beber mucha agua.",
+          "translation": "Musi pani odpoczywać i pić dużo wody."
+        },
+        {
+          "text": "Tome este jarabe tres veces al día.",
+          "translation": "Proszę brać ten syrop trzy razy dziennie."
+        },
+        {
+          "text": "¡Que se mejore! / ¡Que te mejores!",
+          "translation": "Proszę wracać do zdrowia! / Wracaj do zdrowia!"
+        }
+      ],
+      "canDo": [
+        "nazwać części ciała i powiedzieć, co cię boli (doler)",
+        "opisać objawy z tener i stan z estar",
+        "powiedzieć, od kiedy coś cię boli (desde / desde hace)",
+        "zrozumieć zalecenia: tener que, deber, hay que, tryb rozkazujący",
+        "zrozumieć, jak często brać lekarstwo (cada… horas, … veces al día)",
+        "odróżnić słowa, które różni akcent (médico / medico, tome / tomé)"
+      ]
     }
   ]
 }

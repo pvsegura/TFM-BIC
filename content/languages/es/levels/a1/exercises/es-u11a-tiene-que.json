@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-tiene-que",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 28,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: La médica dice: «Usted ___ descansar».",
+  "explanation": "Obowiązek: tener que + bezokolicznik (usted → tiene que).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "tiene que"
+      },
+      {
+        "id": "opt-b",
+        "text": "tiene"
+      },
+      {
+        "id": "opt-c",
+        "text": "hay que a"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

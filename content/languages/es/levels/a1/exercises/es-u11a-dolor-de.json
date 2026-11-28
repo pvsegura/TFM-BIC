@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-dolor-de",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 25,
+    "phase": "structure"
+  },
+  "prompt": "Jak inaczej powiedzieć Me duele la cabeza?",
+  "explanation": "Tener dolor de + część ciała (bez rodzajnika).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo dolor de cabeza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estoy dolor de cabeza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo la cabeza dolor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

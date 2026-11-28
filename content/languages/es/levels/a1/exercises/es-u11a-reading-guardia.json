@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-reading-guardia",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jest niedziela wieczorem i potrzebujesz lekarstwa. Czego szukasz?",
+  "explanation": "Por la noche y los domingos, busca la farmacia de guardia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Apteki dyżurnej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przychodni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Supermarketu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

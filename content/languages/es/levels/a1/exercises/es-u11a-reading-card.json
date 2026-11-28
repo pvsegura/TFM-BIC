@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-reading-card",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co powinien mieć turysta z UE, żeby iść do lekarza w publicznej służbie zdrowia?",
+  "explanation": "Lleva siempre tu tarjeta sanitaria europea.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Europejską kartę ubezpieczenia zdrowotnego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Paszport i receptę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kartę miejską."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

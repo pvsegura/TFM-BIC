@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-match-doctor",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 380,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "connect"
+  },
+  "prompt": "Połącz słowa z tłumaczeniem.",
+  "explanation": "Receta = recepta; justificante = zaświadczenie; cita = umówiona wizyta.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "la receta",
+        "right": "recepta"
+      },
+      {
+        "left": "el justificante",
+        "right": "zaświadczenie"
+      },
+      {
+        "left": "la cita",
+        "right": "wizyta, termin"
+      },
+      {
+        "left": "el jarabe",
+        "right": "syrop"
+      },
+      {
+        "left": "las urgencias",
+        "right": "pogotowie, SOR"
+      }
+    ]
+  }
+}

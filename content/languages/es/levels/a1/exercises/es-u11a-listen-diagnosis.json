@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-listen-diagnosis",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co mówi lekarka o chorobie Oli?",
+  "explanation": "No es grave: es una gripe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To grypa, nic poważnego."
+      },
+      {
+        "id": "opt-b",
+        "text": "To alergia na pyłki."
+      },
+      {
+        "id": "opt-c",
+        "text": "To zapalenie płuc."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

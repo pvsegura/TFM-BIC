@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-estoy-enfermo",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Stan, który mija: estar + przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estoy enfermo desde ayer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Soy enfermo desde ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo enfermo desde ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

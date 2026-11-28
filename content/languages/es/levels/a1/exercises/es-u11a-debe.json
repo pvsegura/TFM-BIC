@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11a-debe",
+  "lessonId": "es-unit-11-health",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 29,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Debe beber mucha agua?",
+  "explanation": "Deber + bezokolicznik = zalecenie, „powinien”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powinien pan pić dużo wody."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pije pan dużo wody."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wolno panu pić wody."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
