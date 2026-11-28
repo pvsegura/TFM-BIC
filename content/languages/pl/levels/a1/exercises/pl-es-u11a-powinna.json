@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-powinna",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "La médica a una paciente: «___ pani odpoczywać».",
+  "explanation": "A una mujer: powinna pani.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powinna"
+      },
+      {
+        "id": "opt-b",
+        "text": "Powinien"
+      },
+      {
+        "id": "opt-c",
+        "text": "Powinnam"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-sound-klinika",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Según la norma, ¿dónde va el acento en klinika?",
+  "explanation": "Las palabras cultas en -ika / -yka: antepenúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "KLI-ni-ka"
+      },
+      {
+        "id": "opt-b",
+        "text": "kli-NI-ka"
+      },
+      {
+        "id": "opt-c",
+        "text": "kli-ni-KA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

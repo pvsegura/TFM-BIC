@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-listen-diagnosis",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasa según la médica?",
+  "explanation": "Nie, to grypa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tiene gripe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene alergia."
+      },
+      {
+        "id": "opt-c",
+        "text": "No tiene nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

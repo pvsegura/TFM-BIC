@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-listen-symptoms",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué otros síntomas tiene?",
+  "explanation": "Mam też katar i kaszel, i bolą mnie mięśnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mocos, tos y dolor muscular."
+      },
+      {
+        "id": "opt-b",
+        "text": "Náuseas y mareo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Alergia y dolor de ojos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

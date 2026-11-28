@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-listen-since",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿desde cuándo está enfermo?",
+  "explanation": "Od trzech dni, od soboty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Desde hace tres días, desde el sábado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Desde ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desde hace una semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

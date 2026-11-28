@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-culture-sneeze",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11400,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: alguien estornuda en la oficina. ¿Qué le dices?",
+  "explanation": "Na zdrowie! se dice al estornudar y también al brindar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na zdrowie!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Smacznego!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Powodzenia!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-order-dose",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 11330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 23,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Tome el jarabe tres veces al día después de comer.",
+  "explanation": "Proszę brać + syrop + trzy razy dziennie + po jedzeniu.",
+  "configuration": {
+    "items": ["Proszę brać", "syrop", "trzy razy dziennie", "po jedzeniu."],
+    "joiner": " "
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1180,
+  "unit": 11,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 11A. Co panu dolega? — en el médico: el cuerpo, los síntomas y los consejos",
+  "description": "Dices qué te duele y desde cuándo, describes síntomas y entiendes al médico: boli mnie gardło, bolą mnie nogi, mam gorączkę, jestem przeziębiony, od trzech dni, powinien pan odpoczywać, trzy razy dziennie, zdrowia!",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "En el centro de salud" },
+    {
+      "type": "explanation",
+      "text": "Después del fin de semana en Zakopane, Javier se encuentra mal. Avisa en la oficina y va al centro de salud (przychodnia), a su médica de familia. Primera escucha: ¿qué le duele y desde cuándo? Segunda: anota los síntomas, el diagnóstico y si puede ir a trabajar. Tercera: fíjate en los consejos y en las dosis: musi pan, powinien pan, trzy razy dziennie, co osiem godzin."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u11-doctor.png",
+      "alt": "Una médica con bata blanca y estetoscopio escucha en su consulta a un hombre joven que se toca la frente y parece enfermo."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Lekarka",
+          "text": "Dzień dobry. Proszę usiąść. Co panu dolega?",
+          "translation": "Buenos días. Siéntese, por favor. ¿Qué le pasa?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dzień dobry, pani doktor. Źle się czuję. Boli mnie gardło i głowa.",
+          "translation": "Buenos días, doctora. Me encuentro mal. Me duelen la garganta y la cabeza."
+        },
+        { "speaker": "Lekarka", "text": "Od kiedy?", "translation": "¿Desde cuándo?" },
+        {
+          "speaker": "Javier",
+          "text": "Od trzech dni, od soboty. Chyba przez zimno w Zakopanem.",
+          "translation": "Desde hace tres días, desde el sábado. Creo que es por el frío de Zakopane."
+        },
+        { "speaker": "Lekarka", "text": "Ma pan gorączkę?", "translation": "¿Tiene fiebre?" },
+        {
+          "speaker": "Javier",
+          "text": "Tak, trzydzieści osiem i pół. Mam też katar i kaszel, i bolą mnie mięśnie.",
+          "translation": "Sí, treinta y ocho y medio. También tengo mocos y tos, y me duelen los músculos."
+        },
+        {
+          "speaker": "Lekarka",
+          "text": "Proszę otworzyć usta i powiedzieć „aaa”. Gardło jest bardzo czerwone. Teraz proszę głęboko oddychać… Płuca są w porządku.",
+          "translation": "Abra la boca y diga «aaa». La garganta está muy roja. Ahora respire hondo… Los pulmones están bien."
+        },
+        { "speaker": "Javier", "text": "To coś poważnego?", "translation": "¿Es algo grave?" },
+        {
+          "speaker": "Lekarka",
+          "text": "Nie, to grypa. Musi pan dużo odpoczywać i pić dużo herbaty z cytryną i miodem.",
+          "translation": "No, es una gripe. Tiene que descansar mucho y beber mucho té con limón y miel."
+        },
+        {
+          "speaker": "Javier",
+          "text": "A mogę jutro iść do pracy?",
+          "translation": "¿Y puedo ir mañana a trabajar?"
+        },
+        {
+          "speaker": "Lekarka",
+          "text": "Nie, powinien pan zostać w domu do piątku. Wystawię panu zwolnienie lekarskie.",
+          "translation": "No, debería quedarse en casa hasta el viernes. Le hago la baja médica."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Zwolnienie? To znaczy L4, tak? Kasia mi o tym mówiła.",
+          "translation": "¿La baja? O sea, la «L4», ¿no? Kasia me habló de eso."
+        },
+        {
+          "speaker": "Lekarka",
+          "text": "Tak, L4. I wypiszę e-receptę: syrop na kaszel trzy razy dziennie po jedzeniu i lek na gorączkę co osiem godzin. Kod dostanie pan SMS-em.",
+          "translation": "Sí, la L4. Y le hago una receta electrónica: jarabe para la tos tres veces al día después de comer y un medicamento para la fiebre cada ocho horas. El código le llegará por SMS."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dziękuję bardzo, pani doktor.",
+          "translation": "Muchas gracias, doctora."
+        },
+        {
+          "speaker": "Lekarka",
+          "text": "Proszę bardzo. Zdrowia życzę!",
+          "translation": "De nada. ¡Que se mejore!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "El cuerpo, los síntomas y el médico" },
+    {
+      "type": "table",
+      "caption": "Partes del cuerpo",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["głowa", "la cabeza", "gardło", "la garganta"],
+        ["oko (oczy)", "el ojo (los ojos)", "ucho (uszy)", "el oído, la oreja (las orejas)"],
+        ["nos", "la nariz", "usta (plural)", "la boca"],
+        ["ząb (zęby)", "el diente (los dientes)", "szyja", "el cuello"],
+        ["plecy (plural)", "la espalda", "brzuch", "la barriga, el vientre"],
+        ["żołądek", "el estómago", "serce", "el corazón"],
+        ["ręka (ręce)", "la mano, el brazo", "noga (nogi)", "la pierna, el pie"],
+        ["kolano", "la rodilla", "mięśnie", "los músculos"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Síntomas y enfermedades",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["mam gorączkę", "tengo fiebre", "mam kaszel", "tengo tos"],
+        ["mam katar", "tengo mocos, la nariz que gotea", "mam grypę", "tengo gripe"],
+        [
+          "mam alergię (na pyłki)",
+          "tengo alergia (al polen)",
+          "jest mi niedobrze",
+          "tengo náuseas"
+        ],
+        [
+          "jestem chory / chora",
+          "estoy enfermo / enferma",
+          "jestem przeziębiony / przeziębiona",
+          "estoy resfriado / resfriada"
+        ],
+        [
+          "jestem zmęczony / zmęczona",
+          "estoy cansado / cansada",
+          "kręci mi się w głowie",
+          "estoy mareado / mareada"
+        ],
+        [
+          "czuję się dobrze / źle",
+          "me encuentro bien / mal",
+          "czuję się lepiej / gorzej",
+          "me encuentro mejor / peor"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "En el médico y en la farmacia",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["przychodnia", "el centro de salud", "lekarz rodzinny", "el médico de familia"],
+        ["wizyta", "la cita, la consulta", "pogotowie", "la ambulancia, urgencias"],
+        [
+          "recepta (e-recepta)",
+          "la receta (electrónica)",
+          "zwolnienie lekarskie (L4)",
+          "la baja médica"
+        ],
+        ["lek, lekarstwo", "el medicamento", "tabletka", "la pastilla"],
+        ["syrop", "el jarabe", "apteka", "la farmacia"],
+        ["co osiem godzin", "cada ocho horas", "trzy razy dziennie", "tres veces al día"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — BOLI se parece a «bola»: cuando te duele la cabeza, la notas pesada como una bola. GARDŁO suena a «gárgara»: por ahí haces gárgaras. KATAR es como el «catarro» español, pero ojo: en polaco katar es solo la nariz que gotea; el resfriado entero es przeziębienie. LEK (medicamento) y LEKARZ (médico) son de la familia de leczyć, «curar», y APTEKA es «botica» (del griego apothḗkē, almacén). Y USTA (boca) y PLECY (espalda) solo existen en plural: usta są czerwone, plecy mnie bolą."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Boli mnie, mieć y być con síntomas, od + genitivo, powinien"
+    },
+    {
+      "type": "explanation",
+      "text": "«Me duele» en polaco es boli mnie. Como con doler en español, lo que duele es el sujeto y el verbo concuerda con él: boli mnie głowa (una cosa), bolą mnie nogi (varias). La persona va en acusativo: mnie (a mí), cię (a ti), go (a él), ją (a ella), pana / panią (a usted), nas (a nosotros). El médico pregunta: Co pana boli? (¿qué le duele?), Gdzie panią boli? (¿dónde le duele?), Czy tu boli? (¿le duele aquí?)."
+    },
+    {
+      "type": "table",
+      "caption": "Boli / bolą + acusativo",
+      "columns": ["¿A quién?", "Una cosa", "Varias cosas", "Español"],
+      "rows": [
+        ["mnie", "Boli mnie głowa.", "Bolą mnie oczy.", "me duele / me duelen"],
+        ["cię", "Boli cię ząb?", "Bolą cię nogi?", "te duele / te duelen"],
+        ["go / ją", "Boli go brzuch.", "Bolą ją plecy.", "le duele / le duelen"],
+        ["pana / panią", "Co pana boli?", "Bolą panią mięśnie?", "le duele (a usted)"],
+        ["nas", "Boli nas gardło.", "Bolą nas nogi.", "nos duele / nos duelen"]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Me duele la cabeza. Me duelen los pies.",
+      "target": "Boli mnie głowa. Bolą mnie stopy.",
+      "note": "La misma lógica que doler: concuerda con lo que duele. Diferencias: la persona va en acusativo (mnie, no mi), el orden habitual es verbo + persona + parte del cuerpo, y no hace falta posesivo ni artículo: boli mnie głowa, no «boli mnie moja głowa»."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Boli mi głowa. / Boli moja głowa. / Bolą mnie głowa.",
+      "right": "Boli mnie głowa. / Bolą mnie nogi.",
+      "explanation": "La forma general y correcta es boli mnie (acusativo); boli mi se oye en algunas regiones, pero mejor no imitarla. No pongas posesivo: mnie ya dice de quién es la cabeza. Y el verbo va en plural (bolą) solo si duelen varias cosas: plecy, nogi, oczy, zęby (¡plecy es siempre plural: bolą mnie plecy!)."
+    },
+    {
+      "type": "explanation",
+      "text": "Los síntomas se dicen con mieć + acusativo: mam gorączkę, mam kaszel, mam katar, mam grypę (la -a pasa a -ę: grypa → grypę, gorączka → gorączkę). Los estados, con być + adjetivo, que concuerda con la persona: jestem chory / chora, jestem przeziębiony / przeziębiona, jestem zmęczony / zmęczona. Cómo te encuentras, con czuć się: czuję się źle, czuję się lepiej. Y algunas sensaciones van en dativo, como jest mi zimno (unidad 9): jest mi niedobrze (tengo náuseas)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Jestem gorączka. / Mam chory. / Mam grypa.",
+      "right": "Mam gorączkę. / Jestem chory. / Mam grypę.",
+      "explanation": "Sustantivo (gorączka, grypa, kaszel) → mieć + acusativo: gorączkę, grypę. Adjetivo (chory, zmęczony) → być. Es la misma idea que tener fiebre / estar enfermo, pero cuidado con el acusativo femenino en -ę."
+    },
+    {
+      "type": "explanation",
+      "text": "«¿Desde cuándo?» es Od kiedy? Donde el español usa desde (un momento) y desde hace (un periodo), el polaco usa siempre od + genitivo: od wczoraj (desde ayer), od poniedziałku, od soboty, od tygodnia (desde hace una semana), od trzech dni (desde hace tres días). Los números en genitivo: dwóch, trzech, czterech, pięciu dni. Y el verbo sigue en presente, como en español: Boli mnie od trzech dni."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Boli mnie od trzy dni. / Mam kaszel od sobota.",
+      "right": "Boli mnie od trzech dni. / Mam kaszel od soboty.",
+      "explanation": "Od siempre pide genitivo, también el número: trzech dni, dwóch tygodni, pięciu dni. Sobota → od soboty, poniedziałek → od poniedziałku."
+    },
+    {
+      "type": "explanation",
+      "text": "El médico da consejos con musieć (tener que, unidad 5): musi pan odpoczywać; con trzeba (hay que): trzeba pić dużo wody; y con powinien (debería), una forma nueva que funciona como un adjetivo: concuerda con la persona y el género. Powinienem / powinnam odpoczywać (yo debería), powinieneś / powinnaś (tú), powinien pan / powinna pani (usted). Para tomar medicamentos: raz / dwa razy / trzy razy dziennie (una / dos / tres veces al día), co osiem godzin (cada ocho horas), przed jedzeniem / po jedzeniu (antes / después de comer). «Para» algo es na + acusativo: lek na gorączkę, syrop na kaszel, coś na ból głowy."
+    },
+    {
+      "type": "table",
+      "caption": "Powinien: debería",
+      "columns": ["Persona", "Hombre", "Mujer", "Ejemplo"],
+      "rows": [
+        ["ja", "powinienem", "powinnam", "Powinnam więcej spać."],
+        ["ty", "powinieneś", "powinnaś", "Powinieneś iść do lekarza."],
+        ["on / ona", "powinien", "powinna", "Ona powinna odpoczywać."],
+        ["pan / pani", "powinien pan", "powinna pani", "Powinna pani zostać w domu."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Pani powinien odpoczywać. / Powinien pani zostać w domu.",
+      "right": "Pani powinna odpoczywać. / Powinna pani zostać w domu.",
+      "explanation": "Powinien concuerda en género como un adjetivo: a un hombre powinien (pan), a una mujer powinna (pani). Después siempre va el infinitivo."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "El acento que rompe la regla: klinika, muzyka, fizyka"
+    },
+    {
+      "type": "explanation",
+      "text": "En la unidad 3 viste que el polaco acentúa casi siempre la penúltima sílaba: aPTEka, reCEPta, leKARstwo. Hay una excepción que oirás en el médico y en la universidad: las palabras cultas en -ika / -yka llevan el acento en la antepenúltima: KLInika, MUzyka, FIzyka, graMAtyka, poLItyka. En la conversación muchos polacos dicen también kliNIka o muZYka, y se entiende igual, pero la norma es la antepenúltima. Las formas de verbo en -liśmy / -łyśmy hacen lo mismo (byLIśmy), lo verás en A2."
+    },
+    {
+      "type": "table",
+      "caption": "Regla y excepción",
+      "columns": ["Palabra", "Acento", "Por qué", "Español"],
+      "rows": [
+        ["apteka", "ap-TE-ka", "regla: penúltima", "la farmacia"],
+        ["recepta", "re-CEP-ta", "regla: penúltima", "la receta"],
+        ["przychodnia", "przy-CHOD-nia", "regla: penúltima", "el centro de salud"],
+        ["klinika", "KLI-ni-ka", "-ika: antepenúltima", "la clínica"],
+        ["muzyka", "MU-zy-ka", "-yka: antepenúltima", "la música"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Estar enfermo en Polonia" },
+    {
+      "type": "reading",
+      "title": "Co zrobić, kiedy jesteś chory?",
+      "paragraphs": [
+        "Jeśli mieszkasz w Polsce i jesteś chory, umów się na wizytę do lekarza rodzinnego w przychodni. Możesz zadzwonić albo zapisać się przez internet. Czasem lekarz robi też wizytę przez telefon.",
+        "Recepty w Polsce są elektroniczne. Po wizycie dostajesz SMS z czterocyfrowym kodem. W aptece podajesz kod i swój numer PESEL. Jeśli pracujesz, lekarz wystawia zwolnienie lekarskie, które wszyscy nazywają L4.",
+        "Na drobne problemy, na przykład katar albo ból głowy, idź do apteki: farmaceuta poradzi ci, co kupić. W nocy i w święta szukaj apteki dyżurnej albo całodobowej.",
+        "W nagłym wypadku dzwoń pod numer 112 albo 999, to numer pogotowia ratunkowego. A w domu? Babcia powie ci, że najlepszy lek na przeziębienie to rosół i herbata z miodem, cytryną i imbirem."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "La sanidad pública polaca se financia a través del NFZ (Narodowy Fundusz Zdrowia). Quien vive y cotiza en Polonia tiene un médico de familia en un centro de salud (POZ, atención primaria). Un español de viaje en Polonia usa la Tarjeta Sanitaria Europea, que en polaco se llama EKUZ.",
+        "La receta electrónica (e-recepta) llega por SMS o se ve en la cuenta de paciente en internet (IKP); en la farmacia te pedirán el código y el PESEL, el número de identificación personal. Si no tienes PESEL, te darán la receta impresa.",
+        "«L4» era el nombre del antiguo impreso de baja médica, y se sigue usando aunque ahora la baja sea electrónica: Jestem na L4 significa «estoy de baja».",
+        "Cuando alguien estornuda se dice Na zdrowie! (¡salud!), igual que al brindar. A un enfermo se le desea Zdrowia! o Wracaj do zdrowia! (¡que te mejores!), y la abuela polaca siempre tiene la receta: rosół, el caldo de pollo, y té con miel."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: una visita al médico" },
+    {
+      "type": "mission",
+      "title": "Describe tus síntomas y entiende los consejos",
+      "steps": [
+        "Llama al centro de salud y pide cita: Dzień dobry, chciałbym / chciałabym umówić się na wizytę do lekarza.",
+        "Di qué te duele (boli mnie… / bolą mnie…) y qué síntomas tienes (mam…, jestem…).",
+        "Di desde cuándo: od wczoraj, od poniedziałku, od trzech dni…",
+        "Pregunta si es grave, si puedes ir a trabajar y qué tienes que tomar.",
+        "Repite los consejos con tus palabras: muszę…, powinienem / powinnam…, trzy razy dziennie, co osiem godzin.",
+        "Escribe un mensaje a tu jefe o a un compañero: estás de baja (jestem na L4) y vuelves el lunes. Contesta a sus deseos: Dziękuję!"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Co panu dolega? — Źle się czuję.",
+          "translation": "¿Qué le pasa? — Me encuentro mal."
+        },
+        {
+          "text": "Boli mnie gardło i bolą mnie oczy.",
+          "translation": "Me duele la garganta y me duelen los ojos."
+        },
+        { "text": "Mam gorączkę i kaszel.", "translation": "Tengo fiebre y tos." },
+        {
+          "text": "Jestem chora i bardzo zmęczona.",
+          "translation": "Estoy enferma y muy cansada."
+        },
+        { "text": "Boli mnie od trzech dni.", "translation": "Me duele desde hace tres días." },
+        { "text": "Powinien pan odpoczywać.", "translation": "Debería descansar." },
+        {
+          "text": "Syrop na kaszel trzy razy dziennie po jedzeniu.",
+          "translation": "Jarabe para la tos tres veces al día después de comer."
+        },
+        {
+          "text": "Zdrowia! / Wracaj do zdrowia!",
+          "translation": "¡Que se mejore! / ¡Que te mejores!"
+        }
+      ],
+      "canDo": [
+        "nombrar las partes del cuerpo y decir qué te duele (boli / bolą mnie)",
+        "describir síntomas con mieć y estados con być",
+        "decir desde cuándo con od + genitivo",
+        "entender consejos con musieć, trzeba y powinien / powinna",
+        "entender la dosis: trzy razy dziennie, co osiem godzin, po jedzeniu",
+        "acentuar bien apteka, recepta y la excepción klinika, muzyka"
+      ]
+    }
+  ]
+}

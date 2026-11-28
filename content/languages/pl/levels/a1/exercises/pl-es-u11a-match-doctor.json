@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-match-doctor",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 11180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra con su traducción.",
+  "explanation": "Zwolnienie lekarskie = la baja (L4); przychodnia = el centro de salud.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "przychodnia",
+        "right": "el centro de salud"
+      },
+      {
+        "left": "zwolnienie lekarskie",
+        "right": "la baja médica"
+      },
+      {
+        "left": "recepta",
+        "right": "la receta"
+      },
+      {
+        "left": "syrop",
+        "right": "el jarabe"
+      },
+      {
+        "left": "pogotowie",
+        "right": "la ambulancia"
+      }
+    ]
+  }
+}

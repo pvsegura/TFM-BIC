@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-od-trzech",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «me duele desde hace tres días»?",
+  "explanation": "Desde y desde hace → siempre od + genitivo: od trzech dni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Boli mnie od trzech dni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Boli mnie od trzy dni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Boli mnie trzy dni temu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

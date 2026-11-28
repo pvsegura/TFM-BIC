@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-translate-sick",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 11430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (eres una mujer): Estoy enferma desde el lunes.",
+  "explanation": "Jestem chora od poniedziałku.",
+  "configuration": {
+    "acceptedAnswers": ["Jestem chora od poniedziałku.", "Od poniedziałku jestem chora."],
+    "caseSensitive": false
+  }
+}

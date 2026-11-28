@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-write-dialogue",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 11470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe en polaco un diálogo corto en el médico (6–8 réplicas): el paciente dice qué le duele y desde cuándo, describe sus síntomas y la médica da consejos y la dosis.",
+  "explanation": "Co pani / panu dolega?, boli mnie…, od…, mam…, musi pan…, powinna pani…, … razy dziennie, zdrowia!",
+  "configuration": {
+    "modelAnswer": "—Dzień dobry, co pani dolega? —Boli mnie brzuch i jest mi niedobrze. —Od kiedy? —Od wczoraj wieczorem. —Ma pani gorączkę? —Nie, ale jestem bardzo zmęczona. —Powinna pani dużo pić i mało jeść. Proszę brać te tabletki dwa razy dziennie przed jedzeniem. —Dziękuję, pani doktor. —Zdrowia życzę!",
+    "checklist": ["síntomas", "desde cuándo", "consejos", "dosis"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

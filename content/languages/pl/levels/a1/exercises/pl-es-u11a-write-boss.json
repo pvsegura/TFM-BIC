@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-write-boss",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 11460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Estás enfermo/a. Escribe en polaco un mensaje a tu jefe o jefa: qué te pasa, desde cuándo, qué ha dicho el médico (o qué tienes que hacer) y cuándo vuelves.",
+  "explanation": "Revisa: boli / bolą mnie…, mam…, jestem…, od…, muszę…, powinienem / powinnam…, jestem na L4, wracam w…",
+  "configuration": {
+    "modelAnswer": "Dzień dobry, pani Anno! Niestety dzisiaj nie przyjdę do pracy. Jestem chory: mam gorączkę i bardzo boli mnie gardło od wczoraj. Lekarz mówi, że to grypa i że muszę zostać w domu do piątku. Jestem na L4. Wracam w poniedziałek. Pozdrawiam, Javier.",
+    "checklist": ["qué te pasa", "desde cuándo", "consejo del médico", "cuándo vuelves"],
+    "minWords": 25,
+    "maxWords": 90
+  }
+}

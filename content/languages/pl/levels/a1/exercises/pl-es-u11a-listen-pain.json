@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-listen-pain",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le duele a Javier?",
+  "explanation": "Boli mnie gardło i głowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La garganta y la cabeza."
+      },
+      {
+        "id": "opt-b",
+        "text": "La espalda y las piernas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un diente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

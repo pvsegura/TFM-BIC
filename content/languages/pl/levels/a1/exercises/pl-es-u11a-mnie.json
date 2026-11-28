@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-mnie",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "La persona va en acusativo (mnie) y sin posesivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Boli mnie ząb."
+      },
+      {
+        "id": "opt-b",
+        "text": "Boli mi mój ząb."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ja boli ząb."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-gap-boli",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 11210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Completa con boli o bolą.",
+  "explanation": "Concuerda con lo que duele: głowa → boli; nogi, plecy → bolą.",
+  "configuration": {
+    "text": "___ mnie głowa, ___ mnie nogi i ___ mnie plecy.",
+    "gaps": [
+      {
+        "accepted": ["boli"]
+      },
+      {
+        "accepted": ["bolą"]
+      },
+      {
+        "accepted": ["bolą"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

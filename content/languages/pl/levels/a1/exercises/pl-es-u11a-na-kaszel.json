@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-na-kaszel",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "En la farmacia: «¿Tiene algo para la tos?»",
+  "explanation": "«Para» un síntoma: na + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy jest coś na kaszel?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy jest coś dla kaszlu?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy jest coś od kaszel?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

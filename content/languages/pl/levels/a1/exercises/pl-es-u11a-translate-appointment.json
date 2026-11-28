@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-translate-appointment",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 11450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 35,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (eres un hombre): Me gustaría pedir cita con el médico.",
+  "explanation": "Chciałbym umówić się na wizytę do lekarza.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Chciałbym umówić się na wizytę do lekarza.",
+      "Chciałbym się umówić na wizytę do lekarza.",
+      "Chciałbym umówić się do lekarza."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-listen-code",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo recibirá Javier el código de la receta?",
+  "explanation": "Kod dostanie pan SMS-em.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por SMS."
+      },
+      {
+        "id": "opt-b",
+        "text": "En papel, en la consulta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por correo postal."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-niedobrze",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Después de comer, dices «Jest mi niedobrze». ¿Qué te pasa?",
+  "explanation": "Jest mi niedobrze = tengo náuseas (dativo, como jest mi zimno).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo náuseas."
+      },
+      {
+        "id": "opt-b",
+        "text": "No me gusta la comida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo frío."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

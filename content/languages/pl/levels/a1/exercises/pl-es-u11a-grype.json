@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-grype",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Lekarz mówi, że mam ___.",
+  "explanation": "Mieć + acusativo: grypa → grypę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "grypę"
+      },
+      {
+        "id": "opt-b",
+        "text": "grypa"
+      },
+      {
+        "id": "opt-c",
+        "text": "grypą"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

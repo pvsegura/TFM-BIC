@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-chora",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Una mujer dice que está resfriada. ¿Qué dice?",
+  "explanation": "El adjetivo concuerda: przeziębiona (mujer).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem przeziębiona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem przeziębiony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam przeziębiona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

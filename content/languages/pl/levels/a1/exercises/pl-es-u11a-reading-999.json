@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-reading-999",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11390,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué número es el de la ambulancia en Polonia, además del 112?",
+  "explanation": "999 to numer pogotowia ratunkowego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "999"
+      },
+      {
+        "id": "opt-b",
+        "text": "911"
+      },
+      {
+        "id": "opt-c",
+        "text": "061"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

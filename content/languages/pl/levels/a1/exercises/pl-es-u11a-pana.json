@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-pana",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "El médico pregunta a un señor qué le duele. ¿Qué dice?",
+  "explanation": "A usted (hombre) → pana, en acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co pana boli?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co panu boli?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Co pan boli?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

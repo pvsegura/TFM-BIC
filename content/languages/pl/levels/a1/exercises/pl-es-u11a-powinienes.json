@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-powinienes",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Le dices a un amigo: «Deberías ir al médico».",
+  "explanation": "Ty (hombre) → powinieneś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powinieneś iść do lekarza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powinnaś iść do lekarza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powinien iść do lekarza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

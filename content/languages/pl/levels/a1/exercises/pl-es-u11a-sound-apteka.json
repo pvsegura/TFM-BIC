@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-sound-apteka",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en apteka?",
+  "explanation": "Regla general: penúltima sílaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ap-TE-ka"
+      },
+      {
+        "id": "opt-b",
+        "text": "AP-te-ka"
+      },
+      {
+        "id": "opt-c",
+        "text": "ap-te-KA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

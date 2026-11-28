@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11a-katar",
+  "lessonId": "pl-es-unit-11-health",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa «mam katar»?",
+  "explanation": "Katar es solo la nariz que gotea; el resfriado completo es przeziębienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo mocos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo un catarro con fiebre y tos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo dolor de garganta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
