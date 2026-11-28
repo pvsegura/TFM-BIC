@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-cos-na",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo pides algo para la alergia?",
+  "explanation": "Coś na + acusativo: coś na alergię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy jest coś na alergię?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy jest coś dla alergii?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy jest coś od alergia?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

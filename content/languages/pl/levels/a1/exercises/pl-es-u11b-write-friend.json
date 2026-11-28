@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-write-friend",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 11860,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 73,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Un amigo te escribe que está siempre cansado y duerme mal. Contéstale en polaco con al menos tres consejos distintos.",
+  "explanation": "Radzę ci…, warto…, lepiej…, najlepiej…, powinieneś…",
+  "configuration": {
+    "modelAnswer": "Cześć, Marek! Przykro mi. Radzę ci chodzić spać przed jedenastą. Warto wieczorem nie siedzieć przy telefonie. Lepiej nie pić kawy po południu, a najlepiej codziennie chodzić na spacer. Powinieneś też więcej odpoczywać w weekend. Trzymaj się!",
+    "checklist": ["al menos tres consejos", "estructuras distintas"],
+    "minWords": 25,
+    "maxWords": 90
+  }
+}

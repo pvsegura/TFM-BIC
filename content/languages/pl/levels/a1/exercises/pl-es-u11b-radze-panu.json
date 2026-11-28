@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-radze-panu",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "La farmacéutica a un señor: «Le aconsejo esta crema».",
+  "explanation": "Radzić + dativo: panu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Radzę panu ten krem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Radzę pana ten krem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Radzę pan ten krem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

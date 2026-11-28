@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-reading-dzialka",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11780,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué es una działka?",
+  "explanation": "Mały ogród za miastem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un pequeño huerto o jardín a las afueras."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una farmacia de guardia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un gimnasio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

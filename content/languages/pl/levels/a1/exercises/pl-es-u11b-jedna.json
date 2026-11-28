@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-jedna",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11640,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Bierze się ___ tabletkę rano.",
+  "explanation": "El objeto va en acusativo: jedną tabletkę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "jedną"
+      },
+      {
+        "id": "opt-b",
+        "text": "jedna"
+      },
+      {
+        "id": "opt-c",
+        "text": "jednej"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

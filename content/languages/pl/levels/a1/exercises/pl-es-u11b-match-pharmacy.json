@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-match-pharmacy",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 11570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "connect"
+  },
+  "prompt": "Une cada producto con su traducción.",
+  "explanation": "Plaster = la tirita; maść = la pomada; krople = las gotas.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "plaster",
+        "right": "la tirita"
+      },
+      {
+        "left": "maść",
+        "right": "la pomada"
+      },
+      {
+        "left": "krople",
+        "right": "las gotas"
+      },
+      {
+        "left": "termometr",
+        "right": "el termómetro"
+      },
+      {
+        "left": "chusteczki",
+        "right": "los pañuelos"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-reading-nordic",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué es el nordic walking?",
+  "explanation": "Starsze osoby często chodzą z kijkami.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Caminar con bastones."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bañarse en agua fría."
+      },
+      {
+        "id": "opt-c",
+        "text": "Esquiar en el norte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

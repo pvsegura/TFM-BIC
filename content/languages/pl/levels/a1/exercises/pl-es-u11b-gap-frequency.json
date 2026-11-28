@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-gap-frequency",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 11700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa la frecuencia.",
+  "explanation": "W + locativo: w tygodniu, w miesiącu; co drugi dzień.",
+  "configuration": {
+    "text": "Biegam dwa razy w ___ (tydzień), pływam raz w ___ (miesiąc) i ćwiczę co ___ dzień.",
+    "gaps": [
+      {
+        "accepted": ["tygodniu"]
+      },
+      {
+        "accepted": ["miesiącu"]
+      },
+      {
+        "accepted": ["drugi"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-listen-pesel",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pide la farmacéutica además del código?",
+  "explanation": "Poproszę jeszcze numer PESEL.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El número PESEL."
+      },
+      {
+        "id": "opt-b",
+        "text": "El pasaporte."
+      },
+      {
+        "id": "opt-c",
+        "text": "La receta en papel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

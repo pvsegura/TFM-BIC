@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-listen-dose",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se toman las pastillas para la garganta?",
+  "explanation": "Bierze się jedną tabletkę co trzy godziny, najwyżej sześć dziennie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una cada tres horas, máximo seis al día."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos por la mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una antes de dormir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

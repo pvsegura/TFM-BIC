@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-match-containers",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 11580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Une cada envase con su producto (genitivo).",
+  "explanation": "Envase + genitivo: opakowanie tabletek, tubka kremu.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "opakowanie",
+        "right": "tabletek"
+      },
+      {
+        "left": "butelka",
+        "right": "syropu"
+      },
+      {
+        "left": "tubka",
+        "right": "kremu"
+      },
+      {
+        "left": "paczka",
+        "right": "chusteczek"
+      }
+    ]
+  }
+}

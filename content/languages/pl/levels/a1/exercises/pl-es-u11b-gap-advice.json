@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-gap-advice",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 11660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Completa los consejos.",
+  "explanation": "Radzę ci (dativo); warto / najlepiej + infinitivo.",
+  "configuration": {
+    "text": "Radzę ___ (a ti) więcej spać, ___ pić dużo wody i ___ odpoczywać w weekend.",
+    "gaps": [
+      {
+        "accepted": ["ci"]
+      },
+      {
+        "accepted": ["warto", "lepiej", "najlepiej"]
+      },
+      {
+        "accepted": ["najlepiej", "warto", "lepiej"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

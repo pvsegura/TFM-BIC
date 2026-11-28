@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-translate-something",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 11800,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (en la farmacia): ¿Hay algo para la tos?",
+  "explanation": "Czy jest coś na kaszel?",
+  "configuration": {
+    "acceptedAnswers": ["Czy jest coś na kaszel?", "Jest coś na kaszel?"],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1185,
+  "unit": 11,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 11B. Czy jest coś na gardło? — en la farmacia y los hábitos sanos",
+  "description": "Compras en la farmacia, preguntas cómo se toma algo, das y recibes consejos y hablas de tus hábitos: coś na gardło, jak się to bierze?, bierze się dwie tabletki, radzę ci, warto, zacznę biegać, przestanę palić, dwa razy w tygodniu.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "La farmacia y los buenos propósitos" },
+    {
+      "type": "explanation",
+      "text": "Javier va a la farmacia con el código de su receta electrónica. Una semana después, ya curado, vuelve a la oficina y habla con Tomek sobre la vida sana. Primera escucha: ¿qué compra Javier además del medicamento de la receta? Segunda: anota cómo se toman las pastillas y qué le aconseja la farmacéutica. Tercera: fíjate en los propósitos: zacznę biegać, powinienem przestać palić, dwa razy w tygodniu."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u11-pharmacy.png",
+      "alt": "Una farmacéutica detrás del mostrador entrega una caja pequeña a un hombre joven que le enseña el móvil; detrás, estanterías con cajas."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Farmaceutka",
+          "text": "Dzień dobry, słucham pana.",
+          "translation": "Buenos días, dígame."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dzień dobry. Mam e-receptę. Kod to cztery, siedem, jeden, dwa.",
+          "translation": "Buenos días. Tengo una receta electrónica. El código es cuatro, siete, uno, dos."
+        },
+        {
+          "speaker": "Farmaceutka",
+          "text": "Dziękuję. Poproszę jeszcze numer PESEL.",
+          "translation": "Gracias. Ahora el número PESEL, por favor."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Proszę, tu jest. I czy jest coś na ból gardła?",
+          "translation": "Aquí lo tiene. ¿Y hay algo para el dolor de garganta?"
+        },
+        {
+          "speaker": "Farmaceutka",
+          "text": "Tak, te tabletki do ssania są bardzo dobre. Są bez recepty.",
+          "translation": "Sí, estas pastillas para chupar van muy bien. Son sin receta."
+        },
+        { "speaker": "Javier", "text": "A jak się je bierze?", "translation": "¿Y cómo se toman?" },
+        {
+          "speaker": "Farmaceutka",
+          "text": "Bierze się jedną tabletkę co trzy godziny, najwyżej sześć dziennie. Coś jeszcze?",
+          "translation": "Se toma una pastilla cada tres horas, como máximo seis al día. ¿Algo más?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Paczkę chusteczek, proszę. I… może coś na sen? Ostatnio źle śpię.",
+          "translation": "Un paquete de pañuelos, por favor. Y… ¿quizá algo para dormir? Últimamente duermo mal."
+        },
+        {
+          "speaker": "Farmaceutka",
+          "text": "Radzę panu najpierw herbatę z melisy. I warto wieczorem mniej siedzieć przy komputerze.",
+          "translation": "Le aconsejo primero una infusión de melisa. Y conviene pasar menos tiempo delante del ordenador por la noche."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Javier, jesteś już! Jak się czujesz?",
+          "translation": "¡Javier, ya estás aquí! ¿Cómo te encuentras?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dużo lepiej. I od poniedziałku zaczynam nowe życie: będę więcej spać, zdrowiej jeść i zacznę biegać.",
+          "translation": "Mucho mejor. Y desde el lunes empiezo una vida nueva: voy a dormir más, comer más sano y empezaré a correr."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Brawo! A ja powinienem przestać palić. Palę dziesięć papierosów dziennie.",
+          "translation": "¡Bravo! Y yo debería dejar de fumar. Fumo diez cigarrillos al día."
+        },
+        {
+          "speaker": "Javier",
+          "text": "To biegaj ze mną! Będę biegać dwa razy w tygodniu na bulwarach nad Wisłą.",
+          "translation": "¡Pues corre conmigo! Voy a correr dos veces por semana por los paseos junto al Vístula."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Dobra, spróbuję. A Kasia w zimie chodzi morsować. Też chcesz?",
+          "translation": "Vale, lo intentaré. Y Kasia en invierno va a bañarse en agua helada. ¿Tú también quieres?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Kąpać się w lodowatej wodzie w styczniu? O nie, ja jestem z Madrytu!",
+          "translation": "¿Bañarme en agua helada en enero? ¡Ah, no, yo soy de Madrid!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "En la farmacia y la vida sana" },
+    {
+      "type": "table",
+      "caption": "En la farmacia",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["tabletki do ssania", "pastillas para chupar", "krople", "las gotas"],
+        ["maść, krem", "la pomada, la crema", "plaster", "la tirita"],
+        ["termometr", "el termómetro", "chusteczki", "los pañuelos"],
+        ["opakowanie tabletek", "una caja de pastillas", "butelka syropu", "un frasco de jarabe"],
+        ["tubka kremu", "un tubo de crema", "paczka chusteczek", "un paquete de pañuelos"],
+        ["na receptę", "con receta", "bez recepty", "sin receta"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Hábitos sanos y no tan sanos",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["dobrze / mało spać", "dormir bien / poco", "uprawiać sport", "hacer deporte"],
+        ["jeść warzywa i owoce", "comer verdura y fruta", "pić wodę", "beber agua"],
+        ["chodzić na spacery", "salir a pasear", "biegać", "correr"],
+        ["ćwiczyć", "hacer ejercicio", "palić (papierosy)", "fumar"],
+        ["stres / być zestresowanym", "el estrés / estar estresado", "odpoczywać", "descansar"],
+        ["zdrowy tryb życia", "la vida sana", "zdrowo jeść", "comer sano"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "¿Con qué frecuencia?",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["raz dziennie", "una vez al día"],
+        ["dwa razy w tygodniu", "dos veces por semana"],
+        ["trzy razy w miesiącu", "tres veces al mes"],
+        ["codziennie", "cada día, todos los días"],
+        ["co drugi dzień", "cada dos días"],
+        ["co najmniej / najwyżej", "por lo menos / como máximo"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — ZDROWIE (salud) y ZDROWY (sano) se oyen en el brindis Na zdrowie!: brindas por la salud. ĆWICZYĆ (hacer ejercicio) es también «practicar»: los ejercicios de este libro son ćwiczenia. MORSOWAĆ viene de mors, la morsa: quien se baña en agua helada en invierno es un «mors», tan resistente como ese animal. Y SSAĆ (chupar) suena como el sorbido que haces con un caramelo: sss."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Bierze się, consejos con radzić y warto, zacząć y przestać"
+    },
+    {
+      "type": "explanation",
+      "text": "En la farmacia preguntas Czy jest coś na…? o Poproszę coś na… (na + acusativo, unidad 11A): coś na kaszel, coś na ból głowy, coś na sen. La cantidad va con genitivo, como en el mercado (unidad 7): opakowanie tabletek, butelka syropu, tubka kremu, paczka chusteczek. Y si quieres saber si hace falta receta: Czy to jest na receptę? — Nie, to jest bez recepty."
+    },
+    {
+      "type": "explanation",
+      "text": "Las instrucciones se dan con la forma impersonal: verbo en tercera persona del singular + się. Jak się to bierze? (¿cómo se toma?) — Bierze się jedną tabletkę co trzy godziny. A diferencia del español (se toma / se toman), el verbo polaco no cambia aunque sean varias cosas, y lo que se toma va en acusativo: bierze się jedną tabletkę, bierze się dwie tabletki, pije się dużo wody."
+    },
+    {
+      "type": "comparison",
+      "source": "Se toma una pastilla. Se toman dos pastillas.",
+      "target": "Bierze się jedną tabletkę. Bierze się dwie tabletki.",
+      "note": "En español el verbo concuerda con lo que se toma; en polaco, no: bierze się siempre en singular, y el objeto va en acusativo (jedną tabletkę, no jedna tabletka)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Biorą się dwie tabletki. / Bierze się jedna tabletka.",
+      "right": "Bierze się dwie tabletki. / Bierze się jedną tabletkę.",
+      "explanation": "La forma impersonal es siempre bierze się (tercera persona del singular). Lo que se toma es el objeto, en acusativo: jedną tabletkę, syrop, dwie łyżeczki (dos cucharaditas)."
+    },
+    {
+      "type": "explanation",
+      "text": "Consejos. Además de powinieneś / powinnaś (unidad 11A), se dice radzę ci / radzę panu + infinitivo o sustantivo (te aconsejo, le aconsejo; radzić va con dativo): Radzę ci więcej spać. Warto + infinitivo (vale la pena, conviene): Warto pić dużo wody. Lepiej + infinitivo (mejor…): Lepiej zostać w domu. Najlepiej + infinitivo (lo mejor es…): Najlepiej dużo odpoczywać."
+    },
+    {
+      "type": "table",
+      "caption": "Cómo dar un consejo",
+      "columns": ["Estructura", "Ejemplo", "Español"],
+      "rows": [
+        ["powinieneś / powinnaś + inf.", "Powinnaś więcej spać.", "Deberías dormir más."],
+        [
+          "radzę ci / panu + inf.",
+          "Radzę panu herbatę z melisy.",
+          "Le aconsejo una infusión de melisa."
+        ],
+        ["warto + inf.", "Warto chodzić na spacery.", "Conviene salir a pasear."],
+        ["lepiej + inf.", "Lepiej nie pić kawy wieczorem.", "Mejor no tomar café por la noche."],
+        ["najlepiej + inf.", "Najlepiej spać osiem godzin.", "Lo mejor es dormir ocho horas."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Radzę cię więcej spać. / Radzę pan herbatę.",
+      "right": "Radzę ci więcej spać. / Radzę panu herbatę.",
+      "explanation": "Radzić pide dativo, como en español «a ti, a usted»: ci (a ti), panu / pani (a usted), mu (a él), jej (a ella)."
+    },
+    {
+      "type": "explanation",
+      "text": "Para hablar de cambiar hábitos: zacząć (empezar) y przestać (dejar de) + infinitivo imperfectivo, porque hablan de una actividad que empieza o termina, no de un acto único. Zacznę biegać (empezaré a correr), przestanę palić (dejaré de fumar). Rzucić palenie (dejar el tabaco) es una expresión fija con sustantivo. Spróbować + infinitivo es «intentar»: spróbuję więcej spać. Frecuencia: raz / dwa razy w tygodniu (w + locativo), raz w miesiącu, codziennie, co drugi dzień."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Zacznę pobiegać. / Przestanę zapalić. / Dwa razy w tydzień.",
+      "right": "Zacznę biegać. / Przestanę palić. / Dwa razy w tygodniu.",
+      "explanation": "Detrás de zacząć y przestać va siempre el infinitivo imperfectivo (biegać, palić, jeść), nunca el perfectivo. Y la frecuencia lleva w + locativo: w tygodniu, w miesiącu (en la calle también se oye dwa razy na tydzień, más coloquial)."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La w detrás de consonante sorda: ćwiczyć, twój, świeży"
+    },
+    {
+      "type": "explanation",
+      "text": "En la unidad 5 viste que la w suena f delante de una consonante sorda (wpół [fpuw]). También pasa al revés: detrás de una consonante sorda (p, t, k, s, ś, sz, ć, cz, ch) la w se contagia y suena f. Ćwiczyć suena [ćficzyć], twój [tfuj], świeży [śfieży], kwiat [kfiat], swój [sfuj], trzeźwy [tszeźfy]. No hace falta forzarlo: si pronuncias la consonante anterior sin voz, la f sale sola."
+    },
+    {
+      "type": "table",
+      "caption": "Se escribe w… suena f",
+      "columns": ["Palabra", "Suena (aprox.)", "Delante de la w", "Español"],
+      "rows": [
+        ["ćwiczyć", "[ćficzyć]", "ć (sorda)", "hacer ejercicio"],
+        ["twój", "[tfuj]", "t (sorda)", "tuyo, tu"],
+        ["świeży", "[śfieży]", "ś (sorda)", "fresco"],
+        ["kwiat", "[kfiat]", "k (sorda)", "la flor"],
+        ["zdrowy", "[zdrowy]", "r (sonora): la w se mantiene", "sano"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Vida sana a la polaca" },
+    {
+      "type": "reading",
+      "title": "Zdrowo po polsku",
+      "paragraphs": [
+        "Polacy coraz bardziej dbają o zdrowie. W parkach i nad rzekami dużo ludzi biega albo jeździ na rowerze. Starsze osoby często chodzą z kijkami: to nordic walking, bardzo popularny w Polsce.",
+        "Zimą wiele osób morsuje: wchodzą na kilka minut do lodowatej wody w jeziorze, w rzece albo w morzu. Mówią, że to dobre na odporność. Lekarze radzą jednak zacząć powoli i nigdy nie morsować samemu.",
+        "Latem dużo rodzin spędza weekendy na działce, w małym ogrodzie za miastem: pracują w ogrodzie, jedzą własne warzywa i odpoczywają. To też jest zdrowy tryb życia.",
+        "A kiedy ktoś jest przeziębiony, w polskim domu zawsze jest rosół, herbata z miodem i cytryną, czosnek i syrop z cebuli. Babcia wie najlepiej!"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "En Polonia hay muchísimas farmacias, también en los centros comerciales, y muchas abren hasta tarde. Los farmacéuticos aconsejan con gusto, pero los medicamentos con receta solo se dan con el código de la e-recepta.",
+        "El morsowanie, el baño de invierno en agua helada, se ha convertido en una auténtica moda: en enero y febrero se ven grupos de «morsy» con gorro de lana entrando en lagos y en el Báltico. Hay clubes en casi todas las ciudades.",
+        "La działka (huerto o jardín de parcela) es una institución: miles de familias tienen una pequeña parcela en las afueras, con una caseta, flores y verduras. Es el lugar de las barbacoas de verano.",
+        "Los remedios caseros contra el resfriado son casi sagrados: rosół, té con frambuesa o con miel, ajo y el famoso syrop z cebuli (jarabe de cebolla). Y cuando alguien se recupera, se brinda con Na zdrowie!"
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: la farmacia y tu plan de hábitos" },
+    {
+      "type": "mission",
+      "title": "Compra lo que necesitas y planea cambios",
+      "steps": [
+        "Elige un problema (dolor de cabeza, tos, alergia, una ampolla en el pie) y pide en la farmacia algo para eso: Czy jest coś na…?",
+        "Pregunta cómo se toma y si hace falta receta: Jak się to bierze? Czy to jest na receptę?",
+        "Compra dos cosas más con su cantidad: opakowanie…, paczkę…, tubkę…",
+        "Describe tus hábitos con frecuencia: śpię…, biegam dwa razy w tygodniu…",
+        "Planea tres cambios: zacznę…, przestanę…, spróbuję…",
+        "Da un consejo a un amigo (radzę ci…, warto…, powinieneś…) y grábate diciendo ćwiczyć, twój y świeży."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Czy jest coś na ból gardła?",
+          "translation": "¿Hay algo para el dolor de garganta?"
+        },
+        {
+          "text": "Jak się to bierze? — Jedną tabletkę co trzy godziny.",
+          "translation": "¿Cómo se toma? — Una pastilla cada tres horas."
+        },
+        { "text": "Czy to jest na receptę?", "translation": "¿Es con receta?" },
+        {
+          "text": "Radzę panu herbatę z melisy.",
+          "translation": "Le aconsejo una infusión de melisa."
+        },
+        { "text": "Warto pić dużo wody.", "translation": "Conviene beber mucha agua." },
+        { "text": "Zacznę biegać.", "translation": "Empezaré a correr." },
+        { "text": "Powinienem przestać palić.", "translation": "Debería dejar de fumar." },
+        { "text": "Biegam dwa razy w tygodniu.", "translation": "Corro dos veces por semana." }
+      ],
+      "canDo": [
+        "comprar en la farmacia y pedir algo para un síntoma (coś na…)",
+        "entender cómo se toma un medicamento con la forma impersonal (bierze się…)",
+        "dar consejos con radzę ci, warto, lepiej y najlepiej",
+        "hablar de cambios con zacząć y przestać + infinitivo imperfectivo",
+        "decir con qué frecuencia haces algo (dwa razy w tygodniu, co drugi dzień)",
+        "pronunciar la w como f detrás de consonante sorda (ćwiczyć, twój)"
+      ]
+    }
+  ]
+}

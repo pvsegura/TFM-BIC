@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-reading-morsy",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11770,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué recomiendan los médicos a quien quiere bañarse en agua helada?",
+  "explanation": "Zacząć powoli i nigdy nie morsować samemu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Empezar poco a poco y no ir nunca solo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bañarse cada día una hora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hacerlo solo en verano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

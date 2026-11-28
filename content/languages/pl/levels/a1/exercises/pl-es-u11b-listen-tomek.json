@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-listen-tomek",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué debería hacer Tomek?",
+  "explanation": "Powinienem przestać palić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dejar de fumar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dormir más."
+      },
+      {
+        "id": "opt-c",
+        "text": "Comer menos dulces."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

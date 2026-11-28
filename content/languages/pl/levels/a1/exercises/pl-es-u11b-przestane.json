@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-przestane",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «dejaré de comer dulces»?",
+  "explanation": "Przestać + infinitivo imperfectivo: jeść.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przestanę jeść słodycze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przestanę zjeść słodycze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przestanę od jedzenia słodyczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

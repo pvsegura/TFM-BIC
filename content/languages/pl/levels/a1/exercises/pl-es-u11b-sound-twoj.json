@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-sound-twoj",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11740,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena twój?",
+  "explanation": "T es sorda, así que la w suena f: [tfuj].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[tfuj]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[twuj]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[tuj]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

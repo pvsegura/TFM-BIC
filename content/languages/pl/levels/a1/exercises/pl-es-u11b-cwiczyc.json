@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-cwiczyc",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa ćwiczyć?",
+  "explanation": "Ćwiczyć = hacer ejercicio, entrenar, practicar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hacer ejercicio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Descansar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fumar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

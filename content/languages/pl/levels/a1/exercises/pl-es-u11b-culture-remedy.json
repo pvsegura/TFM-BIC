@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-culture-remedy",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11790,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué remedio casero polaco contra el resfriado se menciona?",
+  "explanation": "Syrop z cebuli, el jarabe de cebolla, además de rosół y té con miel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jarabe de cebolla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zumo de naranja con sal."
+      },
+      {
+        "id": "opt-c",
+        "text": "Leche con canela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

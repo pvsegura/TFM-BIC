@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-morsowac",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué hace un «mors» en invierno?",
+  "explanation": "Morsować = bañarse en agua helada en invierno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se baña en agua helada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esquía en la montaña."
+      },
+      {
+        "id": "opt-c",
+        "text": "Corre maratones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

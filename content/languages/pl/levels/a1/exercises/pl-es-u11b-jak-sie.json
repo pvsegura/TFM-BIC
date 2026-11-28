@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-jak-sie",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo preguntas «¿cómo se toma este jarabe?»?",
+  "explanation": "Forma impersonal con się: jak się bierze…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak się bierze ten syrop?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak bierze ten syrop?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak się biorę ten syrop?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-listen-sleep",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le aconseja la farmacéutica para dormir mejor?",
+  "explanation": "Herbata z melisy i mniej komputera wieczorem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Melisa y menos ordenador por la noche."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pastillas para dormir."
+      },
+      {
+        "id": "opt-c",
+        "text": "Correr por la noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-order-plan",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 11720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 45,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Desde el lunes empezaré a correr dos veces por semana.",
+  "explanation": "Od poniedziałku + zacznę biegać + dwa razy w tygodniu.",
+  "configuration": {
+    "items": ["Od poniedziałku", "zacznę biegać", "dwa razy", "w tygodniu."],
+    "joiner": " "
+  }
+}

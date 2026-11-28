@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-order-dose",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 11710,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 44,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Se toma una pastilla cada ocho horas.",
+  "explanation": "Bierze się + jedną tabletkę + co osiem godzin.",
+  "configuration": {
+    "items": ["Bierze się", "jedną tabletkę", "co osiem", "godzin."],
+    "joiner": " "
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-bierze-sie",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Impersonal: bierze się (siempre singular) + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bierze się dwie tabletki dziennie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Biorą się dwie tabletki dziennie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bierze się dwóch tabletek dziennie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

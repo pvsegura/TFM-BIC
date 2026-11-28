@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-sound-cwiczyc",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena aproximadamente ćwiczyć?",
+  "explanation": "Detrás de ć (sorda), la w suena f.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[ćficzyć]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[ćwiczyć] con w de «vino»"
+      },
+      {
+        "id": "opt-c",
+        "text": "[ćbiczyć]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u11b-listen-buy",
+  "lessonId": "pl-es-unit-11-pharmacy",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 11520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué compra Javier sin receta?",
+  "explanation": "Tabletki do ssania i paczkę chusteczek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pastillas para chupar y pañuelos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jarabe y un termómetro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gotas y tiritas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
