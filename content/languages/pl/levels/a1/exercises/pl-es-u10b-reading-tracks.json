@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-reading-tracks",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10780,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿por qué hay que escuchar los anuncios?",
+  "explanation": "Czasem pociąg odjeżdża z innego toru.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque a veces el tren sale de otra vía."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque no hay paneles."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque el revisor no habla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

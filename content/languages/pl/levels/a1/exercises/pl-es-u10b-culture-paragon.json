@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-culture-paragon",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10800,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: al bajar del taxi quieres el tique. ¿Qué dices?",
+  "explanation": "Paragon = el tique de caja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poproszę paragon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poproszę bilet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poproszę miejscówkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

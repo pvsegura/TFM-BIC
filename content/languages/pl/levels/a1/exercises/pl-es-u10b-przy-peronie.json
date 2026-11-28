@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-przy-peronie",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10640,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Completa el anuncio: …z toru piątego przy peronie ___.",
+  "explanation": "Przy + locativo: przy peronie pierwszym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pierwszym"
+      },
+      {
+        "id": "opt-b",
+        "text": "pierwszego"
+      },
+      {
+        "id": "opt-c",
+        "text": "pierwszy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

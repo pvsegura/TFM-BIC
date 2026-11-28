@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-z-peronu",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Pociąg odjeżdża z peronu ___.",
+  "explanation": "Z + genitivo, y el ordinal concuerda: z peronu trzeciego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "trzeciego"
+      },
+      {
+        "id": "opt-b",
+        "text": "trzy"
+      },
+      {
+        "id": "opt-c",
+        "text": "trzecim"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

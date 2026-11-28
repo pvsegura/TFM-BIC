@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-translate-tickets",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 10810,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: Dos billetes para Cracovia para mañana, por favor.",
+  "explanation": "Poproszę dwa bilety do Krakowa na jutro.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Poproszę dwa bilety do Krakowa na jutro.",
+      "Dwa bilety do Krakowa na jutro, proszę."
+    ],
+    "caseSensitive": false
+  }
+}

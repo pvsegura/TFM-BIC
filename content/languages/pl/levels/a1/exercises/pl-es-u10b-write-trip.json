@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-write-trip",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 10860,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 72,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe en polaco un mensaje a un amigo sobre tu viaje en tren del sábado: adónde vas, a qué hora sale y llega el tren (formato de horario), cuánto dura, en qué vagón y asiento vas y cómo llegarás de la estación al hotel.",
+  "explanation": "Revisa: odjeżdża o…, przyjeżdża do… o…, podróż trwa…, wagon…, miejsce przy oknie, wezmę taksówkę.",
+  "configuration": {
+    "modelAnswer": "Cześć, Tomek! W sobotę jadę pociągiem do Gdańska. Pociąg odjeżdża z Warszawy o siódmej trzydzieści, a przyjeżdża do Gdańska o dziesiątej dwadzieścia. Podróż trwa prawie trzy godziny. Mam miejsce przy oknie w wagonie czwartym. Z dworca wezmę taksówkę do hotelu. Zadzwonię, jak dojadę!",
+    "checklist": [
+      "destino",
+      "horas de salida y llegada",
+      "duración",
+      "asiento",
+      "taxi o llegada al hotel"
+    ],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

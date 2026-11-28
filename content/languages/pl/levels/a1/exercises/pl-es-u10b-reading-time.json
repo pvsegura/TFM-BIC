@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-reading-time",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuánto se tarda en tren rápido de Cracovia a Varsovia?",
+  "explanation": "Szybki pociąg jedzie około dwóch i pół godziny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Unas dos horas y media."
+      },
+      {
+        "id": "opt-b",
+        "text": "Unas cinco horas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

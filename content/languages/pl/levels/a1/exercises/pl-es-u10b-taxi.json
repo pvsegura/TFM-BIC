@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-taxi",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es natural en polaco?",
+  "explanation": "El taxi sí se «coge»: wziąć taksówkę; el tren no: jechać pociągiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wezmę taksówkę z dworca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wezmę pociąg do Gdańska."
+      },
+      {
+        "id": "opt-c",
+        "text": "Biorę tramwaj do pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

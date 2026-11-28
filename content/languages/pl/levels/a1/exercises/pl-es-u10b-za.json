@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-za",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa «Pociąg odjeżdża za dziesięć minut»?",
+  "explanation": "Za + tiempo = dentro de: za dziesięć minut, za godzinę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sale dentro de diez minutos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Salió hace diez minutos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lleva diez minutos de retraso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

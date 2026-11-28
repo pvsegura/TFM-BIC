@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-dwa-normalne",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "En la taquilla quieres dos billetes normales y uno reducido. ¿Qué dices?",
+  "explanation": "El tipo concuerda con bilet: dwa normalne, jeden ulgowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwa normalne i jeden ulgowy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwie normalne i jedna ulgowa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwa normalny i jeden ulgowe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-opozniony",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "El retraso lleva o + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pociąg jest opóźniony o pół godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pociąg jest opóźniony pół godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pociąg jest opóźniony na pół godziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

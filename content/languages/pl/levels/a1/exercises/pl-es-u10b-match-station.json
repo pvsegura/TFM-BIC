@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-match-station",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 10570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra con su traducción.",
+  "explanation": "Peron = andén; tor = vía; odjazd (od-, alejarse) = salida; przyjazd (przy-, acercarse) = llegada.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "peron",
+        "right": "el andén"
+      },
+      {
+        "left": "tor",
+        "right": "la vía"
+      },
+      {
+        "left": "odjazd",
+        "right": "la salida"
+      },
+      {
+        "left": "przyjazd",
+        "right": "la llegada"
+      },
+      {
+        "left": "opóźnienie",
+        "right": "el retraso"
+      },
+      {
+        "left": "kasa biletowa",
+        "right": "la taquilla"
+      }
+    ]
+  }
+}

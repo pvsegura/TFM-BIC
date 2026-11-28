@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-listen-duration",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto dura el viaje?",
+  "explanation": "Dwie godziny i dwadzieścia minut.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos horas y veinte minutos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos horas y media."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una hora y veinte minutos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1175,
+  "unit": 10,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 10B. Dwa bilety do Warszawy — el tren, los horarios y el taxi",
+  "description": "Compras billetes de tren en la taquilla, entiendes horarios y anuncios, preguntas por el andén y la vía y coges un taxi: o ósmej zero pięć, z peronu trzeciego, przy oknie, opóźniony o dziesięć minut, podróż trwa dwie godziny.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "De Cracovia a Varsovia en Pendolino" },
+    {
+      "type": "explanation",
+      "text": "Lucía se queda unos días en Polonia y Javier la invita a pasar el fin de semana en Varsovia. El viernes compran los billetes en la taquilla de la estación de Cracovia; el sábado oyen un anuncio en el andén, y en Varsovia cogen un taxi. Primera escucha: ¿cuántos billetes compran, para cuándo y de qué tipo? Segunda: apunta la hora de salida y de llegada, el vagón, el andén y la vía. Tercera: fíjate en el anuncio: z toru piątego przy peronie trzecim, opóźniony o dziesięć minut."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u10-train.png",
+      "alt": "Un hombre y una mujer jóvenes con mochilas esperan en el andén de una estación mientras llega un tren moderno de alta velocidad."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasjerka",
+          "text": "Dzień dobry, słucham pana.",
+          "translation": "Buenas tardes, dígame."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dzień dobry. Poproszę dwa bilety do Warszawy na jutro, na pociąg około ósmej rano.",
+          "translation": "Buenas tardes. Dos billetes para Varsovia para mañana, para el tren de hacia las ocho de la mañana, por favor."
+        },
+        {
+          "speaker": "Kasjerka",
+          "text": "Jest Pendolino o ósmej zero pięć. Bilety normalne czy ulgowe?",
+          "translation": "Hay un Pendolino a las ocho y cinco. ¿Billetes normales o reducidos?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dwa normalne. Ile trwa podróż?",
+          "translation": "Dos normales. ¿Cuánto dura el viaje?"
+        },
+        {
+          "speaker": "Kasjerka",
+          "text": "Dwie godziny i dwadzieścia minut. Przyjazd do Warszawy Centralnej o dziesiątej dwadzieścia pięć.",
+          "translation": "Dos horas y veinte minutos. Llegada a Varsovia Central a las diez y veinticinco."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Czy możemy siedzieć razem? Chciałabym przy oknie.",
+          "translation": "¿Podemos sentarnos juntos? Me gustaría ventanilla."
+        },
+        {
+          "speaker": "Kasjerka",
+          "text": "Oczywiście. Wagon szósty, miejsca czterdzieści jeden i czterdzieści dwa, jedno przy oknie, drugie przy przejściu.",
+          "translation": "Claro. Vagón seis, asientos cuarenta y uno y cuarenta y dos: uno de ventanilla y otro de pasillo."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Świetnie. Z którego peronu odjeżdża pociąg?",
+          "translation": "Perfecto. ¿De qué andén sale el tren?"
+        },
+        {
+          "speaker": "Kasjerka",
+          "text": "Zwykle z peronu trzeciego. Ale proszę jutro sprawdzić na tablicy, bo czasem się zmienia.",
+          "translation": "Normalmente del andén tres. Pero mañana compruébelo en el panel, porque a veces cambia."
+        },
+        {
+          "speaker": "Komunikat",
+          "text": "Pociąg Express InterCity Premium z Krakowa Głównego do Warszawy Centralnej odjedzie z toru piątego przy peronie trzecim. Pociąg jest opóźniony o dziesięć minut.",
+          "translation": "El tren Express InterCity Premium de Cracovia Principal a Varsovia Central saldrá de la vía cinco, andén tres. El tren lleva un retraso de diez minutos."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Opóźniony o dziesięć minut? Myślałam, że w Polsce pociągi zawsze są punktualne!",
+          "translation": "¿Diez minutos de retraso? ¡Creía que en Polonia los trenes siempre eran puntuales!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Prawie zawsze. Spokojnie, zdążymy na obiad. W Warszawie weźmiemy taksówkę.",
+          "translation": "Casi siempre. Tranquila, llegaremos a tiempo para comer. En Varsovia cogeremos un taxi."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dzień dobry. Do hotelu przy ulicy Nowy Świat, proszę. Długo będziemy jechać?",
+          "translation": "Buenos días. Al hotel de la calle Nowy Świat, por favor. ¿Tardaremos mucho?"
+        },
+        {
+          "speaker": "Kierowca",
+          "text": "Jakieś dziesięć minut, jeśli nie będzie korków. Walizkę proszę włożyć do bagażnika.",
+          "translation": "Unos diez minutos, si no hay atascos. La maleta póngala en el maletero."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "La estación, el tren y el taxi" },
+    {
+      "type": "table",
+      "caption": "En la estación",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["dworzec (kolejowy)", "la estación (de tren)", "kasa biletowa", "la taquilla"],
+        ["peron", "el andén", "tor", "la vía"],
+        ["odjazd", "la salida", "przyjazd", "la llegada"],
+        ["rozkład jazdy", "el horario", "tablica", "el panel de salidas"],
+        ["opóźnienie", "el retraso", "komunikat", "el anuncio"],
+        ["przechowalnia bagażu", "la consigna", "poczekalnia", "la sala de espera"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "En el tren y en el taxi",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["wagon", "el vagón", "miejsce", "el asiento"],
+        ["przy oknie", "de ventanilla", "przy przejściu", "de pasillo"],
+        ["konduktor", "el revisor", "miejscówka", "la reserva de asiento"],
+        ["bezpośredni", "directo", "wagon restauracyjny", "el vagón restaurante"],
+        ["kierowca, taksówkarz", "el conductor, el taxista", "bagażnik", "el maletero"],
+        ["korek (korki)", "el atasco", "paragon", "el tique, el recibo"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Preguntas de viaje",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["O której odjeżdża pociąg do Gdańska?", "¿A qué hora sale el tren para Gdańsk?"],
+        ["O której przyjeżdża do Warszawy?", "¿A qué hora llega a Varsovia?"],
+        ["Z którego peronu odjeżdża?", "¿De qué andén sale?"],
+        ["Ile trwa podróż?", "¿Cuánto dura el viaje?"],
+        ["Czy to pociąg bezpośredni?", "¿Es un tren directo?"],
+        ["Ile płacę? / Poproszę paragon.", "¿Cuánto es? / El tique, por favor."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — ¡ojo con PERON! Parece «perón» pero es el andén, el sitio donde esperas; la vía, por donde pasa el tren, es TOR. En las estaciones polacas se anuncian las dos cosas, y cada andén tiene normalmente dos vías: «tor piąty przy peronie trzecim» es «vía cinco, andén tres». ODJAZD y PRZYJAZD vienen de jechać: od- es «alejarse» (salida) y przy- es «acercarse» (llegada). MIEJSCÓWKA sale de miejsce (sitio): el papelito que te «guarda el sitio». Y KOREK es el «corcho» que tapa la botella… y la calle: el atasco."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Horarios, salir y llegar, retrasos y números con nombres"
+    },
+    {
+      "type": "explanation",
+      "text": "En la unidad 5 aprendiste la hora con ordinales femeninos y o + locativo (o ósmej). En horarios, billetes y anuncios se usa siempre el reloj de 24 horas: la hora como ordinal y los minutos como número normal. Si los minutos son menos de diez, se dice zero delante: 8:05 — ósma zero pięć, o ósmej zero pięć. 21:15 — dwudziesta pierwsza piętnaście, o dwudziestej pierwszej piętnaście. Para decir «dentro de»: za dziesięć minut, za pół godziny, za godzinę."
+    },
+    {
+      "type": "table",
+      "caption": "El reloj de 24 horas en la estación",
+      "columns": ["Hora", "Która jest? (son las…)", "O której? (a las…)", "Español coloquial"],
+      "rows": [
+        ["08:05", "ósma zero pięć", "o ósmej zero pięć", "las ocho y cinco"],
+        [
+          "10:25",
+          "dziesiąta dwadzieścia pięć",
+          "o dziesiątej dwadzieścia pięć",
+          "las diez y veinticinco"
+        ],
+        ["13:40", "trzynasta czterdzieści", "o trzynastej czterdzieści", "las dos menos veinte"],
+        ["17:30", "siedemnasta trzydzieści", "o siedemnastej trzydzieści", "las cinco y media"],
+        [
+          "21:15",
+          "dwudziesta pierwsza piętnaście",
+          "o dwudziestej pierwszej piętnaście",
+          "las nueve y cuarto de la noche"
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Odjeżdżać (salir, en vehículo) va con z + genitivo: pociąg odjeżdża z Krakowa, z peronu trzeciego, z toru piątego. Przyjeżdżać (llegar) va con do + genitivo: przyjeżdża do Warszawy. El sitio exacto, con przy + locativo: przy peronie trzecim. En los anuncios el número de andén y de vía es un ordinal que va detrás del nombre y concuerda con él: z peronu trzeciego (genitivo), przy peronie trzecim (locativo), tor piąty (nominativo). Y para la duración se usa trwać: podróż trwa dwie godziny."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Pociąg odjeżdża od peronu trzy. / Przyjeżdża w Warszawie.",
+      "right": "Pociąg odjeżdża z peronu trzeciego. / Przyjeżdża do Warszawy.",
+      "explanation": "Para «de dónde sale» se usa z, no od, y el número es un ordinal en genitivo: z peronu trzeciego, z toru piątego. Para «adónde llega», do + genitivo; w Warszawie significa «en Varsovia» (ya estás allí)."
+    },
+    {
+      "type": "explanation",
+      "text": "El retraso se dice con opóźniony o + acusativo: pociąg jest opóźniony o dziesięć minut (lleva diez minutos de retraso), o pół godziny, o godzinę. O aquí indica la diferencia, como en droższy o dziesięć złotych (diez złotys más caro). Recuerda también los números con godzina y minuta: jedna godzina, dwie godziny, pięć godzin; jedna minuta, dwie minuty, dwadzieścia minut."
+    },
+    {
+      "type": "table",
+      "caption": "Números con horas, minutos y billetes",
+      "columns": ["1", "2–4", "5 o más", "Español"],
+      "rows": [
+        ["jedna godzina", "dwie godziny", "pięć godzin", "hora(s)"],
+        ["jedna minuta", "trzy minuty", "dwadzieścia minut", "minuto(s)"],
+        ["jeden bilet", "dwa bilety", "pięć biletów", "billete(s)"],
+        ["jedno miejsce", "dwa miejsca", "pięć miejsc", "asiento(s)"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Pociąg jest opóźniony dziesięć minut. / Podróż trwa dwie godzin.",
+      "right": "Pociąg jest opóźniony o dziesięć minut. / Podróż trwa dwie godziny.",
+      "explanation": "Sin o la frase queda coja: el retraso siempre lleva o + acusativo. Y detrás de dwa / dwie, trzy, cztery va el nominativo plural (godziny, minuty, bilety); a partir de cinco, el genitivo plural (godzin, minut, biletów)."
+    },
+    {
+      "type": "explanation",
+      "text": "En la taquilla puedes ahorrar palabras: el tipo de billete concuerda con bilet aunque no lo digas. Dwa normalne (dos normales), jeden ulgowy (uno reducido), dwa bilety normalne i jeden ulgowy. Para el sitio: przy oknie (ventanilla) y przy przejściu (pasillo), con przy + locativo. Para pedir con educación ya conoces poproszę y chciałbym / chciałabym; para preguntar si se puede algo: Czy możemy siedzieć razem? Czy mogę zapłacić kartą?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Biorę pociąg do Gdańska. / Wezmę tramwaj.",
+      "right": "Jadę pociągiem do Gdańska. / Pojadę tramwajem. — Pero: Wezmę taksówkę.",
+      "explanation": "En la unidad 10A viste que el tranvía y el tren no se «cogen» en polaco. El taxi es la excepción: wziąć taksówkę (coger un taxi) es totalmente normal, y también zamówić taksówkę (pedir un taxi, por teléfono o en una app). Una vez dentro, vas en él: jadę taksówką."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Rz detrás de p, t, k: przyjazd, trzeci, przy oknie"
+    },
+    {
+      "type": "explanation",
+      "text": "Ya sabes que rz suena como ż (como la «y» argentina de «yo»). Pero detrás de una consonante sorda (p, t, k, ch, f) se ensordece y suena sz: przyjazd [pszyjast], trzeci [tszeći], krzesło [kszesło], przy oknie [pszy okńe]. Además, al final de palabra la consonante sonora se vuelve sorda (unidad 5): przyjazd y odjazd terminan en [st]. En los anuncios de las estaciones lo oirás constantemente: przy peronie trzecim [pszy perońe tszećim]. Practica despacio y luego deprisa: tsz-, psz-, ksz-."
+    },
+    {
+      "type": "table",
+      "caption": "Se escribe rz… suena sz",
+      "columns": ["Palabra", "Suena (aprox.)", "Por qué", "Español"],
+      "rows": [
+        ["przyjazd", "[pszyjast]", "p + rz → psz; zd final → st", "la llegada"],
+        ["trzeci", "[tszeći]", "t + rz → tsz", "tercero"],
+        ["przy oknie", "[pszy okńe]", "p + rz → psz", "de ventanilla"],
+        ["krzesło", "[kszesło]", "k + rz → ksz", "la silla"],
+        ["rzeka", "[żeka]", "rz al principio → ż", "el río"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Viajar en tren por Polonia" },
+    {
+      "type": "reading",
+      "title": "Podróż pociągiem po Polsce",
+      "paragraphs": [
+        "W Polsce dużo osób podróżuje pociągiem. Z Krakowa do Warszawy szybki pociąg jedzie około dwóch i pół godziny. Z Warszawy do Gdańska też około trzech godzin.",
+        "Bilet można kupić w kasie na dworcu, w biletomacie albo w internecie. W pociągach dalekobieżnych bilet zwykle ma miejscówkę: numer wagonu i miejsca. Studenci mają zniżkę, ale trzeba mieć legitymację.",
+        "Na tablicy na dworcu jest numer peronu i numer toru. Uważaj: na jednym peronie są zwykle dwa tory. Słuchaj komunikatów, bo czasem pociąg odjeżdża z innego toru.",
+        "W pociągu konduktor sprawdza bilety. W wielu pociągach jest wagon restauracyjny, gdzie można zjeść obiad albo wypić kawę. Na dworcu docelowym możesz wziąć taksówkę z postoju albo zamówić ją przez aplikację."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "Los trenes de larga distancia los opera sobre todo PKP Intercity. Los más rápidos son los Pendolino, que circulan desde 2014 entre Varsovia y ciudades como Cracovia, Gdańsk, Katowice o Breslavia. Los trenes regionales los llevan otras empresas, como Polregio.",
+        "El vagón restaurante de los trenes polacos se llama tradicionalmente WARS, el nombre de la empresa que lo gestionaba durante décadas. Pedir un żurek o un pierogi mirando el paisaje es parte del viaje.",
+        "La diferencia entre peron (andén) y tor (vía) despista incluso a los polacos: el panel puede decir «peron 3, tor 5», y en el mismo andén otro tren sale de la vía 6. Si tienes dudas, pregunta: Czy to pociąg do Warszawy?",
+        "Para el taxi, en las ciudades grandes casi todo el mundo usa aplicaciones de móvil, pero también hay paradas (postój taksówek) delante de las estaciones. Si coges uno en la calle, pide el tique al final: Poproszę paragon."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: un fin de semana en otra ciudad" },
+    {
+      "type": "mission",
+      "title": "Compra los billetes, entiende el anuncio y llega al hotel",
+      "steps": [
+        "Elige una ciudad polaca y busca en internet un tren real para el sábado por la mañana.",
+        "Representa la compra en la taquilla: Poproszę dwa bilety do…, normalne czy ulgowe, przy oknie…",
+        "Pregunta y responde: O której odjeżdża? O której przyjeżdża? Ile trwa podróż? Z którego peronu?",
+        "Escribe la hora de salida y de llegada en formato de horario (o ósmej zero pięć).",
+        "Escribe un anuncio de estación con andén, vía y un retraso: …odjedzie z toru… przy peronie… opóźniony o…",
+        "En la ciudad de destino, coge un taxi: Do hotelu…, proszę. Długo będziemy jechać? Czy mogę zapłacić kartą?"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Poproszę dwa bilety normalne do Warszawy na jutro.",
+          "translation": "Dos billetes normales para Varsovia para mañana, por favor."
+        },
+        {
+          "text": "O której odjeżdża pociąg? — O ósmej zero pięć.",
+          "translation": "¿A qué hora sale el tren? — A las ocho y cinco."
+        },
+        {
+          "text": "Ile trwa podróż? — Dwie godziny.",
+          "translation": "¿Cuánto dura el viaje? — Dos horas."
+        },
+        { "text": "Chciałabym przy oknie.", "translation": "Me gustaría ventanilla." },
+        {
+          "text": "Z którego peronu odjeżdża pociąg?",
+          "translation": "¿De qué andén sale el tren?"
+        },
+        {
+          "text": "Pociąg odjedzie z toru piątego przy peronie trzecim.",
+          "translation": "El tren saldrá de la vía cinco, andén tres."
+        },
+        {
+          "text": "Pociąg jest opóźniony o dziesięć minut.",
+          "translation": "El tren lleva diez minutos de retraso."
+        },
+        {
+          "text": "Do hotelu przy ulicy Nowy Świat, proszę.",
+          "translation": "Al hotel de la calle Nowy Świat, por favor."
+        }
+      ],
+      "canDo": [
+        "comprar billetes de tren y elegir asiento",
+        "entender y decir horas en formato de horario (o ósmej zero pięć)",
+        "preguntar por el andén, la vía, la duración y si el tren es directo",
+        "entender un anuncio con retraso: opóźniony o + acusativo",
+        "usar los números con godzina, minuta, bilet y miejsce",
+        "coger un taxi y pagar; pronunciar rz como sz detrás de p, t, k"
+      ]
+    }
+  ]
+}

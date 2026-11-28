@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-listen-tickets",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué billetes compra Javier?",
+  "explanation": "Dwa normalne — do Warszawy, na jutro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos normales para Varsovia, para mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos reducidos para hoy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uno normal y uno reducido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

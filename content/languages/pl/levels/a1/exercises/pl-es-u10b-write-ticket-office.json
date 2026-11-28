@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-write-ticket-office",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 10870,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 73,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe un diálogo corto en la taquilla (6–8 réplicas): compras billetes, preguntas la hora, la duración y el andén, y eliges asiento.",
+  "explanation": "Poproszę…, normalne czy ulgowe?, o której…?, ile trwa…?, z którego peronu…?, przy oknie…",
+  "configuration": {
+    "modelAnswer": "—Dzień dobry, poproszę bilet do Poznania na dziś. —Normalny czy ulgowy? —Ulgowy, jestem studentką. —Proszę bardzo. Pociąg odjeżdża o piętnastej dziesięć. —Ile trwa podróż? —Trzy godziny. —Z którego peronu? —Z peronu drugiego. —Czy mogę mieć miejsce przy oknie? —Tak, miejsce dwadzieścia trzy.",
+    "checklist": ["compra", "hora y duración", "andén", "asiento"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

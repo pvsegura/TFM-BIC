@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-sound-przyjazd",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10740,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 47,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena aproximadamente przyjazd?",
+  "explanation": "P + rz → psz; y zd al final se ensordece → st.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[pszyjast]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[pżyjazd]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[prijazd]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

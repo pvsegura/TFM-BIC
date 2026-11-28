@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-listen-track",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Anuncio: ¿de dónde sale el tren?",
+  "explanation": "Odjedzie z toru piątego przy peronie trzecim.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De la vía 5, andén 3."
+      },
+      {
+        "id": "opt-b",
+        "text": "De la vía 3, andén 5."
+      },
+      {
+        "id": "opt-c",
+        "text": "Del andén 6."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

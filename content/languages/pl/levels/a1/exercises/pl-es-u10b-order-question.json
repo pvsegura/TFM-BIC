@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-order-question",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 10710,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 41,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: ¿A qué hora llega el tren a Varsovia?",
+  "explanation": "O której + przyjeżdża + pociąg + do + genitivo.",
+  "configuration": {
+    "items": ["O której", "przyjeżdża", "pociąg", "do Warszawy?"],
+    "joiner": " "
+  }
+}

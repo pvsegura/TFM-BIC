@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-trwa",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo preguntas cuánto dura el viaje?",
+  "explanation": "Durar = trwać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ile trwa podróż?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ile kosztuje podróż?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak długo jest podróż?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

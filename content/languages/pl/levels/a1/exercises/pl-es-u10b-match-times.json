@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-match-times",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 10610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 31,
+    "phase": "structure"
+  },
+  "prompt": "Une cada hora con su forma polaca (a las…).",
+  "explanation": "O + locativo femenino del ordinal: o trzynastej, o siedemnastej…",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "13:40",
+        "right": "o trzynastej czterdzieści"
+      },
+      {
+        "left": "17:30",
+        "right": "o siedemnastej trzydzieści"
+      },
+      {
+        "left": "21:15",
+        "right": "o dwudziestej pierwszej piętnaście"
+      },
+      {
+        "left": "10:25",
+        "right": "o dziesiątej dwadzieścia pięć"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-gap-z-do",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 32,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la preposición correcta.",
+  "explanation": "Odjeżdżać z + genitivo; przyjeżdżać do + genitivo; przy + locativo.",
+  "configuration": {
+    "text": "Pociąg odjeżdża ___ Krakowa, przyjeżdża ___ Gdańska i staje ___ peronie drugim.",
+    "gaps": [
+      {
+        "accepted": ["z"]
+      },
+      {
+        "accepted": ["do"]
+      },
+      {
+        "accepted": ["przy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

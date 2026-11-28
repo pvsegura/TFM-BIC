@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-peron-tor",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "En el panel pone «peron 2, tor 4». ¿Qué significa?",
+  "explanation": "Peron es el andén; tor, la vía. Cada andén suele tener dos vías.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Andén 2, vía 4."
+      },
+      {
+        "id": "opt-b",
+        "text": "Vía 2, andén 4."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vagón 2, asiento 4."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

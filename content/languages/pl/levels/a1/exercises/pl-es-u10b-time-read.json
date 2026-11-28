@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u10b-time-read",
+  "lessonId": "pl-es-unit-10-train",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 30,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice en un horario «a las 8:05»?",
+  "explanation": "La hora en locativo femenino y los minutos con zero delante.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "o ósmej zero pięć"
+      },
+      {
+        "id": "opt-b",
+        "text": "o osiem zero pięć"
+      },
+      {
+        "id": "opt-c",
+        "text": "o ósma pięć"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
