@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-deberias",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 850,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 47,
+    "phase": "structure"
+  },
+  "prompt": "Dajesz radę koleżance (tú): „Powinnaś więcej spać.”",
+  "explanation": "Przyjazna rada na ty: deberías + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Deberías dormir más."
+      },
+      {
+        "id": "opt-b",
+        "text": "Debería dormir más."
+      },
+      {
+        "id": "opt-c",
+        "text": "Deberías a dormir más."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

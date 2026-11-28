@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-sound-paracetamol",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 920,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 57,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w hiszpańskim paracetamol?",
+  "explanation": "Słowo kończy się na l (nie na n, s ani samogłoskę) → ostatnia sylaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pa-ra-ce-ta-MOL"
+      },
+      {
+        "id": "opt-b",
+        "text": "pa-ra-ce-TA-mol"
+      },
+      {
+        "id": "opt-c",
+        "text": "PA-ra-ce-ta-mol"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

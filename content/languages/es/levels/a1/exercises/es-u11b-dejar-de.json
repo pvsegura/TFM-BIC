@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-dejar-de",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 870,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 49,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Dejar de + bezokolicznik = przestać, rzucić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quiero dejar de fumar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero dejar fumar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiero dejar a fumar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

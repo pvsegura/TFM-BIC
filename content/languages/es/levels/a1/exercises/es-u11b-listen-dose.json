@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-listen-dose",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak brać tabletki na gardło?",
+  "explanation": "Se toma una cada tres o cuatro horas; como máximo, seis al día.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jedną co 3–4 godziny, najwyżej sześć dziennie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwie rano i dwie wieczorem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jedną po każdym posiłku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

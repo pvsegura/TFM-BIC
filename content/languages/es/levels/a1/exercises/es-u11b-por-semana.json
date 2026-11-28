@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-por-semana",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 890,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 51,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz „trzy razy w tygodniu”?",
+  "explanation": "Częstotliwość: por semana albo a la semana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres veces por semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tres veces en semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tres veces de semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

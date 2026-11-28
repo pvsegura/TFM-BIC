@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-listen-sofia",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co musi zmienić Sofía?",
+  "explanation": "Yo tengo que dejar de fumar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rzucić palenie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mniej pracować."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeść mniej słodyczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

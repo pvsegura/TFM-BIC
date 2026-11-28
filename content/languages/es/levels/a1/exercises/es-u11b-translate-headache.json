@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-translate-headache",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 1000,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 77,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (w aptece): Czy ma pan coś na ból głowy?",
+  "explanation": "¿Tiene algo para el dolor de cabeza?",
+  "configuration": {
+    "acceptedAnswers": ["¿Tiene algo para el dolor de cabeza?"],
+    "caseSensitive": false
+  }
+}

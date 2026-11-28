@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-listen-running",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak często Ola będzie biegać?",
+  "explanation": "Voy a correr dos veces por semana por el jardín del Turia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwa razy w tygodniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Codziennie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Raz w miesiącu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

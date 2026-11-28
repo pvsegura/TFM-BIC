@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-write-friend",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 85,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Kolega pisze ci, że jest ciągle zmęczony i źle śpi. Odpowiedz mu z radami (co najmniej trzy różne konstrukcje).",
+  "explanation": "Deberías…, te recomiendo…, es bueno / es importante…, lo mejor es…",
+  "configuration": {
+    "modelAnswer": "¡Hola, Jorge! Lo siento. Deberías dormir más: lo mejor es acostarse antes de las once. Te recomiendo dejar el móvil una hora antes de dormir. También es bueno caminar un poco todos los días y es importante no tomar café por la tarde. ¡Ánimo!",
+    "checklist": ["co najmniej trzy rady", "różne konstrukcje"],
+    "minWords": 25,
+    "maxWords": 90
+  }
+}

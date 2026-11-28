@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-sound-doctor",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 930,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 58,
+    "phase": "sound"
+  },
+  "prompt": "Jak wymówić po hiszpańsku doctor?",
+  "explanation": "Kończy się na r → akcent na ostatniej sylabie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "doc-TOR"
+      },
+      {
+        "id": "opt-b",
+        "text": "DOC-tor"
+      },
+      {
+        "id": "opt-c",
+        "text": "do-CTOR z dwiema sylabami po polsku"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

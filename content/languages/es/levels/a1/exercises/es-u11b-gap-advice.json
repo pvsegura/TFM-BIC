@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-gap-advice",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 860,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 48,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rady (bez przyimków tam, gdzie ich nie trzeba).",
+  "explanation": "Es bueno + bezokolicznik; lo mejor es + bezokolicznik; te recomiendo + rzeczownik.",
+  "configuration": {
+    "text": "Es ___ caminar todos los días, lo ___ es dormir ocho horas y te ___ una manzanilla.",
+    "gaps": [
+      {
+        "accepted": ["bueno"]
+      },
+      {
+        "accepted": ["mejor"]
+      },
+      {
+        "accepted": ["recomiendo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

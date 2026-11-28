@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-listen-advice",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 740,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co radzi farmaceuta?",
+  "explanation": "Debería dormir más y le recomiendo una manzanilla antes de dormir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Więcej spać i pić rumianek przed snem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Więcej biegać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pić kawę rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

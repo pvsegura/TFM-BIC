@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-listen-buy",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola kupuje w aptece oprócz leku z recepty?",
+  "explanation": "Pastillas para chupar y un paquete de pañuelos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tabletki do ssania i chusteczki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Syrop i termometr."
+      },
+      {
+        "id": "opt-c",
+        "text": "Krem i plastry."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

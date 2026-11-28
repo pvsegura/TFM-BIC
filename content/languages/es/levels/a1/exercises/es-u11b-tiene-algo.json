@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-tiene-algo",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 810,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Jak zapytasz w aptece o coś na alergię?",
+  "explanation": "Polskie „na” to para; pytasz farmaceutę: tiene (usted).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Tiene algo para la alergia?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Tengo algo para la alergia?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Tiene algo en la alergia?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

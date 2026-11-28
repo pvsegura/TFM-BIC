@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-translate-should",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 79,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (do kolegi): Powinieneś pić więcej wody.",
+  "explanation": "Deberías beber más agua.",
+  "configuration": {
+    "acceptedAnswers": ["Deberías beber más agua.", "Deberías tomar más agua."],
+    "caseSensitive": false
+  }
+}

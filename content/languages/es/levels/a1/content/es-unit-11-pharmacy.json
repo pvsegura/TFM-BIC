@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "id": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 205,
+  "unit": 11,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 11B. ¿Tiene algo para la garganta? — w aptece i zdrowe nawyki",
+  "description": "Kupujesz w aptece, pytasz, jak brać lek, dajesz i przyjmujesz rady i mówisz o nawykach: ¿tiene algo para…?, ¿cómo se toma?, se toma cada… horas, deberías dormir más, te recomiendo…, dejar de fumar, dos veces por semana.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Apteka i nowe postanowienia" },
+    {
+      "type": "explanation",
+      "text": "Ola wychodzi od lekarki z receptą i idzie do apteki na rogu. Tydzień później, już zdrowa, wraca do pracy i rozmawia z koleżanką Sofíą o zdrowym trybie życia. Za pierwszym razem posłuchaj, co Ola kupuje w aptece. Za drugim zapisz, jak brać tabletki na gardło i co radzi farmaceuta. Za trzecim wyłap postanowienia i rady: debería dormir más, quiero dejar de fumar, deberías hacer deporte, dos veces por semana."
+    },
+    {
+      "type": "image",
+      "asset": "a1-u11-pharmacy.png",
+      "alt": "Farmaceuta w białym fartuchu za ladą apteki podaje młodej kobiecie małe pudełko z lekiem; za nim półki z opakowaniami."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Farmacéutico",
+          "text": "Buenos días. ¿Qué le pongo?",
+          "translation": "Dzień dobry. Co podać?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Buenos días. Tengo esta receta de la médica. Y… ¿tiene algo para el dolor de garganta?",
+          "translation": "Dzień dobry. Mam tę receptę od lekarki. I… czy ma pan coś na ból gardła?"
+        },
+        {
+          "speaker": "Farmacéutico",
+          "text": "Sí, estas pastillas para chupar van muy bien.",
+          "translation": "Tak, te tabletki do ssania bardzo dobrze pomagają."
+        },
+        { "speaker": "Ola", "text": "¿Y cómo se toman?", "translation": "A jak się je bierze?" },
+        {
+          "speaker": "Farmacéutico",
+          "text": "Se toma una cada tres o cuatro horas; como máximo, seis al día. ¿Algo más?",
+          "translation": "Bierze się jedną co trzy, cztery godziny; najwyżej sześć dziennie. Coś jeszcze?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, un paquete de pañuelos. Ah, ¿y se necesita receta para el ibuprofeno?",
+          "translation": "Tak, paczkę chusteczek. A, i czy na ibuprofen potrzebna jest recepta?"
+        },
+        {
+          "speaker": "Farmacéutico",
+          "text": "Para el normal, no. Pero si ya toma paracetamol, no lo necesita. Lo mejor es descansar y beber mucho líquido.",
+          "translation": "Na zwykły nie. Ale jeśli już bierze pani paracetamol, nie jest pani potrzebny. Najlepiej odpoczywać i dużo pić."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Es que duermo muy poco. Trabajo mucho y estoy un poco estresada.",
+          "translation": "Bo bardzo mało śpię. Dużo pracuję i jestem trochę zestresowana."
+        },
+        {
+          "speaker": "Farmacéutico",
+          "text": "Pues debería dormir más, por lo menos siete u ocho horas. Le recomiendo una manzanilla antes de dormir.",
+          "translation": "To powinna pani więcej spać, co najmniej siedem albo osiem godzin. Polecam rumianek przed snem."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¡Ola, ya estás aquí! ¿Qué tal estás?",
+          "translation": "Ola, już jesteś! Jak się czujesz?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Mucho mejor, gracias. Y quiero cambiar mis hábitos: voy a dormir más, comer mejor y hacer deporte.",
+          "translation": "Dużo lepiej, dzięki. I chcę zmienić swoje nawyki: będę więcej spać, lepiej jeść i uprawiać sport."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¡Qué bien! Yo tengo que dejar de fumar. Todavía fumo cinco cigarrillos al día.",
+          "translation": "Super! Ja muszę rzucić palenie. Ciągle palę pięć papierosów dziennie."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Pues deberías correr conmigo. Voy a correr dos veces por semana por el jardín del Turia.",
+          "translation": "To powinnaś biegać ze mną. Będę biegać dwa razy w tygodniu w parku Turia."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Vale, ¡empiezo a correr el lunes! Pero hoy… ¿comemos una paella para celebrar que estás bien?",
+          "translation": "Dobra, zaczynam biegać w poniedziałek! Ale dziś… zjemy paellę, żeby uczcić, że jesteś zdrowa?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Claro! La paella es muy sana: tiene verduras, arroz… y mucho aceite de oliva.",
+          "translation": "Jasne! Paella jest bardzo zdrowa: ma warzywa, ryż… i dużo oliwy."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "W aptece i zdrowy tryb życia" },
+    {
+      "type": "table",
+      "caption": "W aptece",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "la pastilla, el comprimido",
+          "tabletka",
+          "las pastillas para chupar",
+          "tabletki do ssania"
+        ],
+        ["el jarabe", "syrop", "las gotas", "krople"],
+        ["la crema, la pomada", "krem, maść", "la tirita", "plaster (opatrunek)"],
+        ["el termómetro", "termometr", "los pañuelos", "chusteczki"],
+        ["una caja de…", "pudełko…", "un tubo de crema", "tubka kremu"],
+        ["un bote de…", "słoiczek, buteleczka…", "un sobre", "saszetka"],
+        ["con receta", "na receptę", "sin receta", "bez recepty"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Zdrowe i niezdrowe nawyki",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["dormir bien / poco", "dobrze / mało spać", "hacer deporte", "uprawiać sport"],
+        ["comer fruta y verdura", "jeść owoce i warzywa", "beber agua", "pić wodę"],
+        ["caminar, andar", "chodzić (pieszo)", "correr", "biegać"],
+        ["fumar", "palić", "beber alcohol", "pić alkohol"],
+        ["el estrés / estar estresado", "stres / być zestresowanym", "relajarse", "odprężyć się"],
+        ["sano / sana", "zdrowy (o jedzeniu, życiu)", "la salud", "zdrowie"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Jak często?",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["una vez al día", "raz dziennie"],
+        ["dos veces por semana / a la semana", "dwa razy w tygodniu"],
+        ["tres veces al mes", "trzy razy w miesiącu"],
+        ["cada día, todos los días", "codziennie"],
+        ["cada dos días", "co drugi dzień"],
+        ["por lo menos / como máximo", "co najmniej / najwyżej"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — SANO kojarz z „sanatorium” i łacińskim „mens sana in corpore sano”: zdrowy duch w zdrowym ciele. Uwaga: zdrowy człowiek to raczej está bien, a sano mówi się przede wszystkim o jedzeniu i trybie życia (comida sana, vida sana). TIRITA to „taśma”, pasek plastra. MANZANILLA to i rumianek, i mała manzana (jabłuszko) — kwiat pachnie jak jabłko. A PAÑUELO pochodzi od paño (tkanina): dawniej chusteczki były z materiału."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "W aptece: se toma; rady: deberías, te recomiendo; nawyki: dejar de, empezar a"
+    },
+    {
+      "type": "explanation",
+      "text": "W aptece pytasz grzecznie: ¿Tiene algo para…? (Ma pan / pani coś na…?): para el dolor de cabeza, para la tos, para la alergia. Albo prosisz: ¿Me da una caja de…? Polskie „na” (na ból, na kaszel) to po hiszpańsku para. Ilość podajesz jak na targu w jednostce 7: una caja de pastillas, un bote de jarabe, un tubo de crema."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Tengo algo para la tos? / ¿Tiene algo en la tos?",
+      "right": "¿Tiene algo para la tos?",
+      "explanation": "Pytasz, czy farmaceuta ma (tiene, forma usted), a nie czy ty masz (tengo). Polskie „coś na kaszel” to algo para la tos — z para, nie z en ani a."
+    },
+    {
+      "type": "explanation",
+      "text": "Instrukcje na ulotce i w aptece podaje się konstrukcją bezosobową z se: ¿Cómo se toma? (Jak się to bierze?) — Se toma con agua (popija się wodą). Czasownik zgadza się z tym, co się bierze: se toma una pastilla, se toman dos pastillas. ¿Se necesita receta? (Czy potrzebna jest recepta?) — No, se vende sin receta (sprzedaje się bez recepty). To odpowiednik polskiego „bierze się”, „sprzedaje się”."
+    },
+    {
+      "type": "table",
+      "caption": "Se bezosobowe: jak polskie „się”",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["¿Cómo se toma este jarabe?", "Jak się bierze ten syrop?"],
+        ["Se toma después de comer.", "Bierze się po jedzeniu."],
+        ["Se toman dos pastillas al día.", "Bierze się dwie tabletki dziennie."],
+        ["¿Se necesita receta?", "Czy potrzebna jest recepta?"],
+        ["Se vende sin receta.", "Sprzedaje się bez recepty."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Rady. Deberías + bezokolicznik (powinieneś / powinnaś) to przyjazna rada dla kogoś na ty; do usted — debería: Deberías dormir más. Debería descansar. Te / le recomiendo + bezokolicznik albo rzeczownik: Te recomiendo una manzanilla. Ogólne rady: Es bueno / es importante / es mejor + bezokolicznik (dobrze jest, ważne jest, lepiej jest) i lo mejor es + bezokolicznik (najlepiej jest): Lo mejor es descansar."
+    },
+    {
+      "type": "table",
+      "caption": "Jak dać radę",
+      "columns": ["Konstrukcja", "Przykład", "Polski"],
+      "rows": [
+        [
+          "deberías (tú) / debería (usted)",
+          "Deberías hacer deporte.",
+          "Powinieneś / powinnaś uprawiać sport."
+        ],
+        ["te / le recomiendo", "Le recomiendo este jarabe.", "Polecam panu / pani ten syrop."],
+        [
+          "es bueno + bezokolicznik",
+          "Es bueno caminar todos los días.",
+          "Dobrze jest codziennie chodzić."
+        ],
+        [
+          "es importante + bezokolicznik",
+          "Es importante beber agua.",
+          "Ważne jest, żeby pić wodę."
+        ],
+        [
+          "lo mejor es + bezokolicznik",
+          "Lo mejor es dormir ocho horas.",
+          "Najlepiej spać osiem godzin."
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Deberías a dormir más. / Te recomiendo de beber agua. / Es bueno que caminar.",
+      "right": "Deberías dormir más. / Te recomiendo beber agua. / Es bueno caminar.",
+      "explanation": "Po deber, recomendar i es bueno / es importante bezokolicznik stoi od razu, bez przyimka i bez que."
+    },
+    {
+      "type": "explanation",
+      "text": "O zmianie nawyków mówisz czasownikami z przyimkiem i bezokolicznikiem. Dejar de + bezokolicznik — przestać, rzucić: dejar de fumar (rzucić palenie). Empezar a + bezokolicznik (e → ie) — zacząć: empiezo a correr. Volver a + bezokolicznik — znowu coś robić: vuelvo a hacer deporte. Intentar + bezokolicznik — próbować: intento dormir más. Częstotliwość: una vez al día, dos veces por semana (albo a la semana), cada dos días."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Quiero dejar fumar. / Empiezo correr. / Dos veces en semana.",
+      "right": "Quiero dejar de fumar. / Empiezo a correr. / Dos veces por semana.",
+      "explanation": "Dejar de i empezar a zawsze mają swój przyimek. A „w tygodniu, w miesiącu” przy częstotliwości to por semana / a la semana, al mes, al día — nie en."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Międzynarodowe słowa z innym akcentem: paracetamol, hospital, doctor"
+    },
+    {
+      "type": "explanation",
+      "text": "Wiele słów brzmi tak samo po polsku i po hiszpańsku, ale akcent pada gdzie indziej. Po polsku zawsze na przedostatnią sylabę: pa-ra-ce-TA-mol, DOK-tor, al-ko-hol. Po hiszpańsku słowa zakończone na spółgłoskę (oprócz n i s) mają akcent na ostatniej sylabie: pa-ra-ce-ta-MOL, doc-TOR, hos-pi-TAL, al-co-HOL, nor-MAL, sa-LUD. Jeśli akcent pada gdzie indziej, słowo ma tildę: ibuprofeno (i-bu-pro-FE-no, kończy się na samogłoskę — przedostatnia), estrés (es-TRÉS)."
+    },
+    {
+      "type": "table",
+      "caption": "Polski i hiszpański akcent",
+      "columns": ["Słowo", "Po polsku", "Po hiszpańsku", "Dlaczego"],
+      "rows": [
+        ["paracetamol", "pa-ra-ce-TA-mol", "pa-ra-ce-ta-MOL", "kończy się na l → ostatnia"],
+        ["doctor / doktor", "DOK-tor", "doc-TOR", "kończy się na r → ostatnia"],
+        ["hospital / szpital", "SZPI-tal", "hos-pi-TAL", "kończy się na l → ostatnia"],
+        ["alcohol / alkohol", "al-KO-hol", "al-co-HOL", "kończy się na l → ostatnia"],
+        ["estrés / stres", "stres", "es-TRÉS", "kończy się na s → potrzebna tilde"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Zdrowo po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Consejos para una vida sana",
+      "paragraphs": [
+        "¿Quieres vivir más y mejor? Aquí tienes unos consejos sencillos. Primero, come como en el Mediterráneo: mucha fruta, verdura, legumbres, pescado y aceite de oliva, y poca carne roja y pocos dulces.",
+        "Muévete todos los días. No necesitas ir al gimnasio: es bueno caminar por lo menos treinta minutos al día. Sube por las escaleras y deja el coche en casa.",
+        "Duerme siete u ocho horas. Por la noche, deberías dejar el móvil una hora antes de dormir. Si estás estresado, sal a dar un paseo o queda con tus amigos: hablar y reír también es salud.",
+        "Y si fumas, lo mejor es dejar de fumar. En la farmacia te pueden ayudar. ¡Tu cuerpo te lo va a agradecer!"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Hiszpanie należą do najdłużej żyjących ludzi na świecie. Lekarze tłumaczą to między innymi dietą śródziemnomorską (UNESCO wpisało ją w 2010 roku na listę niematerialnego dziedzictwa ludzkości), słońcem i życiem towarzyskim na ulicy.",
+        "Wieczorny spacer (el paseo) to w Hiszpanii tradycja: całe rodziny spacerują po deptaku albo nad morzem. W Walencji ludzie biegają i jeżdżą na rowerze po Jardín del Turia, parku długim na kilka kilometrów, urządzonym w dawnym korycie rzeki.",
+        "Od 2011 roku w hiszpańskich barach i restauracjach nie wolno palić w środku. Hiszpańskie apteki sprzedają też kosmetyki i produkty dla dzieci, a farmaceuta często pełni rolę doradcy przy drobnych dolegliwościach.",
+        "Sjesta to w dużej mierze mit: większość Hiszpanów w tygodniu pracuje i nie śpi po obiedzie. Ale krótka drzemka w weekend (una siestecita) wciąż jest bardzo popularna."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: apteka i plan zdrowych nawyków" },
+    {
+      "type": "mission",
+      "title": "Kup to, czego potrzebujesz, i zaplanuj zmiany",
+      "steps": [
+        "Wybierz dolegliwość (ból głowy, kaszel, alergia, otarcie stopy) i poproś w aptece o coś na nią: ¿Tiene algo para…?",
+        "Zapytaj, jak to brać i czy potrzebna jest recepta: ¿Cómo se toma? ¿Se necesita receta?",
+        "Kup jeszcze dwie rzeczy z ilością: una caja de…, un paquete de…",
+        "Opisz swoje nawyki z częstotliwością (duermo…, hago deporte dos veces por semana…).",
+        "Zaplanuj trzy zmiany: quiero dejar de…, voy a empezar a…, intento…",
+        "Daj radę znajomemu (deberías…, te recomiendo…, lo mejor es…) i nagraj słowa paracetamol, hospital, doctor z hiszpańskim akcentem."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Tiene algo para el dolor de garganta?",
+          "translation": "Czy ma pan coś na ból gardła?"
+        },
+        {
+          "text": "¿Cómo se toma? — Una cada cuatro horas.",
+          "translation": "Jak się to bierze? — Jedną co cztery godziny."
+        },
+        { "text": "¿Se necesita receta?", "translation": "Czy potrzebna jest recepta?" },
+        {
+          "text": "Lo mejor es descansar y beber mucho líquido.",
+          "translation": "Najlepiej odpoczywać i dużo pić."
+        },
+        { "text": "Deberías dormir más.", "translation": "Powinieneś / powinnaś więcej spać." },
+        { "text": "Le recomiendo una manzanilla.", "translation": "Polecam panu / pani rumianek." },
+        { "text": "Quiero dejar de fumar.", "translation": "Chcę rzucić palenie." },
+        {
+          "text": "Voy a correr dos veces por semana.",
+          "translation": "Będę biegać dwa razy w tygodniu."
+        }
+      ],
+      "canDo": [
+        "kupić coś w aptece i zapytać o coś na dolegliwość (para…)",
+        "zrozumieć, jak brać lek (se toma…, cada… horas, como máximo…)",
+        "dać radę z deberías, te recomiendo, es bueno, lo mejor es",
+        "mówić o nawykach i zmianach: dejar de, empezar a, volver a, intentar",
+        "podać częstotliwość: una vez al día, dos veces por semana, cada dos días",
+        "wymówić międzynarodowe słowa z hiszpańskim akcentem (paracetamol, hospital)"
+      ]
+    }
+  ]
+}

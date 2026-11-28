@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-se-necesita",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 830,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "Jak zapytasz, czy potrzebna jest recepta?",
+  "explanation": "Bezosobowo: se necesita.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Se necesita receta?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Necesita receta yo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Es necesita receta?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

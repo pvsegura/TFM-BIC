@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-cada-dos",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 800,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy cada dos días?",
+  "explanation": "Cada + liczba + dni = co tyle dni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co drugi dzień."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwa razy dziennie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przez dwa dni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

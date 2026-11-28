@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-se-vende",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 840,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 46,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Se vende sin receta?",
+  "explanation": "Se + czasownik = bezosobowe „się”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sprzedaje się bez recepty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sprzedaje pan bez recepty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie sprzedaje się bez recepty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

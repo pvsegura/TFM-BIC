@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-tubo",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 790,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Jak poprosisz o tubkę kremu?",
+  "explanation": "Krem w tubce: un tubo de crema.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un tubo de crema."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un bote de crema."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una caja de crema."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

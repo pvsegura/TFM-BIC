@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-gap-habits",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 880,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 50,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimki (de / a).",
+  "explanation": "Dejar de, empezar a, volver a.",
+  "configuration": {
+    "text": "Mi padre deja ___ fumar, mi madre empieza ___ correr y yo vuelvo ___ nadar.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

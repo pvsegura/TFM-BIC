@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-reading-diet",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 950,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 65,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: czego jeść mało według rad?",
+  "explanation": "Poca carne roja y pocos dulces.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czerwonego mięsa i słodyczy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ryb i warzyw."
+      },
+      {
+        "id": "opt-c",
+        "text": "Owoców i roślin strączkowych."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

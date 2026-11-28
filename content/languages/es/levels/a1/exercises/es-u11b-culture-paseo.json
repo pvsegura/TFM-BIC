@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-culture-paseo",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 980,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 68,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: czym jest el paseo w Hiszpanii?",
+  "explanation": "Wieczorny spacer, często całą rodziną.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wieczornym spacerem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Popołudniową drzemką."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rodzajem tapas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-write-habits",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 84,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Opisz swoje nawyki (sen, jedzenie, sport, stres) z częstotliwością i napisz trzy postanowienia: co chcesz przestać robić, co zaczniesz i czego spróbujesz.",
+  "explanation": "Sprawdź: duermo…, como…, hago deporte… veces por semana; quiero dejar de…, voy a empezar a…, intento…",
+  "configuration": {
+    "modelAnswer": "Normalmente duermo seis horas y como mucho chocolate. Hago deporte una vez por semana, pero trabajo mucho y estoy estresado. Quiero cambiar mis hábitos: voy a dejar de tomar café por la tarde, voy a empezar a correr dos veces por semana e intento dormir siete horas cada día.",
+    "checklist": ["nawyki z częstotliwością", "dejar de", "empezar a", "intentar albo volver a"],
+    "minWords": 35,
+    "maxWords": 110
+  }
+}

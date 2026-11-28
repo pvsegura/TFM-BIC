@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u11b-reading-walk",
+  "lessonId": "es-unit-11-pharmacy",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 960,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 66,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ile minut dziennie dobrze jest chodzić?",
+  "explanation": "Es bueno caminar por lo menos treinta minutos al día.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co najmniej trzydzieści."
+      },
+      {
+        "id": "opt-b",
+        "text": "Najwyżej dziesięć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwie godziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
