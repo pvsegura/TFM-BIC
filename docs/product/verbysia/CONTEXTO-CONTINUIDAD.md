@@ -245,7 +245,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     el A2: pasar todo a `published` y `a2` a `available` en `content/languages/es/language.json` (y actualizar
     `shipped-content.test.ts`). El polaco A2 ya está `available` (curso pl-en), así que pl-es se publica directamente.
   - Libros A2 en borrador: `generate-books.mts --level a2 --drafts`.
-  - Siguiente: unidad 1B («¿Ya has terminado?» / «już / jeszcze nie» en polaco).
+  - Unidad 1B hecha en los dos (2026-11-29): `es-a2-unit-1-today` (order 15) y `pl-es-a2-unit-1-today` (order 1015),
+    37 ejercicios cada una; la 1B polaca introduce ya los primeros perfectivos (już / jeszcze nie / właśnie).
+    Libros A2 con la unidad 1: 24 / 20 páginas en los dos cursos.
+  - Siguiente: unidad 2A (indefinido / aspecto en narración).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
