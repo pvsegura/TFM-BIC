@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-sound-wiecej",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 47,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena więcej?",
+  "explanation": "Ę delante de c suena como en: [wjencej].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[wjencej]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[wiecej] sin nasal"
+      },
+      {
+        "id": "opt-c",
+        "text": "[wjẽcej] con vocal nasal pura"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

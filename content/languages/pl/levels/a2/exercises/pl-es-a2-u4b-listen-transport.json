@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-listen-transport",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se movía Halina por la ciudad antes?",
+  "explanation": "Kiedyś wszędzie jeździłam tramwajem albo autobusem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En tranvía o en autobús."
+      },
+      {
+        "id": "opt-b",
+        "text": "En metro."
+      },
+      {
+        "id": "opt-c",
+        "text": "En coche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

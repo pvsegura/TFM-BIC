@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-listen-sunday",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hace la gente ahora los domingos, según Halina?",
+  "explanation": "Teraz ludzie chodzą na spacery albo do rodziny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pasea o va a ver a la familia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Va a los centros comerciales."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabaja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

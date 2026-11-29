@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-reading-shelves",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué había sobre todo en las estanterías en los años ochenta?",
+  "explanation": "Na półkach był głównie ocet i musztarda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vinagre y mostaza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pan y leche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fruta y verdura."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

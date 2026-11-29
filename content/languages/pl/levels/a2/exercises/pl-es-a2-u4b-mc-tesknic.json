@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-mc-tesknic",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se dice «echo de menos a mi familia»?",
+  "explanation": "Tęsknić za + instrumental: za rodziną.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tęsknię za rodziną."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tęsknię rodzinę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tęsknię do rodziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-mc-wiecej",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«Hoy hay más coches que antes.» ¿Qué eliges?",
+  "explanation": "Więcej + genitivo plural; niż kiedyś = que antes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziś jest więcej samochodów niż kiedyś."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziś jest więcej samochody niż kiedyś."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dziś są więcej samochodów jak kiedyś."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

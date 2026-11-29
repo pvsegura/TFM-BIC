@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-mc-przestac",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«Dejé de fumar en 2020» (hombre). ¿Qué frase es correcta?",
+  "explanation": "Przestać (perfectivo, el cambio) + infinitivo imperfectivo: palić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W 2020 roku przestałem palić."
+      },
+      {
+        "id": "opt-b",
+        "text": "W 2020 roku przestawałem zapalić."
+      },
+      {
+        "id": "opt-c",
+        "text": "W 2020 roku przestałem zapalić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-listen-javier",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué cambio cuenta Javier?",
+  "explanation": "Kiedyś paliłem, ale trzy lata temu przestałem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dejó de fumar hace tres años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Empezó a correr."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se mudó a Varsovia el año pasado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

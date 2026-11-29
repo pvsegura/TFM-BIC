@@ -263,7 +263,12 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 4A escrita en los dos: `es-a2-unit-4-childhood` (order 40, imperfecto) y `pl-es-a2-unit-4-childhood`
     (order 1040, imperfectivo de costumbre, nie było), 37 y 36 ejercicios. Imágenes aportadas por el usuario (fotos en color,
     `source: "own"` en credits.json).
-  - Siguiente: unidad 4B (antes y ahora).
+  - Unidad 4B escrita en los dos: `es-a2-unit-4-then-now` (order 45, antes/ahora, ya no, seguir + gerundio; Turia) y
+    `pl-es-a2-unit-4-then-now` (order 1045, kiedyś/teraz, już nie/nadal, coraz więcej; Varsovia), 37 cada una.
+    **Faltan las imágenes** `a2-u4-then-now.png` y `a2-pl-u4-then-now.png` (fotos del usuario; prompts en plan.json).
+    También faltan las fotos de `a2-pl-u3-late.png` y `a2-pl-u3-trip.png` (siguen siendo dibujos de Gemini).
+    Sin las de la 4B la validación falla: no subir hasta tenerlas.
+  - Siguiente: unidad 5A (hotel: reservar y reclamar).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

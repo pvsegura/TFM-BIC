@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-gap-coraz",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el genitivo después de więcej / mniej.",
+  "explanation": "Więcej / mniej + genitivo: turystów, sklepów, czasu.",
+  "configuration": {
+    "text": "Na ulicy jest coraz więcej ___ (turyści) i coraz mniej małych ___ (sklepy).",
+    "gaps": [
+      {
+        "accepted": ["turystów"]
+      },
+      {
+        "accepted": ["sklepów"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

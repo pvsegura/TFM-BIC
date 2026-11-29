@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-translate-before",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 710,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla una mujer): Antes vivía en Sevilla, ahora vivo en Varsovia.",
+  "explanation": "Kiedyś mieszkałam w Sewilli, teraz mieszkam w Warszawie.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Kiedyś mieszkałam w Sewilli, teraz mieszkam w Warszawie.",
+      "Kiedyś mieszkałam w Sewilli, a teraz mieszkam w Warszawie.",
+      "Dawniej mieszkałam w Sewilli, teraz mieszkam w Warszawie."
+    ],
+    "caseSensitive": false
+  }
+}

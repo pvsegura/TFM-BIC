@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-listen-tallest",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál era el edificio más alto cuando Halina llegó a Varsovia?",
+  "explanation": "Najwyższy był Pałac Kultury.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El Palacio de la Cultura."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un rascacielos de cristal."
+      },
+      {
+        "id": "opt-c",
+        "text": "La catedral."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

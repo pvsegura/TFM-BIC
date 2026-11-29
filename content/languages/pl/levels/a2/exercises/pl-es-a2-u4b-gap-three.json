@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-gap-three",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Completa la historia del cambio (habla un hombre).",
+  "explanation": "Costumbre → imperfectivo; cambio → perfectivo; ahora → presente.",
+  "configuration": {
+    "text": "Kiedyś ___ (palić) dużo. Trzy lata temu ___ (przestać) palić. Teraz codziennie ___ (biegać).",
+    "gaps": [
+      {
+        "accepted": ["paliłem"]
+      },
+      {
+        "accepted": ["przestałem"]
+      },
+      {
+        "accepted": ["biegam"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

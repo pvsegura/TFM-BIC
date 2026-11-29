@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4b-reading-shop",
+  "lessonId": "pl-es-a2-unit-4-then-now",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué hay hoy donde estaba la tienda?",
+  "explanation": "W tym miejscu jest kawiarnia z wifi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una cafetería con wifi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un supermercado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un banco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
