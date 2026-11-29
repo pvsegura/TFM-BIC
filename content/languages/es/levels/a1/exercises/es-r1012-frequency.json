@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-frequency",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Jak powiesz „dwa razy w tygodniu”?",
+  "explanation": "Por semana / a la semana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos veces por semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos veces en semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos veces de semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

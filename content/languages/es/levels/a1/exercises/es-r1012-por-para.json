@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-por-para",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 55,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij por albo para.",
+  "explanation": "Para = dokąd, na kiedy; por = przez.",
+  "configuration": {
+    "text": "Un billete ___ Sevilla ___ mañana. El tren pasa ___ Córdoba.",
+    "gaps": [
+      {
+        "accepted": ["para"]
+      },
+      {
+        "accepted": ["para"]
+      },
+      {
+        "accepted": ["por"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

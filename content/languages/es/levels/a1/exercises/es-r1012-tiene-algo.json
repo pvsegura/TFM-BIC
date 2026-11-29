@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-tiene-algo",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 62,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. W aptece pytasz o coś na kaszel.",
+  "explanation": "¿Tiene algo para…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Tiene algo para la tos?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Tengo algo para la tos?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Tiene algo en la tos?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

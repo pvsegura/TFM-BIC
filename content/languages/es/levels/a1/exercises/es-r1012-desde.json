@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-desde",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 60,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij desde albo desde hace.",
+  "explanation": "Moment → desde; okres → desde hace.",
+  "configuration": {
+    "text": "Tengo tos ___ el jueves y me duele la cabeza ___ dos días.",
+    "gaps": [
+      {
+        "accepted": ["desde"]
+      },
+      {
+        "accepted": ["desde hace"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

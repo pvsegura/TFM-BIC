@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-advice",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 61,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Lekarka mówi: „Powinna pani pić dużo wody.”",
+  "explanation": "Zalecenie: deber + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Debe beber mucha agua."
+      },
+      {
+        "id": "opt-b",
+        "text": "Debe de a beber mucha agua."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tiene beber mucha agua."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

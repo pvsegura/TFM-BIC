@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-hotel",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 67,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Jak zarezerwujesz pokój dwuosobowy?",
+  "explanation": "Grzeczna prośba: quería + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quería reservar una habitación doble."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero que reservo una habitación doble."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quería reservando una habitación doble."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

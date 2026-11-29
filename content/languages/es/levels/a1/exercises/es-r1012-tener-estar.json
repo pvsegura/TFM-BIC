@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-tener-estar",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 59,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Które zdanie jest poprawne?",
+  "explanation": "Tener + rzeczownik (fiebre), estar + przymiotnik (enferma).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo fiebre y estoy enferma."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estoy fiebre y soy enferma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo fiebre y tengo enferma."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

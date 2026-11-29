@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-transport",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 51,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij przyimki.",
+  "explanation": "Subir a (+ el = al), bajar en, ir a pie.",
+  "configuration": {
+    "text": "Subo ___ autobús, bajo ___ la plaza y luego voy ___ pie.",
+    "gaps": [
+      {
+        "accepted": ["al"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

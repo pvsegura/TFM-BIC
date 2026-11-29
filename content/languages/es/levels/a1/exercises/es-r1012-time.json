@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-time",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 54,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Jak przeczyta komunikat godzinę 19:45?",
+  "explanation": "System 24-godzinny czyta się jak liczby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las diecinueve cuarenta y cinco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las ocho menos cuarto y cinco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las siete cuarenta y cinco de la noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

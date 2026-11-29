@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-tardar",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Jak zapytasz, ile jedzie się do centrum?",
+  "explanation": "Ile to zajmuje = tardar; bezosobowo se tarda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cuánto se tarda en llegar al centro?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cuánto tiempo toma al centro?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cuánto dura al centro?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

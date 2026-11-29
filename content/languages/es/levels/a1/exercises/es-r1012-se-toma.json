@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-se-toma",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 63,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij se toma / se toman.",
+  "explanation": "Czasownik zgadza się z tym, co się bierze.",
+  "configuration": {
+    "text": "El jarabe ___ por la noche y las pastillas ___ cada ocho horas.",
+    "gaps": [
+      {
+        "accepted": ["se toma"]
+      },
+      {
+        "accepted": ["se toman"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

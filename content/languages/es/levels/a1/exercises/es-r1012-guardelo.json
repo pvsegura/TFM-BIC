@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-guardelo",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 56,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Kasjerka daje ci bilet: „Proszę go dobrze schować.”",
+  "explanation": "Usted + lo: guárdelo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Guárdelo bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo guarde bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Guárdalo usted bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

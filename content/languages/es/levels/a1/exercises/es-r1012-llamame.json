@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-llamame",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 52,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Jak powiesz koledze: „Zadzwoń do mnie po przyjeździe”?",
+  "explanation": "Zaimek na końcu rozkazu: llama + me, z tildą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llámame al llegar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me llama al llegar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llamame al llegar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

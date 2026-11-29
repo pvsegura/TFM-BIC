@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-r1012-duele",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 58,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij duele / duelen.",
+  "explanation": "Doler zgadza się z tym, co boli.",
+  "configuration": {
+    "text": "Me ___ la garganta y me ___ los ojos.",
+    "gaps": [
+      {
+        "accepted": ["duele"]
+      },
+      {
+        "accepted": ["duelen"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
