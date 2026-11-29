@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-fix-lubie",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 56,
+    "phase": "structure"
+  },
+  "prompt": "Corrige: Lubię kawa.",
+  "explanation": "Lubię + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lubię kawę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lubię kawy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lubi mi kawa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

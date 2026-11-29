@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-fix-kawe",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 54,
+    "phase": "structure"
+  },
+  "prompt": "Corrige: Poproszę herbata.",
+  "explanation": "Acusativo: herbata → herbatę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poproszę herbatę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poproszę herbaty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poproszę herbato."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

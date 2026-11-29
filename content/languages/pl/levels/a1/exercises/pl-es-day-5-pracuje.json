@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-pracuje",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 48,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo dices «trabajo en un hotel»?",
+  "explanation": "Pracuję w + lugar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pracuję w hotelu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pracuję hotel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem w hotel pracuję."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

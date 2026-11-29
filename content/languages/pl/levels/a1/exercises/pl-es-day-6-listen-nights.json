@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-listen-nights",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿para cuántas noches es la reserva?",
+  "explanation": "Pokój jednoosobowy na trzy noce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Doce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

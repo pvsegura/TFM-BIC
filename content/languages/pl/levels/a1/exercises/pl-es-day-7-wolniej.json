@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-wolniej",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 28,
+    "phase": "connect"
+  },
+  "prompt": "Te hablan demasiado rápido. ¿Qué dices?",
+  "explanation": "Wolniej = más despacio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wolniej, proszę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szybciej, proszę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na razie, proszę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

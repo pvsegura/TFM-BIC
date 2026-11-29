@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-teen",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 52,
+    "phase": "structure"
+  },
+  "prompt": "¿En qué terminan los números del 11 al 19?",
+  "explanation": "Jedenaście, dwanaście, trzynaście…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En -naście."
+      },
+      {
+        "id": "opt-b",
+        "text": "En -dzieści."
+      },
+      {
+        "id": "opt-c",
+        "text": "En -set."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

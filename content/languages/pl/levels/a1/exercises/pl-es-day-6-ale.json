@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-ale",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 27,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué indica la palabra ale?",
+  "explanation": "Ale = pero: después viene un contraste.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un contraste (pero)."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una causa (porque)."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una suma (también)."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-fix-age",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 53,
+    "phase": "structure"
+  },
+  "prompt": "Corrige: Jestem dwadzieścia lat.",
+  "explanation": "La edad: mam … lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam dwadzieścia lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem dwadzieścia lata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam dwadzieścia roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

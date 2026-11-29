@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-rodzenstwo",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 25,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Masz rodzeństwo?",
+  "explanation": "Rodzeństwo = hermanos y hermanas en general.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Tienes hermanos?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Tienes hijos?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Tienes padres?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

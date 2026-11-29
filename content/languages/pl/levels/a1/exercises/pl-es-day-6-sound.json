@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-sound",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 62,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena chleb?",
+  "explanation": "Al final la b se ensordece: [chlep].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[chlep]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[chleb] con b sonora"
+      },
+      {
+        "id": "opt-c",
+        "text": "[kleb]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

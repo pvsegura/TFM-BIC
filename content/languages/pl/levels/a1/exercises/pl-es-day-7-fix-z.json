@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-fix-z",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 55,
+    "phase": "structure"
+  },
+  "prompt": "Corrige: Jestem Meksyk.",
+  "explanation": "Origen: z + país.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem z Meksyku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem w Meksyk."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem de Meksyk."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

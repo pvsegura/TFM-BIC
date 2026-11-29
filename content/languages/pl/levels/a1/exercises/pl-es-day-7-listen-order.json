@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-listen-order",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 15,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Lucía?",
+  "explanation": "Poproszę herbatę z cytryną.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Té con limón."
+      },
+      {
+        "id": "opt-b",
+        "text": "Café con leche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una cerveza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

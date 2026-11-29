@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-culture",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 69,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿a qué hora suelen cenar los polacos?",
+  "explanation": "La kolacja, ligera, hacia las 19:00.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hacia las 19:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hacia las 23:00."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hacia las 16:00."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

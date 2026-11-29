@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-listen-morning",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿a qué hora se levanta Javier?",
+  "explanation": "Wstaję o siódmej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A las siete."
+      },
+      {
+        "id": "opt-b",
+        "text": "A las seis."
+      },
+      {
+        "id": "opt-c",
+        "text": "A las ocho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

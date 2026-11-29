@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-strategy",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 51,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué haces en la primera de las tres escuchas?",
+  "explanation": "Escuchas sin texto y te dices de qué va la conversación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Escucho sin texto y pienso de qué trata."
+      },
+      {
+        "id": "opt-b",
+        "text": "Leo la transcripción palabra por palabra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Traduzco cada palabra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

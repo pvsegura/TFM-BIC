@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-culture",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 68,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cuándo se toma a menudo el obiad, la comida principal, en Polonia?",
+  "explanation": "Por la tarde, después del trabajo, porque la jornada empieza pronto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por la tarde, después del trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "A medianoche."
+      },
+      {
+        "id": "opt-c",
+        "text": "A las diez de la mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

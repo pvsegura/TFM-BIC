@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-lubie",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 46,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Lubię ___.",
+  "explanation": "Lubię + acusativo: herbata → herbatę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "herbatę"
+      },
+      {
+        "id": "opt-b",
+        "text": "herbata"
+      },
+      {
+        "id": "opt-c",
+        "text": "herbaty"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

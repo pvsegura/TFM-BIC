@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-listen-room",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué número tiene la habitación?",
+  "explanation": "Pokój numer dwanaście.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "12"
+      },
+      {
+        "id": "opt-b",
+        "text": "20"
+      },
+      {
+        "id": "opt-c",
+        "text": "2"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

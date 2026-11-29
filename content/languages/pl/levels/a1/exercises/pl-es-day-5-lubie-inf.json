@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-lubie-inf",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 47,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo dices «me gusta leer»?",
+  "explanation": "Lubię + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lubię czytać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mi lubi czytać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lubię czytam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-6-bo",
+  "lessonId": "pl-es-day-6-listening",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 50,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa bo?",
+  "explanation": "Bo = porque.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Así que."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

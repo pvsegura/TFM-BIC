@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-match",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 29,
+    "phase": "connect"
+  },
+  "prompt": "Une cada frase con su traducción.",
+  "explanation": "Nie rozumiem = no entiendo; możesz powtórzyć? = ¿puedes repetir?",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Nie rozumiem.",
+        "right": "No entiendo."
+      },
+      {
+        "left": "Możesz powtórzyć?",
+        "right": "¿Puedes repetir?"
+      },
+      {
+        "left": "Co znaczy…?",
+        "right": "¿Qué significa…?"
+      },
+      {
+        "left": "Mówię trochę po polsku.",
+        "right": "Hablo un poco de polaco."
+      }
+    ]
+  }
+}

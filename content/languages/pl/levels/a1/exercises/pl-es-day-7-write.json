@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-write",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 84,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe tu propia versión de la conversación con Ola (8–10 réplicas): saludo, nombre, origen, trabajo, qué pides y despedida.",
+  "explanation": "Czy to miejsce jest wolne?, mam na imię…, jestem z…, pracuję w…, poproszę…, miło mi, na razie",
+  "configuration": {
+    "modelAnswer": "—Cześć! Czy to miejsce jest wolne? —Tak, proszę. —Jestem Ola. A ty? —Mam na imię Pablo. Jestem z Hiszpanii. —Gdzie pracujesz? —Pracuję w szkole. A ty? —W biurze. Chcesz coś do picia? —Tak, poproszę kawę. —Miło mi, Pablo! —Mnie też miło. Na razie!",
+    "checklist": ["saludo", "nombre y origen", "trabajo", "pedido", "despedida"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

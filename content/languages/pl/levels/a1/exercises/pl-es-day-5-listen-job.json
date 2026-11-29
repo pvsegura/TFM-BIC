@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-5-listen-job",
+  "lessonId": "pl-es-day-5-about-me",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde trabaja Ola?",
+  "explanation": "Pracuję w szkole. Jestem nauczycielką.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un colegio."
+      },
+      {
+        "id": "opt-b",
+        "text": "En una oficina."
+      },
+      {
+        "id": "opt-c",
+        "text": "En un hotel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

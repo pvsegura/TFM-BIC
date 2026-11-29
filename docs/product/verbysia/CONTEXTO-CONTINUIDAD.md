@@ -190,7 +190,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   lectura (12), auditiva (8, diálogos como transcripción), gramática (16), escritura (2) y oral (misión); 60 puntos, aprobado 60 %.
   El generador del Zeszyt imprime la hoja de examen (lecciones cuyo id termina en `-exam`: textos e instrucciones, sin los
   diálogos de la parte auditiva) en página nueva antes de las preguntas.
-- Libros A1: Podręcznik **186 páginas** y Zeszyt **166**. Objetivo: unas 170–190 y 160–180.
+- Libros A1: Podręcznik **202 páginas** y Zeszyt **170** (con la unidad 0 en plantilla PUENTE; el Podręcznik pasa del objetivo 170–190). Objetivo: unas 170–190 y 160–180.
 
 ### Polaco para hispanohablantes (pl-es)
 
@@ -228,13 +228,17 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
 - **Apéndices explicados en español:** vocabulario temático (15 categorías `es-*`, 389 entradas,
   `pl-es-vocabulary-a1.mjs`) y gramática (20 temas `pl-es-ref-*`, `pl-es-grammar-a1.mjs`).
   Los crucigramas de polaco mantienen Ą, Ę, Ł… (`CROSSWORD_KEEPS_LETTERS` en `book-i18n.mts`).
-- **Libros pl-es A1 (para Lulu):** Podręcznik **188 páginas** y Zeszyt **170**.
+- **Libros pl-es A1 (para Lulu):** Podręcznik **214 páginas** y Zeszyt **184** (con la unidad 0 nueva; por encima del objetivo 170–190 / 160–180).
 - **Repasos hechos** en los dos cursos: 1–3, 4–6 (con la 6B) y 7–9 (con la 9B), fase review; scripts
   `a1-review-*.mjs` y `pl-es-a1-review-*.mjs`. En español los repasos usan order desde 1000 para no chocar.
   La explicación de un ejercicio no puede coincidir con el texto de una opción (test de presentación).
 - **A1 completo en los dos cursos** (unidades 1–12 con plantilla PUENTE y repasos 1–3, 4–6, 7–9, 10–12).
 - Exámenes finales A1 hechos en los dos cursos (2026-11-29).
-- Siguiente: revisar la unidad 0 (reto de 7 días) con la plantilla y crear una unidad 0 para pl-es; después A2. Audio de los
+- **Unidad 0 (reto de 7 días)** (2026-11-29): en español, los 7 días `es-day-*` reestructurados con la plantilla PUENTE
+  compacta (imagen por día, tablas, pitfalls, sonido, cultura, misión, resumen) + 28 ejercicios nuevos (escucha, cultura,
+  escritura); unidad 0 = 140 ejercicios. En polaco, unidad 0 nueva `pl-es-day-1…7` (orders 1010–1070, gratis) generada por
+  `pl-es-a1-unit-0.mjs` (lecciones y 84 ejercicios). La página pública del reto sigue apuntando solo al curso de español.
+- Siguiente: A2 (o revisar si los libros A1 deben recortarse para quedar en 170–190 páginas). Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
 - Después: unidades 8–12 en los dos cursos (en español hay que reescribir las lecciones finas),

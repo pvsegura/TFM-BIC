@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-listen-week",
+  "lessonId": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto tiempo está Lucía en Cracovia?",
+  "explanation": "Jestem tu tydzień.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un mes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos días."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
