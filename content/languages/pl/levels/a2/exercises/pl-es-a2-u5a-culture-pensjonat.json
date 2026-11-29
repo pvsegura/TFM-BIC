@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-culture-pensjonat",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué es un pensjonat?",
+  "explanation": "Una pensión familiar, típica en la montaña y en la costa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una pensión familiar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una residencia de mayores."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un camping."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-reading-where",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿dónde está el hotel?",
+  "explanation": "Hotel jest w starej kamienicy, dziesięć minut pieszo od Wawelu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un edificio antiguo a diez minutos del Wawel."
+      },
+      {
+        "id": "opt-b",
+        "text": "En las afueras de Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Junto al aeropuerto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

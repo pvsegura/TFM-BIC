@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-reading-breakfast",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué había en el desayuno?",
+  "explanation": "Jajecznica, wędliny, sery, świeże pieczywo i domowe ciasto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Huevos revueltos, embutidos, quesos, pan y bizcocho casero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Churros con chocolate."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo café y tostadas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

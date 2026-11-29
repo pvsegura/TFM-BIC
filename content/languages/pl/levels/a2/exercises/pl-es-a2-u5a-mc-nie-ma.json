@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-mc-nie-ma",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«No hay agua caliente.» ¿Qué eliges?",
+  "explanation": "Nie ma + genitivo: ciepłej wody.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie ma ciepłej wody."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie jest ciepła woda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie działa ciepłej wody."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

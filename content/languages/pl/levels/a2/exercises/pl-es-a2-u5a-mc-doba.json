@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-mc-doba",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es la doba hotelowa?",
+  "explanation": "El «día de hotel»: normalmente de las 14:00 a las 12:00 del día siguiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El día de hotel, de 14:00 a 12:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "El desayuno del hotel."
+      },
+      {
+        "id": "opt-c",
+        "text": "La recepción por la noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

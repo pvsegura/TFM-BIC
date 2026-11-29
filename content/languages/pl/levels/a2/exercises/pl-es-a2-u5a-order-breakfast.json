@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-order-breakfast",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: ¿Está incluido el desayuno en el precio?",
+  "explanation": "Czy śniadanie + jest wliczone + w cenę?",
+  "configuration": {
+    "items": ["Czy", "śniadanie", "jest wliczone", "w cenę?"],
+    "joiner": " "
+  }
+}

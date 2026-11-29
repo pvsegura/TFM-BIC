@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-match-hotel",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra con su traducción.",
+  "explanation": "Ręcznik = toalla; poduszka = almohada.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "łóżko małżeńskie",
+        "right": "la cama de matrimonio"
+      },
+      {
+        "left": "poduszka",
+        "right": "la almohada"
+      },
+      {
+        "left": "ręcznik",
+        "right": "la toalla"
+      },
+      {
+        "left": "kaloryfer",
+        "right": "el radiador"
+      },
+      {
+        "left": "winda",
+        "right": "el ascensor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-listen-problem",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problemas hay en la habitación 214?",
+  "explanation": "Kaloryfer nie grzeje… łazienka nie jest zbyt czysta i brakuje jednego ręcznika… jest bardzo głośno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El radiador no calienta, el baño no está limpio, falta una toalla y hay ruido."
+      },
+      {
+        "id": "opt-b",
+        "text": "No hay agua caliente y no funciona la tele."
+      },
+      {
+        "id": "opt-c",
+        "text": "La habitación es pequeña y no tiene ventana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

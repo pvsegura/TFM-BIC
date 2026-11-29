@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-gap-dates",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa la reserva con ordinales en genitivo.",
+  "explanation": "Od + genitivo, do + genitivo: od dziesiątego do trzynastego marca.",
+  "configuration": {
+    "text": "Chciałbym pokój od ___ (10) do ___ (13) marca, na trzy ___.",
+    "gaps": [
+      {
+        "accepted": ["dziesiątego"]
+      },
+      {
+        "accepted": ["trzynastego"]
+      },
+      {
+        "accepted": ["noce"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-listen-price",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto cuesta en total la estancia?",
+  "explanation": "Trzysta pięćdziesiąt złotych za dobę… razem tysiąc pięćdziesiąt złotych.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "1050 esloti."
+      },
+      {
+        "id": "opt-b",
+        "text": "350 esloti."
+      },
+      {
+        "id": "opt-c",
+        "text": "1500 esloti."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-mc-brakuje",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Faltan dos almohadas.» ¿Qué frase es correcta?",
+  "explanation": "Brakuje no cambia; dos almohadas en genitivo: dwóch poduszek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Brakuje dwóch poduszek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Brakują dwie poduszki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Brakuje dwie poduszki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

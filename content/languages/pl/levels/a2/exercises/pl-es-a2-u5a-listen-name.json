@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-listen-name",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿a nombre de quién está la reserva?",
+  "explanation": "Na nazwisko Carmen García.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De la madre de Javier, Carmen García."
+      },
+      {
+        "id": "opt-b",
+        "text": "De Javier."
+      },
+      {
+        "id": "opt-c",
+        "text": "Del padre de Javier."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

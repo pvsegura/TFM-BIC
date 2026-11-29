@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-write-email",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe un correo a un hotel con una reserva: qué habitación, qué fechas, para cuántas personas, y haz dos preguntas (precio, desayuno, aparcamiento…).",
+  "explanation": "Comprueba: Dzień dobry, chciałbym / chciałabym zarezerwować…, od… do… (ordinales en genitivo), dla… osób, Czy…?, Pozdrawiam.",
+  "configuration": {
+    "modelAnswer": "Dzień dobry, chciałabym zarezerwować pokój dwuosobowy z dwoma łóżkami od czternastego do siedemnastego kwietnia, dla dwóch osób. Ile kosztuje doba? Czy śniadanie jest wliczone w cenę? Czy jest parking? Nazywam się Lucía Martínez. Z góry dziękuję. Pozdrawiam.",
+    "checklist": ["chciałbym / chciałabym", "fechas con ordinales", "dos preguntas", "despedida"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

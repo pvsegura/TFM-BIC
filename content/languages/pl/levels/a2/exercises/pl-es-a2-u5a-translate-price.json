@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-translate-price",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: ¿Cuánto cuesta la noche (doba)?",
+  "explanation": "Ile kosztuje doba?",
+  "configuration": {
+    "acceptedAnswers": ["Ile kosztuje doba?", "Ile kosztuje doba hotelowa?"],
+    "caseSensitive": false
+  }
+}

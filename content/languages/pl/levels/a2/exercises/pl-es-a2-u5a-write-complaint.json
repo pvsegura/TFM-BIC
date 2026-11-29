@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-write-complaint",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 370,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Estás en la recepción. Escribe qué dices: dos o tres problemas en la habitación y una petición amable.",
+  "explanation": "Przepraszam, mamy problem z pokojem…, nie działa…, brakuje + genitivo…, nie ma…, Czy mógłby pan / mogłaby pani…?",
+  "configuration": {
+    "modelAnswer": "Przepraszam, mam problem z pokojem numer 112. Klimatyzacja nie działa i jest bardzo gorąco. Poza tym brakuje poduszki, a prysznic jest brudny. Czy mógłby pan zmienić mi pokój? Bardzo dziękuję.",
+    "checklist": ["dos o tres problemas", "brakuje / nie ma", "petición amable"],
+    "minWords": 25,
+    "maxWords": 80
+  }
+}

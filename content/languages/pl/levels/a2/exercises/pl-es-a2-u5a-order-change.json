@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-order-change",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 21,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: ¿Podría usted (mujer) cambiarnos de habitación?",
+  "explanation": "Czy mogłaby pani + zmienić nam + pokój?",
+  "configuration": {
+    "items": ["Czy", "mogłaby pani", "zmienić nam", "pokój?"],
+    "joiner": " "
+  }
+}

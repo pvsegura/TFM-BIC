@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-listen-dates",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿para qué fechas es la reserva?",
+  "explanation": "Od trzeciego do szóstego stycznia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Del 3 al 6 de enero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Del 6 al 9 de enero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Del 3 al 6 de febrero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

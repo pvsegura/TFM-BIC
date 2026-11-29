@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-listen-room",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué habitación reserva Javier?",
+  "explanation": "Chciałbym zarezerwować pokój dwuosobowy… Z łóżkiem małżeńskim.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Doble con cama de matrimonio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Individual."
+      },
+      {
+        "id": "opt-c",
+        "text": "Doble con dos camas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

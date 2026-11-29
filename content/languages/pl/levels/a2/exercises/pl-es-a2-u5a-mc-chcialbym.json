@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-mc-chcialbym",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Javier llama al hotel. ¿Cómo empieza con más cortesía?",
+  "explanation": "Un hombre: chciałbym (condicional de cortesía).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chciałbym zarezerwować pokój."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chciałabym zarezerwować pokój."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chcę pokój."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

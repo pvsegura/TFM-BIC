@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-sound-spell",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 25,
+    "phase": "sound",
+    "lines": 1
+  },
+  "prompt": "Deletrea en polaco el apellido Pérez (nombres de las letras separados por comas).",
+  "explanation": "Pe, e z akcentem, er, e, zet.",
+  "configuration": {
+    "acceptedAnswers": ["pe, e z akcentem, er, e, zet", "pe e z akcentem er e zet"],
+    "caseSensitive": false
+  }
+}

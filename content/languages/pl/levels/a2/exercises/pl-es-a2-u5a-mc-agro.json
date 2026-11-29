@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-mc-agro",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es la agroturystyka?",
+  "explanation": "Alojarse en una casa de campo con una familia de agricultores.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dormir en una granja con una familia de agricultores."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un hotel de lujo en la ciudad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un camping en la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

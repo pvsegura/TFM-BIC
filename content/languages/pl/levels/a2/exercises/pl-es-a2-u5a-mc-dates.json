@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5a-mc-dates",
+  "lessonId": "pl-es-a2-unit-5-hotel",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «del 1 al 4 de mayo»?",
+  "explanation": "Ordinales en genitivo y el mes en genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "od pierwszego do czwartego maja"
+      },
+      {
+        "id": "opt-b",
+        "text": "od jeden do cztery maj"
+      },
+      {
+        "id": "opt-c",
+        "text": "od pierwszy do czwarty maja"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
