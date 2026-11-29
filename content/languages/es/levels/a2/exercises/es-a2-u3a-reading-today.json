@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-reading-today",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co autorka dziennika zrobiła dziś w południe?",
+  "explanation": "A mediodía he comido un bocadillo delante del ordenador.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zjadła kanapkę przy komputerze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poszła na siłownię."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zjadła obiad z siostrą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

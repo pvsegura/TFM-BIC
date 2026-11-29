@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-listen-sofia",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co mówi Sofía o swoich podróżach?",
+  "explanation": "Nunca he ido a Polonia. Este año casi no he viajado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nigdy nie była w Polsce i w tym roku prawie nie podróżowała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Była w Gdańsku w 2022 roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Często jeździ do Krakowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

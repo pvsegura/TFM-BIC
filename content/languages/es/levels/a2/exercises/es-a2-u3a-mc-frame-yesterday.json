@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-frame-yesterday",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Który czas pasuje? „Ayer ___ el tren de las ocho.”",
+  "explanation": "Ayer → ramka zamknięta → indefinido: perdí.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "perdí"
+      },
+      {
+        "id": "opt-b",
+        "text": "he perdido"
+      },
+      {
+        "id": "opt-c",
+        "text": "pierdo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-sound-question",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz Qué mañana z melodią wznoszącą się na końcu. Co to znaczy?",
+  "explanation": "Melodia wznosząca → pytanie: ¿Qué mañana? (który poranek?).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Który poranek?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co za poranek!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jaki piękny poranek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

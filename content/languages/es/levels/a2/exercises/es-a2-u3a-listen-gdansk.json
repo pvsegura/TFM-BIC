@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-listen-gdansk",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy Ola była ostatnio w Gdańsku i dlaczego?",
+  "explanation": "La última vez fui en 2022, a la boda de una amiga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W 2022 roku, na ślubie koleżanki."
+      },
+      {
+        "id": "opt-b",
+        "text": "W zeszłym miesiącu, służbowo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dziesięć lat temu, na wakacjach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

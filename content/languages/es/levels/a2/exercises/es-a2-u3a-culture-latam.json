@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-culture-latam",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak Meksykanin zwykle powie „dziś wstałem późno”?",
+  "explanation": "W Ameryce Łacińskiej o dzisiejszych zdarzeniach mówi się w indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hoy me levanté tarde."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hoy me he levantado tarde."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hoy me levantaba tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

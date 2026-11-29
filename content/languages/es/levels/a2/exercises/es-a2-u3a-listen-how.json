@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-listen-how",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Ola w końcu dotarła do biura?",
+  "explanation": "Al final he venido andando.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyszła pieszo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyjechała taksówką."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyjechała następnym autobusem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

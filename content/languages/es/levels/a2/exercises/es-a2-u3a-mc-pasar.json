@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-pasar",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Jak zapytać kolegę, który właśnie przyszedł z zabandażowaną ręką?",
+  "explanation": "Pasar w znaczeniu „stać się”: te ha pasado (dziś, przed chwilą).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué te ha pasado?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué has pasado?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué pasaste?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

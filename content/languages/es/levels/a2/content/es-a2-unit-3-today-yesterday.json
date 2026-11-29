@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 30,
+  "unit": 3,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 3A. ¿Qué te ha pasado? — dziś czy wczoraj: perfecto czy indefinido",
+  "description": "Opowiadasz o pechowym poranku i o dawnych podróżach, wybierając właściwy czas przeszły: esta mañana he perdido el autobús, ayer llegué tarde, ¿has estado en Gdańsk? — sí, fui en 2022 — kontrast pretérito perfecto i indefinido oraz wykrzyknienia ¡Qué mañana!, ¡Vaya!",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Spóźnienie i mail z Gdańska" },
+    {
+      "type": "explanation",
+      "text": "Jest wtorek, wpół do jedenastej. Ola wpada do biura spóźniona i zdyszana. Luis i Sofía pytają, co się stało, a potem rozmowa schodzi na wizytę klientów z Gdańska. Za pierwszym razem posłuchaj, dlaczego Ola się spóźniła. Za drugim zapisz, co przydarzyło się Luisowi wczoraj i kiedy Ola była ostatnio w Gdańsku. Za trzecim zwróć uwagę, kiedy rozmówcy mówią he perdido, he venido, a kiedy perdí, llegué, fui, estuve."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u3-late.png",
+      "alt": "Zdyszana młoda kobieta z torbą na ramieniu wbiega do biura; przy biurkach siedzą kolega i koleżanka, którzy patrzą na nią z uśmiechem."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Luis",
+          "text": "¡Ola, por fin! ¿Qué te ha pasado?",
+          "translation": "Ola, nareszcie! Co ci się stało?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Qué mañana! No ha sonado el despertador y me he levantado a las nueve.",
+          "translation": "Co za poranek! Budzik nie zadzwonił i wstałam o dziewiątej."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Luego he perdido el autobús, he esperado veinte minutos el siguiente… y al final he venido andando.",
+          "translation": "Potem uciekł mi autobus, czekałam dwadzieścia minut na następny… i w końcu przyszłam pieszo."
+        },
+        {
+          "speaker": "Luis",
+          "text": "¡Vaya! Tranquila, no pasa nada. A mí ayer me pasó algo parecido: perdí el tren de las ocho y llegué a las diez.",
+          "translation": "No proszę! Spokojnie, nic się nie stało. Mnie wczoraj przydarzyło się coś podobnego: uciekł mi pociąg o ósmej i dotarłem o dziesiątej."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Y la reunión de las nueve?",
+          "translation": "A zebranie o dziewiątej?"
+        },
+        {
+          "speaker": "Luis",
+          "text": "Empezaron sin mí, ¡y fue la reunión más corta del año!",
+          "translation": "Zaczęli beze mnie i to było najkrótsze zebranie w roku!"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Oye, ¿habéis visto el correo de los clientes de Gdańsk? Han confirmado el viaje.",
+          "translation": "Słuchajcie, widzieliście maila od klientów z Gdańska? Potwierdzili przyjazd."
+        },
+        {
+          "speaker": "Luis",
+          "text": "¡Estupendo! Ola, tú has estado en Gdańsk, ¿verdad?",
+          "translation": "Świetnie! Ola, ty byłaś w Gdańsku, prawda?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, muchas veces. La última vez fui en 2022, a la boda de una amiga. Estuve una semana.",
+          "translation": "Tak, wiele razy. Ostatni raz pojechałam tam w 2022 roku na ślub koleżanki. Byłam tydzień."
+        },
+        {
+          "speaker": "Luis",
+          "text": "Yo estuve en Polonia hace diez años, en Cracovia. Me encantó.",
+          "translation": "Ja byłem w Polsce dziesięć lat temu, w Krakowie. Bardzo mi się podobało."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Pues yo nunca he ido a Polonia. Este año casi no he viajado.",
+          "translation": "A ja nigdy nie byłam w Polsce. W tym roku prawie nigdzie nie jeździłam."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Ven conmigo en verano! Te enseño el Báltico.",
+          "translation": "Przyjedź ze mną latem! Pokażę ci Bałtyk."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Pechowe zdarzenia i reakcje" },
+    {
+      "type": "table",
+      "caption": "Co może pójść nie tak",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["no sonar el despertador", "budzik nie zadzwonił", "dormirse", "zaspać"],
+        [
+          "perder el autobús / el tren",
+          "spóźnić się na autobus / pociąg",
+          "llegar tarde",
+          "spóźnić się"
+        ],
+        ["esperar el autobús", "czekać na autobus", "ir / venir andando", "iść / przyjść pieszo"],
+        ["haber un atasco", "być korkiem", "estropearse (el coche)", "zepsuć się (samochód)"],
+        ["olvidar las llaves", "zapomnieć kluczy", "perder la cartera", "zgubić portfel"],
+        [
+          "mancharse la camisa",
+          "poplamić koszulę",
+          "quedarse sin batería",
+          "rozładować się (telefon)"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Jak zareagować",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["¿Qué te ha pasado? / ¿Qué te pasó?", "Co ci się stało?"],
+        ["¡Qué mañana! / ¡Qué día!", "Co za poranek! / Co za dzień!"],
+        ["¡Vaya!", "No proszę! Ojej!"],
+        ["¡Qué mala suerte!", "Ale pech!"],
+        ["¡No me digas!", "Nie mów!"],
+        ["Tranquilo / tranquila, no pasa nada.", "Spokojnie, nic się nie stało."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — PERDER el autobús to dosłownie „zgubić autobus”: po hiszpańsku autobus się traci jak portfel. Dlatego perder el tren to „spóźnić się na pociąg”, a nie „zgubić pociąg”. ATASCO pochodzi od atascar (zatkać): ulica jest zatkana jak rura. DORMIRSE to „zasnąć”, ale też „zaspać”: me he dormido = zaspałam. A ¡VAYA! to forma czasownika ir, która zgubiła znaczenie i została jako uniwersalne „no proszę!”, „ojej!”."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Perfecto czy indefinido? Ramka czasowa decyduje"
+    },
+    {
+      "type": "explanation",
+      "text": "W jednostkach 1 i 2 poznałeś dwa czasy przeszłe. Teraz zbierzmy reguły. Po polsku masz jeden czas przeszły (wstałam, spóźniłam się), więc wybór po hiszpańsku zależy od tego, w jakiej ramce czasowej mówisz. Jeśli ramka obejmuje teraźniejszość (hoy, esta mañana, esta semana, este año) albo całe życie bez daty (alguna vez, nunca, ya, todavía no) → pretérito perfecto. Jeśli ramka jest zamknięta i oddzielona od teraz (ayer, el lunes, la semana pasada, en 2022, hace diez años, la última vez) → indefinido."
+    },
+    {
+      "type": "table",
+      "caption": "Dwa czasy, dwie ramki",
+      "columns": ["Pretérito perfecto (ramka trwa)", "Pretérito indefinido (ramka zamknięta)"],
+      "rows": [
+        ["hoy, esta mañana, esta tarde", "ayer, anoche, anteayer"],
+        ["esta semana, este mes, este año", "la semana pasada, el mes pasado, el año pasado"],
+        ["alguna vez, nunca, muchas veces", "en 2022, en agosto, el 12 de mayo"],
+        ["ya, todavía no, últimamente", "hace diez años, hace dos días"],
+        ["Hoy he perdido el autobús.", "Ayer perdí el tren."],
+        ["¿Has estado en Gdańsk?", "La última vez fui en 2022."]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Byłam w Gdańsku wiele razy. Ostatni raz byłam tam w 2022 roku.",
+      "target": "He estado en Gdańsk muchas veces. La última vez estuve allí en 2022.",
+      "note": "Polski używa tego samego „byłam”. Hiszpański zmienia czas: doświadczenie bez daty → perfecto (he estado); konkretny raz z datą → indefinido (estuve, fui)."
+    },
+    {
+      "type": "explanation",
+      "text": "Typowy schemat rozmowy: pytanie o doświadczenie w pretérito perfecto otwiera temat, a szczegóły — kiedy, gdzie, z kim, jak było — opowiada się w indefinido, bo dotyczą konkretnej, zamkniętej chwili. —¿Has estado alguna vez en Polonia? —Sí, estuve en Cracovia hace diez años. Me encantó. Tak samo z dzisiejszymi zdarzeniami i wczorajszymi: Hoy he llegado tarde. — Pues yo ayer llegué a las diez."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Ayer he perdido el tren. / En 2022 he ido a Gdańsk. / Hace diez años he estado en Cracovia.",
+      "right": "Ayer perdí el tren. / En 2022 fui a Gdańsk. / Hace diez años estuve en Cracovia.",
+      "explanation": "Ayer, en + rok i hace + czas to zamknięte ramki: w centralnej Hiszpanii zawsze indefinido."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Hoy perdí el autobús. / Este año casi no viajé. (w Hiszpanii, w trwającym roku)",
+      "right": "Hoy he perdido el autobús. / Este año casi no he viajado.",
+      "explanation": "W normie centralnej Hiszpanii hoy, esta semana, este año idą z perfecto. Usłyszysz Hoy perdí… w Ameryce Łacińskiej, na Wyspach Kanaryjskich i w Galicji — tam to jest poprawne, ale ucz się jednej normy konsekwentnie."
+    },
+    {
+      "type": "explanation",
+      "text": "Pytanie o dziwne lub złe zdarzenie: ¿Qué te ha pasado? (dziś, przed chwilą) albo ¿Qué te pasó? (wczoraj, tamtego dnia). Pasar w tym znaczeniu działa jak gustar: me ha pasado algo raro (przydarzyło mi się coś dziwnego), ¿qué le pasó a Luis? Opowiadając pechową historię, łączysz zdarzenia słowami primero, luego, después, al final i wyjaśniasz przyczynę z porque albo como na początku zdania: Como no ha sonado el despertador, me he levantado tarde."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Qué has pasado? / ¿Qué pasaste ayer?",
+      "right": "¿Qué te ha pasado? / ¿Qué te pasó ayer?",
+      "explanation": "W znaczeniu „co ci się stało” pasar odmienia się w trzeciej osobie (ha pasado, pasó), a osobę pokazuje zaimek: te, le, me."
+    },
+    { "type": "section", "phase": "sound", "title": "Melodia wykrzyknień: ¡Qué mañana! ¡Vaya!" },
+    {
+      "type": "explanation",
+      "text": "Hiszpańskie wykrzyknienia mają wyraźną melodię: zaczynasz wysoko, mocno akcentujesz qué albo najważniejsze słowo i opadasz na końcu. ¡QUÉ ma-ña-na! ↘, ¡QUÉ ma-la SUER-te! ↘, ¡VA-ya! ↘. Polacy często mówią je zbyt płasko i wtedy brzmią obojętnie. Porównaj pytanie ¿Qué mañana? ↗ (który poranek?) z wykrzyknieniem ¡Qué mañana! ↘ (co za poranek!): te same słowa, inna melodia i inne znaki."
+    },
+    {
+      "type": "table",
+      "caption": "Wykrzyknienie czy pytanie?",
+      "columns": ["Zapis", "Melodia", "Znaczenie"],
+      "rows": [
+        ["¡Qué mañana!", "wysoko → w dół", "Co za poranek!"],
+        ["¿Qué mañana?", "w górę na końcu", "Który poranek?"],
+        ["¡Vaya!", "mocno na VA, w dół", "No proszę! Ojej!"],
+        ["¡No me digas!", "akcent na DI, w dół", "Nie mów!"],
+        ["¿No me dices nada?", "w górę na końcu", "Nic mi nie powiesz?"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Punktualność i dojazdy" },
+    {
+      "type": "reading",
+      "title": "Querido diario",
+      "paragraphs": [
+        "Martes, 14 de noviembre. Hoy ha sido un día de locos. Esta mañana me he dormido, he salido de casa sin desayunar y he llegado tarde a una reunión importante. Mi jefe no ha dicho nada, pero me ha mirado de una forma…",
+        "A mediodía he comido un bocadillo delante del ordenador y por la tarde he terminado el informe. Ahora estoy en el sofá, muy cansada, pero contenta: el informe está enviado.",
+        "Ayer fue diferente. Me levanté temprano, fui al gimnasio antes del trabajo y comí con mi hermana en un restaurante nuevo. Por la noche vimos una película y me acosté a las once.",
+        "Conclusión: mañana me levanto como ayer, no como hoy."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W życiu towarzyskim Hiszpanie są bardziej elastyczni co do godzin: na spotkanie ze znajomymi spóźnienie o dziesięć, piętnaście minut nikogo nie dziwi. W pracy, u lekarza czy w urzędzie oczekuje się jednak punktualności, a spóźnienie warto zapowiedzieć wiadomością: Llego en diez minutos, perdona.",
+        "W Walencji można dojechać do pracy autobusem miejskim, metrem, tramwajem albo rowerem miejskim — miasto jest płaskie i ma długie ścieżki rowerowe. W Madrycie i Barcelonie wiele osób dojeżdża codziennie pociągami podmiejskimi (Cercanías, Rodalies) i spędza w nich nawet godzinę.",
+        "Wyrażenia ¡Qué rollo! (ale nudy, ale męczarnia) i ¡Qué lío! (ale bałagan, ale zamieszanie) usłyszysz codziennie, gdy ktoś opowiada o pechowym dniu.",
+        "W Ameryce Łacińskiej i na Wyspach Kanaryjskich o dzisiejszych zdarzeniach mówi się zwykle w indefinido: Hoy me levanté tarde. Jeśli rozmawiasz z Meksykaninem czy Argentyńczykiem, nie poprawiaj go — to po prostu inna norma."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: dziś i wczoraj" },
+    {
+      "type": "mission",
+      "title": "Opowiedz o pechowym dniu i o dawnej podróży",
+      "steps": [
+        "Wymyśl albo przypomnij sobie pechowy poranek i opowiedz go w perfecto: Esta mañana… he perdido…, he llegado…",
+        "Porównaj go z wczorajszym dniem w indefinido: Ayer, en cambio, me levanté…, llegué…",
+        "Zareaguj na historię kolegi: ¡Vaya! ¡Qué mala suerte! Tranquilo, no pasa nada.",
+        "Zadaj pytanie o doświadczenie (¿Has estado alguna vez en…?) i odpowiedz szczegółami w indefinido: Sí, fui en…, estuve…",
+        "Napisz krótki wpis do dziennika jak w czytance: Hoy… / Ayer…",
+        "Nagraj wykrzyknienia ¡Qué mañana!, ¡Vaya!, ¡No me digas! z wyraźną opadającą melodią."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¿Qué te ha pasado?", "translation": "Co ci się stało? (dziś)" },
+        {
+          "text": "Esta mañana he perdido el autobús.",
+          "translation": "Dziś rano uciekł mi autobus."
+        },
+        {
+          "text": "Ayer perdí el tren y llegué a las diez.",
+          "translation": "Wczoraj uciekł mi pociąg i dotarłem o dziesiątej."
+        },
+        {
+          "text": "¿Has estado en Gdańsk? — Sí, fui en 2022.",
+          "translation": "Byłeś w Gdańsku? — Tak, byłem w 2022 roku."
+        },
+        {
+          "text": "Estuve en Cracovia hace diez años.",
+          "translation": "Byłem w Krakowie dziesięć lat temu."
+        },
+        {
+          "text": "Este año casi no he viajado.",
+          "translation": "W tym roku prawie nigdzie nie jeździłam."
+        },
+        { "text": "¡Vaya! ¡Qué mala suerte!", "translation": "Ojej! Ale pech!" },
+        { "text": "Tranquila, no pasa nada.", "translation": "Spokojnie, nic się nie stało." }
+      ],
+      "canDo": [
+        "wybrać czas przeszły według ramki: hoy / este año → perfecto, ayer / en 2022 → indefinido",
+        "zapytać o doświadczenie w perfecto i opowiedzieć szczegóły w indefinido",
+        "opowiedzieć o pechowym poranku i porównać go z wczorajszym dniem",
+        "zapytać, co się stało: ¿qué te ha pasado? / ¿qué te pasó?",
+        "zareagować: ¡Vaya!, ¡Qué mala suerte!, ¡No me digas!",
+        "wymówić wykrzyknienia z hiszpańską melodią"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-listen-luis",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co przydarzyło się Luisowi wczoraj?",
+  "explanation": "Ayer perdí el tren de las ocho y llegué a las diez.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uciekł mu pociąg i dotarł o dziesiątej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaspał i nie przyszedł."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zgubił klucze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-perder",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy He perdido el tren?",
+  "explanation": "Perder el tren = nie zdążyć na pociąg (pociąg odjechał bez ciebie).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spóźniłem się na pociąg."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zgubiłem się w pociągu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zgubiłem bilet na pociąg."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

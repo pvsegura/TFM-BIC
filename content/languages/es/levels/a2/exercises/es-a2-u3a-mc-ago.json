@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-ago",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne w Hiszpanii?",
+  "explanation": "Hace + czas → indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hace diez años estuve en Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hace diez años he estado en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "He estado en Cracovia hace diez años ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

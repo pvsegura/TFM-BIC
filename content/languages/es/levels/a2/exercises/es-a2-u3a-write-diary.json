@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-write-diary",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz wpis do dziennika jak w czytance: co się dziś wydarzyło (perfecto) i jak wyglądał wczorajszy dzień (indefinido).",
+  "explanation": "Sprawdź: hoy / esta mañana / esta tarde + he…; ayer / anoche + indefinido; łączniki primero, luego, al final.",
+  "configuration": {
+    "modelAnswer": "Hoy ha sido un día muy largo. Esta mañana he tenido tres reuniones y no he comido hasta las cuatro. Por la tarde he ido al médico y he vuelto a casa a las ocho. Ayer, en cambio, fue un día tranquilo: trabajé desde casa, salí a correr y cené con mis padres.",
+    "checklist": ["dziś w perfecto", "wczoraj w indefinido", "co najmniej sześć czasowników"],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-sound-vaya",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w ¡Vaya!?",
+  "explanation": "Na pierwszą sylabę: VA-ya, z opadającą melodią.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na VA."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na YA."
+      },
+      {
+        "id": "opt-c",
+        "text": "Równo na obu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

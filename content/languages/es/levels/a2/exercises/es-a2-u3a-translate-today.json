@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-translate-today",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Dziś rano spóźniłam się na autobus.",
+  "explanation": "Esta mañana he perdido el autobús.",
+  "configuration": {
+    "acceptedAnswers": ["Esta mañana he perdido el autobús.", "He perdido el autobús esta mañana."],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-gap-story",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij historię z dzisiejszego poranka (perfecto).",
+  "explanation": "Dzisiejsze zdarzenia → he + imiesłów; zwrotne: me he…",
+  "configuration": {
+    "text": "Esta mañana ___ (yo, dormirse), ___ (yo, salir) sin desayunar y ___ (yo, llegar) tarde.",
+    "gaps": [
+      {
+        "accepted": ["me he dormido"]
+      },
+      {
+        "accepted": ["he salido"]
+      },
+      {
+        "accepted": ["he llegado"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

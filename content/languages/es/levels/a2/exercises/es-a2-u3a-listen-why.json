@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-listen-why",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola wstała o dziewiątej?",
+  "explanation": "No ha sonado el despertador y me he levantado a las nueve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Budzik nie zadzwonił."
+      },
+      {
+        "id": "opt-b",
+        "text": "Była chora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracowała w nocy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-gap-contrast",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: perfecto albo indefinido.",
+  "explanation": "Hoy, este año → perfecto; ayer, en 2022, hace diez años → indefinido.",
+  "configuration": {
+    "text": "Hoy ___ (yo, llegar) tarde. Ayer ___ (yo, llegar) a las ocho. En 2022 ___ (yo, ir) a Gdańsk. Este año no ___ (yo, viajar) mucho.",
+    "gaps": [
+      {
+        "accepted": ["he llegado"]
+      },
+      {
+        "accepted": ["llegué"]
+      },
+      {
+        "accepted": ["fui"]
+      },
+      {
+        "accepted": ["he viajado"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

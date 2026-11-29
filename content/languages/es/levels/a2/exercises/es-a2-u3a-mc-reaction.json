@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-reaction",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Kolega mówi: He perdido la cartera con todos mis documentos. Jak reagujesz?",
+  "explanation": "Na pecha reaguje się ¡Qué mala suerte! albo ¡Vaya!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Qué mala suerte!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué envidia!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Qué bien!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

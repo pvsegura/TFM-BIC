@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-frame-today",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Który czas pasuje? „Esta mañana ___ el autobús.”",
+  "explanation": "Esta mañana → ramka trwa → perfecto: he perdido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "he perdido"
+      },
+      {
+        "id": "opt-b",
+        "text": "perdí"
+      },
+      {
+        "id": "opt-c",
+        "text": "perdo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

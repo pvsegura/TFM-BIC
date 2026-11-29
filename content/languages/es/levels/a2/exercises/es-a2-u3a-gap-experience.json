@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-gap-experience",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rozmowę: pytanie o doświadczenie i szczegóły.",
+  "explanation": "¿Has estado…? (perfecto) — Sí, estuve… hace… (indefinido).",
+  "configuration": {
+    "text": "—¿___ (tú, estar) alguna vez en Polonia? —Sí, ___ (yo, estar) en Cracovia hace diez años y me ___ (encantar).",
+    "gaps": [
+      {
+        "accepted": ["Has estado"]
+      },
+      {
+        "accepted": ["estuve"]
+      },
+      {
+        "accepted": ["encantó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-ta-word-traffic",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "connect",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: korek (na ulicy).",
+  "explanation": "El atasco.",
+  "configuration": {
+    "acceptedAnswers": ["el atasco", "atasco", "un atasco"],
+    "caseSensitive": false
+  }
+}

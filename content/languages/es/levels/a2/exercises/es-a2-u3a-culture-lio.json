@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-culture-lio",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co znaczy ¡Qué lío!?",
+  "explanation": "Ale bałagan, ale zamieszanie!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ale zamieszanie!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ale nudy!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ale szczęście!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

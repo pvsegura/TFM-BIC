@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3a-mc-this-year",
+  "lessonId": "es-a2-unit-3-today-yesterday",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie odpowiada normie centralnej Hiszpanii?",
+  "explanation": "Este año → ramka trwa → perfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Este año casi no he viajado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Este año casi no viajé ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Este año casi no viajaba."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
