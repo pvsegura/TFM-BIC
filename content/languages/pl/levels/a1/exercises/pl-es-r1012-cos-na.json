@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-cos-na",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 13030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 47,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. En la farmacia: «¿Hay algo para el dolor de cabeza?»",
+  "explanation": "Coś na + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy jest coś na ból głowy?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy jest coś dla bólu głowy?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy jest coś od ból głowy?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

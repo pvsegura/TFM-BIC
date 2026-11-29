@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-mam-jestem",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 13000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 44,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. ¿Qué frase es correcta?",
+  "explanation": "Mieć + acusativo (gorączkę); być + adjetivo (chory).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam gorączkę i jestem chory."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem gorączka i mam chory."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam gorączka i jestem chory."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

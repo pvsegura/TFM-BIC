@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-numbers",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 12980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 42,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa con la forma correcta.",
+  "explanation": "2–4: godziny, bilety; 5+: minut, biletów.",
+  "configuration": {
+    "text": "Podróż trwa dwie ___ (godzina) i dziesięć ___ (minuta).",
+    "gaps": [
+      {
+        "accepted": ["godziny"]
+      },
+      {
+        "accepted": ["minut"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-bierze-sie",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 13040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. ¿Qué frase es correcta?",
+  "explanation": "Bierze się (singular) + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bierze się jedną tabletkę rano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bierze się jedna tabletka rano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Biorą się jedną tabletkę rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

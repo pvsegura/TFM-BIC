@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-wysiadz",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 36,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Dile a un amigo: «Bájate en la siguiente parada».",
+  "explanation": "Imperativo perfectivo: wysiądź.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wysiądź na następnym przystanku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wysiadasz na następnym przystanku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wysiąść na następnym przystanku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

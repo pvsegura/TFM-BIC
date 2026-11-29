@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-hotel",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 13090,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. ¿Cómo reservas una habitación individual?",
+  "explanation": "Chciałbym / chciałabym + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chciałbym zarezerwować pokój jednoosobowy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chcę rezerwuję pokój jednoosobowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chciałbym rezerwacja pokój jednoosobowy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

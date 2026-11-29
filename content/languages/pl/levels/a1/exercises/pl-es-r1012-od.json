@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-r1012-od",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 13010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 45,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. ¿Cómo se dice «desde hace dos días»?",
+  "explanation": "Od + genitivo: od dwóch dni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "od dwóch dni"
+      },
+      {
+        "id": "opt-b",
+        "text": "od dwa dni"
+      },
+      {
+        "id": "opt-c",
+        "text": "dwa dni temu od"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
