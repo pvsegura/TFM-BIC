@@ -260,9 +260,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     y `pl-es-a2-unit-3-trip` (order 1035, Wrocław + lectura Mazury), 36 ejercicios cada una; repasos `es-a2-r13-*`
     (order 1000+) y `pl-es-a2-r13-*` (order 9900+), 24 cada uno. Libros A2: es 50 / 48, pl-es 52 / 48 páginas.
   - Unidad 4A escrita en los dos: `es-a2-unit-4-childhood` (order 40, imperfecto) y `pl-es-a2-unit-4-childhood`
-    (order 1040, imperfectivo de costumbre, nie było), 37 y 36 ejercicios. **Faltan las imágenes** `a2-u4-childhood.png`
-    y `a2-pl-u4-childhood.png` (prompts en `content/images/plan.json`; las aporta el usuario). Sin ellas la validación
-    falla: no subir hasta tenerlas.
+    (order 1040, imperfectivo de costumbre, nie było), 37 y 36 ejercicios. Imágenes aportadas por el usuario (fotos en color,
+    `source: "own"` en credits.json).
   - Siguiente: unidad 4B (antes y ahora).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
