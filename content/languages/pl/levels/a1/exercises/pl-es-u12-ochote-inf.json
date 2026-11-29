@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-ochote-inf",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Con infinitivo, sin na.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Masz ochotę iść na spacer?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Masz ochotę na iść na spacer?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Masz ochotę na idziesz na spacer?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

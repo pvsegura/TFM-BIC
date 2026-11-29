@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-listen-sunday",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué harán el domingo?",
+  "explanation": "Chodźmy do Europejskiego Centrum Solidarności, a potem kupimy bursztyn.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Museo de Solidaridad y comprar ámbar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir en barco a Gdynia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Esquiar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

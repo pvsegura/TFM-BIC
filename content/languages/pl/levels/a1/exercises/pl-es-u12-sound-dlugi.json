@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-sound-dlugi",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena aproximadamente Długi Targ?",
+  "explanation": "Ł suena como una u breve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[DWU-gi targ]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[DLU-gi targ]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[du-GI targ]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

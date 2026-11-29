@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-ochote-na",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 10,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo le preguntas a un amigo si le apetece un café?",
+  "explanation": "Masz ochotę na + acusativo: na kawę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Masz ochotę na kawę?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Masz ochotę kawa?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Masz ochotę na kawa?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

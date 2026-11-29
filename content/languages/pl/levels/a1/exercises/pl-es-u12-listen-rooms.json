@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-listen-rooms",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué reserva Javier?",
+  "explanation": "Dwa pokoje jednoosobowe na weekend.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos habitaciones individuales."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una habitación doble."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un apartamento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

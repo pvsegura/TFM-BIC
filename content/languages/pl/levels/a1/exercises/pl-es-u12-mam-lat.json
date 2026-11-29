@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-mam-lat",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «tengo treinta años»?",
+  "explanation": "La edad va con mieć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam trzydzieści lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem trzydzieści lat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam trzydzieści roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

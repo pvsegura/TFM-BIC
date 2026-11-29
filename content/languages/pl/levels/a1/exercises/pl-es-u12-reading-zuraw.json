@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-reading-zuraw",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué es el Żuraw?",
+  "explanation": "Dawny dźwig portowy nad Motławą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una antigua grúa del puerto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una iglesia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un museo de ámbar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

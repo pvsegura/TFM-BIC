@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-listen-weather",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tiempo hará?",
+  "explanation": "Będzie słonecznie, ale tylko osiem stopni i będzie wiało.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sol, ocho grados y viento."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lluvia y doce grados."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nieve y dos bajo cero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-moze",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Może ___ pociągiem do Sopotu?",
+  "explanation": "Może + futuro perfectivo (nosotros): pojedziemy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pojedziemy"
+      },
+      {
+        "id": "opt-b",
+        "text": "pójdziemy"
+      },
+      {
+        "id": "opt-c",
+        "text": "jechać"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

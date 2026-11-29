@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-order-booking",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "ordering",
+  "status": "published",
+  "order": 12300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Quería reservar una habitación doble.",
+  "explanation": "Chciałbym + zarezerwować + pokój dwuosobowy.",
+  "configuration": {
+    "items": ["Chciałbym", "zarezerwować", "pokój", "dwuosobowy."],
+    "joiner": " "
+  }
+}

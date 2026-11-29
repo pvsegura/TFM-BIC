@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-chodzmy",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Propón a tus amigos ir andando al museo: «¡Vamos al museo!»",
+  "explanation": "Imperativo de «nosotros»: chodź + -my.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chodźmy do muzeum!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jedźmy do muzeum!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Chodzimy do muzeum?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-wezcie",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Kasia a Javier y Lucía (wy): «¡Coged chaquetas de abrigo!»",
+  "explanation": "Imperativo de wy: weź + -cie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Weźcie ciepłe kurtki!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Weź ciepłe kurtki!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bierzecie ciepłe kurtki!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

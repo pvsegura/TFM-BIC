@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-listen-saturday",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué harán el sábado por la mañana?",
+  "explanation": "Pójdziemy na Długi Targ i zobaczymy fontannę Neptuna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Irán al Długi Targ a ver la fuente de Neptuno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Irán a la playa de Sopot."
+      },
+      {
+        "id": "opt-c",
+        "text": "Visitarán un museo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-reading-trojmiasto",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué ciudades forman el Trójmiasto?",
+  "explanation": "Gdańsk, Sopot i Gdynia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdańsk, Sopot y Gdynia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdańsk, Cracovia y Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sopot, Poznań y Toruń."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

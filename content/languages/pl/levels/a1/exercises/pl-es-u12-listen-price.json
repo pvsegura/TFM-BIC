@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-listen-price",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto cuesta cada habitación?",
+  "explanation": "Trzysta złotych za dobę za pokój.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "300 złotys por noche."
+      },
+      {
+        "id": "opt-b",
+        "text": "130 złotys por noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "300 złotys por todo el fin de semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

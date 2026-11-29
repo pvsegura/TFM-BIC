@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-isc-jechac",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "En vehículo, jechać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jadę do Gdańska pociągiem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Idę do Gdańska pociągiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chodzę do Gdańska pociąg."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

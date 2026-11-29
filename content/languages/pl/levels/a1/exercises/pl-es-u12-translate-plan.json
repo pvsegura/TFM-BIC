@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-translate-plan",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 12420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: El sábado iremos en tren a Sopot.",
+  "explanation": "W sobotę pojedziemy pociągiem do Sopotu.",
+  "configuration": {
+    "acceptedAnswers": [
+      "W sobotę pojedziemy pociągiem do Sopotu.",
+      "W sobotę pojedziemy do Sopotu pociągiem.",
+      "W sobotę jedziemy pociągiem do Sopotu."
+    ],
+    "caseSensitive": false
+  }
+}

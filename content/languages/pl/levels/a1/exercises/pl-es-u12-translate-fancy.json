@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-translate-fancy",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 12400,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco a un amigo: ¿Te apetece ir a la playa?",
+  "explanation": "Masz ochotę iść na plażę?",
+  "configuration": {
+    "acceptedAnswers": [
+      "Masz ochotę iść na plażę?",
+      "Masz ochotę pójść na plażę?",
+      "Masz ochotę na plażę?"
+    ],
+    "caseSensitive": false
+  }
+}

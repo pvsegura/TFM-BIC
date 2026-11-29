@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-reading-westerplatte",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 12370,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué empezó en Westerplatte?",
+  "explanation": "Tam zaczęła się druga wojna światowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La Segunda Guerra Mundial."
+      },
+      {
+        "id": "opt-b",
+        "text": "El sindicato Solidaridad."
+      },
+      {
+        "id": "opt-c",
+        "text": "La Liga Hanseática."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

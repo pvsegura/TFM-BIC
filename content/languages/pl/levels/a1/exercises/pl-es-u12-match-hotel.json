@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-u12-match-hotel",
+  "lessonId": "pl-es-unit-12-weekend",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 12170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra con su traducción.",
+  "explanation": "Za dobę = por noche (día de hotel); zameldowanie = la entrada (check-in).",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "pokój dwuosobowy",
+        "right": "la habitación doble"
+      },
+      {
+        "left": "zameldowanie",
+        "right": "la entrada (check-in)"
+      },
+      {
+        "left": "wymeldowanie",
+        "right": "la salida (check-out)"
+      },
+      {
+        "left": "winda",
+        "right": "el ascensor"
+      },
+      {
+        "left": "z widokiem na morze",
+        "right": "con vistas al mar"
+      },
+      {
+        "left": "za dobę",
+        "right": "por noche"
+      }
+    ]
+  }
+}
