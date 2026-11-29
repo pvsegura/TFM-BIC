@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-mc-habia",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Había się nie odmienia: había muchos niños.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Había muchos niños en la calle."
+      },
+      {
+        "id": "opt-b",
+        "text": "Habían muchos niños en la calle."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hubían muchos niños en la calle."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

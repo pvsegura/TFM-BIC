@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-gap-irregular",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy ser, ir i ver.",
+  "explanation": "Ser → éramos; ir → íbamos; ver → veíamos.",
+  "configuration": {
+    "text": "De niños ___ (ser) muy traviesos. Todos los veranos ___ (ir) al pueblo y por la noche ___ (ver) las estrellas.",
+    "gaps": [
+      {
+        "accepted": ["éramos"]
+      },
+      {
+        "accepted": ["íbamos"]
+      },
+      {
+        "accepted": ["veíamos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

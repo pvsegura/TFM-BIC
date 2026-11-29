@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-reading-night",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co robili dorośli wieczorami?",
+  "explanation": "Los mayores sacaban las sillas a la calle y hablaban hasta muy tarde.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wystawiali krzesła na ulicę i rozmawiali."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oglądali telewizję."
+      },
+      {
+        "id": "opt-c",
+        "text": "Grali w karty w barze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

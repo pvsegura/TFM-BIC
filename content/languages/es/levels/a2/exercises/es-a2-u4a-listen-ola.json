@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-listen-ola",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie Ola spędzała lato jako dziecko?",
+  "explanation": "Todos los veranos iba al campo, a casa de mi abuela.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na wsi u babci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nad morzem w Gdańsku."
+      },
+      {
+        "id": "opt-c",
+        "text": "W Hiszpanii."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

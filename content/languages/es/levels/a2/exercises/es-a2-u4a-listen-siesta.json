@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-listen-siesta",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Javier myślał o sjeście?",
+  "explanation": "Mi madre nos obligaba a dormir la siesta. ¡Yo odiaba la siesta!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nienawidził jej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bardzo ją lubił."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nigdy jej nie miał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

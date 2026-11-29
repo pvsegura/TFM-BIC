@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-culture-holidays",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak długo trwają hiszpańskie wakacje szkolne?",
+  "explanation": "Około dwóch i pół miesiąca: od drugiej połowy czerwca do września.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około dwóch i pół miesiąca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Miesiąc."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cztery miesiące."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

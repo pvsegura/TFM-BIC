@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-reading-merienda",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co dzieci jadły na podwieczorek?",
+  "explanation": "A las cinco merendábamos pan con chocolate en casa de mi abuela.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chleb z czekoladą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Owoce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lody."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

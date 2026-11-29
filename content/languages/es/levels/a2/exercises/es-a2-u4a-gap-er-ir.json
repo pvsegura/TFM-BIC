@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-gap-er-ir",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto czasowników na -er i -ir.",
+  "explanation": "-ía, -ías, -ía, -íamos, -íais, -ían.",
+  "configuration": {
+    "text": "Mi abuela ___ (vivir) en el campo y ___ (tener) gallinas. ¿Tú ___ (comer) mucho dulce de niño?",
+    "gaps": [
+      {
+        "accepted": ["vivía"]
+      },
+      {
+        "accepted": ["tenía"]
+      },
+      {
+        "accepted": ["comías"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

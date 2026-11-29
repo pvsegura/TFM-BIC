@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-mc-habit-event",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu użyjesz imperfecto?",
+  "explanation": "Nawyk (todos los veranos) → imperfecto; jedno zdarzenie z datą → indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todos los veranos … al pueblo."
+      },
+      {
+        "id": "opt-b",
+        "text": "En 2010 … a Italia una vez."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ayer … al cine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

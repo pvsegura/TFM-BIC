@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-mc-gafas",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Jak powiesz „nosiłem okulary”?",
+  "explanation": "Okulary się „nosi” czasownikiem llevar: llevaba gafas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevaba gafas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tenía gafas puestas siempre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Portaba gafas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

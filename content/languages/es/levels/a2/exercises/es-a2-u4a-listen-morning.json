@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-listen-morning",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola robiła rano na wsi?",
+  "explanation": "Por la mañana ayudaba a mi abuela con las gallinas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pomagała babci przy kurach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pływała w jeziorze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Oglądała telewizję."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

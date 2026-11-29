@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-mc-soler",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "„Zwykle chodziliśmy na plażę.” Co wybierasz?",
+  "explanation": "Soler + bezokolicznik, bez przyimka: solíamos ir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solíamos ir a la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solíamos a ir a la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solimos ir a la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

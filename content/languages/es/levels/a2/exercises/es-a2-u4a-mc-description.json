@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-mc-description",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Jako dziecko byłam bardzo nieśmiała.” Co wybierasz?",
+  "explanation": "Opis charakteru w przeszłości → imperfecto: era.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De pequeña era muy tímida."
+      },
+      {
+        "id": "opt-b",
+        "text": "De pequeña fui muy tímida."
+      },
+      {
+        "id": "opt-c",
+        "text": "De pequeña he sido muy tímida."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

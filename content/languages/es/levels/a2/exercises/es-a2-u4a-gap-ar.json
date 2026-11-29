@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-gap-ar",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto czasowników na -ar.",
+  "explanation": "-aba, -abas, -aba, -ábamos, -abais, -aban.",
+  "configuration": {
+    "text": "De pequeña ___ (yo, nadar) en el lago y mis primos ___ (jugar) al fútbol. Nosotros ___ (merendar) a las cinco.",
+    "gaps": [
+      {
+        "accepted": ["nadaba"]
+      },
+      {
+        "accepted": ["jugaban"]
+      },
+      {
+        "accepted": ["merendábamos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

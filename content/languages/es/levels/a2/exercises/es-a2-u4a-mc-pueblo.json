@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-mc-pueblo",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Co w tym kontekście znaczy el pueblo?",
+  "explanation": "Rodzinne miasteczko albo wieś, często dziadków.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rodzinne miasteczko, wieś."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lud, naród."
+      },
+      {
+        "id": "opt-c",
+        "text": "Stolica prowincji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

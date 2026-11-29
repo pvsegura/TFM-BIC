@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4a-culture-castaneras",
+  "lessonId": "es-a2-unit-4-childhood",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: kim są castañeras?",
+  "explanation": "Sprzedawcy pieczonych kasztanów na ulicy zimą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sprzedawcy pieczonych kasztanów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tancerki flamenco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nauczycielki w przedszkolu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
