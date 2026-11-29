@@ -31,7 +31,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   (autodefinidos), vocabulario temático, tablas de conjugación, verbos irregulares, pronombres y
   derivaciones.
 - **Imágenes (desde 2026-11-29): NO usar la API de Gemini ni ninguna API de pago.** Dar al usuario el prompt y la ruta
-  (`content/images/<asset>.png`) y él aporta la imagen. Las ilustraciones no deben contener texto, mapas ni
+  (`content/images/<asset>.png`) y él aporta la imagen. Estilo elegido: dibujo de línea en blanco y negro, tipo libro
+  para colorear (como las unidades 1–3). Las ilustraciones no deben contener texto, mapas ni
   carteles.
 - **Subir (push):** solo cuando el usuario lo diga explícitamente en ese turno («sube con
   --no-verify»). La autorización no se arrastra a turnos siguientes. Hace falta `--no-verify`
