@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-mc-wlasnie",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase significa «Acabo de llegar a casa» (habla una mujer)?",
+  "explanation": "Acabo de + infinitivo = właśnie + pasado perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Właśnie wróciłam do domu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Właśnie wrócę do domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Właśnie wracam do domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

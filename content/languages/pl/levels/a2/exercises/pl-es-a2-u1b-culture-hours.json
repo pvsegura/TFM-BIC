@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-culture-hours",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué horario tienen muchas oficinas en Polonia?",
+  "explanation": "De ocho a cuatro, con una pausa corta para comer algo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De 8:00 a 16:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "De 10:00 a 19:00 con siesta."
+      },
+      {
+        "id": "opt-c",
+        "text": "De 9:00 a 14:00 y de 17:00 a 20:00."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

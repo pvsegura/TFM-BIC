@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-gap-imperfective",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el imperfectivo: actividad o repetición (habla un hombre).",
+  "explanation": "Dzwoniłem dwa razy (sin éxito); pracowałem toda la semana; wstawałem cada día.",
+  "configuration": {
+    "text": "___ (dzwonić) dwa razy, ale było zajęte. W tym tygodniu dużo ___ (pracować). Codziennie ___ (wstawać) o szóstej.",
+    "gaps": [
+      {
+        "accepted": ["Dzwoniłem"]
+      },
+      {
+        "accepted": ["pracowałem"]
+      },
+      {
+        "accepted": ["wstawałem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

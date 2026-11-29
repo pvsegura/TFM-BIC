@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-translate-left",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 69,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla una mujer): Hoy he salido del trabajo a las cuatro.",
+  "explanation": "Dziś wyszłam z pracy o szesnastej.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Dziś wyszłam z pracy o szesnastej.",
+      "Dzisiaj wyszłam z pracy o szesnastej.",
+      "Dziś wyszłam z pracy o czwartej."
+    ],
+    "caseSensitive": false
+  }
+}

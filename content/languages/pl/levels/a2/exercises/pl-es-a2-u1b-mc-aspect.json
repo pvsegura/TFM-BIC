@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-mc-aspect",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "El correo ya está terminado y enviado. ¿Qué dices?",
+  "explanation": "Resultado → perfectivo: napisałem, wysłałem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Już napisałem i wysłałem maila."
+      },
+      {
+        "id": "opt-b",
+        "text": "Już pisałem i wysyłałem maila."
+      },
+      {
+        "id": "opt-c",
+        "text": "Już piszę i wysyłam maila."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

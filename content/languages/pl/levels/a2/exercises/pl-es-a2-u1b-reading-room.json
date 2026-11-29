@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-reading-room",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿para cuándo ha reservado Javier la sala?",
+  "explanation": "Zarezerwowałem salę na poniedziałek na dziesiątą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para el lunes a las diez."
+      },
+      {
+        "id": "opt-b",
+        "text": "Para el viernes a las cuatro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para el martes a las nueve."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

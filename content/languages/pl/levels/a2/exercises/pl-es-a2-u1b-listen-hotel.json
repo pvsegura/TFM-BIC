@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-listen-hotel",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Javier todavía no ha reservado el hotel?",
+  "explanation": "Dzwoniłem dwa razy, ale ciągle zajęte.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El teléfono siempre comunica."
+      },
+      {
+        "id": "opt-b",
+        "text": "El hotel está lleno."
+      },
+      {
+        "id": "opt-c",
+        "text": "La jefa no ha decidido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-match-office",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Une cada expresión con su traducción.",
+  "explanation": "Wysłać = enviar; podpisać = firmar; termin = el plazo.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "wysłać maila",
+        "right": "enviar un correo"
+      },
+      {
+        "left": "podpisać umowę",
+        "right": "firmar un contrato"
+      },
+      {
+        "left": "wydrukować dokument",
+        "right": "imprimir un documento"
+      },
+      {
+        "left": "termin",
+        "right": "el plazo"
+      },
+      {
+        "left": "zebranie",
+        "right": "la reunión"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-mc-termin",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa termin en «termin oddania raportu»?",
+  "explanation": "Termin es un falso amigo: el plazo o la fecha, no «término».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El plazo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El final del informe."
+      },
+      {
+        "id": "opt-c",
+        "text": "El término técnico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

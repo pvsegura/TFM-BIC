@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-culture-vocative",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cómo empieza un correo semiformal a la señora Anna?",
+  "explanation": "Con el nombre en vocativo: Dzień dobry, Pani Anno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzień dobry, Pani Anno,"
+      },
+      {
+        "id": "opt-b",
+        "text": "Cześć Anna!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Hej, Pani Anna,"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-match-time",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Une cada expresión de tiempo con su traducción.",
+  "explanation": "W tym + locativo: w tym tygodniu, w tym miesiącu, w tym roku.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "dziś rano",
+        "right": "esta mañana"
+      },
+      {
+        "left": "w tym tygodniu",
+        "right": "esta semana"
+      },
+      {
+        "left": "w tym roku",
+        "right": "este año"
+      },
+      {
+        "left": "ostatnio",
+        "right": "últimamente"
+      }
+    ]
+  }
+}

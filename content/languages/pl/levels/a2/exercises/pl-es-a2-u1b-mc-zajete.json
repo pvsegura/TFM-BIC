@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-mc-zajete",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Llamas y el teléfono comunica. ¿Qué dices?",
+  "explanation": "Zajęte: la línea está ocupada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zajęte."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wolne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zamknięte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-sound-sie",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena się en el habla normal?",
+  "explanation": "Con la ę final como e: [śe].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[śe]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[sie] con s española"
+      },
+      {
+        "id": "opt-c",
+        "text": "[śen]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

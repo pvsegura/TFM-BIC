@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-listen-morning",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha hecho Javier esta mañana?",
+  "explanation": "Dziś rano zarezerwowałem salę i skończyłem prezentację.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ha reservado la sala y ha terminado la presentación."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha reservado el hotel y la mesa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha enviado las facturas y ha llamado a Valencia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

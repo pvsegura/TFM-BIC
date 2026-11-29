@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-listen-early",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Javier no quiere salir muy temprano?",
+  "explanation": "W tym miesiącu prawie codziennie wstawałem o szóstej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Este mes se ha levantado a las seis casi cada día."
+      },
+      {
+        "id": "opt-b",
+        "text": "No le gusta montar en bici."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por la mañana tiene una reunión."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

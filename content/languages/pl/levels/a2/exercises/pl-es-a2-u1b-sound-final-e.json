@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-sound-final-e",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 47,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena normalmente napiszę?",
+  "explanation": "La ę final casi pierde la nasal: [napisze].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[napisze]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[napiszen]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[napiszon]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

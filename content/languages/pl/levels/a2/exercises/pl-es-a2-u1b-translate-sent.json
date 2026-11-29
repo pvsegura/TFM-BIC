@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-translate-sent",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 710,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (a una amiga): ¿Ya has enviado el correo?",
+  "explanation": "Wysłałaś już maila?",
+  "configuration": {
+    "acceptedAnswers": ["Wysłałaś już maila?", "Już wysłałaś maila?", "Czy wysłałaś już maila?"],
+    "caseSensitive": false
+  }
+}

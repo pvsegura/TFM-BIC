@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-listen-dinner",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿a qué hora es la cena con los clientes?",
+  "explanation": "Właśnie zarezerwowałem stolik… dla sześciu osób, na osiemnastą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A las seis de la tarde (18:00)."
+      },
+      {
+        "id": "opt-b",
+        "text": "A las nueve de la noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "A las dos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1b-mc-jeszcze",
+  "lessonId": "pl-es-a2-unit-1-today",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Quieres decir «Todavía no he terminado el informe». ¿Qué eliges?",
+  "explanation": "Todavía no = jeszcze nie; ya no = już nie. Tras la negación, genitivo: raportu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeszcze nie skończyłem raportu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Już nie skończyłem raportu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeszcze nie skończyłem raport."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
