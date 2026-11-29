@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-culture-trzepak",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué era el trzepak?",
+  "explanation": "Una barra metálica para sacudir alfombras, centro de los juegos en los patios.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una barra para sacudir alfombras donde jugaban los niños."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un juego de cartas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un tipo de bicicleta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

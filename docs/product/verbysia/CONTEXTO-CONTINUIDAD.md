@@ -30,7 +30,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   páginas previstas creando contenido real, nunca rellenando. El usuario propuso crucigramas
   (autodefinidos), vocabulario temático, tablas de conjugación, verbos irregulares, pronombres y
   derivaciones.
-- **Imágenes: usar Gemini, no Higgsfield.** Las ilustraciones no deben contener texto, mapas ni
+- **Imágenes (desde 2026-11-29): NO usar la API de Gemini ni ninguna API de pago.** Dar al usuario el prompt y la ruta
+  (`content/images/<asset>.png`) y él aporta la imagen. Las ilustraciones no deben contener texto, mapas ni
   carteles.
 - **Subir (push):** solo cuando el usuario lo diga explícitamente en ese turno («sube con
   --no-verify»). La autorización no se arrastra a turnos siguientes. Hace falta `--no-verify`
@@ -258,7 +259,11 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 3B y repaso 1–3 hechos en los dos: `es-a2-unit-3-trip` (order 35, País Vasco + lectura Camino de Santiago)
     y `pl-es-a2-unit-3-trip` (order 1035, Wrocław + lectura Mazury), 36 ejercicios cada una; repasos `es-a2-r13-*`
     (order 1000+) y `pl-es-a2-r13-*` (order 9900+), 24 cada uno. Libros A2: es 50 / 48, pl-es 52 / 48 páginas.
-  - Siguiente: unidad 4A (imperfecto: «Cuando era pequeño» / imperfectivo para costumbres en polaco).
+  - Unidad 4A escrita en los dos: `es-a2-unit-4-childhood` (order 40, imperfecto) y `pl-es-a2-unit-4-childhood`
+    (order 1040, imperfectivo de costumbre, nie było), 37 y 36 ejercicios. **Faltan las imágenes** `a2-u4-childhood.png`
+    y `a2-pl-u4-childhood.png` (prompts en `content/images/plan.json`; las aporta el usuario). Sin ellas la validación
+    falla: no subir hasta tenerlas.
+  - Siguiente: unidad 4B (antes y ahora).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

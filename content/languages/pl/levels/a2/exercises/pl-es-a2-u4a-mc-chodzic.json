@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-mc-chodzic",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«Los domingos íbamos a casa de la abuela» (a pie, grupo con hombres). ¿Qué eliges?",
+  "explanation": "Costumbre a pie → chodzić: chodziliśmy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W niedziele chodziliśmy do babci."
+      },
+      {
+        "id": "opt-b",
+        "text": "W niedziele szliśmy do babci."
+      },
+      {
+        "id": "opt-c",
+        "text": "W niedziele poszliśmy do babci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

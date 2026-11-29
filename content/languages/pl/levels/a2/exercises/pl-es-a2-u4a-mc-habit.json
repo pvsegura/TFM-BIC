@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-mc-habit",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Todos los veranos iba al pueblo» (mujer). ¿Qué eliges?",
+  "explanation": "Costumbre → imperfectivo; movimiento habitual en vehículo → jeździć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co roku latem jeździłam na wieś."
+      },
+      {
+        "id": "opt-b",
+        "text": "Co roku latem pojechałam na wieś."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co roku latem jechałam na wieś."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

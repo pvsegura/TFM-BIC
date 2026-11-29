@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-sound-dzi",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué sonido tiene dziecko?",
+  "explanation": "Dzi delante de vocal = dź, la versión sonora de ć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dź (suave)"
+      },
+      {
+        "id": "opt-b",
+        "text": "dz (ts sonora)"
+      },
+      {
+        "id": "opt-c",
+        "text": "dż (dura)"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

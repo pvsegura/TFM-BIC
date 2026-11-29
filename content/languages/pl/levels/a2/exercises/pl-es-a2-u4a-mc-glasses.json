@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-mc-glasses",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se dice «llevaba gafas» (hombre)?",
+  "explanation": "Las gafas y la ropa se llevan con nosić: nosiłem okulary.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nosiłem okulary."
+      },
+      {
+        "id": "opt-b",
+        "text": "Miałem okulary na sobie zawsze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Niosłem okulary."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-gap-when",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa «cuando era pequeño / pequeña».",
+  "explanation": "Hombre: byłem mały; mujer: byłam mała.",
+  "configuration": {
+    "text": "Javier: Kiedy ___ ___, mieszkałem w Madrycie. Kasia: Kiedy ___ ___, mieszkałam w bloku.",
+    "gaps": [
+      {
+        "accepted": ["byłem"]
+      },
+      {
+        "accepted": ["mały"]
+      },
+      {
+        "accepted": ["byłam"]
+      },
+      {
+        "accepted": ["mała"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

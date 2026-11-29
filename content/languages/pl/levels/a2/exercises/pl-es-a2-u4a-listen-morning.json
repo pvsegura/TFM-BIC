@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-listen-morning",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hacía Kasia por la mañana en el pueblo?",
+  "explanation": "Rano pomagałam babci przy kurach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ayudaba a su abuela con las gallinas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nadaba en el lago."
+      },
+      {
+        "id": "opt-c",
+        "text": "Veía la televisión."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

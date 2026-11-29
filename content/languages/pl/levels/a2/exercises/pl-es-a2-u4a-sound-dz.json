@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-sound-dz",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué sonido tiene dzwon?",
+  "explanation": "Dz: como ts pero sonoro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dz (ts sonora)"
+      },
+      {
+        "id": "opt-b",
+        "text": "dź (suave)"
+      },
+      {
+        "id": "opt-c",
+        "text": "dż (como la j inglesa)"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

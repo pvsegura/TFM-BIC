@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-gap-bylo",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Completa con był, była, było o były.",
+  "explanation": "Concuerda con lo que había: telewizor (m), szkoła (f), jezioro (n), gry (pl).",
+  "configuration": {
+    "text": "We wsi ___ jeden telewizor, ___ mała szkoła, ___ duże jezioro i ___ fajne gry na podwórku.",
+    "gaps": [
+      {
+        "accepted": ["był"]
+      },
+      {
+        "accepted": ["była"]
+      },
+      {
+        "accepted": ["było"]
+      },
+      {
+        "accepted": ["były"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

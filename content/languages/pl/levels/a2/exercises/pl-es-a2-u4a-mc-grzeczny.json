@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-mc-grzeczny",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa «Bądź grzeczny!»?",
+  "explanation": "Lo que se dice a un niño: ¡pórtate bien!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Pórtate bien!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Sé rápido!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Ten cuidado!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

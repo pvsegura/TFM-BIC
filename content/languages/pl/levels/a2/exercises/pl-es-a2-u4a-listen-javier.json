@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-listen-javier",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo era Javier de niño?",
+  "explanation": "Byłem bardzo psotny i jednocześnie trochę nieśmiały. Miałem kręcone włosy i nosiłem okulary.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Travieso y algo tímido, con el pelo rizado y gafas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tranquilo y hablador."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desobediente y con el pelo liso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

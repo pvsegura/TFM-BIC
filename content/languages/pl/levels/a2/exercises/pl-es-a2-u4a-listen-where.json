@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-listen-where",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde vivía Kasia de pequeña?",
+  "explanation": "W Warszawie, w bloku na Ursynowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un bloque de Ursynów, en Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "En un pueblo cerca de Lublin."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Cracovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

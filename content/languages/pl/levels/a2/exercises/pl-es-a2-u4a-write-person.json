@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-write-person",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Describe a una persona importante de tu infancia (una abuela, un profesor, un amigo): cómo era, cómo era físicamente y qué hacíais juntos.",
+  "explanation": "Był / była…, miał / miała…, nosił / nosiła…, zawsze…, zwykle…",
+  "configuration": {
+    "modelAnswer": "Mój dziadek Antonio był bardzo spokojny i wesoły. Miał siwe włosy i zawsze nosił kapelusz. W soboty chodziliśmy razem na ryby, a wieczorem opowiadał mi historie z młodości. Bardzo go kochałem.",
+    "checklist": ["descripción", "qué hacíais juntos"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-listen-summer",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿adónde iba Kasia todos los veranos?",
+  "explanation": "Co roku latem jeździłam z babcią na wieś pod Lublinem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al pueblo de su abuela, cerca de Lublin."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al mar Báltico."
+      },
+      {
+        "id": "opt-c",
+        "text": "A la montaña."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

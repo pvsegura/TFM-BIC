@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-mc-nie-bylo",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«No había teléfonos móviles.» ¿Qué frase es correcta?",
+  "explanation": "Negación → nie było + genitivo plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie było komórek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie były komórki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie był komórek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

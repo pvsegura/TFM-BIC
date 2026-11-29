@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-mc-describe",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«De pequeña era muy habladora.» ¿Qué eliges?",
+  "explanation": "Descripción en pasado: byłam (mujer).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jako dziecko byłam bardzo gadatliwa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jako dziecko byłem bardzo gadatliwa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jako dziecko jestem bardzo gadatliwa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

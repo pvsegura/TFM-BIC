@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u4a-reading-dobranocka",
+  "lessonId": "pl-es-a2-unit-4-childhood",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué era la Dobranocka?",
+  "explanation": "Krótka bajka dla dzieci o dziewiętnastej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Unos dibujos animados cortos a las siete."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una canción de cuna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un juego del patio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
