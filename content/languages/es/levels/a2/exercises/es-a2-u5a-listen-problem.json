@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-listen-problem",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jakie problemy są w pokoju 214?",
+  "explanation": "La calefacción no funciona… el baño no está muy limpio y falta una toalla… hay mucho ruido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie działa ogrzewanie, łazienka jest brudna, brakuje ręcznika i jest głośno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie ma ciepłej wody i nie działa telewizor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pokój jest za mały i nie ma okna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

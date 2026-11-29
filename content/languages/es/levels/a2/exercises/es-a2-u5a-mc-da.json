@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-mc-da",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy La habitación da a la calle?",
+  "explanation": "Dar a = wychodzić na: okno pokoju wychodzi na ulicę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pokój wychodzi na ulicę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pokój jest na ulicy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pokój daje się wynająć."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-translate-price",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Ile kosztuje noc?",
+  "explanation": "¿Cuánto cuesta la noche?",
+  "configuration": {
+    "acceptedAnswers": ["¿Cuánto cuesta la noche?", "¿Cuánto cuesta por noche?"],
+    "caseSensitive": false
+  }
+}

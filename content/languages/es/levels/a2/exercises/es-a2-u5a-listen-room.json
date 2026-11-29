@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-listen-room",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki pokój rezerwuje Ola?",
+  "explanation": "Quería reservar una habitación doble del 3 al 6 de enero… Con cama de matrimonio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwuosobowy z łóżkiem małżeńskim."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jednoosobowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwuosobowy z dwoma łóżkami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

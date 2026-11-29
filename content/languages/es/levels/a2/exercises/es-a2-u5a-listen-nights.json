@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-listen-nights",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na ile nocy jest rezerwacja?",
+  "explanation": "Del 3 al 6 de enero: son tres noches.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na trzy noce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na sześć nocy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na dwie noce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 50,
+  "unit": 5,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 5A. Quería reservar una habitación — hotel: rezerwacja i problemy",
+  "description": "Rezerwujesz hotel przez telefon, meldujesz się i zgłaszasz problem z pokojem: quería reservar una habitación doble del 3 al 6 de enero, la calefacción no funciona, falta una toalla — grzeczne quería, daty, ser i estar w opisie, faltar.",
+  "blocks": [
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Rodzice Oli przyjeżdżają do Granady"
+    },
+    {
+      "type": "explanation",
+      "text": "Rodzice Oli przylatują z Poznania na Trzech Króli i chcą zobaczyć Granadę. Nie mówią po hiszpańsku, więc Ola wszystko organizuje: najpierw dzwoni do hotelu, a w dniu przyjazdu pomaga przy recepcji, gdy okazuje się, że z pokojem jest problem. Za pierwszym razem posłuchaj, jaki pokój rezerwuje Ola i na ile nocy. Za drugim zapisz cenę, co jest wliczone i jakie problemy mają rodzice. Za trzecim wyłap grzeczne formy: quería, ¿podría…?, ¿nos puede…?"
+    },
+    {
+      "type": "image",
+      "asset": "a2-u5-hotel.png",
+      "alt": "Młoda osoba z dwojgiem starszych rodziców stoi z walizkami przy recepcji hotelu; za ladą uśmiechnięta recepcjonistka."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Recepcionista",
+          "text": "Hotel Albaicín, buenos días, ¿en qué puedo ayudarle?",
+          "translation": "Hotel Albaicín, dzień dobry, w czym mogę pomóc?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Buenos días. Quería reservar una habitación doble del 3 al 6 de enero, para mis padres.",
+          "translation": "Dzień dobry. Chciałam zarezerwować pokój dwuosobowy od 3 do 6 stycznia, dla moich rodziców."
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Un momento… Sí, tenemos habitaciones libres. ¿Con cama de matrimonio o con dos camas?",
+          "translation": "Chwileczkę… Tak, mamy wolne pokoje. Z łóżkiem małżeńskim czy z dwoma łóżkami?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Con cama de matrimonio, por favor. ¿Cuánto cuesta la noche?",
+          "translation": "Z łóżkiem małżeńskim, proszę. Ile kosztuje noc?"
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Noventa euros por noche. Son tres noches, en total doscientos setenta euros.",
+          "translation": "Dziewięćdziesiąt euro za noc. To trzy noce, razem dwieście siedemdziesiąt euro."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Está incluido el desayuno?",
+          "translation": "Czy śniadanie jest wliczone?"
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Sí, el desayuno está incluido, de siete y media a diez y media. ¿Me dice su nombre, por favor?",
+          "translation": "Tak, śniadanie jest wliczone, od wpół do ósmej do wpół do jedenastej. Poda mi pani nazwisko?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, a nombre de Krystyna Nowak. Nowak se escribe con uve doble al final.",
+          "translation": "Tak, na nazwisko Krystyna Nowak. Nowak pisze się przez w na końcu."
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Perfecto, ya está reservada. ¡Hasta el día 3!",
+          "translation": "Świetnie, już zarezerwowane. Do trzeciego!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Perdone, tenemos un problema con la habitación 214. La calefacción no funciona y hace mucho frío.",
+          "translation": "Przepraszam, mamy problem z pokojem 214. Ogrzewanie nie działa i jest bardzo zimno."
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "¡Vaya, lo siento mucho! ¿Hay algo más?",
+          "translation": "Ojej, bardzo mi przykro! Coś jeszcze?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí: el baño no está muy limpio y falta una toalla. Además, la habitación da a la calle y hay mucho ruido.",
+          "translation": "Tak: łazienka nie jest zbyt czysta i brakuje jednego ręcznika. Do tego pokój wychodzi na ulicę i jest bardzo głośno."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Mis padres están muy cansados. ¿Nos puede cambiar de habitación, por favor?",
+          "translation": "Moi rodzice są bardzo zmęczeni. Czy może nas pan przenieść do innego pokoju?"
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Por supuesto. Les doy la 305: es más grande, es interior y da a un patio muy tranquilo. Y está recién limpiada.",
+          "translation": "Oczywiście. Dam państwu 305: jest większy, od podwórza, wychodzi na bardzo cichy dziedziniec. I jest świeżo posprzątany."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Muchas gracias, es usted muy amable!",
+          "translation": "Bardzo dziękuję, jest pan bardzo uprzejmy!"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "W hotelu"
+    },
+    {
+      "type": "table",
+      "caption": "Rezerwacja i pokój",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "la habitación individual / doble",
+          "pokój jedno- / dwuosobowy",
+          "la cama de matrimonio",
+          "łóżko małżeńskie"
+        ],
+        ["la reserva", "rezerwacja", "a nombre de…", "na nazwisko…"],
+        [
+          "el desayuno incluido",
+          "śniadanie wliczone",
+          "media pensión / pensión completa",
+          "dwa / trzy posiłki dziennie"
+        ],
+        ["la recepción", "recepcja", "la llave / la tarjeta", "klucz / karta"],
+        ["hacer el check-in / la salida", "zameldować się / wymeldować się", "por noche", "za noc"],
+        [
+          "dar a la calle / a un patio",
+          "wychodzić na ulicę / na dziedziniec",
+          "exterior / interior",
+          "z oknem na zewnątrz / do środka"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Problemy",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["la calefacción", "ogrzewanie", "el aire acondicionado", "klimatyzacja"],
+        ["no funciona", "nie działa", "está roto / rota", "jest zepsuty / zepsuta"],
+        [
+          "está sucio / sucia",
+          "jest brudny / brudna",
+          "no hay agua caliente",
+          "nie ma ciepłej wody"
+        ],
+        ["falta una toalla", "brakuje ręcznika", "faltan almohadas", "brakuje poduszek"],
+        ["hay mucho ruido", "jest bardzo głośno", "hace frío / calor", "jest zimno / gorąco"],
+        ["la toalla", "ręcznik", "la almohada", "poduszka"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — ALMOHADA pochodzi z arabskiego (al-mujadda, „to, na czym kładzie się policzek”): jak wiele słów na al- (algodón, azúcar, aceite), przyszło do hiszpańskiego z arabskiego. CAMA DE MATRIMONIO to dosłownie „łóżko małżeństwa”. TOALLA przyszła z języków germańskich, jak angielskie „towel”. RUIDO pochodzi od łacińskiego rugitus — ryk. A DAR A LA CALLE to „dawać na ulicę”: okno „daje” widok na ulicę, czyli na nią wychodzi."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Grzeczne quería, daty, ser i estar w opisie, faltar"
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy coś rezerwujesz albo o coś prosisz, Hiszpanie bardzo często używają imperfecto czasownika querer: Quería reservar una habitación (chciałam zarezerwować). To nie jest opowieść o przeszłości — imperfecto łagodzi prośbę i brzmi grzeczniej niż quiero. Tak samo: Quería saber si… (chciałam się dowiedzieć, czy…), Quería preguntar… Do pracownika hotelu zwracasz się na usted: ¿Me puede decir…?, ¿Nos puede cambiar…?"
+    },
+    {
+      "type": "comparison",
+      "source": "Chciałabym zarezerwować pokój. Chciałem zapytać o cenę.",
+      "target": "Quería reservar una habitación. Quería preguntar el precio.",
+      "note": "Polski używa trybu przypuszczającego (chciałabym, chciałbym). Hiszpański w tej samej grzecznej prośbie bardzo często używa imperfecto: quería — jedna forma dla kobiety i mężczyzny."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Quiero una habitación. Rápido. / Quise reservar una habitación.",
+      "right": "Quería reservar una habitación, por favor.",
+      "explanation": "Quiero brzmi przy recepcji dość bezpośrednio. Quise (indefinido) opowiada o jednym zdarzeniu w przeszłości. Grzeczna prośba to quería."
+    },
+    {
+      "type": "explanation",
+      "text": "Daty pobytu: del 3 al 6 de enero (od 3 do 6 stycznia) — del i al to de + el i a + el. Liczbę nocy podajesz z para albo bez przyimka: para tres noches, son tres noches. Cena: noventa euros por noche (za noc), ¿cuánto cuesta la noche?. Na czyje nazwisko: a nombre de… Dni czytasz liczbami głównymi (el 3 = el tres), tylko pierwszy dzień miesiąca często mówi się el primero albo el uno."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Desde el 3 hasta 6 de enero, por tres noches. / El tercero de enero.",
+      "right": "Del 3 al 6 de enero, para tres noches. / El tres de enero.",
+      "explanation": "W rezerwacji mów del… al…. Dni miesiąca to liczby główne (el tres, el seis), nie porządkowe jak po polsku (trzeciego)."
+    },
+    {
+      "type": "explanation",
+      "text": "Opis pokoju to dobra okazja, żeby powtórzyć ser i estar. Ser — cecha stała, opis: la habitación es pequeña, es exterior, es muy bonita. Estar — stan, który może się zmienić: la habitación está sucia, el baño no está limpio, la cama está rota. Usterkę zgłaszasz też z no funciona (dla urządzeń) i z no hay (czegoś nie ma): no hay agua caliente."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "El baño es sucio. / La calefacción está no funciona.",
+      "right": "El baño está sucio. / La calefacción no funciona.",
+      "explanation": "Brud to stan (estar). Funcionar to zwykły czasownik: przeczenie no stoi przed nim, bez estar."
+    },
+    {
+      "type": "explanation",
+      "text": "Faltar (brakować) działa jak gustar: czasownik zgadza się z tym, czego brakuje, a osoba stoi w formie me, te, nos…: Falta una toalla (brakuje ręcznika). Faltan dos almohadas (brakuje dwóch poduszek). Nos falta una manta (brakuje nam koca). Zauważ też, że po hiszpańsku rzecz, której brakuje, nie zmienia formy — po polsku przechodzi w dopełniacz (ręcznika, poduszek)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Falta dos toallas. / Faltamos una toalla.",
+      "right": "Faltan dos toallas. / Nos falta una toalla.",
+      "explanation": "Faltar zgadza się z rzeczą: falta (jedna), faltan (kilka). Osobę, której brakuje, pokazuje zaimek: me falta, nos falta."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Literowanie przez telefon: uve doble, jota, ka"
+    },
+    {
+      "type": "explanation",
+      "text": "Polskie nazwiska trzeba w Hiszpanii często literować. Hiszpańskie nazwy liter: a, be, ce, de, e, efe, ge, hache, i, jota, ka, ele, eme, ene, eñe, o, pe, cu, erre, ese, te, u, uve, uve doble, equis, i griega (albo ye), zeta. Najczęstsze pułapki dla Polaków: w to uve doble, v to uve, j to jota, y to i griega, h to hache. Polskich liter jak ł, ś, ż Hiszpan nie zna: mów „ele con una raya”, „ese con acento”, „zeta con un punto” albo po prostu pisz bez znaków."
+    },
+    {
+      "type": "table",
+      "caption": "Litery, które się mylą",
+      "columns": ["Litera", "Po hiszpańsku", "Przykład"],
+      "rows": [
+        ["w", "uve doble", "Nowak: ene, o, uve, a, ka"],
+        ["v", "uve", "Valencia"],
+        ["j", "jota", "Jan: jota, a, ene"],
+        ["y", "i griega / ye", "Yolanda"],
+        ["h", "hache", "Halina: hache, a, ele, i, ene, a"],
+        ["k", "ka", "Krystyna: ka, erre, i griega…"]
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Gdzie spać w Hiszpanii"
+    },
+    {
+      "type": "reading",
+      "title": "Opinión: un hotel con encanto en el Albaicín",
+      "paragraphs": [
+        "★★★★☆ Estuvimos tres noches en enero, mi marido y yo. El hotel está en una casa antigua del Albaicín, a diez minutos andando de la Alhambra, y tiene un patio precioso con naranjos.",
+        "La primera habitación no era buena: la calefacción no funcionaba y daba a una calle con mucho ruido. Pero el recepcionista fue muy amable y nos cambió de habitación enseguida. La segunda era más grande, muy tranquila y estaba limpísima.",
+        "El desayuno estaba incluido y era excelente: pan tostado con tomate y aceite, fruta, zumo natural y churros los domingos. Lo único malo: el hotel no tiene ascensor y nuestra habitación estaba en el tercer piso.",
+        "Recomendamos reservar con tiempo y pedir una habitación interior. ¡Volveremos en primavera!"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Oprócz hoteli w Hiszpanii są hostales (prostsze, tańsze hotele rodzinne), casas rurales (domy na wsi do wynajęcia) i paradores — państwowa sieć hoteli w zabytkowych budynkach: zamkach, klasztorach i pałacach. Pierwszy parador otwarto w 1928 roku w górach Sierra de Gredos.",
+        "Przy meldunku recepcja prosi o dowód osobisty albo paszport: hiszpańskie hotele muszą rejestrować dane gości. Doba hotelowa zwykle kończy się w południe (la salida a las doce), a pokój dostaje się po południu.",
+        "W wielu hotelach, zwłaszcza w starych budynkach, pokoje dzielą się na exteriores (z oknem na ulicę) i interiores (z oknem na wewnętrzny dziedziniec, el patio). Interior bywa ciemniejszy, ale za to dużo cichszy.",
+        "W niektórych regionach Hiszpanii, na przykład w Katalonii i na Balearach, do rachunku doliczana jest opłata turystyczna za każdą noc. Warto o nią zapytać przy rezerwacji: ¿Hay que pagar la tasa turística?"
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: rezerwacja i reklamacja"
+    },
+    {
+      "type": "mission",
+      "title": "Zarezerwuj pokój i rozwiąż problem",
+      "steps": [
+        "Zarezerwuj przez telefon pokój: Quería reservar…, del… al…, para… noches, a nombre de…",
+        "Zapytaj o cenę, śniadanie i godzinę wymeldowania: ¿Cuánto cuesta la noche? ¿Está incluido el desayuno? ¿A qué hora es la salida?",
+        "Przeliteruj swoje nazwisko po hiszpańsku.",
+        "Zgłoś dwa problemy w pokoju: …no funciona, …está sucio, falta(n)…, hay mucho ruido.",
+        "Poproś grzecznie o rozwiązanie: ¿Nos puede cambiar de habitación? ¿Me puede traer…?",
+        "Napisz krótką opinię o hotelu jak w czytance i nagraj rozmowę przy recepcji."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Quería reservar una habitación doble.",
+          "translation": "Chciałam / chciałem zarezerwować pokój dwuosobowy."
+        },
+        {
+          "text": "Del 3 al 6 de enero, para tres noches.",
+          "translation": "Od 3 do 6 stycznia, na trzy noce."
+        },
+        {
+          "text": "¿Cuánto cuesta la noche?",
+          "translation": "Ile kosztuje noc?"
+        },
+        {
+          "text": "¿Está incluido el desayuno?",
+          "translation": "Czy śniadanie jest wliczone?"
+        },
+        {
+          "text": "La calefacción no funciona.",
+          "translation": "Ogrzewanie nie działa."
+        },
+        {
+          "text": "Falta una toalla.",
+          "translation": "Brakuje ręcznika."
+        },
+        {
+          "text": "La habitación da a la calle y hay mucho ruido.",
+          "translation": "Pokój wychodzi na ulicę i jest głośno."
+        },
+        {
+          "text": "¿Nos puede cambiar de habitación?",
+          "translation": "Czy może nas pan przenieść do innego pokoju?"
+        }
+      ],
+      "canDo": [
+        "zarezerwować pokój przez telefon grzecznym quería",
+        "podać daty pobytu (del… al…), liczbę nocy i nazwisko",
+        "zapytać o cenę, śniadanie i godziny",
+        "opisać pokój z ser (cechy) i estar (stan)",
+        "zgłosić problem: no funciona, está sucio, no hay, falta(n)",
+        "przeliterować nazwisko po hiszpańsku"
+      ]
+    }
+  ]
+}

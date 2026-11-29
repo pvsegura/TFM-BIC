@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-write-email",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz mail do hotelu z rezerwacją: jaki pokój, w jakie dni, dla ilu osób, i zadaj dwa pytania (cena, śniadanie, parking…).",
+  "explanation": "Sprawdź: Estimados señores: Quería reservar…, del… al…, para… personas, ¿Está incluido…?, ¿Tienen…?, Un saludo.",
+  "configuration": {
+    "modelAnswer": "Estimados señores: Quería reservar una habitación doble con dos camas del 14 al 17 de abril, para dos personas. ¿Cuánto cuesta la noche? ¿Está incluido el desayuno? ¿Tienen aparcamiento? Mi nombre es Marta Wiśniewska. Muchas gracias. Un saludo.",
+    "checklist": ["quería reservar", "daty del… al…", "dwa pytania", "grzeczne pożegnanie"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

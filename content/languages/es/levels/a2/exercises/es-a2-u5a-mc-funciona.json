@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-mc-funciona",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Funcionar to zwykły czasownik: no funciona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El aire acondicionado no funciona."
+      },
+      {
+        "id": "opt-b",
+        "text": "El aire acondicionado está no funciona."
+      },
+      {
+        "id": "opt-c",
+        "text": "El aire acondicionado no está funciona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

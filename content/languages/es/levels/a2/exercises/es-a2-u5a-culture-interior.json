@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-culture-interior",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jaki jest zwykle pokój interior?",
+  "explanation": "Wychodzi na wewnętrzny dziedziniec: ciemniejszy, ale cichszy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cichszy, z oknem na dziedziniec."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bez okna i bez łazienki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Najdroższy, z widokiem na ulicę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-reading-patio",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co jest w patio hotelu?",
+  "explanation": "Tiene un patio precioso con naranjos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Drzewka pomarańczowe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Basen."
+      },
+      {
+        "id": "opt-c",
+        "text": "Restauracja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

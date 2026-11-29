@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-gap-faltar",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij falta albo faltan.",
+  "explanation": "Faltar zgadza się z rzeczą: una toalla → falta; dos almohadas → faltan.",
+  "configuration": {
+    "text": "En la habitación ___ una toalla y ___ dos almohadas.",
+    "gaps": [
+      {
+        "accepted": ["falta"]
+      },
+      {
+        "accepted": ["faltan"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

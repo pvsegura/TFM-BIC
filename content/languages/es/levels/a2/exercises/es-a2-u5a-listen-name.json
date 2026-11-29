@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-listen-name",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na czyje nazwisko jest rezerwacja?",
+  "explanation": "A nombre de Krystyna Nowak.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na mamę Oli, Krystynę Nowak."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na Olę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na tatę Oli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-mc-queria",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Dzwonisz do hotelu. Jak najgrzeczniej zaczniesz?",
+  "explanation": "Imperfecto quería łagodzi prośbę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quería reservar una habitación, por favor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quise reservar una habitación."
+      },
+      {
+        "id": "opt-c",
+        "text": "Reservo una habitación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

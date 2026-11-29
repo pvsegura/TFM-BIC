@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-mc-pension",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co oznacza media pensión?",
+  "explanation": "Nocleg ze śniadaniem i jednym głównym posiłkiem (obiadem albo kolacją).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Śniadanie i jeden główny posiłek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pół ceny za pokój."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pokój na pół doby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

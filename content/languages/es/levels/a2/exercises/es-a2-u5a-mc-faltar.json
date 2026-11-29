@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-mc-faltar",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "„Brakuje nam koca.” Co wybierasz?",
+  "explanation": "Osoba w zaimku: nos falta + una manta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nos falta una manta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Faltamos una manta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nos faltan una manta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

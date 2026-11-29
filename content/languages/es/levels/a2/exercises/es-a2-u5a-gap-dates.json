@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-gap-dates",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rezerwację.",
+  "explanation": "Del… al…, para… noches, a nombre de…",
+  "configuration": {
+    "text": "Quería una habitación ___ 10 ___ 13 de marzo, ___ tres noches, a ___ de Jan Kowalski.",
+    "gaps": [
+      {
+        "accepted": ["del"]
+      },
+      {
+        "accepted": ["al"]
+      },
+      {
+        "accepted": ["para"]
+      },
+      {
+        "accepted": ["nombre"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

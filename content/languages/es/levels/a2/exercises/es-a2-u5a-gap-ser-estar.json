@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-gap-ser-estar",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij ser albo estar.",
+  "explanation": "Cecha → es; stan → está.",
+  "configuration": {
+    "text": "La habitación ___ muy bonita y ___ exterior, pero hoy ___ sucia y la cama ___ rota.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["está"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

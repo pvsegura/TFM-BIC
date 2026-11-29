@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-culture-parador",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: czym jest parador?",
+  "explanation": "Hotelem z państwowej sieci, w zabytkowym budynku: zamku, klasztorze, pałacu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hotelem w zabytkowym budynku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tanim schroniskiem dla pielgrzymów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Domem na wsi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

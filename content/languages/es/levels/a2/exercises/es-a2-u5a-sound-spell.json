@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-sound-spell",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 25,
+    "phase": "sound",
+    "lines": 1
+  },
+  "prompt": "Przeliteruj nazwisko Nowak po hiszpańsku (nazwy liter oddzielone przecinkami).",
+  "explanation": "Ene, o, uve doble, a, ka.",
+  "configuration": {
+    "acceptedAnswers": ["ene, o, uve doble, a, ka", "ene o uve doble a ka"],
+    "caseSensitive": false
+  }
+}

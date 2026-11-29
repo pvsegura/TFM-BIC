@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-write-complaint",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 370,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Jesteś przy recepcji. Napisz, co powiesz: dwa albo trzy problemy w pokoju i grzeczna prośba o rozwiązanie.",
+  "explanation": "Perdone, tenemos un problema…, no funciona…, está sucio…, falta(n)…, ¿Nos puede…?",
+  "configuration": {
+    "modelAnswer": "Perdone, tengo un problema con la habitación 112. El aire acondicionado no funciona y hace mucho calor. Además, falta una almohada y la ducha está sucia. ¿Me puede cambiar de habitación, por favor? Muchas gracias.",
+    "checklist": ["dwa lub trzy problemy", "faltar albo estar", "grzeczna prośba"],
+    "minWords": 25,
+    "maxWords": 80
+  }
+}

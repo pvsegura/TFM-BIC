@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-mc-day",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz „trzeciego stycznia”?",
+  "explanation": "Dni miesiąca to liczby główne: el tres de enero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "el tres de enero"
+      },
+      {
+        "id": "opt-b",
+        "text": "el tercero de enero"
+      },
+      {
+        "id": "opt-c",
+        "text": "el tres enero"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

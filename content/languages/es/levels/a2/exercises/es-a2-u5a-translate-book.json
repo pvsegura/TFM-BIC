@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-translate-book",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (grzecznie): Chciałbym zarezerwować pokój jednoosobowy.",
+  "explanation": "Quería reservar una habitación individual.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Quería reservar una habitación individual.",
+      "Quería reservar una habitación individual, por favor."
+    ],
+    "caseSensitive": false
+  }
+}

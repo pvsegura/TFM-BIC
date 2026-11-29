@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-match-hotel",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Połącz wyrażenia z tłumaczeniem.",
+  "explanation": "La almohada = poduszka; la toalla = ręcznik.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "la cama de matrimonio",
+        "right": "łóżko małżeńskie"
+      },
+      {
+        "left": "la almohada",
+        "right": "poduszka"
+      },
+      {
+        "left": "la toalla",
+        "right": "ręcznik"
+      },
+      {
+        "left": "la calefacción",
+        "right": "ogrzewanie"
+      },
+      {
+        "left": "la llave",
+        "right": "klucz"
+      }
+    ]
+  }
+}

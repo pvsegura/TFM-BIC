@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5a-order-change",
+  "lessonId": "es-a2-unit-5-hotel",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 21,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Czy może nas pan przenieść do innego pokoju?",
+  "explanation": "¿Nos puede + cambiar + de habitación?",
+  "configuration": {
+    "items": ["¿Nos puede", "cambiar", "de habitación,", "por favor?"],
+    "joiner": " "
+  }
+}
