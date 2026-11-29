@@ -269,7 +269,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     (la 3A polaca usa `a2-u3-late.png` y la 4B polaca `a2-u4-then-now.png`). `a2-pl-u3-trip.png` sigue siendo dibujo de Gemini.
   - Unidad 5A escrita en los dos: `es-a2-unit-5-hotel` (order 50, quería, del… al…, faltar; Granada) y
     `pl-es-a2-unit-5-hotel` (order 1050, chciałbym/chciałabym, ordinales en genitivo, brakuje; Cracovia), 37 cada una.
-    Comparten la foto `a2-u5-hotel.png`, **pendiente** (la aporta el usuario): sin ella la validación falla.
+    Comparten la foto del usuario `a2-u5-hotel.png`.
   - Siguiente: unidad 5B (lo que pasó en el viaje: indefinido + imperfecto).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
