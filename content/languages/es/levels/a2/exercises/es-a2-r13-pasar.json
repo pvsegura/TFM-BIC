@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-pasar",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Kolega przychodzi do biura z zabandażowaną ręką. Co pytasz?",
+  "explanation": "Dziś → ¿Qué te ha pasado?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué te ha pasado?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué has pasado?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué te pasaste?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

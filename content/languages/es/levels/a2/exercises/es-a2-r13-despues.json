@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-despues",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "Después de + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Después de cenar, vimos una película."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de cenamos, vimos una película."
+      },
+      {
+        "id": "opt-c",
+        "text": "Después cenar, vimos una película."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

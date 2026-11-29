@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-participles",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij imiesłowy.",
+  "explanation": "Hacer → hecho, ver → visto, escribir → escrito, volver → vuelto.",
+  "configuration": {
+    "text": "¿Qué has ___ (hacer) hoy? He ___ (ver) una película, he ___ (escribir) dos correos y he ___ (volver) a casa temprano.",
+    "gaps": [
+      {
+        "accepted": ["hecho"]
+      },
+      {
+        "accepted": ["visto"]
+      },
+      {
+        "accepted": ["escrito"]
+      },
+      {
+        "accepted": ["vuelto"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

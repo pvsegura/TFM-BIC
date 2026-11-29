@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-casarse",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "Casarse con, enamorarse de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se casó con un chico de Bilbao."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se casó a un chico de Bilbao."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se casó de un chico de Bilbao."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

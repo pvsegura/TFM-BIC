@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-regular",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij indefinido.",
+  "explanation": "-ar: -é, -ó, -aron; -er/-ir: -í, -ió, -ieron.",
+  "configuration": {
+    "text": "Ayer ___ (yo, trabajar) mucho, Ana ___ (salir) tarde y mis padres ___ (comer) en casa.",
+    "gaps": [
+      {
+        "accepted": ["trabajé"]
+      },
+      {
+        "accepted": ["salió"]
+      },
+      {
+        "accepted": ["comieron"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

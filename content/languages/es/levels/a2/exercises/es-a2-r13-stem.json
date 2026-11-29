@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-stem",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij formy w trzeciej osobie.",
+  "explanation": "E → i, o → u w él / ellos: pidió, durmieron.",
+  "configuration": {
+    "text": "El cliente ___ (pedir) la cuenta y los niños ___ (dormir) en el coche.",
+    "gaps": [
+      {
+        "accepted": ["pidió"]
+      },
+      {
+        "accepted": ["durmieron"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

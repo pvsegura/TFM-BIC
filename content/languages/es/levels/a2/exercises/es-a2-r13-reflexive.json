@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-reflexive",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij w pretérito perfecto.",
+  "explanation": "Zaimek przed haber: me he levantado, se ha duchado.",
+  "configuration": {
+    "text": "Hoy ___ (yo, levantarse) a las seis y mi hermano ___ (ducharse) a las siete.",
+    "gaps": [
+      {
+        "accepted": ["me he levantado"]
+      },
+      {
+        "accepted": ["se ha duchado"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

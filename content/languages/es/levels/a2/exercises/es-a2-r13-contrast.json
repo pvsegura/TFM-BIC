@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-contrast",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij: perfecto albo indefinido.",
+  "explanation": "Doświadczenie bez daty → perfecto; konkretny raz → indefinido.",
+  "configuration": {
+    "text": "—¿___ (tú, estar) alguna vez en Sevilla? —Sí, ___ (yo, estar) hace dos años, en Semana Santa.",
+    "gaps": [
+      {
+        "accepted": ["Has estado"]
+      },
+      {
+        "accepted": ["estuve"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

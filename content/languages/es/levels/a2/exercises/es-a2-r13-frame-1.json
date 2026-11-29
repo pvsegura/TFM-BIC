@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-frame-1",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Który czas? „Esta semana ___ mucho.”",
+  "explanation": "Esta semana → ramka trwa → perfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "he trabajado"
+      },
+      {
+        "id": "opt-b",
+        "text": "trabajé"
+      },
+      {
+        "id": "opt-c",
+        "text": "trabajo ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

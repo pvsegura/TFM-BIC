@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-ya",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Jeszcze nie wysłałem raportu.” Co wybierasz?",
+  "explanation": "Todavía no / aún no = jeszcze nie. Ya no = już nie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todavía no he enviado el informe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ya no he enviado el informe."
+      },
+      {
+        "id": "opt-c",
+        "text": "No todavía he enviado el informe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

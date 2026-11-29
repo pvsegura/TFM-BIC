@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-dates",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij przyimki.",
+  "explanation": "Rok: en; wiek: a los… años; trwanie: durante.",
+  "configuration": {
+    "text": "Nació ___ 1988, ___ los veinte años se mudó a Madrid y trabajó allí ___ diez años.",
+    "gaps": [
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["durante"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

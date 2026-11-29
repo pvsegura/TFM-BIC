@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-reaction",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Koleżanka opowiada, że zgubiła paszport na lotnisku. Jak reagujesz?",
+  "explanation": "Na pecha: ¡Qué mala suerte! / ¡Vaya!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Vaya, qué mala suerte!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué envidia!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Enhorabuena!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

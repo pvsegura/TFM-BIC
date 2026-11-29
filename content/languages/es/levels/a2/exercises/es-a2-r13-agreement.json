@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r13-agreement",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "Imiesłów po haber się nie zmienia: han estado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mis hermanas nunca han estado en Polonia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mis hermanas nunca han estadas en Polonia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mis hermanas han nunca estado en Polonia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
