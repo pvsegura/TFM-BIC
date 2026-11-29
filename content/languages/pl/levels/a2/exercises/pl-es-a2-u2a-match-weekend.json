@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-match-weekend",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Une cada expresión con su traducción.",
+  "explanation": "Zostać = quedarse; pójść na spacer = dar un paseo.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "zostać w domu",
+        "right": "quedarse en casa"
+      },
+      {
+        "left": "pójść na spacer",
+        "right": "dar un paseo"
+      },
+      {
+        "left": "pojechać na wycieczkę",
+        "right": "ir de excursión"
+      },
+      {
+        "left": "sprzątać mieszkanie",
+        "right": "limpiar la casa"
+      },
+      {
+        "left": "dobrze się bawić",
+        "right": "pasarlo bien"
+      }
+    ]
+  }
+}

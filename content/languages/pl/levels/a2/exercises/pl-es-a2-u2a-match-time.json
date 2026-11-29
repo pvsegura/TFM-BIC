@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-match-time",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Une cada expresión de tiempo con su traducción.",
+  "explanation": "Temu va detrás: dwa dni temu.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "wczoraj wieczorem",
+        "right": "anoche"
+      },
+      {
+        "left": "przedwczoraj",
+        "right": "anteayer"
+      },
+      {
+        "left": "w zeszłym tygodniu",
+        "right": "la semana pasada"
+      },
+      {
+        "left": "rok temu",
+        "right": "hace un año"
+      },
+      {
+        "left": "niedawno",
+        "right": "hace poco"
+      }
+    ]
+  }
+}

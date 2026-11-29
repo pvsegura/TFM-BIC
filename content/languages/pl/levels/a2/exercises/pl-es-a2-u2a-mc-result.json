@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-mc-result",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Vi tres capítulos de la serie.» ¿Qué forma va?",
+  "explanation": "Cantidad terminada (trzy odcinki) → perfectivo: obejrzałem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Obejrzałem trzy odcinki serialu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oglądałem trzy odcinki serialu cały dzień."
+      },
+      {
+        "id": "opt-c",
+        "text": "Oglądam trzy odcinki serialu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

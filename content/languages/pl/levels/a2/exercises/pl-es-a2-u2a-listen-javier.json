@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-listen-javier",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hizo Javier el domingo?",
+  "explanation": "Odpoczywałem w domu: gotowałem, czytałem książkę i obejrzałem trzy odcinki serialu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Descansó en casa, cocinó, leyó y vio una serie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Fue a una boda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Montó en bici hasta Wilanów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

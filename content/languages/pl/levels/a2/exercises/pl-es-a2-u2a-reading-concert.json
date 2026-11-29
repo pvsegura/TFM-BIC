@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-reading-concert",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuánto tiempo tocó el pianista?",
+  "explanation": "Pianista grał prawie godzinę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Casi una hora."
+      },
+      {
+        "id": "opt-b",
+        "text": "Diez minutos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Toda la tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-listen-dance",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿hasta qué hora bailaron en la boda?",
+  "explanation": "Tańczyliśmy do piątej rano.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hasta las cinco de la mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hasta medianoche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hasta las dos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

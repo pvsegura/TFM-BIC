@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-listen-kasia",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hizo Kasia el sábado?",
+  "explanation": "W sobotę jeździłam z Javierem na rowerze nad Wisłą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Montó en bici con Javier por el Vístula."
+      },
+      {
+        "id": "opt-b",
+        "text": "Fue a una boda en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se quedó en casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1020,
+  "unit": 2,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 2A. Co robiłeś w weekend? — contar el pasado con los dos aspectos",
+  "description": "Cuentas qué hiciste el fin de semana y la semana pasada: w sobotę jeździłam na rowerze, zjedliśmy obiad, tańczyliśmy do piątej, wróciłem wieczorem — el aspecto en la narración (actividad o resultado) y wczoraj, w zeszły weekend, dwa dni temu.",
+  "blocks": [
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El lunes por la mañana, junto a la cafetera"
+    },
+    {
+      "type": "explanation",
+      "text": "Es lunes por la mañana. Kasia y Tomek toman café en la cocina de la oficina y se cuentan el fin de semana; al rato llega Javier. Primera escucha: ¿dónde estuvo cada uno? Segunda: anota qué hizo Kasia el sábado, dónde fue la boda y hasta qué hora bailó Tomek. Tercera: fíjate en las parejas de verbos: jeździłam / dojechaliśmy, jedliśmy / zjedliśmy, oglądałem / obejrzałem."
+    },
+    {
+      "type": "image",
+      "asset": "a2-pl-u2-weekend.png",
+      "alt": "Los novios y los invitados bailan en un salón de bodas decorado con flores y guirnaldas de luces; a los lados, mesas largas con platos."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Tomek",
+          "text": "Cześć! Jak weekend, Kasia? Co robiłaś?",
+          "translation": "¡Hola! ¿Qué tal el fin de semana, Kasia? ¿Qué hiciste?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Super! W sobotę jeździłam z Javierem na rowerze nad Wisłą. Dojechaliśmy aż do Wilanowa.",
+          "translation": "¡Genial! El sábado estuve montando en bici con Javier por la orilla del Vístula. Llegamos hasta Wilanów."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Aż do Wilanowa? To daleko!",
+          "translation": "¿Hasta Wilanów? ¡Está lejos!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Trochę, ale droga jest piękna. Zjedliśmy obiad w małej restauracji i zwiedziliśmy park przy pałacu.",
+          "translation": "Un poco, pero el camino es precioso. Comimos en un restaurante pequeño y visitamos el parque del palacio."
+        },
+        { "speaker": "Tomek", "text": "Zazdroszczę!", "translation": "¡Qué envidia!" },
+        { "speaker": "Kasia", "text": "A ty? Co robiłeś?", "translation": "¿Y tú? ¿Qué hiciste?" },
+        {
+          "speaker": "Tomek",
+          "text": "Byłem w Krakowie. W sobotę było wesele mojej kuzynki.",
+          "translation": "Estuve en Cracovia. El sábado fue la boda de mi prima."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Super! I jak było?",
+          "translation": "¡Qué bien! ¿Y qué tal fue?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Bardzo fajnie. Ślub był w kościele, potem pojechaliśmy na salę, dużo jedliśmy i tańczyliśmy do piątej rano.",
+          "translation": "Muy bien. La ceremonia fue en la iglesia, luego fuimos al salón, comimos mucho y bailamos hasta las cinco de la mañana."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Do piątej?! A w niedzielę?",
+          "translation": "¿¡Hasta las cinco!? ¿Y el domingo?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "W niedzielę były poprawiny! Wróciłem do Warszawy dopiero wieczorem, pociągiem.",
+          "translation": "¡El domingo hubo poprawiny, la segunda fiesta! No volví a Varsovia hasta la noche, en tren."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Dzień dobry. O czym rozmawiacie?",
+          "translation": "Buenos días. ¿De qué habláis?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "O weekendzie. Javier, a co ty robiłeś w niedzielę?",
+          "translation": "Del fin de semana. Javier, ¿y tú qué hiciste el domingo?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Nic specjalnego. Odpoczywałem w domu: gotowałem, czytałem książkę i obejrzałem trzy odcinki serialu.",
+          "translation": "Nada especial. Descansé en casa: cociné, leí un libro y vi tres capítulos de una serie."
+        },
+        { "speaker": "Tomek", "text": "Nudy!", "translation": "¡Qué aburrido!" },
+        {
+          "speaker": "Javier",
+          "text": "Nudy? Było idealnie!",
+          "translation": "¿Aburrido? ¡Fue perfecto!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "El fin de semana y cuándo fue" },
+    {
+      "type": "table",
+      "caption": "Qué se hace el fin de semana",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["wyjść ze znajomymi", "salir con amigos", "zostać w domu", "quedarse en casa"],
+        ["pojechać na wycieczkę", "ir de excursión", "pójść na spacer", "dar un paseo"],
+        ["iść na wesele", "ir a una boda", "świętować urodziny", "celebrar un cumpleaños"],
+        ["oglądać serial", "ver una serie", "czytać książkę", "leer un libro"],
+        ["gotować", "cocinar", "sprzątać mieszkanie", "limpiar la casa"],
+        ["tańczyć", "bailar", "odpoczywać", "descansar"],
+        ["nic nie robić", "no hacer nada", "dobrze się bawić", "pasarlo bien"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "El tiempo que ya pasó",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["wczoraj / przedwczoraj", "ayer / anteayer"],
+        ["wczoraj wieczorem", "anoche"],
+        ["w sobotę / w niedzielę", "el sábado / el domingo"],
+        ["w zeszły weekend", "el fin de semana pasado"],
+        ["w zeszłym tygodniu / miesiącu / roku", "la semana / el mes / el año pasado"],
+        ["dwa dni temu / rok temu", "hace dos días / hace un año"],
+        ["niedawno", "hace poco, el otro día"],
+        ["w 2020 roku / w sierpniu", "en 2020 / en agosto"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — TEMU va siempre detrás: dwa dni temu, rok temu, al revés que hace dos días. PRZEDWCZORAJ es przed (antes) + wczoraj, igual que ante + ayer. WESELE (la boda, la fiesta) viene de wesoły (alegre): ¡la boda polaca es, ante todo, la fiesta! ŚLUB es la ceremonia (en la iglesia o en el registro civil) y POPRAWINY, de poprawić (repetir, «corregir»), la segunda fiesta del día siguiente. Y NUDY! (¡qué aburrido!) sale de nuda, el aburrimiento."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Contar con los dos aspectos: robiłem o zrobiłem"
+    },
+    {
+      "type": "explanation",
+      "text": "En la unidad 1 conociste el pasado (-łem / -łam) y los primeros verbos perfectivos. Al contar un fin de semana, el polaco elige en cada verbo entre dos miradas. El imperfectivo presenta la actividad: lo que duraba, el fondo, lo que se repetía (tańczyliśmy do piątej, odpoczywałem, gotowałem). El perfectivo presenta un hecho terminado, con su resultado, y hace avanzar la historia (zjedliśmy obiad, zwiedziliśmy park, wróciłem wieczorem)."
+    },
+    {
+      "type": "table",
+      "caption": "Actividad o resultado",
+      "columns": ["Imperfectivo (actividad)", "Perfectivo (resultado)", "Español"],
+      "rows": [
+        [
+          "Jedliśmy obiad dwie godziny.",
+          "Zjedliśmy obiad i poszliśmy na spacer.",
+          "Estuvimos comiendo dos horas. / Comimos y fuimos a pasear."
+        ],
+        [
+          "Oglądałem serial cały wieczór.",
+          "Obejrzałem trzy odcinki.",
+          "Estuve viendo la serie toda la tarde. / Vi tres capítulos."
+        ],
+        [
+          "Jeździłam na rowerze nad Wisłą.",
+          "Dojechaliśmy do Wilanowa.",
+          "Estuve montando en bici. / Llegamos a Wilanów."
+        ],
+        [
+          "Czytałem książkę.",
+          "Przeczytałem całą książkę.",
+          "Estuve leyendo un libro. / Me leí el libro entero."
+        ],
+        [
+          "Codziennie wracałem o szóstej.",
+          "Wczoraj wróciłem o szóstej.",
+          "Cada día volvía a las seis. / Ayer volví a las seis."
+        ]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Ayer leí un libro. Ayer leí el libro entero.",
+      "target": "Wczoraj czytałem książkę. Wczoraj przeczytałem całą książkę.",
+      "note": "El español usa el mismo indefinido (leí) en los dos casos. El polaco distingue: czytałem (estuve leyendo, actividad) y przeczytałem (lo terminé, resultado). No traduzcas el indefinido siempre por el perfectivo."
+    },
+    {
+      "type": "explanation",
+      "text": "Pistas que ayudan a elegir. Duración (dwie godziny, cały dzień, do piątej), repetición (codziennie, często, zawsze) o simple actividad sin resultado (co robiłeś?) → imperfectivo. Una cantidad terminada (trzy odcinki, całą książkę), una secuencia de hechos (zjedliśmy i poszliśmy), un momento puntual o el resultado (już, w końcu) → perfectivo. Por eso se pregunta Co robiłeś w weekend? (¿qué actividades?), pero Co zrobiłeś z kluczami? (¿qué has hecho con las llaves?)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Zatańczyliśmy do piątej rano. / Obejrzałem serial cały wieczór.",
+      "right": "Tańczyliśmy do piątej rano. / Oglądałem serial cały wieczór.",
+      "explanation": "Con duración (do piątej, cały wieczór, dwie godziny) va el imperfectivo: describe la actividad mientras duraba, no su final."
+    },
+    {
+      "type": "explanation",
+      "text": "Cómo se forman las parejas. Muchas veces el perfectivo lleva prefijo: jeść → zjeść, zwiedzać → zwiedzić (aquí cambia también la terminación), czytać → przeczytać. Otras veces cambia el sufijo: wracać → wrócić, kupować → kupić. Y algunas son verbos distintos: brać → wziąć (coger), oglądać → obejrzeć (ver). Apréndelas siempre de dos en dos, como en el diccionario: oglądać / obejrzeć."
+    },
+    {
+      "type": "table",
+      "caption": "Parejas frecuentes y su pasado",
+      "columns": ["Imperfectivo", "Perfectivo", "Pasado perfectivo (hombre / mujer)", "Español"],
+      "rows": [
+        ["jeść", "zjeść", "zjadłem / zjadłam", "comer"],
+        ["zwiedzać", "zwiedzić", "zwiedziłem / zwiedziłam", "visitar (un lugar)"],
+        ["wracać", "wrócić", "wróciłem / wróciłam", "volver"],
+        ["oglądać", "obejrzeć", "obejrzałem / obejrzałam", "ver (una película)"],
+        ["brać", "wziąć", "wziąłem / wzięłam", "coger, tomar"],
+        ["spotykać się", "spotkać się", "spotkałem się / spotkałam się", "quedar, verse"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Dwa dni przed byłem w Krakowie. / Temu dwa dni.",
+      "right": "Dwa dni temu byłem w Krakowie.",
+      "explanation": "«Hace dos días» es dwa dni temu: temu siempre va detrás del tiempo. Przed + instrumental es «antes de»: przed weselem (antes de la boda)."
+    },
+    {
+      "type": "explanation",
+      "text": "Las expresiones de tiempo también tienen su caso. W + acusativo para los días: w sobotę, w niedzielę, w zeszły weekend. W + locativo para semanas, meses y años: w zeszłym tygodniu, w zeszłym miesiącu, w zeszłym roku, w sierpniu. Y fíjate en una diferencia con el español: «fui al cine» se dice con być: byłem w kinie (estuve en el cine), byłam na koncercie, na weselu (na + locativo para eventos)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "W zeszły tydzień byłem na wesele.",
+      "right": "W zeszłym tygodniu byłem na weselu.",
+      "explanation": "Tydzień, miesiąc, rok → w zeszłym + locativo. Los eventos (wesele, koncert, mecz) van con na + locativo: na weselu, na koncercie, na meczu."
+    },
+    { "type": "section", "phase": "sound", "title": "La ł final que casi desaparece: zjadł, mógł" },
+    {
+      "type": "explanation",
+      "text": "En el pasado masculino de tercera persona, cuando la ł va detrás de una consonante al final de la palabra, en el habla normal casi no se oye: zjadł suena [zjat], mógł [muk], wziął [wźoun]. Además, la consonante final se ensordece: d → t, g → k. Así que cuando oigas On zjat obiad, piensa en zjadł. Al escribir, la ł siempre está. En cambio, con vocal antes (był, wrócił, tańczył) la ł suena clara: [byu], [vruciu]."
+    },
+    {
+      "type": "table",
+      "caption": "Cómo suena",
+      "columns": ["Se escribe", "Suena (aprox.)", "Nota"],
+      "rows": [
+        ["zjadł", "[zjat]", "ł muda tras consonante; d → t"],
+        ["mógł", "[muk]", "ł muda; g → k"],
+        ["wziął", "[wźoun]", "ą + ł finales"],
+        ["wrócił", "[vruciu]", "tras vocal la ł suena"],
+        ["tańczył", "[tańczyu]", "tras vocal la ł suena"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "El fin de semana a la polaca" },
+    {
+      "type": "reading",
+      "title": "Niedziela w Warszawie",
+      "paragraphs": [
+        "W zeszłą niedzielę Ania nie została w domu. Wstała o dziewiątej, zjadła śniadanie i pojechała z bratem do Łazienek, najpiękniejszego parku w Warszawie.",
+        "W południe usiedli na trawie pod pomnikiem Chopina i słuchali koncertu. Pianista grał prawie godzinę, a wokół siedziały setki ludzi. Potem karmili wiewiórki i spacerowali po parku.",
+        "Po południu poszli do kawiarni na Starym Mieście. Ania zamówiła szarlotkę z lodami, a brat zjadł dwa pączki. Długo rozmawiali i oglądali ludzi na rynku.",
+        "Wieczorem Ania była bardzo zmęczona, ale zadowolona: to była idealna niedziela."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "La boda polaca (wesele) es una fiesta larguísima: después de la ceremonia (ślub) se cena, se baila y se vuelve a comer varias veces hasta el amanecer. Hacia medianoche llegan las oczepiny, con juegos y bromas para los novios. Muchas familias celebran al día siguiente las poprawiny, una segunda fiesta más tranquila con lo que sobró.",
+        "El palacio de Wilanów, en el sur de Varsovia, fue la residencia de verano del rey Jan III Sobieski a finales del siglo XVII. Hoy es un museo con jardines, muy popular para pasear el fin de semana.",
+        "En el parque Łazienki, de mayo a septiembre, hay conciertos gratuitos de piano los domingos junto al monumento a Chopin. Mucha gente los escucha sentada en la hierba.",
+        "En verano muchas familias pasan el fin de semana en la działka o en el lago, y en invierno van a la montaña. Los domingos por la tarde son tradicionalmente para la comida familiar (obiad u babci)."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: tu fin de semana" },
+    {
+      "type": "mission",
+      "title": "Cuenta qué hiciste el fin de semana pasado",
+      "steps": [
+        "Recuerda el fin de semana pasado y anota en polaco cinco cosas que hiciste, con la pareja de verbos (oglądać / obejrzeć…).",
+        "Cuenta el sábado y el domingo con horas y expresiones de tiempo: w sobotę rano…, o drugiej zjedliśmy…",
+        "Usa al menos tres imperfectivos (actividad, duración) y tres perfectivos (resultado, secuencia).",
+        "Pregunta a alguien: Co robiłeś / robiłaś w weekend? Jak było? y anota sus respuestas.",
+        "Di dónde estuviste con być: byłem w kinie, byłam na koncercie, na weselu…",
+        "Grábate y fíjate en la ł final: zjadł [zjat], wziął."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Co robiłeś w weekend?",
+          "translation": "¿Qué hiciste el fin de semana? (a un hombre)"
+        },
+        {
+          "text": "W sobotę jeździłam na rowerze nad Wisłą.",
+          "translation": "El sábado estuve montando en bici por el Vístula. (mujer)"
+        },
+        {
+          "text": "Zjedliśmy obiad i zwiedziliśmy park.",
+          "translation": "Comimos y visitamos el parque."
+        },
+        {
+          "text": "Tańczyliśmy do piątej rano.",
+          "translation": "Bailamos hasta las cinco de la mañana."
+        },
+        {
+          "text": "Wróciłem do Warszawy wieczorem.",
+          "translation": "Volví a Varsovia por la noche."
+        },
+        {
+          "text": "Obejrzałem trzy odcinki serialu.",
+          "translation": "Vi tres capítulos de una serie."
+        },
+        {
+          "text": "Dwa dni temu byłam na koncercie.",
+          "translation": "Hace dos días fui a un concierto. (mujer)"
+        },
+        { "text": "Jak było? — Było idealnie!", "translation": "¿Qué tal fue? — ¡Fue perfecto!" }
+      ],
+      "canDo": [
+        "contar el fin de semana y la semana pasada en pasado",
+        "elegir el aspecto: actividad y duración (imperfectivo) o resultado y secuencia (perfectivo)",
+        "usar parejas frecuentes: jeść / zjeść, oglądać / obejrzeć, wracać / wrócić, brać / wziąć",
+        "decir cuándo pasó algo: wczoraj, w sobotę, w zeszłym tygodniu, dwa dni temu",
+        "decir dónde estuviste con być: w kinie, na koncercie, na weselu",
+        "reconocer la ł final muda en zjadł, mógł"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-listen-wilanow",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿hasta dónde llegaron Kasia y Javier?",
+  "explanation": "Dojechaliśmy aż do Wilanowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hasta Wilanów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hasta Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hasta el Báltico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-sound-mogl",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Oyes [on muk]. ¿Qué palabra es?",
+  "explanation": "Mógł (pudo): ł muda y g → k al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "mógł"
+      },
+      {
+        "id": "opt-b",
+        "text": "muk"
+      },
+      {
+        "id": "opt-c",
+        "text": "mógłby"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

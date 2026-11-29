@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-culture-oczepiny",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué son las oczepiny?",
+  "explanation": "Juegos y bromas para los novios hacia medianoche, durante la boda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Juegos para los novios hacia medianoche."
+      },
+      {
+        "id": "opt-b",
+        "text": "La comida del día siguiente."
+      },
+      {
+        "id": "opt-c",
+        "text": "La ceremonia en la iglesia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-sound-zjadl",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena normalmente zjadł?",
+  "explanation": "La ł final tras consonante casi desaparece y la d se ensordece: [zjat].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[zjat]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[zjadu]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[zjadł] con l española"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

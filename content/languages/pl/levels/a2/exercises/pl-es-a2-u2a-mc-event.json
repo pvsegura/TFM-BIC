@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-mc-event",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «La semana pasada fui a una boda» (hombre)?",
+  "explanation": "W zeszłym tygodniu (locativo) y na weselu (na + locativo para eventos).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W zeszłym tygodniu byłem na weselu."
+      },
+      {
+        "id": "opt-b",
+        "text": "W zeszły tydzień byłem na wesele."
+      },
+      {
+        "id": "opt-c",
+        "text": "W zeszłym tygodniu byłem w weselu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

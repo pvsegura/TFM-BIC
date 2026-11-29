@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-mc-duration",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Bailamos hasta las cinco de la mañana.» ¿Qué forma va?",
+  "explanation": "Duración (do piątej) → imperfectivo: tańczyliśmy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tańczyliśmy do piątej rano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zatańczyliśmy do piątej rano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tańczymy do piątej rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-mc-question",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Quieres saber qué actividades hizo tu amiga el fin de semana. ¿Qué preguntas?",
+  "explanation": "Por las actividades se pregunta con el imperfectivo: Co robiłaś?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co robiłaś w weekend?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co zrobiłaś w weekend przez dwie godziny?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Co robisz w weekend wczoraj?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-listen-wedding",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde fue la ceremonia de la boda de la prima de Tomek?",
+  "explanation": "Ślub był w kościele, potem pojechaliśmy na salę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En una iglesia."
+      },
+      {
+        "id": "opt-b",
+        "text": "En la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "En un castillo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

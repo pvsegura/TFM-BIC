@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-mc-poprawiny",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué son las poprawiny?",
+  "explanation": "La segunda fiesta de la boda, al día siguiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La segunda fiesta, al día siguiente de la boda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Los regalos de boda."
+      },
+      {
+        "id": "opt-c",
+        "text": "La despedida de soltero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

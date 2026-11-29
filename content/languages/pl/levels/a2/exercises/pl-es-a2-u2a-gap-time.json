@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-gap-time",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa las expresiones de tiempo.",
+  "explanation": "W + acusativo (días); w zeszłym + locativo (semana, mes, año); temu detrás.",
+  "configuration": {
+    "text": "W ___ (sobota) byłem w kinie, w ___ tygodniu na koncercie, a dwa dni ___ na weselu.",
+    "gaps": [
+      {
+        "accepted": ["sobotę"]
+      },
+      {
+        "accepted": ["zeszłym"]
+      },
+      {
+        "accepted": ["temu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

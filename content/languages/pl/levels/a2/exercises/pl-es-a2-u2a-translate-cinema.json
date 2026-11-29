@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-translate-cinema",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla un hombre): Anoche fui al cine.",
+  "explanation": "Wczoraj wieczorem byłem w kinie.",
+  "configuration": {
+    "acceptedAnswers": ["Wczoraj wieczorem byłem w kinie.", "Wczoraj wieczorem poszedłem do kina."],
+    "caseSensitive": false
+  }
+}

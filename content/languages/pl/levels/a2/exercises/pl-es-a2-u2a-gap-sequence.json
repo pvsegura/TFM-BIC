@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2a-gap-sequence",
+  "lessonId": "pl-es-a2-unit-2-weekend",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa la secuencia con perfectivos (hablan Kasia y Javier: grupo con un hombre).",
+  "explanation": "Secuencia de hechos → perfectivo: zjedliśmy, zwiedziliśmy, wróciliśmy.",
+  "configuration": {
+    "text": "Najpierw ___ (zjeść) obiad, potem ___ (zwiedzić) park, a wieczorem ___ (wrócić) do domu.",
+    "gaps": [
+      {
+        "accepted": ["zjedliśmy"]
+      },
+      {
+        "accepted": ["zwiedziliśmy"]
+      },
+      {
+        "accepted": ["wróciliśmy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
