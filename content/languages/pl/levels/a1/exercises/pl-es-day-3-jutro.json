@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-jutro",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa jutro?",
+  "explanation": "Jutro = mañana; dzisiaj = hoy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hoy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ahora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

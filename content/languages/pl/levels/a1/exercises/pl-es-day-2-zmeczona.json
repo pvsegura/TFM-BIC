@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-zmeczona",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Una mujer dice que está cansada. ¿Qué dice?",
+  "explanation": "El adjetivo concuerda: zmęczona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem zmęczona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem zmęczony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam zmęczona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

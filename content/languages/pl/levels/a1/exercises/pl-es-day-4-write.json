@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-write",
+  "lessonId": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 81,
+    "phase": "express",
+    "lines": 5
+  },
+  "prompt": "Escribe un diálogo corto en una cafetería (4–6 réplicas): pides dos cosas, contestas si es para llevar, preguntas el precio y pagas con tarjeta.",
+  "explanation": "Co dla pani / pana?, poproszę… (-ę), na miejscu / na wynos, ile płacę?, mogę zapłacić kartą?",
+  "configuration": {
+    "modelAnswer": "—Dzień dobry, co dla pana? —Poproszę herbatę i ciastko. —Na miejscu czy na wynos? —Na wynos. Ile płacę? —Dwadzieścia złotych. —Mogę zapłacić kartą? —Tak, oczywiście.",
+    "checklist": ["pedido con acusativo", "para llevar o aquí", "precio y pago"],
+    "minWords": 15,
+    "maxWords": 60
+  }
+}

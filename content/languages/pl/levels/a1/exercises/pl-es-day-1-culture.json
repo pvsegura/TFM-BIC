@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-culture",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 64,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cómo se saluda normalmente a alguien a quien acabas de conocer en Polonia?",
+  "explanation": "Con un apretón de manos; los besos, para familia y amigos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con un apretón de manos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con dos besos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con una reverencia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

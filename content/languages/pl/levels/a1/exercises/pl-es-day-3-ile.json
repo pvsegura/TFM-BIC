@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-ile",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Quieres saber el precio. ¿Qué preguntas?",
+  "explanation": "Precio: ile kosztuje?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ile kosztuje?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy kosztuje?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdzie kosztuje?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

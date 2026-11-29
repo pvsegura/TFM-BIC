@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-sign",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase está bien escrita?",
+  "explanation": "En polaco no hay signo ¿ al principio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdzie jest dworzec?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Gdzie jest dworzec?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Gdzie jest dworzec"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

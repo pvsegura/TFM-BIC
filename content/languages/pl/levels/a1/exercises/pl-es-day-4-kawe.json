@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-kawe",
+  "lessonId": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Poproszę ___ z mlekiem.",
+  "explanation": "Femenino en -a → -ę después de poproszę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "kawę"
+      },
+      {
+        "id": "opt-b",
+        "text": "kawa"
+      },
+      {
+        "id": "opt-c",
+        "text": "kawy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

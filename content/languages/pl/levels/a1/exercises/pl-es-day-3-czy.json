@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-czy",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo conviertes «Masz czas» en una pregunta clara?",
+  "explanation": "Czy al principio convierte la frase en pregunta de sí / no.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy masz czas?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co masz czas?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdzie masz czas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

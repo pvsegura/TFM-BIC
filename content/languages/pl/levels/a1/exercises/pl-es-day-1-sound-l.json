@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-sound-l",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 57,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ł de miło?",
+  "explanation": "Ł suena como la u de «huevo»: [miwo].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como la u de «huevo»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como la l española."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como la ll de «llave»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

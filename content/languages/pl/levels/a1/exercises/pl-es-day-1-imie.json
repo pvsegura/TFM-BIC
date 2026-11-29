@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-imie",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 30,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo dices «me llamo Ana»?",
+  "explanation": "Literalmente «tengo de nombre Ana».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam na imię Ana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem na imię Ana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ja imię Ana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

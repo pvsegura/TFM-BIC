@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-pani",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 32,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo te diriges con educación a una señora desconocida?",
+  "explanation": "Trato formal: pani (señora), con el verbo en tercera persona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pani"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ty"
+      },
+      {
+        "id": "opt-c",
+        "text": "Wy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

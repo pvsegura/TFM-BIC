@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-listen-from",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de dónde es Lucía?",
+  "explanation": "Jestem z Hiszpanii, z Sewilli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De Sevilla."
+      },
+      {
+        "id": "opt-b",
+        "text": "De Madrid."
+      },
+      {
+        "id": "opt-c",
+        "text": "De Cracovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

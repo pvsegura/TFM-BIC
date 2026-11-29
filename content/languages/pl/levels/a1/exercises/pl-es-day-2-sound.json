@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-sound",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 58,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en jesteśmy?",
+  "explanation": "Regla general: penúltima sílaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "jes-TEŚ-my"
+      },
+      {
+        "id": "opt-b",
+        "text": "JES-teś-my"
+      },
+      {
+        "id": "opt-c",
+        "text": "jes-teś-MY"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-evening",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 16,
+    "phase": "connect"
+  },
+  "prompt": "Son las nueve de la noche y entras en un restaurante. ¿Cómo saludas?",
+  "explanation": "Al llegar por la noche: dobry wieczór.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dobry wieczór."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dobranoc."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dzień dobry."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

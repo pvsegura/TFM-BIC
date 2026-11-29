@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-prosze",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Alguien te dice Dziękuję! ¿Qué respondes?",
+  "explanation": "La respuesta a dziękuję es proszę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Proszę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przepraszam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do widzenia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

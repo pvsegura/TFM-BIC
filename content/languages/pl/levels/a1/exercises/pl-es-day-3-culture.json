@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-culture",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 66,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué NO significa proszę?",
+  "explanation": "Proszę: por favor, de nada, aquí tiene, ¿perdón?… pero no «adiós».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Adiós."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por favor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aquí tiene."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

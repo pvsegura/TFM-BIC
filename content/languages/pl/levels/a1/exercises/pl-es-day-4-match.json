@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-match",
+  "lessonId": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra con su traducción.",
+  "explanation": "Piwo = cerveza; sok = zumo; sernik = tarta de queso.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "piwo",
+        "right": "la cerveza"
+      },
+      {
+        "left": "sok",
+        "right": "el zumo"
+      },
+      {
+        "left": "sernik",
+        "right": "la tarta de queso"
+      },
+      {
+        "left": "herbata",
+        "right": "el té"
+      }
+    ]
+  }
+}

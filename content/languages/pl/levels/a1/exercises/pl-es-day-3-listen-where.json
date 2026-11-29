@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-listen-where",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde está la estación?",
+  "explanation": "Tam, na prawo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Allí, a la derecha."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aquí, a la izquierda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Muy lejos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

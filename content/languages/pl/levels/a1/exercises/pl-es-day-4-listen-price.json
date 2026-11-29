@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-listen-price",
+  "lessonId": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto paga Lucía?",
+  "explanation": "Razem trzydzieści dwa złote.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "32 zł"
+      },
+      {
+        "id": "opt-b",
+        "text": "23 zł"
+      },
+      {
+        "id": "opt-c",
+        "text": "12 zł"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-listen-tired",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo está Kasia?",
+  "explanation": "Jestem trochę zmęczona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un poco cansada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Enferma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Muy contenta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

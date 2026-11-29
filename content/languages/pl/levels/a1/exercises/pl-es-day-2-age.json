@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-age",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo dices «tengo treinta años»?",
+  "explanation": "La edad se tiene: mieć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam trzydzieści lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem trzydzieści lat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam trzydzieści."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

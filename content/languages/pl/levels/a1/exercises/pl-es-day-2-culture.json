@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-culture",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 65,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué bebida es muy habitual en las oficinas polacas, además del café?",
+  "explanation": "El té (herbata), a menudo con limón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El té."
+      },
+      {
+        "id": "opt-b",
+        "text": "El mate."
+      },
+      {
+        "id": "opt-c",
+        "text": "La horchata."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

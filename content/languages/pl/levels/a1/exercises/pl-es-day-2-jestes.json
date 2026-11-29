@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-jestes",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Cuál es la forma de być para ty?",
+  "explanation": "Ty jesteś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "jesteś"
+      },
+      {
+        "id": "opt-b",
+        "text": "jest"
+      },
+      {
+        "id": "opt-c",
+        "text": "jestem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

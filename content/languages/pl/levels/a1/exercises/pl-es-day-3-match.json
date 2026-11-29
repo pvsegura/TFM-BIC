@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-match",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra interrogativa con su traducción.",
+  "explanation": "Gdzie = dónde; kiedy = cuándo; ile = cuánto.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "gdzie?",
+        "right": "¿dónde?"
+      },
+      {
+        "left": "kiedy?",
+        "right": "¿cuándo?"
+      },
+      {
+        "left": "ile?",
+        "right": "¿cuánto?"
+      },
+      {
+        "left": "kto?",
+        "right": "¿quién?"
+      }
+    ]
+  }
+}

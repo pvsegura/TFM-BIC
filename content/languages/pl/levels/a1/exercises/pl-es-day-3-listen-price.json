@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-3-listen-price",
+  "lessonId": "pl-es-day-3-questions",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto cuesta más o menos el billete?",
+  "explanation": "Chyba trzydzieści złotych.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Unos 30 złotys."
+      },
+      {
+        "id": "opt-b",
+        "text": "Unos 13 złotys."
+      },
+      {
+        "id": "opt-c",
+        "text": "Unos 300 złotys."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

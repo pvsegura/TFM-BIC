@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-write",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 78,
+    "phase": "express",
+    "lines": 4
+  },
+  "prompt": "Escribe tres o cuatro frases: saluda, preséntate, di de dónde eres y pregunta el nombre a tu interlocutor.",
+  "explanation": "Cześć! / Dzień dobry, mam na imię…, jestem z…, jak masz na imię?",
+  "configuration": {
+    "modelAnswer": "Dzień dobry! Mam na imię Carlos. Jestem z Hiszpanii, z Walencji. Jak masz na imię?",
+    "checklist": ["saludo", "nombre", "origen", "pregunta"],
+    "minWords": 8,
+    "maxWords": 40
+  }
+}

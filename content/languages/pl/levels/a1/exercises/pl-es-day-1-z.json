@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-z",
+  "lessonId": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 31,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo dices «soy de España»?",
+  "explanation": "Origen: z + país (cambia de forma).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem z Hiszpanii."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem Hiszpania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem de Hiszpanii."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

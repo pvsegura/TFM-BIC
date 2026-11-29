@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-sound",
+  "lessonId": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 60,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena złoty?",
+  "explanation": "Ł como u: [zuoty].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[zuoty]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[zloty]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[slo-ti]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

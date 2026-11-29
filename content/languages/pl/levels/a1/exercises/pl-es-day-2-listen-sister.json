@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-2-listen-sister",
+  "lessonId": "pl-es-day-2-building-sentences",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde está la hermana de Kasia?",
+  "explanation": "Jest w Gdańsku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En Gdańsk."
+      },
+      {
+        "id": "opt-b",
+        "text": "En Madrid."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Cracovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

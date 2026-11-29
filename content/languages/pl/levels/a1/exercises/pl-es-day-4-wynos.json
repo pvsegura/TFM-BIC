@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-wynos",
+  "lessonId": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 0,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "La camarera pregunta Na miejscu czy na wynos? ¿Qué te pregunta?",
+  "explanation": "Na miejscu = aquí; na wynos = para llevar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si es para tomar aquí o para llevar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si pagas con tarjeta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si quieres azúcar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
