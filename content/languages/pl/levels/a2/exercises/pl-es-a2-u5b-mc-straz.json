@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-mc-straz",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Strażnik viene de straż. ¿Qué otra palabra tiene la misma raíz?",
+  "explanation": "Straż pożarna (los bomberos): alguien que vigila y protege.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "straż pożarna"
+      },
+      {
+        "id": "opt-b",
+        "text": "strach"
+      },
+      {
+        "id": "opt-c",
+        "text": "stragan"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

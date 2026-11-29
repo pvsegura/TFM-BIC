@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-reading-heating",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cómo durmieron en el bloque?",
+  "explanation": "W naszym bloku nie działało ogrzewanie i spaliśmy w kurtkach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con chaquetas, porque no funcionaba la calefacción."
+      },
+      {
+        "id": "opt-b",
+        "text": "En casa de los abuelos."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el colegio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

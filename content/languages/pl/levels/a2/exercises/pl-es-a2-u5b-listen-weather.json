@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-listen-weather",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tiempo hacía en el Wawel?",
+  "explanation": "Było bardzo zimno, padał śnieg, ale wszystko wyglądało pięknie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mucho frío y nevaba."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llovía y hacía viento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hacía calor y sol."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

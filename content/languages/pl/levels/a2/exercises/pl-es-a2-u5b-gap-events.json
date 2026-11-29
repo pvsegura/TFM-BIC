@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-gap-events",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Completa los hechos con perfectivos.",
+  "explanation": "Hechos que hacen avanzar la historia → perfectivo.",
+  "configuration": {
+    "text": "Tata ___ (usiąść) na ławce, ___ (zostawić) portfel, a potem strażnik nam go ___ (oddać).",
+    "gaps": [
+      {
+        "accepted": ["usiadł"]
+      },
+      {
+        "accepted": ["zostawił"]
+      },
+      {
+        "accepted": ["oddał"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

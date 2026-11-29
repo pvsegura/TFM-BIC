@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-mc-biuro",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Dónde buscas una cartera perdida en una ciudad polaca?",
+  "explanation": "En el biuro rzeczy znalezionych o en la policía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W biurze rzeczy znalezionych."
+      },
+      {
+        "id": "opt-b",
+        "text": "W informacji turystycznej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na poczcie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

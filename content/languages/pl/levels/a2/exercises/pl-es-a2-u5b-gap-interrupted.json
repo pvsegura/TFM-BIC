@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-gap-interrupted",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Completa: acción en curso interrumpida por un hecho.",
+  "explanation": "Imperfectivo (fondo) + kiedy + perfectivo (hecho).",
+  "configuration": {
+    "text": "___ (my, być) w katedrze, kiedy tata ___ (zacząć) szukać portfela.",
+    "gaps": [
+      {
+        "accepted": ["Byliśmy"]
+      },
+      {
+        "accepted": ["zaczął"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-sound-las",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "En Poznań, «las i rzeka» suena…",
+  "explanation": "S final + vocal → z: [laz i rzeka].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[laz i rzeka]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[las i rzeka]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[lasz i rzeka]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

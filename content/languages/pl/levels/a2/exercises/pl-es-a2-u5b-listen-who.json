@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-listen-who",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién encontró la cartera?",
+  "explanation": "Znalazła go turystka z Japonii i zaniosła do kasy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una turista japonesa."
+      },
+      {
+        "id": "opt-b",
+        "text": "El vigilante."
+      },
+      {
+        "id": "opt-c",
+        "text": "La madre de Javier."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

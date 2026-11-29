@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-mc-feelings",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«Mi madre estaba muy nerviosa» (durante un rato). ¿Qué eliges?",
+  "explanation": "Estado de fondo → imperfectivo: denerwowała się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mama bardzo się denerwowała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mama bardzo się zdenerwowała przez godzinę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mama bardzo się denerwuje wczoraj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-reading-night",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué pasó en la noche de Nochevieja de 1978?",
+  "explanation": "W nocy nagle zrobiło się bardzo zimno i zaczął padać śnieg.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De repente hizo mucho frío y empezó a nevar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hubo una tormenta de verano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se fue la luz por un incendio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

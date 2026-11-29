@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-listen-mother",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hacía la madre de Javier mientras su padre descansaba?",
+  "explanation": "Kiedy mama robiła zdjęcia na dziedzińcu…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hacía fotos en el patio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Compraba las entradas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tomaba un café."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -270,7 +270,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 5A escrita en los dos: `es-a2-unit-5-hotel` (order 50, quería, del… al…, faltar; Granada) y
     `pl-es-a2-unit-5-hotel` (order 1050, chciałbym/chciałabym, ordinales en genitivo, brakuje; Cracovia), 37 cada una.
     Comparten la foto del usuario `a2-u5-hotel.png`.
-  - Siguiente: unidad 5B (lo que pasó en el viaje: indefinido + imperfecto).
+  - Unidad 5B escrita en los dos: `es-a2-unit-5-what-happened` (order 55, imperfecto de fondo + indefinido de hechos,
+    mientras/cuando; lectura «El día del apagón» 28-4-2025) y `pl-es-a2-unit-5-what-happened` (order 1055, aspecto en el
+    relato, nagle; lectura «Zima stulecia»), 37 cada una. Foto compartida `a2-u5-lost-wallet.png` **pendiente**.
+  - Siguiente: unidad 6A (buscar trabajo: currículum y entrevista).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
@@ -290,7 +293,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
 
 ## 7. Pendientes aparcados
 
-1. Placeholders legales `[DO UZUPEŁNIENIA]` en `apps/web/src/i18n/legal` (vendedor, NIP,
+1. El reglamento (Regulamin) y la política de privacidad son **borradores pendientes de revisión legal** (confirmado por el
+   usuario el 2026-11-29). Placeholders legales `[DO UZUPEŁNIENIA]` en `apps/web/src/i18n/legal` (vendedor, NIP,
    dirección, IVA). También hay que revisar legalmente el §7.3 sobre el desistimiento de Premium.
 2. Registro de privacidad: hay que añadir las tablas de comercio y memoria a
    `USER_DATA_REGISTER` y comprobar que el borrado y la exportación de cuenta las cubren.

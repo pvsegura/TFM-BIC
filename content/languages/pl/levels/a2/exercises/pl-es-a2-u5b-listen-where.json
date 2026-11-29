@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-listen-where",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde estaban cuando el padre buscó la cartera?",
+  "explanation": "Byliśmy w katedrze, kiedy tata zaczął szukać portfela.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la catedral."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el patio."
+      },
+      {
+        "id": "opt-c",
+        "text": "En una cafetería."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

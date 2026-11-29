@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-gap-background",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Completa el fondo con imperfectivos.",
+  "explanation": "Tiempo, lugar, estado → imperfectivo.",
+  "configuration": {
+    "text": "Tego dnia ___ (być) bardzo zimno, ___ (padać) śnieg i wszystko ___ (wyglądać) pięknie.",
+    "gaps": [
+      {
+        "accepted": ["było"]
+      },
+      {
+        "accepted": ["padał"]
+      },
+      {
+        "accepted": ["wyglądało"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-listen-inside",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué había en la cartera?",
+  "explanation": "W środku miał pieniądze, karty i dowód.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dinero, tarjetas y el carné."
+      },
+      {
+        "id": "opt-b",
+        "text": "Entradas y fotos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

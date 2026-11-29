@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-listen-celebrate",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo lo celebró el padre de Javier?",
+  "explanation": "Zaprosił nas wszystkich na gorącą czekoladę, żeby to uczcić!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Les invitó a un chocolate caliente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Compró flores al vigilante."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fue a cenar pierogi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

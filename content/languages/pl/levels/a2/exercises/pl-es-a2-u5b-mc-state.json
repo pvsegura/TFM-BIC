@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-mc-state",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Mi padre se puso blanco» (en un momento concreto). ¿Qué eliges?",
+  "explanation": "Cambio repentino de estado → perfectivo: zbladł.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tata zbladł."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tata bladł."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tata był blady codziennie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

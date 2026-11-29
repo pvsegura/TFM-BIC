@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-sound-brat",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "En Cracovia, ¿cómo suena «brat ojca»?",
+  "explanation": "La t final se vuelve sonora delante de vocal: [brad ojca].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[brad ojca]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[brat ojca]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[bra ojca]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

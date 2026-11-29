@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u5b-mc-kiedy",
+  "lessonId": "pl-es-a2-unit-5-what-happened",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Mientras mi madre hacía fotos, mi padre perdió la cartera.» ¿Qué eliges?",
+  "explanation": "Acción en curso → imperfectivo (robiła); hecho → perfectivo (zgubił).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy mama robiła zdjęcia, tata zgubił portfel."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy mama zrobiła zdjęcia, tata gubił portfel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy mama robi zdjęcia, tata zgubił portfel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
