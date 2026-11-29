@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-listen-age",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile lat miała Carmen, kiedy przyjechała do Walencji?",
+  "explanation": "A los dieciocho años vine a Valencia a trabajar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Osiemnaście."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwadzieścia osiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Piętnaście."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

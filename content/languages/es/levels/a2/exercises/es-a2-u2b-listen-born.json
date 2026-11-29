@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-listen-born",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie i kiedy urodziła się Carmen?",
+  "explanation": "Nací en un pueblo de Teruel, en 1950.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na wsi w prowincji Teruel, w 1950 roku."
+      },
+      {
+        "id": "opt-b",
+        "text": "W Walencji, w 1968 roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "W Madrycie, w 1950 roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

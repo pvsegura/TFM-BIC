@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-culture-vaciada",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co oznacza la España vaciada?",
+  "explanation": "Wsie, które opustoszały po wyjeździe mieszkańców do miast.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Opustoszałe wsie po migracji do miast."
+      },
+      {
+        "id": "opt-b",
+        "text": "Puste plaże zimą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zamknięte fabryki w Madrycie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-gap-third",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy w trzeciej osobie (e → i, o → u).",
+  "explanation": "Pedir → pidió; dormir → durmió; morir → murió.",
+  "configuration": {
+    "text": "El abuelo me ___ (pedir) un baile. El niño ___ (dormir) diez horas. Mi bisabuelo ___ (morir) en 1990.",
+    "gaps": [
+      {
+        "accepted": ["pidió"]
+      },
+      {
+        "accepted": ["durmió"]
+      },
+      {
+        "accepted": ["murió"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

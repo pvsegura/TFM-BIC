@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-gap-prepositions",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimki.",
+  "explanation": "Casarse con, enamorarse de, a los… años, en + rok.",
+  "configuration": {
+    "text": "Se enamoró ___ él ___ los veinte años y se casó ___ él ___ 1974.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["con"]
+      },
+      {
+        "accepted": ["en"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

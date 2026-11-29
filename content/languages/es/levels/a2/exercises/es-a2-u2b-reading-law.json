@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-reading-law",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: kiedy Clara skończyła prawo?",
+  "explanation": "En 1924, a los treinta y seis años, terminó la carrera de Derecho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W 1924 roku, mając 36 lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "W 1931 roku, mając 43 lata."
+      },
+      {
+        "id": "opt-c",
+        "text": "W 1906 roku, mając 18 lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

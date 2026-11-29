@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-listen-retired",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robi Carmen od przejścia na emeryturę?",
+  "explanation": "Desde entonces cuido a mis nietos… ¡y voy a clases de baile!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zajmuje się wnukami i chodzi na lekcje tańca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pracuje w sklepie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszka znowu w Teruel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

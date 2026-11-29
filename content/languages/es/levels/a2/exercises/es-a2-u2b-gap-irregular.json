@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-gap-irregular",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy nieregularne indefinido.",
+  "explanation": "Venir → vino; poder → pude; decir → dijeron; querer → quiso.",
+  "configuration": {
+    "text": "El abuelo ___ (venir) otra vez el domingo. Yo no ___ (poder) decir que no. Mis padres ___ (decir) que sí. Carmen nunca ___ (querer) volver.",
+    "gaps": [
+      {
+        "accepted": ["vino"]
+      },
+      {
+        "accepted": ["pude"]
+      },
+      {
+        "accepted": ["dijeron"]
+      },
+      {
+        "accepted": ["quiso"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

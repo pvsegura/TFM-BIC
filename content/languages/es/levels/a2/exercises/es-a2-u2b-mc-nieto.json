@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-mc-nieto",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Kim jest la nieta?",
+  "explanation": "Wnuczka: córka twojego dziecka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wnuczką."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siostrzenicą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Synową."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-order-age",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 41,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: W wieku osiemnastu lat przyjechała do Walencji.",
+  "explanation": "A los dieciocho años + vino + a Valencia.",
+  "configuration": {
+    "items": ["A los", "dieciocho años", "vino", "a Valencia."],
+    "joiner": " "
+  }
+}

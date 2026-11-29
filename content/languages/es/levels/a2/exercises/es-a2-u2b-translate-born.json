@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-translate-born",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 64,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Urodziłem się w Krakowie w 1990 roku.",
+  "explanation": "Nací en Cracovia en 1990.",
+  "configuration": {
+    "acceptedAnswers": ["Nací en Cracovia en 1990.", "Nací en 1990 en Cracovia."],
+    "caseSensitive": false
+  }
+}

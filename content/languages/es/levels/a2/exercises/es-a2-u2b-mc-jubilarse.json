@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-mc-jubilarse",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Z jakim polskim słowem łączy się jubilarse?",
+  "explanation": "Z „jubileuszem” — od łacińskiego iubilare, cieszyć się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z jubileuszem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z biżuterią."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z jabłkiem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

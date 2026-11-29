@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-mc-casarse",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Carmen wyszła za mąż za Manola.” Co wybierasz?",
+  "explanation": "Casarse con — jeden czasownik dla kobiety i mężczyzny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Carmen se casó con Manolo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Carmen se casó a Manolo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Carmen se casó de Manolo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

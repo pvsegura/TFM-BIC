@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-listen-met",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie Carmen poznała męża?",
+  "explanation": "En un baile, en las fiestas del barrio, en 1972.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na zabawie, w czasie festynu dzielnicy."
+      },
+      {
+        "id": "opt-b",
+        "text": "W fabryce mebli."
+      },
+      {
+        "id": "opt-c",
+        "text": "W sklepie z odzieżą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

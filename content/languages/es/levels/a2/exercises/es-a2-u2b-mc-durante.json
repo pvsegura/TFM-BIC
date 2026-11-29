@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2b-mc-durante",
+  "lessonId": "es-a2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Pracowała w sklepie przez trzydzieści lat” (już nie pracuje). Co wybierasz?",
+  "explanation": "Zamknięty okres → durante. Desde = od kiedy do dziś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trabajó en la tienda durante treinta años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trabajó en la tienda desde treinta años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabajó en la tienda hace treinta años durante."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
