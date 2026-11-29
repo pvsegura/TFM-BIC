@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-gap-prefix",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el pasado (habla una mujer).",
+  "explanation": "A pie: wyszłam, poszłam; en vehículo: przyjechałam.",
+  "configuration": {
+    "text": "___ (wyjść) z domu o ósmej, ___ (pójść) na przystanek i ___ (przyjechać) do pracy autobusem.",
+    "gaps": [
+      {
+        "accepted": ["Wyszłam"]
+      },
+      {
+        "accepted": ["poszłam"]
+      },
+      {
+        "accepted": ["przyjechałam"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

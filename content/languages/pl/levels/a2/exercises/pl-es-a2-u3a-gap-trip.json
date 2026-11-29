@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-gap-trip",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa: un trayecto (iść / jechać) o lo habitual (chodzić / jeździć). Habla un hombre.",
+  "explanation": "Trayecto en curso: szedłem, jechałem. Habitual o repetido: chodziłem, jeździłem.",
+  "configuration": {
+    "text": "Wczoraj ___ (iść / chodzić) do pracy czterdzieści minut. Jako dziecko ___ (iść / chodzić) do szkoły pieszo. Do Walencji ___ (jechać / jeździć) wiele razy.",
+    "gaps": [
+      {
+        "accepted": ["szedłem"]
+      },
+      {
+        "accepted": ["chodziłem"]
+      },
+      {
+        "accepted": ["jeździłem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

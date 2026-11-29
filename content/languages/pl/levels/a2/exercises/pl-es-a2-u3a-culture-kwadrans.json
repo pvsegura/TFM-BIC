@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-culture-kwadrans",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué es el kwadrans akademicki?",
+  "explanation": "Los quince minutos que los estudiantes esperan si el profesor no llega.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los quince minutos que se espera al profesor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un examen de quince minutos."
+      },
+      {
+        "id": "opt-c",
+        "text": "La pausa entre dos clases."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

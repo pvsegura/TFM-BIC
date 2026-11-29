@@ -252,7 +252,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-a2-unit-2-weekend` (order 1020, aspecto en la narración), 36 y 37 ejercicios. Libros A2: 32 / 28 páginas.
   - Unidad 2B hecha en los dos: `es-a2-unit-2-biography` (order 25; lectura Clara Campoamor) y
     `pl-es-a2-unit-2-biography` (order 1025; lectura Skłodowska-Curie), 36 ejercicios cada una. Libros A2: 38 / 34 páginas.
-  - Siguiente: unidad 3A (contraste perfecto / indefinido; pasado de los verbos de movimiento en polaco).
+  - Unidad 3A hecha en los dos: `es-a2-unit-3-today-yesterday` (order 30, contraste perfecto / indefinido) y
+    `pl-es-a2-unit-3-on-the-way` (order 1030, iść/chodzić, jechać/jeździć y prefijos), 37 y 36 ejercicios.
+    Libros A2: es 44 / 42, pl-es 46 / 42 páginas.
+  - Siguiente: unidad 3B (contar un viaje + repaso 1–3 en los dos cursos).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

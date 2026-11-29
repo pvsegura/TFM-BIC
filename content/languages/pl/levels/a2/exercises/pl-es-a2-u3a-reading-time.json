@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-reading-time",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿a qué hora llegó la autora a la oficina?",
+  "explanation": "Do biura przyszłam o dziewiątej zero dwie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A las nueve y dos."
+      },
+      {
+        "id": "opt-b",
+        "text": "A las ocho y media."
+      },
+      {
+        "id": "opt-c",
+        "text": "A las diez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

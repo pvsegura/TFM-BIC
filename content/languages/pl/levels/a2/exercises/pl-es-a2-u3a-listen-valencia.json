@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-listen-valencia",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo fue Javier a Valencia por última vez?",
+  "explanation": "Ostatni raz pojechałem tam w 2022 roku na ślub kolegi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En 2022, a la boda de un amigo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El mes pasado, por trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hace diez años, de vacaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

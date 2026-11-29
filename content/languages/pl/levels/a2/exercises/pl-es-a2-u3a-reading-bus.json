@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-reading-bus",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿por qué tardó tanto el autobús?",
+  "explanation": "Na moście był ogromny korek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por un atasco enorme en el puente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque se estropeó."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque nevaba."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-listen-anna",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasó ayer a la señora Anna?",
+  "explanation": "Tramwaj się zepsuł i przyjechałam do pracy o dziesiątej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se estropeó el tranvía y llegó a las diez."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se quedó dormida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Perdió las llaves."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

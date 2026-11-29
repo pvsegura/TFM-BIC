@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-gap-prepositions",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa con do, na, z o w.",
+  "explanation": "Do + genitivo (ir a), z + genitivo (salir de), na + acusativo (evento), w + locativo (estar).",
+  "configuration": {
+    "text": "Wyszedłem ___ domu, pojechałem ___ Krakowa ___ ślub i byłem tam ___ hotelu dwa dni.",
+    "gaps": [
+      {
+        "accepted": ["z"]
+      },
+      {
+        "accepted": ["do"]
+      },
+      {
+        "accepted": ["na"]
+      },
+      {
+        "accepted": ["w"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3a-mc-on-foot",
+  "lessonId": "pl-es-a2-unit-3-on-the-way",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«El fin de semana fui a Gdańsk» (desde Varsovia, hombre). ¿Qué dices?",
+  "explanation": "A otra ciudad se va en vehículo: pojechać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pojechałem do Gdańska."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poszedłem do Gdańska."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyszedłem do Gdańska."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
