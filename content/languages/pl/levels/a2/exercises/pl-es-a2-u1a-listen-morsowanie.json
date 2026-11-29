@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-listen-morsowanie",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Tomek no se ha bañado nunca en agua helada?",
+  "explanation": "Nigdy nie morsowałem. Za zimno!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque hace demasiado frío."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque no sabe nadar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque no tiene tiempo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

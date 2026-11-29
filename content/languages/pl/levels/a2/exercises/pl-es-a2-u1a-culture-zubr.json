@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-culture-zubr",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué animal vive en el bosque de Białowieża?",
+  "explanation": "El żubr, el bisonte europeo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El żubr (bisonte europeo)."
+      },
+      {
+        "id": "opt-b",
+        "text": "El oso polar."
+      },
+      {
+        "id": "opt-c",
+        "text": "El lince ibérico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

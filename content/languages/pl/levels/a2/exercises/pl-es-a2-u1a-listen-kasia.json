@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-listen-kasia",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hizo Kasia de peligroso?",
+  "explanation": "Raz skakałam ze spadochronem… i nigdy więcej!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Saltó una vez en paracaídas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Subió a los Rysy en invierno."
+      },
+      {
+        "id": "opt-c",
+        "text": "Buceó con tiburones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

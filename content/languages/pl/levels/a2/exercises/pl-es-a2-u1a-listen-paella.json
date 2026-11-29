@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-listen-paella",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde ha comido paella Tomek?",
+  "explanation": "Jadłem paellę w hiszpańskiej restauracji tutaj, w Warszawie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un restaurante español de Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "En Valencia."
+      },
+      {
+        "id": "opt-c",
+        "text": "En casa de Javier."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-mc-kiedys",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "En Byłeś kiedyś w Krakowie?, ¿qué significa kiedyś?",
+  "explanation": "Con el pasado, kiedyś es «alguna vez»; con el futuro, «algún día».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "alguna vez"
+      },
+      {
+        "id": "opt-b",
+        "text": "algún día"
+      },
+      {
+        "id": "opt-c",
+        "text": "ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

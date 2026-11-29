@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-order-question",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 21,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena la pregunta (a una mujer): ¿Has estado alguna vez en Wieliczka?",
+  "explanation": "Byłaś + kiedyś + w Wieliczce?",
+  "configuration": {
+    "items": ["Byłaś", "kiedyś", "w Wieliczce?"],
+    "joiner": " "
+  }
+}

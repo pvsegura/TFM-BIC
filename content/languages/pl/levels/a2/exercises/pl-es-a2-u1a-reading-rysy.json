@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-reading-rysy",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿dónde no ha estado nunca Michał?",
+  "explanation": "Jeszcze nigdy nie byłem na Rysach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En los Rysy."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el Wawel."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Zakopane."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

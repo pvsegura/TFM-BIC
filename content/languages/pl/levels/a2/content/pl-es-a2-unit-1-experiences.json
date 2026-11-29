@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1010,
+  "unit": 1,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 1A. Byłeś kiedyś…? — las experiencias de la vida",
+  "description": "Preguntas y cuentas lo que ya has hecho en la vida y lo que todavía no: byłeś kiedyś w…?, byłem / byłam, jadłem, widziałam, nigdy nie, raz, kilka razy, jeszcze nigdy — el pasado polaco y su concordancia con el género.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Una cena y el juego «Czy kiedyś…?»" },
+    {
+      "type": "explanation",
+      "text": "Javier, el madrileño que vive en Varsovia, cena en casa de su compañera Kasia. También está Tomek. Después del postre, Kasia propone un juego: cada uno pregunta a otro si alguna vez en la vida ha hecho algo. Primera escucha: ¿quién pregunta qué? Segunda: anota dónde ha estado Javier, qué ha hecho Kasia y qué no ha hecho nunca Tomek. Tercera: fíjate en las formas del pasado y en quién habla: byłem, skakałam, pisałeś, nigdy nie morsowałem."
+    },
+    {
+      "type": "image",
+      "asset": "a2-pl-u1-experiences.png",
+      "alt": "Tres amigos, una mujer y dos hombres, cenan por la noche en un salón acogedor y se ríen alrededor de una mesa con pasteles y tazas de té."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasia",
+          "text": "Gramy w „Czy kiedyś…?”. Ja zaczynam. Javier, byłeś kiedyś w polskich górach?",
+          "translation": "¿Jugamos a «¿Alguna vez…?»? Empiezo yo. Javier, ¿has estado alguna vez en las montañas polacas?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Tak, byłem dwa razy w Zakopanem. Widziałem Morskie Oko i bardzo mi się podobało.",
+          "translation": "Sí, he estado dos veces en Zakopane. He visto el Morskie Oko y me ha encantado."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Tomek, a ty byłeś kiedyś w Hiszpanii?",
+          "translation": "Tomek, ¿y tú has estado alguna vez en España?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Nie, nigdy nie byłem w Hiszpanii, ale jadłem paellę w hiszpańskiej restauracji tutaj, w Warszawie.",
+          "translation": "No, nunca he estado en España, pero he comido paella en un restaurante español aquí, en Varsovia."
+        },
+        { "speaker": "Javier", "text": "I smakowała ci?", "translation": "¿Y te ha gustado?" },
+        {
+          "speaker": "Tomek",
+          "text": "Bardzo! Kasia, teraz ty. Robiłaś kiedyś coś niebezpiecznego?",
+          "translation": "¡Mucho! Kasia, ahora tú. ¿Has hecho alguna vez algo peligroso?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "No tak. Raz skakałam ze spadochronem… i nigdy więcej!",
+          "translation": "Pues sí. Una vez salté en paracaídas… ¡y nunca más!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Ale jesteś odważna! Tomek, pisałeś kiedyś wiersz?",
+          "translation": "¡Qué valiente eres! Tomek, ¿has escrito alguna vez un poema?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Nie, jeszcze nigdy. Pisałem dużo maili w pracy, ale wierszy nigdy.",
+          "translation": "No, nunca todavía. He escrito muchos correos en el trabajo, pero poemas, nunca."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Javier, widziałeś kiedyś na żywo kogoś sławnego?",
+          "translation": "Javier, ¿has visto alguna vez en persona a alguien famoso?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Raz widziałem na lotnisku w Madrycie bardzo sławnego aktora, ale nic nie powiedziałem. Ale wstyd!",
+          "translation": "Una vez vi a un actor muy famoso en el aeropuerto de Madrid, pero no dije nada. ¡Qué vergüenza!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Szkoda! Ostatnie pytanie: kto nigdy nie morsował?",
+          "translation": "¡Qué pena! Última pregunta: ¿quién no se ha bañado nunca en agua helada?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Ja. Nigdy nie morsowałem. Za zimno!",
+          "translation": "Yo. Nunca me he bañado en agua helada. ¡Hace demasiado frío!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Serio? A ja morsuję co niedzielę! W styczniu idziesz ze mną.",
+          "translation": "¿En serio? ¡Pues yo me baño cada domingo! En enero vienes conmigo."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Experiencias y cuántas veces" },
+    {
+      "type": "table",
+      "caption": "Cosas que se hacen en la vida",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["być w…", "estar en…", "zwiedzać muzeum", "visitar un museo"],
+        ["próbować potrawy", "probar un plato", "jeść pierogi", "comer pierogi"],
+        ["widzieć coś na żywo", "ver algo en persona", "oglądać film", "ver una película"],
+        [
+          "chodzić po górach",
+          "hacer senderismo en la montaña",
+          "jeździć konno",
+          "montar a caballo"
+        ],
+        [
+          "skakać ze spadochronem",
+          "saltar en paracaídas",
+          "zgubić paszport",
+          "perder el pasaporte"
+        ],
+        ["wygrać nagrodę", "ganar un premio", "śpiewać publicznie", "cantar en público"],
+        [
+          "mieszkać za granicą",
+          "vivir en el extranjero",
+          "spać pod namiotem",
+          "dormir en una tienda de campaña"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "¿Cuántas veces?",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["kiedyś? (en una pregunta en pasado)", "¿alguna vez?"],
+        ["nigdy nie…", "nunca"],
+        ["raz / dwa razy / pięć razy", "una vez / dos veces / cinco veces"],
+        ["kilka razy / wiele razy", "varias veces / muchas veces"],
+        ["jeszcze nie / jeszcze nigdy", "todavía no / nunca todavía"],
+        ["już", "ya"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — PRÓBOWAĆ se parece a «probar»: spróbuj pierogów (prueba los pierogi). SPADOCHRON es spadać (caer) + chronić (proteger): «protector contra la caída», igual que el español para-caídas. NA ŻYWO es «en vivo»: koncert na żywo, zobaczyć kogoś na żywo. RAZ (una vez) es la misma palabra con la que se cuenta en polaco: raz, dwa, trzy… Y cuidado con KIEDYŚ: en una pregunta en pasado es «alguna vez», pero con el futuro significa «algún día»."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "El pasado: byłem, byłam, był, była"
+    },
+    {
+      "type": "explanation",
+      "text": "El polaco tiene un solo tiempo pasado, que sirve para «he estado», «estuve» y «estaba». No tiene verbo auxiliar como haber: la persona va pegada al final del verbo. Se forma quitando la -ć del infinitivo, añadiendo -ł- y la terminación de persona: być → by-ł-em (he estado), mieszkać → mieszka-ł-em (he vivido). Lo que más sorprende a un hispanohablante: la forma cambia según quien habla sea hombre o mujer. Javier dice byłem; Kasia dice byłam."
+    },
+    {
+      "type": "table",
+      "caption": "Być en pasado",
+      "columns": ["Persona", "Hombre (masc.)", "Mujer (fem.)", "Español"],
+      "rows": [
+        ["ja", "byłem", "byłam", "he estado / estuve"],
+        ["ty", "byłeś", "byłaś", "has estado / estuviste"],
+        ["on / ona / ono", "był", "była (ono: było)", "ha estado / estuvo"],
+        ["my", "byliśmy", "byłyśmy", "hemos estado / estuvimos"],
+        ["wy", "byliście", "byłyście", "habéis estado / estuvisteis"],
+        ["oni / one", "byli", "były", "han estado / estuvieron"]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Javier: He estado en Zakopane. Kasia: He estado en Zakopane.",
+      "target": "Javier: Byłem w Zakopanem. Kasia: Byłam w Zakopanem.",
+      "note": "En español «he estado» sirve igual para un hombre que para una mujer. En polaco el pasado concuerda con el género de quien hace la acción: -łem para un hombre, -łam para una mujer."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Kasia: Byłem w Hiszpanii. / Kasia: Skakałem ze spadochronem.",
+      "right": "Kasia: Byłam w Hiszpanii. / Kasia: Skakałam ze spadochronem.",
+      "explanation": "Una mujer habla de sí misma siempre con -łam (y pregunta a otra mujer con -łaś). Es el error más frecuente de los hispanohablantes, porque en español la forma no cambia."
+    },
+    {
+      "type": "explanation",
+      "text": "En plural hay dos formas. Byli (byliśmy, byliście) se usa si en el grupo hay al menos un hombre; były (byłyśmy, byłyście) si son solo mujeres, o para cosas y animales. Kasia i Tomek byli w kinie; Kasia i Ola były w kinie. Fíjate también en que el pronombre suele omitirse, igual que en español: Byłem w Zakopanem (yo ya está en -em)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Mam był w Polsce. / Jestem był w Polsce.",
+      "right": "Byłem w Polsce.",
+      "explanation": "No traduzcas «haber» con mieć ni con być: el polaco no tiene auxiliar en el pasado. Una sola palabra, byłem, dice «he estado»."
+    },
+    {
+      "type": "explanation",
+      "text": "La mayoría de los verbos son regulares: robić → robiłem / robiłam, pisać → pisałem / pisałam, pić → piłem / piłam, próbować → próbowałem / próbowałam. Algunos cambian la vocal. En widzieć y mieć, la e pasa a a delante de ł, pero vuelve en el plural masculino: widziałem / widziała, pero oni widzieli; miałem, pero oni mieli. Jeść es irregular: jadłem, jadła, pero oni jedli."
+    },
+    {
+      "type": "table",
+      "caption": "Verbos útiles en pasado",
+      "columns": ["Infinitivo", "ja (hombre / mujer)", "on / ona", "oni / one", "Español"],
+      "rows": [
+        ["robić", "robiłem / robiłam", "robił / robiła", "robili / robiły", "hacer"],
+        ["pisać", "pisałem / pisałam", "pisał / pisała", "pisali / pisały", "escribir"],
+        [
+          "mieszkać",
+          "mieszkałem / mieszkałam",
+          "mieszkał / mieszkała",
+          "mieszkali / mieszkały",
+          "vivir"
+        ],
+        ["widzieć", "widziałem / widziałam", "widział / widziała", "widzieli / widziały", "ver"],
+        ["mieć", "miałem / miałam", "miał / miała", "mieli / miały", "tener"],
+        ["jeść", "jadłem / jadłam", "jadł / jadła", "jedli / jadły", "comer"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Para las experiencias se usa el verbo imperfectivo, el que ya conoces del presente: Byłeś kiedyś…? Jadłeś kiedyś…? Widziałaś kiedyś…? En la unidad 2 verás la pareja perfectiva (zjeść, zobaczyć, napisać) para acciones terminadas en un momento concreto. Y una regla que en español no existe: nigdy (nunca) va siempre con nie delante del verbo, aunque nigdy vaya al principio. Nigdy nie byłem en Hiszpanii — literalmente «nunca no he estado»."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Nigdy byłem w Hiszpanii. / Jeszcze nigdy jadłam bigos.",
+      "right": "Nigdy nie byłem w Hiszpanii. / Jeszcze nigdy nie jadłam bigosu.",
+      "explanation": "En español «nunca he estado» no lleva no. En polaco, nigdy siempre va acompañado de nie. Y tras un verbo negado, el objeto pasa a genitivo: jadłam bigos → nie jadłam bigosu."
+    },
+    { "type": "section", "phase": "sound", "title": "La ł del pasado y el acento de byliśmy" },
+    {
+      "type": "explanation",
+      "text": "En el pasado oirás la ł todo el rato, y suena como la u de «huevo» o la w inglesa: był [byu], była [byua], byłem [byuem], jadłam [jaduam]. No la pronuncies como una l. Otra rareza: en las formas de «nosotros» y «vosotros» la norma pone el acento en la antepenúltima sílaba: by-LI-śmy, by-LI-ście, ro-BI-li-śmy. En la conversación mucha gente lo pone en la penúltima (by-li-ŚMY), pero en un examen o en una entrevista se oye mejor la forma de la norma."
+    },
+    {
+      "type": "table",
+      "caption": "Cómo suena",
+      "columns": ["Se escribe", "Suena (aprox.)", "Nota"],
+      "rows": [
+        ["byłem", "[byuem]", "ł = u breve"],
+        ["była", "[byua]", "ł = u breve"],
+        ["jadłam", "[jaduam]", "d + ł seguidas"],
+        ["byliśmy", "[byLIśmy]", "acento en la antepenúltima"],
+        ["byliście", "[byLIście]", "acento en la antepenúltima"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Cosas que hacer en Polonia" },
+    {
+      "type": "reading",
+      "title": "Moja lista: co już widziałem, a czego jeszcze nie",
+      "paragraphs": [
+        "Nazywam się Michał, mam trzydzieści pięć lat i mieszkam w Poznaniu. Mam listę rzeczy, które chcę zobaczyć w Polsce przed czterdziestką. Dużo już widziałem, ale nie wszystko.",
+        "Byłem w kopalni soli w Wieliczce dwa razy. Wszystko tam jest z soli: ściany, schody, a nawet kaplica! Byłem też na Wawelu w Krakowie i chodziłem po starym Gdańsku. W Zakopanem jadłem oscypek, ser z mleka owczego.",
+        "Jeszcze nigdy nie byłem na Rysach, najwyższym szczycie polskich Tatr. Nigdy nie widziałem żubra na żywo — podobno w Puszczy Białowieskiej trzeba wstać bardzo wcześnie. I nigdy nie byłem w zamku w Malborku, a moja żona była tam już trzy razy!",
+        "A ty? Byłeś albo byłaś w którymś z tych miejsc?"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "La mina de sal de Wieliczka, cerca de Cracovia, estuvo en la primera lista del Patrimonio Mundial de la UNESCO, en 1978. Los mineros tallaron en la sal capillas, esculturas y lámparas; la capilla de Santa Kinga, a más de cien metros bajo tierra, es la más famosa.",
+        "El castillo de Malbork, de la Orden Teutónica, se presenta a menudo como el mayor castillo de ladrillo del mundo por superficie. El bosque de Białowieża, en la frontera con Bielorrusia, es uno de los últimos bosques primarios de Europa y la casa del żubr, el bisonte europeo.",
+        "El Morskie Oko, un lago glaciar de los Tatras, es una de las excursiones más populares del país: en verano lo visitan miles de personas al día, así que conviene salir temprano. Los Rysy (2499 m en su cumbre polaca) son el punto más alto de Polonia.",
+        "En el polaco hablado oirás a veces la terminación de persona pegada a otra palabra: Gdzieś był? (= Gdzie byłeś?, ¿dónde has estado?) o Coś robił? Es coloquial; tú usa la forma normal, pero así la reconocerás."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: el juego «Czy kiedyś…?»" },
+    {
+      "type": "mission",
+      "title": "Pregunta y cuenta tus experiencias",
+      "steps": [
+        "Escribe seis preguntas con Byłeś / Byłaś kiedyś…?, Jadłeś kiedyś…?, Widziałaś kiedyś…? — tres para un hombre y tres para una mujer.",
+        "Contesta cada una con una frase completa, en tu género: Tak, raz / dwa razy / kilka razy… o Nie, nigdy nie… / Jeszcze nigdy nie…",
+        "Añade un detalle a dos respuestas: dónde, con quién y si te gustó (bardzo mi się podobało, nie smakowało mi).",
+        "Haz tu lista como Michał: tres cosas que ya has hecho (Już byłem / byłam…) y tres que todavía no (Jeszcze nigdy nie…).",
+        "Cuenta lo que hizo otra persona, hombre y mujer: Kasia skakała…, Tomek jadł…; y un grupo: Byliśmy…",
+        "Grábate y comprueba la ł (byłem [byuem]) y el acento de byliśmy."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Byłeś kiedyś w polskich górach?",
+          "translation": "¿Has estado alguna vez en las montañas polacas? (a un hombre)"
+        },
+        {
+          "text": "Byłaś kiedyś w Hiszpanii?",
+          "translation": "¿Has estado alguna vez en España? (a una mujer)"
+        },
+        {
+          "text": "Tak, byłem / byłam dwa razy.",
+          "translation": "Sí, he estado dos veces. (hombre / mujer)"
+        },
+        { "text": "Nigdy nie byłem w Hiszpanii.", "translation": "Nunca he estado en España." },
+        { "text": "Jadłem paellę w Warszawie.", "translation": "He comido paella en Varsovia." },
+        {
+          "text": "Raz skakałam ze spadochronem.",
+          "translation": "Una vez salté en paracaídas. (mujer)"
+        },
+        {
+          "text": "Jeszcze nigdy nie pisałem wiersza.",
+          "translation": "Todavía no he escrito nunca un poema."
+        },
+        { "text": "Bardzo mi się podobało.", "translation": "Me gustó mucho." }
+      ],
+      "canDo": [
+        "preguntar por experiencias: Byłeś / Byłaś kiedyś…?",
+        "contestar con nigdy nie, raz, kilka razy, jeszcze nigdy, już",
+        "formar el pasado con -łem / -łam y concordarlo con el género",
+        "usar byli y były en plural según el grupo",
+        "usar jadłem, widziałem, miałem y otros verbos frecuentes en pasado",
+        "pronunciar la ł del pasado y el acento de byliśmy"
+      ]
+    }
+  ]
+}

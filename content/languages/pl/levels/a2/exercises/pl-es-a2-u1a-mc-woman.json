@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-mc-woman",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Ola cuenta su viaje. ¿Qué frase es correcta?",
+  "explanation": "Una mujer habla de sí misma con -łam.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Byłam w Krakowie i jadłam obwarzanek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Byłem w Krakowie i jadłem obwarzanek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Była w Krakowie i jadła obwarzanek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-culture-wieliczka",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué es Wieliczka?",
+  "explanation": "Una antigua mina de sal cerca de Cracovia, con capillas talladas en sal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una mina de sal cerca de Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un castillo junto al Báltico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un lago de los Tatras."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-mc-auxiliary",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «he estado en Polonia» (hombre)?",
+  "explanation": "No hay auxiliar: la persona va en la terminación -em.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Byłem w Polsce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mam był w Polsce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem był w Polsce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-gap-third",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa en tercera persona.",
+  "explanation": "On -ł, ona -ła: Javier widział, Kasia skakała.",
+  "configuration": {
+    "text": "Javier ___ (widzieć) Morskie Oko, a Kasia ___ (skakać) ze spadochronem.",
+    "gaps": [
+      {
+        "accepted": ["widział"]
+      },
+      {
+        "accepted": ["skakała"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

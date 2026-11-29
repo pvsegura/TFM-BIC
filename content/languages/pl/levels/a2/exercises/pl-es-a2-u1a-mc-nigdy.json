@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-mc-nigdy",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Nigdy siempre lleva nie delante del verbo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nigdy nie byłem w Malborku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nigdy byłem w Malborku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie nigdy byłem w Malborku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-listen-actor",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hizo Javier cuando vio al actor famoso?",
+  "explanation": "Ale nic nie powiedziałem. Ale wstyd!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No le dijo nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le pidió un autógrafo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se hizo una foto con él."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

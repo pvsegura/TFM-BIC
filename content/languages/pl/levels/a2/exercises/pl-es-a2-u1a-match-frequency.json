@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-match-frequency",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Une cada expresión con su traducción.",
+  "explanation": "Kiedyś en una pregunta en pasado es «alguna vez».",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "nigdy nie",
+        "right": "nunca"
+      },
+      {
+        "left": "kilka razy",
+        "right": "varias veces"
+      },
+      {
+        "left": "jeszcze nie",
+        "right": "todavía no"
+      },
+      {
+        "left": "już",
+        "right": "ya"
+      }
+    ]
+  }
+}

@@ -238,7 +238,15 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   compacta (imagen por día, tablas, pitfalls, sonido, cultura, misión, resumen) + 28 ejercicios nuevos (escucha, cultura,
   escritura); unidad 0 = 140 ejercicios. En polaco, unidad 0 nueva `pl-es-day-1…7` (orders 1010–1070, gratis) generada por
   `pl-es-a1-unit-0.mjs` (lecciones y 84 ejercicios). La página pública del reto sigue apuntando solo al curso de español.
-- Siguiente: A2 (o revisar si los libros A1 deben recortarse para quedar en 170–190 páginas). Audio de los
+- **A2 empezado (2026-11-29).** Plan de 12 unidades de los dos cursos en `CURRICULO.md`. Hecha la unidad 1A en los dos:
+  `es-a2-unit-1-experiences` (pretérito perfecto, order 10, script `a2-unit-1a.mjs`) y `pl-es-a2-unit-1-experiences`
+  (pasado polaco con género, order 1010, script `pl-es-a2-unit-1a.mjs`), 36 ejercicios cada una.
+  - El español A2 se escribe en **draft** (`ex-kit` con `status: "draft"`) porque el nivel sigue `planned`; al terminar
+    el A2: pasar todo a `published` y `a2` a `available` en `content/languages/es/language.json` (y actualizar
+    `shipped-content.test.ts`). El polaco A2 ya está `available` (curso pl-en), así que pl-es se publica directamente.
+  - Libros A2 en borrador: `generate-books.mts --level a2 --drafts`.
+  - Siguiente: unidad 1B («¿Ya has terminado?» / «już / jeszcze nie» en polaco).
+- Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
 - Después: unidades 8–12 en los dos cursos (en español hay que reescribir las lecciones finas),

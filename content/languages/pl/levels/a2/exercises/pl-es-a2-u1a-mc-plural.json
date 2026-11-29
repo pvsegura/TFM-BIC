@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-mc-plural",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Kasia y Tomek han ido al cine. ¿Qué forma va?",
+  "explanation": "En el grupo hay un hombre, así que va byli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kasia i Tomek byli w kinie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kasia i Tomek były w kinie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kasia i Tomek był w kinie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

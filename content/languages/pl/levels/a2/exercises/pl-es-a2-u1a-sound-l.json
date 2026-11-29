@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-sound-l",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ł de była?",
+  "explanation": "La ł suena como una u breve, la w inglesa: [byua].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como una u breve: [byua]."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como una l española: [byla]."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como una ll: [byja]."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

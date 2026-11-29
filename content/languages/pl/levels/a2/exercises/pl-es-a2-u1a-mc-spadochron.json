@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u1a-mc-spadochron",
+  "lessonId": "pl-es-a2-unit-1-experiences",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿De dónde viene spadochron (paracaídas)?",
+  "explanation": "Spadać (caer) + chronić (proteger): protege contra la caída, como para-caídas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De spadać y chronić."
+      },
+      {
+        "id": "opt-b",
+        "text": "De spać y chodzić."
+      },
+      {
+        "id": "opt-c",
+        "text": "De spadek y ochrona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
