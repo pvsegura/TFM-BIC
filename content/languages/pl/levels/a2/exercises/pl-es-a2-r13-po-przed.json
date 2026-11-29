@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r13-po-przed",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «Antes de volver compramos recuerdos.» ¿Qué eliges?",
+  "explanation": "Przed + instrumental: przed powrotem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przed powrotem kupiliśmy pamiątki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przed wracać kupiliśmy pamiątki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Po powrót kupiliśmy pamiątki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

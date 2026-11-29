@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r13-habit",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «He ido a Gdańsk muchas veces» (hombre). ¿Qué eliges?",
+  "explanation": "Repetido → jeździć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeździłem do Gdańska wiele razy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jechałem do Gdańska wiele razy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pojechałem do Gdańska wiele razy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -255,7 +255,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 3A hecha en los dos: `es-a2-unit-3-today-yesterday` (order 30, contraste perfecto / indefinido) y
     `pl-es-a2-unit-3-on-the-way` (order 1030, iść/chodzić, jechać/jeździć y prefijos), 37 y 36 ejercicios.
     Libros A2: es 44 / 42, pl-es 46 / 42 páginas.
-  - Siguiente: unidad 3B (contar un viaje + repaso 1–3 en los dos cursos).
+  - Unidad 3B y repaso 1–3 hechos en los dos: `es-a2-unit-3-trip` (order 35, País Vasco + lectura Camino de Santiago)
+    y `pl-es-a2-unit-3-trip` (order 1035, Wrocław + lectura Mazury), 36 ejercicios cada una; repasos `es-a2-r13-*`
+    (order 1000+) y `pl-es-a2-r13-*` (order 9900+), 24 cada uno. Libros A2: es 50 / 48, pl-es 52 / 48 páginas.
+  - Siguiente: unidad 4A (imperfecto: «Cuando era pequeño» / imperfectivo para costumbres en polaco).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

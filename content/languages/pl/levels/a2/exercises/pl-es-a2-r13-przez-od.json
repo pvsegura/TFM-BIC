@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r13-przez-od",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con przez, od o po.",
+  "explanation": "Przez = duración; od = desde (con presente si sigue); po = después de.",
+  "configuration": {
+    "text": "___ studiach pracowałam ___ dziesięć lat w banku, a ___ 2020 roku pracuję w szkole.",
+    "gaps": [
+      {
+        "accepted": ["Po"]
+      },
+      {
+        "accepted": ["przez"]
+      },
+      {
+        "accepted": ["od"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

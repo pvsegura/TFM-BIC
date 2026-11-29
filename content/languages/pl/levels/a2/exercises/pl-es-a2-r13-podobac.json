@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r13-podobac",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con la forma de podobać się.",
+  "explanation": "Concuerda con lo que gustó: zamek (m), plaża (f), miasto (n), góry (pl).",
+  "configuration": {
+    "text": "Podobał mi się zamek, ___ mi się plaża, ___ mi się miasto i ___ mi się góry.",
+    "gaps": [
+      {
+        "accepted": ["podobała"]
+      },
+      {
+        "accepted": ["podobało"]
+      },
+      {
+        "accepted": ["podobały"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
