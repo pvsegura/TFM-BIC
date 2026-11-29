@@ -10,55 +10,17 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 4. Prawdziwe sytuacje: kawiarnia, restauracja, sklep",
-  "description": "Zamawiasz, pytasz o cenę i płacisz — uprzejmie i naturalnie.",
+  "description": "Zamawiasz, pytasz o cenę i płacisz — uprzejmie i naturalnie: un café, por favor, ¿me pone…?, quería…, la cuenta, ¿puedo pagar con tarjeta?, un / una, el / la.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "W barze na rogu" },
     {
       "type": "explanation",
-      "text": "W hiszpańskiej kawiarni najczęściej słyszy się bardzo krótkie zamówienia. Wystarczy rzeczownik i por favor: Un café, por favor. Bardziej uprzejmie: Me pone un café, por favor? (dosłownie: postawi mi Pan kawę?) albo Quería un café (chciałbym/chciałabym kawę)."
+      "text": "Kasia jest pierwszy raz w hiszpańskim barze. Kelner jest szybki i mówi krótko. Za pierwszym razem posłuchaj, co Kasia zamawia. Za drugim zapisz cenę i to, jak płaci. Za trzecim wyłap uprzejme formy: ¿qué le pongo?, por favor, ¿cuánto es?, ¿puedo pagar con tarjeta?"
     },
     {
-      "type": "example",
-      "text": "Un café con leche, por favor.",
-      "translation": "Kawę z mlekiem, proszę."
-    },
-    {
-      "type": "example",
-      "text": "¿Me pone una caña?",
-      "translation": "Poproszę małe piwo z beczki.",
-      "note": "Caña to typowe w Hiszpanii małe piwo z kranu."
-    },
-    {
-      "type": "example",
-      "text": "Quería una mesa para dos.",
-      "translation": "Chciałbym/Chciałabym stolik dla dwóch osób.",
-      "note": "Quería (czas przeszły) brzmi grzeczniej niż quiero — podobnie jak polskie „chciałbym”."
-    },
-    {
-      "type": "example",
-      "text": "¿Qué me recomienda?",
-      "translation": "Co mi Pan/Pani poleca?"
-    },
-    {
-      "type": "example",
-      "text": "La cuenta, por favor.",
-      "translation": "Rachunek, proszę."
-    },
-    {
-      "type": "example",
-      "text": "¿Puedo pagar con tarjeta?",
-      "translation": "Czy mogę zapłacić kartą?"
-    },
-    {
-      "type": "explanation",
-      "text": "Rodzajniki — kolejna różnica z polskim. Po polsku nie ma rodzajników, a po hiszpańsku rzeczownik prawie zawsze je ma. Un/una (jakiś, jeden) — gdy mówisz o czymś po raz pierwszy lub zamawiasz: un café, una cerveza. El/la (ten konkretny) — gdy obie strony wiedzą, o co chodzi: la cuenta, el baño. Rzeczowniki na -o są zwykle męskie (el vino), na -a zwykle żeńskie (la mesa), ale są wyjątki: el día, la mano."
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — kolory rodzaju: wyobrażaj sobie męskie rzeczowniki jako niebieskie, a żeńskie jako czerwone. El vino — niebieska butelka wina. La mesa — czerwony stół. Gdy uczysz się nowego słowa, zawsze ucz się go RAZEM z rodzajnikiem i kolorem, nigdy samego."
-    },
-    {
-      "type": "explanation",
-      "text": "W sklepie: ¿Cuánto cuesta? (ile kosztuje — jedna rzecz), ¿Cuánto cuestan? (ile kosztują — kilka rzeczy), ¿Tiene…? (czy ma Pan/Pani…?), Solo estoy mirando, gracias (tylko się rozglądam, dziękuję)."
+      "type": "image",
+      "asset": "a1-u0-day4.png",
+      "alt": "Młoda kobieta stoi przy barze, a kelner stawia przed nią filiżankę kawy i szklankę wody."
     },
     {
       "type": "dialogue",
@@ -80,25 +42,129 @@
         },
         {
           "speaker": "Kasia",
-          "text": "Fría, por favor. ¿Cuánto es?",
-          "translation": "Zimna, proszę. Ile płacę?"
+          "text": "Fría, por favor. ¿Y tiene algo para comer?",
+          "translation": "Zimna, proszę. A ma pan coś do jedzenia?"
         },
         {
           "speaker": "Camarero",
-          "text": "Son tres euros con cincuenta.",
-          "translation": "Trzy euro pięćdziesiąt."
+          "text": "Tenemos tostadas, cruasanes y tortilla.",
+          "translation": "Mamy tosty, rogaliki i tortillę."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Una tostada con tomate, por favor. ¿Cuánto es?",
+          "translation": "Tost z pomidorem, proszę. Ile płacę?"
+        },
+        {
+          "speaker": "Camarero",
+          "text": "Son cinco euros con cincuenta.",
+          "translation": "Pięć euro pięćdziesiąt."
         },
         {
           "speaker": "Kasia",
           "text": "¿Puedo pagar con tarjeta?",
           "translation": "Mogę zapłacić kartą?"
         },
-        { "speaker": "Camarero", "text": "Sí, claro.", "translation": "Tak, oczywiście." }
+        {
+          "speaker": "Camarero",
+          "text": "Sí, claro. ¡Gracias!",
+          "translation": "Tak, oczywiście. Dziękuję!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "W kawiarni, restauracji i sklepie" },
+    {
+      "type": "table",
+      "caption": "Zwroty na co dzień",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Un café con leche, por favor.", "Kawę z mlekiem, proszę."],
+        ["¿Me pone una caña?", "Poproszę małe piwo z beczki."],
+        ["Quería una mesa para dos.", "Chciałbym / chciałabym stolik dla dwóch osób."],
+        ["¿Qué me recomienda?", "Co mi pan / pani poleca?"],
+        ["La carta, por favor. / La cuenta, por favor.", "Menu, proszę. / Rachunek, proszę."],
+        ["¿Cuánto es? / ¿Cuánto cuesta?", "Ile płacę? / Ile kosztuje?"],
+        ["¿Puedo pagar con tarjeta?", "Czy mogę zapłacić kartą?"],
+        ["Solo estoy mirando, gracias.", "Tylko się rozglądam, dziękuję."]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja dnia: odegraj na głos całe zamówienie w kawiarni — przywitanie, zamówienie dwóch rzeczy, pytanie o cenę i płatność kartą. Mów pełnymi, krótkimi zdaniami."
+      "text": "Łącz i zapamiętuj — kolory rodzaju: wyobrażaj sobie męskie rzeczowniki jako niebieskie, a żeńskie jako czerwone. El vino — niebieska butelka wina. La mesa — czerwony stół. Gdy uczysz się nowego słowa, ucz się go RAZEM z rodzajnikiem i kolorem, nigdy samego. CUENTA (rachunek) kojarz z „kontem”: rachunek zejdzie z twojego konta."
+    },
+    { "type": "section", "phase": "structure", "title": "Uprzejme zamówienie i rodzajniki" },
+    {
+      "type": "explanation",
+      "text": "W hiszpańskiej kawiarni najczęściej słyszy się bardzo krótkie zamówienia. Wystarczy rzeczownik i por favor: Un café, por favor. Uprzejmiej: ¿Me pone un café? (dosłownie: postawi mi pan kawę?) albo Quería un café (chciałbym / chciałabym kawę). Quería brzmi łagodniej niż quiero."
+    },
+    {
+      "type": "explanation",
+      "text": "Po polsku nie ma rodzajników, a po hiszpańsku rzeczownik prawie zawsze je ma. Un / una (jakiś, jeden) — gdy mówisz o czymś po raz pierwszy lub zamawiasz: un café, una cerveza. El / la (ten konkretny) — gdy obie strony wiedzą, o co chodzi: la cuenta, el baño. Rzeczowniki na -o są zwykle męskie (el vino), na -a zwykle żeńskie (la mesa), ale są wyjątki: el día, la mano. Przed akcentowanym a- mówi się el: el agua (choć agua jest żeńska)."
+    },
+    {
+      "type": "table",
+      "caption": "Rodzajniki",
+      "columns": ["Rodzajnik", "męski", "żeński"],
+      "rows": [
+        ["nieokreślony (jakiś)", "un café", "una cerveza"],
+        ["określony (ten)", "el vino", "la cuenta"],
+        ["liczba mnoga", "los cafés", "las mesas"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Café con leche, por favor. / Cuenta, por favor.",
+      "right": "Un café con leche, por favor. / La cuenta, por favor.",
+      "explanation": "Polak łatwo „gubi” rodzajnik, bo po polsku go nie ma. Przy zamówieniu dodaj un / una, a przy konkretnej, znanej rzeczy — el / la."
+    },
+    { "type": "section", "phase": "sound", "title": "Ñ, ll i c w kawiarni" },
+    {
+      "type": "explanation",
+      "text": "W kawiarni od razu usłyszysz dźwięki z dnia 1: caña [kańa] — ñ jak ń; tortilla [tortija] — ll jak j; cerveza [θerbeθa] — c i z jak angielskie th, a v jak b. Leche wymawiasz [lecze]: ch brzmi jak polskie cz."
+    },
+    { "type": "section", "phase": "culture", "title": "Bar po hiszpańsku" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii bar to nie tylko miejsce na piwo: rano pije się tu kawę i je śniadanie, na przykład tostada con tomate (tost z pomidorem i oliwą). Często płaci się na końcu, przy wyjściu, a nie od razu przy zamówieniu.",
+        "Kelnerzy mówią szybko i krótko, co nie jest niegrzeczne. Napiwki nie są obowiązkowe; zwykle zostawia się drobne albo zaokrągla rachunek. Woda natural to woda w temperaturze pokojowej, a nie „naturalna” w polskim sensie."
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja dnia: zamówienie od początku do końca"
+    },
+    {
+      "type": "mission",
+      "title": "Odegraj wizytę w barze",
+      "steps": [
+        "Przywitaj się odpowiednio do pory dnia.",
+        "Zamów dwie rzeczy z rodzajnikiem: un café…, una tostada…",
+        "Zapytaj, co kelner poleca: ¿Qué me recomienda?",
+        "Zapytaj o cenę: ¿Cuánto es?",
+        "Zapytaj, czy możesz zapłacić kartą, i podziękuj.",
+        "Powtórz zamówienie w sklepie: ¿Cuánto cuesta…? Solo estoy mirando, gracias."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Un café con leche, por favor.", "translation": "Kawę z mlekiem, proszę." },
+        { "text": "¿Me pone una caña?", "translation": "Poproszę małe piwo z beczki." },
+        { "text": "Quería una mesa para dos.", "translation": "Chciałbym stolik dla dwóch osób." },
+        { "text": "¿Cuánto es?", "translation": "Ile płacę?" },
+        { "text": "La cuenta, por favor.", "translation": "Rachunek, proszę." },
+        { "text": "¿Puedo pagar con tarjeta?", "translation": "Czy mogę zapłacić kartą?" }
+      ],
+      "canDo": [
+        "zamówić coś w barze i w restauracji",
+        "zapytać o cenę i zapłacić",
+        "używać quería i ¿me pone…? jako uprzejmych form",
+        "odróżnić un / una od el / la",
+        "rozpoznać rodzaj typowych rzeczowników"
+      ]
     }
   ]
 }

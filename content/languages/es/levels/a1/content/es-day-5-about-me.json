@@ -10,57 +10,26 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 5. Mówisz o sobie: rodzina, praca, upodobania, codzienność",
-  "description": "Opowiadasz, kim jesteś, czym się zajmujesz, co lubisz i jak wygląda twój dzień.",
+  "description": "Opowiadasz, kim jesteś, czym się zajmujesz, co lubisz i jak wygląda twój dzień: soy contable, trabajo en…, tengo una hija, me gusta / me gustan, me levanto a las siete.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Wymiana językowa" },
     {
       "type": "explanation",
-      "text": "Rodzina: el padre (ojciec), la madre (matka), el hermano / la hermana (brat / siostra), el hijo / la hija (syn / córka), el marido / la mujer (mąż / żona), la pareja (partner, partnerka). Mi hermano — mój brat; mis hermanos — moi bracia albo moje rodzeństwo."
+      "text": "Tomasz, księgowy z Warszawy, ćwiczy hiszpański z Eleną na spotkaniu wymiany językowej przez internet. Za pierwszym razem posłuchaj, czym zajmuje się Tomasz. Za drugim zapisz, co lubi robić i jaką ma rodzinę. Za trzecim wyłap formy me gusta i me gustan oraz o której Tomasz wstaje."
     },
     {
-      "type": "example",
-      "text": "Tengo dos hijos y una hermana.",
-      "translation": "Mam dwoje dzieci i siostrę."
-    },
-    {
-      "type": "explanation",
-      "text": "Praca: Soy ingeniero (jestem inżynierem), Trabajo en un hotel (pracuję w hotelu), Trabajo como enfermera (pracuję jako pielęgniarka). Pamiętaj: zawód po ser bez rodzajnika."
-    },
-    {
-      "type": "example",
-      "text": "Soy programador y trabajo desde casa.",
-      "translation": "Jestem programistą i pracuję z domu."
-    },
-    {
-      "type": "explanation",
-      "text": "Upodobania: me gusta działa inaczej niż polskie „lubię”. Dosłownie znaczy „podoba mi się”. Dlatego czasownik zgadza się z RZECZĄ, którą lubisz, a nie z tobą: me gusta el café (jedna rzecz), me gustan los libros (wiele rzeczy), me gusta viajar (czynność — zawsze gusta)."
-    },
-    {
-      "type": "example",
-      "text": "Me gusta la música, pero no me gustan los conciertos.",
-      "translation": "Lubię muzykę, ale nie lubię koncertów."
-    },
-    {
-      "type": "example",
-      "text": "¿Te gusta cocinar?",
-      "translation": "Lubisz gotować?"
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — skojarzenie: wyobraź sobie, że rzeczy SAME ci się podobają i to one wykonują ruch: książki tańczą przed tobą w szeregu — me gustan los libros, bo książek jest wiele. Jedna filiżanka kawy tańczy sama — me gusta el café."
-    },
-    {
-      "type": "explanation",
-      "text": "Codzienność — czasowniki zwrotne: levantarse (wstawać), ducharse (brać prysznic), acostarse (kłaść się spać). Zaimek stoi przed odmienioną formą: me levanto a las siete (wstaję o siódmej), me acuesto tarde (kładę się późno). Inne czynności: desayuno (jem śniadanie), trabajo (pracuję), como (jem obiad), ceno (jem kolację)."
-    },
-    {
-      "type": "example",
-      "text": "Me levanto a las siete, desayuno y voy al trabajo.",
-      "translation": "Wstaję o siódmej, jem śniadanie i idę do pracy."
+      "type": "image",
+      "asset": "a1-u0-day5.png",
+      "alt": "Młody mężczyzna siedzi przed laptopem w domu i rozmawia przez wideo z uśmiechniętą kobietą na ekranie."
     },
     {
       "type": "dialogue",
       "lines": [
-        { "speaker": "Elena", "text": "¿A qué te dedicas?", "translation": "Czym się zajmujesz?" },
+        {
+          "speaker": "Elena",
+          "text": "Hola, Tomasz. ¿A qué te dedicas?",
+          "translation": "Cześć, Tomasz. Czym się zajmujesz?"
+        },
         {
           "speaker": "Tomasz",
           "text": "Soy contable. Trabajo en una empresa en Varsovia.",
@@ -76,17 +45,137 @@
           "text": "Me gusta correr y me gustan mucho las películas españolas.",
           "translation": "Lubię biegać i bardzo lubię hiszpańskie filmy."
         },
-        { "speaker": "Elena", "text": "¿Tienes familia?", "translation": "Masz rodzinę?" },
+        {
+          "speaker": "Elena",
+          "text": "¡Qué bien! ¿Tienes familia?",
+          "translation": "Super! Masz rodzinę?"
+        },
         {
           "speaker": "Tomasz",
-          "text": "Sí, tengo una mujer y una hija.",
-          "translation": "Tak, mam żonę i córkę."
+          "text": "Sí, tengo una mujer y una hija. Mi hija tiene cinco años.",
+          "translation": "Tak, mam żonę i córkę. Moja córka ma pięć lat."
+        },
+        {
+          "speaker": "Elena",
+          "text": "¿Y cómo es tu día normal?",
+          "translation": "A jak wygląda twój zwykły dzień?"
+        },
+        {
+          "speaker": "Tomasz",
+          "text": "Me levanto a las seis y media, corro un poco, desayuno y voy al trabajo.",
+          "translation": "Wstaję o wpół do siódmej, trochę biegam, jem śniadanie i idę do pracy."
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Rodzina, praca i dzień" },
+    {
+      "type": "table",
+      "caption": "Rodzina",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el padre", "ojciec", "la madre", "matka"],
+        ["el hermano", "brat", "la hermana", "siostra"],
+        ["el hijo", "syn", "la hija", "córka"],
+        ["el marido", "mąż", "la mujer", "żona"],
+        ["los padres", "rodzice", "la pareja", "partner, partnerka"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Praca i codzienne czynności",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "Soy ingeniero / ingeniera.",
+          "Jestem inżynierem.",
+          "Trabajo en un hotel.",
+          "Pracuję w hotelu."
+        ],
+        ["Trabajo desde casa.", "Pracuję z domu.", "¿A qué te dedicas?", "Czym się zajmujesz?"],
+        ["me levanto", "wstaję", "me ducho", "biorę prysznic"],
+        ["desayuno", "jem śniadanie", "como", "jem obiad"],
+        ["ceno", "jem kolację", "me acuesto", "kładę się spać"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja dnia: przygotuj i nagraj krótką prezentację o sobie (5–6 zdań): imię, skąd jesteś, praca, rodzina, dwie rzeczy, które lubisz, i o której wstajesz."
+      "text": "Łącz i zapamiętuj — wyobraź sobie, że rzeczy SAME ci się podobają i to one wykonują ruch: książki tańczą przed tobą w szeregu — me gustan los libros, bo książek jest wiele. Jedna filiżanka kawy tańczy sama — me gusta el café. DESAYUNO to „des-” + „ayuno” (post): przerywasz nocny post. A los HIJOS mogą być syn i córka razem, tak jak los padres to ojciec i matka."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Me gusta, zawody bez rodzajnika i czasowniki zwrotne"
+    },
+    {
+      "type": "explanation",
+      "text": "Me gusta działa inaczej niż polskie „lubię”. Dosłownie znaczy „podoba mi się”. Dlatego czasownik zgadza się z RZECZĄ, którą lubisz, a nie z tobą: me gusta el café (jedna rzecz), me gustan los libros (wiele rzeczy), me gusta viajar (czynność — zawsze gusta). Pytasz: ¿Te gusta…? Przeczysz: No me gusta…"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Me gusta los libros. / Yo gusto el café.",
+      "right": "Me gustan los libros. / Me gusta el café.",
+      "explanation": "Czasownik dopasuj do rzeczy (gustan, bo libros), a osobę pokaż zaimkiem me. Yo gusto znaczyłoby „ja się podobam”."
+    },
+    {
+      "type": "explanation",
+      "text": "Zawód po ser podajesz bez rodzajnika: Soy ingeniero, Soy enfermera. Wiele zawodów ma formę męską i żeńską: profesor / profesora, médico / médica, contable (ta sama). Codzienność opisujesz czasownikami zwrotnymi: levantarse (wstawać), ducharse (brać prysznic), acostarse (kłaść się spać). Zaimek stoi przed odmienioną formą: me levanto a las siete, me acuesto tarde."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Soy una enfermera. / Levanto a las siete.",
+      "right": "Soy enfermera. / Me levanto a las siete.",
+      "explanation": "Zawód po ser — bez un / una. Czasownik zwrotny zawsze z zaimkiem: me levanto, te levantas, se levanta."
+    },
+    { "type": "section", "phase": "sound", "title": "Pary, które Polakom się mylą: b / v i r" },
+    {
+      "type": "explanation",
+      "text": "W hiszpańskim b i v brzmią tak samo: vivo [bibo], Varsovia [barsobja]. Między samogłoskami są bardzo miękkie, wargi prawie się nie stykają. Pojedyncze r między samogłoskami to jedno szybkie uderzenie języka (pero, para), a rr i r na początku słowa — kilka uderzeń (perro, correr, Ramón). Tomasz mówi correr z mocnym rr."
+    },
+    { "type": "section", "phase": "culture", "title": "Wymiana językowa" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Intercambio, czyli wymiana językowa, jest w Hiszpanii bardzo popularny: dwie osoby spotykają się w kawiarni albo przez internet i rozmawiają pół godziny po hiszpańsku, a pół — w drugim języku. To świetny sposób na pierwsze rozmowy bez stresu.",
+        "Pytanie ¿A qué te dedicas? jest grzeczniejsze i częstsze niż ¿Cuál es tu trabajo? Hiszpanie lubią rozmawiać o czasie wolnym i rodzinie, ale rzadko pytają nowo poznanych o zarobki."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja dnia: twoja prezentacja" },
+    {
+      "type": "mission",
+      "title": "Przedstaw się w 6 zdaniach",
+      "steps": [
+        "Powiedz, jak masz na imię i skąd jesteś.",
+        "Powiedz, czym się zajmujesz: Soy… / Trabajo en…",
+        "Przedstaw rodzinę: Tengo… / Mis padres viven en…",
+        "Powiedz dwie rzeczy, które lubisz, i jedną, której nie lubisz (me gusta / me gustan / no me gusta).",
+        "Opisz poranek: me levanto a las…, desayuno…, voy al trabajo…",
+        "Nagraj prezentację i sprawdź, czy b, v i r brzmią po hiszpańsku."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿A qué te dedicas? — Soy contable.",
+          "translation": "Czym się zajmujesz? — Jestem księgowym."
+        },
+        {
+          "text": "Trabajo en una empresa en Varsovia.",
+          "translation": "Pracuję w firmie w Warszawie."
+        },
+        { "text": "Tengo una mujer y una hija.", "translation": "Mam żonę i córkę." },
+        { "text": "Me gusta correr.", "translation": "Lubię biegać." },
+        { "text": "Me gustan las películas españolas.", "translation": "Lubię hiszpańskie filmy." },
+        { "text": "Me levanto a las siete.", "translation": "Wstaję o siódmej." }
+      ],
+      "canDo": [
+        "powiedzieć, czym się zajmujesz i gdzie pracujesz",
+        "przedstawić swoją rodzinę",
+        "powiedzieć, co lubisz, z me gusta / me gustan",
+        "opisać poranek czasownikami zwrotnymi",
+        "wymówić b, v, r i rr"
+      ]
     }
   ]
 }

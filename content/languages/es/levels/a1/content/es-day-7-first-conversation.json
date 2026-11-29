@@ -10,15 +10,17 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 7. Twoja pierwsza rozmowa",
-  "description": "Łączysz wszystko z całego tygodnia w jednej prowadzonej rozmowie i sprawdzasz typowe błędy.",
+  "description": "Łączysz cały tydzień w jednej prowadzonej rozmowie — powitanie, przedstawienie się, pytania, zamówienie i pożegnanie — i sprawdzasz pięć typowych błędów.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Na tarasie w Walencji" },
     {
       "type": "explanation",
-      "text": "Mów i pisz — dziś składasz cały tydzień w jedną rozmowę. Celem nie jest płynność, tylko to, żebyś przeprowadził(a) prostą, prowadzoną rozmowę: przywitanie, przedstawienie się, kilka pytań i odpowiedzi, zamówienie i pożegnanie. Błędy są w porządku — liczy się, że się porozumiesz."
+      "text": "Dziś składasz cały tydzień w jedną rozmowę. Agnieszka z Poznania jest na wakacjach w Walencji. Siedzi na tarasie baru, kiedy podchodzi do niej Javier. Za pierwszym razem posłuchaj, o czym rozmawiają. Za drugim zaznacz wszystko, co już znasz z tygodnia: powitania, ser i estar, pytania, quiero, zamówienie. Za trzecim przeczytaj na głos kwestie Agnieszki."
     },
     {
-      "type": "explanation",
-      "text": "Przygotowanie (dwie minuty): zamknij oczy i wyobraź sobie konkretne miejsce — na przykład tarasowy bar w Walencji. Zobacz stolik, usłysz gwar, poczuj zapach kawy. Potem powiedz w myślach pierwsze zdanie, które tam wypowiesz. Takie przygotowanie nie jest metodą z naukowym dowodem skuteczności, ale wielu osobom pomaga ograniczyć stres przed mówieniem."
+      "type": "image",
+      "asset": "a1-u0-day7.png",
+      "alt": "Młoda kobieta siedzi przy stoliku na słonecznym tarasie kawiarni, a młody mężczyzna pyta, czy może się dosiąść."
     },
     {
       "type": "dialogue",
@@ -85,17 +87,102 @@
         }
       ]
     },
+    { "type": "section", "phase": "connect", "title": "Zwroty, które ratują rozmowę" },
     {
-      "type": "explanation",
-      "text": "Przegląd typowych błędów z tego tygodnia. 1) Soy cansado → Estoy cansado (stan → estar). 2) Soy treinta años → Tengo treinta años (wiek się „ma”). 3) Me gusta los libros → Me gustan los libros (czasownik zgadza się z rzeczą). 4) Es una médica → Es médica (zawód bez rodzajnika). 5) Café con leche, por favor → Un café con leche, por favor (przy zamówieniu dodajemy rodzajnik un/una)."
+      "type": "table",
+      "caption": "Gdy czegoś nie rozumiesz",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Perdón, no entiendo.", "Przepraszam, nie rozumiem."],
+        ["¿Puedes repetir, por favor?", "Możesz powtórzyć?"],
+        ["Más despacio, por favor.", "Wolniej, proszę."],
+        ["¿Cómo se dice … en español?", "Jak się mówi … po hiszpańsku?"],
+        ["¿Qué significa…?", "Co znaczy…?"],
+        ["Hablo un poco de español.", "Mówię trochę po hiszpańsku."]
+      ]
     },
     {
       "type": "explanation",
-      "text": "Teraz Twoja kolej (Przekształcaj → Mów i pisz): przeczytaj dialog na głos jako Agnieszka, a potem przeprowadź go jeszcze raz, ale z własnymi odpowiedziami — swoim imieniem, miastem, pracą i zamówieniem. Nagraj się i porównaj z wzorem."
+      "text": "Łącz i zapamiętuj — sześć zwrotów z tabeli to twoje koło ratunkowe: naucz się ich na pamięć jako całości, jak piosenki. DESPACIO kojarz z „despacito”, słynną piosenką — powoli. ENTIENDO ma ten sam rdzeń co „intencja”: rozumiem, o co ci chodzi. Z nimi żadna rozmowa się nie zatrzyma."
     },
+    { "type": "section", "phase": "structure", "title": "Pięć typowych błędów tygodnia" },
     {
       "type": "explanation",
-      "text": "Co dalej? Po siedmiu dniach znasz już podstawy, z których zbudujesz setki zdań: ser, estar, tener, querer, gustar, pięć słów pytających i zwroty z kawiarni. Słówka z wyzwania trafiły do trenera pamięci — wracaj do nich, gdy system przypomni Ci o powtórce. Kolejny krok to kurs A1, który rozwija każdy z tych tematów."
+      "text": "Celem nie jest płynność, tylko to, żebyś przeprowadził(a) prostą, prowadzoną rozmowę. Błędy są w porządku — liczy się, że się porozumiesz. Ale te pięć warto poprawić od razu, bo Hiszpanie słyszą je u Polaków najczęściej."
+    },
+    {
+      "type": "table",
+      "caption": "Popraw od razu",
+      "columns": ["Źle", "Dobrze", "Dlaczego"],
+      "rows": [
+        ["Soy cansado.", "Estoy cansado.", "stan teraz → estar (dzień 2)"],
+        ["Soy treinta años.", "Tengo treinta años.", "wiek się „ma” (dzień 2)"],
+        [
+          "Me gusta los libros.",
+          "Me gustan los libros.",
+          "czasownik zgadza się z rzeczą (dzień 5)"
+        ],
+        ["Es una médica.", "Es médica.", "zawód bez rodzajnika (dzień 5)"],
+        [
+          "Café con leche, por favor.",
+          "Un café con leche, por favor.",
+          "przy zamówieniu un / una (dzień 4)"
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Yo soy Agnieszka, yo soy de Polonia, yo quiero un café.",
+      "right": "Soy Agnieszka, soy de Polonia y quiero un café.",
+      "explanation": "Powtarzanie yo w każdym zdaniu brzmi nienaturalnie, jak „ja jestem…, ja chcę…” po polsku. Zaimek dodaj tylko dla kontrastu: Yo soy de Polonia, ¿y tú?"
+    },
+    { "type": "section", "phase": "sound", "title": "Rytm rozmowy" },
+    {
+      "type": "explanation",
+      "text": "Hiszpański ma równy rytm: każda sylaba trwa mniej więcej tyle samo, a akcentowana jest tylko trochę mocniejsza. Nie przeciągaj samogłosek i nie „połykaj” ich. Przeczytaj kwestie Agnieszki, wystukując palcem każdą sylabę: Soy-de-Po-lo-nia-de-Po-znań. Potem powiedz to samo płynnie, łącząc wyrazy jak w dniu 6."
+    },
+    { "type": "section", "phase": "culture", "title": "Rozmowa z nieznajomym" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii rozmowa z nieznajomym w barze czy na tarasie to nic dziwnego. ¿Está libre esta silla? (czy to krzesło jest wolne?) to zwykłe pytanie, a ludzie chętnie zagadują, zwłaszcza gdy słyszą, że uczysz się hiszpańskiego.",
+        "Hiszpanie doceniają każdą próbę mówienia w ich języku i często chwalą: ¡Hablas muy bien! Nie bój się błędów. Gdy czegoś nie rozumiesz, powiedz Más despacio, por favor — rozmówca z uśmiechem zwolni."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja dnia: twoja pierwsza rozmowa" },
+    {
+      "type": "mission",
+      "title": "Przeprowadź rozmowę od powitania do pożegnania",
+      "steps": [
+        "Przygotowanie (dwie minuty): wyobraź sobie konkretne miejsce, na przykład taras w Walencji, i powiedz w myślach pierwsze zdanie. Wielu osobom pomaga to ograniczyć stres, choć nie jest to metoda o udowodnionej naukowo skuteczności.",
+        "Przeczytaj dialog na głos jako Agnieszka.",
+        "Przeprowadź go jeszcze raz z własnymi odpowiedziami: imię, miasto, praca, zamówienie.",
+        "Wpleć jeden zwrot ratunkowy: ¿Puedes repetir, por favor?",
+        "Nagraj się i porównaj z wzorem; sprawdź pięć typowych błędów.",
+        "Co dalej? Słówka z wyzwania czekają w trenerze pamięci, a kurs A1 rozwija każdy z tych tematów."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¿Está libre esta silla?", "translation": "Czy to krzesło jest wolne?" },
+        { "text": "¿Estás de vacaciones?", "translation": "Jesteś na wakacjach?" },
+        { "text": "Quiero aprender español.", "translation": "Chcę nauczyć się hiszpańskiego." },
+        { "text": "¿Quieres tomar algo?", "translation": "Napijesz się czegoś?" },
+        {
+          "text": "Perdón, no entiendo. Más despacio, por favor.",
+          "translation": "Przepraszam, nie rozumiem. Wolniej, proszę."
+        },
+        { "text": "¿Cómo se dice … en español?", "translation": "Jak się mówi … po hiszpańsku?" }
+      ],
+      "canDo": [
+        "przeprowadzić prostą rozmowę od powitania do pożegnania",
+        "zapytać i odpowiedzieć o imię, pochodzenie i pracę",
+        "zaproponować coś do picia i zamówić",
+        "poprosić o powtórzenie albo wolniejsze mówienie",
+        "unikać pięciu najczęstszych błędów Polaków"
+      ]
     }
   ]
 }

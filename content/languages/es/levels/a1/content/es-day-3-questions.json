@@ -10,65 +10,25 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 3. Pytasz i odpowiadasz",
-  "description": "Qué, quién, dónde, cuándo, cuánto — pięć pytań, które otwierają każdą rozmowę.",
+  "description": "Qué, quién, dónde, cuándo, cuánto, cómo — sześć pytań, które otwierają każdą rozmowę, i szybkie odpowiedzi: aquí, allí, hoy, mañana, a las diez.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Na ulicy w Madrycie" },
     {
       "type": "explanation",
-      "text": "Po hiszpańsku pytanie zapisuje się z odwróconym znakiem zapytania na początku: ¿Dónde está el hotel? Wszystkie słowa pytające mają akcent graficzny: qué, quién, dónde, cuándo, cuánto, cómo."
+      "text": "Turystka szuka dworca, bo chce pojechać pociągiem do Toledo. Zaczepia starszą panią na ulicy. Za pierwszym razem posłuchaj, o co pyta turystka. Za drugim zapisz odpowiedzi: gdzie jest dworzec, kiedy odjeżdża pociąg i ile kosztuje bilet. Za trzecim wyłap słowa pytające: dónde, cuándo, cuánto."
     },
     {
-      "type": "example",
-      "text": "¿Qué es esto?",
-      "translation": "Co to jest?"
-    },
-    {
-      "type": "example",
-      "text": "¿Quién es?",
-      "translation": "Kto to jest?",
-      "note": "Liczba mnoga: ¿Quiénes son? (Kim oni są?)"
-    },
-    {
-      "type": "example",
-      "text": "¿Dónde está el baño?",
-      "translation": "Gdzie jest łazienka/toaleta?",
-      "note": "Pytanie o położenie → dónde + estar."
-    },
-    {
-      "type": "example",
-      "text": "¿Cuándo abre la farmacia?",
-      "translation": "Kiedy otwierają aptekę?"
-    },
-    {
-      "type": "example",
-      "text": "¿Cuánto cuesta?",
-      "translation": "Ile to kosztuje?",
-      "note": "Bardzo przydatne w sklepie i na targu."
-    },
-    {
-      "type": "example",
-      "text": "¿Cómo estás?",
-      "translation": "Jak się masz?",
-      "note": "Stan → estar. Odpowiedź: Bien, gracias. ¿Y tú?"
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — rodzina słów na K: wszystkie pytania z „k” na początku (qué, quién, cuándo, cuánto, cómo) wymawiasz z twardym [k], tak jak polskie „kto”, „kiedy”, „ile”. Połącz je w jeden obraz: wyobraź sobie Kioskarza, który na każde Twoje pytanie odpowiada innym pytaniem: ¿Qué? ¿Quién? ¿Cuándo? ¿Cuánto? ¿Cómo? Dónde jest wyjątkiem — kojarz je z polskim „dokąd”, które również pyta o miejsce."
-    },
-    {
-      "type": "explanation",
-      "text": "Szybkie odpowiedzi: nie musisz odpowiadać pełnym zdaniem. ¿Dónde? — Aquí (tutaj), allí (tam). ¿Cuándo? — Hoy (dziś), mañana (jutro), ahora (teraz). ¿Cuánto? — Cinco euros. W rozmowie liczy się szybka, zrozumiała odpowiedź, a nie idealna gramatyka."
-    },
-    {
-      "type": "explanation",
-      "text": "Uwaga na intonację: pytanie bez słowa pytającego tworzysz samą melodią głosu, bez zmiany szyku. Tienes tiempo. (Masz czas.) → ¿Tienes tiempo? (Masz czas?) Podobnie jak po polsku, ale bez „czy” na początku."
+      "type": "image",
+      "asset": "a1-u0-day3.png",
+      "alt": "Młoda turystka z plecakiem i mapą w ręku pyta o drogę starszą panią na słonecznej ulicy."
     },
     {
       "type": "dialogue",
       "lines": [
         {
           "speaker": "Turista",
-          "text": "Perdón, ¿dónde está la estación?",
-          "translation": "Przepraszam, gdzie jest dworzec?"
+          "text": "Perdón, señora, ¿dónde está la estación?",
+          "translation": "Przepraszam panią, gdzie jest dworzec?"
         },
         {
           "speaker": "Señora",
@@ -80,14 +40,127 @@
           "text": "¿Y cuándo sale el tren a Toledo?",
           "translation": "A kiedy odjeżdża pociąg do Toledo?"
         },
-        { "speaker": "Señora", "text": "A las diez.", "translation": "O dziesiątej." },
+        {
+          "speaker": "Señora",
+          "text": "A las diez. Y hay otro a las doce.",
+          "translation": "O dziesiątej. Jest też drugi o dwunastej."
+        },
+        {
+          "speaker": "Turista",
+          "text": "¿Cuánto cuesta el billete?",
+          "translation": "Ile kosztuje bilet?"
+        },
+        {
+          "speaker": "Señora",
+          "text": "Unos quince euros, creo.",
+          "translation": "Jakieś piętnaście euro, tak myślę."
+        },
         { "speaker": "Turista", "text": "¡Muchas gracias!", "translation": "Bardzo dziękuję!" },
-        { "speaker": "Señora", "text": "De nada.", "translation": "Nie ma za co." }
+        {
+          "speaker": "Señora",
+          "text": "De nada. ¡Buen viaje!",
+          "translation": "Nie ma za co. Szczęśliwej podróży!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Słowa pytające i szybkie odpowiedzi" },
+    {
+      "type": "table",
+      "caption": "Sześć pytań",
+      "columns": ["Hiszpański", "Polski", "Przykład"],
+      "rows": [
+        ["¿qué?", "co?", "¿Qué es esto?"],
+        ["¿quién?", "kto?", "¿Quién es?"],
+        ["¿dónde?", "gdzie?", "¿Dónde está el baño?"],
+        ["¿cuándo?", "kiedy?", "¿Cuándo abre la farmacia?"],
+        ["¿cuánto?", "ile?", "¿Cuánto cuesta?"],
+        ["¿cómo?", "jak?", "¿Cómo estás?"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Szybkie odpowiedzi",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["aquí", "tutaj", "allí", "tam"],
+        ["hoy", "dziś", "mañana", "jutro"],
+        ["ahora", "teraz", "a las diez", "o dziesiątej"],
+        ["a la derecha", "po prawej", "a la izquierda", "po lewej"],
+        ["gracias — de nada", "dziękuję — nie ma za co", "perdón", "przepraszam"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja dnia: zadaj na głos pięć pytań, każde z innym słowem pytającym, i odpowiedz na każde jednym słowem. Przykład: ¿Dónde está el hotel? — Aquí."
+      "text": "Łącz i zapamiętuj — rodzina słów na K: qué, quién, cuándo, cuánto, cómo wymawiasz z twardym [k], tak jak polskie „kto”, „kiedy”. Wyobraź sobie Kioskarza, który na każde twoje pytanie odpowiada innym pytaniem: ¿Qué? ¿Quién? ¿Cuándo? ¿Cuánto? ¿Cómo? DÓNDE jest wyjątkiem — kojarz je z polskim „dokąd”, które również pyta o miejsce."
+    },
+    { "type": "section", "phase": "structure", "title": "Jak zbudować pytanie" },
+    {
+      "type": "explanation",
+      "text": "Po hiszpańsku pytanie zapisuje się z odwróconym znakiem zapytania na początku: ¿Dónde está el hotel? Wszystkie słowa pytające w pytaniach mają akcent graficzny: qué, quién, dónde, cuándo, cuánto, cómo. Po słowie pytającym zwykle stoi czasownik: ¿Dónde está…?, ¿Cuándo sale…?, ¿Cuánto cuesta…?"
+    },
+    {
+      "type": "explanation",
+      "text": "Pytanie bez słowa pytającego tworzysz samą melodią głosu, bez zmiany szyku i bez „czy”: Tienes tiempo. (Masz czas.) → ¿Tienes tiempo? (Masz czas?). Na pytanie o cenę jednej rzeczy mówisz ¿Cuánto cuesta?, kilku — ¿Cuánto cuestan?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Que es esto? / Dónde está el baño?",
+      "right": "¿Qué es esto? / ¿Dónde está el baño?",
+      "explanation": "W pytaniu słowo pytające ma tildę, a zdanie zaczyna się od ¿. Bez tildy que i donde to inne słowa (że, gdzie — w zdaniach względnych)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Czy tienes tiempo? / ¿Si tienes tiempo?",
+      "right": "¿Tienes tiempo?",
+      "explanation": "Hiszpański nie ma odpowiednika polskiego „czy” na początku pytania. Wystarczy wznosząca intonacja."
+    },
+    { "type": "section", "phase": "sound", "title": "Melodia pytania" },
+    {
+      "type": "explanation",
+      "text": "Pytanie typu „tak / nie” idzie w górę na końcu: ¿Tienes tiempo? ↗. Pytanie ze słowem pytającym zaczyna się wysoko i opada: ¿Dónde está la estación? ↘. Zdanie oznajmujące też opada: Tienes tiempo. ↘. Ćwicz na tych samych słowach: Está allí. ↘ — ¿Está allí? ↗."
+    },
+    { "type": "section", "phase": "culture", "title": "Grzecznie na ulicy" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Gdy zaczepiasz kogoś na ulicy, zacznij od Perdón albo Perdone (przepraszam) i dopiero potem zadaj pytanie. Hiszpanie chętnie pomagają i często tłumaczą drogę bardzo szczegółowo, z gestami.",
+        "Na podziękowanie odpowiada się De nada (nie ma za co). Usłyszysz też ¡Buen viaje! (szczęśliwej podróży) albo ¡Que vaya bien! (niech się dobrze układa) — to życzliwe pożegnanie z nieznajomym."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja dnia: pięć pytań" },
+    {
+      "type": "mission",
+      "title": "Zapytaj o wszystko, czego potrzebujesz",
+      "steps": [
+        "Zadaj na głos pięć pytań, każde z innym słowem pytającym.",
+        "Na każde odpowiedz jednym słowem: aquí, mañana, cinco euros…",
+        "Powiedz to samo zdanie raz jako stwierdzenie, raz jako pytanie (tylko melodią).",
+        "Zaczep kogoś grzecznie: Perdón, ¿dónde está…?",
+        "Podziękuj i odpowiedz na podziękowanie: Muchas gracias — De nada.",
+        "Napisz trzy pytania z ¿ i tildą."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Perdón, ¿dónde está la estación?",
+          "translation": "Przepraszam, gdzie jest dworzec?"
+        },
+        { "text": "¿Cuándo sale el tren?", "translation": "Kiedy odjeżdża pociąg?" },
+        { "text": "¿Cuánto cuesta?", "translation": "Ile to kosztuje?" },
+        { "text": "¿Qué es esto?", "translation": "Co to jest?" },
+        { "text": "¿Tienes tiempo?", "translation": "Masz czas?" },
+        { "text": "Muchas gracias. — De nada.", "translation": "Bardzo dziękuję. — Nie ma za co." }
+      ],
+      "canDo": [
+        "zadać pytania z qué, quién, dónde, cuándo, cuánto i cómo",
+        "odpowiedzieć krótko: aquí, allí, hoy, mañana, a las…",
+        "zapisać pytanie z ¿ i tildą",
+        "zadać pytanie samą intonacją",
+        "grzecznie zaczepić kogoś i podziękować"
+      ]
     }
   ]
 }

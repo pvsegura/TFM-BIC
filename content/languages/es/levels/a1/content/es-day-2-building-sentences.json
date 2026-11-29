@@ -10,74 +10,26 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 2. Budujesz zdania: ser, estar, tener, querer",
-  "description": "Cztery czasowniki, z których zbudujesz dziesiątki zdań — i najważniejsza różnica między ser a estar.",
+  "description": "Cztery czasowniki, z których zbudujesz dziesiątki zdań — i najważniejsza różnica między ser a estar: soy de Polonia, estoy cansada, tengo treinta años, quiero un café.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Przerwa na kawę" },
     {
       "type": "explanation",
-      "text": "Buduj zdania — zamiast uczyć się list słówek, uczysz się wzorów zdań. Jeden wzór + wymiana jednego elementu = wiele nowych zdań. Dziś cztery czasowniki: ser i estar (oba znaczą „być”), tener (mieć) i querer (chcieć)."
+      "text": "Ewa pracuje w biurze w Madrycie. W przerwie podchodzi do niej kolega, Carlos. Za pierwszym razem posłuchaj, jak się czuje Ewa. Za drugim zaznacz, co Carlos jej proponuje i co Ewa zamawia. Za trzecim wyłap cztery czasowniki dnia: estoy, tengo, es, quiero."
     },
     {
-      "type": "explanation",
-      "text": "Odmiana w czasie teraźniejszym. ser: soy, eres, es, somos, sois, son. estar: estoy, estás, está, estamos, estáis, están. tener: tengo, tienes, tiene, tenemos, tenéis, tienen. querer: quiero, quieres, quiere, queremos, queréis, quieren."
-    },
-    {
-      "type": "explanation",
-      "text": "Ser czy estar? To największa pułapka dla Polaków, bo po polsku mamy jedno „być”. Ser opisuje, KIM lub CZYM ktoś jest: tożsamość, pochodzenie, zawód, cechy (soy polaco, es profesora, es alto). Estar opisuje, GDZIE coś jest i W JAKIM STANIE jest teraz (estoy en Madrid, estoy cansado, la sopa está fría)."
-    },
-    {
-      "type": "example",
-      "text": "Soy de Polonia. Estoy en Madrid.",
-      "translation": "Jestem z Polski. Jestem w Madrycie.",
-      "note": "Pochodzenie → ser. Miejsce, w którym jesteś → estar."
-    },
-    {
-      "type": "example",
-      "text": "Estoy cansado.",
-      "translation": "Jestem zmęczony.",
-      "note": "Stan w tej chwili → estar. Częsty błąd Polaków: soy cansado."
-    },
-    {
-      "type": "example",
-      "text": "Mi hermana es médica.",
-      "translation": "Moja siostra jest lekarką.",
-      "note": "Zawód → ser. Po ser przed zawodem nie stawiamy rodzajnika: es médica, nie es una médica."
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — skojarzenie: eSTAR zaczyna się jak STAN — opisuje stan i położenie (gdzie jesteś, jak się czujesz). SER kojarz z SERcem: to, co należy do twojej istoty — kim jesteś i skąd pochodzisz. To pomoc na początek, a nie pełna reguła: z czasem poznasz wyjątki."
-    },
-    {
-      "type": "explanation",
-      "text": "Tener i querer: wzory do wymiany. Tengo + rzeczownik (tengo un hermano, tengo tiempo). Tengo + wiek: tengo treinta años — po hiszpańsku wiek się „ma”, a nie „jest”. Quiero + rzeczownik (quiero un café) albo quiero + bezokolicznik (quiero aprender español)."
-    },
-    {
-      "type": "example",
-      "text": "Tengo treinta años.",
-      "translation": "Mam trzydzieści lat.",
-      "note": "Nigdy: soy treinta años."
-    },
-    {
-      "type": "example",
-      "text": "Quiero aprender español.",
-      "translation": "Chcę uczyć się hiszpańskiego."
-    },
-    {
-      "type": "example",
-      "text": "Quiero vivir en España.",
-      "translation": "Chcę mieszkać w Hiszpanii."
-    },
-    {
-      "type": "explanation",
-      "text": "Rozbudowa krok po kroku (Przekształcaj): Quiero. → Quiero un café. → Quiero un café con leche. → Quiero un café con leche, por favor. Ćwicz tak: powiedz krótkie zdanie, a potem dokładaj po jednym elemencie."
-    },
-    {
-      "type": "explanation",
-      "text": "Przeczenie jest proste: no przed czasownikiem. No tengo tiempo (nie mam czasu), no estoy cansada (nie jestem zmęczona), no quiero café (nie chcę kawy)."
+      "type": "image",
+      "asset": "a1-u0-day2.png",
+      "alt": "Zmęczona młoda kobieta siedzi przy biurku z laptopem, a kolega podaje jej filiżankę kawy."
     },
     {
       "type": "dialogue",
       "lines": [
-        { "speaker": "Carlos", "text": "¿Estás bien?", "translation": "Wszystko w porządku?" },
+        {
+          "speaker": "Carlos",
+          "text": "Hola, Ewa. ¿Estás bien?",
+          "translation": "Cześć, Ewa. Wszystko w porządku?"
+        },
         {
           "speaker": "Ewa",
           "text": "Estoy un poco cansada. Tengo mucho trabajo.",
@@ -88,12 +40,134 @@
           "speaker": "Ewa",
           "text": "Sí, quiero un café con leche, por favor.",
           "translation": "Tak, poproszę kawę z mlekiem."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Oye, ¿tu hermana es médica, verdad?",
+          "translation": "Słuchaj, twoja siostra jest lekarką, prawda?"
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Sí, es médica. Tiene veintiocho años y está en Polonia, en Gdańsk.",
+          "translation": "Tak, jest lekarką. Ma dwadzieścia osiem lat i jest w Polsce, w Gdańsku."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "¿Y tú quieres vivir en España?",
+          "translation": "A ty chcesz mieszkać w Hiszpanii?"
+        },
+        {
+          "speaker": "Ewa",
+          "text": "¡Sí! Quiero aprender español y vivir aquí.",
+          "translation": "Tak! Chcę nauczyć się hiszpańskiego i mieszkać tutaj."
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Cztery czasowniki na dziesiątki zdań" },
+    {
+      "type": "table",
+      "caption": "Ser, estar, tener, querer w czasie teraźniejszym",
+      "columns": [
+        "Osoba",
+        "ser (być: kim?)",
+        "estar (być: gdzie? jak?)",
+        "tener (mieć)",
+        "querer (chcieć)"
+      ],
+      "rows": [
+        ["yo", "soy", "estoy", "tengo", "quiero"],
+        ["tú", "eres", "estás", "tienes", "quieres"],
+        ["él / ella / usted", "es", "está", "tiene", "quiere"],
+        ["nosotros / nosotras", "somos", "estamos", "tenemos", "queremos"],
+        ["vosotros / vosotras", "sois", "estáis", "tenéis", "queréis"],
+        ["ellos / ellas / ustedes", "son", "están", "tienen", "quieren"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja dnia: powiedz o sobie cztery zdania, po jednym z każdym czasownikiem. Przykład: Soy de Gdańsk. Estoy en casa. Tengo cuarenta años. Quiero viajar a Sevilla."
+      "text": "Łącz i zapamiętuj — eSTAR zaczyna się jak STAN: opisuje stan i położenie (gdzie jesteś, jak się czujesz). SER kojarz z SERcem: to, co należy do twojej istoty — kim jesteś i skąd pochodzisz. TENGO brzmi jak „tango”: masz (tengo) partnera do tańca. QUIERO kojarz z „kierunkiem”: wiesz, czego chcesz i w którą stronę idziesz. To pomoc na początek, a nie pełna reguła."
+    },
+    { "type": "section", "phase": "structure", "title": "Ser czy estar? Tener i querer" },
+    {
+      "type": "explanation",
+      "text": "Ser czy estar? To największa pułapka dla Polaków, bo po polsku mamy jedno „być”. Ser opisuje, KIM lub CZYM ktoś jest: tożsamość, pochodzenie, zawód, cechy (soy polaco, es médica, es alto). Estar opisuje, GDZIE coś jest i W JAKIM STANIE jest teraz (estoy en Madrid, estoy cansado, la sopa está fría)."
+    },
+    {
+      "type": "comparison",
+      "source": "Jestem z Polski. Jestem w Madrycie. Jestem zmęczona.",
+      "target": "Soy de Polonia. Estoy en Madrid. Estoy cansada.",
+      "note": "Jedno polskie „jestem”, dwa hiszpańskie czasowniki: pochodzenie i tożsamość → ser; miejsce i chwilowy stan → estar."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Soy cansado. / Soy en Madrid.",
+      "right": "Estoy cansado. / Estoy en Madrid.",
+      "explanation": "Zmęczenie mija, a miejsce się zmienia — to estar. Soy cansado brzmiałoby jak „jestem męczący”."
+    },
+    {
+      "type": "explanation",
+      "text": "Tener i querer to wzory do wymiany. Tengo + rzeczownik (tengo un hermano, tengo tiempo). Tengo + wiek: tengo treinta años — po hiszpańsku wiek się „ma”, a nie „jest”. Quiero + rzeczownik (quiero un café) albo quiero + bezokolicznik (quiero aprender español). Przeczenie jest proste: no przed czasownikiem — no tengo tiempo, no estoy cansada, no quiero café."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Soy treinta años. / Tengo treinta.",
+      "right": "Tengo treinta años.",
+      "explanation": "Wiek to tener + liczba + años. Słowo años lepiej zawsze dodawać."
+    },
+    {
+      "type": "explanation",
+      "text": "Rozbudowa krok po kroku: Quiero. → Quiero un café. → Quiero un café con leche. → Quiero un café con leche, por favor. Ćwicz tak: powiedz krótkie zdanie, a potem dokładaj po jednym elemencie. Jeden wzór + wymiana jednego elementu = wiele nowych zdań."
+    },
+    { "type": "section", "phase": "sound", "title": "Akcent w czasownikach: estoy, estás, está" },
+    {
+      "type": "explanation",
+      "text": "W formach estar akcent pada na ostatnią sylabę: es-TOY, es-TÁS, es-TÁ, es-TÁN. Tilda w estás, está, están pokazuje to na piśmie. W formach tener i querer akcent jest na przedostatniej, jak po polsku: TEN-go, TIE-nes, QUIE-ro. Uważaj na qu: w quiero u się nie wymawia — [kjero]."
+    },
+    { "type": "section", "phase": "culture", "title": "Kawa po hiszpańsku" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Przerwa na kawę to w Hiszpanii ważny rytuał: wiele osób wychodzi z biura do baru na rogu na kawę i coś małego do zjedzenia. Café con leche to kawa z mlekiem pół na pół, cortado — espresso z odrobiną mleka, a café solo — samo espresso.",
+        "Hiszpanie chętnie pytają o rodzinę i plany, nawet krótko po poznaniu. Pytanie ¿Estás bien? to troska, a nie wścibstwo — wystarczy odpowiedzieć Sí, gracias albo Un poco cansada."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja dnia: cztery zdania o tobie" },
+    {
+      "type": "mission",
+      "title": "Zbuduj zdania z czterema czasownikami",
+      "steps": [
+        "Powiedz, kim jesteś i skąd: Soy… / Soy de…",
+        "Powiedz, gdzie jesteś i jak się czujesz: Estoy en… / Estoy bien, cansado…",
+        "Powiedz, ile masz lat i co masz: Tengo… años. Tengo un hermano…",
+        "Powiedz, czego chcesz: Quiero un café… / Quiero viajar a…",
+        "Rozbuduj jedno zdanie krok po kroku, dokładając po jednym słowie.",
+        "Powtórz wszystko z przeczeniem no: No estoy cansado, no quiero té…"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Soy de Polonia. Estoy en Madrid.",
+          "translation": "Jestem z Polski. Jestem w Madrycie."
+        },
+        { "text": "Estoy un poco cansada.", "translation": "Jestem trochę zmęczona." },
+        { "text": "Mi hermana es médica.", "translation": "Moja siostra jest lekarką." },
+        { "text": "Tengo treinta años.", "translation": "Mam trzydzieści lat." },
+        {
+          "text": "Quiero un café con leche, por favor.",
+          "translation": "Poproszę kawę z mlekiem."
+        },
+        { "text": "No tengo tiempo.", "translation": "Nie mam czasu." }
+      ],
+      "canDo": [
+        "odmienić ser, estar, tener i querer w czasie teraźniejszym",
+        "odróżnić ser (kim, skąd) od estar (gdzie, jak)",
+        "powiedzieć, ile masz lat",
+        "powiedzieć, czego chcesz, i rozbudować zdanie",
+        "zaprzeczyć z no"
+      ]
     }
   ]
 }

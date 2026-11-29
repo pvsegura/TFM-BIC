@@ -10,35 +10,17 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 6. Rozumiesz hiszpański ze słuchu",
-  "description": "Strategie słuchania: wyłapujesz słowa-klucze i rozumiesz sens z kontekstu.",
+  "description": "Strategie słuchania: wyłapujesz słowa-klucze, rozumiesz godziny i liczby, łączysz wyrazy jak Hiszpanie i rozumiesz sens z kontekstu: son las tres y media, pero, porque, también.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "W recepcji hotelu" },
     {
       "type": "explanation",
-      "text": "Hiszpanie mówią szybko, a słowa zlewają się ze sobą: ¿Qué es esto? brzmi jak [kesesto]. To normalne. Nie próbuj rozumieć każdego słowa. Szukaj słów-kluczy: kto, co, gdzie, kiedy, ile. Resztę uzupełni kontekst."
+      "text": "Marek przyjeżdża późnym wieczorem do hotelu w Sewilli. Recepcjonistka mówi szybko. Dziś ćwiczysz technikę trzech odsłuchów. 1) Słuchasz bez tekstu i odpowiadasz sobie, o czym jest rozmowa. 2) Słuchasz jeszcze raz i notujesz słowa-klucze: liczby, godziny, miejsca. 3) Słuchasz z tekstem i sprawdzasz, czego nie wyłapałeś. Przy trudnych fragmentach zwolnij nagranie, a potem wróć do normalnej prędkości."
     },
     {
-      "type": "explanation",
-      "text": "Technika trzech odsłuchów (Słuchaj i rozumiej): 1) Słuchasz bez tekstu i odpowiadasz sobie, o czym jest rozmowa. 2) Słuchasz jeszcze raz i notujesz słowa-klucze. 3) Słuchasz z tekstem i sprawdzasz, czego nie wyłapałeś. Przy trudnych fragmentach zwolnij nagranie, a potem wróć do normalnej prędkości."
-    },
-    {
-      "type": "explanation",
-      "text": "Łączenie wyrazów: gdy jeden wyraz kończy się samogłoską, a następny zaczyna samogłoską, wymawia się je razem: ¿Dónde está el hotel? → [dondestaelotel]. Gdy wyraz kończy się spółgłoską, a następny zaczyna samogłoską, spółgłoska „przeskakuje”: los amigos → [losamigos]."
-    },
-    {
-      "type": "example",
-      "text": "Vamos a la playa.",
-      "translation": "Idziemy na plażę.",
-      "note": "Słychać: [bamosalaplaja]. Litery b i v brzmią w hiszpańskim tak samo."
-    },
-    {
-      "type": "example",
-      "text": "¿Qué hora es? — Son las tres y media.",
-      "translation": "Która godzina? — Wpół do czwartej (piętnasta trzydzieści).",
-      "note": "Godziny: es la una, son las dos, son las tres y cuarto, son las cuatro menos cuarto."
-    },
-    {
-      "type": "explanation",
-      "text": "Słowa, które pomagają zrozumieć sens: pero (ale), porque (bo, ponieważ), entonces (więc, wtedy), también (też), tampoco (też nie), ya (już), todavía (jeszcze). Gdy je usłyszysz, wiesz, w którą stronę idzie wypowiedź."
+      "type": "image",
+      "asset": "a1-u0-day6.png",
+      "alt": "Mężczyzna z walizką stoi przy ladzie recepcji hotelowej, a recepcjonistka podaje mu kartę do pokoju."
     },
     {
       "type": "dialogue",
@@ -46,7 +28,7 @@
         {
           "speaker": "Recepcionista",
           "text": "Buenas noches. ¿Tiene una reserva?",
-          "translation": "Dobry wieczór. Ma Pan rezerwację?"
+          "translation": "Dobry wieczór. Ma pan rezerwację?"
         },
         {
           "speaker": "Marek",
@@ -70,14 +52,118 @@
         },
         {
           "speaker": "Marek",
-          "text": "Muchas gracias. ¡Buenas noches!",
-          "translation": "Bardzo dziękuję. Dobranoc!"
+          "text": "¿Y hay wifi en la habitación?",
+          "translation": "A czy w pokoju jest wifi?"
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Sí, la contraseña está en la tarjeta. Pero el ascensor no funciona hoy, lo siento.",
+          "translation": "Tak, hasło jest na karcie. Ale winda dziś nie działa, przykro mi."
+        },
+        {
+          "speaker": "Marek",
+          "text": "No pasa nada. Muchas gracias. ¡Buenas noches!",
+          "translation": "Nic nie szkodzi. Bardzo dziękuję. Dobranoc!"
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Godziny i słowa, które prowadzą słuchacza" },
+    {
+      "type": "table",
+      "caption": "Która godzina?",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Es la una.", "Jest pierwsza."],
+        ["Son las dos y cuarto.", "Jest kwadrans po drugiej."],
+        ["Son las tres y media.", "Jest wpół do czwartej."],
+        ["Son las cinco menos cuarto.", "Jest za kwadrans piąta."],
+        ["¿A qué hora…? — A las diez.", "O której…? — O dziesiątej."],
+        ["de siete a diez", "od siódmej do dziesiątej"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Słowa-drogowskazy",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["pero", "ale", "porque", "bo, ponieważ"],
+        ["entonces", "więc, wtedy", "también", "też"],
+        ["tampoco", "też nie", "ya", "już"],
+        ["todavía", "jeszcze", "¿verdad?", "prawda?"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja dnia: odsłuchaj dialog z recepcji trzy razy techniką trzech odsłuchów. Bez patrzenia na tekst odpowiedz: na ile nocy jest rezerwacja, o której jest śniadanie i jaki jest numer pokoju."
+      "text": "Łącz i zapamiętuj — PERO jest jak zakręt na drodze: po nim wypowiedź skręca w inną stronę (sí, pero…). PORQUE to „por qué” razem, bez pytajnika: odpowiedź na ¿por qué? (dlaczego?). TAMPOCO to tan + poco („tak samo mało”), czyli „też nie”. Gdy usłyszysz drogowskaz, od razu wiesz, w którą stronę idzie rozmowa."
+    },
+    { "type": "section", "phase": "structure", "title": "Godzina po hiszpańsku i słuchanie sensu" },
+    {
+      "type": "explanation",
+      "text": "Godzinę podajesz z rodzajnikiem żeńskim (bo la hora): es la una (tylko pierwsza jest w liczbie pojedynczej), son las dos, son las tres. Minuty dodajesz z y (i) do pół godziny, a od wpół do następnej odejmujesz z menos (minus): son las cinco menos cuarto (za kwadrans piąta). Y cuarto — kwadrans po, y media — wpół do następnej."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Son las una. / Es las tres.",
+      "right": "Es la una. / Son las tres.",
+      "explanation": "Pierwsza godzina jest w liczbie pojedynczej (es la una), wszystkie pozostałe — w mnogiej (son las…)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Son las tres y media = wpół do trzeciej.",
+      "right": "Son las tres y media = 3:30 = wpół do czwartej.",
+      "explanation": "Hiszpanie liczą od pełnej godziny w przód: trzecia i pół. Polskie „wpół do czwartej” liczy do następnej godziny. Myśl cyframi: 3:30."
+    },
+    {
+      "type": "explanation",
+      "text": "Nie próbuj rozumieć każdego słowa. Szukaj słów-kluczy: kto, co, gdzie, kiedy, ile. Resztę uzupełni kontekst. W dialogu z recepcji kluczowe są liczby (tres noches, doscientos cuatro), godziny (de siete a diez) i jedno pero: winda nie działa."
+    },
+    { "type": "section", "phase": "sound", "title": "Łączenie wyrazów" },
+    {
+      "type": "explanation",
+      "text": "Hiszpanie mówią szybko, a słowa zlewają się ze sobą. Gdy jeden wyraz kończy się samogłoską, a następny zaczyna samogłoską, wymawia się je razem: ¿Qué es esto? → [kesesto], ¿Dónde está el hotel? → [dondestaelotel]. Gdy wyraz kończy się spółgłoską, a następny zaczyna samogłoską, spółgłoska „przeskakuje”: los amigos → [losamigos], es una → [esuna]. B i v brzmią tak samo, więc vamos i bamos usłyszysz identycznie."
+    },
+    { "type": "section", "phase": "culture", "title": "Hiszpański rytm dnia" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Hiszpanie jedzą później niż Polacy: obiad około 14:00–15:00, kolację około 21:00–22:00. Dlatego w hotelu śniadanie bywa do dziesiątej, a restauracje otwierają kuchnię na kolację dopiero wieczorem.",
+        "W Hiszpanii pierwsze piętro (el primer piso) to nasze pierwsze piętro, ale w wielu budynkach jest jeszcze entresuelo albo principal między parterem a pierwszym piętrem — numer piętra potrafi zaskoczyć."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja dnia: trzy odsłuchy" },
+    {
+      "type": "mission",
+      "title": "Zrozum dialog bez czytania",
+      "steps": [
+        "Posłuchaj dialogu z recepcji bez tekstu i powiedz po polsku, o czym jest.",
+        "Posłuchaj drugi raz i zapisz: na ile nocy jest rezerwacja, o której jest śniadanie, jaki jest numer pokoju.",
+        "Wyłap, co nie działa (pero…).",
+        "Posłuchaj trzeci raz z tekstem i podkreśl miejsca, gdzie słowa się łączą.",
+        "Powiedz na głos pięć godzin: es la una, son las dos y cuarto…",
+        "Znajdź krótkie hiszpańskie nagranie (podcast dla początkujących) i wyłap pięć słów-kluczy."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¿A qué hora es el desayuno?", "translation": "O której jest śniadanie?" },
+        { "text": "De siete a diez.", "translation": "Od siódmej do dziesiątej." },
+        { "text": "Son las tres y media.", "translation": "Jest wpół do czwartej (3:30)." },
+        { "text": "Es la una.", "translation": "Jest pierwsza." },
+        {
+          "text": "Sí, pero el ascensor no funciona.",
+          "translation": "Tak, ale winda nie działa."
+        },
+        { "text": "No pasa nada.", "translation": "Nic nie szkodzi." }
+      ],
+      "canDo": [
+        "słuchać techniką trzech odsłuchów",
+        "wyłapać liczby, godziny i miejsca",
+        "powiedzieć i zrozumieć godzinę",
+        "rozpoznać słowa-drogowskazy: pero, porque, también…",
+        "zrozumieć połączone wyrazy w szybkiej mowie"
+      ]
     }
   ]
 }

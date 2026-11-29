@@ -10,73 +10,17 @@
   "instructionLanguage": "pl",
   "access": "free",
   "title": "Dzień 1. Pierwszy kontakt: powitania i przedstawianie się",
-  "description": "Witasz się, przedstawiasz i poznajesz zaimki osobowe oraz pierwsze hiszpańskie dźwięki.",
+  "description": "Witasz się, przedstawiasz i poznajesz zaimki osobowe oraz pierwsze hiszpańskie dźwięki: ¡hola!, buenos días, me llamo…, soy de Polonia, encantado / encantada.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Pierwsze spotkanie" },
     {
       "type": "explanation",
-      "text": "Słuchaj i rozumiej — najpierw słuchaj. Hiszpański wymawia się prawie tak, jak się pisze, więc szybko połączysz dźwięk z zapisem. Dziś poznasz kilka zwrotów, które usłyszysz w Hiszpanii od pierwszej minuty."
+      "text": "Witaj w wyzwaniu! Przez siedem dni codziennie poznasz jedną krótką lekcję. Dziś Piotr, Polak z Krakowa, poznaje w kawiarni w Madrycie Lucíę. Za pierwszym razem posłuchaj, jak się witają. Za drugim zwróć uwagę, jak mówią, jak mają na imię i skąd są. Za trzecim powtarzaj na głos każdą kwestię Piotra. Hiszpański wymawia się prawie tak, jak się pisze, więc szybko połączysz dźwięk z zapisem."
     },
     {
-      "type": "example",
-      "text": "¡Hola!",
-      "translation": "Cześć! Dzień dobry!",
-      "note": "Uniwersalne i swobodne. Litery h nie wymawiamy: [ola]."
-    },
-    {
-      "type": "example",
-      "text": "Buenos días.",
-      "translation": "Dzień dobry.",
-      "note": "Rano, mniej więcej do obiadu (w Hiszpanii około 14:00)."
-    },
-    {
-      "type": "example",
-      "text": "Buenas tardes.",
-      "translation": "Dzień dobry (po południu).",
-      "note": "Od obiadu do zmroku."
-    },
-    {
-      "type": "example",
-      "text": "Buenas noches.",
-      "translation": "Dobry wieczór. / Dobranoc.",
-      "note": "Wieczorem — zarówno na powitanie, jak i na pożegnanie."
-    },
-    {
-      "type": "example",
-      "text": "Adiós. / Hasta luego.",
-      "translation": "Do widzenia. / Na razie.",
-      "note": "Hasta luego mówi się bardzo często, nawet gdy nie planujesz kolejnego spotkania."
-    },
-    {
-      "type": "explanation",
-      "text": "Buduj zdania — przedstawianie się. Najprostszy wzór to Me llamo… (dosłownie: nazywam siebie…). Równie naturalne jest Soy… (jestem…)."
-    },
-    {
-      "type": "example",
-      "text": "Me llamo Marta. ¿Y tú? ¿Cómo te llamas?",
-      "translation": "Mam na imię Marta. A ty? Jak masz na imię?"
-    },
-    {
-      "type": "example",
-      "text": "Soy Piotr. Soy de Polonia.",
-      "translation": "Jestem Piotr. Jestem z Polski."
-    },
-    {
-      "type": "example",
-      "text": "Encantado. / Encantada.",
-      "translation": "Miło mi.",
-      "note": "Mężczyzna mówi encantado, kobieta encantada — zależy od tego, kto mówi, nie od rozmówcy."
-    },
-    {
-      "type": "explanation",
-      "text": "Zaimki osobowe: yo (ja), tú (ty), él (on), ella (ona), usted (Pan/Pani), nosotros/nosotras (my), vosotros/vosotras (wy), ellos/ellas (oni/one), ustedes (Państwo). Tak jak w polskim, zaimek zwykle pomijamy, bo forma czasownika mówi, kto działa: Soy Piotr, a nie Yo soy Piotr. Zaimek dodajemy dla podkreślenia lub kontrastu: Yo soy de Polonia, ¿y tú?"
-    },
-    {
-      "type": "explanation",
-      "text": "Dźwięki, na które Polak musi uważać: j i g przed e/i brzmią jak twarde polskie h/ch (jamón [hamon], gente [hente]); ll i y brzmią w większości Hiszpanii podobnie do polskiego j (me llamo [me jamo]); ñ to polskie ń (España [espania]); z oraz c przed e/i to w środkowej i północnej Hiszpanii dźwięk podobny do angielskiego th w think (gracias [grathjas]) — w Andaluzji i Ameryce Łacińskiej brzmią jak s. Hiszpańskie samogłoski są krótkie i czyste: nie ma polskiego y ani nosowych ą/ę."
-    },
-    {
-      "type": "explanation",
-      "text": "Łącz i zapamiętuj — skojarzenie na start. Llamo brzmi jak [jamo]: wyobraź sobie, że wołasz swoje imię w głąb ogromnej jamy, a echo odpowiada „me llamo… me llamo…”. Im dziwniejszy i wyraźniejszy obraz, tym łatwiej go przywołać. Skojarzenie pomaga zapamiętać znaczenie; wymowę zawsze sprawdzaj w nagraniu."
+      "type": "image",
+      "asset": "a1-u0-day1.png",
+      "alt": "Młoda kobieta i młody mężczyzna podają sobie ręce przy stoliku w kawiarni i uśmiechają się."
     },
     {
       "type": "dialogue",
@@ -94,20 +38,141 @@
         },
         {
           "speaker": "Piotr",
-          "text": "Soy de Polonia, de Cracovia.",
-          "translation": "Jestem z Polski, z Krakowa."
+          "text": "Soy de Polonia, de Cracovia. ¿Y tú?",
+          "translation": "Jestem z Polski, z Krakowa. A ty?"
         },
-        { "speaker": "Lucía", "text": "¡Encantada, Piotr!", "translation": "Miło mi, Piotrze!" },
+        {
+          "speaker": "Lucía",
+          "text": "Soy de Madrid. ¡Encantada, Piotr!",
+          "translation": "Jestem z Madrytu. Miło mi, Piotrze!"
+        },
         {
           "speaker": "Piotr",
-          "text": "Encantado. ¡Hasta luego!",
-          "translation": "Miło mi. Na razie!"
+          "text": "Encantado. ¿Cómo estás?",
+          "translation": "Miło mi. Jak się masz?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Muy bien, gracias. ¿Y tú?",
+          "translation": "Bardzo dobrze, dziękuję. A ty?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Bien, gracias. ¡Hasta luego!",
+          "translation": "Dobrze, dziękuję. Na razie!"
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Słowa na pierwszy dzień" },
+    {
+      "type": "table",
+      "caption": "Powitania i pożegnania",
+      "columns": ["Hiszpański", "Polski", "Kiedy"],
+      "rows": [
+        ["¡Hola!", "Cześć! / Dzień dobry!", "zawsze, do każdego"],
+        ["Buenos días.", "Dzień dobry.", "rano, do obiadu (ok. 14:00)"],
+        ["Buenas tardes.", "Dzień dobry.", "po obiedzie, do zmroku"],
+        ["Buenas noches.", "Dobry wieczór. / Dobranoc.", "wieczorem i na pożegnanie w nocy"],
+        ["Adiós. / Hasta luego.", "Do widzenia. / Na razie.", "na pożegnanie"],
+        ["¿Cómo estás? — Bien, gracias.", "Jak się masz? — Dobrze, dziękuję.", "między znajomymi"]
       ]
     },
     {
       "type": "explanation",
-      "text": "Misja dnia (Mów i pisz): nagraj się albo powiedz na głos trzy zdania: powitanie, swoje imię i skąd jesteś. Przykład: ¡Hola! Me llamo Anna. Soy de Polonia."
+      "text": "Łącz i zapamiętuj — LLAMO brzmi jak [jamo]: wyobraź sobie, że wołasz swoje imię w głąb ogromnej jamy, a echo odpowiada „me llamo… me llamo…”. HOLA kojarz z „hola, hola!” — tak wołasz kogoś z daleka. ENCANTADO to „oczarowany”: miło mi, bo jestem oczarowany, że cię poznałem. Im dziwniejszy obraz, tym łatwiej go przywołać; wymowę zawsze sprawdzaj w nagraniu."
+    },
+    { "type": "section", "phase": "structure", "title": "Me llamo, soy i zaimki osobowe" },
+    {
+      "type": "explanation",
+      "text": "Przedstawiasz się na dwa sposoby: Me llamo… (dosłownie „nazywam siebie…”) albo Soy… (jestem…). Pytasz: ¿Cómo te llamas? (jak masz na imię?) i ¿De dónde eres? (skąd jesteś?). Odpowiadasz: Soy de Polonia, soy de Cracovia. Na „miło mi” mężczyzna mówi encantado, a kobieta — encantada."
+    },
+    {
+      "type": "table",
+      "caption": "Zaimki osobowe",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["yo", "ja", "nosotros / nosotras", "my"],
+        ["tú", "ty", "vosotros / vosotras", "wy"],
+        ["él / ella", "on / ona", "ellos / ellas", "oni / one"],
+        ["usted", "pan / pani", "ustedes", "państwo"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Tak jak w polskim, zaimek zwykle pomijamy, bo forma czasownika mówi, kto działa: Soy Piotr, a nie zawsze Yo soy Piotr. Zaimek dodajemy dla podkreślenia lub kontrastu: Yo soy de Polonia, ¿y tú? Usted to grzeczne „pan / pani”, ale czasownik stoi wtedy w 3. osobie, jak po polsku: ¿Cómo se llama usted? — Jak pan się nazywa?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Mi nombre es Piotr y yo soy Polonia. / Encantado (mówi kobieta).",
+      "right": "Me llamo Piotr y soy de Polonia. / Encantada (mówi kobieta).",
+      "explanation": "Mi nombre es… jest poprawne, ale brzmi sztywno; na co dzień mówi się me llamo. Pochodzenie to soy de… (z), nie „soy Polonia”. A encantado / encantada zgadza się z osobą, która mówi."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Pierwsze dźwięki: j, ll, ñ, z i czyste samogłoski"
+    },
+    {
+      "type": "explanation",
+      "text": "Pięć rzeczy na start. J i g przed e, i brzmią jak twarde polskie h/ch (jamón [hamon], gente [hente]). Ll i y brzmią w większości Hiszpanii podobnie do polskiego j (me llamo [me jamo]). Ñ to polskie ń (España [espańa]). Z oraz c przed e, i to w środkowej i północnej Hiszpanii dźwięk jak angielskie th w think (gracias [graθjas]); w Andaluzji i Ameryce Łacińskiej brzmią jak s. Hiszpańskie samogłoski są krótkie i czyste: nie ma polskiego y ani nosowych ą, ę. H nigdy się nie wymawia: hola [ola]."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj na głos",
+      "columns": ["Słowo", "Wymowa (w przybliżeniu)", "Na co uważać"],
+      "rows": [
+        ["hola", "[ola]", "nieme h"],
+        ["me llamo", "[me jamo]", "ll jak j"],
+        ["España", "[espańa]", "ñ jak ń"],
+        ["gracias", "[graθjas]", "c przed i jak th"],
+        ["jamón", "[hamon]", "j jak h/ch"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Jak witają się Hiszpanie" },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii znajomi, a często także osoby przedstawiane sobie po raz pierwszy, witają się dwoma pocałunkami, po jednym w każdy policzek (dos besos). Mężczyźni między sobą zwykle podają sobie rękę. W pracy i w oficjalnych sytuacjach wystarczy uścisk dłoni.",
+        "Buenos días mówi się do obiadu, który w Hiszpanii jada się około 14:00 — dlatego o 13:00 wciąż słyszysz buenos días. Hiszpanie bardzo szybko przechodzą na tú, nawet z nieznajomymi w twoim wieku; usted zostaje dla osób starszych i sytuacji oficjalnych."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja dnia: przedstaw się" },
+    {
+      "type": "mission",
+      "title": "Twoje pierwsze trzy zdania po hiszpańsku",
+      "steps": [
+        "Posłuchaj dialogu jeszcze raz i powtórz na głos kwestie Piotra.",
+        "Powiedz powitanie odpowiednie do pory dnia: buenos días, buenas tardes albo buenas noches.",
+        "Przedstaw się: Me llamo… / Soy…",
+        "Powiedz, skąd jesteś: Soy de Polonia, de (twoje miasto).",
+        "Zapytaj kogoś: ¿Cómo te llamas? ¿De dónde eres?",
+        "Nagraj się i odsłuchaj: czy h jest nieme, a ll brzmi jak j?"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¡Hola! Buenos días.", "translation": "Cześć! Dzień dobry." },
+        {
+          "text": "Me llamo Anna. ¿Cómo te llamas?",
+          "translation": "Mam na imię Anna. Jak masz na imię?"
+        },
+        { "text": "Soy de Polonia, de Gdańsk.", "translation": "Jestem z Polski, z Gdańska." },
+        { "text": "¿De dónde eres?", "translation": "Skąd jesteś?" },
+        { "text": "Encantado. / Encantada.", "translation": "Miło mi." },
+        {
+          "text": "¿Cómo estás? — Bien, gracias.",
+          "translation": "Jak się masz? — Dobrze, dziękuję."
+        }
+      ],
+      "canDo": [
+        "przywitać się i pożegnać o każdej porze dnia",
+        "przedstawić się i powiedzieć, skąd jesteś",
+        "zapytać kogoś o imię i pochodzenie",
+        "nazwać zaimki osobowe i wiedzieć, kiedy je pominąć",
+        "wymówić h, j, ll, ñ i z po hiszpańsku"
+      ]
     }
   ]
 }
