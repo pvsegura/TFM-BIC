@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-gap-ar",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij indefinido czasowników na -ar.",
+  "explanation": "-é, -aste, -ó, -amos, -asteis, -aron.",
+  "configuration": {
+    "text": "Ayer yo ___ (trabajar) hasta las seis. Sofía ___ (bailar) toda la noche. Ellos ___ (cenar) en un hotel.",
+    "gaps": [
+      {
+        "accepted": ["trabajé"]
+      },
+      {
+        "accepted": ["bailó"]
+      },
+      {
+        "accepted": ["cenaron"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-sound-pair",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz: lle-GÓ. Co to znaczy?",
+  "explanation": "Llegó z akcentem na końcu = przyjechał (wczoraj).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyjechał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyjeżdżam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyjedź."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

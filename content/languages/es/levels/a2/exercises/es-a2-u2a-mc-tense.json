@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-mc-tense",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne w Hiszpanii?",
+  "explanation": "Ayer to czas zamknięty → indefinido. Hoy → perfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ayer fui al cine."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ayer he ido al cine."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ayer he fui al cine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

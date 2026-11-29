@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-listen-ola",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola robiła w sobotę?",
+  "explanation": "El sábado fui en bici con Marta hasta la Albufera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pojechała z Martą rowerem nad Albuferę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Była na ślubie w Alicante."
+      },
+      {
+        "id": "opt-c",
+        "text": "Została w domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

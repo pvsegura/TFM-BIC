@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-match-weekend",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Połącz wyrażenia z tłumaczeniem.",
+  "explanation": "Quedarse = zostać; dar un paseo = pójść na spacer.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "quedarse en casa",
+        "right": "zostać w domu"
+      },
+      {
+        "left": "dar un paseo",
+        "right": "pójść na spacer"
+      },
+      {
+        "left": "ir de excursión",
+        "right": "pojechać na wycieczkę"
+      },
+      {
+        "left": "limpiar la casa",
+        "right": "sprzątać mieszkanie"
+      },
+      {
+        "left": "pasarlo bien",
+        "right": "dobrze się bawić"
+      }
+    ]
+  }
+}

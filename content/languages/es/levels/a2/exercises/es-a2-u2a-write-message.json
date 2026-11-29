@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-write-message",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Kolega pyta w wiadomości: ¿Qué tal el fin de semana? Odpowiedz krótko i zapytaj go o jego weekend.",
+  "explanation": "¿Qué tal…? → Muy bien / Regular… + dwa, trzy zdania w indefinido + pytanie ¿Y tú? ¿Qué hiciste?",
+  "configuration": {
+    "modelAnswer": "¡Muy bien! El sábado estuve en Toledo con mi familia y visitamos la catedral. Por la noche cenamos en un restaurante muy bueno. El domingo me quedé en casa y limpié el piso. ¿Y tú? ¿Qué hiciste? ¿Saliste?",
+    "checklist": ["co najmniej trzy czasowniki w indefinido", "pytanie do kolegi"],
+    "minWords": 25,
+    "maxWords": 80
+  }
+}

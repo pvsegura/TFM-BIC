@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-sound-trabajo",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w trabajó (pracował)?",
+  "explanation": "Na ostatnią sylabę: tra-ba-JÓ. W trabajo (pracuję) — na przedostatnią.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na ostatnią sylabę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na przedostatnią sylabę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na pierwszą sylabę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

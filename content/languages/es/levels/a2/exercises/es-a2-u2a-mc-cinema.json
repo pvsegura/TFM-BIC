@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-mc-cinema",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Jak Hiszpan najczęściej powie „W sobotę byłam w kinie”?",
+  "explanation": "Polskie „byłam w kinie” to zwykle fui al cine (ir).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El sábado fui al cine."
+      },
+      {
+        "id": "opt-b",
+        "text": "El sábado fui en el cine."
+      },
+      {
+        "id": "opt-c",
+        "text": "El sábado era en el cine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

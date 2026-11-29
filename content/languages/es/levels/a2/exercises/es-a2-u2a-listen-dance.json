@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-listen-dance",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: do której tańczyli na weselu?",
+  "explanation": "Bailamos hasta las cuatro de la mañana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do czwartej rano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do północy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do siódmej rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

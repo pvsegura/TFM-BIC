@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-listen-times",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o której Ola i Marta wyjechały i kiedy dojechały?",
+  "explanation": "Salimos a las diez y llegamos a mediodía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O dziesiątej; dojechały w południe."
+      },
+      {
+        "id": "opt-b",
+        "text": "O ósmej; dojechały o dziesiątej."
+      },
+      {
+        "id": "opt-c",
+        "text": "W południe; dojechały wieczorem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

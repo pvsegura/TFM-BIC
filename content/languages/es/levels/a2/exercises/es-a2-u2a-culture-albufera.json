@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-culture-albufera",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: czym jest Albufera?",
+  "explanation": "Laguną koło Walencji, otoczoną polami ryżowymi — kolebką paelli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Laguną z polami ryżowymi koło Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Górą koło Alicante."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dzielnicą Madrytu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

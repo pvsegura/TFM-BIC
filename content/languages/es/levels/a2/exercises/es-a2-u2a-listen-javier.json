@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-listen-javier",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego Javier NIE robił w weekend?",
+  "explanation": "Me quedé en casa, cociné, leí un libro y vi tres capítulos de una serie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie wychodził tańczyć."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie gotował."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie oglądał serialu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

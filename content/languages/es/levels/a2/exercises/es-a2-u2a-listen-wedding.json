@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-listen-wedding",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie była ceremonia ślubu kuzynki Sofíi?",
+  "explanation": "La ceremonia fue en la playa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na plaży."
+      },
+      {
+        "id": "opt-b",
+        "text": "W kościele w Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "W hotelu w górach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

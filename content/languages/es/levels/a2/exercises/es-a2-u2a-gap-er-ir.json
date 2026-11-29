@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-gap-er-ir",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij indefinido czasowników na -er i -ir.",
+  "explanation": "-í, -iste, -ió, -imos, -isteis, -ieron.",
+  "configuration": {
+    "text": "El domingo ___ (yo, dormir) hasta la una. ¿A qué hora ___ (tú, salir)? Javier ___ (comer) en casa.",
+    "gaps": [
+      {
+        "accepted": ["dormí"]
+      },
+      {
+        "accepted": ["saliste"]
+      },
+      {
+        "accepted": ["comió"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

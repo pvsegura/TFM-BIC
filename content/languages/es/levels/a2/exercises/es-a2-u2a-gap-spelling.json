@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-gap-spelling",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formę yo (uwaga na pisownię).",
+  "explanation": "-car → -qué, -gar → -gué, -zar → -cé.",
+  "configuration": {
+    "text": "Ayer ___ (llegar) tarde, ___ (buscar) las llaves y ___ (empezar) a cocinar.",
+    "gaps": [
+      {
+        "accepted": ["llegué"]
+      },
+      {
+        "accepted": ["busqué"]
+      },
+      {
+        "accepted": ["empecé"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

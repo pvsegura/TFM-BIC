@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 20,
+  "unit": 2,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 2A. ¿Qué hiciste el fin de semana? — opowiadasz o przeszłości",
+  "description": "Opowiadasz, co robiłeś w weekend i w zeszłym tygodniu: el sábado fui…, comimos una paella, estuve en Alicante, no hice nada, me quedé en casa — pretérito indefinido regularny i pierwsze formy nieregularne (fui, hice, tuve, estuve) oraz ayer, anoche, el fin de semana pasado, hace dos días.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Poniedziałek rano przy ekspresie do kawy" },
+    {
+      "type": "explanation",
+      "text": "Jest poniedziałek rano. Ola i Sofía piją kawę w biurowej kuchni i opowiadają sobie o weekendzie; po chwili dołącza Javier. Za pierwszym razem posłuchaj, kto gdzie był. Za drugim zapisz, co robiła Ola w sobotę, gdzie było wesele i o której Sofía skończyła tańczyć. Za trzecim wyłap formy czasu przeszłego: fui, salimos, comimos, estuve, bailamos, hice, tuve, vi."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u2-weekend.png",
+      "alt": "Dwie młode kobiety z rowerami stoją nad brzegiem dużego jeziora o zachodzie słońca; na wodzie płynie tradycyjna drewniana łódka."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Sofía",
+          "text": "¡Buenos días! ¿Qué tal el fin de semana, Ola? ¿Qué hiciste?",
+          "translation": "Dzień dobry! Jak weekend, Ola? Co robiłaś?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Genial! El sábado fui en bici con Marta hasta la Albufera. Salimos a las diez y llegamos a mediodía.",
+          "translation": "Super! W sobotę pojechałam z Martą rowerem aż nad Albuferę. Wyjechałyśmy o dziesiątej i dojechałyśmy w południe."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¿Hasta la Albufera en bici? ¡Está bastante lejos!",
+          "translation": "Aż nad Albuferę rowerem? To dość daleko!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, pero el camino es muy bonito. Comimos una paella en El Palmar y por la tarde vimos la puesta de sol en el lago.",
+          "translation": "Tak, ale droga jest bardzo ładna. Zjadłyśmy paellę w El Palmar, a po południu oglądałyśmy zachód słońca nad jeziorem."
+        },
+        { "speaker": "Sofía", "text": "¡Qué envidia!", "translation": "Zazdroszczę!" },
+        { "speaker": "Ola", "text": "¿Y tú? ¿Qué hiciste?", "translation": "A ty? Co robiłaś?" },
+        {
+          "speaker": "Sofía",
+          "text": "Estuve en Alicante. El sábado fue la boda de mi prima.",
+          "translation": "Byłam w Alicante. W sobotę był ślub mojej kuzynki."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Qué bonito! ¿Qué tal fue?",
+          "translation": "Jak pięknie! I jak było?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Muy bien. La ceremonia fue en la playa, cenamos en un hotel y bailamos hasta las cuatro de la mañana.",
+          "translation": "Bardzo dobrze. Ceremonia była na plaży, kolację zjedliśmy w hotelu i tańczyliśmy do czwartej rano."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Hasta las cuatro? ¿Y el domingo?",
+          "translation": "Do czwartej? A w niedzielę?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "El domingo no hice nada. Dormí hasta la una y por la tarde volví a Valencia en tren.",
+          "translation": "W niedzielę nic nie robiłam. Spałam do pierwszej, a po południu wróciłam pociągiem do Walencji."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Buenos días. ¿De qué habláis?",
+          "translation": "Dzień dobry. O czym rozmawiacie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Del fin de semana. ¿Y tú, Javier? ¿Saliste?",
+          "translation": "O weekendzie. A ty, Javier? Wychodziłeś gdzieś?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "No, tuve un fin de semana muy tranquilo. Me quedé en casa, cociné, leí un libro y vi tres capítulos de una serie.",
+          "translation": "Nie, miałem bardzo spokojny weekend. Zostałem w domu, gotowałem, przeczytałem książkę i obejrzałem trzy odcinki serialu."
+        },
+        { "speaker": "Sofía", "text": "¡Qué aburrido!", "translation": "Ale nudy!" },
+        {
+          "speaker": "Javier",
+          "text": "¿Aburrido? ¡Fue perfecto!",
+          "translation": "Nudy? Było idealnie!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Weekend i kiedy to było" },
+    {
+      "type": "table",
+      "caption": "Co się robi w weekend",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["salir (con amigos)", "wyjść (ze znajomymi)", "quedarse en casa", "zostać w domu"],
+        ["ir de excursión", "pojechać na wycieczkę", "dar un paseo", "pójść na spacer"],
+        ["ir a una boda", "iść na ślub, wesele", "celebrar un cumpleaños", "świętować urodziny"],
+        ["ver una serie", "oglądać serial", "leer un libro", "czytać książkę"],
+        ["cocinar", "gotować", "limpiar la casa", "sprzątać mieszkanie"],
+        ["bailar", "tańczyć", "descansar", "odpoczywać"],
+        ["no hacer nada", "nic nie robić", "pasarlo bien / mal", "dobrze / źle się bawić"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Czas, który już minął",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["ayer / anteayer", "wczoraj / przedwczoraj"],
+        ["anoche", "wczoraj wieczorem, zeszłej nocy"],
+        ["el sábado / el domingo", "w sobotę / w niedzielę"],
+        ["el fin de semana pasado", "w zeszły weekend"],
+        [
+          "la semana pasada / el mes pasado / el año pasado",
+          "w zeszłym tygodniu / miesiącu / roku"
+        ],
+        ["hace dos días / hace un año", "dwa dni temu / rok temu"],
+        ["el otro día", "któregoś dnia, niedawno"],
+        ["en 2020 / en agosto", "w 2020 roku / w sierpniu"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — ANOCHE to „a” + „noche”: noc, która właśnie minęła. ANTEAYER to „ante” (przed) + „ayer” — jak polskie „przed-wczoraj”. HACE dos días znaczy dosłownie „robi dwa dni”: czas „zrobił” już dwa dni od tamtej chwili; po polsku mówisz „dwa dni temu”, z temu na końcu, a po hiszpańsku hace stoi na początku. BODA pochodzi od łacińskiego vota (śluby, przysięgi) — ten sam rdzeń co polskie „wotum”. A ¡QUÉ ENVIDIA! (dosłownie „co za zazdrość!”) to po prostu „zazdroszczę!” — bez złych intencji."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Pretérito indefinido: comí, salimos, fui, hice"
+    },
+    {
+      "type": "explanation",
+      "text": "O zdarzeniach w czasie, który już się skończył (ayer, el sábado, la semana pasada, en 2020, hace dos días), Hiszpanie mówią w pretérito indefinido. To czas opowiadania: co się stało, po kolei. Regularne czasowniki mają dwie serie końcówek: jedną dla -ar, drugą wspólną dla -er i -ir. Formy yo i él / ella mają akcent na końcu i tildę: trabajé, trabajó, comí, comió."
+    },
+    {
+      "type": "table",
+      "caption": "Indefinido regularny",
+      "columns": ["Osoba", "trabajar", "comer", "salir"],
+      "rows": [
+        ["yo", "trabajé", "comí", "salí"],
+        ["tú", "trabajaste", "comiste", "saliste"],
+        ["él / ella / usted", "trabajó", "comió", "salió"],
+        ["nosotros / nosotras", "trabajamos", "comimos", "salimos"],
+        ["vosotros / vosotras", "trabajasteis", "comisteis", "salisteis"],
+        ["ellos / ellas / ustedes", "trabajaron", "comieron", "salieron"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Ayer trabajo hasta las ocho. / Sofía bailo toda la noche.",
+      "right": "Ayer trabajé hasta las ocho. / Sofía bailó toda la noche.",
+      "explanation": "Tilda zmienia znaczenie: trabajo = pracuję (teraz), trabajó = pracował(a) (wczoraj); bailo = tańczę, bailó = tańczyła. Wymawiaj i pisz akcent na końcu."
+    },
+    {
+      "type": "explanation",
+      "text": "Forma nosotros w -ar i -ir jest taka sama jak w czasie teraźniejszym: trabajamos, salimos. O tym, czy chodzi o teraz, czy o przeszłość, decyduje kontekst: El sábado salimos a las diez (w sobotę wyszłyśmy) — Los sábados salimos a las diez (w soboty wychodzimy). Uwaga też na pisownię w formie yo: -car → -qué (buscar → busqué), -gar → -gué (llegar → llegué), -zar → -cé (empezar → empecé). A leer ma y: leyó, leyeron."
+    },
+    {
+      "type": "explanation",
+      "text": "Najczęstsze czasowniki są nieregularne i trzeba je znać od razu. Ser i ir mają w indefinido te same formy: fui, fuiste, fue, fuimos, fuisteis, fueron. Fui a Alicante (pojechałam do Alicante) — Fue perfecto (było idealnie): o znaczeniu decyduje kontekst. Hacer, tener i estar zmieniają rdzeń i mają własne końcówki bez tildy: hice, tuve, estuve."
+    },
+    {
+      "type": "table",
+      "caption": "Pierwsze nieregularne",
+      "columns": ["Osoba", "ser / ir", "hacer", "tener", "estar"],
+      "rows": [
+        ["yo", "fui", "hice", "tuve", "estuve"],
+        ["tú", "fuiste", "hiciste", "tuviste", "estuviste"],
+        ["él / ella / usted", "fue", "hizo", "tuvo", "estuvo"],
+        ["nosotros / nosotras", "fuimos", "hicimos", "tuvimos", "estuvimos"],
+        ["vosotros / vosotras", "fuisteis", "hicisteis", "tuvisteis", "estuvisteis"],
+        ["ellos / ellas / ustedes", "fueron", "hicieron", "tuvieron", "estuvieron"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Hací la cena. / Tení un fin de semana tranquilo. / Fué perfecto.",
+      "right": "Hice la cena. / Tuve un fin de semana tranquilo. / Fue perfecto.",
+      "explanation": "Hacer, tener i estar mają nowy rdzeń (hic-, tuv-, estuv-) i końcówki -e, -iste, -o bez tildy. Fui i fue też piszesz bez tildy. Uwaga na hizo — z z, nie z c."
+    },
+    {
+      "type": "comparison",
+      "source": "Wczoraj byłam w kinie. W sobotę byliśmy na koncercie.",
+      "target": "Ayer fui al cine. El sábado fuimos a un concierto.",
+      "note": "Polskie „byłam w kinie” Hiszpan zwykle mówi czasownikiem ir: fui al cine (dosłownie „poszłam do kina”). Estuve en… używasz raczej dla miejsca, gdzie się przebywało: Estuve en Alicante todo el fin de semana."
+    },
+    {
+      "type": "explanation",
+      "text": "Indefinido czy pretérito perfecto? Patrz na określenie czasu. Okres, który jeszcze trwa (hoy, esta semana, este año) → perfecto: Hoy he trabajado mucho. Okres zamknięty (ayer, el sábado, la semana pasada, en 2020, hace dos días) → indefinido: Ayer trabajé mucho. Po polsku oba zdania mają ten sam czas, dlatego to typowa trudność dla Polaków. Więcej o tym kontraście w jednostce 3."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Ayer he ido al cine. / El sábado hemos comido paella.",
+      "right": "Ayer fui al cine. / El sábado comimos paella.",
+      "explanation": "Z ayer, el sábado, la semana pasada w Hiszpanii nie używa się pretérito perfecto. Zamknięty czas → indefinido."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Dos días hace. / Hace dos días antes.",
+      "right": "Hace dos días.",
+      "explanation": "Hace stoi przed określeniem czasu: hace dos días, hace un mes, hace mucho tiempo. Nie dodawaj antes — hace już znaczy „temu”."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Akcent, który zmienia czas: trabajo / trabajó"
+    },
+    {
+      "type": "explanation",
+      "text": "W indefinido formy yo i él mają akcent na ostatniej sylabie, i to on odróżnia je od teraźniejszości: tra-BA-jo (pracuję) — tra-ba-JÓ (pracował), HA-blo (mówię) — ha-BLÓ (mówił), TO-mo (biorę) — to-MÉ (wziąłem). Po polsku akcent zawsze pada na przedostatnią sylabę, więc musisz świadomie „uderzyć” w końcówkę: -é, -ó, -í. Ćwicz parami: llego / llegó, bailo / bailó, como / comió."
+    },
+    {
+      "type": "table",
+      "caption": "Pary: teraz i przeszłość",
+      "columns": ["Teraz", "Wymowa", "Przeszłość", "Wymowa"],
+      "rows": [
+        ["trabajo", "tra-BA-jo", "trabajó", "tra-ba-JÓ"],
+        ["hablo", "HA-blo", "habló", "ha-BLÓ"],
+        ["bailo", "BAI-lo", "bailó", "bai-LÓ"],
+        ["llego", "LLE-go", "llegó", "lle-GÓ"],
+        ["como", "CO-mo", "comió", "co-MIÓ"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Weekend po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Un domingo en Madrid",
+      "paragraphs": [
+        "El domingo pasado, Lucía no se quedó en casa. Se levantó a las nueve, desayunó churros con chocolate y fue con su hermano al Rastro, el mercado más famoso de Madrid. Allí compró un espejo antiguo y unos libros por muy poco dinero.",
+        "A mediodía tomaron el vermut en un bar de La Latina con unos amigos. Comieron unas raciones de croquetas y de calamares, y hablaron durante horas.",
+        "Por la tarde fueron al parque del Retiro. Hizo muy buen tiempo y alquilaron una barca en el estanque. Lucía remó veinte minutos… ¡y su hermano no hizo nada!",
+        "Por la noche, Lucía estuvo muy cansada, pero contenta: fue un domingo perfecto."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Albufera to duża laguna kilkanaście kilometrów na południe od Walencji, otoczona polami ryżowymi i parkiem przyrodniczym. To kolebka paelli: w wiosce El Palmar wiele restauracji gotuje ją na ogniu z drewna. O zachodzie słońca można popłynąć po jeziorze tradycyjną płaskodenną łódką.",
+        "Hiszpańskie wesela zaczynają się zwykle po południu, a kolacja i tańce trwają do późnej nocy, często do świtu. Zamiast prezentu wielu gości daje młodej parze pieniądze w kopercie (el sobre) albo robi przelew na konto.",
+        "Niedzielne el vermut (albo hacer el vermut) to stara tradycja: przed obiadem, około pierwszej, spotyka się ze znajomymi w barze na kieliszek wermutu i małe przekąski. W wielu miastach popularne jest też el tardeo — spotkania towarzyskie po południu, zamiast w nocy.",
+        "Rastro to madrycki pchli targ, który odbywa się w niedziele i święta rano w dzielnicy La Latina. Można tam kupić niemal wszystko: od antyków po używane ubrania."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: twój weekend" },
+    {
+      "type": "mission",
+      "title": "Opowiedz, co robiłeś w zeszły weekend",
+      "steps": [
+        "Przypomnij sobie zeszły weekend i zapisz po hiszpańsku pięć rzeczy, które zrobiłeś (bezokoliczniki: salir, comer, ir…).",
+        "Opowiedz o sobocie i niedzieli w indefinido, z godzinami i określeniami: el sábado por la mañana fui…, a las dos comimos…",
+        "Użyj co najmniej trzech form nieregularnych: fui, fue, hice, tuve, estuve.",
+        "Zapytaj kogoś: ¿Qué hiciste el fin de semana? ¿Saliste? ¿Qué tal fue? i zanotuj odpowiedzi.",
+        "Porównaj dzień dzisiejszy z wczorajszym: Hoy he… / Ayer…",
+        "Nagraj opowieść i sprawdź akcent na końcu: trabajé, salió, comió."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Qué hiciste el fin de semana?",
+          "translation": "Co robiłeś / robiłaś w weekend?"
+        },
+        {
+          "text": "El sábado fui en bici a la Albufera.",
+          "translation": "W sobotę pojechałam rowerem nad Albuferę."
+        },
+        {
+          "text": "Comimos una paella y vimos la puesta de sol.",
+          "translation": "Zjedliśmy paellę i oglądaliśmy zachód słońca."
+        },
+        { "text": "Estuve en Alicante.", "translation": "Byłem / byłam w Alicante." },
+        {
+          "text": "El domingo no hice nada.",
+          "translation": "W niedzielę nic nie robiłem / robiłam."
+        },
+        {
+          "text": "Tuve un fin de semana muy tranquilo.",
+          "translation": "Miałem / miałam bardzo spokojny weekend."
+        },
+        { "text": "Ayer fui al cine.", "translation": "Wczoraj byłem / byłam w kinie." },
+        { "text": "¿Qué tal fue? — ¡Fue perfecto!", "translation": "Jak było? — Było idealnie!" }
+      ],
+      "canDo": [
+        "opowiedzieć o weekendzie i zeszłym tygodniu w pretérito indefinido",
+        "odmienić czasowniki regularne na -ar, -er i -ir",
+        "użyć form nieregularnych: fui / fue, hice / hizo, tuve, estuve",
+        "dobrać czas do określenia: hoy → he trabajado, ayer → trabajé",
+        "powiedzieć, kiedy coś się stało: ayer, anoche, el sábado, hace dos días",
+        "odróżnić w wymowie trabajo i trabajó"
+      ]
+    }
+  ]
+}

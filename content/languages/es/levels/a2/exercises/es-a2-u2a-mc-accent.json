@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-mc-accent",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Wczoraj Javier pracował do ósmej.” Które zdanie jest poprawne?",
+  "explanation": "Trabajó z tildą = pracował; trabajo = pracuję.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ayer Javier trabajó hasta las ocho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ayer Javier trabajo hasta las ocho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ayer Javier trabajé hasta las ocho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

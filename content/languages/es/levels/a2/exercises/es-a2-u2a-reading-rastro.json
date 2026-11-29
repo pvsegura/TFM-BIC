@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-reading-rastro",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co Lucía kupiła na Rastro?",
+  "explanation": "Compró un espejo antiguo y unos libros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Stare lustro i książki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rower i lampę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ubrania i buty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

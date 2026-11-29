@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u2a-gap-irregular",
+  "lessonId": "es-a2-unit-2-weekend",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy nieregularne.",
+  "explanation": "Hacer → hizo; tener → tuvimos; ir → fueron; ser → fue.",
+  "configuration": {
+    "text": "¿Qué ___ (hacer) Javier? Nosotros ___ (tener) un fin de semana tranquilo. Ellas ___ (ir) a Alicante. La boda ___ (ser) en la playa.",
+    "gaps": [
+      {
+        "accepted": ["hizo"]
+      },
+      {
+        "accepted": ["tuvimos"]
+      },
+      {
+        "accepted": ["fueron"]
+      },
+      {
+        "accepted": ["fue"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
