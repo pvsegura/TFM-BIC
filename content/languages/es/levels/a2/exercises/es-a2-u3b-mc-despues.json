@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-mc-despues",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Después de + bezokolicznik: después de cenar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Después de cenar, salimos de pintxos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de cenamos, salimos de pintxos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Después que cenar, salimos de pintxos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

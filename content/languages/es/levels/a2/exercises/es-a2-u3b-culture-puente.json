@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-culture-puente",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jakie święta tworzą puente de diciembre?",
+  "explanation": "6 grudnia (Konstytucja) i 8 grudnia (Niepokalane Poczęcie).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "6 i 8 grudnia."
+      },
+      {
+        "id": "opt-b",
+        "text": "24 i 25 grudnia."
+      },
+      {
+        "id": "opt-c",
+        "text": "1 i 6 stycznia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

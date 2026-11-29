@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-mc-siguiente",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Następnego dnia pojechałyśmy do San Sebastián.” Co wybierasz?",
+  "explanation": "Następnego dnia = al día siguiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al día siguiente fuimos a San Sebastián."
+      },
+      {
+        "id": "opt-b",
+        "text": "El día siguiente fuimos a San Sebastián."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el día siguiente hemos ido a San Sebastián."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

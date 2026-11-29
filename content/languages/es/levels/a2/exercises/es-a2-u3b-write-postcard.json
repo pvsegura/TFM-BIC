@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-write-postcard",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 73,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Napisz krótką wiadomość do koleżanki z podróży: gdzie jesteś, co już zrobiłeś, co było najlepsze.",
+  "explanation": "¡Hola! Estoy en… He visitado… Ayer fuimos… Lo mejor fue… ¡Besos!",
+  "configuration": {
+    "modelAnswer": "¡Hola, Carmen! Estoy en Lisboa con mi hermana. Hoy hemos visitado el castillo y hemos comido bacalao. Ayer fuimos a Sintra en tren: ¡precioso! Lo mejor fue el atardecer en el río. Volvemos el domingo. ¡Besos!",
+    "checklist": ["perfecto dla dziś", "indefinido dla wczoraj", "ocena"],
+    "minWords": 25,
+    "maxWords": 80
+  }
+}

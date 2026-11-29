@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-listen-second-day",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robiły następnego dnia w San Sebastián?",
+  "explanation": "Paseamos por la playa de La Concha y por la noche salimos de pintxos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spacerowały po plaży, a wieczorem poszły na pintxos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zwiedzały muzeum."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pływały w morzu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

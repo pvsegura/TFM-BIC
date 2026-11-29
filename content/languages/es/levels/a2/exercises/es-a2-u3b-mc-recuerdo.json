@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-mc-recuerdo",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Co może znaczyć recuerdo?",
+  "explanation": "I „wspomnienie”, i „pamiątkę” — od recordar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wspomnienie albo pamiątkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko zdjęcie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilet powrotny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

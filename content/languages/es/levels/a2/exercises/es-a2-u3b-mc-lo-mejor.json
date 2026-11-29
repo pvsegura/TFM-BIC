@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-mc-lo-mejor",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz „Najgorsza była pogoda”?",
+  "explanation": "Lo peor fue + rzeczownik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo peor fue el tiempo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El peor fue el tiempo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lo peor ha sido el tiempo ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

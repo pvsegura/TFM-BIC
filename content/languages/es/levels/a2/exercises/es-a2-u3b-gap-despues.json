@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-gap-despues",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij después de / antes de + bezokolicznik.",
+  "explanation": "Po después de i antes de — bezokolicznik.",
+  "configuration": {
+    "text": "Después de ___ (comer), paseamos. Antes de ___ (volver), compramos recuerdos.",
+    "gaps": [
+      {
+        "accepted": ["comer"]
+      },
+      {
+        "accepted": ["volver"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

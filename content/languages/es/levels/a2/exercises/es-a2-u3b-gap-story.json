@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-gap-story",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij opowieść w indefinido.",
+  "explanation": "Konkretne dni podróży → indefinido: fuimos, visitamos, paseamos.",
+  "configuration": {
+    "text": "El sábado ___ (nosotras, ir) a Bilbao. El primer día ___ (visitar) el museo y al día siguiente ___ (pasear) por la playa.",
+    "gaps": [
+      {
+        "accepted": ["fuimos"]
+      },
+      {
+        "accepted": ["visitamos"]
+      },
+      {
+        "accepted": ["paseamos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

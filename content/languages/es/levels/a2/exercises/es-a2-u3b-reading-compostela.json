@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-reading-compostela",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ile kilometrów trzeba przejść, żeby dostać Compostelę?",
+  "explanation": "Hay que caminar por lo menos los últimos cien kilómetros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co najmniej ostatnie sto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Co najmniej pięćset."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwadzieścia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

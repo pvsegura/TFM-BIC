@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-reading-worst",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co było najgorsze na Camino?",
+  "explanation": "Lo peor fueron los pies: el tercer día tuve dos ampollas enormes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Stopy i pęcherze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Upał w nocy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jedzenie w schroniskach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

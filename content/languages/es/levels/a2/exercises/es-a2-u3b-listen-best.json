@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-listen-best",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co było najlepsze?",
+  "explanation": "Lo mejor fue la tortilla de bacalao.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tortilla z dorszem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Muzeum Guggenheima."
+      },
+      {
+        "id": "opt-c",
+        "text": "Plaża La Concha."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

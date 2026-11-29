@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-listen-worst",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co było najgorsze?",
+  "explanation": "La lluvia. Llovió los tres días.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Deszcz przez trzy dni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hotel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Długa podróż autobusem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

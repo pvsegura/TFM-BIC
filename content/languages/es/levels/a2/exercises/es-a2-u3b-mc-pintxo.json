@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-mc-pintxo",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Czym jest pintxo?",
+  "explanation": "Małą przekąską na kromce chleba, często nabitą na wykałaczkę (od pinchar — nakłuwać).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Małą przekąską na chlebie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Baskijskim deserem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rodzajem wina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

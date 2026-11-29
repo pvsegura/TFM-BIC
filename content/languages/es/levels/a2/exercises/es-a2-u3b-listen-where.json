@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-listen-where",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie Ola i Marta spędziły długi weekend?",
+  "explanation": "He estado con Marta en el País Vasco: en Bilbao y en San Sebastián.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W Bilbao i w San Sebastián."
+      },
+      {
+        "id": "opt-b",
+        "text": "W Sewilli i w Granadzie."
+      },
+      {
+        "id": "opt-c",
+        "text": "W Madrycie i w Toledo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

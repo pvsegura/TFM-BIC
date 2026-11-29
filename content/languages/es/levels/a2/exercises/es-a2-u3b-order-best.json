@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-order-best",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 43,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Najlepsze były plaże.",
+  "explanation": "Lo mejor + fueron (bo playas w liczbie mnogiej) + las playas.",
+  "configuration": {
+    "items": ["Lo mejor", "fueron", "las playas."],
+    "joiner": " "
+  }
+}

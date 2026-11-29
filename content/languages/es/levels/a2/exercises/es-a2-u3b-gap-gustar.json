@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-gap-gustar",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij gustó / gustaron albo encantó / encantaron.",
+  "explanation": "Jedna rzecz → -ó; wiele rzeczy → -aron.",
+  "configuration": {
+    "text": "Me ___ (encantar) los pintxos. No me ___ (gustar) la lluvia. Me ___ (gustar) mucho las playas.",
+    "gaps": [
+      {
+        "accepted": ["encantaron"]
+      },
+      {
+        "accepted": ["gustó"]
+      },
+      {
+        "accepted": ["gustaron"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

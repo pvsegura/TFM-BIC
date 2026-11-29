@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 35,
+  "unit": 3,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 3B. ¿Qué tal el viaje? — opowiadasz o podróży",
+  "description": "Opowiadasz o podróży dzień po dniu i oceniasz ją: el primer día fuimos…, al día siguiente…, después de comer…, lo mejor fue…, me encantaron los pintxos — łączniki opowieści, después de / antes de + bezokolicznik, oceny w przeszłości i powtórka jednostek 1–3.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Długi weekend na północy" },
+    {
+      "type": "explanation",
+      "text": "Po długim grudniowym weekendzie (el puente de diciembre) Ola opowiada Sofíi o wyjeździe z Martą do Bilbao i San Sebastián. Za pierwszym razem posłuchaj, gdzie były i jak podróżowały. Za drugim zapisz, co robiły każdego dnia i co było najlepsze, a co najgorsze. Za trzecim wyłap łączniki: el primer día, al día siguiente, el último día, después de…, antes de…, al final."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u3-trip.png",
+      "alt": "Dwie młode kobiety z plecakami i parasolami spacerują nad zatoką z szeroką plażą; w tle zielone wzgórza i miasto."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Sofía",
+          "text": "¡Hola, viajera! ¿Qué tal el puente?",
+          "translation": "Cześć, podróżniczko! Jak długi weekend?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Increíble! He estado con Marta en el País Vasco: en Bilbao y en San Sebastián.",
+          "translation": "Niesamowicie! Byłam z Martą w Kraju Basków: w Bilbao i w San Sebastián."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¡Qué envidia! ¡Cuenta, cuenta!",
+          "translation": "Zazdroszczę! Opowiadaj!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "El sábado fuimos en avión a Bilbao. El primer día visitamos el Museo Guggenheim. Por fuera es espectacular.",
+          "translation": "W sobotę poleciałyśmy samolotem do Bilbao. Pierwszego dnia zwiedziłyśmy Muzeum Guggenheima. Z zewnątrz jest spektakularne."
+        },
+        { "speaker": "Sofía", "text": "¿Y por dentro?", "translation": "A w środku?" },
+        {
+          "speaker": "Ola",
+          "text": "Bueno… el arte moderno no es para mí. Pero después de la visita comimos en el casco viejo y fue genial.",
+          "translation": "No cóż… sztuka nowoczesna to nie dla mnie. Ale po zwiedzaniu zjadłyśmy obiad na starym mieście i było super."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Al día siguiente tomamos un autobús a San Sebastián. Paseamos por la playa de La Concha y por la noche salimos de pintxos.",
+          "translation": "Następnego dnia pojechałyśmy autobusem do San Sebastián. Spacerowałyśmy po plaży La Concha, a wieczorem poszłyśmy na pintxos."
+        },
+        { "speaker": "Sofía", "text": "¿Y qué tal los pintxos?", "translation": "I jak pintxos?" },
+        {
+          "speaker": "Ola",
+          "text": "¡Me encantaron! Probamos unos diez diferentes. Lo mejor fue la tortilla de bacalao.",
+          "translation": "Zachwyciły mnie! Spróbowałyśmy chyba dziesięciu różnych. Najlepsza była tortilla z dorszem."
+        },
+        { "speaker": "Sofía", "text": "¿Y lo peor?", "translation": "A najgorsze?" },
+        {
+          "speaker": "Ola",
+          "text": "La lluvia. Llovió los tres días. Y el último día, antes de volver, Marta perdió el móvil en el autobús.",
+          "translation": "Deszcz. Padało przez wszystkie trzy dni. A ostatniego dnia, przed powrotem, Marta zgubiła telefon w autobusie."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¡No me digas! ¿Y apareció?",
+          "translation": "Nie mów! I znalazł się?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, al final llamamos a la compañía de autobuses y recuperamos el móvil. ¡Qué suerte!",
+          "translation": "Tak, w końcu zadzwoniłyśmy do przewoźnika i odzyskałyśmy telefon. Ale szczęście!"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Pues para mí es el viaje perfecto. ¿Vais a volver?",
+          "translation": "No to dla mnie podróż idealna. Pojedziecie tam jeszcze raz?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Claro! Pero la próxima vez, en verano y con paraguas nuevo.",
+          "translation": "Jasne! Ale następnym razem latem i z nowym parasolem."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Podróż i jak ją ocenić" },
+    {
+      "type": "table",
+      "caption": "W podróży",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "ir en avión / en tren / en coche",
+          "lecieć samolotem / jechać pociągiem, samochodem",
+          "tomar un autobús",
+          "wsiąść w autobus"
+        ],
+        [
+          "reservar un hotel / un piso",
+          "zarezerwować hotel / mieszkanie",
+          "hacer la maleta",
+          "spakować walizkę"
+        ],
+        [
+          "visitar un museo",
+          "zwiedzić muzeum",
+          "pasear por el casco viejo",
+          "spacerować po starym mieście"
+        ],
+        ["salir de tapas / de pintxos", "pójść na tapas / pintxos", "hacer fotos", "robić zdjęcia"],
+        ["comprar recuerdos", "kupić pamiątki", "perder algo", "zgubić coś"],
+        [
+          "llover (llovió)",
+          "padać (padało)",
+          "hacer buen / mal tiempo",
+          "być ładną / brzydką pogodą"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Łączniki opowieści i oceny",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["el primer día / el último día", "pierwszego dnia / ostatniego dnia"],
+        ["al día siguiente", "następnego dnia"],
+        ["por la mañana / por la tarde / por la noche", "rano / po południu / wieczorem"],
+        ["después de comer / antes de volver", "po obiedzie / przed powrotem"],
+        ["al final", "w końcu"],
+        ["Fue genial / precioso / un desastre.", "Było super / pięknie / fatalnie."],
+        ["Lo mejor / lo peor fue…", "Najlepsze / najgorsze było…"],
+        [
+          "Me encantó el museo. / Me encantaron los pintxos.",
+          "Zachwyciło mnie muzeum. / Zachwyciły mnie pintxos."
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — PINTXO (po kastylijsku pincho) pochodzi od pinchar, „nakłuwać”: to mała przekąska nabita na wykałaczkę na kromce chleba. CASCO VIEJO to dosłownie „stary hełm” — casco znaczy też „centrum, rdzeń miasta”, więc to „stare jądro” miasta, czyli starówka. HACER LA MALETA to dosłownie „zrobić walizkę”, czyli spakować się — tak jak hacer la compra to „zrobić zakupy”. A RECUERDO to i „wspomnienie”, i „pamiątka” — rzecz, która przypomina (recordar)."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Opowieść krok po kroku: łączniki, después de + bezokolicznik, oceny"
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy opowiadasz o podróży, kolejne zdarzenia podajesz w indefinido i łączysz je słowami, które porządkują czas: el primer día, por la mañana, luego, después, al día siguiente, el último día, al final. Rozmowę często otwiera pretérito perfecto, bo puente jeszcze „trwa” w głowie mówiącego (Este puente he estado en el País Vasco), ale gdy mówisz o konkretnym dniu — el sábado, el primer día — wracasz do indefinido: El sábado fuimos en avión."
+    },
+    {
+      "type": "explanation",
+      "text": "Después de + bezokolicznik (po zrobieniu czegoś) i antes de + bezokolicznik (przed zrobieniem czegoś) to bardzo hiszpański sposób na skrócenie zdania. Polskie „po zwiedzaniu”, „przed powrotem” wyrażasz bezokolicznikiem: después de visitar el museo, antes de volver. Możesz też użyć rzeczownika: después de la visita, antes de la cena."
+    },
+    {
+      "type": "table",
+      "caption": "Después de / antes de",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Después de comer, paseamos por la playa.", "Po obiedzie spacerowałyśmy po plaży."],
+        ["Antes de volver, compramos recuerdos.", "Przed powrotem kupiłyśmy pamiątki."],
+        ["Después de la visita, fuimos al hotel.", "Po zwiedzaniu poszłyśmy do hotelu."],
+        ["Antes de salir, miré el tiempo.", "Przed wyjściem sprawdziłam pogodę."],
+        ["Después de cenar, salimos de pintxos.", "Po kolacji poszłyśmy na pintxos."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Después de comimos, paseamos. / Antes que volver, compramos recuerdos.",
+      "right": "Después de comer, paseamos. / Antes de volver, compramos recuerdos.",
+      "explanation": "Po después de i antes de stoi bezokolicznik, nie odmieniony czasownik, i zawsze z de."
+    },
+    {
+      "type": "explanation",
+      "text": "Ocena w przeszłości. Fue + przymiotnik albo rzeczownik: fue genial, fue precioso, fue un desastre. Lo mejor / lo peor fue… (najlepsze / najgorsze było…). Me gustó / me encantó dla jednej rzeczy, me gustaron / me encantaron dla kilku — tak jak w czasie teraźniejszym czasownik zgadza się z rzeczą: Me encantó la playa. Me encantaron los pintxos. No me gustó la lluvia."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Me encantó los pintxos. / Me gustaron el museo.",
+      "right": "Me encantaron los pintxos. / Me gustó el museo.",
+      "explanation": "Gustar i encantar zgadzają się z tym, co się podobało: jedna rzecz → gustó, encantó; wiele → gustaron, encantaron."
+    },
+    {
+      "type": "comparison",
+      "source": "Pierwszego dnia zwiedziłyśmy muzeum. Najlepsze była tortilla.",
+      "target": "El primer día visitamos el museo. Lo mejor fue la tortilla.",
+      "note": "Polskie „pierwszego dnia” (dopełniacz) to po hiszpańsku el primer día, bez przyimka. Primero przed rzeczownikiem rodzaju męskiego traci -o: el primer día, el primer viaje."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "En el primero día fuimos a Bilbao. / El día siguiente tomamos un autobús.",
+      "right": "El primer día fuimos a Bilbao. / Al día siguiente tomamos un autobús.",
+      "explanation": "Primero → primer przed rzeczownikiem męskim (podobnie tercero → tercer). Następnego dnia to al día siguiente, z al."
+    },
+    { "type": "section", "phase": "sound", "title": "Dyftongi ue i ui: fue, fui, bueno, ciudad" },
+    {
+      "type": "explanation",
+      "text": "W formach fui, fue, fuimos, fueron u i następna samogłoska tworzą jedną sylabę: fui [fui] wymawiasz jednym tchem, jak „fłi”, a nie fu-i. Fue brzmi [fue] — krótkie u przechodzi w e. To samo w słowach bueno [bue-no], nuevo [nue-bo], ciudad [θiu-dad], Bilbao (Bil-ba-o, tu a i o są w osobnych sylabach, bo obie są „mocne”). Ćwicz: fui al museo, fue genial, fueron tres días."
+    },
+    {
+      "type": "table",
+      "caption": "Jedna czy dwie sylaby?",
+      "columns": ["Słowo", "Sylaby", "Uwaga"],
+      "rows": [
+        ["fui", "fui (jedna)", "u + i razem"],
+        ["fue", "fue (jedna)", "u + e razem"],
+        ["fueron", "fue-ron", "ue w jednej sylabie"],
+        ["ciudad", "ciu-dad", "iu w jednej sylabie"],
+        ["Bilbao", "Bil-ba-o", "a + o to dwie sylaby"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Podróże po Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "Mi primer Camino de Santiago",
+      "paragraphs": [
+        "El verano pasado hice el Camino de Santiago con mi hermano. No hicimos todo el camino: empezamos en Sarria, en Galicia, porque para recibir la Compostela, el certificado del peregrino, hay que caminar por lo menos los últimos cien kilómetros.",
+        "Caminamos seis días, entre quince y veinticinco kilómetros al día. Nos levantamos muy temprano todos los días, antes de salir el sol, porque por la tarde hizo mucho calor. Dormimos en albergues con otros peregrinos de todo el mundo.",
+        "Lo peor fueron los pies: el tercer día tuve dos ampollas enormes. Lo mejor fue la gente: conocimos a una pareja de Italia, a un estudiante de Corea y a una señora de Polonia de setenta años que caminó más rápido que nosotros.",
+        "Llegamos a Santiago un domingo por la mañana. Después de ver la catedral, comimos pulpo y dormimos doce horas. ¿Repetir? ¡Claro! El próximo año empezamos en León."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Puente de diciembre to jeden z najpopularniejszych długich weekendów w Hiszpanii: 6 grudnia jest Święto Konstytucji, a 8 grudnia — Niepokalanego Poczęcia. Gdy wypadają w odpowiednie dni tygodnia, wiele osób bierze urlop i wyjeżdża na kilka dni.",
+        "Muzeum Guggenheima w Bilbao, otwarte w 1997 roku i zaprojektowane przez Franka Gehry’ego, jest pokryte tytanowymi płytami i zmieniło wizerunek całego miasta. San Sebastián (po baskijsku Donostia) słynie z plaży La Concha i z pintxos: w barach starego miasta stoją na ladzie dziesiątki małych przekąsek.",
+        "W Kraju Basków obok hiszpańskiego używa się języka baskijskiego (euskera), który nie jest spokrewniony z żadnym innym językiem w Europie. Dlatego zobaczysz podwójne nazwy, na przykład Donostia-San Sebastián.",
+        "Camino de Santiago to sieć szlaków pielgrzymich prowadzących do grobu świętego Jakuba w Santiago de Compostela. Co roku przechodzą go setki tysięcy osób; wielu wierzących, ale też wielu ludzi, którzy szukają po prostu przygody i ciszy."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: opowieść z podróży" },
+    {
+      "type": "mission",
+      "title": "Opowiedz o podróży dzień po dniu",
+      "steps": [
+        "Wybierz podróż (prawdziwą albo wymarzoną) i zanotuj trzy dni: co robiłeś rano, po południu i wieczorem.",
+        "Zacznij od zdania w perfecto (He estado en… / Este verano he viajado a…), a szczegóły opowiedz w indefinido.",
+        "Połącz opowieść: el primer día, al día siguiente, el último día, después de + bezokolicznik, antes de + bezokolicznik, al final.",
+        "Oceń podróż: fue…, lo mejor fue…, lo peor fue…, me encantó / me encantaron…",
+        "Dodaj jeden pechowy moment i jak się skończył (perdí…, al final…).",
+        "Nagraj opowieść (około minuty) i sprawdź dyftongi w fui, fue, fueron."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Qué tal el viaje? — ¡Increíble!",
+          "translation": "Jak podróż? — Niesamowicie!"
+        },
+        {
+          "text": "El primer día visitamos el Museo Guggenheim.",
+          "translation": "Pierwszego dnia zwiedziłyśmy Muzeum Guggenheima."
+        },
+        {
+          "text": "Al día siguiente tomamos un autobús a San Sebastián.",
+          "translation": "Następnego dnia pojechałyśmy autobusem do San Sebastián."
+        },
+        {
+          "text": "Después de comer, paseamos por la playa.",
+          "translation": "Po obiedzie spacerowałyśmy po plaży."
+        },
+        {
+          "text": "Antes de volver, compramos recuerdos.",
+          "translation": "Przed powrotem kupiłyśmy pamiątki."
+        },
+        {
+          "text": "Lo mejor fue la tortilla de bacalao.",
+          "translation": "Najlepsza była tortilla z dorszem."
+        },
+        { "text": "Me encantaron los pintxos.", "translation": "Zachwyciły mnie pintxos." },
+        { "text": "Llovió los tres días.", "translation": "Padało przez wszystkie trzy dni." }
+      ],
+      "canDo": [
+        "opowiedzieć o podróży dzień po dniu w indefinido",
+        "połączyć opowieść: el primer día, al día siguiente, el último día, al final",
+        "użyć después de i antes de z bezokolicznikiem",
+        "ocenić podróż: fue genial, lo mejor / lo peor fue…, me encantó / me encantaron",
+        "zacząć od perfecto i przejść do indefinido przy konkretnych dniach",
+        "wymówić dyftongi w fui, fue, fueron"
+      ]
+    }
+  ]
+}

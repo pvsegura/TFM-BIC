@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-mc-primer",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które wyrażenie jest poprawne?",
+  "explanation": "Primero → primer przed rzeczownikiem męskim.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "el primer día"
+      },
+      {
+        "id": "opt-b",
+        "text": "el primero día"
+      },
+      {
+        "id": "opt-c",
+        "text": "en el primero día"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

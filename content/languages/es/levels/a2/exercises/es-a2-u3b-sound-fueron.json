@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u3b-sound-fueron",
+  "lessonId": "es-a2-unit-3-trip",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jak podzielić fueron na sylaby?",
+  "explanation": "Fue-ron: ue w jednej sylabie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "fue-ron"
+      },
+      {
+        "id": "opt-b",
+        "text": "fu-e-ron"
+      },
+      {
+        "id": "opt-c",
+        "text": "f-ue-ron"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
