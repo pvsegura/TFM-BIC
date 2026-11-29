@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-gap-hace-que",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij hace… que.",
+  "explanation": "Hace + okres + que + teraźniejszy.",
+  "configuration": {
+    "text": "___ dos años ___ estudio polaco.",
+    "gaps": [
+      {
+        "accepted": ["Hace"]
+      },
+      {
+        "accepted": ["que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-mc-sueldo",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Z jakim polskim słowem łączy się sueldo?",
+  "explanation": "Z „żołdem”: oba pochodzą od łacińskiego solidus, monety dla żołnierzy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z żołdem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z solą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ze słońcem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

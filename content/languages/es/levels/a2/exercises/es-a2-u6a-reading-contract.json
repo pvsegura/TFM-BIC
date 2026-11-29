@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-reading-contract",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jaką umowę oferuje hotel?",
+  "explanation": "Contrato indefinido a jornada completa, después de un periodo de prueba de seis meses.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na czas nieokreślony, na pełen etat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pół etatu, na trzy miesiące."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umowę na lato."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

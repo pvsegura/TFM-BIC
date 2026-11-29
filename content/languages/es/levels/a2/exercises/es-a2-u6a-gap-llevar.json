@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-gap-llevar",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij llevar + gerundio.",
+  "explanation": "Llevo / llevas / lleva + okres + gerundio.",
+  "configuration": {
+    "text": "Yo ___ tres años ___ (estudiar) español y mi hermana ___ seis meses ___ (trabajar) en Madrid.",
+    "gaps": [
+      {
+        "accepted": ["llevo"]
+      },
+      {
+        "accepted": ["estudiando"]
+      },
+      {
+        "accepted": ["lleva"]
+      },
+      {
+        "accepted": ["trabajando"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

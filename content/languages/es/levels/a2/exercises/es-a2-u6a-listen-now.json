@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-listen-now",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie Piotr pracuje teraz?",
+  "explanation": "Ahora estoy trabajando en una cafetería, por las mañanas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tymczasowo w kawiarni, rano."
+      },
+      {
+        "id": "opt-b",
+        "text": "W hotelu na nocnej zmianie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nigdzie nie pracuje."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

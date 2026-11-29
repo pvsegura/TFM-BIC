@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-sound-marketing",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Jak zwykle brzmi marketing po hiszpańsku?",
+  "explanation": "[MÁR-ke-tin]: g na końcu zwykle znika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[MÁR-ke-tin]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[mar-KE-ting]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[MAR-ki-ting] po angielsku"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

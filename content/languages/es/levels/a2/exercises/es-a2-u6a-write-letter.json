@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-write-letter",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Napisz krótki list motywacyjny do oferty z czytanki: kim jesteś, jakie masz doświadczenie (zakończone i trwające), jakie języki i umiejętności.",
+  "explanation": "Sprawdź: Estimados señores: Me llamo…, vivo en… desde hace…, trabajé… de… a…, llevo… trabajando…, hablo… con fluidez, sé usar…, puedo…",
+  "configuration": {
+    "modelAnswer": "Estimados señores: Me llamo Anna Kowalczyk y vivo en Valencia desde hace dos años. Trabajé tres años en la recepción de un hotel en Gdańsk, de 2020 a 2023. Ahora llevo un año trabajando en una agencia de viajes. Hablo polaco, inglés con fluidez y alemán. Sé usar programas de reservas y puedo trabajar los fines de semana. Un saludo, Anna Kowalczyk.",
+    "checklist": ["desde hace", "indefinido dla zakończonego", "llevar + gerundio", "sé / puedo"],
+    "minWords": 45,
+    "maxWords": 130
+  }
+}

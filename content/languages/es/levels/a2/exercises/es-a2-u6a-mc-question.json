@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-mc-question",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Jak zapytasz kolegę: „Od jak dawna tu pracujesz?”",
+  "explanation": "¿Cuánto tiempo llevas + gerundio?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cuánto tiempo llevas trabajando aquí?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cuánto tiempo llevas trabajar aquí?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Desde hace cuándo trabajas aquí?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

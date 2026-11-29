@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-listen-valencia",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od jak dawna Piotr mieszka w Walencji?",
+  "explanation": "Vivo en Valencia desde hace un año.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od roku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od trzech lat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od miesiąca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

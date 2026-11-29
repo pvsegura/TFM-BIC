@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-listen-spanish",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od jak dawna Piotr uczy się hiszpańskiego?",
+  "explanation": "Llevo tres años estudiando español.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od trzech lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od czterech lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

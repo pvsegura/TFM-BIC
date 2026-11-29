@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-mc-estar-gerund",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Teraz, przejściowo, pracujesz w kawiarni. Co mówisz?",
+  "explanation": "Sytuacja tymczasowa → estar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ahora estoy trabajando en una cafetería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ahora estoy trabajo en una cafetería."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ahora llevo trabajar en una cafetería."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

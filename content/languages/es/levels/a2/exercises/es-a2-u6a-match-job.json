@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-match-job",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Połącz wyrażenia z tłumaczeniem.",
+  "explanation": "El puesto = stanowisko; el sueldo = pensja.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "el puesto",
+        "right": "stanowisko"
+      },
+      {
+        "left": "el sueldo",
+        "right": "pensja"
+      },
+      {
+        "left": "la oferta de empleo",
+        "right": "oferta pracy"
+      },
+      {
+        "left": "la carta de presentación",
+        "right": "list motywacyjny"
+      },
+      {
+        "left": "el periodo de prueba",
+        "right": "okres próbny"
+      }
+    ]
+  }
+}

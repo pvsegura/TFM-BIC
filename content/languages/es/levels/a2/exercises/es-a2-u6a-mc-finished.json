@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-mc-finished",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Piotr już nie pracuje w Krakowie. Które zdanie pasuje?",
+  "explanation": "Okres zakończony → indefinido: trabajé.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trabajé cuatro años en Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevo cuatro años trabajando en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabajo en Cracovia desde hace cuatro años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

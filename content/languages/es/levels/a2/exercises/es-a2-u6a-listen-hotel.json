@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-listen-hotel",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie i jak długo Piotr pracował w hotelu?",
+  "explanation": "Trabajé cuatro años en un hotel de Cracovia, de 2019 a 2023.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cztery lata w Krakowie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwa lata w Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rok w Warszawie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

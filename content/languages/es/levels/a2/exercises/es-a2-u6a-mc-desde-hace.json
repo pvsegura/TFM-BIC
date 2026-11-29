@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-mc-desde-hace",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Mieszkam tu od dwóch lat.” Co wybierasz?",
+  "explanation": "Okres trwający do dziś → teraźniejszy + desde hace.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vivo aquí desde hace dos años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Vivo aquí desde dos años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Viví aquí desde hace dos años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

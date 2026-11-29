@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-gap-desde",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij desde albo desde hace.",
+  "explanation": "Desde hace + okres; desde + punkt w czasie.",
+  "configuration": {
+    "text": "Vivo en Valencia ___ ___ un año y trabajo en la cafetería ___ septiembre.",
+    "gaps": [
+      {
+        "accepted": ["desde"]
+      },
+      {
+        "accepted": ["hace"]
+      },
+      {
+        "accepted": ["desde"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

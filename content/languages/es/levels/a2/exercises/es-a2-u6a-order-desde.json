@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-order-desde",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Mieszkam w Walencji od roku.",
+  "explanation": "Vivo en Valencia + desde hace un año.",
+  "configuration": {
+    "items": ["Vivo", "en Valencia", "desde hace", "un año."],
+    "joiner": " "
+  }
+}

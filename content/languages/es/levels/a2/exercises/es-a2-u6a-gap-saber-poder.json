@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-gap-saber-poder",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij sé albo puedo.",
+  "explanation": "Umiejętność → sé; możliwość, czas → puedo.",
+  "configuration": {
+    "text": "___ usar tres programas de reservas y ___ empezar a trabajar el lunes.",
+    "gaps": [
+      {
+        "accepted": ["Sé"]
+      },
+      {
+        "accepted": ["puedo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

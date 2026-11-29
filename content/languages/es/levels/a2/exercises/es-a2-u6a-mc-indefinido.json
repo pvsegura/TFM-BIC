@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-mc-indefinido",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Co oznacza contrato indefinido?",
+  "explanation": "Indefinido = bez daty końca: umowa na czas nieokreślony.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Umowę na czas nieokreślony."
+      },
+      {
+        "id": "opt-b",
+        "text": "Umowę bez wynagrodzenia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umowę na jeden dzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-write-answers",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 370,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Odpowiedz pisemnie na trzy pytania z rozmowy: Hábleme de usted. ¿Cuánto tiempo lleva estudiando español? ¿Por qué quiere este puesto?",
+  "explanation": "Soy de…, vivo en… desde…; llevo… estudiando…; quiero este puesto porque…",
+  "configuration": {
+    "modelAnswer": "Soy de Lublin y vivo en Barcelona desde enero. Llevo dos años estudiando español y practico mucho con mis compañeros de piso. Quiero este puesto porque me gusta trabajar con gente y tengo experiencia en turismo.",
+    "checklist": ["trzy odpowiedzi", "desde / llevar", "porque"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

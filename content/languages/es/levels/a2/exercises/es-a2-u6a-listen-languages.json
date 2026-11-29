@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-listen-languages",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jakim językiem Piotr mówi płynnie, oprócz polskiego?",
+  "explanation": "Inglés con fluidez; español bastante bien y un poco de alemán.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Angielskim."
+      },
+      {
+        "id": "opt-b",
+        "text": "Niemieckim."
+      },
+      {
+        "id": "opt-c",
+        "text": "Francuskim."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

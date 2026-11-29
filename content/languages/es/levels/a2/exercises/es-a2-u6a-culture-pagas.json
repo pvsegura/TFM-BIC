@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6a-culture-pagas",
+  "lessonId": "es-a2-unit-6-job-interview",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co oznacza catorce pagas?",
+  "explanation": "Roczną pensję dzieloną na 14 wypłat: 12 miesięcznych i 2 dodatkowe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pensję w 14 wypłatach rocznie."
+      },
+      {
+        "id": "opt-b",
+        "text": "14 dni urlopu."
+      },
+      {
+        "id": "opt-c",
+        "text": "14 godzin pracy w tygodniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
