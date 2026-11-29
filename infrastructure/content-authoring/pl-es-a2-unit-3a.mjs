@@ -313,7 +313,7 @@ console.log("3A", b.save(), "unit 3 total", renumber(3, PL));
 
 planImages([
   {
-    asset: "a2-pl-u3-late.png",
+    asset: "a2-u3-late.png",
     prompt:
       "a young man in a winter coat with a backpack walks very fast along a snowy city street in the morning, a tram passing behind him, snowy trees and apartment buildings, no text, no letters, no numbers, no signs, no labels, no logos, no route numbers",
   },

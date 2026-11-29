@@ -314,7 +314,7 @@ console.log("4B", b.save(), "unit 4 total", renumber(4, PL));
 
 planImages([
   {
-    asset: "a2-pl-u4-then-now.png",
+    asset: "a2-u4-then-now.png",
     prompt:
       "An elderly Polish woman and a young man walking together along a street in central Warsaw, the Palace of Culture and Science and modern glass skyscrapers behind them, autumn morning, photorealistic colour photograph, natural light, no text, no letters, no numbers, no signs, no labels, no logos",
   },
