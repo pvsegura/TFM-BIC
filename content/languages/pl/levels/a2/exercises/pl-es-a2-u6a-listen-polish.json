@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-listen-polish",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto tiempo lleva Lucía estudiando polaco?",
+  "explanation": "Uczę się polskiego od trzech lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un año."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuatro años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

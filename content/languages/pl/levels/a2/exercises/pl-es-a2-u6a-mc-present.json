@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-present",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«Vivo en Varsovia desde hace dos años» (y sigues allí). ¿Qué eliges?",
+  "explanation": "Sigue siendo verdad → presente + od + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od dwóch lat mieszkam w Warszawie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od dwóch lat mieszkałam w Warszawie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przez dwa lata mieszkam w Warszawie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

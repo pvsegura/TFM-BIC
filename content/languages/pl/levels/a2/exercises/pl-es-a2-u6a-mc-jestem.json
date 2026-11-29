@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-jestem",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Soy profesora.» ¿Qué frase es correcta?",
+  "explanation": "Być + instrumental: nauczycielką.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem nauczycielką."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem nauczycielka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem jako nauczycielka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

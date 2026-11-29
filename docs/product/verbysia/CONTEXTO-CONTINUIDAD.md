@@ -273,7 +273,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 5B escrita en los dos: `es-a2-unit-5-what-happened` (order 55, imperfecto de fondo + indefinido de hechos,
     mientras/cuando; lectura «El día del apagón» 28-4-2025) y `pl-es-a2-unit-5-what-happened` (order 1055, aspecto en el
     relato, nagle; lectura «Zima stulecia»), 37 cada una. Foto compartida del usuario `a2-u5-lost-wallet.png`.
-  - Siguiente: unidad 6A (buscar trabajo: currículum y entrevista).
+  - Unidad 6A escrita en los dos: `es-a2-unit-6-job-interview` (order 60, desde / desde hace, llevar + gerundio, saber/poder)
+    y `pl-es-a2-unit-6-job-interview` (order 1060, być + instrumental, jako + nominativo, od + genitivo, umieć/móc), 37 cada
+    una. Foto compartida `a2-u6-interview.png` **pendiente** (la aporta el usuario).
+  - Siguiente: unidad 6B (en la oficina: correos y llamadas) + repaso 4–6.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

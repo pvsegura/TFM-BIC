@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-gap-umiec-moc",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa con umiem o mogę.",
+  "explanation": "Habilidad → umiem; posibilidad o disponibilidad → mogę.",
+  "configuration": {
+    "text": "___ obsługiwać trzy programy i ___ zacząć pracę w poniedziałek.",
+    "gaps": [
+      {
+        "accepted": ["Umiem"]
+      },
+      {
+        "accepted": ["mogę"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

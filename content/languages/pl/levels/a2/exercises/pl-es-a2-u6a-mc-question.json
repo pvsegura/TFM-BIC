@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-question",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo preguntas a una señora «¿Cuánto tiempo lleva trabajando aquí?»?",
+  "explanation": "Od jak dawna + presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od jak dawna pani tu pracuje?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Od jak dawna pani tu pracowała?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak długo temu pani tu pracuje?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-jako",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Trabajo como camarero.» ¿Qué frase es correcta?",
+  "explanation": "Jako + nominativo: kelner.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pracuję jako kelner."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pracuję jako kelnerem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracuję kelner."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

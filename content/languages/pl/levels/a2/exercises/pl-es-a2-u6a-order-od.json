@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-order-od",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 21,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Llevo tres años estudiando polaco.",
+  "explanation": "Od trzech lat + uczę się + polskiego.",
+  "configuration": {
+    "items": ["Od trzech lat", "uczę się", "polskiego."],
+    "joiner": " "
+  }
+}

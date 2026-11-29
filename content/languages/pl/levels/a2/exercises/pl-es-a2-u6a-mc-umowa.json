@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-umowa",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué tipo de contrato da vacaciones pagadas y más protección en Polonia?",
+  "explanation": "La umowa o pracę, el contrato laboral.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Umowa o pracę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Umowa zlecenie."
+      },
+      {
+        "id": "opt-c",
+        "text": "B2B."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

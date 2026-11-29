@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-gap-instrumental",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Completa la profesión en instrumental después de być.",
+  "explanation": "Masculino -em / -iem; femenino -ą.",
+  "configuration": {
+    "text": "Lucía była ___ (kelnerka), a potem ___ (recepcjonistka). Jej brat jest ___ (lekarz).",
+    "gaps": [
+      {
+        "accepted": ["kelnerką"]
+      },
+      {
+        "accepted": ["recepcjonistką"]
+      },
+      {
+        "accepted": ["lekarzem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

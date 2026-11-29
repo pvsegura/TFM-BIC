@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-listen-hotel",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde y cuánto tiempo trabajó Lucía en un hotel?",
+  "explanation": "Przez cztery lata pracowałam w hotelu w Sewilli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuatro años en Sevilla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos años en Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un año en Madrid."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

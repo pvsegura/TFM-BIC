@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-culture-benefits",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué ventajas ofrecen a menudo las empresas polacas?",
+  "explanation": "Prywatna opieka medyczna y karta sportowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Seguro médico privado y tarjeta deportiva."
+      },
+      {
+        "id": "opt-b",
+        "text": "Coche de empresa para todos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos meses de vacaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

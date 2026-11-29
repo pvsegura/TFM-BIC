@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-culture-rodo",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué aparece a menudo al final de un CV polaco?",
+  "explanation": "Una cláusula de consentimiento para el tratamiento de los datos personales (RODO).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una cláusula de protección de datos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una foto de la familia."
+      },
+      {
+        "id": "opt-c",
+        "text": "El sueldo deseado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

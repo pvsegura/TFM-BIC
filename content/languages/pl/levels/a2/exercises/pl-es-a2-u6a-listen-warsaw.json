@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-listen-warsaw",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿desde cuándo vive Lucía en Varsovia?",
+  "explanation": "Od roku mieszkam w Warszawie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Desde hace un año."
+      },
+      {
+        "id": "opt-b",
+        "text": "Desde hace tres años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desde hace un mes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

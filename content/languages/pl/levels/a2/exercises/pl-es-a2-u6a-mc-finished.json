@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-finished",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Lucía ya no trabaja en Sevilla. ¿Qué frase encaja?",
+  "explanation": "Terminado → pasado + przez.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przez cztery lata pracowałam w Sewilli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od czterech lat pracuję w Sewilli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od czterech lat pracowałam w Sewilli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

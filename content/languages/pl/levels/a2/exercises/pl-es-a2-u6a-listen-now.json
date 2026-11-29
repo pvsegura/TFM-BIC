@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-listen-now",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde trabaja Lucía ahora?",
+  "explanation": "Teraz pracuję jako kelnerka w kawiarni, rano.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De camarera en una cafetería."
+      },
+      {
+        "id": "opt-b",
+        "text": "En un hotel por la noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "No trabaja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

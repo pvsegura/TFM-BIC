@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-reading-experience",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuánta experiencia exige la oferta?",
+  "explanation": "Wymagamy minimum dwóch lat doświadczenia w recepcji hotelowej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al menos dos años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cinco años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ninguna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

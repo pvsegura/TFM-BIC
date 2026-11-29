@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-mc-pensja",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa pensja en polaco?",
+  "explanation": "Es el sueldo mensual; la pensión de jubilación es emerytura.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El sueldo."
+      },
+      {
+        "id": "opt-b",
+        "text": "La pensión de jubilación."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una pensión familiar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-reading-trial",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuánto dura el periodo de prueba?",
+  "explanation": "Umowa o pracę na pełen etat po trzymiesięcznym okresie próbnym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres meses."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seis meses."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un mes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

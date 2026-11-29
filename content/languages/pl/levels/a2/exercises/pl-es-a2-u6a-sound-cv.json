@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6a-sound-cv",
+  "lessonId": "pl-es-a2-unit-6-job-interview",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se lee CV en polaco?",
+  "explanation": "Con los nombres polacos de las letras: [ce-fau].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[ce-fau]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[si-vi]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[ce-uve]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
