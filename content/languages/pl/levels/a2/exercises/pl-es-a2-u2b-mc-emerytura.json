@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-mc-emerytura",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Emerytura viene del latín emeritus. ¿Qué significa?",
+  "explanation": "La jubilación: «el que ya ha cumplido su servicio».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La jubilación."
+      },
+      {
+        "id": "opt-b",
+        "text": "La emigración."
+      },
+      {
+        "id": "opt-c",
+        "text": "La herencia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

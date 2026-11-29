@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-listen-born",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde y cuándo nació Halina?",
+  "explanation": "Urodziłam się na wsi pod Lublinem, w 1950 roku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un pueblo cerca de Lublin, en 1950."
+      },
+      {
+        "id": "opt-b",
+        "text": "En Varsovia, en 1968."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Cracovia, en 1950."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

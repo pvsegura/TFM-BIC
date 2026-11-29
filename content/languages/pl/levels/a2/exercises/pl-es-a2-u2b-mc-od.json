@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-mc-od",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«Vivo en Varsovia desde hace cinco años.» ¿Qué eliges?",
+  "explanation": "Algo que sigue → presente + od + genitivo: od pięciu lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mieszkam w Warszawie od pięciu lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mieszkałem w Warszawie przez pięć lat temu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszkam w Warszawie przez pięć lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

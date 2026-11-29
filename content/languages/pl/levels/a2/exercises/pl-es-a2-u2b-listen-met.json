@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-listen-met",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde conoció Halina a su marido?",
+  "explanation": "Na potańcówce w akademiku, w 1971 roku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un baile en la residencia de estudiantes."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el instituto."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el pueblo, de vacaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

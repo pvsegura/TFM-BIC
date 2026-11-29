@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-match-connectors",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Une cada conector con su traducción.",
+  "explanation": "Po + locativo = después de; przed + instrumental = antes de.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "dwa lata później",
+        "right": "dos años después"
+      },
+      {
+        "left": "po studiach",
+        "right": "después de la carrera"
+      },
+      {
+        "left": "przed ślubem",
+        "right": "antes de la boda"
+      },
+      {
+        "left": "od tej pory",
+        "right": "desde entonces"
+      }
+    ]
+  }
+}

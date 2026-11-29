@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-mc-age",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«A los dieciocho años vino a Varsovia» (mujer). ¿Qué frase es correcta?",
+  "explanation": "La edad en pasado con mieć: kiedy miała osiemnaście lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy miała osiemnaście lat, przyjechała do Warszawy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy była osiemnaście lat, przyjechała do Warszawy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na osiemnaście lat przyjechała do Warszawy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-culture-babcia",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cuándo se celebra el Día de la Abuela en Polonia?",
+  "explanation": "El 21 de enero; el Día del Abuelo, el 22.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 21 de enero."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 8 de marzo."
+      },
+      {
+        "id": "opt-c",
+        "text": "El 1 de noviembre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

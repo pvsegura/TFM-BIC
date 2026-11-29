@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-reading-polon",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿por qué se llama así el polonio?",
+  "explanation": "Polon, nazwany na cześć Polski.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En honor a Polonia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por el apellido de Pierre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por un lago de Francia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-reading-paris",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿por qué Maria se fue a estudiar a París?",
+  "explanation": "En Warszawa, pod władzą Rosji, kobiety nie mogły studiować na uniwersytecie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque en Varsovia las mujeres no podían ir a la universidad."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque su padre vivía en París."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque quería aprender francés."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

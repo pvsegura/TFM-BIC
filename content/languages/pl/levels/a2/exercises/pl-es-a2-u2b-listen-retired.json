@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-listen-retired",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hace Halina desde que se jubiló?",
+  "explanation": "Od tej pory pomagam przy wnukach… i chodzę na zajęcia z tańca!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ayuda con los nietos y va a clases de baile."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sigue dando clases."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vive en el pueblo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

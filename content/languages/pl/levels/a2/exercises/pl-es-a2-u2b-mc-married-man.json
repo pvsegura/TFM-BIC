@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-mc-married-man",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Jan se casó con Halina.» ¿Qué frase es correcta?",
+  "explanation": "De un hombre: ożenić się z + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jan ożenił się z Haliną."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jan wyszedł za mąż za Halinę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jan ożenił się za Halinę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

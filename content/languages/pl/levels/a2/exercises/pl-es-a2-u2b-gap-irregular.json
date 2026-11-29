@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-gap-irregular",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el pasado (hablan hombres, salvo indicación).",
+  "explanation": "Przyjść → przyszedł; móc → nie mogłam (mujer); umrzeć → zmarł.",
+  "configuration": {
+    "text": "W następną sobotę on ___ (przyjść) znowu i ja (Halina) już nie ___ (móc) powiedzieć „nie”. Dziadek ___ (umrzeć, formal) pięć lat temu.",
+    "gaps": [
+      {
+        "accepted": ["przyszedł"]
+      },
+      {
+        "accepted": ["mogłam"]
+      },
+      {
+        "accepted": ["zmarł"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

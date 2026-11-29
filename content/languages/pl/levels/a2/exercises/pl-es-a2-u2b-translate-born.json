@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u2b-translate-born",
+  "lessonId": "pl-es-a2-unit-2-biography",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla un hombre): Nací en Sevilla en 1990.",
+  "explanation": "Urodziłem się w Sewilli w 1990 roku.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Urodziłem się w Sewilli w 1990 roku.",
+      "Urodziłem się w 1990 roku w Sewilli."
+    ],
+    "caseSensitive": false
+  }
+}
