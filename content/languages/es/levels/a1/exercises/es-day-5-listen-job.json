@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-5-listen-job",
+  "lessonId": "es-day-5-about-me",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czym zajmuje się Tomasz?",
+  "explanation": "Soy contable.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest księgowym."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest nauczycielem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest lekarzem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-2-listen-sister",
+  "lessonId": "es-day-2-building-sentences",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie jest siostra Ewy?",
+  "explanation": "Está en Polonia, en Gdańsk.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W Gdańsku."
+      },
+      {
+        "id": "opt-b",
+        "text": "W Madrycie."
+      },
+      {
+        "id": "opt-c",
+        "text": "W Krakowie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

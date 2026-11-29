@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-7-listen-order",
+  "lessonId": "es-day-7-first-conversation",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 17,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zamawia Agnieszka?",
+  "explanation": "Un café con leche, por favor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kawę z mlekiem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sok pomarańczowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Małe piwo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

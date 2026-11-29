@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-3-listen-train",
+  "lessonId": "es-day-3-questions",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o której odjeżdża pierwszy pociąg do Toledo?",
+  "explanation": "A las diez.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O dziesiątej."
+      },
+      {
+        "id": "opt-b",
+        "text": "O dwunastej."
+      },
+      {
+        "id": "opt-c",
+        "text": "O drugiej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

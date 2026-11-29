@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-2-listen-tired",
+  "lessonId": "es-day-2-building-sentences",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak się czuje Ewa?",
+  "explanation": "Estoy un poco cansada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest trochę zmęczona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest chora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest bardzo zadowolona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

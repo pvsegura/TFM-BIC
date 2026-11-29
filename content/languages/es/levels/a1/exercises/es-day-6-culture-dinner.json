@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-6-culture-dinner",
+  "lessonId": "es-day-6-listening",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 108,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: o której Hiszpanie zwykle jedzą kolację?",
+  "explanation": "Kolacja w Hiszpanii jest późno, zwykle po 21:00.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około 21:00–22:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około 17:00."
+      },
+      {
+        "id": "opt-c",
+        "text": "Około 19:00 zawsze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

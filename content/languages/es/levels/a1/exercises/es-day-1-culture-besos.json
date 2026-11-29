@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-1-culture-besos",
+  "lessonId": "es-day-1-greetings",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 103,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak często witają się znajomi w Hiszpanii?",
+  "explanation": "Dos besos — po jednym pocałunku w każdy policzek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwoma pocałunkami w policzki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ukłonem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zawsze tylko podaniem ręki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

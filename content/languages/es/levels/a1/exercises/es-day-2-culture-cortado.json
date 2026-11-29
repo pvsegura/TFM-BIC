@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-2-culture-cortado",
+  "lessonId": "es-day-2-building-sentences",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 104,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co to jest cortado?",
+  "explanation": "Cortado = espresso z odrobiną mleka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Espresso z odrobiną mleka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kawa z mlekiem pół na pół."
+      },
+      {
+        "id": "opt-c",
+        "text": "Herbata z cytryną."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

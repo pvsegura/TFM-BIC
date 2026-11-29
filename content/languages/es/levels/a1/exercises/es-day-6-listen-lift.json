@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-6-listen-lift",
+  "lessonId": "es-day-6-listening",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co dziś nie działa w hotelu?",
+  "explanation": "Pero el ascensor no funciona hoy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Winda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wifi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Restauracja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

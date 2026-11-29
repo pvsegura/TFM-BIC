@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-7-listen-holiday",
+  "lessonId": "es-day-7-first-conversation",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 16,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak długo Agnieszka jest w Walencji?",
+  "explanation": "Estoy aquí una semana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tydzień."
+      },
+      {
+        "id": "opt-b",
+        "text": "Miesiąc."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwa dni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

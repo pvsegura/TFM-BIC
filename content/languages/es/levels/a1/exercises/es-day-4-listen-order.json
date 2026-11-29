@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-4-listen-order",
+  "lessonId": "es-day-4-cafe-and-shop",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zamawia Kasia?",
+  "explanation": "Un café con leche, un agua fría y una tostada con tomate.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kawę z mlekiem, wodę i tost z pomidorem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Piwo i tortillę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Herbatę i rogalika."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

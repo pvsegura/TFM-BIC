@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-7-despacio",
+  "lessonId": "es-day-7-first-conversation",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 48,
+    "phase": "connect"
+  },
+  "prompt": "Rozmówca mówi za szybko. Co mówisz?",
+  "explanation": "Más despacio = wolniej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Más despacio, por favor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más rápido, por favor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hasta luego, por favor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

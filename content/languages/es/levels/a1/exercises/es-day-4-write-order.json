@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-4-write-order",
+  "lessonId": "es-day-4-cafe-and-shop",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 137,
+    "phase": "express",
+    "lines": 5
+  },
+  "prompt": "Napisz krótki dialog w barze (4–6 kwestii): zamawiasz dwie rzeczy, pytasz o cenę i płacisz kartą.",
+  "explanation": "¿Qué le pongo?, un… / una…, ¿cuánto es?, ¿puedo pagar con tarjeta?",
+  "configuration": {
+    "modelAnswer": "—Hola, ¿qué le pongo? —Un cortado y una tostada, por favor. —Muy bien. —¿Cuánto es? —Son tres euros. —¿Puedo pagar con tarjeta? —Sí, claro.",
+    "checklist": ["zamówienie z rodzajnikiem", "cena", "płatność"],
+    "minWords": 15,
+    "maxWords": 60
+  }
+}

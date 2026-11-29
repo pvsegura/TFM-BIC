@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-5-listen-morning",
+  "lessonId": "es-day-5-about-me",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o której wstaje Tomasz?",
+  "explanation": "Me levanto a las seis y media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O 6:30."
+      },
+      {
+        "id": "opt-b",
+        "text": "O 7:30."
+      },
+      {
+        "id": "opt-c",
+        "text": "O 6:00."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-1-listen-city",
+  "lessonId": "es-day-1-greetings",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd jest Piotr?",
+  "explanation": "Soy de Polonia, de Cracovia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z Krakowa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z Madrytu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z Gdańska."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

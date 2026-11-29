@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-7-write-dialogue",
+  "lessonId": "es-day-7-first-conversation",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 140,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz własną wersję rozmowy z Javierem (8–10 kwestii): powitanie, imię, pochodzenie, praca, zamówienie i pożegnanie.",
+  "explanation": "¿Está libre…?, me llamo…, soy de…, ¿a qué te dedicas?, ¿quieres tomar algo?, encantado / encantada",
+  "configuration": {
+    "modelAnswer": "—¡Hola! ¿Está libre esta silla? —Sí, claro. —Me llamo Javier. ¿Y tú? —Soy Marta, de Polonia. —¿A qué te dedicas? —Soy enfermera. ¿Y tú? —Soy profesor. ¿Quieres tomar algo? —Sí, un zumo de naranja, por favor. —Encantado, Marta. —Encantada. ¡Hasta luego!",
+    "checklist": ["powitanie", "imię i pochodzenie", "praca", "zamówienie", "pożegnanie"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

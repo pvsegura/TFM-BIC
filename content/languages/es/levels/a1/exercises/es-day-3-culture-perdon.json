@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-3-culture-perdon",
+  "lessonId": "es-day-3-questions",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 105,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: od czego zaczynasz, gdy zaczepiasz kogoś na ulicy?",
+  "explanation": "Najpierw Perdón albo Perdone, potem pytanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od „Perdón” albo „Perdone”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od „¿Qué?”."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od „Adiós”."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

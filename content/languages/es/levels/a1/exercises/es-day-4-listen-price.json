@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-4-listen-price",
+  "lessonId": "es-day-4-cafe-and-shop",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile płaci Kasia?",
+  "explanation": "Son cinco euros con cincuenta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "5,50 €"
+      },
+      {
+        "id": "opt-b",
+        "text": "3,50 €"
+      },
+      {
+        "id": "opt-c",
+        "text": "15,50 €"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-5-culture-intercambio",
+  "lessonId": "es-day-5-about-me",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 107,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: czym jest intercambio?",
+  "explanation": "Spotkanie, na którym dwie osoby uczą się nawzajem swoich języków.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wymianą językową."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kantorem wymiany walut."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przesiadką w metrze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

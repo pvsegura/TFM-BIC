@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-day-3-listen-price",
+  "lessonId": "es-day-3-questions",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 0,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile mniej więcej kosztuje bilet?",
+  "explanation": "Unos quince euros, creo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około 15 euro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około 50 euro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Około 5 euro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
