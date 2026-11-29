@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-mc-rynek",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es el Rynek de una ciudad polaca?",
+  "explanation": "La plaza mayor del casco antiguo (del alemán Ring).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La plaza mayor."
+      },
+      {
+        "id": "opt-b",
+        "text": "El mercado de verduras."
+      },
+      {
+        "id": "opt-c",
+        "text": "La estación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

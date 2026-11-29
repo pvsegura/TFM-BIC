@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-mc-podobac",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Me gustaron los puentes.» ¿Qué frase es correcta?",
+  "explanation": "Mosty es plural no masculino-personal: podobały.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podobały mi się mosty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Podobało mi się mosty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Podobałem się mosty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-mc-best",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se dice «Lo mejor fueron los puentes iluminados»?",
+  "explanation": "Najlepsze były + plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Najlepsze były oświetlone mosty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Najlepszy był oświetlone mosty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Najlepiej były oświetlone mosty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

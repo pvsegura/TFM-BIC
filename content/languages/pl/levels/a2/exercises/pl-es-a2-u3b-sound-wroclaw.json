@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-sound-wroclaw",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 46,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la w final de Wrocław?",
+  "explanation": "La w final se ensordece: [vrocuaf].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como f: [vrocuaf]."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como v: [vrocuav]."
+      },
+      {
+        "id": "opt-c",
+        "text": "No suena."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

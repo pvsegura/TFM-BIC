@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-gap-days",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Completa los conectores en genitivo.",
+  "explanation": "Pierwszego, następnego, ostatniego + dnia.",
+  "configuration": {
+    "text": "___ dnia zwiedziliśmy Rynek, ___ dnia pojechaliśmy do Hali Stulecia, a ___ dnia zgubiłem rękawiczki.",
+    "gaps": [
+      {
+        "accepted": ["Pierwszego"]
+      },
+      {
+        "accepted": ["następnego"]
+      },
+      {
+        "accepted": ["ostatniego"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

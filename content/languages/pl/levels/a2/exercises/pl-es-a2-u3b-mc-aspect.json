@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-mc-aspect",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«Tardamos cuatro horas en tren.» ¿Qué forma va?",
+  "explanation": "Duración → imperfectivo: jechaliśmy cztery godziny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jechaliśmy cztery godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pojechaliśmy cztery godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyjechaliśmy cztery godziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

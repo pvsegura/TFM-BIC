@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-culture-11",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué se celebra en Polonia el 11 de noviembre?",
+  "explanation": "El Día de la Independencia: en 1918 Polonia recuperó su independencia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El Día de la Independencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "El Día de la Constitución."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todos los Santos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-order-next",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 42,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Al día siguiente fuimos en tranvía al Pabellón.",
+  "explanation": "Następnego dnia + pojechaliśmy + tramwajem + do Hali Stulecia.",
+  "configuration": {
+    "items": ["Następnego dnia", "pojechaliśmy", "tramwajem", "do Hali Stulecia."],
+    "joiner": " "
+  }
+}

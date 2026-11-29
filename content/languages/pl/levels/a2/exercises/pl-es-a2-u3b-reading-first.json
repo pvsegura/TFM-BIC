@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-reading-first",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué le pasó a la autora el primer día?",
+  "explanation": "Nie umiałam dobrze wiosłować i wpadłam do wody.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se cayó al agua."
+      },
+      {
+        "id": "opt-b",
+        "text": "Perdió el kayak."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se puso enferma."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

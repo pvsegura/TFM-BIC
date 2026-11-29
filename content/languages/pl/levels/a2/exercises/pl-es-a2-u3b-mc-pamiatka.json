@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-mc-pamiatka",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "¿De qué verbo viene pamiątka (recuerdo)?",
+  "explanation": "De pamiętać, recordar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pamiętać"
+      },
+      {
+        "id": "opt-b",
+        "text": "pamięć się"
+      },
+      {
+        "id": "opt-c",
+        "text": "pakować"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

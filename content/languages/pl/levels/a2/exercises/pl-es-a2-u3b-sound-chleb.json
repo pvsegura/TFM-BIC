@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-sound-chleb",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 47,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena chleb?",
+  "explanation": "La b final se ensordece: [chlep].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[chlep]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[chleb]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[chlebe]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

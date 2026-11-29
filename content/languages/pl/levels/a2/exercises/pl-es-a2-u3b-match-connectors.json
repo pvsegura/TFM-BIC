@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-match-connectors",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Une cada conector con su traducción.",
+  "explanation": "Los días van en genitivo: pierwszego dnia, następnego dnia.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "pierwszego dnia",
+        "right": "el primer día"
+      },
+      {
+        "left": "następnego dnia",
+        "right": "al día siguiente"
+      },
+      {
+        "left": "ostatniego dnia",
+        "right": "el último día"
+      },
+      {
+        "left": "w końcu",
+        "right": "al final"
+      }
+    ]
+  }
+}

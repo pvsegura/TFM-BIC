@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1035,
+  "unit": 3,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 3B. Jak było na wycieczce? — contar un viaje",
+  "description": "Cuentas un viaje día a día y lo valoras: pierwszego dnia pojechaliśmy…, następnego dnia…, po śniadaniu…, najlepsze były krasnale, podobało mi się, podobała mi się Hala Stulecia — conectores, po / przed, valoraciones en pasado con concordancia de género y el repaso de las unidades 1–3.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Un puente largo en Wrocław" },
+    {
+      "type": "explanation",
+      "text": "Después del puente del 11 de noviembre, Javier le cuenta a Tomek el viaje que hizo con Kasia a Wrocław. Primera escucha: ¿cómo viajaron y dónde durmieron? Segunda: anota qué hicieron cada día, qué fue lo mejor y qué lo peor. Tercera: fíjate en los conectores (pierwszego dnia, następnego dnia, ostatniego dnia, po śniadaniu, przed powrotem, w końcu) y en podobał / podobała / podobało / podobały mi się."
+    },
+    {
+      "type": "image",
+      "asset": "a2-pl-u3-trip.png",
+      "alt": "Una chica y un chico con gorros de lana se agachan sonrientes junto a una pequeña figura de bronce de un enanito en una plaza antigua con casas de colores."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Tomek",
+          "text": "Cześć, podróżniku! Jak było w długi weekend?",
+          "translation": "¡Hola, viajero! ¿Qué tal el puente?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Super! Byłem z Kasią we Wrocławiu.",
+          "translation": "¡Genial! Estuve con Kasia en Wrocław."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Zazdroszczę! Opowiadaj!",
+          "translation": "¡Qué envidia! ¡Cuenta, cuenta!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "W sobotę rano pojechaliśmy pociągiem. Jechaliśmy prawie cztery godziny, ale było wygodnie.",
+          "translation": "El sábado por la mañana fuimos en tren. Tardamos casi cuatro horas, pero fue cómodo."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Pierwszego dnia zwiedziliśmy Rynek i Ostrów Tumski. Wieczorem poszliśmy na pierogi.",
+          "translation": "El primer día visitamos la plaza del Mercado y Ostrów Tumski. Por la noche fuimos a comer pierogi."
+        },
+        { "speaker": "Tomek", "text": "A następnego dnia?", "translation": "¿Y al día siguiente?" },
+        {
+          "speaker": "Javier",
+          "text": "Po śniadaniu pojechaliśmy tramwajem do Hali Stulecia. Bardzo mi się podobała, jest ogromna!",
+          "translation": "Después de desayunar fuimos en tranvía al Pabellón del Centenario. Me gustó mucho, ¡es enorme!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "A po południu szukaliśmy krasnali. Kasia znalazła dwadzieścia, a ja tylko dwanaście.",
+          "translation": "Y por la tarde buscamos enanitos. Kasia encontró veinte y yo solo doce."
+        },
+        { "speaker": "Tomek", "text": "Co było najlepsze?", "translation": "¿Qué fue lo mejor?" },
+        {
+          "speaker": "Javier",
+          "text": "Chyba właśnie krasnale. I wieczorne światła nad Odrą — wszystkie mosty były oświetlone.",
+          "translation": "Creo que justo los enanitos. Y las luces de la noche sobre el Oder: todos los puentes estaban iluminados."
+        },
+        { "speaker": "Tomek", "text": "A najgorsze?", "translation": "¿Y lo peor?" },
+        {
+          "speaker": "Javier",
+          "text": "Zimno! Było zero stopni. A ostatniego dnia, przed powrotem, zgubiłem rękawiczki w kawiarni.",
+          "translation": "¡El frío! Hacía cero grados. Y el último día, antes de volver, perdí los guantes en una cafetería."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Nie mów! I znalazłeś je?",
+          "translation": "¡No me digas! ¿Y los encontraste?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Tak, w końcu wróciliśmy do kawiarni i kelnerka je oddała. Ale szczęście!",
+          "translation": "Sí, al final volvimos a la cafetería y la camarera me los devolvió. ¡Qué suerte!"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Pojedziecie tam jeszcze raz?",
+          "translation": "¿Vais a volver?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Jasne! Ale następnym razem latem i z cieplejszymi rękawiczkami.",
+          "translation": "¡Claro! Pero la próxima vez en verano y con unos guantes más calentitos."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "El viaje y cómo valorarlo" },
+    {
+      "type": "table",
+      "caption": "De viaje",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        [
+          "pojechać pociągiem / samochodem",
+          "ir en tren / en coche",
+          "polecieć samolotem",
+          "ir en avión"
+        ],
+        [
+          "zarezerwować hotel / mieszkanie",
+          "reservar un hotel / un piso",
+          "spakować się",
+          "hacer la maleta"
+        ],
+        [
+          "zwiedzić muzeum",
+          "visitar un museo",
+          "spacerować po Starym Mieście",
+          "pasear por el casco antiguo"
+        ],
+        ["robić zdjęcia", "hacer fotos", "kupić pamiątki", "comprar recuerdos"],
+        ["zgubić coś", "perder algo", "znaleźć coś", "encontrar algo"],
+        ["padał deszcz / śnieg", "llovía / nevaba", "było zimno / ciepło", "hacía frío / calor"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Conectores y valoraciones",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["pierwszego dnia / ostatniego dnia", "el primer día / el último día"],
+        ["następnego dnia", "al día siguiente"],
+        ["rano / po południu / wieczorem", "por la mañana / por la tarde / por la noche"],
+        ["po śniadaniu / przed powrotem", "después de desayunar / antes de volver"],
+        ["w końcu", "al final"],
+        ["Było super / pięknie / okropnie.", "Fue genial / precioso / horrible."],
+        ["Najlepsze / najgorsze było…", "Lo mejor / lo peor fue…"],
+        [
+          "Podobał mi się Rynek. / Podobały mi się krasnale.",
+          "Me gustó la plaza. / Me gustaron los enanitos."
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — KRASNAL (enanito) es la forma corta de krasnoludek, que suele explicarse como krasny ludek, «personita roja» (krasny es «rojo» o «hermoso» en polaco antiguo): los enanitos de los cuentos llevan gorro rojo. RYNEK, la plaza mayor, viene del alemán Ring (anillo): la plaza rodeada de casas. PAMIĄTKA (recuerdo) viene de pamiętać, recordar, igual que en español: algo que te hace recordar."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Contar día a día: conectores en genitivo, po / przed y podobało mi się"
+    },
+    {
+      "type": "explanation",
+      "text": "Al contar un viaje, los hechos que hacen avanzar la historia van en perfectivo (pojechaliśmy, zwiedziliśmy, zgubiłem, znalazła) y lo que dura o describe, en imperfectivo (jechaliśmy cuatro godziny, szukaliśmy krasnali, było zimno). Los días se dicen en genitivo, sin preposición: pierwszego dnia (el primer día), następnego dnia (al día siguiente), ostatniego dnia (el último día), tego dnia (ese día)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "W pierwszy dzień… / W następny dzień poszliśmy…",
+      "right": "Pierwszego dnia… / Następnego dnia poszliśmy…",
+      "explanation": "«El primer día», «al día siguiente» van en genitivo y sin preposición. La forma con w + acusativo se oye, pero en un relato suena mejor el genitivo."
+    },
+    {
+      "type": "explanation",
+      "text": "«Después de» y «antes de» se dicen con po + locativo y przed + instrumental, casi siempre con un sustantivo, no con un infinitivo como en español: po śniadaniu (después de desayunar), po obiedzie, po zwiedzaniu (después de la visita), przed powrotem (antes de volver), przed wyjazdem (antes de salir de viaje), przed kolacją."
+    },
+    {
+      "type": "table",
+      "caption": "Po / przed + sustantivo",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        [
+          "Po śniadaniu pojechaliśmy do Hali Stulecia.",
+          "Después de desayunar fuimos al Pabellón del Centenario."
+        ],
+        ["Przed powrotem kupiliśmy pamiątki.", "Antes de volver compramos recuerdos."],
+        ["Po obiedzie poszliśmy na spacer.", "Después de comer fuimos a dar un paseo."],
+        ["Przed wyjazdem sprawdziłam pogodę.", "Antes de salir de viaje miré el tiempo."],
+        ["Po kolacji wróciliśmy do hotelu.", "Después de cenar volvimos al hotel."]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Después de desayunar fuimos al museo. Antes de volver compramos recuerdos.",
+      "target": "Po śniadaniu pojechaliśmy do muzeum. Przed powrotem kupiliśmy pamiątki.",
+      "note": "El español usa después de / antes de + infinitivo. El polaco prefiere po / przed + sustantivo: śniadanie (desayuno) → po śniadaniu, powrót (vuelta) → przed powrotem."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Po jeść poszliśmy na spacer. / Przed wracać kupiliśmy pamiątki.",
+      "right": "Po jedzeniu / po obiedzie poszliśmy na spacer. / Przed powrotem kupiliśmy pamiątki.",
+      "explanation": "Po y przed no van con infinitivo. Usa un sustantivo: po obiedzie, po zwiedzaniu, przed powrotem, przed wyjazdem."
+    },
+    {
+      "type": "explanation",
+      "text": "Valorar en pasado. Podobać się funciona como gustar: lo que gusta es el sujeto. En pasado, además, concuerda en género y número con lo que gustó: podobał mi się Rynek (masculino), podobała mi się Hala Stulecia (femenino), podobało mi się miasto (neutro), podobały mi się krasnale (plural). Lo mismo con było + adjetivo neutro: było super, było zimno, było pięknie. Y najlepsze / najgorsze było… (lo mejor / lo peor fue…)."
+    },
+    {
+      "type": "table",
+      "caption": "Podobać się en pasado",
+      "columns": ["Lo que gustó", "Forma", "Ejemplo", "Español"],
+      "rows": [
+        [
+          "masculino (Rynek)",
+          "podobał mi się",
+          "Podobał mi się Rynek.",
+          "Me gustó la plaza mayor."
+        ],
+        [
+          "femenino (hala)",
+          "podobała mi się",
+          "Podobała mi się Hala Stulecia.",
+          "Me gustó el Pabellón."
+        ],
+        ["neutro (miasto)", "podobało mi się", "Podobało mi się miasto.", "Me gustó la ciudad."],
+        [
+          "plural (krasnale)",
+          "podobały mi się",
+          "Podobały mi się krasnale.",
+          "Me gustaron los enanitos."
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Podobałem się Wrocław. / Podobało mi się krasnale.",
+      "right": "Podobał mi się Wrocław. / Podobały mi się krasnale.",
+      "explanation": "Podobać się concuerda con lo que gusta, no con quien habla (la persona va en dativo: mi, ci, mu, jej). Podobałem się significaría «yo gusté»."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Consonantes finales sordas: Wrocław, chleb, Kraków"
+    },
+    {
+      "type": "explanation",
+      "text": "Al final de la palabra, las consonantes sonoras polacas se ensordecen: b → p, d → t, g → k, w → f, z → s, ż / rz → sz. Por eso Wrocław suena [vrocuaf], Kraków [krakuf], chleb [chlep], ogród [ogrut], róg [ruk], nóż [nusz]. Ya lo viste en el pasado (zjadł [zjat]). Al escribir se mantiene la letra original, que reaparece en otras formas: we Wrocławiu, w Krakowie, chleba. Los hispanohablantes suelen pronunciar la consonante final demasiado débil o sonora: hazla corta y sorda."
+    },
+    {
+      "type": "table",
+      "caption": "Cómo suena",
+      "columns": ["Se escribe", "Suena (aprox.)", "Otra forma"],
+      "rows": [
+        ["Wrocław", "[vrocuaf]", "we Wrocławiu [vrocuaviu]"],
+        ["Kraków", "[krakuf]", "w Krakowie [krakovie]"],
+        ["chleb", "[chlep]", "chleba [chleba]"],
+        ["ogród", "[ogrut]", "w ogrodzie"],
+        ["nóż", "[nusz]", "noże"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Viajar por Polonia" },
+    {
+      "type": "reading",
+      "title": "Spływ kajakowy na Mazurach",
+      "paragraphs": [
+        "W zeszłe wakacje pierwszy raz pojechałam na spływ kajakowy. Pojechaliśmy z przyjaciółmi na Mazury, do krainy tysiąca jezior w północno-wschodniej Polsce. Wypożyczyliśmy cztery kajaki i przez pięć dni płynęliśmy rzeką Krutynią.",
+        "Pierwszego dnia było trudno: nie umiałam dobrze wiosłować i wpadłam do wody. Wszyscy się śmiali, a ja razem z nimi. Następnego dnia było już dużo lepiej.",
+        "Spaliśmy pod namiotem na polach biwakowych nad jeziorem. Wieczorami robiliśmy ognisko, piekliśmy kiełbaski i śpiewaliśmy. Najlepsze były wschody słońca nad wodą — cisza, mgła i tylko ptaki.",
+        "Najgorsze? Komary! Ale po powrocie powiedziałam od razu: za rok jadę znowu."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "El 11 de noviembre es el Día de la Independencia (Narodowe Święto Niepodległości): ese día de 1918 Polonia recuperó su independencia después de 123 años de reparto. Si cae cerca del fin de semana, mucha gente hace puente y aprovecha para viajar.",
+        "Wrocław, a orillas del Oder, es famoso por sus puentes —más de cien— y por sus enanitos de bronce: cientos de pequeñas figuras repartidas por la ciudad, que empezaron como homenaje a un movimiento de oposición de los años ochenta y hoy son un juego para turistas. La Hala Stulecia (Pabellón del Centenario), de 1913, es Patrimonio de la Humanidad de la UNESCO.",
+        "Mazury (Masuria), al noreste del país, se conoce como la tierra de los mil lagos: en verano es el paraíso de la vela, el kayak y la acampada. Los spływy kajakowe (rutas en kayak de varios días) son una forma muy polaca de pasar las vacaciones.",
+        "En los relatos de viaje polacos casi siempre aparece la pogoda (el tiempo): en Polonia hablar del frío, la lluvia o el calor es tan normal como en España hablar de la comida."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: el relato de un viaje" },
+    {
+      "type": "mission",
+      "title": "Cuenta un viaje día a día",
+      "steps": [
+        "Elige un viaje (real o soñado) y anota tres días: qué hiciste por la mañana, por la tarde y por la noche.",
+        "Cuenta cada día con perfectivos para los hechos (pojechaliśmy, zwiedziliśmy) e imperfectivos para lo que duró (jechaliśmy… godzin, było zimno).",
+        "Enlaza el relato: pierwszego dnia, następnego dnia, ostatniego dnia, po śniadaniu, przed powrotem, w końcu.",
+        "Valora el viaje con podobał / podobała / podobało / podobały mi się y najlepsze / najgorsze było…",
+        "Añade un pequeño contratiempo y cómo terminó (zgubiłem…, w końcu…).",
+        "Graba el relato (un minuto) y cuida las consonantes finales sordas: Wrocław, Kraków."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Jak było na wycieczce? — Super!",
+          "translation": "¿Qué tal la excursión? — ¡Genial!"
+        },
+        {
+          "text": "Pierwszego dnia zwiedziliśmy Rynek.",
+          "translation": "El primer día visitamos la plaza mayor."
+        },
+        {
+          "text": "Następnego dnia pojechaliśmy do Hali Stulecia.",
+          "translation": "Al día siguiente fuimos al Pabellón del Centenario."
+        },
+        {
+          "text": "Po śniadaniu poszliśmy na spacer.",
+          "translation": "Después de desayunar fuimos a dar un paseo."
+        },
+        {
+          "text": "Przed powrotem kupiliśmy pamiątki.",
+          "translation": "Antes de volver compramos recuerdos."
+        },
+        { "text": "Najlepsze były krasnale.", "translation": "Lo mejor fueron los enanitos." },
+        {
+          "text": "Bardzo mi się podobała Hala Stulecia.",
+          "translation": "Me gustó mucho el Pabellón del Centenario."
+        },
+        { "text": "Było zimno, zero stopni.", "translation": "Hacía frío, cero grados." }
+      ],
+      "canDo": [
+        "contar un viaje día a día con perfectivos e imperfectivos",
+        "usar pierwszego dnia, następnego dnia, ostatniego dnia",
+        "usar po + locativo y przed + instrumental (po śniadaniu, przed powrotem)",
+        "valorar en pasado: podobał / podobała / podobało / podobały mi się",
+        "decir lo mejor y lo peor: najlepsze / najgorsze było…",
+        "pronunciar sordas las consonantes finales (Wrocław, Kraków, chleb)"
+      ]
+    }
+  ]
+}

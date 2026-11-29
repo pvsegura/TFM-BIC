@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-listen-first",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hicieron el primer día?",
+  "explanation": "Pierwszego dnia zwiedziliśmy Rynek i Ostrów Tumski. Wieczorem poszliśmy na pierogi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Visitaron el Rynek y Ostrów Tumski y cenaron pierogi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Fueron al Pabellón del Centenario."
+      },
+      {
+        "id": "opt-c",
+        "text": "Buscaron enanitos todo el día."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

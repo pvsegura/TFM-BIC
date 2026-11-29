@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-listen-train",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto duró el viaje en tren?",
+  "explanation": "Jechaliśmy prawie cztery godziny, ale było wygodnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Casi cuatro horas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una hora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ocho horas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-write-message",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 72,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Escribe un mensaje corto a una amiga desde un viaje: dónde estás, qué has hecho y qué te ha gustado más.",
+  "explanation": "Cześć! Jestem w… Dziś zwiedziłem / zwiedziłam… Wczoraj… Najbardziej podobał / podobała mi się…",
+  "configuration": {
+    "modelAnswer": "Cześć, Ola! Jestem w Krakowie z siostrą. Dziś rano zwiedziłyśmy Wawel, a po obiedzie spacerowałyśmy po Kazimierzu. Wczoraj byłyśmy w Wieliczce. Najbardziej podobała mi się kaplica z soli. Wracamy w niedzielę. Buziaki!",
+    "checklist": ["dónde estás", "qué has hecho", "valoración"],
+    "minWords": 25,
+    "maxWords": 80
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u3b-gap-po-przed",
+  "lessonId": "pl-es-a2-unit-3-trip",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Completa con po o przed.",
+  "explanation": "Po + locativo = después de; przed + instrumental = antes de.",
+  "configuration": {
+    "text": "___ śniadaniu poszliśmy na spacer, a ___ powrotem kupiliśmy pamiątki.",
+    "gaps": [
+      {
+        "accepted": ["Po"]
+      },
+      {
+        "accepted": ["przed"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
