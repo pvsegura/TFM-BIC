@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-listen-bike",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Marta kupiła dziś po południu?",
+  "explanation": "¡Y esta tarde me he comprado una bici!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rower."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nowy telefon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilety na koncert."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

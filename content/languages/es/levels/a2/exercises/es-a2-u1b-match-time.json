@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-match-time",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Połącz określenia czasu z tłumaczeniem.",
+  "explanation": "Wszystkie oznaczają okres, który jeszcze trwa.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "esta mañana",
+        "right": "dziś rano"
+      },
+      {
+        "left": "esta semana",
+        "right": "w tym tygodniu"
+      },
+      {
+        "left": "este año",
+        "right": "w tym roku"
+      },
+      {
+        "left": "últimamente",
+        "right": "ostatnio"
+      }
+    ]
+  }
+}

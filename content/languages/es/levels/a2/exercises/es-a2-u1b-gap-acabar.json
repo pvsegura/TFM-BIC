@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-gap-acabar",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij acabar de w czasie teraźniejszym.",
+  "explanation": "Acabo, acabas, acaba, acabamos, acabáis, acaban + de.",
+  "configuration": {
+    "text": "Yo ___ llegar. Marta ___ comprarse una bici. Los clientes ___ contestar.",
+    "gaps": [
+      {
+        "accepted": ["acabo de"]
+      },
+      {
+        "accepted": ["acaba de"]
+      },
+      {
+        "accepted": ["acaban de"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

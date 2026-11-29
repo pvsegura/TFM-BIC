@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-reading-meeting",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: na kiedy Ola zarezerwowała salę?",
+  "explanation": "He reservado la sala de reuniones para el lunes a las diez.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na poniedziałek na dziesiątą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na piątek na trzecią."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na wtorek na dziewiątą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

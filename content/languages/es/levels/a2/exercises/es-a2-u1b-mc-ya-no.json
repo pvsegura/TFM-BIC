@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-mc-ya-no",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Chcesz powiedzieć: „Jeszcze nie skończyłem raportu”. Co wybierasz?",
+  "explanation": "Todavía no (aún no) = jeszcze nie. Ya no = już nie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todavía no he terminado el informe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ya no he terminado el informe."
+      },
+      {
+        "id": "opt-c",
+        "text": "No todavía he terminado el informe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

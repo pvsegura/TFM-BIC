@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-listen-early",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola nie chce jechać za wcześnie?",
+  "explanation": "Este mes me he levantado a las seis casi todos los días.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W tym miesiącu prawie codziennie wstawała o szóstej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie lubi jeździć na rowerze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rano ma zebranie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

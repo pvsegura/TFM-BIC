@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-listen-dinner",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na którą Ola zarezerwowała kolację?",
+  "explanation": "Acabo de reservar mesa… para seis personas, a las nueve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na dziewiątą, dla sześciu osób."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na siódmą, dla czterech osób."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na drugą, dla sześciu osób."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

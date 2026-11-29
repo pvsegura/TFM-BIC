@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-gap-ya",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij ya albo todavía.",
+  "explanation": "Ya = już; todavía no = jeszcze nie.",
+  "configuration": {
+    "text": "—¿___ has enviado el correo? —Sí, ___ he enviado el correo. —¿Y el hotel? —___ no.",
+    "gaps": [
+      {
+        "accepted": ["Ya"]
+      },
+      {
+        "accepted": ["ya"]
+      },
+      {
+        "accepted": ["Todavía", "Aún"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-mc-jornada",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Co to jest jornada intensiva?",
+  "explanation": "Dzień pracy bez długiej przerwy na obiad, kończący się wcześniej, około trzeciej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzień pracy bez długiej przerwy, kończony wcześniej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nocna zmiana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dzień pełen zebrań."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

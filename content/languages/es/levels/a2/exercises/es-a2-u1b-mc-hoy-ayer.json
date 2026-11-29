@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-mc-hoy-ayer",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu Hiszpan użyje pretérito perfecto?",
+  "explanation": "Hoy, esta semana, este año → pretérito perfecto; ayer, el año pasado → inny czas przeszły (jednostka 2).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hoy … a las seis."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ayer … a las seis."
+      },
+      {
+        "id": "opt-c",
+        "text": "El verano pasado … a Polonia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

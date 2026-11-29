@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-listen-morning",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola zrobiła dziś rano?",
+  "explanation": "Esta mañana he reservado la sala de reuniones y he terminado la presentación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zarezerwowała salę i skończyła prezentację."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zarezerwowała hotel i stolik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wysłała fakturę i zadzwoniła do Gdańska."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-gap-reflexive",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasowniki zwrotne w pretérito perfecto.",
+  "explanation": "Zaimek przed haber: me he…, te has…, se ha…",
+  "configuration": {
+    "text": "Hoy ___ (yo, levantarse) a las seis. ¿___ (tú, ducharse) ya? Marta ___ (comprarse) una bici.",
+    "gaps": [
+      {
+        "accepted": ["me he levantado"]
+      },
+      {
+        "accepted": ["Te has duchado"]
+      },
+      {
+        "accepted": ["se ha comprado"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

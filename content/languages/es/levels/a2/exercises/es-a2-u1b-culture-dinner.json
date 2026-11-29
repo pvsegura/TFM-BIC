@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-culture-dinner",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: o której zwykle je się kolację w Hiszpanii?",
+  "explanation": "Między dziewiątą a dziesiątą wieczorem, w weekend nawet później.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Między 21:00 a 22:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około 18:00."
+      },
+      {
+        "id": "opt-c",
+        "text": "Około 16:00."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

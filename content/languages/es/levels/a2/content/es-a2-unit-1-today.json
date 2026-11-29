@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 15,
+  "unit": 1,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 1B. ¿Ya has terminado? — co dziś i w tym tygodniu zrobiłeś",
+  "description": "Mówisz, co już zrobiłeś, a czego jeszcze nie, i opowiadasz o dniu i tygodniu: ¿ya has enviado…?, todavía no, acabo de reservar, esta mañana he…, esta semana he trabajado mucho, me he levantado — pretérito perfecto z hoy, este i ya / todavía no.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Piątek w biurze i telefon od Marty" },
+    {
+      "type": "explanation",
+      "text": "Jest piątek, wpół do drugiej. W poniedziałek do firmy Oli przyjeżdżają klienci z Gdańska i szef, Luis, sprawdza z nią, co jest już gotowe. Wieczorem dzwoni do Oli koleżanka Marta. Za pierwszym razem posłuchaj, co Ola już zrobiła, a czego jeszcze nie. Za drugim zapisz, o której będzie kolacja z klientami i co kupiła Marta. Za trzecim wyłap słowa ya, todavía no, acabo de i określenia czasu: esta mañana, hoy, esta semana, este mes."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u1-office.png",
+      "alt": "Młoda kobieta przy biurku z laptopem pokazuje listę zadań szefowi w średnim wieku, który stoi obok z filiżanką kawy; przez okno wpada słońce."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Luis",
+          "text": "Ola, ¿tienes un momento? El lunes llegan los clientes de Gdańsk. ¿Cómo vamos?",
+          "translation": "Ola, masz chwilę? W poniedziałek przyjeżdżają klienci z Gdańska. Jak nam idzie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Bien. Esta mañana he reservado la sala de reuniones y he terminado la presentación.",
+          "translation": "Dobrze. Dziś rano zarezerwowałam salę konferencyjną i skończyłam prezentację."
+        },
+        {
+          "speaker": "Luis",
+          "text": "¡Genial! ¿Y ya has enviado el programa a los clientes?",
+          "translation": "Świetnie! A wysłałaś już program klientom?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, ya he enviado el programa y ya han contestado: todo perfecto.",
+          "translation": "Tak, już wysłałam program i już odpisali: wszystko w porządku."
+        },
+        {
+          "speaker": "Luis",
+          "text": "¿Has reservado el hotel?",
+          "translation": "Zarezerwowałaś hotel?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Todavía no. He llamado dos veces, pero siempre comunica. Ahora escribo un correo.",
+          "translation": "Jeszcze nie. Dzwoniłam dwa razy, ale ciągle jest zajęte. Zaraz napiszę maila."
+        },
+        {
+          "speaker": "Luis",
+          "text": "Vale. ¿Y la cena del lunes?",
+          "translation": "Dobrze. A poniedziałkowa kolacja?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Acabo de reservar mesa en un restaurante del puerto, para seis personas, a las nueve.",
+          "translation": "Właśnie zarezerwowałam stolik w restauracji w porcie, dla sześciu osób, na dziewiątą."
+        },
+        {
+          "speaker": "Luis",
+          "text": "¿A las nueve? Para unos polacos es un poco tarde, ¿no?",
+          "translation": "Na dziewiątą? Jak na Polaków to trochę późno, nie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, ¡en Polonia a las nueve ya hemos cenado! Pero así conocen el horario español.",
+          "translation": "Tak, w Polsce o dziewiątej już jesteśmy po kolacji! Ale przynajmniej poznają hiszpańskie godziny."
+        },
+        {
+          "speaker": "Luis",
+          "text": "Muy bien pensado. Hoy es viernes y tenemos jornada intensiva. ¿Has terminado por hoy?",
+          "translation": "Bardzo dobrze pomyślane. Dziś piątek i kończymy wcześniej. Skończyłaś już na dziś?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Casi. Solo me falta el hotel.",
+          "translation": "Prawie. Został mi tylko hotel."
+        },
+        {
+          "speaker": "Marta",
+          "text": "¡Hola, Ola! ¿Qué tal la semana?",
+          "translation": "Cześć, Ola! Jak minął tydzień?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Muy intensa. Esta semana he trabajado mucho, pero hoy he salido a las tres. ¿Y tú?",
+          "translation": "Bardzo intensywnie. W tym tygodniu dużo pracowałam, ale dziś wyszłam o trzeciej. A ty?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Yo he tenido una semana tranquila. ¡Y esta tarde me he comprado una bici!",
+          "translation": "Ja miałam spokojny tydzień. I dziś po południu kupiłam sobie rower!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Qué bien! ¿Ya has ido en bici por el Turia?",
+          "translation": "Super! Jeździłaś już rowerem po parku Turia?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Todavía no. Acabo de llegar a casa con ella. ¿Vamos mañana por la mañana?",
+          "translation": "Jeszcze nie. Dopiero co wróciłam z nim do domu. Pojedziemy jutro rano?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Vale! Pero no muy temprano: este mes me he levantado a las seis casi todos los días.",
+          "translation": "Dobra! Ale nie za wcześnie: w tym miesiącu prawie codziennie wstawałam o szóstej."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Zadania w pracy i określenia czasu" },
+    {
+      "type": "table",
+      "caption": "W biurze: co trzeba zrobić",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["enviar un correo", "wysłać maila", "contestar (a un correo)", "odpowiedzieć, odpisać"],
+        [
+          "reservar una sala",
+          "zarezerwować salę",
+          "preparar una presentación",
+          "przygotować prezentację"
+        ],
+        ["llamar por teléfono", "zadzwonić", "comunica / está ocupado", "zajęte (telefon)"],
+        ["imprimir un documento", "wydrukować dokument", "firmar un contrato", "podpisać umowę"],
+        ["terminar un informe", "skończyć raport", "resolver un problema", "rozwiązać problem"],
+        ["la reunión", "zebranie, spotkanie", "el plazo", "termin (do kiedy)"],
+        [
+          "la jornada intensiva",
+          "skrócony dzień pracy (bez przerwy)",
+          "salir del trabajo",
+          "wyjść z pracy"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Czas, który jeszcze trwa",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["hoy / esta mañana / esta tarde", "dziś / dziś rano / dziś po południu"],
+        ["esta semana / este mes / este año", "w tym tygodniu / miesiącu / roku"],
+        ["últimamente", "ostatnio"],
+        ["ya", "już"],
+        ["todavía no / aún no", "jeszcze nie"],
+        ["acabo de + bezokolicznik", "właśnie, dopiero co (zrobiłem)"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — JORNADA pochodzi od łacińskiego diurnus (dzienny), jak francuskie „journée”: to dzień pracy. Jornada intensiva to dzień „skondensowany”: pracujesz bez długiej przerwy na obiad i wychodzisz wcześniej. PLAZO kojarz z „płacić do…”: to termin, do którego coś musi być gotowe. COMUNICA (telefon zajęty) brzmi dziwnie, ale pomyśl: linia „komunikuje się” z kimś innym, więc nie z tobą. A ACABAR to „skończyć”, więc acabo de llegar to dosłownie „kończę przychodzić” — przed chwilą przyszedłem."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Hoy, esta semana, ya, todavía no i acabar de"
+    },
+    {
+      "type": "explanation",
+      "text": "W jednostce 1A pretérito perfecto służyło do doświadczeń z całego życia. Drugie, bardzo częste zastosowanie w Hiszpanii: mówisz o tym, co się stało w okresie, który jeszcze trwa — dziś, dziś rano, w tym tygodniu, w tym miesiącu, w tym roku. Hoy he salido a las tres. Esta semana he trabajado mucho. Este año hemos viajado poco. Dzień, tydzień czy rok jeszcze się nie skończył, więc Hiszpan widzi to zdarzenie jako „blisko teraz”."
+    },
+    {
+      "type": "comparison",
+      "source": "Dziś wstałam o szóstej. Wczoraj wstałam o siódmej.",
+      "target": "Hoy me he levantado a las seis. Ayer me levanté a las siete.",
+      "note": "Po polsku obie formy są takie same (wstałam). Po hiszpańsku hoy (dzień trwa) → pretérito perfecto; ayer (dzień minął) → pretérito indefinido, który poznasz w jednostce 2."
+    },
+    {
+      "type": "explanation",
+      "text": "Ya (już) i todavía no albo aún no (jeszcze nie) to stali towarzysze pretérito perfecto, kiedy sprawdzasz listę zadań. ¿Ya has enviado el programa? — Sí, ya he enviado el programa. / No, todavía no. Ya stoi zwykle przed he; todavía no — przed he albo na końcu: Todavía no he reservado el hotel = No he reservado el hotel todavía."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Ya no he reservado el hotel. (chcesz powiedzieć „jeszcze nie”)",
+      "right": "Todavía no he reservado el hotel.",
+      "explanation": "Ya no znaczy „już nie” (coś się skończyło: Ya no trabajo aquí — już tu nie pracuję). „Jeszcze nie” to todavía no albo aún no."
+    },
+    {
+      "type": "explanation",
+      "text": "Acabar de + bezokolicznik mówi, że coś stało się przed chwilą. Uwaga: acabar odmieniasz w czasie teraźniejszym, choć po polsku mówisz w przeszłym. Acabo de reservar mesa (właśnie zarezerwowałam stolik), Marta acaba de llegar (Marta dopiero co przyszła), Acabamos de comer (właśnie zjedliśmy)."
+    },
+    {
+      "type": "table",
+      "caption": "Acabar de: właśnie, dopiero co",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Acabo de llegar.", "Właśnie przyszedłem / przyszłam."],
+        ["¿Acabas de despertarte?", "Dopiero co się obudziłeś?"],
+        ["El tren acaba de salir.", "Pociąg właśnie odjechał."],
+        ["Acabamos de comer.", "Właśnie zjedliśmy."],
+        ["Los clientes acaban de contestar.", "Klienci właśnie odpisali."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Acabé de llegar. / He acabado de llegar. / Acabo llegar.",
+      "right": "Acabo de llegar.",
+      "explanation": "W znaczeniu „właśnie” acabar de stoi w czasie teraźniejszym i zawsze z de. Acabé de comer znaczy co innego: „skończyłem jeść”."
+    },
+    {
+      "type": "explanation",
+      "text": "Czasowniki zwrotne w pretérito perfecto: zaimek (me, te, se, nos, os, se) stoi przed haber, nigdy między haber a imiesłowem. Me he levantado a las seis. ¿Te has duchado? Marta se ha comprado una bici. Poznaj też kolejne imiesłowy nieregularne, przydatne w pracy: resolver → resuelto, devolver → devuelto, descubrir → descubierto, imprimir → impreso (albo imprimido, obie formy są poprawne)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "He me levantado a las seis. / Ha se comprado una bici.",
+      "right": "Me he levantado a las seis. / Se ha comprado una bici.",
+      "explanation": "Zaimek zwrotny idzie przed całą formę: me he…, te has…, se ha… Blok haber + imiesłów zostaje nierozdzielny."
+    },
+    {
+      "type": "table",
+      "caption": "Twój dzień w pretérito perfecto",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Hoy me he levantado a las siete.", "Dziś wstałem o siódmej."],
+        ["Esta mañana he tenido una reunión.", "Dziś rano miałem zebranie."],
+        ["Hemos resuelto el problema.", "Rozwiązaliśmy problem."],
+        ["He impreso el contrato.", "Wydrukowałem umowę."],
+        ["Esta semana no he ido al gimnasio.", "W tym tygodniu nie chodziłem na siłownię."],
+        ["¿Qué has hecho hoy?", "Co dziś robiłeś?"]
+      ]
+    },
+    { "type": "section", "phase": "sound", "title": "Y i ll: ya, yo, llamar" },
+    {
+      "type": "explanation",
+      "text": "W większości Hiszpanii y i ll brzmią tak samo (to zjawisko nazywa się yeísmo): ya, yo, llamar, calle, ella. Ten dźwięk jest podobny do polskiego j, ale mocniejszy, z lekkim tarciem — na początku zdania i po n czy l zbliża się nawet do [dź]: ¡Ya! ¿Yo? un yogur, el llavero. Nie mów go zbyt miękko jak polskie „ja”. W Argentynie i Urugwaju usłyszysz zupełnie inną wymowę: ya jak [sza], yo jak [szo]. Uwaga też na akcent: to-da-VÍ-a (cztery sylaby), a-ÚN."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Słowo", "Wymowa (Hiszpania)", "Uwaga"],
+      "rows": [
+        ["ya", "[ja] z tarciem", "mocniej niż polskie „ja”"],
+        ["llamar", "[jamár]", "ll = y"],
+        ["¡Yo!", "[dżo] / [jo]", "na początku po pauzie mocniej"],
+        ["todavía", "[todabía]", "akcent na í, cztery sylaby"],
+        ["aún", "[aún]", "dwie sylaby: a-ún"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Praca po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Correo del viernes",
+      "paragraphs": [
+        "Hola, Luis: Te escribo un resumen de la semana. Esta semana he terminado el informe para los clientes de Gdańsk y he preparado la presentación del lunes. También he resuelto el problema con las facturas de octubre.",
+        "Esta mañana he reservado la sala de reuniones para el lunes a las diez y acabo de reservar mesa para la cena. El programa ya está enviado y los clientes ya han contestado.",
+        "Todavía no he reservado el hotel: he llamado dos veces, pero el teléfono siempre comunica. Ahora mismo escribo un correo al hotel y el lunes te confirmo.",
+        "¡Buen fin de semana! Ola"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Wiele hiszpańskich firm ma latem, a często też w piątki, jornada intensiva: pracuje się od rana bez długiej przerwy i kończy około trzeciej. W pozostałe dni wiele osób ma przerwę na obiad (la comida) między drugą a czwartą, a z pracy wychodzi o szóstej albo siódmej.",
+        "Godziny posiłków są w Hiszpanii później niż w Polsce: obiad około drugiej, kolacja między dziewiątą a dziesiątą wieczorem, w weekend nawet później. Restauracje często otwierają kuchnię na kolację dopiero o ósmej lub wpół do dziewiątej.",
+        "W wielu hiszpańskich biurach mówi się do szefa na ty (tutear) i po imieniu, także w mailach: Hola, Luis. Usted słyszy się częściej w kontaktach z klientami, w urzędach i z osobami starszymi.",
+        "Puente (most) to długi weekend: gdy święto wypada we wtorek albo w czwartek, wiele osób bierze wolny poniedziałek lub piątek i robi sobie cztery dni wolnego."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: podsumowanie tygodnia" },
+    {
+      "type": "mission",
+      "title": "Opowiedz, co już zrobiłeś, a czego jeszcze nie",
+      "steps": [
+        "Zrób listę pięciu zadań z twojego tygodnia (w pracy, na studiach albo w domu).",
+        "Przy każdym napisz, czy już je zrobiłeś (Ya he…), czy jeszcze nie (Todavía no he…).",
+        "Opowiedz o dzisiejszym dniu z określeniami czasu: esta mañana he…, hoy me he levantado…, esta tarde…",
+        "Dodaj dwie rzeczy, które stały się przed chwilą: Acabo de…",
+        "Napisz krótki mail do szefa albo koleżanki jak Ola: Esta semana he…, todavía no he…",
+        "Nagraj podsumowanie i sprawdź wymowę ya, llamar i todavía."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Ya has enviado el programa?",
+          "translation": "Wysłałeś / wysłałaś już program?"
+        },
+        {
+          "text": "Sí, ya he enviado el programa.",
+          "translation": "Tak, już wysłałem / wysłałam program."
+        },
+        {
+          "text": "Todavía no he reservado el hotel.",
+          "translation": "Jeszcze nie zarezerwowałem / zarezerwowałam hotelu."
+        },
+        {
+          "text": "Acabo de reservar mesa.",
+          "translation": "Właśnie zarezerwowałem / zarezerwowałam stolik."
+        },
+        {
+          "text": "Esta semana he trabajado mucho.",
+          "translation": "W tym tygodniu dużo pracowałem / pracowałam."
+        },
+        {
+          "text": "Hoy me he levantado a las seis.",
+          "translation": "Dziś wstałem / wstałam o szóstej."
+        },
+        { "text": "¿Qué has hecho hoy?", "translation": "Co dziś robiłeś / robiłaś?" },
+        { "text": "Solo me falta el hotel.", "translation": "Został mi tylko hotel." }
+      ],
+      "canDo": [
+        "powiedzieć, co zrobiłeś dziś, w tym tygodniu i w tym roku (pretérito perfecto)",
+        "sprawdzić listę zadań z ya i todavía no / aún no",
+        "odróżnić todavía no (jeszcze nie) od ya no (już nie)",
+        "powiedzieć, co stało się przed chwilą: acabo de + bezokolicznik",
+        "użyć czasowników zwrotnych w pretérito perfecto (me he levantado)",
+        "wymówić y i ll po hiszpańsku"
+      ]
+    }
+  ]
+}

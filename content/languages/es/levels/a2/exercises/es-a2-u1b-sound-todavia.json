@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-sound-todavia",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 640,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab ma todavía i gdzie jest akcent?",
+  "explanation": "To-da-ví-a: cztery sylaby, akcent na í.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cztery, akcent na í."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzy, akcent na da."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzy, akcent na to."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-culture-puente",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co to jest puente?",
+  "explanation": "Długi weekend: święto we wtorek albo czwartek i wolny dzień pomiędzy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Długi weekend między świętem a weekendem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Most nad rzeką w Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przerwa na kawę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

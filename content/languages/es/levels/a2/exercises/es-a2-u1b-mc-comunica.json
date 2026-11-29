@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-mc-comunica",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Dzwonisz, a w słuchawce słyszysz sygnał zajętości. Co mówisz?",
+  "explanation": "Comunica albo está ocupado: linia jest zajęta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Comunica."
+      },
+      {
+        "id": "opt-b",
+        "text": "Contesta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Firma."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

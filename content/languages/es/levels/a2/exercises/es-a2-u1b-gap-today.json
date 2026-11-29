@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-gap-today",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij pretérito perfecto (czas, który jeszcze trwa).",
+  "explanation": "Hoy, esta mañana, esta semana → he + imiesłów.",
+  "configuration": {
+    "text": "Hoy ___ (yo, salir) a las tres. Esta semana ___ (nosotros, trabajar) mucho. Esta mañana Luis ___ (tener) una reunión.",
+    "gaps": [
+      {
+        "accepted": ["he salido"]
+      },
+      {
+        "accepted": ["hemos trabajado"]
+      },
+      {
+        "accepted": ["ha tenido"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-order-reflexive",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 42,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Dziś wstałam o siódmej.",
+  "explanation": "Hoy + me he levantado + a las siete.",
+  "configuration": {
+    "items": ["Hoy", "me", "he levantado", "a las siete."],
+    "joiner": " "
+  }
+}

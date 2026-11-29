@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-sound-argentina",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Jak ya brzmi w Argentynie?",
+  "explanation": "W Argentynie i Urugwaju y i ll brzmią jak [sz]: ya [sza].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[sza]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[ja]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[la]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

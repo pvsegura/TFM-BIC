@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1b-mc-acabar",
+  "lessonId": "es-a2-unit-1-today",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie znaczy „Pociąg właśnie odjechał”?",
+  "explanation": "Acabar de + bezokolicznik w czasie teraźniejszym = przed chwilą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El tren acaba de salir."
+      },
+      {
+        "id": "opt-b",
+        "text": "El tren acabó de salir."
+      },
+      {
+        "id": "opt-c",
+        "text": "El tren acaba salir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
