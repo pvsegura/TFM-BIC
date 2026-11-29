@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-gap-events",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij zdarzenia w indefinido.",
+  "explanation": "Zdarzenia, które popychają historię → indefinido.",
+  "configuration": {
+    "text": "Mi padre ___ (sentarse) en un banco, ___ (perder) la cartera y un vigilante se la ___ (devolver).",
+    "gaps": [
+      {
+        "accepted": ["se sentó"]
+      },
+      {
+        "accepted": ["perdió"]
+      },
+      {
+        "accepted": ["devolvió"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

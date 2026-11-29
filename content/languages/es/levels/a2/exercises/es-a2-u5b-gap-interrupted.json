@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-gap-interrupted",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: czynność w toku przerwana zdarzeniem.",
+  "explanation": "Imperfecto (tło) + cuando + indefinido (zdarzenie).",
+  "configuration": {
+    "text": "___ (nosotros, estar) en el palacio cuando mi padre ___ (buscar) la cartera.",
+    "gaps": [
+      {
+        "accepted": ["Estábamos"]
+      },
+      {
+        "accepted": ["buscó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-mc-objetos",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Gdzie w hiszpańskim mieście szukasz zgubionego portfela?",
+  "explanation": "W biurze rzeczy znalezionych: la oficina de objetos perdidos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la oficina de objetos perdidos."
+      },
+      {
+        "id": "opt-b",
+        "text": "En la oficina de turismo."
+      },
+      {
+        "id": "opt-c",
+        "text": "En correos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

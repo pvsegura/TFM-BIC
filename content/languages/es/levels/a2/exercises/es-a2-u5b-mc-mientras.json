@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-mc-mientras",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Po mientras — czynność w toku: imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mientras mi madre hacía fotos, mi padre perdió la cartera."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mientras mi madre hizo fotos, mi padre perdió la cartera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mientras mi madre hacía fotos, mi padre perdía la cartera de repente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

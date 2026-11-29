@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-listen-mother",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robiła mama, kiedy tata odpoczywał?",
+  "explanation": "Mientras mi madre hacía fotos en los jardines…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Robiła zdjęcia w ogrodach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupowała bilety."
+      },
+      {
+        "id": "opt-c",
+        "text": "Piła kawę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

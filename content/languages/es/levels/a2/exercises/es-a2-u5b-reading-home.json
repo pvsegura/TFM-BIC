@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-reading-home",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jak autorka wróciła do domu?",
+  "explanation": "Volví a casa andando, una hora y media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pieszo, półtorej godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Taksówką."
+      },
+      {
+        "id": "opt-c",
+        "text": "Metrem, po godzinie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

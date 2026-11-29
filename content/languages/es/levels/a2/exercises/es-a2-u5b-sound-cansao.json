@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-sound-cansao",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz [cansao]. Jakie słowo to jest?",
+  "explanation": "Cansado: d między samogłoskami często znika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cansado"
+      },
+      {
+        "id": "opt-b",
+        "text": "casado"
+      },
+      {
+        "id": "opt-c",
+        "text": "canción"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

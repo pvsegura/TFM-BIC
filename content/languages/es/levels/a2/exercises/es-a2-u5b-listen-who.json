@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-listen-who",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto znalazł portfel?",
+  "explanation": "Una turista japonesa la encontró y la llevó a la entrada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Turystka z Japonii."
+      },
+      {
+        "id": "opt-b",
+        "text": "Strażnik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mama Oli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

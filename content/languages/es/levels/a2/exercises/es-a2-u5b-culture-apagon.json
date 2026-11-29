@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-culture-apagon",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co wydarzyło się 28 kwietnia 2025 roku?",
+  "explanation": "Niemal cały Półwysep Iberyjski został bez prądu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wielka awaria prądu w Hiszpanii i Portugalii."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzęsienie ziemi w Granadzie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Strajk metra w Madrycie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

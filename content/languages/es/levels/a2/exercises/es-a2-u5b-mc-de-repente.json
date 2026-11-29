@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-mc-de-repente",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "De repente wprowadza nagłe zdarzenie: indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De repente sonó el teléfono."
+      },
+      {
+        "id": "opt-b",
+        "text": "De repente sonaba el teléfono."
+      },
+      {
+        "id": "opt-c",
+        "text": "De repente ha sonado el teléfono ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

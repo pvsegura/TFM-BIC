@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-mc-vigilante",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Z jakim polskim słowem łączy się vigilante?",
+  "explanation": "Z „wigilią”: łacińskie vigilare — czuwać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z wigilią."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z wilgocią."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z wiolonczelą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

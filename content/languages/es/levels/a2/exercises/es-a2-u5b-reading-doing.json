@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-reading-doing",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co robiła autorka, kiedy zgasło światło?",
+  "explanation": "Yo estaba en la oficina… y escribía un correo importante.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pisała ważnego maila w biurze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jechała metrem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jadła obiad w domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

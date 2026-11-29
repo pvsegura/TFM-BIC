@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-gap-background",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij tło w imperfecto.",
+  "explanation": "Pogoda, miejsce, stan → imperfecto.",
+  "configuration": {
+    "text": "Aquel día ___ (hacer) mucho frío, el cielo ___ (estar) azul y ___ (haber) nieve en las montañas.",
+    "gaps": [
+      {
+        "accepted": ["hacía"]
+      },
+      {
+        "accepted": ["estaba"]
+      },
+      {
+        "accepted": ["había"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

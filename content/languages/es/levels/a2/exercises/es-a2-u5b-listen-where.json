@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-listen-where",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie byli, kiedy tata zauważył, że nie ma portfela?",
+  "explanation": "Estábamos en el palacio cuando mi padre buscó la cartera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W pałacu."
+      },
+      {
+        "id": "opt-b",
+        "text": "W ogrodzie."
+      },
+      {
+        "id": "opt-c",
+        "text": "W kawiarni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

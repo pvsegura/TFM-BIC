@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-gap-gerund",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij estaba + gerundio.",
+  "explanation": "Estaba + gerundio = właśnie coś robiłem, kiedy…",
+  "configuration": {
+    "text": "Mi madre ___ ___ (hacer) fotos cuando empezó a nevar.",
+    "gaps": [
+      {
+        "accepted": ["estaba"]
+      },
+      {
+        "accepted": ["haciendo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

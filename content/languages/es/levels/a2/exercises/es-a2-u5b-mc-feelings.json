@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-mc-feelings",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Nagła zmiana stanu: „Tata zbladł.” Co wybierasz?",
+  "explanation": "Nagła zmiana → indefinido: se puso blanco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mi padre se puso blanco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mi padre se ponía blanco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mi padre estaba poniéndose blanco siempre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

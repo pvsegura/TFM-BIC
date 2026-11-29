@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-sound-estas",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "W Andaluzji słyszysz [kómo ehtá]. Co to znaczy?",
+  "explanation": "To ¿cómo estás? z przydechowym s.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cómo estás?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cómo está él?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cómo te llamas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-mc-estar",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "„Ławka była pusta.” Co wybierasz?",
+  "explanation": "Stan → estar: el banco estaba vacío.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El banco estaba vacío."
+      },
+      {
+        "id": "opt-b",
+        "text": "El banco era vacío."
+      },
+      {
+        "id": "opt-c",
+        "text": "El banco estuvo vacío siempre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

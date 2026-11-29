@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-listen-inside",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co było w portfelu?",
+  "explanation": "Tenía dentro el dinero, las tarjetas y el pasaporte.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pieniądze, karty i paszport."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bilety i zdjęcia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko pieniądze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

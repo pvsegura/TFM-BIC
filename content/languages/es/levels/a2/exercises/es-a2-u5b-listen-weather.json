@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u5b-listen-weather",
+  "lessonId": "es-a2-unit-5-what-happened",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka była pogoda w Alhambrze?",
+  "explanation": "Hacía muchísimo frío, pero el cielo estaba azul y había nieve en Sierra Nevada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bardzo zimno, ale słonecznie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Padał deszcz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Było gorąco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
