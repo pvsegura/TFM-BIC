@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-reading-paella",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 36,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: gdzie narodziła się paella walencka?",
+  "explanation": "Allí nació la paella valenciana: en la Albufera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nad Albuferą, jeziorem koło Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "W Madrycie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na Wyspach Kanaryjskich."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

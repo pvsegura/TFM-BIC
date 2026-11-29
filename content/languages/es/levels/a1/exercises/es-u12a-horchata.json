@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-horchata",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 390,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Czym jest horchata?",
+  "explanation": "Zimny napój z cibory (chufa), typowy dla Walencji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zimnym napojem z Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rodzajem paelli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Świętem w marcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

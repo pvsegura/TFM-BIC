@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-reading-artes",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 37,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co jest w Mieście Sztuki i Nauki?",
+  "explanation": "Un museo, un acuario y un cine.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Muzeum, akwarium i kino."
+      },
+      {
+        "id": "opt-b",
+        "text": "Targ i dworzec."
+      },
+      {
+        "id": "opt-c",
+        "text": "Plaża i port."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

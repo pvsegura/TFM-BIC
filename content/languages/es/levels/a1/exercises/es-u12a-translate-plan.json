@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-translate-plan",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 46,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: W sobotę pojedziemy rowerami na plażę.",
+  "explanation": "El sábado vamos a ir en bici a la playa.",
+  "configuration": {
+    "acceptedAnswers": [
+      "El sábado vamos a ir en bici a la playa.",
+      "El sábado vamos en bici a la playa.",
+      "El sábado vamos a ir a la playa en bici."
+    ],
+    "caseSensitive": false
+  }
+}

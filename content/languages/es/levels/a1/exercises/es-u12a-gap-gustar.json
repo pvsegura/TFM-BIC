@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-gap-gustar",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą czasownika (zgoda z rzeczą).",
+  "explanation": "Encanta (la paella), gustan (los museos), duelen (los pies).",
+  "configuration": {
+    "text": "Me ___ (encantar) la paella, me ___ (gustar) los museos y, después del paseo, me ___ (doler) los pies.",
+    "gaps": [
+      {
+        "accepted": ["encanta"]
+      },
+      {
+        "accepted": ["gustan"]
+      },
+      {
+        "accepted": ["duelen"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-listen-price",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile kosztuje pokój?",
+  "explanation": "Son setenta euros por noche.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "70 euro za noc."
+      },
+      {
+        "id": "opt-b",
+        "text": "17 euro za noc."
+      },
+      {
+        "id": "opt-c",
+        "text": "70 euro za cały weekend."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

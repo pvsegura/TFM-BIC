@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-translate-fancy",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 44,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (do kolegi): Masz ochotę zjeść paellę?",
+  "explanation": "¿Te apetece comer una paella?",
+  "configuration": {
+    "acceptedAnswers": [
+      "¿Te apetece comer una paella?",
+      "¿Te apetece comer paella?",
+      "¿Te apetece una paella?"
+    ],
+    "caseSensitive": false
+  }
+}

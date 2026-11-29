@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-apetece",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 400,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 23,
+    "phase": "structure"
+  },
+  "prompt": "Jak zaproponujesz koledze wyjście do kina?",
+  "explanation": "¿Te apetece + bezokolicznik?, bez przyimka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Te apetece ir al cine?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Te apetece de ir al cine?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Tú apeteces ir al cine?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

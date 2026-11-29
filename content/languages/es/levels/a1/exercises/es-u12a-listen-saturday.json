@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-listen-saturday",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robią w sobotę rano?",
+  "explanation": "Vamos al Mercado Central y luego comemos una paella en la Albufera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Idą na targ, a potem jedzą paellę nad Albuferą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Idą na plażę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zwiedzają muzeum."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

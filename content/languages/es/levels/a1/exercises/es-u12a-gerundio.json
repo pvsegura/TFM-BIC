@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-gerundio",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 29,
+    "phase": "structure"
+  },
+  "prompt": "Ola dzwoni, a ty właśnie się pakujesz. Co mówisz?",
+  "explanation": "Właśnie teraz: estar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estoy haciendo la maleta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Voy a hacer la maleta ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hago la maleta mañana siempre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

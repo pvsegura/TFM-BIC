@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-listen-arrival",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy i czym Marek przyjeżdża do Walencji?",
+  "explanation": "Llego en tren a las nueve de la noche.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pociągiem o 21:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "Samolotem o 9:00."
+      },
+      {
+        "id": "opt-c",
+        "text": "Autobusem o 19:00."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

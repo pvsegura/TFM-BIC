@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-match-hotel",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "matching",
+  "status": "published",
+  "order": 370,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Połącz słowa z tłumaczeniem.",
+  "explanation": "Exterior = od ulicy; habitación doble = pokój dwuosobowy.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "la habitación doble",
+        "right": "pokój dwuosobowy"
+      },
+      {
+        "left": "exterior",
+        "right": "od ulicy"
+      },
+      {
+        "left": "la llave",
+        "right": "klucz"
+      },
+      {
+        "left": "el ascensor",
+        "right": "winda"
+      },
+      {
+        "left": "el desayuno incluido",
+        "right": "śniadanie wliczone"
+      },
+      {
+        "left": "dejar la habitación",
+        "right": "wymeldować się"
+      }
+    ]
+  }
+}

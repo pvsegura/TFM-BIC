@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-translate-breakfast",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 43,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Czy śniadanie jest wliczone?",
+  "explanation": "¿Está incluido el desayuno?",
+  "configuration": {
+    "acceptedAnswers": ["¿Está incluido el desayuno?", "¿El desayuno está incluido?"],
+    "caseSensitive": false
+  }
+}

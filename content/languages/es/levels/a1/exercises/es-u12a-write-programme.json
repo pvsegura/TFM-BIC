@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-write-programme",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 47,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Zadanie końcowe: napisz program weekendu w hiszpańskim mieście dla znajomego z Polski: hotel (pokój, cena), pogoda, plan na sobotę i niedzielę (godziny, miejsca, transport, jedzenie) i co trzeba zabrać.",
+  "explanation": "Sprawdź: el hotel está… / es…, va a hacer…, el sábado vamos a…, a las…, en bici / en metro, te apetece…, trae…",
+  "configuration": {
+    "modelAnswer": "¡Hola, Kasia! Ya tengo el plan. El hotel está en el centro, cerca de la estación: es una habitación doble con desayuno, ochenta euros por noche. Va a hacer sol y veintidós grados. El sábado a las diez vamos al Mercado Central y a las dos comemos una paella en la Albufera. Por la tarde vamos en bici a la Ciudad de las Artes y las Ciencias. El domingo, playa y una horchata. ¡Trae un jersey para la noche!",
+    "checklist": ["hotel", "pogoda", "sobota", "niedziela", "co zabrać"],
+    "minWords": 50,
+    "maxWords": 150
+  }
+}

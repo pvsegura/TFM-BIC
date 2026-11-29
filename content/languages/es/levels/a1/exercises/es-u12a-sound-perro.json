@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-sound-perro",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 34,
+    "phase": "sound"
+  },
+  "prompt": "Które słowo ma mocne, wibrujące rr?",
+  "explanation": "Rr w środku i r na początku słowa — kilka uderzeń języka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "perro"
+      },
+      {
+        "id": "opt-b",
+        "text": "pero"
+      },
+      {
+        "id": "opt-c",
+        "text": "caro"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

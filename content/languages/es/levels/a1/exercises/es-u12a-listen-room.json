@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-listen-room",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki pokój rezerwuje Marek?",
+  "explanation": "Una habitación individual, exterior, con balcón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jednoosobowy od ulicy, z balkonem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwuosobowy z widokiem na morze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jednoosobowy od podwórza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

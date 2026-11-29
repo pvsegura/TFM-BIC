@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-usted",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 30,
+    "phase": "structure"
+  },
+  "prompt": "Recepcjonistka mówi do gościa (usted), jak dojść do hotelu. Które zdanie pasuje?",
+  "explanation": "Usted: salga, cruce, siga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Salga de la estación y siga todo recto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sal de la estación y sigue todo recto, señor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sale de la estación y sigue recto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

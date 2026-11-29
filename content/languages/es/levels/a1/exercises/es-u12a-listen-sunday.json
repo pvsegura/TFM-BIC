@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-listen-sunday",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola radzi Markowi zabrać?",
+  "explanation": "Trae un jersey: por la noche hace fresco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sweter, bo wieczorem jest chłodno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Parasol, bo będzie padać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Krem z filtrem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

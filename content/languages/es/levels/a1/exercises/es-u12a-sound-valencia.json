@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-sound-valencia",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 33,
+    "phase": "sound"
+  },
+  "prompt": "Jak w Madrycie wymawia się Valencia?",
+  "explanation": "V jak b, c przed i jak angielskie th.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[ba-LEN-θja]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[wa-LEN-cja]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[va-len-SI-a]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

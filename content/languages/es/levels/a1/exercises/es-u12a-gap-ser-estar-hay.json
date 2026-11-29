@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-gap-ser-estar-hay",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 26,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij es, está, hay albo tiene.",
+  "explanation": "Cecha → es; miejsce → está; istnienie → hay; posiadanie → tiene.",
+  "configuration": {
+    "text": "El hotel ___ muy bonito, ___ cerca de la estación, ___ un mercado al lado y la habitación ___ balcón.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["hay"]
+      },
+      {
+        "accepted": ["tiene"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

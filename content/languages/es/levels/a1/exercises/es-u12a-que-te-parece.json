@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-que-te-parece",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 25,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: ¿Qué te parece si ___ a la playa el domingo?",
+  "explanation": "Po ¿qué te parece si…? czas teraźniejszy: vamos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "vamos"
+      },
+      {
+        "id": "opt-b",
+        "text": "ir"
+      },
+      {
+        "id": "opt-c",
+        "text": "vamos a ir de"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

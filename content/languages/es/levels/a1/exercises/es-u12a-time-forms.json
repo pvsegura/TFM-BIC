@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-time-forms",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 28,
+    "phase": "structure"
+  },
+  "prompt": "Która forma pasuje do zdania „Jutro będzie padać”?",
+  "explanation": "Przewidywanie: ir a + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mañana va a llover."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mañana está lloviendo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mañana llueve ahora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

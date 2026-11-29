@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-u12a-apetecen",
+  "lessonId": "es-unit-12-review",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: ¿Os ___ unas tapas?",
+  "explanation": "Apetecer jak gustar: unas tapas (l.mn.) → apetecen.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "apetecen"
+      },
+      {
+        "id": "opt-b",
+        "text": "apetece"
+      },
+      {
+        "id": "opt-c",
+        "text": "apetecéis"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -8,80 +8,334 @@
   "order": 210,
   "unit": 12,
   "instructionLanguage": "pl",
-  "title": "Jednostka 12. Powtórka i sprawdzian A1",
-  "description": "Zadanie końcowe: planujesz weekend w Hiszpanii i sprawdzasz wszystko, czego nauczyłeś się na poziomie A1.",
+  "title": "Jednostka 12. Un fin de semana en Valencia — zadanie końcowe A1",
+  "description": "Rezerwujesz hotel, proponujesz plany i organizujesz weekend w Hiszpanii, używając wszystkiego z poziomu A1: quería reservar una habitación, ¿está incluido el desayuno?, ¿te apetece…?, ¿qué te parece si…?, ser / estar / hay / tener, gustar, ir a, tryb rozkazujący.",
   "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Weekend w Walencji" },
     {
       "type": "explanation",
-      "text": "Gratulacje — to ostatnia jednostka poziomu A1. Zadanie końcowe (Mów i pisz): zaplanuj weekend w Walencji. Musisz się przedstawić, zapytać o drogę, zamówić w restauracji, kupić coś, powiedzieć, co lubisz, i poradzić sobie, gdy coś cię boli. Wszystkie te elementy znasz z poprzednich jednostek."
+      "text": "Gratulacje — to ostatnia jednostka poziomu A1. Marek przyjeżdża na weekend do Walencji, gdzie mieszka Ola. Najpierw dzwoni do hotelu, żeby zarezerwować pokój, a potem Ola proponuje mu plan na sobotę i niedzielę. Za pierwszym razem posłuchaj, jaki pokój rezerwuje Marek i ile płaci. Za drugim zapisz plan weekendu dzień po dniu. Za trzecim wyłap struktury z całego A1: deletreo (literowanie), imperativo, ir a, gustar, el tiempo."
     },
     {
-      "type": "explanation",
-      "text": "Mapa A1 — najważniejsze struktury: ser/estar (kim jesteś vs. stan i miejsce), tener (wiek, objawy), hay/está (istnienie vs. położenie), gustar/doler (zgoda z rzeczą), czasowniki zwrotne (me levanto), ir a + bezokolicznik (plany), porównania (más… que), tryb rozkazujący na co dzień (gira, sigue)."
-    },
-    {
-      "type": "example",
-      "text": "Soy Marta, soy de Polonia y estoy de vacaciones en Valencia.",
-      "translation": "Jestem Marta, jestem z Polski i jestem na wakacjach w Walencji.",
-      "note": "ser — pochodzenie; estar — sytuacja w tej chwili."
-    },
-    {
-      "type": "example",
-      "text": "¿Hay un restaurante típico por aquí? ¿Dónde está?",
-      "translation": "Czy jest tu jakaś typowa restauracja? Gdzie jest?"
-    },
-    {
-      "type": "example",
-      "text": "Me encanta la paella, pero no me gustan los mariscos.",
-      "translation": "Uwielbiam paellę, ale nie lubię owoców morza."
-    },
-    {
-      "type": "example",
-      "text": "Mañana voy a visitar la Ciudad de las Artes y las Ciencias.",
-      "translation": "Jutro zwiedzę Miasto Sztuki i Nauki."
-    },
-    {
-      "type": "explanation",
-      "text": "Najczęstsze błędy Polaków na A1 — sprawdź się: soy cansado → estoy cansado; soy treinta años → tengo treinta años; hay la farmacia → hay una farmacia / la farmacia está; me gusta los libros → me gustan los libros; me duele mi cabeza → me duele la cabeza; hace frío ✓, ale tengo frío (nie estoy frío)."
+      "type": "image",
+      "asset": "a1-u12-valencia.png",
+      "alt": "Dwoje młodych ludzi jedzie na rowerach przez park pełen palm, a w tle widać nowoczesne, białe budynki o futurystycznych kształtach."
     },
     {
       "type": "dialogue",
       "lines": [
         {
           "speaker": "Recepcionista",
-          "text": "Bienvenida a Valencia. ¿Qué va a hacer este fin de semana?",
-          "translation": "Witamy w Walencji. Co będzie Pani robić w ten weekend?"
+          "text": "Hotel Palmera, buenas tardes. ¿En qué puedo ayudarle?",
+          "translation": "Hotel Palmera, dzień dobry. W czym mogę pomóc?"
         },
         {
-          "speaker": "Marta",
-          "text": "Voy a ver el centro y la playa. ¿Cómo llego a la playa?",
-          "translation": "Zobaczę centrum i plażę. Jak dojadę na plażę?"
-        },
-        {
-          "speaker": "Recepcionista",
-          "text": "Tome el autobús diecinueve. La parada está enfrente del hotel.",
-          "translation": "Proszę wsiąść do autobusu dziewiętnaście. Przystanek jest naprzeciwko hotelu."
-        },
-        {
-          "speaker": "Marta",
-          "text": "¿Y hay un buen restaurante cerca de la playa?",
-          "translation": "A czy jest jakaś dobra restauracja blisko plaży?"
+          "speaker": "Marek",
+          "text": "Buenas tardes. Quería reservar una habitación individual para el fin de semana, del viernes al domingo.",
+          "translation": "Dzień dobry. Chciałbym zarezerwować pokój jednoosobowy na weekend, od piątku do niedzieli."
         },
         {
           "speaker": "Recepcionista",
-          "text": "Sí, hay muchos. Le recomiendo La Pepica: la paella es mejor que en el centro.",
-          "translation": "Tak, jest ich wiele. Polecam La Pepica: paella jest lepsza niż w centrum."
+          "text": "Un momento… Sí, tenemos una habitación exterior con balcón. Son setenta euros por noche.",
+          "translation": "Chwileczkę… Tak, mamy pokój od ulicy z balkonem. Kosztuje siedemdziesiąt euro za noc."
         },
         {
-          "speaker": "Marta",
-          "text": "¡Perfecto, muchas gracias!",
-          "translation": "Świetnie, bardzo dziękuję!"
+          "speaker": "Marek",
+          "text": "Perfecto. ¿Está incluido el desayuno?",
+          "translation": "Świetnie. Czy śniadanie jest wliczone?"
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Sí, está incluido; se sirve de siete a diez y media. ¿A nombre de quién hago la reserva?",
+          "translation": "Tak, jest wliczone; podaje się je od siódmej do wpół do jedenastej. Na czyje nazwisko robię rezerwację?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "De Marek Nowak. Nowak se escribe ene, o, uve doble, a, ka.",
+          "translation": "Na Marek Nowak. Nowak pisze się: N, O, W, A, K."
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "Muy bien, señor Nowak. ¿A qué hora va a llegar el viernes?",
+          "translation": "Dobrze, panie Nowak. O której przyjedzie pan w piątek?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Llego en tren a las nueve de la noche. ¿El hotel está lejos de la estación?",
+          "translation": "Przyjeżdżam pociągiem o dziewiątej wieczorem. Czy hotel jest daleko od dworca?"
+        },
+        {
+          "speaker": "Recepcionista",
+          "text": "No, está muy cerca. Salga de la estación, cruce la plaza y siga todo recto cinco minutos.",
+          "translation": "Nie, jest bardzo blisko. Proszę wyjść z dworca, przejść przez plac i iść prosto pięć minut."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Marek! ¿Ya tienes hotel? Mira, te propongo un plan: el sábado por la mañana vamos al Mercado Central y luego comemos una paella en la Albufera. ¿Te apetece?",
+          "translation": "Marek! Masz już hotel? Słuchaj, proponuję ci plan: w sobotę rano idziemy na Mercado Central, a potem jemy paellę nad Albuferą. Masz ochotę?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "¡Me encanta la idea! ¿Y qué tiempo va a hacer?",
+          "translation": "Bardzo mi się podoba ten pomysł! A jaka będzie pogoda?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Va a hacer sol y veinte grados. ¿Qué te parece si por la tarde vamos en bici a la Ciudad de las Artes y las Ciencias?",
+          "translation": "Będzie słońce i dwadzieścia stopni. Co powiesz na to, żebyśmy po południu pojechali rowerami do Miasta Sztuki i Nauki?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Genial. ¿Y el domingo?",
+          "translation": "Super. A w niedzielę?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Playa, paseo y una horchata con fartons. Pero trae un jersey: por la noche hace fresco.",
+          "translation": "Plaża, spacer i horchata z fartonami. Ale weź sweter: wieczorem jest chłodno."
+        },
+        {
+          "speaker": "Marek",
+          "text": "¡Vale! Tengo muchas ganas de verte. ¡Hasta el viernes!",
+          "translation": "Dobra! Nie mogę się doczekać, żeby cię zobaczyć. Do piątku!"
         }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Hotel i plany na weekend" },
+    {
+      "type": "table",
+      "caption": "W hotelu",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["la reserva / reservar", "rezerwacja / rezerwować", "la recepción", "recepcja"],
+        [
+          "la habitación individual",
+          "pokój jednoosobowy",
+          "la habitación doble",
+          "pokój dwuosobowy"
+        ],
+        [
+          "exterior / interior",
+          "od ulicy / od podwórza",
+          "con balcón / con vistas",
+          "z balkonem / z widokiem"
+        ],
+        ["el desayuno incluido", "śniadanie wliczone", "por noche", "za noc"],
+        ["la llave / la tarjeta", "klucz / karta (do drzwi)", "el ascensor", "winda"],
+        ["hacer el check-in", "zameldować się", "dejar la habitación", "wymeldować się"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Planujemy weekend",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["proponer un plan", "zaproponować plan", "¿Te apetece…?", "Masz ochotę na…?"],
+        ["¿Qué te parece si…?", "Co powiesz na to, żeby…?", "¿Por qué no…?", "Może by tak…?"],
+        ["visitar un museo", "zwiedzić muzeum", "dar un paseo", "pójść na spacer"],
+        ["ir de compras", "iść na zakupy", "ir en bici", "jechać rowerem"],
+        [
+          "quedar a las…",
+          "umówić się na…",
+          "tener ganas de…",
+          "mieć ochotę na…, nie móc się doczekać"
+        ]
       ]
     },
     {
       "type": "explanation",
-      "text": "Zadanie: nagraj dwuminutową wypowiedź: przedstaw się, opisz plan weekendu (voy a…), zamów obiad, zapytaj o drogę i powiedz, co lubisz. Potem rozwiąż sprawdzian poniżej — obejmuje wszystkie jednostki A1."
+      "text": "Łącz i zapamiętuj — APETECER ma ten sam rdzeń co „apetyt”: ¿Te apetece una paella? to dosłownie „czy paella budzi twój apetyt?”, ale używa się go do wszystkiego: ¿Te apetece ir al cine? HABITACIÓN to miejsce, gdzie się „habita”, mieszka (jak angielskie inhabit). Wspomnij Walencję przy RESERVA: rezerwujesz miejsce, zanim ktoś inny je zajmie. A HORCHATA to zimny napój z cibory (chufa), typowy dla Walencji, a FARTONS — podłużne słodkie bułeczki, które się w nim macza."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Mapa A1: najważniejsze struktury i nowe: ¿te apetece?, ¿qué te parece si…?"
+    },
+    {
+      "type": "explanation",
+      "text": "Nowość tej jednostki to proponowanie planów. ¿Te apetece + bezokolicznik / rzeczownik? (masz ochotę?) działa jak gustar: ¿Te apetece ir a la playa? ¿Os apetecen unas tapas? ¿Qué te parece si + czas teraźniejszy? (co powiesz na to, żeby…?): ¿Qué te parece si vamos en bici? ¿Por qué no + czas teraźniejszy?: ¿Por qué no comemos en la Albufera? Odpowiadasz: ¡Vale! ¡Genial! ¡Buena idea! albo Lo siento, no puedo (unidad 6)."
+    },
+    {
+      "type": "explanation",
+      "text": "A teraz mapa całego poziomu A1. Cztery czasowniki, które Polacy najczęściej mylą: ser — kim i jaki ktoś jest (soy Marek, soy polaco, es simpática); estar — gdzie coś jest i w jakim stanie (estoy en Valencia, estoy cansado); hay — że coś istnieje (hay un mercado); tener — wiek, posiadanie i wiele „stanów” (tengo treinta años, tengo frío, tengo fiebre)."
+    },
+    {
+      "type": "table",
+      "caption": "Ser, estar, hay, tener",
+      "columns": ["Czasownik", "Do czego", "Przykład", "Jednostka"],
+      "rows": [
+        [
+          "ser",
+          "tożsamość, pochodzenie, cechy, cena",
+          "Soy de Polonia. La paella es típica.",
+          "1, 2, 8"
+        ],
+        ["estar", "miejsce, stan, samopoczucie", "El hotel está cerca. Estoy cansada.", "3, 8, 11"],
+        ["hay", "istnienie (coś, jakieś)", "Hay un mercado en el centro.", "3, 8"],
+        [
+          "tener",
+          "wiek, posiadanie, frío / calor, objawy",
+          "Tengo treinta años. Tengo frío.",
+          "1, 9, 11"
+        ],
+        ["hace / está / hay (pogoda)", "pogoda", "Hace sol. Está nublado. Hay niebla.", "9"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Soy cansado. / Soy treinta años. / Hay la farmacia en la plaza.",
+      "right": "Estoy cansado. / Tengo treinta años. / Hay una farmacia en la plaza. — La farmacia está en la plaza.",
+      "explanation": "Trzy klasyczne błędy Polaków. Stan → estar. Wiek → tener. Hay + un / una / bez rodzajnika (coś jakieś istnieje), ale konkretna, znana rzecz + está."
+    },
+    {
+      "type": "explanation",
+      "text": "Czasowniki jak gustar zgadzają się z rzeczą, a osobę pokazuje zaimek (me, te, le, nos, os, les): gustar, encantar (unidad 6), quedar — o ubraniu (unidad 7), doler (unidad 11) i nowy apetecer. Me gusta la playa — me gustan los museos. Me duele la cabeza — me duelen los pies. ¿Te apetece un café? — ¿Te apetecen unas tapas?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Me gusta los museos. / Me duele mi espalda. / ¿Te apetece de ir al cine?",
+      "right": "Me gustan los museos. / Me duele la espalda. / ¿Te apetece ir al cine?",
+      "explanation": "Czasownik zgadza się z rzeczą (gustan, bo museos). Przy częściach ciała rodzajnik, nie zaimek dzierżawczy. A po apetecer, gustar i poder bezokolicznik stoi bez przyimka."
+    },
+    {
+      "type": "explanation",
+      "text": "Czas i zamiar. Czas teraźniejszy — to, co robisz zwykle i teraz (los sábados voy al mercado), a także plan na najbliższe dni (el sábado comemos paella). Estar + gerundio — to, co dzieje się w tej chwili (estoy haciendo la maleta, unidad 8). Ir a + bezokolicznik — plan i przewidywanie (voy a viajar, va a llover, unidad 9). Tryb rozkazujący — polecenia, wskazówki, przepisy (cruce la plaza, toma la línea uno, unidad 10)."
+    },
+    {
+      "type": "table",
+      "caption": "Co robisz, co się dzieje, co zrobisz, co każesz",
+      "columns": ["Forma", "Do czego", "Przykład", "Polski"],
+      "rows": [
+        [
+          "presente",
+          "zwykle, teraz, bliski plan",
+          "Los sábados voy al mercado.",
+          "W soboty chodzę na targ."
+        ],
+        ["estar + gerundio", "właśnie teraz", "Estoy haciendo la maleta.", "Właśnie się pakuję."],
+        [
+          "ir a + bezokolicznik",
+          "plan, przewidywanie",
+          "Mañana va a hacer sol.",
+          "Jutro będzie słonecznie."
+        ],
+        [
+          "imperativo (tú / usted)",
+          "polecenie, wskazówka",
+          "Cruza / Cruce la plaza.",
+          "Przejdź / Proszę przejść przez plac."
+        ],
+        [
+          "me gustaría + bezokolicznik",
+          "marzenie, grzeczna prośba",
+          "Me gustaría ver las Fallas.",
+          "Chciałbym zobaczyć Fallas."
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Mañana voy viajar. / Estoy trabajo ahora. / Gira a la derecha, señora.",
+      "right": "Mañana voy a viajar. / Estoy trabajando ahora. / Gire a la derecha, señora.",
+      "explanation": "Ir a zawsze z a. Estar + gerundio (-ando, -iendo), nie rzeczownik. A do osoby, do której mówisz per usted, tryb rozkazujący z „zamienioną” samogłoską: gire, cruce, siga."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Powtórka wymowy: pięć dźwięków, na które Polak musi uważać"
+    },
+    {
+      "type": "explanation",
+      "text": "Na koniec A1 sprawdź pięć dźwięków, które najczęściej zdradzają polski akcent. 1. Z i c przed e, i jak angielskie th: Valencia [balenθja], cerveza. 2. J i g przed e, i jak mocne polskie ch: jamón, gente. 3. B i v brzmią tak samo, a między samogłoskami miękko: vamos, la bici. 4. Pojedyncze r jest jednym uderzeniem języka, rr i r na początku słowa — kilkoma: pero / perro, Ramón. 5. Akcent: hiszpański nie ma stałego miejsca akcentu — słuchaj tildy i reguł: paella, Valencia, café, autobús, hotel (ostatnia sylaba)."
+    },
+    {
+      "type": "table",
+      "caption": "Ćwicz na nazwach z Walencji",
+      "columns": ["Słowo", "Wymowa (w przybliżeniu)", "Na co uważać"],
+      "rows": [
+        ["Valencia", "[ba-LEN-θja]", "v = b; c przed i = th"],
+        ["la Albufera", "[la al-bu-FE-ra]", "miękkie b między samogłoskami"],
+        ["horchata", "[or-CHA-ta]", "niema h"],
+        ["la Ciudad de las Ciencias", "[θju-DAD de las θJEN-θjas]", "trzy razy th"],
+        ["el Mercado Central", "[el mer-KA-do θen-TRAL]", "pojedyncze r; akcent na końcu central"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Walencja" },
+    {
+      "type": "reading",
+      "title": "Un fin de semana en Valencia",
+      "paragraphs": [
+        "Valencia es la tercera ciudad más grande de España y está en la costa del Mediterráneo. Tiene un clima muy agradable: en invierno casi nunca hace frío y en verano hace mucho calor.",
+        "El sábado por la mañana, visita el Mercado Central, un precioso edificio de principios del siglo XX, y compra fruta, queso y jamón. Después, toma un autobús a la Albufera, un gran lago cerca de la ciudad: allí nació la paella valenciana, con pollo, conejo y verduras.",
+        "Por la tarde, alquila una bici y pasea por el jardín del Turia hasta la Ciudad de las Artes y las Ciencias, un conjunto de edificios blancos y modernos con un museo, un acuario y un cine.",
+        "El domingo, ve a la playa de la Malvarrosa y, para merendar, pide una horchata con fartons. Y si vienes en marzo, ¡no te pierdas las Fallas!"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Walencji obok hiszpańskiego urzędowym językiem jest walencki (valencià), odmiana katalońskiego. Dlatego na ulicach zobaczysz dwujęzyczne nazwy, a ludzie mówią sobie bon dia zamiast buenos días.",
+        "Fallas to największe święto miasta, w marcu: na ulicach stoją ogromne, kolorowe figury z drewna i kartonu, które w nocy 19 marca się pali. W 2016 roku UNESCO wpisało je na listę niematerialnego dziedzictwa ludzkości.",
+        "Prawdziwa paella valenciana to ryż z kurczakiem, królikiem, fasolką i czasem ślimakami — nie z owocami morza (to inna potrawa, paella de marisco). Walencjanie jedzą ją zwykle w niedzielę w porze obiadu, nigdy na kolację.",
+        "Miasto Sztuki i Nauki (Ciudad de las Artes y las Ciencias) zaprojektował głównie walencki architekt Santiago Calatrava. Leży w dawnym korycie rzeki Turia, które po wielkiej powodzi w 1957 roku zamieniono w długi park."
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Zadanie końcowe A1: zorganizuj weekend w Hiszpanii"
+    },
+    {
+      "type": "mission",
+      "title": "Weekend od rezerwacji do pożegnania",
+      "steps": [
+        "Zarezerwuj hotel przez telefon: rodzaj pokoju, daty, cena, śniadanie, nazwisko przeliterowane po hiszpańsku.",
+        "Zapytaj, jak dojść z dworca do hotelu, i powtórz wskazówki (salgo, cruzo, sigo…).",
+        "Sprawdź pogodę i zaproponuj koledze plan na sobotę i niedzielę: ¿Te apetece…?, ¿Qué te parece si…?, vamos a…",
+        "Odegraj trzy sceny z weekendu: zamówienie w restauracji, zakupy na targu (ilości, ceny) i drobny problem zdrowotny w aptece.",
+        "Napisz program weekendu (godziny, miejsca, transport) i wyślij go znajomemu.",
+        "Nagraj dwuminutową wypowiedź: przedstaw się, opowiedz, co lubisz, i opisz swój plan weekendu. Potem rozwiąż powtórkę 10–12."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Quería reservar una habitación individual para el fin de semana.",
+          "translation": "Chciałbym zarezerwować pokój jednoosobowy na weekend."
+        },
+        { "text": "¿Está incluido el desayuno?", "translation": "Czy śniadanie jest wliczone?" },
+        {
+          "text": "¿Te apetece ir al Mercado Central?",
+          "translation": "Masz ochotę pójść na Mercado Central?"
+        },
+        {
+          "text": "¿Qué te parece si vamos en bici?",
+          "translation": "Co powiesz na to, żebyśmy pojechali rowerami?"
+        },
+        {
+          "text": "Va a hacer sol y veinte grados.",
+          "translation": "Będzie słońce i dwadzieścia stopni."
+        },
+        {
+          "text": "Estoy en Valencia y estoy muy contento.",
+          "translation": "Jestem w Walencji i jestem bardzo zadowolony."
+        },
+        { "text": "Me encanta la paella valenciana.", "translation": "Uwielbiam paellę walencką." },
+        {
+          "text": "Tengo muchas ganas de verte.",
+          "translation": "Nie mogę się doczekać, żeby cię zobaczyć."
+        }
+      ],
+      "canDo": [
+        "zarezerwować hotel i zapytać o warunki",
+        "zaproponować plan i odpowiedzieć na propozycję (¿te apetece?, ¿qué te parece si?)",
+        "odróżnić ser, estar, hay i tener we wszystkich sytuacjach z A1",
+        "używać gustar, encantar, quedar, doler i apetecer",
+        "mówić o zwyczajach, chwili obecnej i planach oraz wydawać polecenia",
+        "zorganizować i opisać cały weekend w hiszpańskim mieście"
+      ]
     }
   ]
 }
