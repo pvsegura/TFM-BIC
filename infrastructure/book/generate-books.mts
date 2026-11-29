@@ -57,6 +57,9 @@ const COURSE = REQUESTED_INSTRUCTION
 /** Content of this course only (all of the language when no instruction language is given). */
 const inCourse = (item: { instructionLanguage: string }) =>
   !REQUESTED_INSTRUCTION || item.instructionLanguage === REQUESTED_INSTRUCTION;
+/** --drafts: also print draft items (a level still being written, not yet on the platform). */
+const DRAFTS = process.argv.includes("--drafts");
+const shown = (status: string) => status === "published" || (DRAFTS && status === "draft");
 const LEVEL_LABEL = LEVEL.toUpperCase();
 /** Crosswords keep the target language's own letters with marks (ą, ż…) instead of stripping them. */
 const KEEP_LETTERS = CROSSWORD_KEEPS_LETTERS.has(LANGUAGE);
@@ -140,7 +143,7 @@ function unitsOf(catalog: ContentCatalog): Unit[] {
         inCourse(c) &&
         c.levelId === LEVEL &&
         c.type === "lesson" &&
-        c.status === "published" &&
+        shown(c.status) &&
         c.unit !== undefined,
     )
     .sort((a, b) => a.order - b.order);
@@ -149,7 +152,7 @@ function unitsOf(catalog: ContentCatalog): Unit[] {
     const own = lessons.filter((l) => l.unit === number);
     const ids = new Set(own.map((l) => l.id as string));
     const exercises = catalog.exercises
-      .filter((x) => x.status === "published" && ids.has(x.lessonId))
+      .filter((x) => shown(x.status) && ids.has(x.lessonId))
       .sort((a, b) => (a.book?.number ?? 1000 + a.order) - (b.book?.number ?? 1000 + b.order));
     return { number, title: unitTitle(number, own), lessons: own, exercises };
   });
@@ -296,15 +299,12 @@ function frontMatter(book: BookKey, units: Unit[], tocExtra: { href: string; lab
 // --- Podręcznik ---------------------------------------------------------------------------------
 function thematicVocabularyHtml(catalog: ContentCatalog): string {
   return catalog.vocabularyCategories
-    .filter((c) => c.languageId === LANGUAGE && c.status === "published" && inCourse(c))
+    .filter((c) => c.languageId === LANGUAGE && shown(c.status) && inCourse(c))
     .sort((a, b) => a.order - b.order)
     .map((c) => {
       const items = catalog.vocabulary
         .filter(
-          (v) =>
-            v.categoryId === c.id &&
-            v.status === "published" &&
-            (!v.levelId || v.levelId === LEVEL),
+          (v) => v.categoryId === c.id && shown(v.status) && (!v.levelId || v.levelId === LEVEL),
         )
         .sort((a, b) => a.order - b.order);
       if (items.length === 0) return "";
@@ -378,7 +378,7 @@ async function textbookHtml(
 function unitCrossword(unit: Unit, catalog: ContentCatalog): Crossword | null {
   const text = JSON.stringify(unit.lessons.map((l) => l.blocks)).toLowerCase();
   const words = catalog.vocabulary
-    .filter((v) => v.languageId === LANGUAGE && v.status === "published" && inCourse(v))
+    .filter((v) => v.languageId === LANGUAGE && shown(v.status) && inCourse(v))
     .map((v) => ({ answer: v.lemma.replace(/^(el|la|los|las) /, ""), clue: v.translation }))
     .filter((w) => /^[\p{L}]+$/u.test(w.answer))
     .filter((w) =>
@@ -478,7 +478,7 @@ function glossaryHtml(catalog: ContentCatalog): string {
       (v) =>
         v.languageId === LANGUAGE &&
         inCourse(v) &&
-        v.status === "published" &&
+        shown(v.status) &&
         (!v.levelId || v.levelId === LEVEL),
     )
     .sort((a, b) => a.lemma.localeCompare(b.lemma, LANGUAGE));
@@ -492,8 +492,7 @@ function glossaryHtml(catalog: ContentCatalog): string {
 function grammarHtml(topics: GrammarTopic[]): string {
   return topics
     .filter(
-      (t) =>
-        t.languageId === LANGUAGE && t.status === "published" && t.levelId === LEVEL && inCourse(t),
+      (t) => t.languageId === LANGUAGE && shown(t.status) && t.levelId === LEVEL && inCourse(t),
     )
     .map(
       (t) =>

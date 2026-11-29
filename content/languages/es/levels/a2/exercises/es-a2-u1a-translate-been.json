@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-translate-been",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (do kolegi): Byłeś kiedyś w Polsce?",
+  "explanation": "¿Has estado alguna vez en Polonia?",
+  "configuration": {
+    "acceptedAnswers": ["¿Has estado alguna vez en Polonia?", "¿Has estado en Polonia alguna vez?"],
+    "caseSensitive": false
+  }
+}

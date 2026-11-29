@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-listen-andalucia",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile razy Ola była w Andaluzji?",
+  "explanation": "Sí, he estado dos veces, en Sevilla y en Granada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwa razy: w Sewilli i w Granadzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nigdy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Raz, w Maladze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

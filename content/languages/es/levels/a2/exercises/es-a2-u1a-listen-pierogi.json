@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-listen-pierogi",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie Javier jadł pierogi?",
+  "explanation": "He comido pierogi en un restaurante polaco aquí, en Valencia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W polskiej restauracji w Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "U Oli w domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "W Krakowie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

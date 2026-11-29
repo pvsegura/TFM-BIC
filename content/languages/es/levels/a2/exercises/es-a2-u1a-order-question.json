@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-order-question",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż pytanie: Napisałaś kiedyś wiersz?",
+  "explanation": "¿Has escrito + alguna vez + un poema?",
+  "configuration": {
+    "items": ["¿Has escrito", "alguna vez", "un poema?"],
+    "joiner": " "
+  }
+}

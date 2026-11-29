@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-write-questions",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Przygotuj pięć pytań do gry «¿Alguna vez…?» dla nowej koleżanki z pracy i odpowiedz na nie sam(a), za każdym razem inaczej (nunca, una vez, muchas veces, todavía no…).",
+  "explanation": "Pytania: ¿Has… alguna vez…? Odpowiedzi: Sí, una vez… / No, nunca… / Todavía no…",
+  "configuration": {
+    "modelAnswer": "¿Has vivido alguna vez en el extranjero? Sí, he vivido en Irlanda un año. ¿Has montado alguna vez a caballo? No, nunca. ¿Has perdido alguna vez el pasaporte? Sí, una vez. ¿Has subido al Teide? Todavía no. ¿Has cantado en público? Sí, muchas veces, ¡en el karaoke!",
+    "checklist": ["pięć pytań z alguna vez", "różne odpowiedzi"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

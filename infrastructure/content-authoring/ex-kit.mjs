@@ -19,7 +19,7 @@ const PH = [
   "review",
 ];
 
-/** options.language / options.instruction / options.level: defaults es / pl / a1 (Spanish for Polish speakers). */
+/** options.language / options.instruction / options.level / options.status: defaults es / pl / a1 / published (Spanish for Polish speakers). */
 export function kit(unit, lessonId, startOrder = 300, options = {}) {
   const language = options.language ?? "es";
   const instruction = options.instruction ?? "pl";
@@ -36,7 +36,7 @@ export function kit(unit, lessonId, startOrder = 300, options = {}) {
       languageId: language,
       levelId: level,
       type,
-      status: "published",
+      status: options.status ?? "published",
       order,
       instructionLanguage: instruction,
       book: { unit, number: 150, phase, ...(lines ? { lines } : {}) },

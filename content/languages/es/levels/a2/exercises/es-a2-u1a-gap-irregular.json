@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-gap-irregular",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imiesłowy nieregularne.",
+  "explanation": "Poner → puesto, abrir → abierto, hacer → hecho.",
+  "configuration": {
+    "text": "¿Dónde has ___ (poner) las llaves? Han ___ (abrir) un bar nuevo. ¿Qué has ___ (hacer) hoy?",
+    "gaps": [
+      {
+        "accepted": ["puesto"]
+      },
+      {
+        "accepted": ["abierto"]
+      },
+      {
+        "accepted": ["hecho"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

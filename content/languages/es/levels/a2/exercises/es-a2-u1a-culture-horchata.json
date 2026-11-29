@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-culture-horchata",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: z czego robi się horchatę?",
+  "explanation": "Z cibory jadalnej (chufa); pije się ją z fartons.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z cibory jadalnej (chufa)."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z ryżu i kawy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z migdałów i wina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

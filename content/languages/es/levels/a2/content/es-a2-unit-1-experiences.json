@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 10,
+  "unit": 1,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 1A. ¿Has estado alguna vez…? — doświadczenia życiowe",
+  "description": "Pytasz i opowiadasz o tym, co już w życiu robiłeś, a czego jeszcze nie: ¿has estado alguna vez en…?, he visto, nunca he probado, una vez, muchas veces, todavía no — pretérito perfecto i nieregularne imiesłowy.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Kolacja i gra «¿Alguna vez…?»" },
+    {
+      "type": "explanation",
+      "text": "Ola, Polka, która od roku pracuje w Walencji, je kolację na tarasie u koleżanki z pracy, Sofíi. Są też Javier i Marta. Po deserze Sofía proponuje grę: każdy pyta drugą osobę, czy coś kiedyś w życiu zrobiła. Za pierwszym razem posłuchaj, kto o co pyta. Za drugim zapisz, gdzie była Ola, co zrobiła Marta i kogo zobaczyła Sofía. Za trzecim wyłap formy z he, has, ha: he estado, has hecho, ha visto, nunca he ido."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u1-experiences.png",
+      "alt": "Czworo młodych przyjaciół siedzi wieczorem przy stole na tarasie, śmieją się i rozmawiają nad talerzami z deserem."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Sofía",
+          "text": "¿Jugamos a «¿Alguna vez…?»? Empiezo yo. Ola, ¿has estado alguna vez en Andalucía?",
+          "translation": "Zagramy w «Czy kiedyś…?»? Ja zaczynam. Ola, byłaś kiedyś w Andaluzji?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, he estado dos veces, en Sevilla y en Granada. He visto la Alhambra y me ha encantado.",
+          "translation": "Tak, byłam dwa razy, w Sewilli i w Granadzie. Widziałam Alhambrę i bardzo mi się podobała."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Javier, ¿y tú has estado alguna vez en Polonia?",
+          "translation": "Javier, a ty byłeś kiedyś w Polsce?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "No, nunca he estado en Polonia, pero he comido pierogi en un restaurante polaco aquí, en Valencia.",
+          "translation": "Nie, nigdy nie byłem w Polsce, ale jadłem pierogi w polskiej restauracji tutaj, w Walencji."
+        },
+        { "speaker": "Ola", "text": "¿Y te han gustado?", "translation": "I smakowały ci?" },
+        {
+          "speaker": "Javier",
+          "text": "¡Muchísimo! Marta, te toca. ¿Has hecho alguna vez algo peligroso?",
+          "translation": "Bardzo! Marta, twoja kolej. Zrobiłaś kiedyś coś niebezpiecznego?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Pues sí. He saltado en paracaídas una vez… ¡y no he vuelto a hacerlo!",
+          "translation": "No tak. Raz skakałam ze spadochronem… i więcej tego nie zrobiłam!"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¡Qué valiente! Ola, ¿has escrito alguna vez un poema en español?",
+          "translation": "Ale odwaga! Ola, napisałaś kiedyś wiersz po hiszpańsku?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "No, todavía no. He escrito muchos correos de trabajo, pero poemas… nunca.",
+          "translation": "Nie, jeszcze nie. Napisałam wiele maili służbowych, ale wierszy… nigdy."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Sofía, ¿has conocido alguna vez a una persona famosa?",
+          "translation": "Sofía, poznałaś kiedyś jakąś sławną osobę?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Una vez he visto a un actor muy famoso en el aeropuerto de Madrid, pero no he dicho nada. ¡Qué vergüenza!",
+          "translation": "Raz widziałam bardzo sławnego aktora na lotnisku w Madrycie, ale nic nie powiedziałam. Ale wstyd!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Qué pena! Última pregunta: ¿quién no ha ido nunca a una mascletà?",
+          "translation": "Szkoda! Ostatnie pytanie: kto nigdy nie był na mascletà?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Yo. Nunca he ido. No me gusta el ruido.",
+          "translation": "Ja. Nigdy nie byłam. Nie lubię hałasu."
+        },
+        {
+          "speaker": "Javier",
+          "text": "¿En serio? ¡Pero si eres de Valencia!",
+          "translation": "Serio? Przecież jesteś z Walencji!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Doświadczenia i jak często" },
+    {
+      "type": "table",
+      "caption": "Rzeczy, które się w życiu robi",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["estar en…", "być w…", "viajar a…", "pojechać, polecieć do…"],
+        ["visitar un museo", "zwiedzić muzeum", "probar un plato", "spróbować potrawy"],
+        ["conocer a alguien", "poznać kogoś", "ver una película", "obejrzeć film"],
+        ["subir a una montaña", "wejść na górę", "montar a caballo", "jeździć konno"],
+        [
+          "saltar en paracaídas",
+          "skoczyć ze spadochronem",
+          "perder el pasaporte",
+          "zgubić paszport"
+        ],
+        ["ganar un premio", "wygrać nagrodę", "cantar en público", "śpiewać publicznie"],
+        [
+          "vivir en el extranjero",
+          "mieszkać za granicą",
+          "dormir en una tienda",
+          "spać pod namiotem"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Ile razy?",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["¿alguna vez?", "kiedyś? (w życiu)"],
+        ["nunca", "nigdy"],
+        ["una vez / dos veces", "raz / dwa razy"],
+        ["varias veces / muchas veces", "kilka razy / wiele razy"],
+        ["todavía no", "jeszcze nie"],
+        ["ya", "już"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — PROBAR to jak „próbować”: probar la paella (spróbować paelli), a w sklepie probarse (przymierzyć). CONOCER ma ten sam rdzeń co polskie „znać” i angielskie „know”; conocer a alguien to „poznać kogoś”, a potem go „znać”. PARACAÍDAS to dosłownie para + caídas: „na upadki”, czyli coś, co chroni przed spadaniem — tak jak paraguas chroni przed wodą (agua), a parabrisas (szyba w aucie) przed wiatrem (brisa). I uwaga: alguna vez znaczy tu „kiedykolwiek w życiu”, a nie „kiedyś w przyszłości”."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Pretérito perfecto: he estado, has visto, nunca he ido"
+    },
+    {
+      "type": "explanation",
+      "text": "O doświadczeniach z całego życia, bez podawania kiedy, mówisz w czasie pretérito perfecto. Składa się z dwóch części: odmienionego czasownika haber w czasie teraźniejszym (he, has, ha, hemos, habéis, han) i imiesłowu, który się nie zmienia. Imiesłów tworzysz od bezokolicznika: -ar → -ado (estar → estado, probar → probado), -er i -ir → -ido (comer → comido, vivir → vivido, ir → ido)."
+    },
+    {
+      "type": "table",
+      "caption": "Haber + imiesłów",
+      "columns": ["Osoba", "haber", "estar", "comer", "vivir"],
+      "rows": [
+        ["yo", "he", "he estado", "he comido", "he vivido"],
+        ["tú", "has", "has estado", "has comido", "has vivido"],
+        ["él / ella / usted", "ha", "ha estado", "ha comido", "ha vivido"],
+        ["nosotros / nosotras", "hemos", "hemos estado", "hemos comido", "hemos vivido"],
+        ["vosotros / vosotras", "habéis", "habéis estado", "habéis comido", "habéis vivido"],
+        ["ellos / ellas / ustedes", "han", "han estado", "han comido", "han vivido"]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Ola: Byłam w Sewilli. Javier: Byłem w Sewilli. Byliśmy w Sewilli.",
+      "target": "Ola: He estado en Sevilla. Javier: He estado en Sevilla. Hemos estado en Sevilla.",
+      "note": "Polski czas przeszły zmienia się według rodzaju (byłam / byłem). W hiszpańskim zmienia się tylko haber według osoby, a imiesłów estado zostaje taki sam dla kobiety, mężczyzny i grupy."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Ola ha estada en Granada. / Hemos comidos pierogi.",
+      "right": "Ola ha estado en Granada. / Hemos comido pierogi.",
+      "explanation": "Po haber imiesłów nigdy nie zmienia się według rodzaju ani liczby — zawsze kończy się na -o."
+    },
+    {
+      "type": "explanation",
+      "text": "Kilka częstych czasowników ma imiesłów nieregularny. Trzeba się ich nauczyć na pamięć, bo używasz ich codziennie: he hecho (zrobiłem), he visto (widziałem), he dicho (powiedziałem), he escrito (napisałem), he vuelto (wróciłem), he puesto (położyłem), he abierto (otworzyłem), he roto (zepsułem, stłukłem). Czasowniki z tymi samymi rdzeniami mają te same końcówki: describir → descrito, devolver → devuelto, descubrir → descubierto."
+    },
+    {
+      "type": "table",
+      "caption": "Nieregularne imiesłowy",
+      "columns": ["Bezokolicznik", "Imiesłów", "Przykład", "Polski"],
+      "rows": [
+        ["hacer", "hecho", "¿Qué has hecho?", "Co zrobiłeś?"],
+        ["ver", "visto", "He visto la Alhambra.", "Widziałam Alhambrę."],
+        ["decir", "dicho", "No he dicho nada.", "Nic nie powiedziałam."],
+        ["escribir", "escrito", "Ha escrito un libro.", "Napisał książkę."],
+        ["volver", "vuelto", "No he vuelto a Sevilla.", "Nie wróciłem do Sewilli."],
+        ["poner", "puesto", "¿Dónde has puesto las llaves?", "Gdzie położyłeś klucze?"],
+        ["abrir", "abierto", "Han abierto un bar nuevo.", "Otworzyli nowy bar."],
+        ["romper", "roto", "He roto un vaso.", "Stłukłam szklankę."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "He hacido / He veído / He escribido",
+      "right": "He hecho / He visto / He escrito",
+      "explanation": "Regularna końcówka -ido nie pasuje do tych czasowników. Hiszpańskie dzieci też tak mówią, zanim się nauczą — ty ucz się od razu formy poprawnej."
+    },
+    {
+      "type": "explanation",
+      "text": "Słowa nunca, ya, todavía no i alguna vez stoją przed całą formą albo na końcu zdania, ale nigdy między haber a imiesłowem: Nunca he estado en Polonia albo No he estado nunca en Polonia. Haber i imiesłów to jeden blok, którego nie rozdzielasz. Uwaga: jeśli nunca stoi po czasowniku, przed czasownikiem musi być no — tak jak po polsku „nigdy nie byłem”."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "He nunca estado en Polonia. / Nunca no he estado.",
+      "right": "Nunca he estado en Polonia. / No he estado nunca en Polonia.",
+      "explanation": "Nie wstawiaj niczego między he a estado. Nunca przed czasownikiem — bez no; nunca po czasowniku — z no na początku."
+    },
+    {
+      "type": "explanation",
+      "text": "Kiedy pretérito perfecto? W tej lekcji: gdy mówisz o doświadczeniu w życiu i nie podajesz kiedy (He estado en Sevilla dos veces). Gdy podasz konkretną datę albo moment w przeszłości (en 2019, el verano pasado, ayer), Hiszpanie używają innego czasu przeszłego — pretérito indefinido, który poznasz w jednostce 2. Dlatego na pytanie ¿Has estado en Sevilla? odpowiadasz Sí, dos veces, a nie od razu datą."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Sí, he estado en Sevilla en 2019.",
+      "right": "Sí, he estado en Sevilla dos veces. (data → jednostka 2: estuve en 2019)",
+      "explanation": "Z konkretną datą w Hiszpanii nie używa się pretérito perfecto. Na razie mów o doświadczeniu bez daty: alguna vez, nunca, una vez, muchas veces."
+    },
+    { "type": "section", "phase": "sound", "title": "Nieme h: he, has, ha i łączenie wyrazów" },
+    {
+      "type": "explanation",
+      "text": "W haber litera h jest niema: he brzmi jak [e], has jak [as], ha jak [a]. Dlatego ha (on ma, z haber) i a (przyimek) brzmią identycznie, tak samo he i e. Po samogłosce wyrazy się łączą: he estado [eestádo] — dwa e zlewają się w jedno dłuższe, ha ido [aído], lo he visto [loebísto]. W mowie potocznej w Hiszpanii usłyszysz też końcówkę -ado skróconą do [ao]: he terminao, estoy cansao. Rozumiej ją, ale sam mów i pisz pełne -ado."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Pisownia", "Wymowa", "Uwaga"],
+      "rows": [
+        ["he estado", "[eestádo]", "h nieme, e + e się łączą"],
+        ["ha ido", "[aído]", "brzmi jak a + ido"],
+        ["has hecho", "[asécho]", "oba h nieme"],
+        ["hemos visto", "[emosbísto]", "v jak b"],
+        ["he terminado", "[eterminádo] / pot. [eterminao]", "-ado → [ao] tylko w mowie"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Rzeczy do zrobienia w Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "Mi lista: cosas que he hecho y cosas que todavía no he hecho",
+      "paragraphs": [
+        "Me llamo Andrés, tengo treinta y cinco años y vivo en Zaragoza. Tengo una lista de cosas que quiero hacer en España antes de los cuarenta. Ya he hecho muchas, pero me faltan otras.",
+        "He visto la Sagrada Familia en Barcelona tres veces, y cada vez está más alta. He caminado una parte del Camino de Santiago y he comido pulpo en Galicia. También he ido a las Fallas de Valencia: ¡la mascletà es increíble, pero muy fuerte!",
+        "Todavía no he visto la Alhambra de Granada; las entradas se agotan muy rápido y hay que comprarlas con tiempo. Nunca he subido al Teide, en Tenerife, la montaña más alta de España. Y nunca he probado los percebes, porque son caros… y un poco feos.",
+        "¿Y tú? ¿Has hecho alguna de estas cosas?"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Fallas to święto Walencji w marcu, wpisane w 2016 roku na listę niematerialnego dziedzictwa UNESCO. Codziennie od 1 do 19 marca o godzinie 14:00 na placu przed ratuszem odbywa się mascletà: kilka minut petard i wybuchów, które bardziej się słyszy i czuje w brzuchu, niż widzi. W ostatnią noc pali się ogromne figury (fallas), budowane przez cały rok.",
+        "Horchata to zimny, słodki napój z cibory jadalnej (chufa), typowy dla Walencji. Pije się ją latem razem z fartons — podłużnymi drożdżówkami do maczania.",
+        "Alhambra w Granadzie to arabski zespół pałaców i ogrodów z XIII–XIV wieku i jeden z najczęściej odwiedzanych zabytków Hiszpanii. Bilety warto rezerwować z dużym wyprzedzeniem.",
+        "W większości Hiszpanii pretérito perfecto jest bardzo żywy: mówi się nim o tym, co stało się dziś albo w tym tygodniu. W Ameryce Łacińskiej i na części północy Hiszpanii (Galicja, Asturia) częściej używa się w tych sytuacjach pretérito indefinido. W tym kursie uczysz się normy z centrum Hiszpanii."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: gra «¿Alguna vez…?»" },
+    {
+      "type": "mission",
+      "title": "Zapytaj i opowiedz o swoich doświadczeniach",
+      "steps": [
+        "Napisz sześć pytań z ¿Has… alguna vez…?, w tym trzy z imiesłowem nieregularnym (hecho, visto, escrito, dicho, vuelto, roto).",
+        "Odpowiedz na każde pełnym zdaniem: Sí, una vez / dos veces / muchas veces… albo No, nunca… / Todavía no…",
+        "Dodaj do dwóch odpowiedzi szczegół: z kim, gdzie, czy ci się podobało (me ha encantado, no me ha gustado).",
+        "Ułóż swoją listę jak Andrés: trzy rzeczy, które już zrobiłeś (Ya he…), i trzy, których jeszcze nie (Todavía no he… / Nunca he…).",
+        "Zagraj z kimś albo zapytaj sam siebie na głos — pilnuj, żeby nie rozdzielać he i imiesłowu.",
+        "Nagraj się i sprawdź nieme h: he estado [eestádo], ha ido [aído]."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Has estado alguna vez en Andalucía?",
+          "translation": "Byłeś / byłaś kiedyś w Andaluzji?"
+        },
+        { "text": "Sí, he estado dos veces.", "translation": "Tak, byłem / byłam dwa razy." },
+        {
+          "text": "Nunca he estado en Polonia.",
+          "translation": "Nigdy nie byłem / byłam w Polsce."
+        },
+        {
+          "text": "¿Has hecho alguna vez algo peligroso?",
+          "translation": "Zrobiłeś / zrobiłaś kiedyś coś niebezpiecznego?"
+        },
+        {
+          "text": "Todavía no he visto la Alhambra.",
+          "translation": "Jeszcze nie widziałem / widziałam Alhambry."
+        },
+        {
+          "text": "He visto la Alhambra y me ha encantado.",
+          "translation": "Widziałam Alhambrę i bardzo mi się podobała."
+        },
+        { "text": "No he dicho nada.", "translation": "Nic nie powiedziałem / powiedziałam." },
+        {
+          "text": "¿Quién no ha ido nunca a una mascletà?",
+          "translation": "Kto nigdy nie był na mascletà?"
+        }
+      ],
+      "canDo": [
+        "zapytać o doświadczenia: ¿Has… alguna vez…?",
+        "odpowiedzieć z nunca, una vez, muchas veces, todavía no, ya",
+        "odmienić haber i utworzyć imiesłowy na -ado i -ido",
+        "użyć ośmiu nieregularnych imiesłowów (hecho, visto, dicho, escrito, vuelto, puesto, abierto, roto)",
+        "nie rozdzielać haber i imiesłowu i nie zmieniać imiesłowu według rodzaju",
+        "wymówić nieme h i połączyć wyrazy: he estado, ha ido"
+      ]
+    }
+  ]
+}

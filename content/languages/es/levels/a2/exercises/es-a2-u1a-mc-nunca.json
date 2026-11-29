@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-mc-nunca",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Nie rozdzielasz he i imiesłowu. Nunca przed czasownikiem — bez no.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nunca he estado en Tenerife."
+      },
+      {
+        "id": "opt-b",
+        "text": "He nunca estado en Tenerife."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nunca no he estado en Tenerife."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

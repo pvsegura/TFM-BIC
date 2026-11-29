@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-gap-haber",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy haber.",
+  "explanation": "Yo he, tú has, nosotros hemos, ellos han.",
+  "configuration": {
+    "text": "Yo ___ estado en Granada. ¿Tú ___ probado la horchata? Nosotros ___ comido pierogi. Ellos nunca ___ ido a Polonia.",
+    "gaps": [
+      {
+        "accepted": ["he"]
+      },
+      {
+        "accepted": ["has"]
+      },
+      {
+        "accepted": ["hemos"]
+      },
+      {
+        "accepted": ["han"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

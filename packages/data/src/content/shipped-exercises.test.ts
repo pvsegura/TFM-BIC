@@ -118,7 +118,7 @@ describe("the shipped exercises", () => {
     expect(new Set(catalog.exercises.map((e) => e.type))).toEqual(new Set(EXERCISE_TYPES));
   });
 
-  it("belong to lessons that exist, are lessons, and are published, in the same language and level", () => {
+  it("belong to lessons that exist and are lessons, in the same language and level; published ones to published lessons", () => {
     const lessons = new Map(
       catalog.content.filter((c) => c.type === "lesson").map((c) => [c.id, c]),
     );
@@ -126,7 +126,7 @@ describe("the shipped exercises", () => {
     for (const exercise of catalog.exercises) {
       const lesson = lessons.get(exercise.lessonId);
       expect(lesson, exercise.id).toBeDefined();
-      expect(lesson && isPublished(lesson), exercise.id).toBe(true);
+      if (isPublished(exercise)) expect(lesson && isPublished(lesson), exercise.id).toBe(true);
       expect(lesson?.languageId, exercise.id).toBe(exercise.languageId);
       expect(lesson?.levelId, exercise.id).toBe(exercise.levelId);
     }
@@ -163,8 +163,16 @@ describe("the shipped exercises", () => {
     }
   });
 
-  it("are all published, so the representative set is what a student actually gets", () => {
-    expect(catalog.exercises.every(isPublished)).toBe(true);
+  it("are published, or drafts of a level still being written (not available yet), so a student never meets a draft", () => {
+    const available = new Set(
+      catalog.languageLevels
+        .filter((l) => l.status === "available")
+        .map((l) => `${l.languageId}/${l.levelId}`),
+    );
+    for (const exercise of catalog.exercises.filter((e) => !isPublished(e))) {
+      expect(exercise.status, exercise.id).toBe("draft");
+      expect(available.has(`${exercise.languageId}/${exercise.levelId}`), exercise.id).toBe(false);
+    }
   });
 
   it("are judged correct when answered with their own answer key, by the real evaluators", () => {
@@ -252,13 +260,13 @@ describe("the shipped exercises through the real use cases", () => {
 
   it("lists each lesson's exercises in order, and every one can be opened", async () => {
     const active = new Set(catalog.languages.filter((l) => l.isActive).map((l) => l.code));
-    const visible = catalog.exercises.filter((e) => active.has(e.languageId));
+    const visible = catalog.exercises.filter((e) => active.has(e.languageId) && isPublished(e));
     const lessonIds = [...new Set(visible.map((e) => e.lessonId))];
     expect(lessonIds.length).toBeGreaterThanOrEqual(2);
 
     for (const lessonId of lessonIds) {
       const { exercises, progress } = await list.execute({ userId: "user-1", lessonId });
-      const expected = sortContentItems(catalog.exercises.filter((e) => e.lessonId === lessonId));
+      const expected = sortContentItems(visible.filter((e) => e.lessonId === lessonId));
 
       expect(exercises.map((e) => e.id)).toEqual(expected.map((e) => e.id));
       expect(progress).toEqual({ total: expected.length, answered: 0 });

@@ -36,11 +36,51 @@ Al final del reto el alumno puede participar en una conversación **básica y gu
 | 11  | La salud                   | Decir qué te duele, en la farmacia                | Doler, tener + sensaciones                       | Tener vs. estar             |
 | 12  | Repaso y evaluación A1     | Tarea final: organizar un fin de semana en España | Integración                                      | Todas las de A1             |
 
-## A2 — Básico (planificado)
+## A2 — Básico (en elaboración desde 2026-11-29)
 
 Pasado reciente y biografía (pretérito perfecto vs. indefinido), recuerdos de la infancia (imperfecto), viajes y
 alojamiento, trabajo y estudios, pronombres de objeto directo e indirecto, la «a» personal, comparativos y
 superlativos, planes y futuro, cocina y recetas, quejas sencillas, tarea final.
+
+Misma plantilla que el A1: dos lecciones por unidad (A y B) con las 8 fases PUENTE, unos 36 ejercicios por
+lección, repasos tras las unidades 3, 6, 9 y 12, y examen final. Lecciones `es-a2-unit-{n}-{tema}`, ejercicios
+`es-a2-u{n}{a|b}-*`, `order` = 10·n (A) y
+10·n + 5 (B). El nivel sigue `planned` en `language.json` hasta que esté completo.
+
+| #   | Lección A                                     | Lección B                                      | Gramática en contexto                                         | Matriz PL→ES                                    |
+| --- | --------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------------- | ----------------------------------------------- |
+| 1   | ¿Has estado alguna vez…? — experiencias       | ¿Ya has terminado? — lo que he hecho hoy       | Pretérito perfecto, participios irregulares, ya/todavía       | Un solo pasado en polaco; haber + participio    |
+| 2   | ¿Qué hiciste el fin de semana?                | Una vida en pocas líneas — biografías          | Indefinido regular e irregular (ser/ir, hacer, tener)         | Aspecto perfectivo ≈ indefinido (solo en parte) |
+| 3   | Hoy / ayer: ¿perfecto o indefinido?           | Contar un viaje — repaso 1–3                   | Contraste perfecto/indefinido, marcadores temporales          | Elegir pasado por el marco temporal             |
+| 4   | Cuando era pequeño                            | Antes y ahora                                  | Imperfecto (regulares, ser/ir/ver), soler                     | Aspecto imperfectivo ≈ imperfecto               |
+| 5   | Reservar y reclamar en el hotel               | Lo que pasó en el viaje                        | Indefinido + imperfecto (acción y descripción)                | Narrar con dos pasados                          |
+| 6   | Buscar trabajo: currículum y entrevista       | En la oficina: correos y llamadas — repaso 4–6 | Llevar + gerundio, desde/desde hace, estar + gerundio         | Desde hace vs. «od»                             |
+| 7   | Un regalo para Marta                          | Cambiar y devolver en la tienda                | Pronombres OD/OI, se lo, «a» personal                         | Polaco sin artículos/clíticos fijos             |
+| 8   | ¿Dónde se vive mejor?                         | Lo mejor de España — récords                   | Comparativos, superlativos, -ísimo, tan/tanto                 | Mejor/peor/mayor/menor irregulares              |
+| 9   | Planes para el verano                         | ¿Cómo será el futuro? — repaso 7–9             | Futuro simple, ir a, pensar + inf., si + presente             | Futuro sin aspecto                              |
+| 10  | En la cocina: una receta                      | En el mercado: cantidades y envases            | Imperativo afirmativo con pronombres (córtalo), se impersonal | Posición del pronombre                          |
+| 11  | Esto no funciona — quejas                     | ¿Te importa…? — favores y permiso              | Demasiado/bastante, condicional de cortesía (podría)          | Cortesía sin «proszę pana»                      |
+| 12  | Tarea final: organizar una estancia en España | Examen A2                                      | Integración — repaso 10–12                                    | Todas las de A2                                 |
+
+### Polaco para hispanohablantes (pl-es) — A2
+
+Mismos temas y situaciones que el curso de español, con la progresión gramatical propia del polaco. Ids
+`pl-es-a2-u{n}{a|b}-*`, `order` = 1000 + 10·n (A) y + 5 (B), en `content/languages/pl/levels/a2`.
+
+| #   | Tema                            | Gramática en contexto                                                        |
+| --- | ------------------------------- | ---------------------------------------------------------------------------- |
+| 1   | Experiencias y lo hecho hoy     | Czas przeszły (byłem/byłam, -łem/-łam), już / jeszcze nie                    |
+| 2   | El fin de semana y biografías   | Aspecto: robiłem vs. zrobiłem; urodziłem się, mieszkałem                     |
+| 3   | Contar un viaje — repaso 1–3    | Pasado de iść/jechać (szedłem, pojechałem), verbos de movimiento con prefijo |
+| 4   | Infancia; antes y ahora         | Imperfectivo para costumbres (kiedyś, zawsze, często), dawniej / teraz       |
+| 5   | Hotel y viaje                   | Locativo completo (w hotelu, w Gdańsku), instrumental de medio (pociągiem)   |
+| 6   | Trabajo y estudios — repaso 4–6 | Instrumental: jestem nauczycielem, pracuję jako…, od + genitivo              |
+| 7   | Regalos; cambiar en la tienda   | Dativo (daję mamie, podoba mi się), pronombres mu/jej/im                     |
+| 8   | Comparar ciudades y récords     | Stopniowanie: większy, najlepszy, bardziej / najbardziej                     |
+| 9   | Planes y futuro — repaso 7–9    | Futuro: będę robić / zrobię, jeśli + futuro                                  |
+| 10  | Cocina y mercado                | Imperativo (pokrój, dodaj), genitivo de cantidad (kilo jabłek)               |
+| 11  | Quejas; favores y permiso       | Condicional (mógłby pan…?, chciałbym), za dużo / za mało                     |
+| 12  | Tarea final y examen A2         | Integración — repaso 10–12                                                   |
 
 ## B1 — Intermedio (planificado)
 

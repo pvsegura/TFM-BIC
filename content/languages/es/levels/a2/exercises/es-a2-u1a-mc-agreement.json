@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-mc-agreement",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Po haber imiesłów się nie zmienia: Ola ha estado, nosotras hemos estado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ola y Marta han estado en Sevilla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ola y Marta han estadas en Sevilla."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ola y Marta han estados en Sevilla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-culture-mascleta",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: czym jest mascletà?",
+  "explanation": "Kilkuminutowy pokaz petard w południe, w czasie Fallas, który bardziej się słyszy niż widzi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pokazem głośnych petard w czasie Fallas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Walencką potrawą z ryżu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tańcem ludowym."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

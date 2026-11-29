@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u1a-mc-paracaidas",
+  "lessonId": "es-a2-unit-1-experiences",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co dosłownie znaczy paracaídas?",
+  "explanation": "Para + caídas: coś, co chroni przed spadaniem, jak paraguas przed wodą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "„Na upadki” — chroni przed spadaniem."
+      },
+      {
+        "id": "opt-b",
+        "text": "„Para spadających ludzi”."
+      },
+      {
+        "id": "opt-c",
+        "text": "„Dla par”."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
