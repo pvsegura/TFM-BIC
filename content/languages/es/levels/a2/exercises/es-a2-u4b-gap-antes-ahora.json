@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-gap-antes-ahora",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: antes + imperfecto, ahora + czas teraźniejszy.",
+  "explanation": "Antes había / vivía; ahora hay / vivo.",
+  "configuration": {
+    "text": "Antes aquí ___ (haber) un río; ahora ___ (haber) un parque. Antes ___ (yo, vivir) en Poznań; ahora ___ (yo, vivir) en Valencia.",
+    "gaps": [
+      {
+        "accepted": ["había"]
+      },
+      {
+        "accepted": ["hay"]
+      },
+      {
+        "accepted": ["vivía"]
+      },
+      {
+        "accepted": ["vivo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

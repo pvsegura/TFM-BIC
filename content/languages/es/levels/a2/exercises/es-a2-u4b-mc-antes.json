@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-mc-antes",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Antes → imperfecto: trabajaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes trabajaba diez horas al día."
+      },
+      {
+        "id": "opt-b",
+        "text": "Antes trabajo diez horas al día."
+      },
+      {
+        "id": "opt-c",
+        "text": "Antes he trabajado diez horas al día."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

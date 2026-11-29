@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-culture-turia",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: kiedy otwarto Jardín del Turia?",
+  "explanation": "W 1986 roku, w dawnym korycie rzeki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W 1986 roku."
+      },
+      {
+        "id": "opt-b",
+        "text": "W 1957 roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "W 2002 roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

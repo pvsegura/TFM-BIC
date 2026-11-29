@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-listen-poland",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zmieniło się w Polsce według Oli?",
+  "explanation": "Cuando yo era pequeña, las tiendas abrían los domingos. Ahora casi todos los domingos están cerradas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sklepy w niedziele są teraz zamknięte."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie ma już zimy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszyscy jeżdżą na rowerze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

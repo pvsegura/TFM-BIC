@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-mc-echar",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Echo de menos a mi familia?",
+  "explanation": "Echar de menos = tęsknić za kimś lub czymś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tęsknię za rodziną."
+      },
+      {
+        "id": "opt-b",
+        "text": "Widuję rodzinę rzadziej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam mniejszą rodzinę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-reading-phone",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jak Paco dzwonił, kiedy był dzieckiem?",
+  "explanation": "Para llamar, íbamos al bar de la plaza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chodził do baru na placu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z domu, z telefonu stacjonarnego."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z budki na dworcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

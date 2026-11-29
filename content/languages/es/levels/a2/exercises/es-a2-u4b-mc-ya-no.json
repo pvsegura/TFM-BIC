@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-mc-ya-no",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Rzuciłeś palenie. Co mówisz?",
+  "explanation": "Ya no = już nie (coś się skończyło).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ya no fumo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Todavía no fumo."
+      },
+      {
+        "id": "opt-c",
+        "text": "No fumo todavía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

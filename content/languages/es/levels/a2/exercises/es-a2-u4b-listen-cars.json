@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-listen-cars",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak ludzie poruszali się po mieście dawniej?",
+  "explanation": "Antes casi nadie tenía coche: íbamos a todas partes andando o en autobús.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pieszo albo autobusem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Samochodem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Metrem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

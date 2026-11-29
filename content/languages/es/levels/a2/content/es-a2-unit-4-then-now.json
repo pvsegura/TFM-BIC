@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 45,
+  "unit": 4,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 4B. Antes y ahora — jak zmieniło się życie",
+  "description": "Porównujesz, jak było kiedyś i jak jest teraz: antes aquí había un río, ahora es un parque; antes trabajaba diez horas, ya no trabajo; sigo viviendo en el barrio — imperfecto i czas teraźniejszy, ya no / todavía, seguir + gerundio, dejar de w przeszłości.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Spacer po starym korycie rzeki" },
+    {
+      "type": "explanation",
+      "text": "W niedzielne przedpołudnie Ola spaceruje z babcią Marty, Carmen, po Jardín del Turia — parku urządzonym w dawnym korycie rzeki. Carmen opowiada, jak Walencja wyglądała, kiedy przyjechała tu w 1968 roku. Za pierwszym razem posłuchaj, co było w tym miejscu dawniej. Za drugim zapisz trzy rzeczy, które się zmieniły w mieście, i jedną, która zmieniła się w Polsce. Za trzecim wyłap pary antes… / ahora… oraz ya no, todavía i sigo."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u4-then-now.png",
+      "alt": "Starsza pani i młoda kobieta spacerują alejką w zielonym parku poniżej kamiennego mostu; obok biegacze i rowerzyści."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Carmen",
+          "text": "¿Sabes que aquí antes había un río? Cuando llegué a Valencia, esto era un cauce seco, lleno de piedras y hierbas.",
+          "translation": "Wiesz, że kiedyś była tu rzeka? Kiedy przyjechałam do Walencji, to było suche koryto pełne kamieni i chwastów."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿En serio? ¿Y dónde está el río ahora?",
+          "translation": "Serio? A gdzie jest teraz rzeka?"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Después de la gran riada de 1957, lo desviaron al sur de la ciudad. Y en los ochenta convirtieron el cauce viejo en este parque.",
+          "translation": "Po wielkiej powodzi w 1957 roku skierowano ją na południe od miasta. A w latach osiemdziesiątych stare koryto zamieniono w ten park."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Pues ahora es el sitio más bonito de Valencia. Yo corro aquí dos veces por semana.",
+          "translation": "No to teraz jest to najładniejsze miejsce w Walencji. Biegam tu dwa razy w tygodniu."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "La ciudad ha cambiado muchísimo. Antes casi nadie tenía coche: íbamos a todas partes andando o en autobús.",
+          "translation": "Miasto bardzo się zmieniło. Kiedyś prawie nikt nie miał samochodu: wszędzie chodziliśmy pieszo albo jeździliśmy autobusem."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Y antes no había tantos turistas. Ahora los ves por todas partes, ¡hasta en mi barrio!",
+          "translation": "I kiedyś nie było tylu turystów. Teraz widać ich wszędzie, nawet w mojej dzielnicy!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Y usted? ¿Su vida también ha cambiado mucho?",
+          "translation": "A pani? Pani życie też bardzo się zmieniło?"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "¡Claro! Antes trabajaba diez horas al día en la tienda. Ahora ya no trabajo: estoy jubilada y voy a clases de baile.",
+          "translation": "Oczywiście! Kiedyś pracowałam po dziesięć godzin dziennie w sklepie. Teraz już nie pracuję: jestem na emeryturze i chodzę na lekcje tańca."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Pero hay cosas que no cambian: sigo viviendo en el mismo barrio y todavía compro en el mismo mercado.",
+          "translation": "Ale niektóre rzeczy się nie zmieniają: wciąż mieszkam w tej samej dzielnicy i nadal robię zakupy na tym samym targu."
+        },
+        {
+          "speaker": "Ola",
+          "text": "En Polonia también han cambiado muchas cosas. Cuando yo era pequeña, las tiendas abrían los domingos.",
+          "translation": "W Polsce też wiele się zmieniło. Kiedy byłam mała, sklepy były otwarte w niedziele."
+        },
+        { "speaker": "Carmen", "text": "¿Y ahora no?", "translation": "A teraz nie?" },
+        {
+          "speaker": "Ola",
+          "text": "Ahora casi todos los domingos están cerradas.",
+          "translation": "Teraz prawie we wszystkie niedziele są zamknięte."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "¡Qué curioso! Y tú, ¿echas de menos algo de Polonia?",
+          "translation": "Ciekawe! A ty tęsknisz za czymś z Polski?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "El invierno con nieve. Antes lo odiaba, pero ahora, en Valencia, ¡lo echo de menos!",
+          "translation": "Za zimą ze śniegiem. Kiedyś jej nienawidziłam, a teraz, w Walencji, za nią tęsknię!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Zmiany w mieście i w życiu" },
+    {
+      "type": "table",
+      "caption": "Miasto kiedyś i dziś",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el barrio", "dzielnica, okolica", "el mercado", "targ, hala targowa"],
+        ["la tienda de barrio", "osiedlowy sklepik", "el centro comercial", "centrum handlowe"],
+        ["el tráfico", "ruch uliczny", "el carril bici", "ścieżka rowerowa"],
+        ["el turista", "turysta", "el vecino / la vecina", "sąsiad / sąsiadka"],
+        ["cambiar", "zmieniać się", "construir (construyeron)", "budować (zbudowali)"],
+        ["desaparecer", "zniknąć", "echar de menos", "tęsknić za"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Kiedyś i teraz",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["antes / ahora", "kiedyś / teraz"],
+        ["en aquella época", "w tamtych czasach"],
+        ["hoy en día", "obecnie, w dzisiejszych czasach"],
+        ["ya no + teraźniejszy", "już nie"],
+        ["todavía / aún + teraźniejszy", "wciąż, nadal"],
+        ["seguir + gerundio", "nadal coś robić"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — ECHAR DE MENOS to dosłownie „wyrzucić do brakujących”: coś, czego ci brakuje (menos — mniej). RIADA (powódź) pochodzi od río (rzeka): rzeka, która „wyszła”. CAUCE to koryto rzeki — to samo słowo co w „cauce” rozmowy, czyli jej nurt. A BARRIO pochodzi z arabskiego barrī (zewnętrzny): dawniej dzielnice leżały poza murami miasta."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Antes + imperfecto, ahora + teraźniejszy; ya no, todavía, seguir + gerundio"
+    },
+    {
+      "type": "explanation",
+      "text": "Porównując przeszłość z teraźniejszością, opisujesz dawną sytuację w imperfecto, a dzisiejszą w czasie teraźniejszym: Antes trabajaba diez horas; ahora estoy jubilada. Antes había un río; ahora hay un parque. Antes iba andando a todas partes; ahora voy en metro. Słowo antes otwiera opis przeszłości, ahora albo hoy en día — teraźniejszości."
+    },
+    {
+      "type": "table",
+      "caption": "Antes… / ahora…",
+      "columns": ["Antes (imperfecto)", "Ahora (teraźniejszy)"],
+      "rows": [
+        ["Antes había un río.", "Ahora hay un parque."],
+        ["Antes casi nadie tenía coche.", "Ahora todo el mundo tiene coche."],
+        ["Antes trabajaba diez horas.", "Ahora estoy jubilada."],
+        ["Antes las tiendas abrían los domingos.", "Ahora están cerradas."],
+        ["Antes odiaba el invierno.", "Ahora lo echo de menos."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Antes vivo en Poznań, ahora vivo en Valencia.",
+      "right": "Antes vivía en Poznań, ahora vivo en Valencia.",
+      "explanation": "Antes wymaga czasu przeszłego: dawną sytuację opisujesz w imperfecto. Czas teraźniejszy zostaw dla ahora."
+    },
+    {
+      "type": "explanation",
+      "text": "Ya no + czas teraźniejszy znaczy „już nie” — coś się skończyło: Ya no trabajo. Ya no fumo. Todavía albo aún + czas teraźniejszy znaczy „wciąż, nadal” — coś trwa: Todavía compro en el mismo mercado. Podobnie działa seguir + gerundio (nadal coś robić): Sigo viviendo en el mismo barrio. Gerundio tworzysz tak: -ar → -ando (trabajando), -er / -ir → -iendo (viviendo, comiendo)."
+    },
+    {
+      "type": "comparison",
+      "source": "Już nie pracuję. Nadal mieszkam w tej samej dzielnicy.",
+      "target": "Ya no trabajo. Sigo viviendo en el mismo barrio. / Todavía vivo en el mismo barrio.",
+      "note": "Polskie „już nie” to ya no, a „nadal, wciąż” to todavía, aún albo seguir + gerundio. Po seguir nie stawiasz bezokolicznika, tylko gerundio: sigo viviendo, sigue trabajando."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Sigo vivir en el barrio. / Sigo a vivir en el barrio.",
+      "right": "Sigo viviendo en el barrio.",
+      "explanation": "Seguir (e → i: sigo, sigues, sigue) łączy się z gerundio: sigo viviendo, sigue trabajando, seguimos estudiando."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Todavía no fumo. (chcesz powiedzieć, że rzuciłeś palenie)",
+      "right": "Ya no fumo.",
+      "explanation": "Todavía no fumo znaczy „jeszcze nie palę” (ale może zacznę). Gdy coś się skończyło, mówisz ya no."
+    },
+    {
+      "type": "explanation",
+      "text": "Uwaga na różnicę między nawykiem a zdarzeniem. Antes fumaba (imperfecto) opisuje dawny nawyk. Dejé de fumar en 2010 (indefinido) opowiada o jednym zdarzeniu, które ten nawyk zakończyło. Tak samo: Antes iba en autobús → En 2015 empecé a ir en bici. Na pytanie ¿Qué ha cambiado? odpowiadasz więc trzema czasami: antes + imperfecto, el momento del cambio + indefinido, ahora + teraźniejszy."
+    },
+    {
+      "type": "table",
+      "caption": "Trzy czasy w jednej historii",
+      "columns": ["Czas", "Funkcja", "Przykład"],
+      "rows": [
+        ["imperfecto", "dawny nawyk lub opis", "Antes fumaba un paquete al día."],
+        ["indefinido", "moment zmiany", "En 2010 dejé de fumar."],
+        ["teraźniejszy", "jak jest teraz", "Ahora ya no fumo y corro todos los días."]
+      ]
+    },
+    { "type": "section", "phase": "sound", "title": "Gerundio i dyftong ie: viviendo, siguiendo" },
+    {
+      "type": "explanation",
+      "text": "W końcówce -iendo i oraz e tworzą jedną sylabę z akcentem na e: vi-VIEN-do, co-MIEN-do, si-GUIEN-do. Nie mów „wi-wi-en-do” w czterech sylabach. W -ando akcent pada na a: tra-ba-JAN-do. W siguiendo u jest nieme (jak w guerra), więc brzmi [siGIENdo]. Ćwicz: sigo viviendo aquí, sigue trabajando, seguimos comiendo juntos."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Gerundio", "Sylaby", "Uwaga"],
+      "rows": [
+        ["viviendo", "vi-vien-do", "ie w jednej sylabie"],
+        ["comiendo", "co-mien-do", "ie w jednej sylabie"],
+        ["siguiendo", "si-guien-do", "u nieme: [gien]"],
+        ["trabajando", "tra-ba-jan-do", "akcent na JAN"],
+        ["leyendo", "le-yen-do", "i między samogłoskami → y"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Hiszpania, która się zmieniła" },
+    {
+      "type": "reading",
+      "title": "Mi barrio antes y ahora",
+      "paragraphs": [
+        "Me llamo Paco y vivo en el mismo barrio de Madrid desde hace setenta años. Cuando era niño, mi barrio era muy diferente. En la esquina había una tienda pequeña donde comprábamos el pan, la leche y los huevos, y la dueña conocía a todo el mundo.",
+        "Antes pagábamos en pesetas y casi nadie tenía teléfono en casa: para llamar, íbamos al bar de la plaza. Los niños jugábamos en la calle porque no había tantos coches.",
+        "Ahora la tienda ya no existe: en su lugar hay un supermercado. En la plaza hay terrazas llenas de gente joven y turistas, y casi todos miran el móvil. Pagamos en euros desde 2002 y yo, a mis años, pago con el teléfono.",
+        "¿Si echo de menos el pasado? A veces. Pero hay cosas mejores: hoy en día hay más parques, carriles bici y médicos en el barrio. Y sigo tomando el café en el mismo bar de siempre."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "14 października 1957 roku wielka powódź (la riada) zalała Walencję. Po niej rzekę Turię skierowano nowym kanałem na południe od miasta (tzw. Plan Sur), a stare koryto zamieniono w park — Jardín del Turia, otwarty w 1986 roku. Ma kilka kilometrów długości, osiemnaście mostów nad sobą i jest jednym z ulubionych miejsc do biegania i jazdy na rowerze.",
+        "Hiszpania bardzo się zmieniła od lat siedemdziesiątych: w 1986 roku weszła do Wspólnoty Europejskiej, a w 2002 roku pesetę zastąpiło euro. Starsi Hiszpanie wciąż czasem przeliczają ceny na pesety.",
+        "W Madrycie od 2012 roku sklepy mogą być otwarte w dowolne dni i godziny, także w niedziele. W innych regionach zasady są bardziej restrykcyjne, ale niedzielne zakupy są w Hiszpanii częstsze niż w dzisiejszej Polsce.",
+        "Echar de menos to jedno z najczęstszych wyrażeń emigrantów. Hiszpanie mieszkający za granicą najczęściej tęsknią za jedzeniem, słońcem i rodziną — a Polacy w Hiszpanii często za chlebem i za zimą ze śniegiem."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: kiedyś i teraz" },
+    {
+      "type": "mission",
+      "title": "Porównaj swoje życie lub miasto dawniej i dziś",
+      "steps": [
+        "Wybierz temat: twoje miasto, twoją dzielnicę albo twoje życie (praca, nawyki, technologia).",
+        "Napisz pięć par antes… / ahora…: Antes vivía…, ahora vivo…; Antes había…, ahora hay…",
+        "Powiedz, czego już nie robisz (ya no…) i co robisz nadal (todavía… / sigo + gerundio).",
+        "Opowiedz o jednym momencie zmiany w indefinido: En 2019 dejé de… / empecé a…",
+        "Powiedz, za czym tęsknisz: Echo de menos…",
+        "Nagraj porównanie i sprawdź wymowę viviendo, siguiendo."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Antes aquí había un río.", "translation": "Kiedyś była tu rzeka." },
+        {
+          "text": "Antes casi nadie tenía coche.",
+          "translation": "Kiedyś prawie nikt nie miał samochodu."
+        },
+        { "text": "Ahora ya no trabajo.", "translation": "Teraz już nie pracuję." },
+        {
+          "text": "Sigo viviendo en el mismo barrio.",
+          "translation": "Nadal mieszkam w tej samej dzielnicy."
+        },
+        {
+          "text": "Todavía compro en el mismo mercado.",
+          "translation": "Wciąż robię zakupy na tym samym targu."
+        },
+        { "text": "En 2010 dejé de fumar.", "translation": "W 2010 roku rzuciłem palenie." },
+        {
+          "text": "La ciudad ha cambiado muchísimo.",
+          "translation": "Miasto bardzo się zmieniło."
+        },
+        { "text": "Echo de menos el invierno.", "translation": "Tęsknię za zimą." }
+      ],
+      "canDo": [
+        "porównać przeszłość i teraźniejszość: antes + imperfecto, ahora + teraźniejszy",
+        "powiedzieć, czego już nie robisz (ya no) i co robisz nadal (todavía, aún)",
+        "użyć seguir + gerundio i utworzyć gerundio (-ando, -iendo)",
+        "opowiedzieć o zmianie: dawny nawyk (imperfecto), moment zmiany (indefinido), teraz",
+        "powiedzieć, za czym tęsknisz: echar de menos",
+        "wymówić gerundio z dyftongiem ie"
+      ]
+    }
+  ]
+}

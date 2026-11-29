@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-gap-seguir",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij seguir + gerundio.",
+  "explanation": "Seguir: sigo, sigues, sigue… + gerundio.",
+  "configuration": {
+    "text": "Yo ___ ___ (vivir) en el mismo barrio y mi abuelo ___ ___ (tomar) el café en el mismo bar.",
+    "gaps": [
+      {
+        "accepted": ["sigo"]
+      },
+      {
+        "accepted": ["viviendo"]
+      },
+      {
+        "accepted": ["sigue"]
+      },
+      {
+        "accepted": ["tomando"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

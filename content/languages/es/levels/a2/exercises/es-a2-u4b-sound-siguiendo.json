@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-sound-siguiendo",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 640,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi siguiendo?",
+  "explanation": "U jest nieme: [siGIENdo].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[siGIENdo]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[siGUIENdo] z wyraźnym u"
+      },
+      {
+        "id": "opt-c",
+        "text": "[siJENdo]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

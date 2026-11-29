@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-listen-flood",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego rzekę skierowano gdzie indziej?",
+  "explanation": "Después de la gran riada de 1957, lo desviaron al sur de la ciudad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z powodu wielkiej powodzi w 1957 roku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo budowano metro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo rzeka wyschła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

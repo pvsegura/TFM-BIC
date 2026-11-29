@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-listen-carmen-now",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Carmen robi teraz?",
+  "explanation": "Ya no trabajo: estoy jubilada y voy a clases de baile.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest na emeryturze i chodzi na lekcje tańca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nadal pracuje w sklepie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Codziennie biega w parku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

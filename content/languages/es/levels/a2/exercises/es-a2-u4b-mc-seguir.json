@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-mc-seguir",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Seguir + gerundio, bez przyimka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sigo estudiando español."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sigo estudiar español."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sigo a estudiar español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

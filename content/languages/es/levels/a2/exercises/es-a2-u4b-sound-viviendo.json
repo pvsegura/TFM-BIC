@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-sound-viviendo",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab ma viviendo?",
+  "explanation": "Trzy: vi-vien-do (ie w jednej sylabie).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cztery."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

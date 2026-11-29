@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-gap-ya-todavia",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij ya no albo todavía.",
+  "explanation": "Ya no = już nie; todavía = wciąż.",
+  "configuration": {
+    "text": "Carmen ___ ___ trabaja, pero ___ compra en el mismo mercado.",
+    "gaps": [
+      {
+        "accepted": ["ya"]
+      },
+      {
+        "accepted": ["no"]
+      },
+      {
+        "accepted": ["todavía", "aún"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u4b-gap-three-tenses",
+  "lessonId": "es-a2-unit-4-then-now",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij historię zmiany trzema czasami.",
+  "explanation": "Nawyk → imperfecto; moment zmiany → indefinido; teraz → teraźniejszy.",
+  "configuration": {
+    "text": "Antes ___ (yo, fumar) mucho. En 2010 ___ (yo, dejar) de fumar. Ahora ___ (yo, correr) todos los días.",
+    "gaps": [
+      {
+        "accepted": ["fumaba"]
+      },
+      {
+        "accepted": ["dejé"]
+      },
+      {
+        "accepted": ["corro"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
