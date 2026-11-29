@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-1-greetings",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1010,
+  "unit": 0,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Día 1. Cześć! Dzień dobry — saludar y presentarse",
+  "description": "Saludas, te presentas, dices de dónde eres y conoces los primeros sonidos polacos: cześć, dzień dobry, mam na imię…, jestem z Hiszpanii, miło mi.",
+  "blocks": [
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Un café en Cracovia"
+    },
+    {
+      "type": "explanation",
+      "text": "¡Bienvenido al reto! Durante siete días harás una lección corta al día. Hoy Lucía, una sevillana que acaba de llegar a Cracovia, conoce a Tomek en una cafetería, en un intercambio de idiomas. Primera escucha: ¿cómo se saludan? Segunda: ¿cómo se llaman y de dónde son? Tercera: repite en voz alta cada frase de Lucía."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u0-day1.png",
+      "alt": "Una mujer joven y un hombre joven se saludan con un apretón de manos junto a una mesa de cafetería."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Tomek",
+          "text": "Cześć! Jestem Tomek.",
+          "translation": "¡Hola! Soy Tomek."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Cześć! Mam na imię Lucía.",
+          "translation": "¡Hola! Me llamo Lucía."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Skąd jesteś?",
+          "translation": "¿De dónde eres?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Jestem z Hiszpanii, z Sewilli. A ty?",
+          "translation": "Soy de España, de Sevilla. ¿Y tú?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Jestem z Krakowa. Miło mi!",
+          "translation": "Soy de Cracovia. ¡Encantado!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Mnie też miło. Jak się masz?",
+          "translation": "Encantada también. ¿Qué tal estás?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Dobrze, dziękuję. A ty?",
+          "translation": "Bien, gracias. ¿Y tú?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Też dobrze. Na razie!",
+          "translation": "También bien. ¡Hasta luego!"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Palabras para el primer día"
+    },
+    {
+      "type": "table",
+      "caption": "Saludos y despedidas",
+      "columns": ["Polaco", "Español", "Cuándo"],
+      "rows": [
+        ["Cześć!", "¡Hola! / ¡Adiós!", "entre amigos, para llegar y para irse"],
+        ["Dzień dobry.", "Buenos días. / Buenas tardes.", "formal, durante todo el día"],
+        ["Dobry wieczór.", "Buenas tardes / noches.", "al llegar, por la tarde-noche"],
+        ["Do widzenia.", "Adiós.", "formal"],
+        ["Na razie! / Pa!", "¡Hasta luego! / ¡Chao!", "informal"],
+        ["Dziękuję. / Proszę.", "Gracias. / Por favor; de nada.", "siempre"],
+        ["Przepraszam.", "Perdón. / Disculpe.", "para pedir perdón o llamar la atención"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — CZEŚĆ suena como «chesch»: imagina que estornudas suavemente al saludar a un amigo. DZIEŃ DOBRY es literalmente «día bueno», igual que «buenos días», pero en singular. DZIĘKUJĘ suena aproximadamente «yienkuie»: piensa en «¡yen, cuyé!» para dar las gracias. PROSZĘ sirve para casi todo: por favor, de nada, aquí tiene… Es la palabra comodín del polaco."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Mam na imię, jestem z… y los pronombres"
+    },
+    {
+      "type": "explanation",
+      "text": "Para presentarte dices Mam na imię… (literalmente «tengo de nombre…») o Jestem… (soy…). Para preguntar: Jak masz na imię? (¿cómo te llamas?) y Skąd jesteś? (¿de dónde eres?). El origen se dice con z + el nombre del país o de la ciudad, que cambia de forma: Hiszpania → z Hiszpanii, Polska → z Polski, Kraków → z Krakowa. Por ahora apréndelo como bloque."
+    },
+    {
+      "type": "table",
+      "caption": "Pronombres personales",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["ja", "yo", "my", "nosotros, nosotras"],
+        ["ty", "tú", "wy", "vosotros, vosotras"],
+        ["on / ona / ono", "él / ella / ello", "oni / one", "ellos / ellas"],
+        ["pan / pani", "usted (hombre / mujer)", "państwo", "ustedes"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Como en español, el pronombre suele omitirse porque la forma del verbo ya dice quién es: Jestem Tomek, no siempre Ja jestem Tomek. El trato formal no es «usted», sino pan (señor) y pani (señora) con el verbo en tercera persona: Jak pan ma na imię? — ¿Cómo se llama usted?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Jestem Hiszpania. / Jestem de Hiszpanii.",
+      "right": "Jestem z Hiszpanii.",
+      "explanation": "El origen se dice con z (de) y el país cambia de forma: z Hiszpanii, z Polski, z Meksyku. «Jestem Hiszpania» significaría «soy España»."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Dzień dobry (a las nueve de la noche).",
+      "right": "Dobry wieczór.",
+      "explanation": "Dzień dobry sirve todo el día, hasta que oscurece; por la noche, al llegar, se dice dobry wieczór. Dobranoc es solo para despedirse antes de dormir."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Los primeros sonidos: cz, sz, ł, w y ś"
+    },
+    {
+      "type": "explanation",
+      "text": "Cinco sonidos para empezar. Cz suena como la ch española: cześć. Sz suena como la sh inglesa de «show»: proszę. Ł suena como la u de «huevo»: miło [miwo]. W suena como una v francesa, con los dientes sobre el labio: wieczór. Ś y ć son versiones suaves de sz y cz, con la lengua pegada al paladar: cześć termina en «ść». Y el acento cae casi siempre en la penúltima sílaba: DZIĘ-ku-ję → dzię-KU-ję."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Palabra", "Suena (aprox.)", "Fíjate en"],
+      "rows": [
+        ["cześć", "[chesch], suave al final", "cz = ch; ść suave"],
+        ["proszę", "[proshe]", "sz = sh"],
+        ["miło", "[miwo]", "ł = u breve"],
+        ["wieczór", "[vyechur]", "w = v francesa; ó = u"],
+        ["dziękuję", "[yienkuie]", "acento en la penúltima: -KU-"]
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Cómo se saludan los polacos"
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "En Polonia, al conocer a alguien, se da la mano; los besos se reservan para la familia y los amigos (y entonces suelen ser uno o tres, según la región y la familia). En el trabajo y con personas mayores se usa pan / pani hasta que te propongan tutearos: Mów mi Tomek (llámame Tomek).",
+        "Dzień dobry es la palabra mágica: se dice al entrar en una tienda, en el ascensor o en la consulta del médico. Los polacos agradecen muchísimo que un extranjero lo intente en polaco, aunque solo sea con un dzień dobry y un dziękuję."
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión del día: preséntate"
+    },
+    {
+      "type": "mission",
+      "title": "Tus primeras frases en polaco",
+      "steps": [
+        "Escucha el diálogo otra vez y repite en voz alta las frases de Lucía.",
+        "Di el saludo adecuado a la hora: dzień dobry o dobry wieczór.",
+        "Preséntate: Mam na imię… / Jestem…",
+        "Di de dónde eres: Jestem z Hiszpanii (z Meksyku, z Argentyny…).",
+        "Pregunta a alguien: Jak masz na imię? Skąd jesteś?",
+        "Grábate y comprueba los sonidos cz, sz y ł."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Cześć! / Dzień dobry.",
+          "translation": "¡Hola! / Buenos días."
+        },
+        {
+          "text": "Mam na imię Lucía.",
+          "translation": "Me llamo Lucía."
+        },
+        {
+          "text": "Jestem z Hiszpanii.",
+          "translation": "Soy de España."
+        },
+        {
+          "text": "Skąd jesteś?",
+          "translation": "¿De dónde eres?"
+        },
+        {
+          "text": "Miło mi.",
+          "translation": "Encantado / encantada."
+        },
+        {
+          "text": "Dziękuję. — Proszę.",
+          "translation": "Gracias. — De nada."
+        }
+      ],
+      "canDo": [
+        "saludar y despedirte en situaciones formales e informales",
+        "presentarte y decir de dónde eres",
+        "preguntar a alguien su nombre y su origen",
+        "usar los pronombres y el trato pan / pani",
+        "pronunciar cz, sz, ł, w y ś"
+      ]
+    }
+  ]
+}

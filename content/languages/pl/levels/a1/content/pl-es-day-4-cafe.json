@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-4-cafe",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1040,
+  "unit": 0,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Día 4. W kawiarni — pedir, preguntar el precio y pagar",
+  "description": "Pides en una cafetería, preguntas el precio y pagas: poproszę kawę, na miejscu czy na wynos?, ile płacę?, mogę zapłacić kartą? Y descubres el acusativo con -ę.",
+  "blocks": [
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Café y tarta de queso"
+    },
+    {
+      "type": "explanation",
+      "text": "Lucía entra en una cafetería del centro de Cracovia. Primera escucha: ¿qué pide? Segunda: ¿se lo toma allí o para llevar? ¿Cuánto paga y cómo? Tercera: fíjate en cómo cambian las palabras después de poproszę: kawa → kawę."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u0-day4.png",
+      "alt": "Una joven en el mostrador de una cafetería mientras la camarera le sirve un café y un trozo de tarta."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kelnerka",
+          "text": "Dzień dobry. Co dla pani?",
+          "translation": "Buenos días. ¿Qué le pongo?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Poproszę kawę z mlekiem i sernik.",
+          "translation": "Un café con leche y una tarta de queso, por favor."
+        },
+        {
+          "speaker": "Kelnerka",
+          "text": "Na miejscu czy na wynos?",
+          "translation": "¿Para tomar aquí o para llevar?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Na miejscu. I jeszcze wodę, proszę.",
+          "translation": "Para tomar aquí. Y un agua, por favor."
+        },
+        {
+          "speaker": "Kelnerka",
+          "text": "Gazowaną czy niegazowaną?",
+          "translation": "¿Con gas o sin gas?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Niegazowaną. Ile płacę?",
+          "translation": "Sin gas. ¿Cuánto es?"
+        },
+        {
+          "speaker": "Kelnerka",
+          "text": "Razem trzydzieści dwa złote.",
+          "translation": "En total treinta y dos złotys."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Mogę zapłacić kartą?",
+          "translation": "¿Puedo pagar con tarjeta?"
+        },
+        {
+          "speaker": "Kelnerka",
+          "text": "Tak, oczywiście. Smacznego!",
+          "translation": "Sí, claro. ¡Que aproveche!"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En la cafetería"
+    },
+    {
+      "type": "table",
+      "caption": "Frases útiles",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["Poproszę kawę.", "Un café, por favor."],
+        ["Co dla pana / pani?", "¿Qué le pongo?"],
+        ["Na miejscu czy na wynos?", "¿Para tomar aquí o para llevar?"],
+        ["Ile płacę? / Ile kosztuje?", "¿Cuánto es? / ¿Cuánto cuesta?"],
+        ["Mogę zapłacić kartą?", "¿Puedo pagar con tarjeta?"],
+        ["Rachunek, proszę.", "La cuenta, por favor."],
+        ["Smacznego!", "¡Que aproveche!"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Bebidas y dulces",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["kawa", "el café", "herbata", "el té"],
+        ["woda (gazowana / niegazowana)", "el agua (con / sin gas)", "sok", "el zumo"],
+        ["piwo", "la cerveza", "mleko", "la leche"],
+        ["sernik", "la tarta de queso", "ciastko", "el pastel, la galleta"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — PIWO (cerveza) suena a «pivo»: el que se toma después del trabajo. SERNIK viene de ser, el queso fresco polaco: tarta de queso. NA WYNOS es literalmente «para sacar»: wynosić es llevar fuera. Y SMACZNEGO viene de smak (sabor): ¡que tenga buen sabor!"
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Poproszę + acusativo y el género"
+    },
+    {
+      "type": "explanation",
+      "text": "El polaco no tiene artículos: kawa es «café», «un café» y «el café» a la vez. ¡Buena noticia! A cambio, las palabras cambian su final según su función. Después de poproszę (por favor, deme), chcę o mam, las palabras femeninas en -a cambian a -ę: kawa → kawę, herbata → herbatę, woda → wodę. Las masculinas y neutras de cosas no cambian: sok, sernik, piwo, ciastko."
+    },
+    {
+      "type": "table",
+      "caption": "El género por la terminación",
+      "columns": ["Género", "Termina en…", "Ejemplos", "Poproszę…"],
+      "rows": [
+        ["femenino", "-a", "kawa, herbata, woda", "kawę, herbatę, wodę"],
+        ["masculino", "consonante", "sok, sernik, bilet", "sok, sernik, bilet"],
+        ["neutro", "-o / -e", "piwo, ciastko, mleko", "piwo, ciastko, mleko"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Poproszę kawa. / Chcę herbata.",
+      "right": "Poproszę kawę. / Chcę herbatę.",
+      "explanation": "Después de poproszę, chcę y mam, las palabras femeninas en -a terminan en -ę. Es el acusativo, el caso del objeto."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Poproszę jedna kawa.",
+      "right": "Poproszę kawę. / Poproszę jedną kawę.",
+      "explanation": "No hace falta decir «una»: kawę ya es «un café». Si quieres subrayarlo, el número también cambia: jedną kawę."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La ł y la ę en la cafetería"
+    },
+    {
+      "type": "explanation",
+      "text": "En la cafetería oirás los sonidos del día 1: złoty [zuoty] con ł como u; kawę [kave] con la ę final casi como una e; herbata con h como j española suave; piwo [pivo] con w como v. Trzydzieści empieza por trz: una t seguida de sh [tshe-]."
+    },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Cafeterías y pagos en Polonia"
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "En Polonia se paga casi todo con tarjeta o con el móvil, incluso cantidades muy pequeñas; muchos polacos usan BLIK, un sistema de pago por código desde la app del banco. La moneda es el złoty (zł), dividido en 100 groszy.",
+        "En las cafeterías es normal pedir en la barra y llevarte tú mismo la bandeja. En los restaurantes con servicio de mesa se suele dejar alrededor de un 10 % de propina. Y antes de comer se dice Smacznego!"
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión del día: pide en una cafetería"
+    },
+    {
+      "type": "mission",
+      "title": "Representa la visita a la cafetería",
+      "steps": [
+        "Saluda adecuadamente.",
+        "Pide dos cosas con poproszę, cuidando la -ę: kawę, herbatę…",
+        "Contesta: na miejscu o na wynos.",
+        "Pregunta el precio: Ile płacę?",
+        "Pregunta si puedes pagar con tarjeta y da las gracias.",
+        "Pide tres cosas más de la tabla, una de cada género."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Poproszę kawę z mlekiem.",
+          "translation": "Un café con leche, por favor."
+        },
+        {
+          "text": "Poproszę sernik i wodę.",
+          "translation": "Una tarta de queso y un agua, por favor."
+        },
+        {
+          "text": "Na miejscu czy na wynos?",
+          "translation": "¿Para tomar aquí o para llevar?"
+        },
+        {
+          "text": "Ile płacę?",
+          "translation": "¿Cuánto es?"
+        },
+        {
+          "text": "Mogę zapłacić kartą?",
+          "translation": "¿Puedo pagar con tarjeta?"
+        },
+        {
+          "text": "Smacznego!",
+          "translation": "¡Que aproveche!"
+        }
+      ],
+      "canDo": [
+        "pedir en una cafetería con poproszę",
+        "preguntar el precio y pagar",
+        "reconocer el género por la terminación",
+        "poner en acusativo las palabras femeninas en -a",
+        "entender los precios en złotys"
+      ]
+    }
+  ]
+}

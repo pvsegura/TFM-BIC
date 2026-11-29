@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-day-7-first-conversation",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1070,
+  "unit": 0,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Día 7. Pierwsza rozmowa — tu primera conversación",
+  "description": "Juntas toda la semana en una conversación guiada —saludo, presentación, preguntas, pedir algo y despedida— y repasas los cinco errores más típicos.",
+  "blocks": [
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "En una terraza de Cracovia"
+    },
+    {
+      "type": "explanation",
+      "text": "Hoy juntas toda la semana en una conversación. Lucía está tomando algo en una terraza del Rynek de Cracovia cuando se acerca Ola. Primera escucha: ¿de qué hablan? Segunda: marca todo lo que ya conoces de la semana: saludos, jestem, mam, chcę, preguntas, poproszę. Tercera: lee en voz alta las frases de Lucía."
+    },
+    {
+      "type": "image",
+      "asset": "a1-pl-u0-day7.png",
+      "alt": "Una joven sentada en la terraza soleada de una cafetería y otra joven que le pregunta si puede sentarse."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Ola",
+          "text": "Cześć! Czy to miejsce jest wolne?",
+          "translation": "¡Hola! ¿Está libre este sitio?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Tak, proszę. Siadaj!",
+          "translation": "Sí, claro. ¡Siéntate!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Dzięki. Jestem Ola. A ty?",
+          "translation": "Gracias. Soy Ola. ¿Y tú?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Mam na imię Lucía. Jestem z Hiszpanii, z Sewilli.",
+          "translation": "Me llamo Lucía. Soy de España, de Sevilla."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Super! Jesteś na wakacjach?",
+          "translation": "¡Genial! ¿Estás de vacaciones?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Tak, jestem tu tydzień. Chcę uczyć się polskiego.",
+          "translation": "Sí, estoy aquí una semana. Quiero aprender polaco."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Mówisz bardzo dobrze! Gdzie pracujesz?",
+          "translation": "¡Hablas muy bien! ¿Dónde trabajas?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Pracuję w biurze w Sewilli. A ty?",
+          "translation": "Trabajo en una oficina en Sevilla. ¿Y tú?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Pracuję w szkole. Chcesz coś do picia?",
+          "translation": "Trabajo en un colegio. ¿Quieres algo de beber?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Tak, poproszę herbatę z cytryną.",
+          "translation": "Sí, un té con limón, por favor."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Miło mi, Lucía!",
+          "translation": "¡Encantada, Lucía!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Mnie też miło. Na razie!",
+          "translation": "Igualmente. ¡Hasta luego!"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Frases que salvan la conversación"
+    },
+    {
+      "type": "table",
+      "caption": "Cuando no entiendes algo",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["Przepraszam, nie rozumiem.", "Perdón, no entiendo."],
+        ["Możesz powtórzyć?", "¿Puedes repetir?"],
+        ["Wolniej, proszę.", "Más despacio, por favor."],
+        ["Jak jest … po polsku?", "¿Cómo se dice … en polaco?"],
+        ["Co znaczy…?", "¿Qué significa…?"],
+        ["Mówię trochę po polsku.", "Hablo un poco de polaco."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — estas seis frases son tu salvavidas: apréndelas enteras, como canciones. WOLNIEJ suena a «volniey»: imagina a alguien que vuela despacio. ROZUMIEM tiene dentro rozum, la razón: entiendo, me entra en la cabeza. Con ellas, ninguna conversación se queda parada."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Los cinco errores típicos de la semana"
+    },
+    {
+      "type": "explanation",
+      "text": "El objetivo no es la fluidez, sino mantener una conversación sencilla y guiada. Los errores están bien: lo importante es entenderse. Pero estos cinco conviene corregirlos ya, porque los polacos los oyen mucho a los hispanohablantes."
+    },
+    {
+      "type": "table",
+      "caption": "Corrígelos ya",
+      "columns": ["Mal", "Bien", "Por qué"],
+      "rows": [
+        ["Jestem trzydzieści lat.", "Mam trzydzieści lat.", "la edad se «tiene» (día 2)"],
+        ["Jestem Hiszpania.", "Jestem z Hiszpanii.", "el origen con z (día 1)"],
+        ["Poproszę kawa.", "Poproszę kawę.", "acusativo -a → -ę (día 4)"],
+        ["Lubię herbata.", "Lubię herbatę.", "lubię + acusativo (día 5)"],
+        ["¿Gdzie jest…?", "Gdzie jest…?", "sin signo ¿ (día 3)"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Ja jestem Lucía, ja jestem z Hiszpanii, ja chcę herbatę.",
+      "right": "Jestem Lucía, jestem z Hiszpanii i chcę herbatę.",
+      "explanation": "Repetir ja en cada frase suena poco natural, como «yo soy…, yo quiero…» en español. Úsalo solo para contrastar: Ja jestem z Hiszpanii, a ty?"
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "El ritmo de la conversación"
+    },
+    {
+      "type": "explanation",
+      "text": "En polaco el acento cae casi siempre en la penúltima sílaba, y las palabras se unen al hablar. Lee las frases de Lucía marcando con el dedo cada sílaba y el acento: Mam na i-MIĘ Lu-CÍ-a. Jes-tem z His-ZPA-nii. Después dilas seguidas, sin pausas entre las palabras, como en el día 6."
+    },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Hablar con desconocidos"
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "Los polacos pueden parecer serios con los desconocidos, pero en cuanto oyen que intentas hablar polaco se vuelven muy cálidos y curiosos. Mówisz bardzo dobrze! es un piropo que vas a oír a menudo, aunque solo digas tres frases.",
+        "Entre jóvenes el tuteo es inmediato; con personas mayores, en tiendas y oficinas, se usa pan / pani. Si no entiendes algo, di Wolniej, proszę: la gente suele repetir con paciencia y una sonrisa."
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión del día: tu primera conversación"
+    },
+    {
+      "type": "mission",
+      "title": "Mantén una conversación del saludo a la despedida",
+      "steps": [
+        "Preparación (dos minutos): imagina un lugar concreto, por ejemplo una terraza del Rynek, y di mentalmente tu primera frase. A muchas personas les ayuda a reducir los nervios, aunque no es un método con eficacia demostrada.",
+        "Lee el diálogo en voz alta como Lucía.",
+        "Repítelo con tus propias respuestas: nombre, ciudad, trabajo y lo que pides.",
+        "Mete una frase salvavidas: Możesz powtórzyć?",
+        "Grábate, compáralo con el modelo y revisa los cinco errores típicos.",
+        "¿Y ahora? El curso A1 desarrolla cada uno de estos temas, empezando por la unidad 1."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Czy to miejsce jest wolne?",
+          "translation": "¿Está libre este sitio?"
+        },
+        {
+          "text": "Jesteś na wakacjach?",
+          "translation": "¿Estás de vacaciones?"
+        },
+        {
+          "text": "Chcę uczyć się polskiego.",
+          "translation": "Quiero aprender polaco."
+        },
+        {
+          "text": "Chcesz coś do picia?",
+          "translation": "¿Quieres algo de beber?"
+        },
+        {
+          "text": "Przepraszam, nie rozumiem. Wolniej, proszę.",
+          "translation": "Perdón, no entiendo. Más despacio, por favor."
+        },
+        {
+          "text": "Jak jest … po polsku?",
+          "translation": "¿Cómo se dice … en polaco?"
+        }
+      ],
+      "canDo": [
+        "mantener una conversación sencilla del saludo a la despedida",
+        "preguntar y responder por el nombre, el origen y el trabajo",
+        "ofrecer algo de beber y pedir",
+        "pedir que te repitan o que hablen más despacio",
+        "evitar los cinco errores más típicos de los hispanohablantes"
+      ]
+    }
+  ]
+}
