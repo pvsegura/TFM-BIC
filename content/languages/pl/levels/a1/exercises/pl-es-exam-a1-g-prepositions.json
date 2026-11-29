@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-g-prepositions",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 14330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 3 (gramática). Completa las preposiciones.",
+  "explanation": "W + locativo (dónde); do + genitivo (adónde); od + genitivo (desde).",
+  "configuration": {
+    "text": "Mieszkam ___ Krakowie, jutro jadę ___ Gdańska, a polskiego uczę się ___ roku.",
+    "gaps": [
+      {
+        "accepted": ["w"]
+      },
+      {
+        "accepted": ["do"]
+      },
+      {
+        "accepted": ["od"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

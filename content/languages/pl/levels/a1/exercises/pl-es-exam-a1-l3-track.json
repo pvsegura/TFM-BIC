@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-l3-track",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 2 (comprensión auditiva). Grabación 3: ¿de dónde saldrá el tren?",
+  "explanation": "Z toru czwartego przy peronie drugim.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vía 4, andén 2."
+      },
+      {
+        "id": "opt-b",
+        "text": "Vía 2, andén 4."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vía 14, andén 2."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

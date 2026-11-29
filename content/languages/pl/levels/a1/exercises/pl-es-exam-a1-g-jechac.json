@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-g-jechac",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 3 (gramática). ¿Qué frase es correcta?",
+  "explanation": "En vehículo: jechać + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jutro jadę do Wrocławia pociągiem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jutro idę do Wrocławia pociągiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jutro jadę do Wrocław pociąg."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

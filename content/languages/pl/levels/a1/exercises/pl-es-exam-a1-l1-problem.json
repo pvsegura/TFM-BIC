@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-l1-problem",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 71,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 2 (comprensión auditiva). Grabación 1: ¿qué le pasa al cliente?",
+  "explanation": "Mam kaszel i trochę boli mnie głowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tiene tos y le duele un poco la cabeza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le duele el estómago."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tiene fiebre y le duele la garganta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

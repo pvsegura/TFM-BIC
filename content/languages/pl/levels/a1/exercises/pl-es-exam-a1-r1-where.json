@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r1-where",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 59,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 1: ¿dónde está el piso?",
+  "explanation": "Na Kazimierzu w Krakowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En Kazimierz, en Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el centro de Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Junto al mar, en Gdańsk."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-g-nie-ma",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 14220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 3 (gramática). Completa con el genitivo después de nie ma.",
+  "explanation": "Nie ma + genitivo: windy, parkingu.",
+  "configuration": {
+    "text": "W hotelu nie ma ___ (winda) ani ___ (parking).",
+    "gaps": [
+      {
+        "accepted": ["windy"]
+      },
+      {
+        "accepted": ["parkingu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

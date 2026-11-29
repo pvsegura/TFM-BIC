@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-g-comparative",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 3 (gramática). ¿Qué frase es correcta?",
+  "explanation": "Comparativo + niż.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kraków jest mniejszy niż Warszawa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kraków jest bardziej mały niż Warszawa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kraków jest mniejszy jak Warszawa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

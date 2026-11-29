@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-l1-dose",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 72,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 2 (comprensión auditiva). Grabación 1: ¿cómo se toma el jarabe?",
+  "explanation": "Bierze się go trzy razy dziennie po jedzeniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres veces al día, después de comer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una vez al día, antes de dormir."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cada dos horas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

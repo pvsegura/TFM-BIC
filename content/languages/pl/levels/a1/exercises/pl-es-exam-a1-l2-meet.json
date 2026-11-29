@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-l2-meet",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 2 (comprensión auditiva). Grabación 2: ¿cuándo y dónde quedan?",
+  "explanation": "W niedzielę o wpół do siódmej przed kinem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El domingo a las 18:30 delante del cine."
+      },
+      {
+        "id": "opt-b",
+        "text": "El domingo a las 19:00 en un café."
+      },
+      {
+        "id": "opt-c",
+        "text": "El sábado a las 18:30 delante del cine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

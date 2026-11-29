@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-g-boli",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 3 (gramática). ¿Qué frase es correcta?",
+  "explanation": "Boli / bolą + mnie (acusativo); plecy es plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bolą mnie plecy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Boli mi moje plecy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Boli mnie plecy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

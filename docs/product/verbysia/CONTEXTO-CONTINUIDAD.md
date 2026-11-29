@@ -186,7 +186,11 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
 - **Unidad 12** «Un fin de semana en Valencia» (`es-unit-12-review` reescrita, order 210): tarea final A1, reserva de hotel,
   ¿te apetece? / ¿qué te parece si?, mapa A1 (ser/estar/hay/tener, verbos tipo gustar, tiempos), repaso de sonidos, Valencia.
   32 ejercicios nuevos + 16 antiguos + **repaso 10–12** (24, `es-r1012-*`, order 1000+). Unidad 12: 72 ejercicios.
-- Libros A1: Podręcznik **182 páginas** y Zeszyt **158**. Objetivo: unas 170–190 y 160–180.
+- **Examen final A1** (`es-unit-12-exam`, unidad 12, order 215; `es-exam-a1-*`, 38 ejercicios, fase review, order 2000+):
+  lectura (12), auditiva (8, diálogos como transcripción), gramática (16), escritura (2) y oral (misión); 60 puntos, aprobado 60 %.
+  El generador del Zeszyt imprime la hoja de examen (lecciones cuyo id termina en `-exam`: textos e instrucciones, sin los
+  diálogos de la parte auditiva) en página nueva antes de las preguntas.
+- Libros A1: Podręcznik **186 páginas** y Zeszyt **166**. Objetivo: unas 170–190 y 160–180.
 
 ### Polaco para hispanohablantes (pl-es)
 
@@ -218,17 +222,20 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     acusativo, radzę ci / warto / lepiej, zacząć / przestać + imperfectivo, morsowanie y działka, w → f tras sorda); unidad 11: 73.
   - 12 «Weekend w Gdańsku» (`pl-es-unit-12-weekend`, 1190: tarea final A1, hotel za dobę, masz ochotę na / może + futuro /
     chodźmy, mapa de casos y tiempos, Trójmiasto) + **repaso 10–12** (24, `pl-es-r1012-*`); unidad 12: 58 ejercicios.
+  - **Examen final A1** (`pl-es-unit-12-exam`, 1195; `pl-es-exam-a1-*`, 38 ejercicios): mismo formato que el de español.
   - Personajes fijos: Javier (español en una oficina de Cracovia), Kasia, Tomek, Ola, Lucía.
   - Ejercicios por unidad: 1 = 55, 2 = 76, 3 = 95 (con repaso), 4 = 73, 5 = 71, 6 = 72.
 - **Apéndices explicados en español:** vocabulario temático (15 categorías `es-*`, 389 entradas,
   `pl-es-vocabulary-a1.mjs`) y gramática (20 temas `pl-es-ref-*`, `pl-es-grammar-a1.mjs`).
   Los crucigramas de polaco mantienen Ą, Ę, Ł… (`CROSSWORD_KEEPS_LETTERS` en `book-i18n.mts`).
-- **Libros pl-es A1 (para Lulu):** Podręcznik **184 páginas** y Zeszyt **160**.
+- **Libros pl-es A1 (para Lulu):** Podręcznik **188 páginas** y Zeszyt **170**.
 - **Repasos hechos** en los dos cursos: 1–3, 4–6 (con la 6B) y 7–9 (con la 9B), fase review; scripts
   `a1-review-*.mjs` y `pl-es-a1-review-*.mjs`. En español los repasos usan order desde 1000 para no chocar.
   La explicación de un ejercicio no puede coincidir con el texto de una opción (test de presentación).
 - **A1 completo en los dos cursos** (unidades 1–12 con plantilla PUENTE y repasos 1–3, 4–6, 7–9, 10–12).
-- Siguiente: examen final A1 en los dos cursos; revisar la unidad 0 (reto de 7 días) con la plantilla; después A2.
+- Exámenes finales A1 hechos en los dos cursos (2026-11-29).
+- Siguiente: revisar la unidad 0 (reto de 7 días) con la plantilla y crear una unidad 0 para pl-es; después A2. Audio de los
+  diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
 - Después: unidades 8–12 en los dos cursos (en español hay que reescribir las lecciones finas),
   repasos tras las unidades 6, 9 y 12, unidad 0 y examen final.

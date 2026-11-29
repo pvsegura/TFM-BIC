@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r3-included",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 68,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 3: ¿qué no está incluido en el menú del día?",
+  "explanation": "Kawa nie jest w cenie: 8 złotych.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El café."
+      },
+      {
+        "id": "opt-b",
+        "text": "El kompot."
+      },
+      {
+        "id": "opt-c",
+        "text": "La sopa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

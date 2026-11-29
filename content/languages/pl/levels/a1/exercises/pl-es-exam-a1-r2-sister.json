@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r2-sister",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 2: ¿qué le pasa a la hermana de Kasia?",
+  "explanation": "Boli ją gardło od dwóch dni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le duele la garganta desde hace dos días."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene fiebre desde hace una semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se ha roto una pierna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

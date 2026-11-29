@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-l3-delay",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 2 (comprensión auditiva). Grabación 3: ¿cuánto retraso lleva?",
+  "explanation": "Pociąg jest opóźniony o dwadzieścia minut.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "20 minutos."
+      },
+      {
+        "id": "opt-b",
+        "text": "10 minutos."
+      },
+      {
+        "id": "opt-c",
+        "text": "2 minutos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

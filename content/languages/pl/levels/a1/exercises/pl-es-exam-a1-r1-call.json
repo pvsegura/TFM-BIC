@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r1-call",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 63,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 1: ¿cuándo hay que llamar a Ola?",
+  "explanation": "Wieczorem, od osiemnastej do dwudziestej pierwszej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De 18:00 a 21:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por la mañana, de 8:00 a 11:00."
+      },
+      {
+        "id": "opt-c",
+        "text": "A cualquier hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

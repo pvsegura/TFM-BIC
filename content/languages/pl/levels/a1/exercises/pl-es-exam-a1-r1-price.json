@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r1-price",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 62,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 1: ¿qué incluyen los 1500 złotys?",
+  "explanation": "Z internetem i prądem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Internet y luz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo el agua."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada: los gastos van aparte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-l3-destination",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 2 (comprensión auditiva). Grabación 3: ¿adónde va el tren?",
+  "explanation": "Pociąg InterCity do Gdańska Głównego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A Gdańsk."
+      },
+      {
+        "id": "opt-b",
+        "text": "A Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "A Breslavia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

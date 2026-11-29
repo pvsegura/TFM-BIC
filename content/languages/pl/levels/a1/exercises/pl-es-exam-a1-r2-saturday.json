@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r2-saturday",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 2: ¿qué harán el sábado por la noche?",
+  "explanation": "Wieczorem pójdziemy na koncert jazzowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ir a un concierto de jazz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Buscar los enanitos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Descansar en el hotel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

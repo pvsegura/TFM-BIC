@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-g-hour",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 3 (gramática). ¿Cómo se dice «a las ocho»?",
+  "explanation": "O + locativo femenino del ordinal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "o ósmej"
+      },
+      {
+        "id": "opt-b",
+        "text": "o osiem"
+      },
+      {
+        "id": "opt-c",
+        "text": "o ósma"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

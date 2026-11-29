@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r2-train",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 64,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 2: ¿a qué hora llega el tren de Kasia a Breslavia?",
+  "explanation": "Przyjeżdża do Wrocławia o jedenastej czterdzieści pięć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A las 11:45."
+      },
+      {
+        "id": "opt-b",
+        "text": "A las 8:15."
+      },
+      {
+        "id": "opt-c",
+        "text": "A las 12:15."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

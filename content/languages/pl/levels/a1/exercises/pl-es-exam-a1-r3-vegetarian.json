@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r3-vegetarian",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 69,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 3: ¿qué segundo plato es vegetariano?",
+  "explanation": "Pierogi ruskie (danie wegetariańskie).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pierogi ruskie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kotlet schabowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pescado con verduras."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

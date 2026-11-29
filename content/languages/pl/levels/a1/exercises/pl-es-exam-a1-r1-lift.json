@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a1-r1-lift",
+  "lessonId": "pl-es-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 60,
+    "phase": "review"
+  },
+  "prompt": "Examen A1 · Parte 1 (lectura). Texto 1: ¿qué problema tiene el piso?",
+  "explanation": "Mieszkanie jest na drugim piętrze, ale nie ma windy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No tiene ascensor."
+      },
+      {
+        "id": "opt-b",
+        "text": "No tiene balcón."
+      },
+      {
+        "id": "opt-c",
+        "text": "Está lejos del tranvía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
