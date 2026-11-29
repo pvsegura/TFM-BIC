@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r2-saturday",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 2: co Ania chce robić w sobotę wieczorem?",
+  "explanation": "Por la noche vamos a ver un espectáculo de flamenco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Iść na pokaz flamenco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zwiedzić katedrę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Odpoczywać w hotelu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

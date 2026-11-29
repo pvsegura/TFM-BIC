@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r1-call",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 1: kiedy trzeba dzwonić do Marty?",
+  "explanation": "Por la tarde, de seis a nueve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od 18:00 do 21:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rano, od 9:00 do 12:00."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zawsze, o każdej porze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

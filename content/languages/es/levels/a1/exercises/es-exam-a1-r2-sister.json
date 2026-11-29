@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r2-sister",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 2: co jest siostrze Ani?",
+  "explanation": "Le duele la garganta desde hace dos días.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od dwóch dni boli ją gardło."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ma gorączkę od tygodnia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Złamała nogę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

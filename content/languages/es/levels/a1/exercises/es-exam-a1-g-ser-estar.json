@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-ser-estar",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 2210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 93,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Uzupełnij soy / estoy.",
+  "explanation": "Pochodzenie → ser; stan i miejsce → estar.",
+  "configuration": {
+    "text": "___ de Cracovia, pero ahora ___ en Madrid y ___ muy contenta.",
+    "gaps": [
+      {
+        "accepted": ["soy"]
+      },
+      {
+        "accepted": ["estoy"]
+      },
+      {
+        "accepted": ["estoy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

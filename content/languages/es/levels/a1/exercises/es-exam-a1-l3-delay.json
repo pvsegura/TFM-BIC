@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-l3-delay",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 2 (słuchanie). Nagranie 3: jakie jest opóźnienie?",
+  "explanation": "Lleva un retraso de quince minutos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "15 minut."
+      },
+      {
+        "id": "opt-b",
+        "text": "20 minut."
+      },
+      {
+        "id": "opt-c",
+        "text": "5 minut."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

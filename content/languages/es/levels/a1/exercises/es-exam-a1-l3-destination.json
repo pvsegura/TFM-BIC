@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-l3-destination",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 2 (słuchanie). Nagranie 3: dokąd jedzie pociąg?",
+  "explanation": "El tren con destino a Barcelona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do Barcelony."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do Sewilli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

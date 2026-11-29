@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-gerund",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 101,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Dzwoni telefon, a ty właśnie gotujesz. Co mówisz?",
+  "explanation": "Teraz, w tej chwili: estar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ahora estoy cocinando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ahora cocino siempre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ahora voy a cocinado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-hour",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 106,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Która jest godzina? Jest 8:45.",
+  "explanation": "Za kwadrans dziewiąta: las nueve menos cuarto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Son las nueve menos cuarto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Son las ocho menos cuarto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es la nueve y cuarenta y cinco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

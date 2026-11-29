@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-age",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 94,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Jak powiesz „Mam dwadzieścia pięć lat”?",
+  "explanation": "Wiek: tener.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo veinticinco años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Soy veinticinco años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy veinticinco años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

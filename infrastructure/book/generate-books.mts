@@ -212,6 +212,7 @@ h1, h2, h3, h4 { font-family: "Segoe UI", Arial, sans-serif; }
 .unit-opener .qr-box svg { width: 28mm; height: 28mm; }
 .lesson-title { font-size: 15pt; margin: 6mm 0 2mm; break-after: avoid; }
 .lesson-desc { font-style: italic; margin: 0 0 3mm; }
+.exam-sheet { break-before: right; }
 .unit-head { break-before: right; border-bottom: 2pt solid #111; display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; margin-bottom: 4mm; }
 .unit-head h2 { margin: 0 0 2mm; font-size: 18pt; string-set: unit content(text); }
 .unit-head .num { font: 800 28pt "Segoe UI", Arial, sans-serif; margin: 0; }
@@ -386,6 +387,20 @@ function unitCrossword(unit: Unit, catalog: ContentCatalog): Crossword | null {
   return buildCrossword(words, 10, KEEP_LETTERS);
 }
 
+/**
+ * A level exam is a lesson whose id ends in "-exam": the workbook prints its texts and instructions
+ * (not the summary, and not the listening dialogues, which stay in the transcripts) on a new page right before its questions, so the exam is self-contained.
+ */
+function examSheet(unit: Unit, lessonId: string): string {
+  const lesson = unit.lessons.find((l) => l.id === lessonId);
+  if (!lesson?.id.endsWith("-exam")) return "";
+  const blocks = lesson.blocks
+    .filter((b) => b.type !== "summary" && b.type !== "dialogue")
+    .map((b) => renderBlock(b, CTX))
+    .join("\n");
+  return `<div class="exam-sheet"><h3 class="lesson-title">${e(lesson.title)}</h3><p class="lesson-desc">${e(lesson.description)}</p>${blocks}</div>`;
+}
+
 async function workbookHtml(units: Unit[], catalog: ContentCatalog): Promise<string> {
   const crosswords = new Map(units.map((u) => [u.number, unitCrossword(u, catalog)]));
   const how = `<section class="front how"><h2>${e(T.howWorkbookTitle)}</h2>
@@ -404,7 +419,8 @@ async function workbookHtml(units: Unit[], catalog: ContentCatalog): Promise<str
           lastPhase = phase ?? lastPhase;
           const lessonMark = lessonsSeen.has(x.lessonId)
             ? ""
-            : (lessonsSeen.add(x.lessonId), `<div data-index="lesson:${x.lessonId}"></div>`);
+            : (lessonsSeen.add(x.lessonId),
+              `<div data-index="lesson:${x.lessonId}"></div>${examSheet(unit, x.lessonId)}`);
           return `${head}${lessonMark}<div data-index="exercise:${e(exerciseLabel(x))}"></div>${renderExercise(x, CTX)}`;
         })
         .join("\n");

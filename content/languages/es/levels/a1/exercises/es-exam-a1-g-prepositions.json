@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-prepositions",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 2330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 105,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Uzupełnij przyimki.",
+  "explanation": "Ir a + miejsce; en + pojazd; desde hace + okres.",
+  "configuration": {
+    "text": "Voy ___ Toledo ___ tren. Estudio español desde ___ un año.",
+    "gaps": [
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["hace"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

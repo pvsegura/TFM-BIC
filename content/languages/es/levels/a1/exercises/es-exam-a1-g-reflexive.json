@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-reflexive",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 97,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Uzupełnij: Todos los días yo ___ a las siete.",
+  "explanation": "Levantarse: yo me levanto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "me levanto"
+      },
+      {
+        "id": "opt-b",
+        "text": "levanto"
+      },
+      {
+        "id": "opt-c",
+        "text": "se levanto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

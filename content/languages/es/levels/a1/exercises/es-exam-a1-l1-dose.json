@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-l1-dose",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 2 (słuchanie). Nagranie 1: jak brać syrop?",
+  "explanation": "Se toma tres veces al día, después de comer.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy razy dziennie po jedzeniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Raz dziennie przed snem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co dwie godziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-l1-price",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 2 (słuchanie). Nagranie 1: ile kosztuje syrop?",
+  "explanation": "Son seis euros con cincuenta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "6,50 €"
+      },
+      {
+        "id": "opt-b",
+        "text": "5,60 €"
+      },
+      {
+        "id": "opt-c",
+        "text": "16,50 €"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

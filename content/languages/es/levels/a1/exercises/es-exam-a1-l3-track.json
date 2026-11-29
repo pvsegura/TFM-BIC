@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-l3-track",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 2 (słuchanie). Nagranie 3: z którego toru odjedzie pociąg?",
+  "explanation": "Va a salir de la vía cinco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z toru 5."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z toru 15."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z toru 10."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r3-included",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 3: czego nie ma w cenie menu del día?",
+  "explanation": "El café no está incluido: 1,50 euros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kawy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Napoju."
+      },
+      {
+        "id": "opt-c",
+        "text": "Deseru."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

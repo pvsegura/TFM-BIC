@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r2-train",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 2: o której pociąg Ani przyjeżdża do Sewilli?",
+  "explanation": "Llega a las doce menos cuarto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O 11:45."
+      },
+      {
+        "id": "opt-b",
+        "text": "O 9:15."
+      },
+      {
+        "id": "opt-c",
+        "text": "O 12:15."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

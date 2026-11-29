@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r1-price",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 1: co jest wliczone w 380 euro?",
+  "explanation": "Con internet, agua y luz incluidos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Internet, woda i prąd."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko internet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic, opłaty są osobno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-l2-meet",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 2 (słuchanie). Nagranie 2: kiedy i gdzie się spotykają?",
+  "explanation": "El domingo a las seis y media en la puerta del cine.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W niedzielę o 18:30 przed kinem."
+      },
+      {
+        "id": "opt-b",
+        "text": "W niedzielę o 19:00 w kawiarni."
+      },
+      {
+        "id": "opt-c",
+        "text": "W sobotę o 18:30 przed kinem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

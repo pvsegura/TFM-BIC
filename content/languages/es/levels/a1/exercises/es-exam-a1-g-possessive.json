@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-possessive",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 99,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Uzupełnij: Ana y Pedro viven con ___ padres.",
+  "explanation": "Ich (ellos) + rzeczownik w l.mn.: sus padres.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sus"
+      },
+      {
+        "id": "opt-b",
+        "text": "su"
+      },
+      {
+        "id": "opt-c",
+        "text": "suyos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

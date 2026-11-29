@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-gustan",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 96,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Uzupełnij: A mi hermano le ___ mucho los coches.",
+  "explanation": "Gustar zgadza się z rzeczą: los coches → gustan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "gustan"
+      },
+      {
+        "id": "opt-b",
+        "text": "gusta"
+      },
+      {
+        "id": "opt-c",
+        "text": "gusto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

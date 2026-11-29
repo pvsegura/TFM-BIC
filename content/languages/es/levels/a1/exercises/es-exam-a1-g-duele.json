@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-duele",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 104,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Które zdanie jest poprawne?",
+  "explanation": "Doler jak gustar; rodzajnik, nie zaimek dzierżawczy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me duelen los ojos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me duele mis ojos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me duelen mis ojo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

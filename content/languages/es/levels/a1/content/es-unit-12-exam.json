@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "lesson",
+  "status": "published",
+  "order": 215,
+  "unit": 12,
+  "instructionLanguage": "pl",
+  "title": "Egzamin końcowy A1 — sprawdź, co już umiesz",
+  "description": "Egzamin próbny na zakończenie poziomu A1 w formacie wzorowanym na DELE (własny model, nie oficjalny): czytanie, słuchanie, gramatyka i słownictwo, pisanie i mówienie.",
+  "blocks": [
+    { "type": "section", "phase": "review", "title": "Jak wygląda egzamin" },
+    {
+      "type": "explanation",
+      "text": "To egzamin próbny z całego poziomu A1. Ma pięć części, jak egzaminy DELE, ale to nasz własny model, nie oficjalny egzamin Instytutu Cervantesa. Część 1 — czytanie (3 teksty, 12 pytań). Część 2 — słuchanie (3 nagrania, 8 pytań). Część 3 — gramatyka i słownictwo (16 pytań). Część 4 — pisanie (2 zadania). Część 5 — mówienie (3 zadania do nagrania). Zarezerwuj sobie około 90 minut i rób zadania bez zaglądania do lekcji."
+    },
+    {
+      "type": "table",
+      "caption": "Punktacja",
+      "columns": ["Część", "Zadania", "Punkty", "Jak sprawdzić"],
+      "rows": [
+        ["1. Czytanie", "12 pytań", "12", "automatycznie w aplikacji albo w kluczu"],
+        ["2. Słuchanie", "8 pytań", "8", "automatycznie w aplikacji albo w kluczu"],
+        ["3. Gramatyka i słownictwo", "16 pytań", "16", "automatycznie w aplikacji albo w kluczu"],
+        [
+          "4. Pisanie",
+          "2 zadania",
+          "12 (6 + 6)",
+          "według listy kontrolnej i przykładowej odpowiedzi"
+        ],
+        ["5. Mówienie", "3 zadania", "12 (4 + 4 + 4)", "nagraj się i oceń według listy kontrolnej"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Wynik: masz 60 punktów. Zaliczasz poziom A1, jeśli masz co najmniej 36 punktów (60%) i w żadnej części nie masz mniej niż połowy punktów. W pisaniu i mówieniu za każdy punkt z listy kontrolnej, który wykonasz poprawnie i zrozumiale, daj sobie jeden punkt; drobne błędy, które nie przeszkadzają w zrozumieniu, nie odbierają punktów."
+    },
+    { "type": "section", "phase": "review", "title": "Część 1. Czytanie (Comprensión de lectura)" },
+    {
+      "type": "reading",
+      "title": "Texto 1. Se alquila habitación",
+      "paragraphs": [
+        "Se alquila habitación en piso compartido en el barrio de Ruzafa, Valencia. La habitación es exterior, grande y tiene un balcón. El piso está en la tercera planta y tiene ascensor.",
+        "En el piso viven dos chicas españolas: Marta, enfermera, y Laura, estudiante de arquitectura. Buscamos a una persona tranquila y ordenada. No se puede fumar en casa. Los animales no son un problema.",
+        "Precio: 380 euros al mes, con internet, agua y luz incluidos. El metro está a cinco minutos a pie y el mercado de Ruzafa, al lado.",
+        "¿Te interesa? Llama a Marta por la tarde, de seis a nueve, al 600 000 000."
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Texto 2. Un correo de Ania",
+      "paragraphs": [
+        "¡Hola, Pablo! ¿Qué tal estás? Yo estoy muy contenta: ¡el viernes voy a Sevilla! Voy en AVE desde Madrid con mi hermana. El tren sale a las nueve y cuarto de la mañana y llega a las doce menos cuarto.",
+        "En Sevilla vamos a dormir en un hotel pequeño en el barrio de Triana. El sábado queremos visitar la catedral y el Alcázar, y por la noche vamos a ver un espectáculo de flamenco. ¡Me encanta el flamenco!",
+        "El problema es que mi hermana está un poco enferma: le duele la garganta desde hace dos días. El médico dice que tiene que descansar y beber mucha agua. Creo que el viernes va a estar mejor.",
+        "Y tú, ¿qué vas a hacer este fin de semana? Vuelvo el domingo por la noche. ¿Te apetece cenar conmigo el lunes? Un beso, Ania."
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Texto 3. Restaurante La Huerta — menú del día",
+      "paragraphs": [
+        "Menú del día: 14 euros. De lunes a viernes, de 13:00 a 16:00. Incluye primer plato, segundo plato, postre, pan y bebida (agua, vino o refresco). El café no está incluido: 1,50 euros.",
+        "Primeros: ensalada mixta, sopa de pescado o gazpacho. Segundos: pollo asado con patatas, merluza a la plancha o arroz con verduras (plato vegetariano).",
+        "Postres: flan, fruta del tiempo o helado. Los sábados y domingos no hay menú del día: hay carta. Cerrado los lunes por la noche.",
+        "Si tiene alergia a algún alimento, por favor, pregunte al camarero."
+      ]
+    },
+    { "type": "section", "phase": "review", "title": "Część 2. Słuchanie (Comprensión auditiva)" },
+    {
+      "type": "explanation",
+      "text": "Posłuchaj trzech nagrań w aplikacji (każde dwa razy) i odpowiedz na pytania. Jeśli uczysz się z książką bez telefonu, poproś kogoś, żeby przeczytał ci dialogi na głos, albo zakryj tekst i przeczytaj go tylko raz, szybko, a potem odpowiedz. Transkrypcje są poniżej (w zeszycie ćwiczeń — na końcu, w części z transkrypcjami)."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Farmacéutica",
+          "text": "Buenas tardes. ¿Qué le pasa?",
+          "translation": "Dzień dobry. Co panu dolega?"
+        },
+        {
+          "speaker": "Cliente",
+          "text": "Tengo tos y me duele un poco la cabeza. ¿Tiene algo para la tos?",
+          "translation": "Mam kaszel i trochę boli mnie głowa. Ma pani coś na kaszel?"
+        },
+        {
+          "speaker": "Farmacéutica",
+          "text": "Sí, este jarabe. Se toma tres veces al día, después de comer. Son seis euros con cincuenta.",
+          "translation": "Tak, ten syrop. Bierze się trzy razy dziennie, po jedzeniu. Sześć euro pięćdziesiąt."
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Lucas",
+          "text": "Hola, Sara. ¿Quedamos el sábado para ir al cine?",
+          "translation": "Cześć, Sara. Umówimy się w sobotę do kina?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "El sábado no puedo, tengo que trabajar. ¿Qué te parece el domingo por la tarde?",
+          "translation": "W sobotę nie mogę, muszę pracować. Co powiesz na niedzielę po południu?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Vale. La película empieza a las siete. ¿Quedamos a las seis y media en la puerta del cine?",
+          "translation": "Dobra. Film zaczyna się o siódmej. Spotkamy się o wpół do siódmej przed kinem?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "Perfecto. ¡Hasta el domingo!",
+          "translation": "Świetnie. Do niedzieli!"
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Megafonía",
+          "text": "Atención, por favor. El tren con destino a Barcelona, con salida a las diez y veinte, va a salir de la vía cinco. El tren lleva un retraso de quince minutos. Disculpen las molestias.",
+          "translation": "Uwaga. Pociąg do Barcelony, odjazd o dziesiątej dwadzieścia, odjedzie z toru piątego. Pociąg ma piętnaście minut opóźnienia. Przepraszamy za utrudnienia."
+        }
+      ]
+    },
+    { "type": "section", "phase": "review", "title": "Część 3. Gramatyka i słownictwo" },
+    {
+      "type": "explanation",
+      "text": "Szesnaście krótkich zadań z całego poziomu A1: ser i estar, hay, tener, gustar, czasowniki zwrotne, porównania, estar + gerundio, ir a, tryb rozkazujący, doler, przyimki, liczby i godziny. Zadania znajdziesz w aplikacji i w zeszycie ćwiczeń."
+    },
+    { "type": "section", "phase": "review", "title": "Część 4. Pisanie (Expresión escrita)" },
+    {
+      "type": "explanation",
+      "text": "Zadanie 1 (30–50 słów): odpowiedz na ogłoszenie z tekstu 1 — przedstaw się, powiedz, skąd jesteś i czym się zajmujesz, opisz siebie (spokojny/a, porządny/a…) i zapytaj o coś, czego nie ma w ogłoszeniu. Zadanie 2 (50–80 słów): odpowiedz Ani na jej e-mail z tekstu 2 — co będziesz robić w weekend, czy możesz zjeść z nią kolację w poniedziałek i życz zdrowia jej siostrze."
+    },
+    { "type": "section", "phase": "review", "title": "Część 5. Mówienie (Expresión oral)" },
+    {
+      "type": "mission",
+      "title": "Nagraj trzy krótkie wypowiedzi",
+      "steps": [
+        "Zadanie 1 (1–2 minuty): przedstaw się — imię, wiek, skąd jesteś, gdzie mieszkasz, praca lub nauka, rodzina, co lubisz robić w wolnym czasie.",
+        "Zadanie 2 (1–2 minuty): opisz swój zwykły dzień i swoje mieszkanie, a potem plan na najbliższy weekend (voy a…, me gustaría…).",
+        "Zadanie 3 (rozmowa, 2 minuty): jesteś w recepcji hotelu w Hiszpanii. Zarezerwuj pokój, zapytaj o śniadanie, poproś o wskazówki do dworca i powiedz, że boli cię głowa — zapytaj, gdzie jest apteka.",
+        "Odsłuchaj nagrania i oceń każde zadanie: czy mówisz płynnie bez długich przerw (1 pkt), czy używasz właściwego słownictwa (1 pkt), czy formy czasowników są poprawne (1 pkt), czy wymowa jest zrozumiała (1 pkt).",
+        "Policz punkty ze wszystkich części i sprawdź wynik w tabeli punktacji.",
+        "Zapisz trzy rzeczy, które chcesz jeszcze powtórzyć przed poziomem A2, i wróć do odpowiednich jednostek."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Me llamo… y soy de Polonia.", "translation": "Nazywam się… i jestem z Polski." },
+        { "text": "Vivo en… y trabajo en…", "translation": "Mieszkam w… i pracuję w…" },
+        { "text": "Me encanta… pero no me gusta…", "translation": "Uwielbiam…, ale nie lubię…" },
+        { "text": "Normalmente me levanto a las…", "translation": "Zwykle wstaję o…" },
+        { "text": "Este fin de semana voy a…", "translation": "W ten weekend zamierzam…" },
+        {
+          "text": "Quería reservar una habitación.",
+          "translation": "Chciałbym / chciałabym zarezerwować pokój."
+        },
+        {
+          "text": "Perdone, ¿cómo llego a la estación?",
+          "translation": "Przepraszam, jak dojść na dworzec?"
+        },
+        {
+          "text": "Me duele la cabeza. ¿Hay una farmacia cerca?",
+          "translation": "Boli mnie głowa. Czy w pobliżu jest apteka?"
+        }
+      ],
+      "canDo": [
+        "zrozumieć krótkie ogłoszenia, e-maile i menu",
+        "zrozumieć proste dialogi i komunikaty na dworcu",
+        "poprawnie używać podstawowych struktur gramatycznych A1",
+        "napisać krótką wiadomość i odpowiedź na e-mail",
+        "przedstawić się i opowiedzieć o swoim dniu i planach",
+        "poradzić sobie w hotelu, na ulicy i w aptece"
+      ]
+    }
+  ]
+}

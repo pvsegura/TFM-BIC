@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-g-imperative",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 103,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 3 (gramatyka). Mówisz do starszego pana (usted): „Proszę skręcić w lewo.”",
+  "explanation": "Usted: girar → gire.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gire a la izquierda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gira a la izquierda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Giras a la izquierda."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

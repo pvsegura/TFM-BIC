@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r3-vegetarian",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 3: które drugie danie jest wegetariańskie?",
+  "explanation": "Arroz con verduras (plato vegetariano).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ryż z warzywami."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pieczony kurczak."
+      },
+      {
+        "id": "opt-c",
+        "text": "Morszczuk z grilla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

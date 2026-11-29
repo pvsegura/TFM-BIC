@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a1-r1-room",
+  "lessonId": "es-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 2020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A1 · Część 1 (czytanie). Tekst 1: jaki jest pokój?",
+  "explanation": "La habitación es exterior, grande y tiene un balcón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Duży, od ulicy, z balkonem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mały, od podwórza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Duży, z własną łazienką."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
