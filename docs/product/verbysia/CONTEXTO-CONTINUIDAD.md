@@ -272,7 +272,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Comparten la foto del usuario `a2-u5-hotel.png`.
   - Unidad 5B escrita en los dos: `es-a2-unit-5-what-happened` (order 55, imperfecto de fondo + indefinido de hechos,
     mientras/cuando; lectura «El día del apagón» 28-4-2025) y `pl-es-a2-unit-5-what-happened` (order 1055, aspecto en el
-    relato, nagle; lectura «Zima stulecia»), 37 cada una. Foto compartida `a2-u5-lost-wallet.png` **pendiente**.
+    relato, nagle; lectura «Zima stulecia»), 37 cada una. Foto compartida del usuario `a2-u5-lost-wallet.png`.
   - Siguiente: unidad 6A (buscar trabajo: currículum y entrevista).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
