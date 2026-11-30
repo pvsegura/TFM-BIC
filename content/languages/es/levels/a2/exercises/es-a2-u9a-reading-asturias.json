@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-reading-asturias",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co autor będzie robił w Asturii, jeśli będzie padać?",
+  "explanation": "Si llueve, iremos a los museos de Oviedo… y a las sidrerías.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pójdzie do muzeów i do sidrerías."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostanie w domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wróci do Madrytu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

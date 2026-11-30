@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-culture-salida",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co to jest operación salida?",
+  "explanation": "Akcja drogówki na początku lipca i sierpnia, gdy miliony osób wyjeżdżają na wakacje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Akcja drogówki w czasie wakacyjnych wyjazdów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wyprzedaż biletów lotniczych."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ewakuacja plaży."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

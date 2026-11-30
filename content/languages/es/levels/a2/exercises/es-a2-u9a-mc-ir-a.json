@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-mc-ir-a",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Już kupiłeś bilety na Camino. Które zdanie najlepiej to wyraża?",
+  "explanation": "Plan już podjęty → ir a + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Voy a hacer el Camino en agosto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si hago el Camino, iré en agosto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Haría el Camino en agosto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

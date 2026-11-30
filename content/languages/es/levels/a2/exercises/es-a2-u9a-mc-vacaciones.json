@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-mc-vacaciones",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Dlaczego vacaciones jest zawsze w liczbie mnogiej?",
+  "explanation": "Od łacińskiego vacare (być wolnym) — to okres wolnych dni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo to okres wielu wolnych dni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo to błąd."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo to słowo angielskie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-gap-si",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij zdania warunkowe.",
+  "explanation": "Si + teraźniejszy, futuro.",
+  "configuration": {
+    "text": "Si ___ (llover), ___ (ir, nosotros) al museo. Si ___ (tener, yo) tiempo, te ___ (llamar).",
+    "gaps": [
+      {
+        "accepted": ["llueve"]
+      },
+      {
+        "accepted": ["iremos"]
+      },
+      {
+        "accepted": ["tengo"]
+      },
+      {
+        "accepted": ["llamaré"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

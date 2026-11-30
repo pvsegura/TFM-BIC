@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-gap-regular",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij futuro simple.",
+  "explanation": "Bezokolicznik + -é, -ás, -á, -emos, -éis, -án.",
+  "configuration": {
+    "text": "En julio yo ___ (viajar) a Polonia. ¿Tú ___ (trabajar) en verano? Nosotros ___ (ir) al Báltico.",
+    "gaps": [
+      {
+        "accepted": ["viajaré"]
+      },
+      {
+        "accepted": ["trabajarás"]
+      },
+      {
+        "accepted": ["iremos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

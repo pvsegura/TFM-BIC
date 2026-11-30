@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-mc-tener",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Tener → tendré.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tendré dos semanas libres."
+      },
+      {
+        "id": "opt-b",
+        "text": "Teneré dos semanas libres."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tenré dos semanas libres."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

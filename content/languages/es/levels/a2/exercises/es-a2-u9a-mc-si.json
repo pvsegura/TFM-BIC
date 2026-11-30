@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-mc-si",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Jeśli będzie ładna pogoda, pójdziemy na plażę.” Co wybierasz?",
+  "explanation": "Po si — czas teraźniejszy; futuro w drugiej części.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si hace buen tiempo, iremos a la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si hará buen tiempo, iremos a la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si hace buen tiempo, vamos a ir a la playa ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

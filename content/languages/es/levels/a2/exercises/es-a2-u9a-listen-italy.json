@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-listen-italy",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy Piotr pojedzie do Włoch?",
+  "explanation": "Si tengo dinero, viajaré a Italia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli będzie miał pieniądze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli będzie ładna pogoda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na pewno w sierpniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-gap-irregular",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy nieregularne.",
+  "explanation": "Tener → tendrá; hacer → harás; venir → vendrán; hay → habrá.",
+  "configuration": {
+    "text": "Piotr ___ (tener) vacaciones en septiembre. ¿Qué ___ (hacer, tú)? Mis padres ___ (venir) en agosto. ___ (hay) fiestas en el pueblo.",
+    "gaps": [
+      {
+        "accepted": ["tendrá"]
+      },
+      {
+        "accepted": ["harás"]
+      },
+      {
+        "accepted": ["vendrán"]
+      },
+      {
+        "accepted": ["Habrá"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

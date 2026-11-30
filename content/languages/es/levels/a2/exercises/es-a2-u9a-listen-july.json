@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-listen-july",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola zrobi w lipcu?",
+  "explanation": "En julio iré a Polonia a ver a mi familia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pojedzie do Polski do rodziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przejdzie Camino."
+      },
+      {
+        "id": "opt-c",
+        "text": "Będzie pracować w Walencji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

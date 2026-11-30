@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-listen-piotr",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co postanowił Piotr?",
+  "explanation": "He decidido no ir a Madrid. Pienso quedarme en Valencia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zostaje w Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przeprowadza się do Madrytu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wraca do Krakowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

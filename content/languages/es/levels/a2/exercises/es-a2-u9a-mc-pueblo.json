@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-mc-pueblo",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Marta mówi: Me iré al pueblo. Co ma na myśli?",
+  "explanation": "Pojedzie do rodzinnego miasteczka, tu: babci.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pojedzie do rodzinnego miasteczka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pojedzie nad morze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zostanie w mieście."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

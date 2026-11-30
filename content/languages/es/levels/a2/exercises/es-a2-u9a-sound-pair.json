@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-sound-pair",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz ha-bla-RÁ. Co to znaczy?",
+  "explanation": "Hablará — będzie mówił (futuro).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Będzie mówił."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mówi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mówił."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

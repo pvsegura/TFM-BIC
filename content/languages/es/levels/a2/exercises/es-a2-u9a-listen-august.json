@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-listen-august",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: z kim Ola przejdzie Camino del Norte?",
+  "explanation": "En agosto voy a hacer el Camino del Norte con mi hermana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z siostrą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z Martą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z rodzicami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

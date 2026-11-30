@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9a-mc-dentro",
+  "lessonId": "es-a2-unit-9-summer-plans",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "„Za dwa tygodnie wyślę ci zdjęcia.” Co wybierasz?",
+  "explanation": "Za + czas od teraz = dentro de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dentro de dos semanas te mando fotos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de dos semanas te mando fotos."
+      },
+      {
+        "id": "opt-c",
+        "text": "En dos semanas antes te mando fotos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
