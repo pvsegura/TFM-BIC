@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-listen-novel",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na co Marta wymienia książkę?",
+  "explanation": "¿Puedo cambiarlo por esta novela?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na powieść."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na szalik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na bon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

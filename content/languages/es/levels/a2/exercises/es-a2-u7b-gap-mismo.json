@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-gap-mismo",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij el mismo, la misma albo lo mismo.",
+  "explanation": "El mismo libro, la misma bufanda; lo mismo = to samo, tyle samo.",
+  "configuration": {
+    "text": "Mi hermano me ha regalado ___ ___ libro. Cuesta ___ ___, no tiene que pagar más.",
+    "gaps": [
+      {
+        "accepted": ["el"]
+      },
+      {
+        "accepted": ["mismo"]
+      },
+      {
+        "accepted": ["lo"]
+      },
+      {
+        "accepted": ["mismo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

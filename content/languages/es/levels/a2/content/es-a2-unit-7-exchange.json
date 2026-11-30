@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 75,
+  "unit": 7,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 7B. ¿Me lo puede cambiar? — wymiana i zwrot w sklepie",
+  "description": "Wymieniasz i zwracasz rzeczy w sklepie: quería cambiar este libro por otro, me quedan pequeñas, ¿las tiene en un 39?, no tengo el tique, le damos un vale — otro / otra bez un, el mismo, cambiar por, quedar jak gustar i zaimki z bezokolicznikiem.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Dwie takie same książki i za małe botki" },
+    {
+      "type": "explanation",
+      "text": "Kilka dni po urodzinach Marta odkrywa, że jej brat też dał jej tę samą książkę kucharską. Idzie z Olą do sklepu, żeby ją wymienić. Ola przy okazji chce zwrócić botki, które kupiła w zeszłym tygodniu. Za pierwszym razem posłuchaj, co chcą zrobić obie dziewczyny. Za drugim zapisz, na co Marta wymienia książkę i jaki problem mają botki. Za trzecim wyłap otro, el mismo, cambiar por i me quedan."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u7-exchange.png",
+      "alt": "Dwie młode kobiety przy ladzie sklepu oddają książkę i pudełko z butami; ekspedientka uśmiecha się i ogląda paragon."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Dependiente",
+          "text": "Buenos días. ¿En qué puedo ayudarles?",
+          "translation": "Dzień dobry. W czym mogę paniom pomóc?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Buenos días. Me regalaron este libro, pero mi hermano me ha regalado el mismo. ¿Me lo puede cambiar por otro?",
+          "translation": "Dzień dobry. Dostałam tę książkę, ale brat podarował mi tę samą. Może mi ją pan wymienić na inną?"
+        },
+        {
+          "speaker": "Dependiente",
+          "text": "Claro. ¿Tiene el tique de regalo?",
+          "translation": "Oczywiście. Ma pani paragon prezentowy?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Sí, aquí lo tengo. ¿Puedo cambiarlo por esta novela?",
+          "translation": "Tak, mam go tutaj. Mogę ją wymienić na tę powieść?"
+        },
+        {
+          "speaker": "Dependiente",
+          "text": "Sí, cuesta lo mismo, así que no tiene que pagar nada más.",
+          "translation": "Tak, kosztuje tyle samo, więc nie musi pani nic dopłacać."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Yo quería devolver estas botas. Las compré la semana pasada, pero me quedan pequeñas.",
+          "translation": "A ja chciałam zwrócić te botki. Kupiłam je w zeszłym tygodniu, ale są na mnie za małe."
+        },
+        {
+          "speaker": "Dependiente",
+          "text": "¿Qué número son? ¿Quiere probarse otro número?",
+          "translation": "Jaki to rozmiar? Chce pani przymierzyć inny rozmiar?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Son un 38. ¿Las tiene en un 39?",
+          "translation": "To trzydzieści osiem. Ma pan je w trzydziestce dziewiątce?"
+        },
+        {
+          "speaker": "Dependiente",
+          "text": "En negro ya no tenemos, lo siento. Las tengo en marrón. ¿Se las traigo?",
+          "translation": "W czarnym już nie mamy, przykro mi. Mam je w brązowym. Przynieść je pani?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "No, gracias, prefiero negras. ¿Me devuelve el dinero?",
+          "translation": "Nie, dziękuję, wolę czarne. Odda mi pan pieniądze?"
+        },
+        {
+          "speaker": "Dependiente",
+          "text": "¿Tiene el tique?",
+          "translation": "Ma pani paragon?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Uy… creo que no. Lo he perdido.",
+          "translation": "Ojej… chyba nie. Zgubiłam go."
+        },
+        {
+          "speaker": "Dependiente",
+          "text": "Sin tique no le puedo devolver el dinero, pero le puedo dar un vale para comprar otra cosa en la tienda.",
+          "translation": "Bez paragonu nie mogę oddać pani pieniędzy, ale mogę dać pani bon na zakupy czegoś innego w sklepie."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Vale, de acuerdo. ¡Y con el vale me compro otras botas en enero!",
+          "translation": "Dobrze, zgoda. A za bon kupię sobie inne botki w styczniu!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "W sklepie: wymiana i zwrot" },
+    {
+      "type": "table",
+      "caption": "Wymiana, zwrot, reklamacja",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "cambiar algo por otra cosa",
+          "wymienić coś na coś innego",
+          "devolver algo",
+          "zwrócić coś"
+        ],
+        ["devolver el dinero", "oddać pieniądze", "el vale", "bon (na zakupy)"],
+        ["el tique de regalo", "paragon prezentowy", "las rebajas", "wyprzedaż"],
+        ["tener un defecto / estar roto", "mieć wadę / być zepsutym", "la garantía", "gwarancja"],
+        ["la hoja de reclamaciones", "formularz reklamacji", "el probador", "przymierzalnia"],
+        ["la talla / el número", "rozmiar (ubrania / butów)", "probarse algo", "przymierzyć coś"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Jak leży?",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Me queda pequeño / pequeña.", "Jest na mnie za mały / za mała."],
+        ["Me quedan grandes.", "Są na mnie za duże."],
+        ["Me queda bien.", "Dobrze na mnie leży."],
+        ["Te queda genial.", "Świetnie w tym wyglądasz."],
+        ["¿Qué talla usa? / ¿Qué número calza?", "Jaki rozmiar pan / pani nosi? (ubrania / buty)"],
+        [
+          "¿Lo tiene en otro color / en una talla más?",
+          "Ma pan to w innym kolorze / o rozmiar większe?"
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — REBAJAS pochodzi od bajar (obniżać): ceny „schodzą w dół”, jak po schodach. VALE to i „bon”, i najczęstsze hiszpańskie „dobra!”: od valer (być wartym) — bon jest wart pewną kwotę, a „vale” znaczy „to jest OK, ma wartość”. PROBADOR to miejsce, gdzie się probar — przymierza. A CALZAR (nosić buty w rozmiarze) to ten sam rdzeń co calzado (obuwie) i calcetín (skarpetka)."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Otro bez un, el mismo, cambiar por, quedar i zaimki z bezokolicznikiem"
+    },
+    {
+      "type": "explanation",
+      "text": "Otro, otra, otros, otras znaczy „inny, jeszcze jeden”. Bardzo ważne: nigdy nie stawiasz przed nim un ani una. Polskie „inny rozmiar”, „jeszcze jeden kawałek” to otro número, otro trozo. ¿Quiere probarse otro número? Me compro otras botas. Z rodzajnikiem określonym — tak: el otro libro (ta druga książka)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Quiero un otro libro. / ¿Tiene una otra talla?",
+      "right": "Quiero otro libro. / ¿Tiene otra talla?",
+      "explanation": "Otro już zawiera w sobie „jeden”. Un otro, una otra to błąd typowy dla Polaków (i dla Anglików: „another”)."
+    },
+    {
+      "type": "explanation",
+      "text": "El mismo, la misma, los mismos, las mismas to „ten sam, taki sam”: Mi hermano me ha regalado el mismo libro. Lo mismo (rodzaj nijaki) znaczy „to samo”: Cuesta lo mismo (kosztuje tyle samo). Yo quiero lo mismo (ja chcę to samo). A przy wymianie: cambiar algo por algo — wymienić coś na coś: ¿Me lo puede cambiar por otro? Cambio el libro por una novela."
+    },
+    {
+      "type": "comparison",
+      "source": "Wymienić książkę na inną. Kupić jeszcze jedne buty.",
+      "target": "Cambiar el libro por otro. Comprar otros zapatos.",
+      "note": "Polskie „na” przy wymianie to po hiszpańsku por (nie en ani a). A „inny” / „jeszcze jeden” to otro — bez un."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Cambiar el libro en otro. / Cambiar el libro a otro.",
+      "right": "Cambiar el libro por otro.",
+      "explanation": "Wymieniasz coś na coś: cambiar + rzecz + por + inna rzecz."
+    },
+    {
+      "type": "explanation",
+      "text": "Quedar działa jak gustar, gdy mówisz, jak coś na tobie leży: rzecz jest podmiotem, a osoba stoi w formie me, te, le. Las botas me quedan pequeñas (botki są na mnie za małe). La falda te queda genial. Czasownik zgadza się z ubraniem: me queda (jedna rzecz), me quedan (kilka). Przymiotnik też: el abrigo me queda grande, las botas me quedan grandes."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Estoy pequeña en estas botas. / Las botas me queda pequeño.",
+      "right": "Las botas me quedan pequeñas.",
+      "explanation": "Mówisz, że ubranie „leży” na tobie: quedar zgadza się z ubraniem (quedan), a przymiotnik — z jego rodzajem i liczbą (pequeñas)."
+    },
+    {
+      "type": "explanation",
+      "text": "W sklepie bardzo często mówisz z poder, querer albo ir a + bezokolicznik. Zaimek możesz wtedy postawić przed czasownikiem odmienionym albo dokleić do bezokolicznika: ¿Me lo puede cambiar? = ¿Puede cambiármelo?. ¿Las quiere probar? = ¿Quiere probarlas?. Gdy doklejasz dwa zaimki, często trzeba dodać tildę: cambiármelo, traérselas."
+    },
+    {
+      "type": "table",
+      "caption": "Dwie pozycje zaimka",
+      "columns": ["Przed czasownikiem", "Doklejony", "Polski"],
+      "rows": [
+        ["¿Me lo puede cambiar?", "¿Puede cambiármelo?", "Może mi to pan wymienić?"],
+        ["¿Las quiere probar?", "¿Quiere probarlas?", "Chce je pani przymierzyć?"],
+        ["Se las voy a traer.", "Voy a traérselas.", "Przyniosę je pani."],
+        [
+          "No le puedo devolver el dinero.",
+          "No puedo devolverle el dinero.",
+          "Nie mogę pani oddać pieniędzy."
+        ]
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Samogłoski między słowami: la otra, tengo otro"
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy jedno słowo kończy się samogłoską, a następne nią zaczyna, Hiszpanie łączą je w jedną sylabę (to zjawisko nazywa się sinalefa). La otra brzmi [laótra], esta otra [estaótra], tengo otro [téngotro], me lo ha dado [meloadádo]. Dwie takie same samogłoski zlewają się w jedną dłuższą: otro_otoño. Polacy często robią pauzę albo wstawiają „j” między samogłoski (la-jotra) — staraj się mówić płynnie, bez przerwy."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Zapis", "Wymowa", "Uwaga"],
+      "rows": [
+        ["la otra", "[laótra]", "a + o w jednej sylabie"],
+        ["tengo otro", "[téngotro]", "o + o zlewają się"],
+        ["me lo ha dado", "[meloadádo]", "h nieme, o + a razem"],
+        ["¿quiere otra?", "[kiéreótra]", "e + o razem"],
+        ["cuesta lo mismo", "[kuéstalomísmo]", "płynnie, bez pauz"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Zakupy i zwroty w Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "Las rebajas de enero",
+      "paragraphs": [
+        "En España, las rebajas de invierno empiezan tradicionalmente el 7 de enero, justo después de los Reyes. Ese día, muchas tiendas abren muy temprano y en el centro de las ciudades hay colas desde las ocho de la mañana.",
+        "Muchas personas aprovechan las rebajas para cambiar los regalos de Navidad y de Reyes que no les gustan o que les quedan mal. Por eso, en los regalos se pide un tique de regalo: tiene la fecha, pero no el precio.",
+        "Mi amiga Lucía siempre va a las rebajas con una lista. Este año cambió un jersey que le quedaba grande por otro más pequeño y, con el dinero que le devolvieron, se compró unos zapatos al cincuenta por ciento.",
+        "Yo prefiero comprar por internet: si algo no me queda bien, lo devuelvo gratis y me devuelven el dinero en unos días."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii przy zakupach w sklepie stacjonarnym prawo nie zmusza sklepu do przyjęcia zwrotu rzeczy bez wad — ale bardzo wiele sklepów, zwłaszcza sieciowych, pozwala na zwrot albo wymianę w ciągu 15–30 dni z paragonem. Przy zakupach przez internet obowiązuje unijne prawo do odstąpienia od umowy w ciągu 14 dni.",
+        "Każdy sklep i każda firma usługowa w Hiszpanii musi mieć hojas de reclamaciones — urzędowe formularze reklamacji — i wydać je klientowi na prośbę. Wystarczy powiedzieć: Quiero una hoja de reclamaciones.",
+        "Tique regalo (paragon prezentowy) to paragon bez ceny, który dołącza się do prezentu, żeby obdarowany mógł go wymienić.",
+        "Hiszpańskie rozmiary ubrań i butów są europejskie, takie jak w Polsce, ale przy ubraniach używa się słowa talla (¿Qué talla usa?), a przy butach — número (¿Qué número calza?)."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: wymiana w sklepie" },
+    {
+      "type": "mission",
+      "title": "Wymień albo zwróć rzecz w sklepie",
+      "steps": [
+        "Wybierz sytuację: dostałeś ten sam prezent dwa razy albo kupiłeś coś, co źle leży.",
+        "Wyjaśnij problem: Me regalaron el mismo…, me queda(n) pequeño / grande…, tiene un defecto.",
+        "Poproś o wymianę albo zwrot: ¿Me lo puede cambiar por otro? Quería devolver… ¿Me devuelve el dinero?",
+        "Zapytaj o inny rozmiar lub kolor z otro (bez un): ¿Lo tiene en otra talla / en otro color?",
+        "Zareaguj na brak paragonu i przyjmij bon albo odmów.",
+        "Nagraj rozmowę i sprawdź płynne łączenie samogłosek: la otra, tengo otro."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Me lo puede cambiar por otro?",
+          "translation": "Może mi pan to wymienić na coś innego?"
+        },
+        {
+          "text": "Mi hermano me ha regalado el mismo libro.",
+          "translation": "Brat podarował mi tę samą książkę."
+        },
+        { "text": "Cuesta lo mismo.", "translation": "Kosztuje tyle samo." },
+        { "text": "Quería devolver estas botas.", "translation": "Chciałam zwrócić te botki." },
+        { "text": "Me quedan pequeñas.", "translation": "Są na mnie za małe." },
+        { "text": "¿Las tiene en un 39?", "translation": "Ma pan je w rozmiarze 39?" },
+        {
+          "text": "Sin tique no le puedo devolver el dinero.",
+          "translation": "Bez paragonu nie mogę oddać pani pieniędzy."
+        },
+        { "text": "Le puedo dar un vale.", "translation": "Mogę dać pani bon." }
+      ],
+      "canDo": [
+        "wymienić i zwrócić rzecz w sklepie: cambiar… por, devolver",
+        "użyć otro / otra bez un i el mismo / lo mismo",
+        "powiedzieć, jak coś leży, z quedar (me quedan pequeñas)",
+        "postawić zaimki przed czasownikiem albo dokleić je do bezokolicznika",
+        "zapytać o inny rozmiar i kolor (talla, número)",
+        "łączyć samogłoski między słowami (la otra, tengo otro)"
+      ]
+    }
+  ]
+}

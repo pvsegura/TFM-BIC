@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-write-complaint",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 770,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 74,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Kupiłeś przez internet słuchawki, które nie działają. Napisz krótki mail do sklepu: co kupiłeś, kiedy, jaki jest problem i czego chcesz (wymiany albo zwrotu pieniędzy).",
+  "explanation": "Estimados señores: El día… compré…, no funciona(n)…, quería devolverlos / cambiarlos por otros…, Un saludo.",
+  "configuration": {
+    "modelAnswer": "Estimados señores: El 3 de diciembre compré unos auriculares en su tienda online. Desde el primer día el auricular izquierdo no funciona. Quería cambiarlos por otros iguales o, si no es posible, que me devuelvan el dinero. Les envío adjunta la factura. Un saludo, Tomasz Lis.",
+    "checklist": ["co i kiedy", "problem", "wymiana albo zwrot", "formalny mail"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

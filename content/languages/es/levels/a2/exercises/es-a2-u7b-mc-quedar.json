@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-mc-quedar",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Ta spódnica świetnie na tobie leży.” Co wybierasz?",
+  "explanation": "Quedar jak gustar: la falda te queda…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La falda te queda genial."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tú quedas genial la falda."
+      },
+      {
+        "id": "opt-c",
+        "text": "La falda te quedas genial."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

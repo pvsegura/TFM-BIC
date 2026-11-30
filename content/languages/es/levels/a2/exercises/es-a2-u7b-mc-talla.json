@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-mc-talla",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Pytasz o rozmiar butów. Jakiego słowa użyjesz?",
+  "explanation": "Przy butach mówi się número, przy ubraniach — talla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "número"
+      },
+      {
+        "id": "opt-b",
+        "text": "talla"
+      },
+      {
+        "id": "opt-c",
+        "text": "medida"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

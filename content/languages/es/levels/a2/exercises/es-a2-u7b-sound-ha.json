@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-sound-ha",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi me lo ha dado?",
+  "explanation": "H jest nieme, samogłoski się łączą: [meloadádo].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[meloadádo]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[me lo ha dado] z wyraźnym h"
+      },
+      {
+        "id": "opt-c",
+        "text": "[melojadado]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

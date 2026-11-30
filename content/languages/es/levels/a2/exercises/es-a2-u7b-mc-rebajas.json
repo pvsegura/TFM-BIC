@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-mc-rebajas",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Od czego pochodzi słowo rebajas?",
+  "explanation": "Od bajar — obniżać: ceny schodzą w dół.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od bajar (obniżać)."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od baja (niski wzrost)."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od rebaño (stado)."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

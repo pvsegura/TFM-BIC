@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-listen-size",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki rozmiar ma Ola i jaki chce?",
+  "explanation": "Son un 38. ¿Las tiene en un 39?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ma 38, chce 39."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ma 39, chce 40."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ma 37, chce 38."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

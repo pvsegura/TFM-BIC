@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-gap-otro",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij otro, otra, otros albo otras.",
+  "explanation": "Otro zgadza się z rzeczownikiem; bez un.",
+  "configuration": {
+    "text": "¿Quiere probarse ___ número? ¿Lo tiene en ___ talla? Me compro ___ botas y ___ zapatos.",
+    "gaps": [
+      {
+        "accepted": ["otro"]
+      },
+      {
+        "accepted": ["otra"]
+      },
+      {
+        "accepted": ["otras"]
+      },
+      {
+        "accepted": ["otros"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

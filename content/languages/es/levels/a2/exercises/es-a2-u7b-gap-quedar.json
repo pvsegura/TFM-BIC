@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-gap-quedar",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij quedar (queda / quedan) i przymiotnik.",
+  "explanation": "Czasownik i przymiotnik zgadzają się z ubraniem.",
+  "configuration": {
+    "text": "Las botas me ___ ___ (mały). El abrigo me ___ ___ (duży).",
+    "gaps": [
+      {
+        "accepted": ["quedan"]
+      },
+      {
+        "accepted": ["pequeñas"]
+      },
+      {
+        "accepted": ["queda"]
+      },
+      {
+        "accepted": ["grande"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

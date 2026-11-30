@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-culture-hoja",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co musi mieć każdy sklep w Hiszpanii?",
+  "explanation": "Urzędowe formularze reklamacji: hojas de reclamaciones.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Formularze reklamacji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przymierzalnię."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bankomat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

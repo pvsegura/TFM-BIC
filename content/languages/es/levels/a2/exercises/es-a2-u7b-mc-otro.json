@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-mc-otro",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Otro bez un.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quiero otro libro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero un otro libro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiero uno otro libro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-sound-sinalefa",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi la otra?",
+  "explanation": "Samogłoski łączą się w jedną sylabę: [laótra].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[laótra] — płynnie."
+      },
+      {
+        "id": "opt-b",
+        "text": "[la-jótra] z „j”."
+      },
+      {
+        "id": "opt-c",
+        "text": "[la | ótra] z pauzą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

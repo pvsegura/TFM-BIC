@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-reading-date",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: kiedy tradycyjnie zaczynają się zimowe wyprzedaże w Hiszpanii?",
+  "explanation": "Las rebajas de invierno empiezan tradicionalmente el 7 de enero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "7 stycznia."
+      },
+      {
+        "id": "opt-b",
+        "text": "1 grudnia."
+      },
+      {
+        "id": "opt-c",
+        "text": "1 lutego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

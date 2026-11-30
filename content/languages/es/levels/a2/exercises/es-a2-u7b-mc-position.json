@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-mc-position",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest NIEpoprawne?",
+  "explanation": "Zaimek przed odmienionym czasownikiem albo doklejony do bezokolicznika — nie pomiędzy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No puedo le devolver el dinero."
+      },
+      {
+        "id": "opt-b",
+        "text": "No le puedo devolver el dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "No puedo devolverle el dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

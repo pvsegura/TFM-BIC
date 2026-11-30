@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-gap-attached",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Przepisz z zaimkiem doklejonym do bezokolicznika.",
+  "explanation": "Me lo puede cambiar = puede cambiármelo; las quiere probar = quiere probarlas.",
+  "configuration": {
+    "text": "¿Me lo puede cambiar? = ¿Puede ___? ¿Las quiere probar? = ¿Quiere ___?",
+    "gaps": [
+      {
+        "accepted": ["cambiármelo"]
+      },
+      {
+        "accepted": ["probarlas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

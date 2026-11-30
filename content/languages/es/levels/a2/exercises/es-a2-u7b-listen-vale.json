@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7b-listen-vale",
+  "lessonId": "es-a2-unit-7-exchange",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola dostaje, bo nie ma paragonu?",
+  "explanation": "Le puedo dar un vale para comprar otra cosa en la tienda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bon na zakupy w sklepie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zwrot pieniędzy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
