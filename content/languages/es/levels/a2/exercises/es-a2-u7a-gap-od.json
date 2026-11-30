@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-gap-od",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij lo, la, los albo las.",
+  "explanation": "Zaimek zgadza się z hiszpańskim rzeczownikiem: la bufanda, el libro, los zapatos, las flores.",
+  "configuration": {
+    "text": "¿La bufanda? ___ compramos. ¿El libro? Marta ___ quiere. ¿Los zapatos? ___ pruebo. ¿Las flores? ___ pongo en agua.",
+    "gaps": [
+      {
+        "accepted": ["La"]
+      },
+      {
+        "accepted": ["lo"]
+      },
+      {
+        "accepted": ["Los"]
+      },
+      {
+        "accepted": ["Las"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

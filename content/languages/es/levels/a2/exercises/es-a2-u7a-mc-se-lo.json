@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-mc-se-lo",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Ekspedientka pyta, czy zapakować prezent. Co mówi?",
+  "explanation": "Le + lo → se lo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Se lo envuelvo?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Le lo envuelvo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Lo le envuelvo?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

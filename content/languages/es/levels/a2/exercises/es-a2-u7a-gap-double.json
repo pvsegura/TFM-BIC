@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-gap-double",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij dwa zaimki (najpierw „komu”, potem „co”).",
+  "explanation": "Me lo, te la, se lo (le + lo).",
+  "configuration": {
+    "text": "—¿Quién te ha regalado la bufanda? —___ ___ ha regalado Ola. —¿Y el libro a Marta? —Sofía ___ ___ ha comprado.",
+    "gaps": [
+      {
+        "accepted": ["Me"]
+      },
+      {
+        "accepted": ["la"]
+      },
+      {
+        "accepted": ["se"]
+      },
+      {
+        "accepted": ["lo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

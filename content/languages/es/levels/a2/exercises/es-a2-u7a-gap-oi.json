@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-gap-oi",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij le albo les.",
+  "explanation": "Komu? Jednej osobie → le; kilku → les.",
+  "configuration": {
+    "text": "¿Qué ___ regalamos a Marta? Y a mis padres ___ compro flores.",
+    "gaps": [
+      {
+        "accepted": ["le"]
+      },
+      {
+        "accepted": ["les"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

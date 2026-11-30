@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-reading-gift",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co autor kupił szefowi?",
+  "explanation": "Le he comprado una taza con un dibujo de su equipo de fútbol.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kubek z rysunkiem jego drużyny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szalik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Książkę kucharską."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

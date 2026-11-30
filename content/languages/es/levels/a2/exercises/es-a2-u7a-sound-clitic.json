@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-sound-clitic",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi lo compro?",
+  "explanation": "Jak jedno słowo z akcentem na COM: [lokómpro].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak jedno słowo: [lokómpro]."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z akcentem na LO."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z pauzą między lo i compro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

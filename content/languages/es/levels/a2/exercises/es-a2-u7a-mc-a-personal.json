@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-mc-a-personal",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Osoba jako dopełnienie bliższe → a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Conoces a mi hermano?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Conoces mi hermano?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Conoces a la película?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

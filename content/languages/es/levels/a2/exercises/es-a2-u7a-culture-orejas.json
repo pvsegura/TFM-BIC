@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-culture-orejas",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co to jest el tirón de orejas?",
+  "explanation": "Ciągnięcie dziecka za uszy na urodzinach, tyle razy, ile kończy lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ciągnięcie za uszy na urodzinach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prezent na Trzech Króli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rodzaj ciastka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

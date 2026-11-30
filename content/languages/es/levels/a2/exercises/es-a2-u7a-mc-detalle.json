@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-mc-detalle",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Koleżanka daje ci mały prezent bez okazji. Jak zareagujesz?",
+  "explanation": "¡Qué detalle! — ktoś pomyślał o szczególe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Qué detalle!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué susto!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Qué pena!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

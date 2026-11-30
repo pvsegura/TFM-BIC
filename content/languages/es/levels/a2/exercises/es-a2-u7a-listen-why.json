@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-listen-why",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola proponuje szalik?",
+  "explanation": "Es preciosa y Marta siempre tiene frío.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo jest śliczny, a Marcie zawsze jest zimno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jest tani."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo Marta zgubiła swój."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

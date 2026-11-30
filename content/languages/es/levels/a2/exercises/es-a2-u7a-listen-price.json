@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-listen-price",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile kosztuje szalik?",
+  "explanation": "Cuesta treinta y cinco euros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "35 euro."
+      },
+      {
+        "id": "opt-b",
+        "text": "25 euro."
+      },
+      {
+        "id": "opt-c",
+        "text": "53 euro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

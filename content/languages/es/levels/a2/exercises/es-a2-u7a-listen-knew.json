@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-listen-knew",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd przyjaciółki wiedziały, czego chce Marta?",
+  "explanation": "Porque nos lo has dicho veinte veces.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Marta powiedziała im to dwadzieścia razy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zapytały jej mamę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zobaczyły listę w internecie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

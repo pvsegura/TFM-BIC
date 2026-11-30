@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-reading-price",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jaka jest maksymalna cena prezentu w amigo invisible?",
+  "explanation": "El precio máximo es de veinte euros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "20 euro."
+      },
+      {
+        "id": "opt-b",
+        "text": "50 euro."
+      },
+      {
+        "id": "opt-c",
+        "text": "10 euro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

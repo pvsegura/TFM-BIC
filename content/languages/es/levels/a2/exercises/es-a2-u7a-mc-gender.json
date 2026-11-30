@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-mc-gender",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Ten szalik? Kupuję go.” Co wybierasz?",
+  "explanation": "La bufanda jest rodzaju żeńskiego → la.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿La bufanda? La compro."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿La bufanda? Lo compro."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿La bufanda? Compro la."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

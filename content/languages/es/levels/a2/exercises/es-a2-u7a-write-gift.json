@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-write-gift",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 370,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Opisz najlepszy prezent, jaki dostałeś: co to było, kto ci to dał, kiedy i co z tym zrobiłeś.",
+  "explanation": "Mi mejor regalo fue…, me lo / la regaló…, lo / la uso…, ¡me encantó!",
+  "configuration": {
+    "modelAnswer": "Mi mejor regalo fue una bicicleta roja. Me la regalaron mis abuelos cuando cumplí diez años. La usaba todos los días para ir al colegio. Todavía la tengo en el garaje de mis padres y no la quiero vender.",
+    "checklist": ["co to było", "kto ci to dał (zaimki)", "co z tym robisz"],
+    "minWords": 25,
+    "maxWords": 90
+  }
+}

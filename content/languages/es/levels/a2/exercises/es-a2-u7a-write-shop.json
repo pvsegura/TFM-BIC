@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-write-shop",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz dialog w sklepie: kupujesz prezent dla przyjaciółki, pytasz o kolor i cenę, decydujesz się i prosisz o zapakowanie. Użyj co najmniej czterech zaimków.",
+  "explanation": "Sprawdź: ¿Lo / la tienen en…?, lo / la compro, ¿Se lo / me lo envuelve?, ¿Le gusta…? / ¿Lo puede cambiar?",
+  "configuration": {
+    "modelAnswer": "—Buenos días. Busco un regalo para mi amiga. ¿Tienen este bolso en negro? —Sí, aquí lo tiene. —¿Cuánto cuesta? —Cuarenta euros. —Vale, lo compro. ¿Me lo envuelve, por favor? —Claro. ¿Se lo pongo con una tarjeta? —Sí, gracias. ¿Y si no le gusta, lo puede cambiar? —Sí, con el tique.",
+    "checklist": ["co najmniej cztery zaimki", "kolor i cena", "zapakowanie"],
+    "minWords": 35,
+    "maxWords": 110
+  }
+}

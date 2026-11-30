@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 70,
+  "unit": 7,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 7A. Un regalo para Marta — prezenty i zaimki",
+  "description": "Wybierasz prezent i dajesz go na urodzinach: ¿qué le regalamos?, la bufanda, la compramos, ¿se lo envolvemos?, ¿te gusta?, me lo ha regalado Ola, conozco a Marta — zaimki dopełnienia lo, la, los, las i le, les, połączenie se lo i „a” przed osobą.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Urodziny Marty" },
+    {
+      "type": "explanation",
+      "text": "W sobotę Marta ma urodziny. Ola i Sofía idą do sklepu, żeby kupić jej prezent, a wieczorem dają go na przyjęciu. Za pierwszym razem posłuchaj, co kupują i dlaczego. Za drugim zapisz, ile kosztuje prezent i co mówi Marta, kiedy go otwiera. Za trzecim wyłap krótkie słówka lo, la, le, se lo, które zastępują rzeczy i osoby: la compramos, ¿se lo envolvemos?, me lo habéis comprado."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u7-gift.png",
+      "alt": "Młoda kobieta na przyjęciu urodzinowym otwiera zapakowany prezent, a przyjaciele wokół niej uśmiechają się; na stole tort ze świeczkami."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Sofía",
+          "text": "El sábado es el cumpleaños de Marta. ¿Qué le regalamos?",
+          "translation": "W sobotę są urodziny Marty. Co jej kupimy w prezencie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Mira esta bufanda. Es preciosa y Marta siempre tiene frío.",
+          "translation": "Zobacz ten szalik. Jest śliczny, a Marcie zawsze jest zimno."
+        },
+        {
+          "speaker": "Sofía",
+          "text": "¡Sí! Pero no me gusta el color. ¿La tienen en azul?",
+          "translation": "Tak! Ale nie podoba mi się kolor. Mają go państwo w niebieskim?"
+        },
+        {
+          "speaker": "Dependienta",
+          "text": "Sí, aquí la tienen. Es de lana, muy suave. Cuesta treinta y cinco euros.",
+          "translation": "Tak, proszę bardzo. Jest z wełny, bardzo miękki. Kosztuje trzydzieści pięć euro."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Perfecto, la compramos. Y también este libro de cocina, Marta lo quiere desde hace meses.",
+          "translation": "Świetnie, kupujemy go. I jeszcze tę książkę kucharską, Marta chce ją od miesięcy."
+        },
+        {
+          "speaker": "Dependienta",
+          "text": "Muy bien. ¿Es para regalo? ¿Se lo envuelvo?",
+          "translation": "Dobrze. To na prezent? Zapakować?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Sí, por favor. ¿Y si a Marta no le gusta, la puede cambiar?",
+          "translation": "Tak, poproszę. A jeśli Marcie się nie spodoba, może go wymienić?"
+        },
+        {
+          "speaker": "Dependienta",
+          "text": "Claro, con el tique la puede cambiar en un mes.",
+          "translation": "Oczywiście, z paragonem może go wymienić w ciągu miesiąca."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Feliz cumpleaños, Marta! Esto es para ti, de parte de Sofía y mía.",
+          "translation": "Wszystkiego najlepszego, Marto! To dla ciebie, od Sofíi i ode mnie."
+        },
+        {
+          "speaker": "Marta",
+          "text": "¡Gracias! ¿Lo abro ahora? … ¡Una bufanda! ¡Y el libro de cocina! ¿Cómo lo sabíais?",
+          "translation": "Dzięki! Mogę otworzyć teraz? … Szalik! I książka kucharska! Skąd wiedziałyście?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Porque nos lo has dicho veinte veces.",
+          "translation": "Bo powiedziałaś nam to dwadzieścia razy."
+        },
+        {
+          "speaker": "Marta",
+          "text": "¡Me encanta la bufanda! Me la pongo ahora mismo.",
+          "translation": "Uwielbiam ten szalik! Zakładam go od razu."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Marta, ¿conoces a mi hermano? Ha venido de Madrid para la fiesta.",
+          "translation": "Marto, znasz mojego brata? Przyjechał z Madrytu na imprezę."
+        },
+        {
+          "speaker": "Marta",
+          "text": "No, no lo conozco. ¡Encantada! Ahora, ¿quién quiere tarta?",
+          "translation": "Nie, nie znam go. Miło mi! A teraz — kto chce tort?"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Prezenty i okazje" },
+    {
+      "type": "table",
+      "caption": "Prezenty",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el regalo", "prezent", "regalar algo a alguien", "dać komuś coś w prezencie"],
+        [
+          "envolver (para regalo)",
+          "zapakować (na prezent)",
+          "el papel de regalo",
+          "papier do pakowania"
+        ],
+        ["la bufanda", "szalik", "el libro de cocina", "książka kucharska"],
+        ["el perfume", "perfumy", "las flores / un ramo", "kwiaty / bukiet"],
+        ["la tarjeta regalo", "karta podarunkowa", "el tique (de compra)", "paragon"],
+        ["cambiar / devolver algo", "wymienić / zwrócić coś", "abrir un regalo", "otworzyć prezent"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Okazje i życzenia",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["¡Feliz cumpleaños!", "Wszystkiego najlepszego (z okazji urodzin)!"],
+        ["¡Felicidades!", "Gratulacje! Wszystkiego dobrego!"],
+        ["¡Feliz Navidad! / ¡Feliz Año Nuevo!", "Wesołych Świąt! / Szczęśliwego Nowego Roku!"],
+        ["Esto es para ti.", "To dla ciebie."],
+        ["de parte de…", "od… (kogoś)"],
+        ["¡Qué detalle! / No hacía falta.", "Jak miło! / Nie trzeba było."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — REGALO pochodzi od francuskiego régal — „uczta, przyjemność”: prezent to mała przyjemność. ENVOLVER to „owinąć” (volver — obracać): papier obraca się wokół prezentu. TIQUE to po prostu hiszpańska pisownia angielskiego „ticket”. A ¡QUÉ DETALLE! to najmilsza reakcja na mały prezent: detalle to „szczegół” — ktoś pomyślał o szczególe."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Zaimki lo, la, los, las; le, les; se lo; „a” przed osobą"
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy nie chcesz powtarzać rzeczownika, zastępujesz go krótkim zaimkiem. Dopełnienie bliższe (kogo? co? — po polsku biernik): lo (on, rodzaj męski), la (ona, żeński), los, las (oni, one). Zaimek zgadza się z rodzajem i liczbą hiszpańskiego rzeczownika: la bufanda → la compramos; el libro → lo quiere; los zapatos → los compro; las flores → las compro. Stoi przed odmienionym czasownikiem: La compramos. No lo conozco."
+    },
+    {
+      "type": "table",
+      "caption": "Dopełnienie bliższe: kogo? co?",
+      "columns": ["Rzeczownik", "Zaimek", "Przykład", "Polski"],
+      "rows": [
+        ["el libro (m)", "lo", "Lo quiere desde hace meses.", "Chce ją (książkę) od miesięcy."],
+        ["la bufanda (ż)", "la", "La compramos.", "Kupujemy go (szalik)."],
+        ["los zapatos (m, l.mn.)", "los", "Los pruebo.", "Przymierzę je."],
+        ["las flores (ż, l.mn.)", "las", "Las pongo en agua.", "Wkładam je do wody."],
+        ["mi hermano (osoba)", "lo", "No lo conozco.", "Nie znam go."]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Ten szalik? Kupujemy go. Tę książkę? Marta chce ją od miesięcy.",
+      "target": "¿La bufanda? La compramos. ¿El libro? Marta lo quiere desde hace meses.",
+      "note": "Zaimek zgadza się z rodzajem słowa w danym języku: szalik jest męski po polsku, ale la bufanda jest żeńska, więc la; książka jest żeńska, ale el libro męski, więc lo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Compramos la. / ¿La bufanda? Lo compramos.",
+      "right": "La compramos. / ¿La bufanda? La compramos.",
+      "explanation": "Zaimek stoi przed odmienionym czasownikiem i zgadza się z hiszpańskim rodzajem: la bufanda → la."
+    },
+    {
+      "type": "explanation",
+      "text": "Dopełnienie dalsze (komu? — po polsku celownik): le (jemu, jej, panu, pani) i les (im, państwu). ¿Qué le regalamos a Marta? (co jej podarujemy?). Les escribo a mis padres (piszę do rodziców). Po hiszpańsku często mówi się zarówno le, jak i a Marta w jednym zdaniu — to podwojenie jest normalne. Zaimki osobowe me, te, nos, os działają w obu rolach: Me lo has dicho. Te lo compro."
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy w zdaniu są oba zaimki, najpierw stoi „komu”, potem „co”: me lo, te la, nos los. A gdy spotkałyby się le / les i lo / la, le zamienia się w se: le + lo → se lo. ¿Se lo envuelvo? (zapakować to panu / pani?). Se la regalamos (dajemy ją jej w prezencie). Nigdy nie mówi się „le lo”."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Le lo envuelvo? / Lo le doy.",
+      "right": "¿Se lo envuelvo? / Se lo doy.",
+      "explanation": "Le / les + lo / la / los / las → se lo / se la / se los / se las. Kolejność: najpierw „komu” (se), potem „co” (lo)."
+    },
+    {
+      "type": "explanation",
+      "text": "Z bezokolicznikiem i gerundio zaimek możesz postawić przed odmienionym czasownikiem albo dokleić na końcu: La puede cambiar = Puede cambiarla. Lo voy a comprar = Voy a comprarlo. Se lo estoy envolviendo = Estoy envolviéndoselo. Doklejony zaimek tworzy jedno słowo, więc czasem trzeba dodać tildę, żeby zachować akcent."
+    },
+    {
+      "type": "explanation",
+      "text": "„A” przed osobą. Gdy dopełnieniem bliższym jest konkretna osoba (albo zwierzę domowe), Hiszpanie stawiają przed nią a: Conozco a Marta. ¿Conoces a mi hermano? Veo a mis padres los domingos. Przed rzeczą nie ma a: Veo la tele. Conozco Madrid. Po polsku nie ma takiej reguły, więc Polacy często o niej zapominają."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Conozco Marta. / ¿Conoces mi hermano? / Veo a la tele.",
+      "right": "Conozco a Marta. / ¿Conoces a mi hermano? / Veo la tele.",
+      "explanation": "Osoba jako dopełnienie bliższe → a. Rzecz → bez a."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Zaimek i czasownik to jedno słowo: lo compro, voy a comprarlo"
+    },
+    {
+      "type": "explanation",
+      "text": "Zaimki lo, la, le, se, me, te nie mają własnego akcentu. Wymawiasz je razem z czasownikiem, jak jedno słowo: lo compro [lokómpro], se lo envuelvo [seloembuélbo], me la pongo [melapóngo]. Gdy zaimek jest doklejony, akcent czasownika zostaje na swoim miejscu: com-PRAR-lo, cam-BIAR-la. Dlatego estoy envolviéndoselo dostaje tildę: en-vol-VIÉN-do-se-lo — bez niej akcent przesunąłby się."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Zapis", "Wymowa", "Akcent"],
+      "rows": [
+        ["lo compro", "[lokómpro]", "na COM"],
+        ["se lo envuelvo", "[seloembuélbo]", "na VUEL"],
+        ["voy a comprarlo", "[boiakomprárlo]", "na PRAR"],
+        ["puede cambiarla", "[puéde kambiárla]", "na BIAR"],
+        ["envolviéndoselo", "[embolbiéndoselo]", "na VIÉN — stąd tilda"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Prezenty po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "El amigo invisible de la oficina",
+      "paragraphs": [
+        "Cada diciembre, en nuestra oficina hacemos el amigo invisible. En noviembre escribimos los nombres de todos en papelitos, los metemos en una caja y cada uno saca uno. Tienes que comprarle un regalo a esa persona, pero no puedes decírselo a nadie. El precio máximo es de veinte euros.",
+        "Este año me ha tocado Luis, el jefe. ¡Qué difícil! No lo conozco mucho fuera del trabajo. Al final le he comprado una taza con un dibujo de su equipo de fútbol. La he envuelto en papel rojo y la he dejado en la caja de los regalos.",
+        "El viernes antes de Navidad abrimos los regalos todos juntos. Luis abrió el suyo, se rió mucho y preguntó: «¿Quién me lo ha regalado?». Nadie se lo dijo, claro.",
+        "A mí me tocó una bufanda de lana preciosa. Todavía no sé quién me la regaló… pero sospecho de Sofía."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii prezent zwykle otwiera się od razu, przy osobie, która go dała, i głośno się cieszy: ¡Qué bonito! ¡Me encanta! Odkładanie prezentu na później może być odebrane jako brak zainteresowania.",
+        "Najważniejszym dniem prezentów dla dzieci jest tradycyjnie 6 stycznia, święto Trzech Króli (los Reyes Magos). Wieczorem 5 stycznia w miastach odbywają się kolorowe pochody (la cabalgata), z których Królowie rzucają cukierki. Coraz więcej rodzin daje też prezenty w Boże Narodzenie.",
+        "Amigo invisible (niewidzialny przyjaciel) to bardzo popularna zabawa w pracy, w szkole i wśród przyjaciół: każdy losuje osobę, której anonimowo kupuje prezent o ustalonej cenie.",
+        "Na urodzinach dziecka w Hiszpanii często ciągnie się je za uszy tyle razy, ile kończy lat — el tirón de orejas. Śpiewa się Cumpleaños feliz na melodię znanej na całym świecie piosenki urodzinowej."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: prezent dla przyjaciela" },
+    {
+      "type": "mission",
+      "title": "Wybierz, kup i daj prezent",
+      "steps": [
+        "Pomyśl o przyjacielu i zaproponuj trzy prezenty: ¿Qué le regalamos? Le podemos regalar…",
+        "W sklepie zapytaj o kolor, rozmiar i cenę, używając zaimków: ¿La tienen en azul? ¿Lo tienen más grande? ¿Cuánto cuesta?",
+        "Zdecyduj i poproś o zapakowanie: La compro / Lo compro. ¿Me lo envuelve?",
+        "Daj prezent z życzeniami: ¡Feliz cumpleaños! Esto es para ti, de parte de…",
+        "Zareaguj jako osoba, która dostaje prezent: ¡Qué detalle! ¿Quién me lo ha regalado? Me la pongo ahora mismo.",
+        "Przedstaw kogoś z „a”: ¿Conoces a…? Nagraj całą scenę i sprawdź, czy wymawiasz zaimek razem z czasownikiem."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¿Qué le regalamos a Marta?", "translation": "Co podarujemy Marcie?" },
+        { "text": "¿La tienen en azul?", "translation": "Mają go państwo w niebieskim? (szalik)" },
+        { "text": "La compramos.", "translation": "Kupujemy go (szalik)." },
+        { "text": "¿Se lo envuelvo?", "translation": "Zapakować panu / pani?" },
+        {
+          "text": "Esto es para ti, de parte de Sofía y mía.",
+          "translation": "To dla ciebie, od Sofíi i ode mnie."
+        },
+        { "text": "¿Quién me lo ha regalado?", "translation": "Kto mi to podarował?" },
+        { "text": "Me la pongo ahora mismo.", "translation": "Zakładam go od razu." },
+        {
+          "text": "¿Conoces a mi hermano? — No, no lo conozco.",
+          "translation": "Znasz mojego brata? — Nie, nie znam go."
+        }
+      ],
+      "canDo": [
+        "zastąpić rzecz lub osobę zaimkiem lo, la, los, las",
+        "powiedzieć, komu coś dajesz, z le, les",
+        "połączyć dwa zaimki: me lo, te la, se lo",
+        "postawić zaimek przed czasownikiem albo dokleić go do bezokolicznika",
+        "użyć „a” przed osobą: conozco a Marta",
+        "dać prezent i zareagować na prezent po hiszpańsku"
+      ]
+    }
+  ]
+}

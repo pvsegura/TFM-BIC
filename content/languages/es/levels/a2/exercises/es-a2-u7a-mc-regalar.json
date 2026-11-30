@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-mc-regalar",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy regalar algo a alguien?",
+  "explanation": "Dać komuś coś jako prezent.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dać komuś coś w prezencie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pożyczyć coś komuś."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sprzedać coś komuś."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u7a-gap-a",
+  "lessonId": "es-a2-unit-7-gift",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw a tam, gdzie trzeba (jeśli nie trzeba, wpisz -).",
+  "explanation": "A przed osobą; przed rzeczą nie.",
+  "configuration": {
+    "text": "Los domingos veo ___ mis padres y por la noche veo ___ la tele.",
+    "gaps": [
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["-"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
