@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-translate-meeting",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 68,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: El director está en una reunión.",
+  "explanation": "Pan dyrektor jest na spotkaniu.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Pan dyrektor jest na spotkaniu.",
+      "Dyrektor jest na spotkaniu.",
+      "Pan dyrektor jest na zebraniu."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-listen-message",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál es el mensaje?",
+  "explanation": "Jutrzejsza grupa przyjeżdża o dziesiątej, a nie o dwunastej. To dwadzieścia osób.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El grupo de 20 personas llega mañana a las 10 y no a las 12."
+      },
+      {
+        "id": "opt-b",
+        "text": "El grupo cancela la reserva."
+      },
+      {
+        "id": "opt-c",
+        "text": "El grupo llega pasado mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-listen-why",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué no puede hablar el director?",
+  "explanation": "Pan dyrektor jest na spotkaniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está en una reunión."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está de vacaciones."
+      },
+      {
+        "id": "opt-c",
+        "text": "Habla por otra línea."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

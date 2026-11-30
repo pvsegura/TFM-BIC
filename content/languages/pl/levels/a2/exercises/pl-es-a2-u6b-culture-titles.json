@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-culture-titles",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cómo se saluda formalmente a un director en un correo?",
+  "explanation": "Con el cargo en vocativo: Szanowny Panie Dyrektorze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szanowny Panie Dyrektorze,"
+      },
+      {
+        "id": "opt-b",
+        "text": "Cześć, dyrektor!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Drogi Dyrektor:"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

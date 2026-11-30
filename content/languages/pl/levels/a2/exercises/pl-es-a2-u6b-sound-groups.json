@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-sound-groups",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se lee normalmente un móvil polaco como 512 345 678?",
+  "explanation": "En tres grupos de tres: pięćset dwanaście, trzysta czterdzieści pięć, sześćset siedemdziesiąt osiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En tres grupos de tres cifras."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cifra a cifra, siempre."
+      },
+      {
+        "id": "opt-c",
+        "text": "En parejas de dos cifras."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

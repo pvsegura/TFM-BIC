@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-mc-slucham",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo contesta un polaco al teléfono con más frecuencia?",
+  "explanation": "Słucham? — «le escucho».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Słucham?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mówię?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kto jesteś?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

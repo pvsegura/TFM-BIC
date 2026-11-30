@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-mc-salutation",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué saludo y qué inicio son correctos en un correo formal polaco?",
+  "explanation": "Coma tras el saludo y minúscula al empezar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szanowna Pani, / piszę w sprawie rezerwacji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szanowna Pani: / Piszę w sprawie rezerwacji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Droga pani: / Piszę w sprawie rezerwacji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

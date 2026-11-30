@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-listen-caller",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién llama y a quién?",
+  "explanation": "Anna Wójcik z biura podróży… Czy mogę rozmawiać z panem dyrektorem Nowickim?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una señora de una agencia de viajes, al director."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bartek, a Lucía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un cliente, a la recepción."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

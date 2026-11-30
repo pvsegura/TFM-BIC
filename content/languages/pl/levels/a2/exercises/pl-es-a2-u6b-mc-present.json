@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-mc-present",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«Estoy escribiendo un correo (ahora mismo).» ¿Qué eliges?",
+  "explanation": "Presente imperfectivo + właśnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Właśnie piszę maila."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem pisząc maila."
+      },
+      {
+        "id": "opt-c",
+        "text": "Właśnie napisałam maila."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

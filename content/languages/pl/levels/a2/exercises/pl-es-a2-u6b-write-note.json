@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-write-note",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 770,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 74,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Has contestado una llamada para un compañero que no estaba. Escríbele una nota: quién llamó, para qué, el número y qué tiene que hacer.",
+  "explanation": "Cześć, …! Dzwonił / dzwoniła… z… Prosił / prosiła, żeby… Numer: … Zadzwoń do niego / do niej…",
+  "configuration": {
+    "modelAnswer": "Cześć, Bartek! Dzwonił pan Zieliński z firmy sprzątającej. Jutro nie mogą przyjść o ósmej, przyjdą o dziesiątej. Jego numer: 600 000 000. Zadzwoń do niego przed piątą. Lucía",
+    "checklist": ["quién llamó", "mensaje", "número", "qué hacer"],
+    "minWords": 20,
+    "maxWords": 80
+  }
+}

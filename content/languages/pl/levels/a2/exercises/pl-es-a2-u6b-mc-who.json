@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-mc-who",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Un cliente pide hablar con el director. ¿Cómo preguntas con educación quién llama?",
+  "explanation": "En el trabajo: Z kim rozmawiam?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z kim rozmawiam?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kim jesteś?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czego pan chce?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

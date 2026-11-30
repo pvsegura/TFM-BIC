@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-reading-attachment",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 59,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué envía Lucía en el adjunto?",
+  "explanation": "W załączniku przesyłam zaktualizowany program.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El programa actualizado."
+      },
+      {
+        "id": "opt-b",
+        "text": "La factura."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fotos de las habitaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-listen-wrong",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pasa en la última llamada?",
+  "explanation": "Przykro mi, to pomyłka. Tu hotel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Alguien se equivoca de número."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llama Zbyszek, un compañero nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un cliente reserva una habitación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

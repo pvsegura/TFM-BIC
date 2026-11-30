@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-gap-email",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Completa el correo formal.",
+  "explanation": "Szanowna Pani, … piszę w sprawie… W załączniku przesyłam… Z poważaniem.",
+  "configuration": {
+    "text": "___ Pani, piszę w ___ rezerwacji. W ___ przesyłam program. Z ___.",
+    "gaps": [
+      {
+        "accepted": ["Szanowna"]
+      },
+      {
+        "accepted": ["sprawie"]
+      },
+      {
+        "accepted": ["załączniku"]
+      },
+      {
+        "accepted": ["poważaniem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-match-phone",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Une cada frase con su traducción.",
+  "explanation": "Frases típicas al teléfono.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Z kim rozmawiam?",
+        "right": "¿De parte de quién?"
+      },
+      {
+        "left": "Proszę chwileczkę poczekać.",
+        "right": "Un momento, por favor."
+      },
+      {
+        "left": "Zajęte.",
+        "right": "Comunica."
+      },
+      {
+        "left": "To pomyłka.",
+        "right": "Se ha equivocado."
+      },
+      {
+        "left": "Zadzwonię później.",
+        "right": "Llamaré más tarde."
+      }
+    ]
+  }
+}

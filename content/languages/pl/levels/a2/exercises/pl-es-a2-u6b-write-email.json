@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-write-email",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 73,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe un correo formal a un cliente del hotel: confirma la reserva (fechas, habitación), di que envías un adjunto y despídete con cortesía.",
+  "explanation": "Comprueba: Szanowny Panie / Szanowna Pani, (coma y minúscula), piszę w sprawie…, uprzejmie informuję, że…, w załączniku przesyłam…, Z poważaniem.",
+  "configuration": {
+    "modelAnswer": "Szanowny Panie, / piszę w sprawie Pana rezerwacji w naszym hotelu. Uprzejmie informuję, że ma Pan pokój dwuosobowy od czwartego do siódmego marca, ze śniadaniem. W załączniku przesyłam informacje o parkingu. W razie pytań proszę o kontakt. Z poważaniem Lucía García",
+    "checklist": ["saludo con coma", "w sprawie", "adjunto", "Z poważaniem"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

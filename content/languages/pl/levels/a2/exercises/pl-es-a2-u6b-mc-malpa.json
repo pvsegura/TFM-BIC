@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-mc-malpa",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "¿Por qué los polacos llaman małpa a la @?",
+  "explanation": "Porque el signo les recuerda a un mono con la cola enrollada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque parece un mono con la cola enrollada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por una medida de peso antigua."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por el nombre de un inventor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

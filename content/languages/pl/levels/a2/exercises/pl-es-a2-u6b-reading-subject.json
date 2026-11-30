@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-reading-subject",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿de qué trata el correo de Lucía?",
+  "explanation": "Temat: Zmiana godziny przyjazdu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Del cambio de hora de llegada del grupo."
+      },
+      {
+        "id": "opt-b",
+        "text": "De una reserva para la cena."
+      },
+      {
+        "id": "opt-c",
+        "text": "De una queja por una habitación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

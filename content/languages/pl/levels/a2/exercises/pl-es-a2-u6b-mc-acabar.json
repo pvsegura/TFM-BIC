@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-mc-acabar",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Acaban de cambiar la hora.» ¿Qué eliges?",
+  "explanation": "Właśnie + pasado perfectivo = acabar de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Właśnie zmienili godzinę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Właśnie zmieniają godzinę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Właśnie zmienią godzinę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

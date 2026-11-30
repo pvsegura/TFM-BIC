@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u6b-listen-doing",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué está haciendo Lucía cuando Bartek le pregunta?",
+  "explanation": "Właśnie piszę maila do biura podróży.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Escribe un correo a la agencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Habla por teléfono."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ordena la recepción."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
