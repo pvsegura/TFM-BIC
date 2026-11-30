@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-sound-spelling",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Jak zapisać formę na -ísimo od largo?",
+  "explanation": "G → gu przed i: larguísimo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "larguísimo"
+      },
+      {
+        "id": "opt-b",
+        "text": "largísimo"
+      },
+      {
+        "id": "opt-c",
+        "text": "larguisimo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

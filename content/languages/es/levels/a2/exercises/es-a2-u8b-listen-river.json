@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-listen-river",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego odpowiedź na pytanie o rzekę to Ebro, a nie Tag?",
+  "explanation": "El Tajo es el más largo, pero termina en Portugal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo Tag kończy się w Portugalii."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo Ebro jest dłuższe od Tagu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo Tag wysycha latem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

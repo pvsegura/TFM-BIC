@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-listen-dish",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest najsłynniejsza hiszpańska potrawa według Sofíi?",
+  "explanation": "La paella, claro. Es uno de los platos más conocidos de Europa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Paella."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gazpacho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tortilla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

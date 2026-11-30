@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-gap-uno-de",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij uno de los / una de las i liczbę mnogą.",
+  "explanation": "Uno de los + rzeczownik i przymiotnik w liczbie mnogiej.",
+  "configuration": {
+    "text": "La paella es uno ___ ___ platos más ___ (znany) de Europa. Cádiz es una de las ciudades más ___ (stary) de Europa.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["los"]
+      },
+      {
+        "accepted": ["conocidos"]
+      },
+      {
+        "accepted": ["antiguas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

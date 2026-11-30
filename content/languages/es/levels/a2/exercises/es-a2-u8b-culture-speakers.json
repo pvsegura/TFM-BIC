@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-culture-speakers",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: ilu rodzimych użytkowników ma hiszpański według Instituto Cervantes?",
+  "explanation": "Około pięciuset milionów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Około 500 milionów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około 50 milionów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Około 2 miliardów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

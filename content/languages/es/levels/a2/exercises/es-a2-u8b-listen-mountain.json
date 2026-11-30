@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-listen-mountain",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest najwyższa góra Hiszpanii według Sofíi?",
+  "explanation": "El más alto de España es el Teide, en Tenerife.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Teide na Teneryfie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mulhacén w Sierra Nevada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aneto w Pirenejach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-gap-isimo",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy na -ísimo.",
+  "explanation": "Rico → riquísimo; largo → larguísimo; caro → carísimo.",
+  "configuration": {
+    "text": "El cochinillo estaba ___ (rico), el viaje fue ___ (largo) y el hotel era ___ (caro).",
+    "gaps": [
+      {
+        "accepted": ["riquísimo"]
+      },
+      {
+        "accepted": ["larguísimo"]
+      },
+      {
+        "accepted": ["carísimo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-mc-lo",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "„Najlepsze w podróży było morze.” Co wybierasz?",
+  "explanation": "Lo mejor + de + rzeczownik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo mejor del viaje fue el mar."
+      },
+      {
+        "id": "opt-b",
+        "text": "El mejor del viaje fue el mar."
+      },
+      {
+        "id": "opt-c",
+        "text": "La mejor del viaje fue el mar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-listen-botin",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: z którego roku jest restauracja Botín?",
+  "explanation": "Es el Botín, de 1725.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z 1725."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z 1825."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z 1625."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

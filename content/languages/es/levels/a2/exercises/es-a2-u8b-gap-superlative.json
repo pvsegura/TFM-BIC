@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-gap-superlative",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij stopień najwyższy.",
+  "explanation": "Rodzajnik + (rzeczownik) + más + przymiotnik + de.",
+  "configuration": {
+    "text": "El Teide es la montaña ___ alta ___ España. El Botín es el restaurante más antiguo ___ mundo.",
+    "gaps": [
+      {
+        "accepted": ["más"]
+      },
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["del"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

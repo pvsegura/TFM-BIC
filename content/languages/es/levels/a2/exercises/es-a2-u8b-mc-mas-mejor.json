@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-mc-mas-mejor",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Mejor nie łączy się z más.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es el mejor restaurante de la ciudad."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es el más mejor restaurante de la ciudad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es el más bueno restaurante de la ciudad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

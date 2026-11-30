@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 85,
+  "unit": 8,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 8B. Lo mejor de España — rekordy i najlepsze rzeczy",
+  "description": "Grasz w quiz o Hiszpanii i mówisz o rekordach: ¿cuál es la montaña más alta de España?, el río más largo, el restaurante más antiguo del mundo, uno de los platos más famosos, la paella está riquísima, lo mejor de Valencia es… — stopień najwyższy, -ísimo i lo más.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Quiz w barze" },
+    {
+      "type": "explanation",
+      "text": "W czwartki w barze na rogu odbywa się quiz. Ola, Piotr, Sofía i Javier grają w jednej drużynie. Prowadzący zadaje pytania o Hiszpanię. Za pierwszym razem posłuchaj, jakie są pytania. Za drugim zapisz odpowiedzi drużyny i to, które były dobre, a które złe. Za trzecim wyłap stopień najwyższy: el/la más… de, el mejor, uno de los más…, -ísimo."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u8-quiz.png",
+      "alt": "Czworo przyjaciół siedzi przy stoliku w barze i wesoło naradza się nad kartką z odpowiedziami podczas quizu."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Presentador",
+          "text": "Pregunta número cinco: ¿cuál es la montaña más alta de España?",
+          "translation": "Pytanie numer pięć: jaka jest najwyższa góra Hiszpanii?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¿El Mulhacén? Está en Sierra Nevada, ¿no?",
+          "translation": "Mulhacén? Jest w Sierra Nevada, prawda?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "No, el Mulhacén es el más alto de la península. El más alto de España es el Teide, en Tenerife.",
+          "translation": "Nie, Mulhacén jest najwyższy na półwyspie. Najwyższy w Hiszpanii jest Teide, na Teneryfie."
+        },
+        { "speaker": "Ola", "text": "¡Apunta el Teide!", "translation": "Zapisz Teide!" },
+        {
+          "speaker": "Presentador",
+          "text": "Pregunta seis: ¿cuál es el río más largo que está completamente en España?",
+          "translation": "Pytanie szóste: jaka jest najdłuższa rzeka, która w całości płynie przez Hiszpanię?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "¡Es una trampa! El Tajo es el más largo, pero termina en Portugal. Así que es el Ebro.",
+          "translation": "To pułapka! Tag jest najdłuższy, ale kończy się w Portugalii. Więc to Ebro."
+        },
+        {
+          "speaker": "Presentador",
+          "text": "Pregunta siete: ¿dónde está el restaurante más antiguo del mundo, según el libro Guinness?",
+          "translation": "Pytanie siódme: gdzie jest najstarsza restauracja na świecie według Księgi Guinnessa?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡En Madrid! Es el Botín, de 1725. Fui el año pasado: el cochinillo estaba riquísimo.",
+          "translation": "W Madrycie! To Botín, z 1725 roku. Byłam tam w zeszłym roku: prosię było przepyszne."
+        },
+        {
+          "speaker": "Presentador",
+          "text": "Y la última: ¿cuál es el plato español más famoso del mundo?",
+          "translation": "I ostatnie: jaka jest najsłynniejsza hiszpańska potrawa na świecie?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "La paella, claro. Es uno de los platos más conocidos de Europa.",
+          "translation": "Paella, oczywiście. To jedna z najbardziej znanych potraw w Europie."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Y la mejor paella es la de Valencia, ¿verdad?",
+          "translation": "A najlepsza paella jest walencka, prawda?"
+        },
+        {
+          "speaker": "Sofía",
+          "text": "Lo mejor de Valencia es la paella… y la gente, ¡claro!",
+          "translation": "Najlepsze w Walencji jest paella… i ludzie, oczywiście!"
+        },
+        {
+          "speaker": "Presentador",
+          "text": "¡Y el equipo ganador de esta noche es… «Los Más Listos»!",
+          "translation": "A zwycięską drużyną tego wieczoru jest… „Najmądrzejsi”!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "¡Somos nosotros! ¡Es el mejor día de la semana!",
+          "translation": "To my! To najlepszy dzień tygodnia!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Geografia i rekordy" },
+    {
+      "type": "table",
+      "caption": "Geografia",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["la montaña / el pico", "góra / szczyt", "la sierra", "pasmo górskie"],
+        ["el río", "rzeka", "el lago", "jezioro"],
+        ["la isla", "wyspa", "la península", "półwysep"],
+        ["la costa", "wybrzeże", "el desierto", "pustynia"],
+        ["alto / bajo", "wysoki / niski", "largo / corto", "długi / krótki"],
+        ["antiguo / moderno", "stary, dawny / nowoczesny", "famoso / conocido", "słynny / znany"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Rekordy i opinie",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["el más alto de España", "najwyższy w Hiszpanii"],
+        ["el mejor / el peor", "najlepszy / najgorszy"],
+        ["uno de los más famosos", "jeden z najsłynniejszych"],
+        ["riquísimo / carísimo / larguísimo", "przepyszny / strasznie drogi / bardzo długi"],
+        ["lo más bonito / lo mejor de…", "najpiękniejsze / najlepsze w…"],
+        ["el récord", "rekord"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — PENÍNSULA to łacińskie paene insula, „prawie wyspa”: ląd otoczony wodą prawie ze wszystkich stron, jak Półwysep Iberyjski. SIERRA znaczy też „piła”: ostre szczyty gór wyglądają jak zęby piły. DESIERTO to „opuszczony” (od desertar — zdezerterować): miejsce, z którego wszyscy uciekli. A COCHINILLO to małe cochino, prosię — w Segowii i w Madrycie pieczone w piecu opalanym drewnem."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Stopień najwyższy: el más… de, el mejor, uno de los…, -ísimo, lo más"
+    },
+    {
+      "type": "explanation",
+      "text": "Stopień najwyższy tworzysz, dodając rodzajnik określony: el / la / los / las (+ rzeczownik) + más + przymiotnik. El Teide es la montaña más alta de España. El Ebro es el río más largo. Miejsce lub grupę, w której coś jest „naj”, wprowadza de: el más alto de España, el restaurante más antiguo del mundo, la mejor de la clase."
+    },
+    {
+      "type": "comparison",
+      "source": "Teide to najwyższa góra w Hiszpanii. Najstarsza restauracja na świecie.",
+      "target": "El Teide es la montaña más alta de España. El restaurante más antiguo del mundo.",
+      "note": "Polski ma osobną formę z naj- (najwyższy). Hiszpański: rodzajnik + más + przymiotnik. A polskie „w Hiszpanii”, „na świecie” po stopniu najwyższym to de España, del mundo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "La montaña más alta en España. / El restaurante más antiguo en el mundo.",
+      "right": "La montaña más alta de España. / El restaurante más antiguo del mundo.",
+      "explanation": "Po stopniu najwyższym grupa albo miejsce idą z de, nie z en."
+    },
+    {
+      "type": "explanation",
+      "text": "Formy nieregularne znasz z jednostki 8A: el mejor, la mejor (najlepszy), el peor (najgorszy), el mayor, el menor (najstarszy, najmłodszy). Zwykle stoją przed rzeczownikiem: la mejor paella, el peor día, mi hermano mayor. Uno de los / una de las + rzeczownik w liczbie mnogiej + más… (jeden z najbardziej…): Es uno de los platos más conocidos de Europa."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Es el más mejor restaurante. / Es una de las ciudad más antigua.",
+      "right": "Es el mejor restaurante. / Es una de las ciudades más antiguas.",
+      "explanation": "Mejor nie łączy się z más. Po uno de los / una de las rzeczownik i przymiotnik są w liczbie mnogiej."
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy chcesz powiedzieć „bardzo, bardzo” bez porównywania z innymi, dodajesz do przymiotnika końcówkę -ísimo / -ísima: rico → riquísimo (przepyszny), caro → carísimo, grande → grandísimo, fácil → facilísimo. Uwaga na pisownię: c → qu (rico → riquísimo), g → gu (largo → larguísimo), z → c (feliz → felicísimo). To mocniejsze niż muy rico, ale nie łączy się z muy."
+    },
+    {
+      "type": "table",
+      "caption": "-ísimo",
+      "columns": ["Przymiotnik", "-ísimo", "Pisownia", "Polski"],
+      "rows": [
+        ["rico", "riquísimo", "c → qu", "przepyszny"],
+        ["largo", "larguísimo", "g → gu", "bardzo długi"],
+        ["caro", "carísimo", "—", "strasznie drogi"],
+        ["guapo", "guapísimo", "—", "bardzo przystojny"],
+        ["fácil", "facilísimo", "bez tildy w fácil", "bardzo łatwy"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "La paella estaba muy riquísima. / Es un río muy larguísimo.",
+      "right": "La paella estaba riquísima. / Es un río larguísimo.",
+      "explanation": "-ísimo już znaczy „bardzo”. Nie dodawaj muy."
+    },
+    {
+      "type": "explanation",
+      "text": "Lo + más / mejor / peor + przymiotnik albo samo lo mejor / lo peor znaczy „to, co najbardziej…, najlepsze w…”: Lo mejor de Valencia es la paella. Lo más bonito del viaje fue el mar. Lo peor fue el calor. Rodzaj nijaki lo odnosi się do „rzeczy” albo „aspektu”, nie do konkretnego rzeczownika."
+    },
+    { "type": "section", "phase": "sound", "title": "Akcent w -ísimo: ri-QUÍ-si-mo" },
+    {
+      "type": "explanation",
+      "text": "W formach na -ísimo akcent zawsze pada na í i zawsze piszesz tildę: ri-QUÍ-si-mo, ca-RÍ-si-mo, lar-GUÍ-si-mo, fa-ci-LÍ-si-mo. To akcent na trzecią sylabę od końca, więc Polak musi go „przesunąć” w stosunku do polskiego nawyku. Słowa tracą też swój pierwotny akcent: FÁ-cil, ale fa-ci-LÍ-si-mo — dlatego facilísimo ma tildę na drugim i, a nie na a."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Słowo", "Sylaby", "Akcent"],
+      "rows": [
+        ["riquísimo", "ri-quí-si-mo", "na QUÍ"],
+        ["carísimo", "ca-rí-si-mo", "na RÍ"],
+        ["larguísimo", "lar-guí-si-mo", "na GUÍ (u nieme)"],
+        ["facilísimo", "fa-ci-lí-si-mo", "na LÍ (nie na FÁ)"],
+        ["buenísimo", "bue-ní-si-mo", "na NÍ"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Hiszpańskie rekordy" },
+    {
+      "type": "reading",
+      "title": "España en cinco récords",
+      "paragraphs": [
+        "El Teide, en Tenerife, es la montaña más alta de España: mide 3715 metros. Es un volcán y su parque nacional es uno de los más visitados del país. Desde arriba, en un día claro, se ven otras islas de Canarias.",
+        "El Tajo es el río más largo de la península ibérica: tiene más de mil kilómetros, pero los últimos kilómetros están en Portugal, donde termina en Lisboa. El río más largo que está completamente en España es el Ebro.",
+        "En Madrid está el restaurante más antiguo del mundo según el libro Guinness: Sobrino de Botín, abierto en 1725. Su horno de leña lleva casi trescientos años funcionando.",
+        "El español es una de las lenguas más habladas del mundo: tiene unos quinientos millones de hablantes nativos, más que el inglés como lengua materna. ¡Y tú ya eres uno de los millones de personas que lo estudian!"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Teide (3715 m) na Teneryfie to najwyższy szczyt Hiszpanii i jeden z najwyższych wulkanów na wyspach Atlantyku. Najwyższy szczyt Półwyspu Iberyjskiego to Mulhacén (3479 m) w Sierra Nevada, niedaleko Granady.",
+        "Quizy w barach (los concursos de preguntas, el trivial) są w Hiszpanii coraz popularniejsze, zwłaszcza w tygodniu wieczorem. Drużyny wymyślają sobie zabawne nazwy, a nagrodą jest zwykle kolacja albo kolejka napojów.",
+        "Sobrino de Botín w Madrycie, otwarty w 1725 roku, jest w Księdze Rekordów Guinnessa jako najstarsza restauracja na świecie, która działa nieprzerwanie. Słynie z pieczonego prosięcia (cochinillo) i jagnięciny z pieca opalanego drewnem.",
+        "Hiszpański jest jednym z najczęściej używanych języków świata: według Instituto Cervantes ma około pięciuset milionów rodzimych użytkowników, większość w Ameryce Łacińskiej. Meksyk jest krajem z największą liczbą osób mówiących po hiszpańsku."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: twój quiz" },
+    {
+      "type": "mission",
+      "title": "Przygotuj quiz o swoim kraju",
+      "steps": [
+        "Napisz pięć pytań quizowych o Polsce w stopniu najwyższym: ¿Cuál es el río más largo de Polonia? ¿Cuál es la ciudad más antigua…?",
+        "Odpowiedz na nie pełnymi zdaniami z de: El Vístula es el río más largo de Polonia.",
+        "Dodaj dwa zdania z uno de los / una de las + liczba mnoga.",
+        "Opisz trzy rzeczy z -ísimo: los pierogi están riquísimos, el invierno es larguísimo…",
+        "Powiedz, co jest najlepsze i najgorsze w twoim mieście: Lo mejor de… es…, lo peor es…",
+        "Nagraj quiz i sprawdź akcent w formach na -ísimo."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Cuál es la montaña más alta de España?",
+          "translation": "Jaka jest najwyższa góra Hiszpanii?"
+        },
+        {
+          "text": "El Teide es el más alto de España.",
+          "translation": "Teide jest najwyższy w Hiszpanii."
+        },
+        {
+          "text": "Es el restaurante más antiguo del mundo.",
+          "translation": "To najstarsza restauracja na świecie."
+        },
+        {
+          "text": "Es uno de los platos más conocidos de Europa.",
+          "translation": "To jedna z najbardziej znanych potraw w Europie."
+        },
+        {
+          "text": "La mejor paella es la de Valencia.",
+          "translation": "Najlepsza paella jest walencka."
+        },
+        { "text": "El cochinillo estaba riquísimo.", "translation": "Prosię było przepyszne." },
+        {
+          "text": "Lo mejor de Valencia es la gente.",
+          "translation": "Najlepsi w Walencji są ludzie."
+        },
+        { "text": "¡Es el mejor día de la semana!", "translation": "To najlepszy dzień tygodnia!" }
+      ],
+      "canDo": [
+        "utworzyć stopień najwyższy: el / la más… de",
+        "użyć el mejor, el peor, el mayor, el menor",
+        "powiedzieć „jeden z najbardziej…”: uno de los / una de las + liczba mnoga",
+        "wzmocnić przymiotnik końcówką -ísimo i zapisać ją poprawnie",
+        "mówić o tym, co najlepsze i najgorsze: lo mejor, lo peor, lo más…",
+        "zadawać i odpowiadać na pytania quizowe o geografii i rekordach"
+      ]
+    }
+  ]
+}

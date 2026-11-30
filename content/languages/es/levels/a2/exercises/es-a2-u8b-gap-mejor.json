@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-gap-mejor",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij mejor albo peor.",
+  "explanation": "El mejor = najlepszy; el peor = najgorszy.",
+  "configuration": {
+    "text": "La ___ paella es la de Valencia. Ayer fue el ___ día del año: llovió y perdí el tren.",
+    "gaps": [
+      {
+        "accepted": ["mejor"]
+      },
+      {
+        "accepted": ["peor"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

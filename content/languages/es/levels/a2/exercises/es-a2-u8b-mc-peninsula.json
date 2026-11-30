@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8b-mc-peninsula",
+  "lessonId": "es-a2-unit-8-records",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Co dosłownie znaczy península?",
+  "explanation": "Z łaciny paene insula — prawie wyspa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prawie wyspa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mała wyspa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Długie wybrzeże."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
