@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-mc-najbardziej",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«El plato más conocido.» ¿Qué eliges?",
+  "explanation": "Adjetivo de comparativo con bardziej → najbardziej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "najbardziej znane danie"
+      },
+      {
+        "id": "opt-b",
+        "text": "najznańsze danie"
+      },
+      {
+        "id": "opt-c",
+        "text": "bardziej znane danie najbardziej"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

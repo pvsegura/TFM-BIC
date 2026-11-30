@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-mc-ruskie",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué llevan los pierogi ruskie?",
+  "explanation": "Patata, queso fresco y cebolla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Patata y queso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Carne y repollo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fruta y nata."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

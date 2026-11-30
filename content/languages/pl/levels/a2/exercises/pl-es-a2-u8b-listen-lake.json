@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-listen-lake",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál es el lago más grande de Polonia?",
+  "explanation": "Najdłuższy jest Jeziorak, ale największe są Śniardwy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El Śniardwy."
+      },
+      {
+        "id": "opt-b",
+        "text": "El Jeziorak."
+      },
+      {
+        "id": "opt-c",
+        "text": "El Morskie Oko."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

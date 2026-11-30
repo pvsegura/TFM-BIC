@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-listen-copernicus",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién estudió en la Universidad Jagellónica según Lucía?",
+  "explanation": "Studiował tam Kopernik!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Copérnico."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chopin."
+      },
+      {
+        "id": "opt-c",
+        "text": "Skłodowska-Curie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

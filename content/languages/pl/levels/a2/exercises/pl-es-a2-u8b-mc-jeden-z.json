@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-mc-jeden-z",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Es uno de los polacos más famosos.» ¿Qué eliges?",
+  "explanation": "Jeden z + genitivo plural: najsławniejszych Polaków.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To jeden z najsławniejszych Polaków."
+      },
+      {
+        "id": "opt-b",
+        "text": "To jeden z najsławniejsi Polacy."
+      },
+      {
+        "id": "opt-c",
+        "text": "To jeden najsławniejszy Polak."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

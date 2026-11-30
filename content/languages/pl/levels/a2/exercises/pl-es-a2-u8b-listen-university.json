@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-listen-university",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué año es la Universidad Jagellónica?",
+  "explanation": "Uniwersytet Jagielloński w Krakowie, z 1364 roku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De 1364."
+      },
+      {
+        "id": "opt-b",
+        "text": "De 1564."
+      },
+      {
+        "id": "opt-c",
+        "text": "De 1946."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

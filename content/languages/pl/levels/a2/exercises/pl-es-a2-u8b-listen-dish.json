@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-listen-dish",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pierogi le gustan más a Kasia?",
+  "explanation": "Najbardziej lubię ruskie, z ziemniakami i serem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los ruskie, con patata y queso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Los de carne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los de fresa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

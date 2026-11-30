@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8b-gap-naj",
+  "lessonId": "pl-es-a2-unit-8-records",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el superlativo.",
+  "explanation": "Naj- + comparativo: najdłuższa, największe, najstarszy.",
+  "configuration": {
+    "text": "Wisła to ___ (długi) rzeka w Polsce. Śniardwy to ___ (duży) jezioro. UJ to ___ (stary) uniwersytet.",
+    "gaps": [
+      {
+        "accepted": ["najdłuższa"]
+      },
+      {
+        "accepted": ["największe"]
+      },
+      {
+        "accepted": ["najstarszy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
