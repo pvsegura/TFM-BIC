@@ -278,7 +278,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     una. Foto compartida del usuario `a2-u6-interview.png`.
   - Unidad 6B y repaso 4–6 escritos en los dos: `es-a2-unit-6-office` (order 65, teléfono, estar + gerundio, correo formal
     con dos puntos) y `pl-es-a2-unit-6-office` (order 1065, teléfono, presente + właśnie, correo formal con coma), 37 cada
-    una; repasos `es-a2-r46-*` y `pl-es-a2-r46-*`, 24 cada uno. Foto compartida `a2-u6-office.png` **pendiente**.
+    una; repasos `es-a2-r46-*` y `pl-es-a2-r46-*`, 24 cada uno. Foto compartida del usuario `a2-u6-office.png`.
     Nota: el validador no admite saltos de línea en los textos; usar « / ».
   - Siguiente: unidad 7A (regalos: pronombres de objeto / dativo en polaco).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
