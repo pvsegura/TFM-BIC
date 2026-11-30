@@ -288,7 +288,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Foto compartida del usuario `a2-u7-exchange.png`.
   - Unidad 8A escrita en los dos: `es-a2-unit-8-compare` (order 80, más/menos… que, tan/tanto… como, mejor/peor, más de) y
     `pl-es-a2-unit-8-compare` (order 1080, -szy/-ejszy/bardziej, niż/od, tak samo… jak, alternancias), 37 cada una.
-    Foto compartida `a2-u8-compare.png` **pendiente**.
+    Foto compartida del usuario `a2-u8-compare.png`.
   - Siguiente: unidad 8B (lo mejor de España / Polski: superlativos).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
