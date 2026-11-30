@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-coraz",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9960,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con el genitivo.",
+  "explanation": "Coraz więcej / mniej + genitivo.",
+  "configuration": {
+    "text": "Jest coraz więcej ___ (turyści) i coraz mniej ___ (sklepy).",
+    "gaps": [
+      {
+        "accepted": ["turystów"]
+      },
+      {
+        "accepted": ["sklepów"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

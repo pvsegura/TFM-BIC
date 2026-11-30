@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-phone",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Un cliente pide hablar con el director. ¿Qué dices primero?",
+  "explanation": "Lo educado es preguntar con quién se habla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z kim rozmawiam?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kim jesteś?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czego pan chce?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

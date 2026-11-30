@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-umiec",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Sé nadar, pero hoy no puedo.» ¿Qué eliges?",
+  "explanation": "Umieć = saber hacer; móc = poder.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Umiem pływać, ale dziś nie mogę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mogę pływać, ale dziś nie umiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umiem pływać, ale dziś nie umiem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

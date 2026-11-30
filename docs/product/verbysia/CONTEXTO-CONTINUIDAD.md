@@ -276,7 +276,11 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 6A escrita en los dos: `es-a2-unit-6-job-interview` (order 60, desde / desde hace, llevar + gerundio, saber/poder)
     y `pl-es-a2-unit-6-job-interview` (order 1060, być + instrumental, jako + nominativo, od + genitivo, umieć/móc), 37 cada
     una. Foto compartida del usuario `a2-u6-interview.png`.
-  - Siguiente: unidad 6B (en la oficina: correos y llamadas) + repaso 4–6.
+  - Unidad 6B y repaso 4–6 escritos en los dos: `es-a2-unit-6-office` (order 65, teléfono, estar + gerundio, correo formal
+    con dos puntos) y `pl-es-a2-unit-6-office` (order 1065, teléfono, presente + właśnie, correo formal con coma), 37 cada
+    una; repasos `es-a2-r46-*` y `pl-es-a2-r46-*`, 24 cada uno. Foto compartida `a2-u6-office.png` **pendiente**.
+    Nota: el validador no admite saltos de línea en los textos; usar « / ».
+  - Siguiente: unidad 7A (regalos: pronombres de objeto / dativo en polaco).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

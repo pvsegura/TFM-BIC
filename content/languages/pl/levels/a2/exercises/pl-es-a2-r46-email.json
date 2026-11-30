@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-email",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. ¿Qué inicio de correo formal es correcto en polaco?",
+  "explanation": "Coma y minúscula.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szanowny Panie, / piszę w sprawie rezerwacji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szanowny Panie: / Piszę w sprawie rezerwacji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Drogi Panie: / Piszę w sprawie rezerwacji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

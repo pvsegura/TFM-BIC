@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-story",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa la historia: fondo imperfectivo, hechos perfectivos (habla una mujer).",
+  "explanation": "Było (fondo), robiłam (en curso), zgubiłam / podszedł (hechos).",
+  "configuration": {
+    "text": "___ (być) bardzo zimno. Kiedy ___ (robić) zdjęcia, ___ (zgubić) portfel. Nagle ___ (podejść) strażnik.",
+    "gaps": [
+      {
+        "accepted": ["Było"]
+      },
+      {
+        "accepted": ["robiłam"]
+      },
+      {
+        "accepted": ["zgubiłam"]
+      },
+      {
+        "accepted": ["podszedł"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

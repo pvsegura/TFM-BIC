@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-brakuje",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con el genitivo después de brakuje.",
+  "explanation": "Brakuje + genitivo.",
+  "configuration": {
+    "text": "Brakuje jednego ___ (ręcznik) i dwóch ___ (poduszki).",
+    "gaps": [
+      {
+        "accepted": ["ręcznika"]
+      },
+      {
+        "accepted": ["poduszek"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

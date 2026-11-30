@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-habit",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9930,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Todos los domingos íbamos a casa de la abuela» (a pie, grupo con hombres).",
+  "explanation": "Costumbre a pie → chodzić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co niedzielę chodziliśmy do babci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Co niedzielę szliśmy do babci."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co niedzielę poszliśmy do babci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

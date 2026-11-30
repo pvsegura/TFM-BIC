@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r46-then-now",
+  "lessonId": "pl-es-a2-unit-6-office",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9940,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa: kiedyś + pasado, teraz + presente (habla un hombre).",
+  "explanation": "Kiedyś pracowałem; teraz pracuję.",
+  "configuration": {
+    "text": "Kiedyś ___ (pracować) w banku, a teraz ___ (pracować) w hotelu.",
+    "gaps": [
+      {
+        "accepted": ["pracowałem"]
+      },
+      {
+        "accepted": ["pracuję"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
