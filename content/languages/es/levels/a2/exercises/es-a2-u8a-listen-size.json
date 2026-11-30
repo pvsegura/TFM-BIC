@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-listen-size",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ilu mieszkańców ma Madryt według Oli?",
+  "explanation": "Tiene más de tres millones de habitantes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ponad trzy miliony."
+      },
+      {
+        "id": "opt-b",
+        "text": "Około miliona."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mniej niż milion."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

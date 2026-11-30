@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-sound-choice",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jaka jest melodia pytania ¿Madrid o Valencia??",
+  "explanation": "Wznosząca na pierwszej opcji, opadająca na drugiej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W górę na Madrid, w dół na Valencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "W górę na obu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Płaska."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

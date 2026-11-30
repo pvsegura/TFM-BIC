@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-listen-cousin",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile płaci kuzynka Oli za mieszkanie w Madrycie?",
+  "explanation": "Mi prima paga el doble que yo por un piso más pequeño.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwa razy więcej niż Ola, za mniejsze mieszkanie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tyle samo co Ola."
+      },
+      {
+        "id": "opt-c",
+        "text": "Połowę tego, co Ola."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

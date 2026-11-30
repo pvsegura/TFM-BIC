@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-gap-de",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij de albo que.",
+  "explanation": "Przed liczbą → de; porównanie dwóch rzeczy → que.",
+  "configuration": {
+    "text": "Madrid tiene más ___ tres millones de habitantes y es más grande ___ Valencia. Tardo menos ___ una hora.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["que"]
+      },
+      {
+        "accepted": ["de"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-mc-como",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "W porównaniu równości: tan… como.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es tan caro como Barcelona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es tan caro que Barcelona."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es tanto caro como Barcelona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

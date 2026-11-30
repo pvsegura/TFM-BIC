@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-mc-compartir",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy compartir piso?",
+  "explanation": "Mieszkać z innymi osobami we wspólnym mieszkaniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzielić mieszkanie z innymi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupić mieszkanie na spółkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sprzedać mieszkanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

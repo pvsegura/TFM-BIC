@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-listen-offer",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Piotr prosi Olę o radę?",
+  "explanation": "Me han ofrecido un trabajo en un hotel de Madrid.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dostał propozycję pracy w Madrycie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szuka mieszkania w Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chce wrócić do Krakowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

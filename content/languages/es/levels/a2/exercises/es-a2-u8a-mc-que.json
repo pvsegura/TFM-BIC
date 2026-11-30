@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-mc-que",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Madryt jest większy od Walencji.” Co wybierasz?",
+  "explanation": "W porównaniu zawsze que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Madrid es más grande que Valencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Madrid es más grande de Valencia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Madrid es más grande como Valencia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

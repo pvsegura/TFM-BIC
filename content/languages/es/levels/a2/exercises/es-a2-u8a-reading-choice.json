@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-reading-choice",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co w końcu wybrała para?",
+  "explanation": "Al final elegimos la casa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dom na przedmieściach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mieszkanie w centrum."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszkanie dzielone z przyjaciółmi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

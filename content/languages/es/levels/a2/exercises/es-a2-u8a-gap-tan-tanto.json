@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-gap-tan-tanto",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij tan, tanto, tanta, tantos albo tantas.",
+  "explanation": "Tan + przymiotnik; tanto/a/os/as + rzeczownik (zgodny).",
+  "configuration": {
+    "text": "Valencia es ___ bonita como Madrid. Aquí hay ___ parques como allí, ___ gente como en Cracovia y ___ playas como en Alicante.",
+    "gaps": [
+      {
+        "accepted": ["tan"]
+      },
+      {
+        "accepted": ["tantos"]
+      },
+      {
+        "accepted": ["tanta"]
+      },
+      {
+        "accepted": ["tantas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-mc-alquiler",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co to jest el alquiler?",
+  "explanation": "Czynsz za wynajem mieszkania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czynsz za wynajem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupno mieszkania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Opłata za prąd."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

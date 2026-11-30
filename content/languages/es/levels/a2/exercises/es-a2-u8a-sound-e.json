@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-sound-e",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Dlaczego estresante zaczyna się od e?",
+  "explanation": "Żadne hiszpańskie słowo nie zaczyna się od st-, więc dodaje się e: estrés, España.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo hiszpańskie słowa nie zaczynają się od st-."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo to inne słowo niż stres."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przez przypadek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

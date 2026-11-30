@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-culture-altitude",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: dlaczego zimy w Madrycie są chłodniejsze niż w Walencji?",
+  "explanation": "Madryt leży na płaskowyżu, około 650 m nad morzem, z dala od wybrzeża.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo leży wysoko, z dala od morza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo leży nad oceanem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo jest na północy kraju."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

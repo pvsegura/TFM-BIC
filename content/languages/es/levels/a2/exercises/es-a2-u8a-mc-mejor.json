@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-mc-mejor",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Bueno → mejor, bez más.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Este restaurante es mejor que el otro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Este restaurante es más bueno que el otro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Este restaurante es más mejor que el otro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

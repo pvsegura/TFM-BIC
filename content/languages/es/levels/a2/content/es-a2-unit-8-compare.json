@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 80,
+  "unit": 8,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 8A. ¿Dónde se vive mejor? — porównujesz miasta",
+  "description": "Porównujesz miasta, mieszkania i styl życia: Madrid es más grande que Valencia, los pisos son más caros, Valencia no es tan cara como Madrid, hay tantos museos como…, aquí se vive mejor, tiene más de tres millones de habitantes — stopień wyższy i porównania równości.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Madryt czy Walencja?" },
+    {
+      "type": "explanation",
+      "text": "Piotr dostał propozycję pracy w hotelu w Madrycie i nie wie, czy się przeprowadzić. Pyta Olę o radę przy kawie. Za pierwszym razem posłuchaj, jakie zalety ma Madryt, a jakie Walencja. Za drugim zapisz, co mówią o mieszkaniach, pogodzie i życiu kulturalnym. Za trzecim wyłap porównania: más… que, menos… que, tan… como, tanto… como, mejor, peor, más de."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u8-compare.png",
+      "alt": "Dwoje młodych przyjaciół rozmawia przy kawie na tarasie kawiarni w dużym mieście; chłopak pokazuje coś na telefonie."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Piotr",
+          "text": "Ola, necesito tu consejo. Me han ofrecido un trabajo en un hotel de Madrid. ¿Qué hago?",
+          "translation": "Ola, potrzebuję twojej rady. Zaproponowali mi pracę w hotelu w Madrycie. Co mam zrobić?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Qué bien! Bueno, Madrid es mucho más grande que Valencia: tiene más de tres millones de habitantes.",
+          "translation": "Super! No cóż, Madryt jest dużo większy od Walencji: ma ponad trzy miliony mieszkańców."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Sí, y hay más trabajo y más vida cultural. Hay muchos más museos y teatros que aquí.",
+          "translation": "Tak, i jest więcej pracy i więcej życia kulturalnego. Jest dużo więcej muzeów i teatrów niż tutaj."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Pero los pisos son más caros. Mi prima paga el doble que yo por un piso más pequeño.",
+          "translation": "Ale mieszkania są droższe. Moja kuzynka płaci dwa razy więcej niż ja za mniejsze mieszkanie."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¿El doble? Bueno, el sueldo también es mejor que aquí.",
+          "translation": "Dwa razy więcej? No ale pensja też jest lepsza niż tutaj."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Puede ser. Pero en Madrid no hay mar, y el clima es peor: en verano hace más calor y en invierno hace más frío.",
+          "translation": "Może. Ale w Madrycie nie ma morza, a klimat jest gorszy: latem jest goręcej, a zimą zimniej."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Eso es verdad. Valencia es más tranquila y menos estresante.",
+          "translation": "To prawda. Walencja jest spokojniejsza i mniej stresująca."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Y aquí tienes la playa a veinte minutos en bici. En Madrid tardas casi una hora en metro en ir de un lado a otro.",
+          "translation": "A tutaj masz plażę dwadzieścia minut rowerem. W Madrycie jedziesz prawie godzinę metrem z jednego końca na drugi."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Pero el metro de Madrid es muy bueno, ¿no?",
+          "translation": "Ale metro w Madrycie jest bardzo dobre, prawda?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, es muy bueno. Pero Valencia también tiene buen transporte, y es tan bonita como Madrid… o más.",
+          "translation": "Tak, jest bardzo dobre. Ale Walencja też ma dobrą komunikację i jest tak samo piękna jak Madryt… albo bardziej."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Ja, ja, no eres objetiva. ¿Y la gente?",
+          "translation": "Ha, ha, nie jesteś obiektywna. A ludzie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "La gente es igual de simpática en las dos ciudades. Pero aquí tienes tantos amigos como en Cracovia… ¡y a mí!",
+          "translation": "Ludzie są tak samo sympatyczni w obu miastach. Ale tutaj masz tylu przyjaciół co w Krakowie… i mnie!"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Eso es lo más importante. Bueno, voy a pensarlo un poco más.",
+          "translation": "To najważniejsze. Dobra, jeszcze to przemyślę."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Miasto i jakość życia" },
+    {
+      "type": "table",
+      "caption": "Cechy miasta",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["grande / pequeño", "duży / mały", "caro / barato", "drogi / tani"],
+        [
+          "tranquilo / ruidoso",
+          "spokojny / hałaśliwy",
+          "seguro / peligroso",
+          "bezpieczny / niebezpieczny"
+        ],
+        ["moderno / antiguo", "nowoczesny / stary, zabytkowy", "limpio / sucio", "czysty / brudny"],
+        [
+          "estresante / relajado",
+          "stresujący / zrelaksowany",
+          "verde (con parques)",
+          "zielony (z parkami)"
+        ],
+        ["el clima", "klimat", "la vida cultural", "życie kulturalne"],
+        ["el alquiler", "czynsz (najem)", "los habitantes", "mieszkańcy"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Ile? Jak bardzo?",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["mucho más / mucho menos", "dużo więcej / dużo mniej"],
+        ["un poco más grande", "trochę większy"],
+        ["el doble / la mitad", "dwa razy więcej / połowa"],
+        ["más de tres millones", "ponad trzy miliony"],
+        ["menos de una hora", "mniej niż godzinę"],
+        ["igual de… que", "tak samo… jak"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — ALQUILER pochodzi z arabskiego (al-kirā’, „opłata za najem”), jak wiele słów na al-. MITAD (połowa) pochodzi od łacińskiego medietas — „środek”, jak w polskich słowach „mediana” czy „medium”. EL DOBLE brzmi jak „dubel”: dwa razy tyle. A ESTRESANTE to angielskie „stress” w hiszpańskim przebraniu — z dodanym e na początku, bo żadne hiszpańskie słowo nie zaczyna się od st-: estrés, estudio, España."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Más / menos… que, tan… como, tanto… como, mejor i peor"
+    },
+    {
+      "type": "explanation",
+      "text": "Stopień wyższy po hiszpańsku tworzysz opisowo: más + przymiotnik + que (bardziej… niż) albo menos + przymiotnik + que (mniej… niż). Madrid es más grande que Valencia. Valencia es menos estresante que Madrid. Przymiotnik zgadza się z rzeczownikiem: los pisos son más caros. Tak samo z przysłówkami (más rápido, menos lejos) i z rzeczownikami (más trabajo, menos tiempo)."
+    },
+    {
+      "type": "comparison",
+      "source": "Madryt jest większy od Walencji / niż Walencja. Mieszkania są droższe.",
+      "target": "Madrid es más grande que Valencia. Los pisos son más caros.",
+      "note": "Polski ma osobne formy stopnia wyższego (większy, droższy) i dwa sposoby porównania (od + dopełniacz, niż). Hiszpański używa más + przymiotnik i zawsze que."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Madrid es más grande de Valencia. / Madrid es más grande como Valencia.",
+      "right": "Madrid es más grande que Valencia.",
+      "explanation": "Polskie „od” i „niż” w porównaniu to zawsze que. De pojawia się tylko przed liczbami: más de tres millones."
+    },
+    {
+      "type": "explanation",
+      "text": "Cztery przymiotniki mają formy nieregularne: bueno → mejor (lepszy), malo → peor (gorszy), grande → mayor (starszy; też „większy” w znaczeniu ważności), pequeño → menor (młodszy). Przysłówki: bien → mejor (lepiej), mal → peor (gorzej). Do rozmiaru zwykle mówi się más grande, más pequeño, a mayor i menor — o wieku: mi hermano mayor (mój starszy brat)."
+    },
+    {
+      "type": "table",
+      "caption": "Formy nieregularne",
+      "columns": ["Bazowa", "Stopień wyższy", "Przykład", "Polski"],
+      "rows": [
+        [
+          "bueno / bien",
+          "mejor",
+          "El sueldo es mejor. Aquí se vive mejor.",
+          "Pensja jest lepsza. Tu się lepiej żyje."
+        ],
+        ["malo / mal", "peor", "El clima es peor.", "Klimat jest gorszy."],
+        [
+          "grande (wiek)",
+          "mayor",
+          "Mi hermana es mayor que yo.",
+          "Moja siostra jest starsza ode mnie."
+        ],
+        [
+          "pequeño (wiek)",
+          "menor",
+          "Soy dos años menor que él.",
+          "Jestem dwa lata młodszy od niego."
+        ],
+        [
+          "mucho / poco",
+          "más / menos",
+          "Hay más trabajo y menos estrés.",
+          "Jest więcej pracy i mniej stresu."
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "El sueldo es más bueno. / El clima es más mejor.",
+      "right": "El sueldo es mejor. / El clima es mucho mejor.",
+      "explanation": "Bueno → mejor, malo → peor, bez más. Mejor już jest stopniem wyższym; żeby go wzmocnić, mów mucho mejor."
+    },
+    {
+      "type": "explanation",
+      "text": "Równość. Z przymiotnikiem lub przysłówkiem: tan + przymiotnik + como (tak… jak): Valencia es tan bonita como Madrid. Ze rzeczownikiem: tanto / tanta / tantos / tantas + rzeczownik + como (tyle… co), zgodne z rzeczownikiem: tantos amigos como, tanta gente como. Z czasownikiem: trabajo tanto como tú. Potocznie też igual de + przymiotnik + que: La gente es igual de simpática."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Es tan bonita que Madrid. / Tengo tan amigos como tú. / Tengo tantos amigas como tú.",
+      "right": "Es tan bonita como Madrid. / Tengo tantos amigos como tú. / Tengo tantas amigas como tú.",
+      "explanation": "Tan stoi przed przymiotnikiem, tanto przed rzeczownikiem (i zgadza się z nim). W porównaniu równości mówisz como, nie que."
+    },
+    {
+      "type": "explanation",
+      "text": "Liczby i ilości: przed liczbą w porównaniu stoi de, nie que: más de tres millones de habitantes, menos de una hora, más de veinte minutos. Wzmacniasz porównanie słowami mucho (dużo), un poco (trochę), bastante (całkiem): mucho más grande, un poco más caro. A el doble / el triple / la mitad (dwa razy więcej, trzy razy więcej, połowa) łączysz z que: paga el doble que yo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Tiene más que tres millones de habitantes. / Tardo menos que una hora.",
+      "right": "Tiene más de tres millones de habitantes. / Tardo menos de una hora.",
+      "explanation": "Przed liczbą: más de, menos de. Que zostaje przy porównaniu dwóch rzeczy: más grande que Valencia."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Akcent kontrastu: más GRANDE, pero más TRANQUILA"
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy porównujesz dwie rzeczy, Hiszpanie mocniej akcentują słowa, które się różnią, i robią krótką pauzę przed pero: Madrid es más GRANDE, | pero Valencia es más TRANQUILA. W pytaniu wyboru melodia rośnie na pierwszej opcji i opada na drugiej: ¿Madrid ↗ o Valencia ↘? Więc zamiast mówić wszystko równo, „podkreśl głosem” to, co porównujesz."
+    },
+    {
+      "type": "table",
+      "caption": "Gdzie położyć nacisk",
+      "columns": ["Zdanie", "Akcent kontrastu"],
+      "rows": [
+        ["Madrid es más grande, pero Valencia es más tranquila.", "GRANDE — TRANQUILA"],
+        ["Aquí hay más trabajo, allí hay más playa.", "TRABAJO — PLAYA"],
+        ["¿Madrid o Valencia?", "Madrid ↗ — Valencia ↘"],
+        ["No es más barato, es más caro.", "BARATO — CARO"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Gdzie się mieszka w Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "¿Vivir en el centro o en las afueras?",
+      "paragraphs": [
+        "Hace un año mi pareja y yo teníamos que decidir: ¿un piso en el centro de Valencia o una casa en las afueras? Hicimos una lista con las ventajas de cada opción.",
+        "El piso del centro era más pequeño y más caro, pero estaba más cerca de todo: del trabajo, de los bares y de los amigos. Allí no necesitábamos coche. La casa de las afueras era mucho más grande, tenía jardín y era más barata, pero estaba a cuarenta minutos del centro.",
+        "Al final elegimos la casa. Ahora vivimos más tranquilos, dormimos mejor y tenemos más espacio. Pero pasamos más tiempo en el coche y vemos menos a nuestros amigos.",
+        "¿Es mejor una opción que la otra? Creo que no: depende del momento de tu vida. Lo que está claro es que en las afueras se oyen más pájaros que coches."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Madryt, z ponad trzema milionami mieszkańców w samym mieście, to największe miasto Hiszpanii. Drugie jest Barcelona, a trzecie Walencja, z około ośmiuset tysiącami mieszkańców.",
+        "W Hiszpanii większość ludzi w miastach mieszka w blokach i kamienicach (pisos), a nie w domach. Młodzi bardzo często dzielą mieszkanie z innymi osobami (compartir piso), bo czynsze w dużych miastach są wysokie w porównaniu z pensjami.",
+        "Madryt leży na płaskowyżu w środku kraju, na wysokości około 650 metrów: lata są tam gorące i suche, a zimy chłodniejsze niż na wybrzeżu. Walencja ma klimat śródziemnomorski, z łagodnymi zimami.",
+        "Hiszpanie lubią żartobliwie porównywać miasta: madrileños i barceloneses, sevillanos i malagueños. Najlepiej nie pytać, które miasto jest najlepsze — każdy ma swoją odpowiedź."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: porównaj dwa miasta" },
+    {
+      "type": "mission",
+      "title": "Porównaj dwa miejsca, w których mógłbyś mieszkać",
+      "steps": [
+        "Wybierz dwa miasta (na przykład twoje miasto w Polsce i miasto w Hiszpanii) albo dwa mieszkania.",
+        "Napisz pięć porównań z más / menos… que: es más grande, los pisos son más caros…",
+        "Dodaj dwa porównania równości: tan… como i tanto(s)… como.",
+        "Użyj form nieregularnych: mejor, peor, mayor, menor.",
+        "Podaj liczby z más de / menos de: tiene más de… habitantes, tardo menos de…",
+        "Nagraj porównanie z akcentem kontrastu i powiedz, gdzie wolałbyś mieszkać i dlaczego."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Madrid es mucho más grande que Valencia.",
+          "translation": "Madryt jest dużo większy od Walencji."
+        },
+        {
+          "text": "Tiene más de tres millones de habitantes.",
+          "translation": "Ma ponad trzy miliony mieszkańców."
+        },
+        { "text": "Los pisos son más caros.", "translation": "Mieszkania są droższe." },
+        {
+          "text": "El sueldo es mejor, pero el clima es peor.",
+          "translation": "Pensja jest lepsza, ale klimat gorszy."
+        },
+        {
+          "text": "Valencia es tan bonita como Madrid.",
+          "translation": "Walencja jest tak samo piękna jak Madryt."
+        },
+        {
+          "text": "Aquí tienes tantos amigos como en Cracovia.",
+          "translation": "Tutaj masz tylu przyjaciół co w Krakowie."
+        },
+        { "text": "Paga el doble que yo.", "translation": "Płaci dwa razy więcej niż ja." },
+        { "text": "Aquí se vive mejor.", "translation": "Tu się lepiej żyje." }
+      ],
+      "canDo": [
+        "porównać dwie rzeczy z más / menos… que",
+        "użyć form nieregularnych mejor, peor, mayor, menor",
+        "wyrazić równość z tan… como, tanto… como, igual de… que",
+        "podać ilości z más de / menos de i el doble, la mitad",
+        "porównać miasta i mieszkania",
+        "podkreślić głosem to, co porównujesz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-gap-irregular",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij mejor, peor, mayor albo menor.",
+  "explanation": "Bueno → mejor; malo → peor; wiek: mayor, menor.",
+  "configuration": {
+    "text": "El sueldo es ___ (lepszy). El clima es ___ (gorszy). Mi hermana tiene 30 años y yo 25: ella es ___ que yo y yo soy ___ que ella.",
+    "gaps": [
+      {
+        "accepted": ["mejor"]
+      },
+      {
+        "accepted": ["peor"]
+      },
+      {
+        "accepted": ["mayor"]
+      },
+      {
+        "accepted": ["menor"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

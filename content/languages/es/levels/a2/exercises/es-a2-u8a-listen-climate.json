@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u8a-listen-climate",
+  "lessonId": "es-a2-unit-8-compare",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki jest klimat w Madrycie według Oli?",
+  "explanation": "En verano hace más calor y en invierno hace más frío.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Latem goręcej, zimą zimniej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Łagodniejszy niż w Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Taki sam jak w Walencji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
