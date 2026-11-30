@@ -291,7 +291,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Foto compartida del usuario `a2-u8-compare.png`.
   - Unidad 8B escrita en los dos: `es-a2-unit-8-records` (order 85, el más… de, -ísimo, lo mejor; quiz: Teide, Ebro/Tajo, Botín)
     y `pl-es-a2-unit-8-records` (order 1085, naj-, w/na/z, jeden z + gen. pl.; Wisła, Śniardwy, UJ), 37 cada una. Foto
-    compartida `a2-u8-quiz.png` **pendiente**. Ojo: el id de un ejercicio no puede contener la respuesta (test).
+    compartida del usuario `a2-u8-quiz.png` (texto de la pizarra desenfocado). Ojo: el id de un ejercicio no puede contener la respuesta (test).
   - Siguiente: unidad 9A (planes para el verano: futuro) — y después 9B + repaso 7–9.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
