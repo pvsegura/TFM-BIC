@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-translate-speak",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Czy mogę rozmawiać z panią López?",
+  "explanation": "¿Podría hablar con la señora López?",
+  "configuration": {
+    "acceptedAnswers": [
+      "¿Podría hablar con la señora López?",
+      "¿Puedo hablar con la señora López?",
+      "¿Podría hablar con la señora López, por favor?"
+    ],
+    "caseSensitive": false
+  }
+}

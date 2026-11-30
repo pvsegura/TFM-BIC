@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-sound-email",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 640,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 49,
+    "phase": "sound",
+    "lines": 1
+  },
+  "prompt": "Zapisz słowami, jak przeczytasz adres: ola.nowak@hotel.es",
+  "explanation": "Ola, punto, nowak, arroba, hotel, punto, es.",
+  "configuration": {
+    "acceptedAnswers": [
+      "ola, punto, nowak, arroba, hotel, punto, es",
+      "ola punto nowak arroba hotel punto es"
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-mc-who",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Klient prosi o rozmowę z dyrektorem. Jak grzecznie zapytasz, kto dzwoni?",
+  "explanation": "W pracy: ¿De parte de quién?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿De parte de quién?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Quién eres?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Quién habla tú?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

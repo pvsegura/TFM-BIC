@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-write-message",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 770,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 74,
+    "phase": "express",
+    "lines": 6
+  },
+  "prompt": "Odebrałeś telefon do koleżanki, której nie było. Napisz jej kartkę z wiadomością: kto dzwonił, w jakiej sprawie, numer telefonu i co trzeba zrobić.",
+  "explanation": "Hola, …: Ha llamado… de… Dice que… Su número es el… Tienes que llamarle / volver a llamar…",
+  "configuration": {
+    "modelAnswer": "Hola, Laura: Ha llamado el señor Ruiz, de la empresa de limpieza. Dice que mañana no pueden venir a las ocho, vienen a las diez. Su número es el 600 000 000. Tienes que llamarle antes de las cinco. Piotr",
+    "checklist": ["kto dzwonił", "wiadomość", "numer", "co zrobić"],
+    "minWords": 25,
+    "maxWords": 80
+  }
+}

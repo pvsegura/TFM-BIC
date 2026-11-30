@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-mc-avisar",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy avisar a alguien?",
+  "explanation": "Dać komuś znać, uprzedzić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dać komuś znać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Odwiedzić kogoś."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przeprosić kogoś."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-listen-pepe",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co się dzieje w ostatniej rozmowie?",
+  "explanation": "Lo siento, se ha equivocado de número. Esto es un hotel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ktoś dzwoni pod zły numer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dzwoni Pepe, nowy kolega."
+      },
+      {
+        "id": "opt-c",
+        "text": "Klient rezerwuje pokój."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

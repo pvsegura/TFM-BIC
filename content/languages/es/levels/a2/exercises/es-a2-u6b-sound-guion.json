@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-sound-guion",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Jak przeczytasz znak _ w adresie mailowym?",
+  "explanation": "Guion bajo (podkreślnik); - to guion.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "guion bajo"
+      },
+      {
+        "id": "opt-b",
+        "text": "guion"
+      },
+      {
+        "id": "opt-c",
+        "text": "raya alta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

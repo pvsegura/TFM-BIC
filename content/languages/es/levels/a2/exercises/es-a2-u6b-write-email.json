@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-write-email",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 73,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz formalny mail do klienta hotelu: potwierdź rezerwację (daty, pokój), dodaj, że wysyłasz załącznik, i grzecznie się pożegnaj.",
+  "explanation": "Sprawdź: Estimado/a…: (dwukropek), Le escribo para…, Le confirmo que…, Le envío adjunto…, Quedo a la espera de su respuesta, Un cordial saludo.",
+  "configuration": {
+    "modelAnswer": "Estimado señor Pereira: / Le escribo para confirmar su reserva en nuestro hotel. Le confirmo que tiene una habitación doble del 4 al 7 de marzo, con desayuno incluido. Le envío adjunto la información sobre el aparcamiento. Quedo a la espera de su respuesta. Un cordial saludo, / Marta Zielińska",
+    "checklist": ["powitanie z dwukropkiem", "le escribo para", "załącznik", "pożegnanie"],
+    "minWords": 35,
+    "maxWords": 110
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-culture-mexico",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak odbiera się telefon w Meksyku?",
+  "explanation": "W Meksyku odbiera się telefon słowem „bueno”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Bueno?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Diga?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Aló?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

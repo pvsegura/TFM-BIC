@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-mc-salutation",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Które powitanie pasuje do maila służbowego?",
+  "explanation": "Estimado + dwukropek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estimado señor Gómez:"
+      },
+      {
+        "id": "opt-b",
+        "text": "Querido señor Gómez,"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Hola, Gómez!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

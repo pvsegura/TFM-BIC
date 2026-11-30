@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-listen-message",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest wiadomość?",
+  "explanation": "El grupo de mañana llega a las diez, no a las doce. Son veinte personas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Grupa 20 osób przyjedzie jutro o 10, a nie o 12."
+      },
+      {
+        "id": "opt-b",
+        "text": "Grupa odwołuje przyjazd."
+      },
+      {
+        "id": "opt-c",
+        "text": "Grupa przyjedzie pojutrze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

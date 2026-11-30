@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-mc-querer",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Querer nie łączy się z gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quiero hablar con el director."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estoy queriendo hablar con el director."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy quiero hablar con el director."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

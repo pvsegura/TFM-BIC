@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-gap-volver",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij volver a albo acabar de.",
+  "explanation": "Volver a = jeszcze raz; acabar de = właśnie.",
+  "configuration": {
+    "text": "No contesta nadie: ___ a llamar más tarde. La agencia ___ de cambiar la hora.",
+    "gaps": [
+      {
+        "accepted": ["vuelvo"]
+      },
+      {
+        "accepted": ["acaba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

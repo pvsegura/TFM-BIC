@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-match-phone",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Połącz zwroty z tłumaczeniem.",
+  "explanation": "Typowe zwroty w rozmowie telefonicznej.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "¿De parte de quién?",
+        "right": "Kto mówi?"
+      },
+      {
+        "left": "Un momento, le paso.",
+        "right": "Chwileczkę, łączę."
+      },
+      {
+        "left": "Está comunicando.",
+        "right": "Jest zajęte."
+      },
+      {
+        "left": "Se ha equivocado.",
+        "right": "Pomyłka."
+      },
+      {
+        "left": "Vuelvo a llamar.",
+        "right": "Zadzwonię jeszcze raz."
+      }
+    ]
+  }
+}

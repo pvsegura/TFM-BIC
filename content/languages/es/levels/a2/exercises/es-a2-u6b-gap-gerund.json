@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-gap-gerund",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij estar + gerundio.",
+  "explanation": "Czynność teraz: estoy escribiendo, está hablando.",
+  "configuration": {
+    "text": "Yo ___ ___ (escribir) un correo y el director ___ ___ (hablar) por otra línea.",
+    "gaps": [
+      {
+        "accepted": ["estoy"]
+      },
+      {
+        "accepted": ["escribiendo"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["hablando"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

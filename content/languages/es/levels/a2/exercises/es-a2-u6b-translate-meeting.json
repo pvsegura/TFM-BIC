@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-translate-meeting",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 68,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Dyrektor jest na zebraniu.",
+  "explanation": "El director está reunido.",
+  "configuration": {
+    "acceptedAnswers": ["El director está en una reunión.", "El director está reunido."],
+    "caseSensitive": false
+  }
+}

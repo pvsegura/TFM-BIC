@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-mc-state",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Dyrektor jest na zebraniu. Co mówisz?",
+  "explanation": "Stan: estar + imiesłów — está reunido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está reunido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está reuniendo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es reunido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

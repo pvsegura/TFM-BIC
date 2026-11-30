@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-listen-why",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego pan Gómez nie może rozmawiać?",
+  "explanation": "El señor Gómez está reunido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest na zebraniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest na urlopie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rozmawia na drugiej linii."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

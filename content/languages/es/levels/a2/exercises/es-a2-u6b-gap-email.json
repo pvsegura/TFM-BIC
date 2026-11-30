@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-gap-email",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formalny mail.",
+  "explanation": "Estimada…: Le escribo para… Quedo a la espera… Un cordial saludo.",
+  "configuration": {
+    "text": "___ señora López: Le ___ para confirmar la reserva. Quedo a la ___ de su respuesta. Un cordial ___.",
+    "gaps": [
+      {
+        "accepted": ["Estimada"]
+      },
+      {
+        "accepted": ["escribo"]
+      },
+      {
+        "accepted": ["espera"]
+      },
+      {
+        "accepted": ["saludo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

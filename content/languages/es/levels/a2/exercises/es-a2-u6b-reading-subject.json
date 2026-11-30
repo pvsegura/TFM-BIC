@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u6b-reading-subject",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: czego dotyczy mail Piotra?",
+  "explanation": "Asunto: Cambio de hora – grupo Viajes Sol.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zmiany godziny przyjazdu grupy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rezerwacji kolacji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Reklamacji pokoju."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
