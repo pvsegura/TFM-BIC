@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-story",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij historię: tło w imperfecto, zdarzenia w indefinido.",
+  "explanation": "Hacía (tło), perdí / se acercó (zdarzenia).",
+  "configuration": {
+    "text": "___ (hacer) mucho frío. Mientras ___ (yo, hacer) fotos, ___ (perder) la cartera. De repente ___ (acercarse) un vigilante.",
+    "gaps": [
+      {
+        "accepted": ["Hacía"]
+      },
+      {
+        "accepted": ["hacía"]
+      },
+      {
+        "accepted": ["perdí"]
+      },
+      {
+        "accepted": ["se acercó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

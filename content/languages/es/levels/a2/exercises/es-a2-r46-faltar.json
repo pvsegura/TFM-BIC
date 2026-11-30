@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-faltar",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij falta albo faltan.",
+  "explanation": "Faltar zgadza się z rzeczą.",
+  "configuration": {
+    "text": "En el baño ___ una toalla y ___ dos almohadas.",
+    "gaps": [
+      {
+        "accepted": ["falta"]
+      },
+      {
+        "accepted": ["faltan"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

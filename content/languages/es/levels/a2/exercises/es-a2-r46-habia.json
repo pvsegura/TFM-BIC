@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-habia",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Które zdanie jest poprawne?",
+  "explanation": "Había się nie odmienia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Había muchos niños en la calle."
+      },
+      {
+        "id": "opt-b",
+        "text": "Habían muchos niños en la calle."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hubieron muchos niños en la calle."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

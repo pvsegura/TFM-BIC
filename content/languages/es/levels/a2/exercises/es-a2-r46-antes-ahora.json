@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-antes-ahora",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij: antes + imperfecto, ahora + teraźniejszy.",
+  "explanation": "Antes trabajaba; ahora trabajo.",
+  "configuration": {
+    "text": "Antes ___ (yo, trabajar) en un banco; ahora ___ (trabajar) en un hotel.",
+    "gaps": [
+      {
+        "accepted": ["trabajaba"]
+      },
+      {
+        "accepted": ["trabajo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

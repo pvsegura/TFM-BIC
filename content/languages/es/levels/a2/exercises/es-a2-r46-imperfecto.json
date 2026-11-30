@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-imperfecto",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij imperfecto.",
+  "explanation": "-aba / -ía; ser → era, ir → iba.",
+  "configuration": {
+    "text": "De pequeño ___ (yo, vivir) en un pueblo, ___ (ser) muy tímido y todos los veranos ___ (ir) a la playa.",
+    "gaps": [
+      {
+        "accepted": ["vivía"]
+      },
+      {
+        "accepted": ["era"]
+      },
+      {
+        "accepted": ["iba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

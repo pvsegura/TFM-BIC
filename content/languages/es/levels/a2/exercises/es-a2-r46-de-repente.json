@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-de-repente",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Nagle zgasło światło.” Co wybierasz?",
+  "explanation": "De repente + indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De repente se fue la luz."
+      },
+      {
+        "id": "opt-b",
+        "text": "De repente se iba la luz."
+      },
+      {
+        "id": "opt-c",
+        "text": "De repente se ha ido la luz ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-llevar",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Uczę się hiszpańskiego od trzech lat.” Co wybierasz?",
+  "explanation": "Llevar + okres + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevo tres años estudiando español."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevo tres años estudiar español."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estudio español desde tres años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-soler",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Zwykle jedliśmy u babci.” Co wybierasz?",
+  "explanation": "Soler + bezokolicznik bez przyimka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solíamos comer en casa de la abuela."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solíamos a comer en casa de la abuela."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solimos comer en casa de la abuela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

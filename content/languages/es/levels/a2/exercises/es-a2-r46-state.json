@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-state",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Które zdanie jest poprawne?",
+  "explanation": "Stan: está reunido; czynność w toku: está hablando.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El director está reunido y no puede hablar."
+      },
+      {
+        "id": "opt-b",
+        "text": "El director es reunido y no puede hablar."
+      },
+      {
+        "id": "opt-c",
+        "text": "El director está queriendo hablar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

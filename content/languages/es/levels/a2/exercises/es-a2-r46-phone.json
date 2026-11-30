@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-phone",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Klient prosi o rozmowę z dyrektorem. Co mówisz najpierw?",
+  "explanation": "W pracy: ¿De parte de quién?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿De parte de quién?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Quién eres?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué quieres?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r46-desde-hace",
+  "lessonId": "es-a2-unit-6-office",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij desde albo desde hace.",
+  "explanation": "Desde hace + okres; desde + punkt w czasie.",
+  "configuration": {
+    "text": "Vivo aquí ___ ___ dos años y trabajo en el hotel ___ marzo.",
+    "gaps": [
+      {
+        "accepted": ["desde"]
+      },
+      {
+        "accepted": ["hace"]
+      },
+      {
+        "accepted": ["desde"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
