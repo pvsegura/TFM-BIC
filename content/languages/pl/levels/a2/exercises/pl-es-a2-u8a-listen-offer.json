@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-listen-offer",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué pide Tomek consejo a Kasia?",
+  "explanation": "Zaproponowali mi pracę w Krakowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le han ofrecido un trabajo en Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Busca piso en Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiere irse a España."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

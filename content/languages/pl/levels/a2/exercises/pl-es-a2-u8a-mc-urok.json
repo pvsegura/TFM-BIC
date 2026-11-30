@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-mc-urok",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa urok en «Kraków ma dużo uroku»?",
+  "explanation": "El encanto de la ciudad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Encanto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ruido."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tráfico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

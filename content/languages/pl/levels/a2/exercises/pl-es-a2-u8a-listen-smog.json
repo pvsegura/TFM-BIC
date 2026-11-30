@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-listen-smog",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problema tiene Cracovia en invierno?",
+  "explanation": "Zimą w Krakowie bywa smog, chociaż teraz jest dużo lepiej niż kiedyś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A veces hay contaminación (smog)."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hace demasiado calor."
+      },
+      {
+        "id": "opt-c",
+        "text": "No hay transporte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

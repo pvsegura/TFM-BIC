@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-gap-adverbs",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el adverbio comparativo.",
+  "explanation": "Dobrze → lepiej; dużo → więcej; drogo → drożej.",
+  "configuration": {
+    "text": "Tu się ___ (dobrze) mieszka, jest ___ (dużo) parków, ale wszystko jest ___ (drogo).",
+    "gaps": [
+      {
+        "accepted": ["lepiej"]
+      },
+      {
+        "accepted": ["więcej"]
+      },
+      {
+        "accepted": ["drożej"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

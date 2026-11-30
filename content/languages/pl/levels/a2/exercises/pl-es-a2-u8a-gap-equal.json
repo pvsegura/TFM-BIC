@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-gap-equal",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa la igualdad.",
+  "explanation": "Tak samo / równie… jak; tyle samo… co.",
+  "configuration": {
+    "text": "Kraków jest tak samo żywy ___ Warszawa. Masz tu ___ ___ przyjaciół co tam.",
+    "gaps": [
+      {
+        "accepted": ["jak"]
+      },
+      {
+        "accepted": ["tyle"]
+      },
+      {
+        "accepted": ["samo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

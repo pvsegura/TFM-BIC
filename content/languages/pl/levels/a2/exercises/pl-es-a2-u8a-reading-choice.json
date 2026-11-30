@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-reading-choice",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué eligió la pareja al final?",
+  "explanation": "W końcu wybraliśmy dom.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La casa en las afueras."
+      },
+      {
+        "id": "opt-b",
+        "text": "El piso en el centro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un piso compartido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

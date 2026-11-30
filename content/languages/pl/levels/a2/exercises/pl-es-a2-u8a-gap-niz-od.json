@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-gap-niz-od",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa: niż + nominativo, od + genitivo.",
+  "explanation": "Niż Kraków; od Krakowa.",
+  "configuration": {
+    "text": "Warszawa jest większa niż ___ (Kraków). Warszawa jest większa od ___ (Kraków).",
+    "gaps": [
+      {
+        "accepted": ["Kraków"]
+      },
+      {
+        "accepted": ["Krakowa"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

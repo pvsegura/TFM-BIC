@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-listen-calm",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ventaja tiene Cracovia según Tomek?",
+  "explanation": "Kraków jest spokojniejszy i mniej stresujący. Wszędzie można dojść pieszo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es más tranquila y se puede ir andando a todas partes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene más trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es más moderna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-listen-flats",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo son los pisos en Cracovia comparados con Varsovia?",
+  "explanation": "Mieszkania są trochę tańsze niż w Warszawie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un poco más baratos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mucho más caros."
+      },
+      {
+        "id": "opt-c",
+        "text": "Iguales."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

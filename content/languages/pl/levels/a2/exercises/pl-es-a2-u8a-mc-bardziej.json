@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-mc-bardziej",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«Varsovia es más moderna.» ¿Qué eliges?",
+  "explanation": "Adjetivo largo → bardziej + adjetivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Warszawa jest bardziej nowoczesna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Warszawa jest nowoczesniejsza bardziej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Warszawa jest więcej nowoczesna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

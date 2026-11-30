@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u8a-mc-lepszy",
+  "lessonId": "pl-es-a2-unit-8-compare",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Dobry → lepszy, sin bardziej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta restauracja jest lepsza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta restauracja jest bardziej dobra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ta restauracja jest dobrsza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
