@@ -295,7 +295,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Unidad 9A escrita en los dos: `es-a2-unit-9-summer-plans` (order 90, futuro simple regular/irregular, ir a, pensar + inf.,
     si + presente + futuro, dentro de; agosto, operación salida, el pueblo, Camino del Norte) y `pl-es-a2-unit-9-summer-plans`
     (order 1090, będę + inf. vs perfectivo pojadę, zamierzam + inf., jeśli + futuro, za + ac.; majówka, 15 de agosto, Mazury,
-    schroniska; Tomek decide quedarse en Varsovia), 37 cada una. Foto compartida `a2-u9-plans.png`: PENDIENTE (prompt dado al usuario).
+    schroniska; Tomek decide quedarse en Varsovia), 37 cada una. Foto compartida del usuario `a2-u9-plans.png`.
   - Siguiente: unidad 9B — y después repaso 7–9.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
