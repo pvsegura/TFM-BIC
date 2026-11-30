@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-superlative",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „To najdłuższa rzeka w Hiszpanii.” Co wybierasz?",
+  "explanation": "El / la más… de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es el río más largo de España."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es el río más largo en España."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es el más río largo de España."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

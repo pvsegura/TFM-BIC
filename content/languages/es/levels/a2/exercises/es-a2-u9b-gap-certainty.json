@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-gap-certainty",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: seguro, creo albo a lo mejor.",
+  "explanation": "100% → seguro que; duża pewność → creo que; mała → a lo mejor.",
+  "configuration": {
+    "text": "___ que mañana saldrá el sol. ___ que aprobaré, he estudiado mucho. No lo sé, ___ voy a la fiesta.",
+    "gaps": [
+      {
+        "accepted": ["Seguro"]
+      },
+      {
+        "accepted": ["Creo"]
+      },
+      {
+        "accepted": ["a lo mejor"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

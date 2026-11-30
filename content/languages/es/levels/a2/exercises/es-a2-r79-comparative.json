@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-comparative",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij porównanie.",
+  "explanation": "Más… que; mejor (nie: más bueno); tan… como.",
+  "configuration": {
+    "text": "Madrid es ___ grande ___ Valencia. El clima de Valencia es ___ (bueno) que el de Madrid. Valencia es ___ bonita ___ Sevilla.",
+    "gaps": [
+      {
+        "accepted": ["más"]
+      },
+      {
+        "accepted": ["que"]
+      },
+      {
+        "accepted": ["mejor"]
+      },
+      {
+        "accepted": ["tan"]
+      },
+      {
+        "accepted": ["como"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

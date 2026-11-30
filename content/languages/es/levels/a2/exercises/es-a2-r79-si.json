@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-si",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Jeśli będzie ładna pogoda, pójdziemy na plażę.” Co wybierasz?",
+  "explanation": "Si + teraźniejszy, futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si hace buen tiempo, iremos a la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si hará buen tiempo, iremos a la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si hace buen tiempo, fuimos a la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

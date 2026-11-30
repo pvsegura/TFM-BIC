@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-quedar",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Te spodnie są na mnie za duże.” Co wybierasz?",
+  "explanation": "Quedar jak gustar: me quedan (spodnie, l. mn.).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estos pantalones me quedan grandes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estos pantalones me queda grandes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Yo quedo grandes estos pantalones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

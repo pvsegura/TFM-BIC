@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-lo-mejor",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Najlepsze w Walencji jest jedzenie.” Co wybierasz?",
+  "explanation": "Lo mejor de + miejsce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo mejor de Valencia es la comida."
+      },
+      {
+        "id": "opt-b",
+        "text": "El mejor de Valencia es la comida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lo más bueno en Valencia es la comida."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

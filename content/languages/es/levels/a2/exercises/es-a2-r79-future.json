@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-future",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij futuro.",
+  "explanation": "Tener → tendré, hacer → harás, haber → habrá.",
+  "configuration": {
+    "text": "El año que viene ___ (yo, tener) más tiempo. ¿Qué ___ (tú, hacer) en verano? Mañana ___ (haber) mucha gente.",
+    "gaps": [
+      {
+        "accepted": ["tendré"]
+      },
+      {
+        "accepted": ["harás"]
+      },
+      {
+        "accepted": ["habrá"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

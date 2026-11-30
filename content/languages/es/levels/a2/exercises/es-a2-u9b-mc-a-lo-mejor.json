@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-mc-a-lo-mejor",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "A lo mejor + tryb oznajmujący (teraźniejszy albo futuro).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A lo mejor vivo en Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "A lo mejor a vivir en Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "A lo mejor de vivir en Varsovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-mc-esperar",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "„Mam nadzieję, że zdam egzamin.” Co wybierasz?",
+  "explanation": "Ten sam podmiot: esperar + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Espero aprobar el examen."
+      },
+      {
+        "id": "opt-b",
+        "text": "Espero que aprobaré el examen."
+      },
+      {
+        "id": "opt-c",
+        "text": "Espero a aprobar el examen."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

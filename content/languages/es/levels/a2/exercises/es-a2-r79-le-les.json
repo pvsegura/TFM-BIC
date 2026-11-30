@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-le-les",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij le albo les.",
+  "explanation": "Komu? Jednej osobie → le; kilku → les.",
+  "configuration": {
+    "text": "¿Qué ___ regalamos a Marta? A mis padres ___ compré un libro.",
+    "gaps": [
+      {
+        "accepted": ["le"]
+      },
+      {
+        "accepted": ["les"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

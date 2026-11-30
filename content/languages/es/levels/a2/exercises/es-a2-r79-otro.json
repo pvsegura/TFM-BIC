@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-otro",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij otro, otra albo el mismo.",
+  "explanation": "Otro / otra bez un; el mismo = ten sam.",
+  "configuration": {
+    "text": "Este libro ya lo tengo. ¿Me lo cambia por ___? Mi hermano me ha regalado ___ libro.",
+    "gaps": [
+      {
+        "accepted": ["otro"]
+      },
+      {
+        "accepted": ["el mismo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

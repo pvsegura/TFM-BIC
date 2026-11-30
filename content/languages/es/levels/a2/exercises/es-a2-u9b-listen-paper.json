@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-listen-paper",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co trzeba napisać na kartce?",
+  "explanation": "Cómo será tu vida dentro de diez años.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jakie będzie twoje życie za dziesięć lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Co robiłeś w tym roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czego się boisz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

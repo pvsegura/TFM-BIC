@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-listen-waves",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 15,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile fal zamierza przeskoczyć Piotr?",
+  "explanation": "Yo creo que saltaré dos y me iré a dormir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siedem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ani jednej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

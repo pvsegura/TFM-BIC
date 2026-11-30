@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-gap-predict",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij futuro.",
+  "explanation": "Tener → tendré; vivir → vivirás; haber → habrá.",
+  "configuration": {
+    "text": "Dentro de diez años ___ (yo, tener) un restaurante, tú ___ (vivir) en Londres y ___ (haber) pierogi en la carta.",
+    "gaps": [
+      {
+        "accepted": ["tendré"]
+      },
+      {
+        "accepted": ["vivirás"]
+      },
+      {
+        "accepted": ["habrá"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

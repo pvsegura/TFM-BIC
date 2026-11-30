@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-listen-marta",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie prawdopodobnie zamieszka Marta?",
+  "explanation": "Probablemente en Londres… o a lo mejor en Varsovia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W Londynie."
+      },
+      {
+        "id": "opt-b",
+        "text": "W Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "W Madrycie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

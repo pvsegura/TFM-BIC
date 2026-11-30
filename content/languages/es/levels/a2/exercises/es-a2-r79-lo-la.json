@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-lo-la",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij lo, la, los albo las.",
+  "explanation": "Zaimek zgadza się z rzeczą: la bufanda → la, los libros → los.",
+  "configuration": {
+    "text": "¿La bufanda? ___ compramos. ¿Los libros? ___ he leído. ¿El vino? ___ traigo yo.",
+    "gaps": [
+      {
+        "accepted": ["La"]
+      },
+      {
+        "accepted": ["Los"]
+      },
+      {
+        "accepted": ["Lo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

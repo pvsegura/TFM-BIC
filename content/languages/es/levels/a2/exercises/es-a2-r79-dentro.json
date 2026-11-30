@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-dentro",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Za tydzień wyślę ci zdjęcia.” Co wybierasz?",
+  "explanation": "Za (o czasie) = dentro de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dentro de una semana te mandaré las fotos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de una semana te mandaré las fotos."
+      },
+      {
+        "id": "opt-c",
+        "text": "En una semana pasada te mandaré las fotos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

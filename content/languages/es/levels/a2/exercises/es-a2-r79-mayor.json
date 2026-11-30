@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-mayor",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Moja siostra jest starsza ode mnie.” Co wybierasz?",
+  "explanation": "O wieku: mayor / menor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mi hermana es mayor que yo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mi hermana es más vieja que mí."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mi hermana es más mayor de yo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

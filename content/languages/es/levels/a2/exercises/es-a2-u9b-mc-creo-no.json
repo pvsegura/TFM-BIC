@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-mc-creo-no",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Nie sądzę, żebym miał samochód.” Jak powiesz to na poziomie A2?",
+  "explanation": "Przesuń przeczenie: creo que no + futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Creo que no tendré coche."
+      },
+      {
+        "id": "opt-b",
+        "text": "No creo que tendré coche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Creo no que tendré coche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

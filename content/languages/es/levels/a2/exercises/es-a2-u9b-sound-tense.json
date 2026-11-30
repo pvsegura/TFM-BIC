@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-sound-tense",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 52,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz: que-RÍ-a, z krótkim r. Jaki to czas?",
+  "explanation": "Akcent na RÍ i krótkie r: imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Imperfecto: chciałem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Futuro: będę chciał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Teraźniejszy: chcę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

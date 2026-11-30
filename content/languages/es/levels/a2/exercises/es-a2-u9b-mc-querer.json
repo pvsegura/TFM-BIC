@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-mc-querer",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Za rok będziecie chcieli zostać.” Co wybierasz?",
+  "explanation": "Querer → querr- + -éis.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dentro de un año querréis quedaros."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dentro de un año queréis quedaros."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dentro de un año quereréis quedaros."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

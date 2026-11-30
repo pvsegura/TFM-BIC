@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-tanto",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij tan, tanto, tanta albo tantos.",
+  "explanation": "Tan + przymiotnik; tanto/a/os/as + rzeczownik.",
+  "configuration": {
+    "text": "Varsovia no es ___ cara como Madrid, pero tiene ___ habitantes como Barcelona y ___ tráfico como Madrid.",
+    "gaps": [
+      {
+        "accepted": ["tan"]
+      },
+      {
+        "accepted": ["tantos"]
+      },
+      {
+        "accepted": ["tanto"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

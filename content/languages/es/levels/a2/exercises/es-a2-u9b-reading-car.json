@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u9b-reading-car",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 61,
+    "phase": "culture"
+  },
+  "prompt": "Lektura: jak Marta będzie się poruszać po mieście?",
+  "explanation": "Creo que no tendrás coche: irás en bici a todas partes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rowerem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Samochodem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Metrem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

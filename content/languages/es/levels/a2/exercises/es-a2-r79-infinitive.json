@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-infinitive",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Czy może mi je pan wymienić?” (buty). Co wybierasz?",
+  "explanation": "Zaimki przed odmienionym czasownikiem albo doklejone do bezokolicznika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Me las puede cambiar?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Puede me las cambiar?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Las me puede cambiar?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

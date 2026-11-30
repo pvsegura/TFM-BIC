@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r79-isimo",
+  "lessonId": "es-a2-unit-9-future",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Ten tort jest przepyszny!” Co wybierasz?",
+  "explanation": "-ísimo; rico → riquísimo (c → qu).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Esta tarta está riquísima!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Esta tarta está muy riquísima!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Esta tarta está ricísima!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
