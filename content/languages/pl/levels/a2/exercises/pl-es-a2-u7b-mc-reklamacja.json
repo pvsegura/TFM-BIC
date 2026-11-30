@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-mc-reklamacja",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es una reklamacja?",
+  "explanation": "Reklamacja es la reclamación por un defecto del producto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La queja formal por un producto defectuoso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un anuncio publicitario."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una rebaja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

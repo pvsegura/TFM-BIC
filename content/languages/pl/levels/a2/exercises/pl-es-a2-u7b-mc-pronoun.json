@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-mc-pronoun",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«¿Me puede devolver el dinero?» ¿Qué frase es correcta?",
+  "explanation": "Dativo mi detrás del modal: może mi pan oddać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy może mi pan oddać pieniądze?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy może mnie pan oddać pieniądze?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy mi może pan oddać pieniądze?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

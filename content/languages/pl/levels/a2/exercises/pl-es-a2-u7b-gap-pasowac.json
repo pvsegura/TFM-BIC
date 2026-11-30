@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-gap-pasowac",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Completa con pasuje o pasują.",
+  "explanation": "Pasować concuerda con la prenda: sukienka → pasuje; botki → pasują.",
+  "configuration": {
+    "text": "Ta sukienka świetnie ci ___, ale te botki mi nie ___.",
+    "gaps": [
+      {
+        "accepted": ["pasuje"]
+      },
+      {
+        "accepted": ["pasują"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

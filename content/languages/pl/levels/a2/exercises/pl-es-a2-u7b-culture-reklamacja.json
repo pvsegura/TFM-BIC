@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-culture-reklamacja",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿durante cuánto tiempo protege la ley al consumidor ante un defecto?",
+  "explanation": "Dos años desde la compra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tres meses."
+      },
+      {
+        "id": "opt-c",
+        "text": "Diez años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

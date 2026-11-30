@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-mc-tyle",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Cuesta lo mismo.» ¿Qué eliges?",
+  "explanation": "Cantidad o precio igual: tyle samo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kosztuje tyle samo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kosztuje ten sam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kosztuje sama."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

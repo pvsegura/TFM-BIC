@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-listen-size",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué número tiene Ola y cuál quiere?",
+  "explanation": "Trzydzieści osiem. Czy są w rozmiarze trzydzieści dziewięć?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tiene el 38 y quiere el 39."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene el 39 y quiere el 40."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tiene el 37 y quiere el 38."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-mc-wyprzedaz",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa wyprzedaż?",
+  "explanation": "Las rebajas: «venderlo todo».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las rebajas."
+      },
+      {
+        "id": "opt-b",
+        "text": "La caja de la tienda."
+      },
+      {
+        "id": "opt-c",
+        "text": "La venta online."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

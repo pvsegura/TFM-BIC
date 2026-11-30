@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-listen-why",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué quiere Kasia cambiar el libro?",
+  "explanation": "Brat dał mi tę samą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Su hermano le regaló el mismo libro."
+      },
+      {
+        "id": "opt-b",
+        "text": "El libro está roto."
+      },
+      {
+        "id": "opt-c",
+        "text": "No le gusta cocinar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

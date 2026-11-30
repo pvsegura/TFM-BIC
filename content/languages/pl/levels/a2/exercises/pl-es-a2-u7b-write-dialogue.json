@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-write-dialogue",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 72,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe un diálogo en una tienda: devuelves o cambias algo que no te queda bien o tiene un defecto. Usa inny, pasować y al menos dos pronombres.",
+  "explanation": "Comprueba: Chciałbym / chciałabym zwrócić / wymienić…, nie pasuje mi…, jest za…, czy jest w innym rozmiarze?, czy mogę to / go / ją wymienić na…?, paragon / bon.",
+  "configuration": {
+    "modelAnswer": "—Dzień dobry. Chciałbym wymienić tę koszulę. Dostałem ją w prezencie, ale jest za duża. —Ma pan paragon? —Tak, proszę. —Jaki rozmiar pan potrzebuje? —M. Czy jest w innym kolorze? —Tak, w niebieskim i w białym. —To proszę mi ją wymienić na niebieską. —Oczywiście, kosztuje tyle samo.",
+    "checklist": ["inny", "pasować o za + adjetivo", "dos pronombres", "paragon / bon"],
+    "minWords": 35,
+    "maxWords": 110
+  }
+}

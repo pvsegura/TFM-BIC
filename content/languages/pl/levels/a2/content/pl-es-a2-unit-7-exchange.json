@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1075,
+  "unit": 7,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 7B. Czy mogę to wymienić? — cambiar y devolver en la tienda",
+  "description": "Cambias y devuelves cosas en una tienda: chciałabym wymienić tę książkę na inną, są za małe, czy są w rozmiarze 39?, nie mam paragonu, damy pani bon — wymienić na + acusativo, inny / ten sam, pasować + dativo, za + adjetivo.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Dos libros iguales y unas botas pequeñas" },
+    {
+      "type": "explanation",
+      "text": "Unos días después de su cumpleaños, Kasia descubre que su hermano también le ha regalado el mismo libro de cocina. Va con su amiga Ola a la tienda para cambiarlo. Ola aprovecha para devolver unas botas que compró la semana pasada. Primera escucha: ¿qué quieren hacer las dos? Segunda: anota por qué cambia Kasia el libro y qué problema tienen las botas. Tercera: fíjate en inny, ten sam, wymienić na y nie pasują mi."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u7-exchange.png",
+      "alt": "Dos chicas en el mostrador de una tienda devuelven un libro y una caja de zapatos; la dependienta sonríe y mira el tique."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Sprzedawca",
+          "text": "Dzień dobry. W czym mogę paniom pomóc?",
+          "translation": "Buenos días. ¿En qué puedo ayudarles?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Dzień dobry. Dostałam tę książkę, ale brat dał mi tę samą. Czy mogę ją wymienić na inną?",
+          "translation": "Buenos días. Me regalaron este libro, pero mi hermano me ha regalado el mismo. ¿Puedo cambiarlo por otro?"
+        },
+        {
+          "speaker": "Sprzedawca",
+          "text": "Oczywiście. Ma pani paragon?",
+          "translation": "Claro. ¿Tiene el tique?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Tak, proszę. Czy mogę ją wymienić na tę powieść?",
+          "translation": "Sí, aquí tiene. ¿Puedo cambiarlo por esta novela?"
+        },
+        {
+          "speaker": "Sprzedawca",
+          "text": "Tak, kosztuje tyle samo, więc nie musi pani nic dopłacać.",
+          "translation": "Sí, cuesta lo mismo, así que no tiene que pagar nada más."
+        },
+        {
+          "speaker": "Ola",
+          "text": "A ja chciałam zwrócić te botki. Kupiłam je w zeszłym tygodniu, ale nie pasują mi — są za małe.",
+          "translation": "Y yo quería devolver estas botas. Las compré la semana pasada, pero no me quedan bien: son pequeñas."
+        },
+        {
+          "speaker": "Sprzedawca",
+          "text": "Jaki to rozmiar? Może przymierzy pani inny rozmiar?",
+          "translation": "¿Qué número son? ¿Quiere probarse otro número?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Trzydzieści osiem. Czy są w rozmiarze trzydzieści dziewięć?",
+          "translation": "Un 38. ¿Las hay en el 39?"
+        },
+        {
+          "speaker": "Sprzedawca",
+          "text": "W czarnym już nie mamy, przykro mi. Są w brązowym. Przynieść je pani?",
+          "translation": "En negro ya no tenemos, lo siento. Las hay en marrón. ¿Se las traigo?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Nie, dziękuję, wolę czarne. Czy może mi pan oddać pieniądze?",
+          "translation": "No, gracias, prefiero negras. ¿Me puede devolver el dinero?"
+        },
+        { "speaker": "Sprzedawca", "text": "Ma pani paragon?", "translation": "¿Tiene el tique?" },
+        {
+          "speaker": "Ola",
+          "text": "Ojej… chyba nie. Zgubiłam go.",
+          "translation": "Uy… creo que no. Lo he perdido."
+        },
+        {
+          "speaker": "Sprzedawca",
+          "text": "Bez paragonu nie mogę oddać pani pieniędzy, ale mogę dać pani bon na zakupy w naszym sklepie.",
+          "translation": "Sin tique no le puedo devolver el dinero, pero le puedo dar un vale para comprar en nuestra tienda."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Dobrze, zgoda. Za bon kupię sobie inne botki na wyprzedaży!",
+          "translation": "Vale, de acuerdo. ¡Con el vale me compraré otras botas en las rebajas!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "En la tienda: cambios y devoluciones" },
+    {
+      "type": "table",
+      "caption": "Cambiar, devolver, reclamar",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["wymienić coś na coś", "cambiar algo por algo", "zwrócić coś", "devolver algo"],
+        ["oddać pieniądze", "devolver el dinero", "bon (na zakupy)", "el vale"],
+        ["paragon", "el tique", "wyprzedaż", "las rebajas"],
+        ["mieć wadę / być zepsutym", "tener un defecto / estar roto", "gwarancja", "la garantía"],
+        ["reklamacja", "la reclamación", "przymierzalnia", "el probador"],
+        ["rozmiar", "la talla / el número", "przymierzyć coś", "probarse algo"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "¿Qué tal te queda?",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["Jest za mały / za mała.", "Me queda pequeño / pequeña."],
+        ["Są za duże.", "Me quedan grandes."],
+        ["Pasuje mi. / Nie pasuje mi.", "Me queda bien. / No me queda bien."],
+        ["Świetnie w tym wyglądasz.", "Te queda genial."],
+        ["Jaki rozmiar pan / pani nosi?", "¿Qué talla / qué número usa?"],
+        [
+          "Czy jest w innym kolorze / o rozmiar większy?",
+          "¿Lo hay en otro color / en una talla más?"
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — WYPRZEDAŻ es «vender del todo» (wy- + sprzedaż): vaciar la tienda vendiéndolo todo. BON es una palabra francesa (bon, «bueno»): un papel que «vale» por dinero. PRZYMIERZALNIA viene de mierzyć (medir): el sitio donde te mides la ropa. Y REKLAMACJA es la queja formal por un producto defectuoso, no la «reclamación» de cualquier cosa."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Wymienić na, inny / ten sam, pasować y za + adjetivo"
+    },
+    {
+      "type": "explanation",
+      "text": "Para cambiar algo por otra cosa se usa wymienić + acusativo + na + acusativo: wymienić książkę na inną (cambiar el libro por otro), wymienić szalik na czapkę. Zwrócić coś es devolver algo a la tienda; oddać pieniądze es devolver el dinero. Y para pedirlo con cortesía: Czy mogę to wymienić? / Czy może pan mi oddać pieniądze?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Wymienić książkę za inną. / Wymienić książkę przez inną.",
+      "right": "Wymienić książkę na inną.",
+      "explanation": "El «por» de un cambio es na + acusativo: wymienić na inną, na większy rozmiar, na czapkę."
+    },
+    {
+      "type": "explanation",
+      "text": "Inny, inna, inne significa «otro, distinto» y, como en español, va sin artículo: inny rozmiar, inna książka, inne botki. Para «uno más» se dice jeszcze jeden / jedna: jeszcze jedną kawę. Ten sam, ta sama, to samo, te same es «el mismo»: Brat dał mi tę samą książkę (acusativo femenino: tę samą). Tyle samo es «lo mismo» al hablar de cantidad: kosztuje tyle samo."
+    },
+    {
+      "type": "table",
+      "caption": "Inny y ten sam según el género",
+      "columns": ["Género", "Inny (otro)", "Ten sam (el mismo)", "Ejemplo"],
+      "rows": [
+        ["masculino", "inny", "ten sam", "Inny rozmiar? — Ten sam."],
+        ["femenino", "inna (acus. inną)", "ta sama (acus. tę samą)", "Dał mi tę samą książkę."],
+        ["neutro", "inne", "to samo", "Kosztuje to samo. / Kosztuje tyle samo."],
+        ["plural no personal", "inne", "te same", "Kupię inne botki."]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Quiero otro libro. Mi hermano me regaló el mismo.",
+      "target": "Chcę inną książkę. Brat dał mi tę samą.",
+      "note": "Inny y ten sam concuerdan con el sustantivo polaco y también cambian de caso: aquí van en acusativo femenino (inną, tę samą) porque «książka» es femenina y objeto directo."
+    },
+    {
+      "type": "explanation",
+      "text": "Pasować (quedar bien, sentar) funciona como podobać się: la prenda es el sujeto y la persona va en dativo. Te botki mi nie pasują (estas botas no me quedan bien). Ta sukienka świetnie ci pasuje. Para decir que algo es demasiado pequeño o grande se usa za + adjetivo: są za małe (son demasiado pequeñas), jest za duży, za drogi, za ciasny (demasiado estrecho)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Nie pasuję te botki. / One są bardzo małe dla mnie.",
+      "right": "Te botki mi nie pasują — są za małe.",
+      "explanation": "Pasować concuerda con la prenda (pasują) y la persona va en dativo (mi). «Demasiado» es za: za małe, no bardzo małe."
+    },
+    {
+      "type": "explanation",
+      "text": "Recuerda el dativo y los pronombres de la unidad 7A: Czy może mi pan oddać pieniądze? (¿me puede devolver el dinero?), Czy mogę ją wymienić? (¿puedo cambiarla?, ją = la książka), Przynieść je pani? (¿se las traigo?, je = las botki, pani en dativo de cortesía). Los pronombres cortos siguen yendo detrás del verbo o del modal."
+    },
+    { "type": "section", "phase": "sound", "title": "El acento de muzyka, Ameryka, fabryka" },
+    {
+      "type": "explanation",
+      "text": "La regla polaca dice: acento en la penúltima sílaba. Pero hay excepciones frecuentes. Las palabras de origen griego o latino en -yka, -ika llevan el acento en la antepenúltima: MU-zy-ka, a-ME-ry-ka, FA-bry-ka, po-LI-ty-ka, ma-te-MA-ty-ka. En la conversación muchos polacos ya las dicen con acento en la penúltima, pero en la radio y en la escuela se mantiene la norma. Lo mismo pasa con las formas -liśmy (unidad 1)."
+    },
+    {
+      "type": "table",
+      "caption": "Excepciones al acento",
+      "columns": ["Palabra", "Norma", "Nota"],
+      "rows": [
+        ["muzyka", "MU-zy-ka", "antepenúltima"],
+        ["Ameryka", "a-ME-ry-ka", "antepenúltima"],
+        ["fabryka", "FA-bry-ka", "antepenúltima"],
+        ["matematyka", "ma-te-MA-ty-ka", "antepenúltima"],
+        ["kupiliśmy", "ku-PI-li-śmy", "antepenúltima (unidad 1)"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Compras y devoluciones en Polonia" },
+    {
+      "type": "reading",
+      "title": "Wyprzedaże po świętach",
+      "paragraphs": [
+        "W Polsce wielkie wyprzedaże zaczynają się zwykle zaraz po Bożym Narodzeniu, a w wielu sklepach już 27 grudnia. W centrach handlowych są wtedy tłumy, a ceny spadają nawet o połowę.",
+        "Dużo osób idzie na wyprzedaż z prezentami, które im się nie podobają albo nie pasują. Wiele sklepów pozwala je wymienić, jeśli ma się paragon. Niektórzy dają w prezencie kartę podarunkową — wtedy nie ma problemu z rozmiarem.",
+        "Moja siostra zawsze robi listę przed wyprzedażą. W tym roku wymieniła sweter, który był za duży, na mniejszy, a za pieniądze, które jej oddali, kupiła buty za pół ceny.",
+        "Ja wolę kupować przez internet: jeśli coś mi nie pasuje, odsyłam to w ciągu czternastu dni i sklep oddaje mi pieniądze."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Para saber más",
+      "paragraphs": [
+        "En Polonia, como en España, la tienda física no está obligada por ley a aceptar la devolución de un producto sin defecto: si lo hace, es por su propia política. En las compras por internet, la ley europea da 14 días para desistir de la compra sin dar explicaciones.",
+        "Si un producto tiene un defecto, el comprador puede presentar una reklamacja. La ley protege al consumidor durante dos años desde la compra, también en las tiendas físicas.",
+        "Las grandes rebajas (wyprzedaże) se concentran después de Navidad y a mediados del verano. El Black Friday, en noviembre, también es muy popular en Polonia.",
+        "Los polacos suelen guardar el paragon con cuidado: sin él, cambiar o reclamar algo es mucho más difícil. Muchas tiendas ofrecen además el e-paragon, que se envía por correo electrónico o a una aplicación."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: un cambio en la tienda" },
+    {
+      "type": "mission",
+      "title": "Cambia o devuelve algo en una tienda",
+      "steps": [
+        "Elige una situación: te han regalado lo mismo dos veces o has comprado algo que no te queda bien.",
+        "Explica el problema: Dostałem / dostałam to samo…, nie pasuje mi…, jest za mały / za duży…, ma wadę.",
+        "Pide un cambio o una devolución: Czy mogę to wymienić na…? Chciałbym / chciałabym to zwrócić. Czy może mi pan / pani oddać pieniądze?",
+        "Pregunta por otra talla u otro color con inny: Czy jest w innym rozmiarze / innym kolorze?",
+        "Reacciona si no tienes el paragon y acepta o rechaza el bon.",
+        "Graba la conversación y cuida el acento de palabras como muzyka o Ameryka si salen."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Czy mogę ją wymienić na inną?", "translation": "¿Puedo cambiarla por otra?" },
+        {
+          "text": "Brat dał mi tę samą książkę.",
+          "translation": "Mi hermano me regaló el mismo libro."
+        },
+        { "text": "Kosztuje tyle samo.", "translation": "Cuesta lo mismo." },
+        {
+          "text": "Chciałam zwrócić te botki.",
+          "translation": "Quería devolver estas botas. (mujer)"
+        },
+        {
+          "text": "Nie pasują mi — są za małe.",
+          "translation": "No me quedan bien: son pequeñas."
+        },
+        { "text": "Czy są w rozmiarze trzydzieści dziewięć?", "translation": "¿Las hay en el 39?" },
+        {
+          "text": "Bez paragonu nie mogę oddać pani pieniędzy.",
+          "translation": "Sin tique no le puedo devolver el dinero."
+        },
+        { "text": "Mogę dać pani bon.", "translation": "Le puedo dar un vale." }
+      ],
+      "canDo": [
+        "cambiar y devolver algo en una tienda: wymienić na, zwrócić, oddać pieniądze",
+        "usar inny / inna / inne y ten sam / ta sama / to samo, también en acusativo",
+        "decir cómo te queda algo con pasować + dativo",
+        "decir que algo es demasiado pequeño o caro con za + adjetivo",
+        "preguntar por otra talla y otro color",
+        "pronunciar con el acento de la norma muzyka, Ameryka, fabryka"
+      ]
+    }
+  ]
+}

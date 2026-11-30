@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-listen-bon",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 470,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué recibe Ola porque no tiene el tique?",
+  "explanation": "Mogę dać pani bon na zakupy w naszym sklepie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un vale para comprar en la tienda."
+      },
+      {
+        "id": "opt-b",
+        "text": "El dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

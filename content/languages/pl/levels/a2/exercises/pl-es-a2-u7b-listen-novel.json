@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-listen-novel",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué cambia Kasia el libro?",
+  "explanation": "Czy mogę ją wymienić na tę powieść?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por una novela."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por una bufanda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por un vale."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

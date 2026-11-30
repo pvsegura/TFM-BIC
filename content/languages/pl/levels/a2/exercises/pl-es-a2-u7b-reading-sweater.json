@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7b-reading-sweater",
+  "lessonId": "pl-es-a2-unit-7-exchange",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 680,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué hizo la hermana de la autora con el jersey?",
+  "explanation": "Wymieniła sweter, który był za duży, na mniejszy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo cambió por uno más pequeño."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo devolvió sin tique."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se lo regaló a su madre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
