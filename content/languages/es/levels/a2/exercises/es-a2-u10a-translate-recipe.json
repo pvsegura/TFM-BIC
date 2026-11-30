@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-translate-recipe",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (z se): Pomidory kroi się w kawałki.",
+  "explanation": "Se cortan los tomates en trozos.",
+  "configuration": {
+    "acceptedAnswers": ["Se cortan los tomates en trozos.", "Los tomates se cortan en trozos."],
+    "caseSensitive": false
+  }
+}

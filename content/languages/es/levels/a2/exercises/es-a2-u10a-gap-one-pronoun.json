@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-gap-one-pronoun",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rozkaz z zaimkiem (lo, la, los, las).",
+  "explanation": "Zaimek zgadza się z rzeczą i dokleja się do czasownika.",
+  "configuration": {
+    "text": "¿Las judías? ___ (cortar, tú) en trozos. ¿El aceite? ___ (calentar, tú) a fuego medio. ¿Los tomates? ___ (rallar, tú).",
+    "gaps": [
+      {
+        "accepted": ["Córtalas"]
+      },
+      {
+        "accepted": ["Caliéntalo"]
+      },
+      {
+        "accepted": ["Rállalos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

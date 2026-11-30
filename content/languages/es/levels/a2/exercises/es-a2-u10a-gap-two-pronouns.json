@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-gap-two-pronouns",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rozkaz z dwoma zaimkami.",
+  "explanation": "Komu + co; le/les + lo → se lo.",
+  "configuration": {
+    "text": "¿La sal? Pása___ (a mí). ¿El libro de recetas? Dá___ (a Ola). ¿Las fotos? Enseñád___ (a nosotros).",
+    "gaps": [
+      {
+        "accepted": ["mela"]
+      },
+      {
+        "accepted": ["selo"]
+      },
+      {
+        "accepted": ["noslas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

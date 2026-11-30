@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-sound-tilde",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 26,
+    "phase": "sound"
+  },
+  "prompt": "Które słowo jest napisane poprawnie?",
+  "explanation": "Pa-sa + me + lo: akcent na PÁ, czwarta sylaba od końca → tilda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pásamelo"
+      },
+      {
+        "id": "opt-b",
+        "text": "pasamelo"
+      },
+      {
+        "id": "opt-c",
+        "text": "pasámelo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

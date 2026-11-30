@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-mc-arabic",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Które słowo NIE pochodzi z arabskiego?",
+  "explanation": "Arroz, azafrán i aceite są arabskie; sartén nie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sartén"
+      },
+      {
+        "id": "opt-b",
+        "text": "azafrán"
+      },
+      {
+        "id": "opt-c",
+        "text": "aceite"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

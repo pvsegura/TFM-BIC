@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-mc-se-recipe",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie z przepisu jest poprawne?",
+  "explanation": "Czasownik zgadza się z rzeczownikiem: las patatas → se pelan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se pelan las patatas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se pela las patatas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se pelamos las patatas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

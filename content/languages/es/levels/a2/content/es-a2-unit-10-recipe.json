@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 100,
+  "unit": 10,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 10A. En la cocina: una receta — przepis i tryb rozkazujący z zaimkami",
+  "description": "Gotujesz według przepisu i wydajesz polecenia: lavaos las manos, echa el aceite y caliéntalo, dáselos a Piotr, repartid el arroz, se echa el agua, el arroz no se toca — tryb rozkazujący dla tú i vosotros z jednym i dwoma zaimkami oraz se w przepisach.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Paella według przepisu babci" },
+    {
+      "type": "explanation",
+      "text": "Niedziela, mieszkanie Marty. Marta uczy Olę i Piotra robić prawdziwą paellę valenciana według przepisu swojej babci, ale sama tylko wydaje polecenia. Za pierwszym razem posłuchaj, co robi Piotr, a co Ola. Za drugim zapisz kolejne kroki przepisu. Za trzecim wyłap tryb rozkazujący z zaimkami: caliéntalo, dáselos, córtalas, repartidlo, oraz formy z se: se echa, no se toca."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u10-paella.png",
+      "alt": "Troje przyjaciół gotuje paellę w jasnej kuchni: mężczyzna miesza w dużej, płaskiej patelni, jedna kobieta kroi zieloną fasolkę, a druga wskazuje mu, co robić."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Marta",
+          "text": "Lavaos las manos y venid a la cocina. ¡Hoy la paella la hacéis vosotros!",
+          "translation": "Umyjcie ręce i chodźcie do kuchni. Dziś paellę robicie wy!"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¿Nosotros? Vale, pero tú dinos qué hay que hacer.",
+          "translation": "My? Dobra, ale ty mów nam, co trzeba robić."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Piotr, echa un buen chorro de aceite en la paella y caliéntalo a fuego medio.",
+          "translation": "Piotr, wlej sporo oliwy na patelnię i rozgrzej ją na średnim ogniu."
+        },
+        { "speaker": "Ola", "text": "¿Y yo qué hago?", "translation": "A ja co mam robić?" },
+        {
+          "speaker": "Marta",
+          "text": "Tú sala el pollo y el conejo y dáselos a Piotr.",
+          "translation": "Ty posól kurczaka i królika i daj je Piotrowi."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Gracias, Ola. ¿Los echo ya?",
+          "translation": "Dzięki, Ola. Mam je już wrzucić?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Sí, échalos y dóralos bien, unos quince minutos. Y dales la vuelta de vez en cuando.",
+          "translation": "Tak, wrzuć je i dobrze zrumień, jakieś piętnaście minut. I od czasu do czasu je przewracaj."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Y las judías verdes?",
+          "translation": "A zielona fasolka?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Están en la nevera. Sácalas, córtalas en trozos y échalas con la carne. Y el garrofó también.",
+          "translation": "Jest w lodówce. Wyjmij ją, pokrój w kawałki i wrzuć do mięsa. I garrofó też."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Garrofó? ¿Qué es eso?",
+          "translation": "Garrofó? Co to takiego?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Una judía blanca muy grande, típica de Valencia. Ahora, el tomate rallado y el pimentón. ¡Removedlo rápido, que se quema!",
+          "translation": "Bardzo duża biała fasola, typowa dla Walencji. Teraz starty pomidor i papryka w proszku. Mieszajcie szybko, bo się przypali!"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¿Echamos ya el arroz?",
+          "translation": "Wsypujemy już ryż?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Todavía no. Primero se echa el agua con el azafrán y la sal, y se deja hervir veinte minutos.",
+          "translation": "Jeszcze nie. Najpierw wlewa się wodę z szafranem i solą i gotuje się dwadzieścia minut."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Ahora sí: echad el arroz y repartidlo bien por toda la paella. Y a partir de ahora, el arroz no se toca.",
+          "translation": "Teraz tak: wsypcie ryż i dobrze rozprowadźcie go po całej patelni. A od teraz ryżu się nie rusza."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¿Nada? ¿Ni con la cuchara?",
+          "translation": "Wcale? Nawet łyżką?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Ni con la cuchara. Así se hace el socarrat: el arroz tostado del fondo, la mejor parte.",
+          "translation": "Nawet łyżką. Tak powstaje socarrat: przypieczony ryż z dna, najlepsza część."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Qué bien huele! Marta, ¿me das la receta?",
+          "translation": "Ale pachnie! Marta, dasz mi przepis?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Te la escribo esta noche. Pero la receta de verdad es de mi abuela… ¡y no se la da a nadie!",
+          "translation": "Napiszę ci go dziś wieczorem. Ale prawdziwy przepis ma moja babcia… i nikomu go nie daje!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Kuchnia: czynności, składniki, naczynia" },
+    {
+      "type": "table",
+      "caption": "Co robimy w kuchni",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["cortar (en trozos)", "kroić (w kawałki)", "pelar", "obierać"],
+        ["lavar", "myć", "rallar", "trzeć na tarce"],
+        ["echar / añadir", "wlać, wsypać / dodać", "mezclar", "wymieszać"],
+        ["remover", "mieszać (w garnku)", "batir", "ubijać, roztrzepywać"],
+        ["freír", "smażyć", "dorar", "zrumienić"],
+        ["hervir", "gotować się, wrzeć", "dar la vuelta", "przewrócić na drugą stronę"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Składniki, miary i naczynia",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el aceite de oliva", "oliwa", "un chorro de aceite", "trochę oliwy (strumyczek)"],
+        ["la sal", "sól", "una pizca de sal", "szczypta soli"],
+        ["el ajo", "czosnek", "un diente de ajo", "ząbek czosnku"],
+        ["el pimentón", "papryka w proszku", "el azafrán", "szafran"],
+        ["la sartén", "patelnia", "la olla", "garnek"],
+        [
+          "a fuego lento / fuerte",
+          "na małym / dużym ogniu",
+          "la cuchara de madera",
+          "drewniana łyżka"
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — PAELLA to po walencjańsku patelnia: pochodzi od łacińskiego patella, tak jak polska „patelnia”, a dopiero potem stała się nazwą potrawy. ARROZ, AZAFRÁN, ACEITE i AZÚCAR przyszły z arabskiego: początkowe a- lub az- to arabski rodzajnik al-. Polski „szafran” ma to samo źródło. FREÍR (smażyć) ma ten sam łaciński rdzeń co francuskie frites, z którego mamy „frytki”."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Tryb rozkazujący dla vosotros, zaimki przy rozkazie, se w przepisach"
+    },
+    {
+      "type": "explanation",
+      "text": "Tryb rozkazujący dla tú i usted znasz z A1: corta, echa, pon, haz; corte, eche, ponga, haga. Teraz forma dla vosotros, czyli polecenie do kilku znajomych: weź bezokolicznik i zamień końcowe -r na -d. Cortar → cortad, echar → echad, remover → removed, venir → venid. Ta forma nie ma wyjątków: poner → poned, hacer → haced. W Ameryce Łacińskiej zamiast niej używa się formy ustedes: corten, echen."
+    },
+    {
+      "type": "table",
+      "caption": "Tryb rozkazujący: tú, vosotros, usted",
+      "columns": ["Bezokolicznik", "tú", "vosotros", "usted"],
+      "rows": [
+        ["cortar", "corta", "cortad", "corte"],
+        ["echar", "echa", "echad", "eche"],
+        ["remover", "remueve", "removed", "remueva"],
+        ["freír", "fríe", "freíd", "fría"],
+        ["poner", "pon", "poned", "ponga"],
+        ["hacer", "haz", "haced", "haga"],
+        ["venir", "ven", "venid", "venga"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Czasowniki zwrotne w formie vosotros tracą -d przed zaimkiem os: lavad + os → lavaos (umyjcie się), sentad + os → sentaos (usiądźcie). Jedyny wyjątek to idos (idźcie sobie). W mowie potocznej usłyszysz też lavaros albo sentaros, ale poprawne są formy lavaos i sentaos."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Venir a la cocina y cortar las judías. / Lavados las manos.",
+      "right": "Venid a la cocina y cortad las judías. / Lavaos las manos.",
+      "explanation": "Bezokolicznik w roli rozkazu słychać w mowie potocznej, ale poprawna forma dla vosotros kończy się na -d. Przed os ta -d znika: lavaos."
+    },
+    {
+      "type": "explanation",
+      "text": "W rozkazie zaimki doklejasz na końcu czasownika, tworząc jedno słowo: córtalo, échalas, dales la vuelta. Gdy są dwa zaimki, kolejność jest stała: najpierw komu, potem co. Dámelo (daj mi to), pasádmela (podajcie mi ją). Tak jak w jednostce 7: le albo les przed lo, la, los, las zmienia się w se. Dale + los → dáselos (daj je jemu)."
+    },
+    {
+      "type": "table",
+      "caption": "Opis i rozkaz: gdzie stoi zaimek",
+      "columns": ["Czas teraźniejszy", "Tryb rozkazujący", "Polski"],
+      "rows": [
+        ["Lo cortas.", "Córtalo.", "Pokrój to."],
+        ["Me lo das.", "Dámelo.", "Daj mi to."],
+        ["Se los das (a Piotr).", "Dáselos.", "Daj je jemu."],
+        ["Me pasáis la sal.", "Pasadme la sal.", "Podajcie mi sól."],
+        ["Os laváis las manos.", "Lavaos las manos.", "Umyjcie ręce."]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Daj mi go. Pokrój je w kawałki. Daj je Piotrowi.",
+      "target": "Dámelo. Córtalas en trozos. Dáselas a Piotr.",
+      "note": "Po polsku zaimek jest osobnym słowem i może stać w różnych miejscach. W hiszpańskim rozkazie zaimki przyklejają się do czasownika, zawsze w kolejności: komu + co."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Lo dame. / Dame lo. / Dalome.",
+      "right": "Dámelo.",
+      "explanation": "W rozkazie zaimki stoją za czasownikiem, razem z nim w jednym słowie, najpierw komu (me), potem co (lo). Słowo się wydłuża, więc dochodzi tilda."
+    },
+    {
+      "type": "explanation",
+      "text": "W książkach kucharskich i na opakowaniach przepis często pisze się bezosobowo, z se: Se pelan las patatas (obiera się ziemniaki), se echa el agua (wlewa się wodę). Czasownik zgadza się z rzeczownikiem: se pela la cebolla, ale se pelan las patatas. Tak też mówi się o zasadach: El arroz no se toca (ryżu się nie rusza). Przeczenie w trybie rozkazującym ma inną formę, którą poznasz na poziomie B1; na razie wystarczy no se toca albo no hay que tocarlo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Se pela las patatas. / Se corta los tomates.",
+      "right": "Se pelan las patatas. / Se cortan los tomates.",
+      "explanation": "Przy se czasownik zgadza się z rzeczownikiem: jedna rzecz → se pela; kilka → se pelan."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Akcent z zaimkami: dámelo, pásamelo, cortadlo"
+    },
+    {
+      "type": "explanation",
+      "text": "Gdy doklejasz zaimki, akcent zostaje na tej samej sylabie co w samym czasowniku: DA → DÁ-me-lo, PA-sa → PÁ-sa-me-lo, COR-ta → CÓR-ta-lo. Słowo się wydłuża, więc akcent ląduje na trzeciej albo czwartej sylabie od końca i zawsze dostaje tildę. Dame (DA-me) jeszcze jej nie potrzebuje. Forma vosotros ma akcent na końcówce -ad, -ed, -id: cor-TAD → cor-TAD-lo, re-par-TID → re-par-TID-lo, bez tildy."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Forma", "Sylaby", "Tilda"],
+      "rows": [
+        ["dame", "DA-me", "nie"],
+        ["dámelo", "DÁ-me-lo", "tak"],
+        ["pásamelo", "PÁ-sa-me-lo", "tak"],
+        ["córtalas", "CÓR-ta-las", "tak"],
+        ["cortadlas", "cor-TAD-las", "nie"],
+        ["repartidlo", "re-par-TID-lo", "nie"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Kuchnia walencka i hiszpańskie przepisy" },
+    {
+      "type": "reading",
+      "title": "Gazpacho andaluz (para cuatro personas)",
+      "paragraphs": [
+        "Ingredientes: un kilo de tomates maduros, un pimiento verde, medio pepino, un diente de ajo, un trozo de pan duro, medio vaso de aceite de oliva, un chorro de vinagre y sal.",
+        "Se lavan bien las verduras. Se pelan el pepino y el ajo. Después se cortan los tomates, el pimiento y el pepino en trozos grandes.",
+        "Se pone todo en la batidora con el pan, el aceite, el vinagre y una pizca de sal, y se tritura muy bien. Si está muy espeso, se añade un poco de agua fría.",
+        "Se mete en la nevera dos horas como mínimo. Se sirve muy frío, con trocitos de pepino, pimiento y pan por encima. En verano muchos lo toman también en vaso, como una bebida."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Dla Walencjan klasyczna paella valenciana to kurczak, królik, zielona fasolka, garrofó, pomidor, oliwa, papryka w proszku, szafran, woda, sól i ryż — i nigdy chorizo. Paella z owocami morza to osobne danie: paella de marisco.",
+        "Ryż uprawia się wokół Albufery, dużej laguny na południe od Walencji, od czasów arabskich. Stąd arabskie słowa w kuchni: arroz, azafrán, aceite.",
+        "Paellę tradycyjnie gotuje się w niedzielę dla całej rodziny, czasem na ogniu z drewna, i je się ją prosto z patelni, każdy ze swojej strony. Walencjanie jedzą ją w porze obiadu, rzadko wieczorem. Przypieczony ryż z dna, socarrat, uchodzi za najlepszą część.",
+        "W całej Hiszpanii trwa żartobliwy spór o tortillę de patatas: con cebolla czy sin cebolla? Każda rodzina ma swój przepis i uważa go za jedyny prawdziwy."
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twój przepis dla hiszpańskich przyjaciół"
+    },
+    {
+      "type": "mission",
+      "title": "Naucz znajomych gotować polskie danie",
+      "steps": [
+        "Wybierz ulubione polskie danie i wypisz składniki z miarami: un kilo de…, una pizca de…, un chorro de…",
+        "Napisz kroki dla jednej osoby w trybie rozkazującym: pela, corta, echa, remueve, fríe…",
+        "Przepisz trzy kroki dla kilku osób (vosotros): pelad, cortad, echad…",
+        "Użyj zaimków: córtalas, échalo, dales la vuelta, i jednego zdania z dwoma zaimkami: pásamelo, dáselo.",
+        "Dodaj jedną zasadę z se: … no se toca, se sirve frío, se come con…",
+        "Nagraj przepis i sprawdź akcent w dámelo, córtalo, cortadlo."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Lavaos las manos y venid a la cocina.",
+          "translation": "Umyjcie ręce i chodźcie do kuchni."
+        },
+        {
+          "text": "Echa un chorro de aceite y caliéntalo.",
+          "translation": "Wlej trochę oliwy i ją rozgrzej."
+        },
+        {
+          "text": "Sala el pollo y dáselo a Piotr.",
+          "translation": "Posól kurczaka i daj go Piotrowi."
+        },
+        {
+          "text": "Sácalas, córtalas en trozos y échalas.",
+          "translation": "Wyjmij je, pokrój w kawałki i wrzuć."
+        },
+        {
+          "text": "Echad el arroz y repartidlo bien.",
+          "translation": "Wsypcie ryż i dobrze go rozprowadźcie."
+        },
+        { "text": "El arroz no se toca.", "translation": "Ryżu się nie rusza." },
+        { "text": "Se pelan las patatas.", "translation": "Obiera się ziemniaki." },
+        {
+          "text": "¿Me das la receta? — Te la escribo.",
+          "translation": "Dasz mi przepis? — Napiszę ci go."
+        }
+      ],
+      "canDo": [
+        "zrozumieć i wydać polecenia w kuchni",
+        "utworzyć tryb rozkazujący dla vosotros, także z czasownikami zwrotnymi (lavaos)",
+        "dokleić do rozkazu jeden lub dwa zaimki: córtalo, dámelo, dáselos",
+        "zrozumieć przepis napisany z se: se pelan, se echa",
+        "nazwać podstawowe czynności, składniki i miary w kuchni",
+        "postawić tildę w dámelo, córtalo i wiedzieć, dlaczego cortadlo jej nie ma"
+      ]
+    }
+  ]
+}

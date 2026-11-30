@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-listen-oil",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Piotr robi na początku?",
+  "explanation": "Echa un buen chorro de aceite en la paella y caliéntalo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wlewa oliwę i ją rozgrzewa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kroi fasolkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Soli mięso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

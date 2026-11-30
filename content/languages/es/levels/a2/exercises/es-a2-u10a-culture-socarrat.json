@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-culture-socarrat",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: co to jest socarrat?",
+  "explanation": "Przypieczona warstwa ryżu z dna patelni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przypieczony ryż z dna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sos do paelli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Drewniana łyżka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

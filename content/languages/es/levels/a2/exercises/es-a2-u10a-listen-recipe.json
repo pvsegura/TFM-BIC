@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-listen-recipe",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola może nie dostać prawdziwego przepisu?",
+  "explanation": "La receta de verdad es de mi abuela… ¡y no se la da a nadie!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo babcia Marty nikomu go nie daje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo Marta go zgubiła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo przepis jest w internecie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

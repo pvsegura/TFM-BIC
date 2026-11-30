@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-listen-garrofo",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co to jest garrofó?",
+  "explanation": "Una judía blanca muy grande, típica de Valencia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Duża biała fasola z Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rodzaj ryżu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ostra kiełbasa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

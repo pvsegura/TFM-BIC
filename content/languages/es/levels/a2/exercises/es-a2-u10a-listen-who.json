@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-listen-who",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto naprawdę gotuje paellę?",
+  "explanation": "¡Hoy la paella la hacéis vosotros!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ola i Piotr, a Marta wydaje polecenia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sama Marta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Babcia Marty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

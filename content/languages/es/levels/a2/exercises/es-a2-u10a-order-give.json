@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-order-give",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Podaj mi sól, proszę.",
+  "explanation": "Pásame + la sal + por favor.",
+  "configuration": {
+    "items": ["Pásame", "la sal,", "por favor."],
+    "joiner": " "
+  }
+}

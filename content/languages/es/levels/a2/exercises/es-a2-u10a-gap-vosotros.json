@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-gap-vosotros",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij tryb rozkazujący dla vosotros.",
+  "explanation": "Bezokolicznik: -r → -d.",
+  "configuration": {
+    "text": "___ (venir) a la cocina, ___ (cortar) las judías y ___ (poner) la mesa.",
+    "gaps": [
+      {
+        "accepted": ["Venid"]
+      },
+      {
+        "accepted": ["cortad"]
+      },
+      {
+        "accepted": ["poned"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

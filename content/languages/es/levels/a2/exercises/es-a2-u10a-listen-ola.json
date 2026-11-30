@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-listen-ola",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robi Ola z kurczakiem i królikiem?",
+  "explanation": "Tú sala el pollo y el conejo y dáselos a Piotr.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Soli je i podaje Piotrowi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kroi je w kawałki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wkłada je do lodówki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

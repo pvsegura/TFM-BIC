@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-sound-damelo",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w dámelo?",
+  "explanation": "Na pierwszej sylabie, tak jak w da: DÁ-me-lo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na DÁ."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na ME."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na LO."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-gap-se",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formy z se.",
+  "explanation": "Se + 3. osoba l. poj. albo mn., w zależności od rzeczownika.",
+  "configuration": {
+    "text": "Primero se ___ (lavar) los tomates. Después se ___ (echar) el aceite. El arroz no se ___ (tocar).",
+    "gaps": [
+      {
+        "accepted": ["lavan"]
+      },
+      {
+        "accepted": ["echa"]
+      },
+      {
+        "accepted": ["toca"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

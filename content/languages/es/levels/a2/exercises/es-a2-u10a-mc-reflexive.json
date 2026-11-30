@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-mc-reflexive",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Umyjcie ręce!” (do znajomych). Co wybierasz?",
+  "explanation": "Lavad + os → -d znika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Lavaos las manos!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Lavados las manos!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Lavar las manos!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

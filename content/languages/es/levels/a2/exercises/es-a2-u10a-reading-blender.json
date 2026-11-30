@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-reading-blender",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co się robi, gdy gazpacho jest za gęste?",
+  "explanation": "Si está muy espeso, se añade un poco de agua fría.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dodaje się trochę zimnej wody."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dodaje się więcej chleba."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gotuje się je dłużej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

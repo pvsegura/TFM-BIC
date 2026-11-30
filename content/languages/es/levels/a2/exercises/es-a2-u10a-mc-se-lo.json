@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-mc-se-lo",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Daj je Piotrowi” (el pollo y el conejo). Co wybierasz?",
+  "explanation": "Le + los → se los: dáselos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dáselos a Piotr."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dálelos a Piotr."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dalos le a Piotr."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

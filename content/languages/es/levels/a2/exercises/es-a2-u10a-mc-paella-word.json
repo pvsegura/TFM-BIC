@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-mc-paella-word",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co pierwotnie znaczy słowo paella?",
+  "explanation": "Po walencjańsku to naczynie, z łacińskiego patella — jak polska „patelnia”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Patelnię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ryż."
+      },
+      {
+        "id": "opt-c",
+        "text": "Niedzielę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

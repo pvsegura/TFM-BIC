@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-match-actions",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Połącz czynności z tłumaczeniem.",
+  "explanation": "Cortar = kroić, pelar = obierać.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "cortar",
+        "right": "kroić"
+      },
+      {
+        "left": "pelar",
+        "right": "obierać"
+      },
+      {
+        "left": "rallar",
+        "right": "trzeć na tarce"
+      },
+      {
+        "left": "freír",
+        "right": "smażyć"
+      },
+      {
+        "left": "dar la vuelta",
+        "right": "przewrócić na drugą stronę"
+      }
+    ]
+  }
+}

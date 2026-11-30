@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-write-recipe",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz przepis na proste polskie danie dla hiszpańskiego przyjaciela: składniki z miarami i kroki w trybie rozkazującym (tú), z zaimkami.",
+  "explanation": "Sprawdź: un kilo de…, una pizca de…; pela, corta, echa, remueve…; córtalas, échalo, dales la vuelta; jedno zdanie z se.",
+  "configuration": {
+    "modelAnswer": "Para hacer placki necesitas un kilo de patatas, una cebolla, un huevo, dos cucharadas de harina y una pizca de sal. Pela las patatas y la cebolla y rállalas. Añade el huevo, la harina y la sal y mézclalo todo. Calienta aceite en una sartén, echa la masa a cucharadas y fríe los placki. Dales la vuelta después de dos o tres minutos. Se comen con nata o con azúcar.",
+    "checklist": ["składniki z miarami", "tryb rozkazujący z zaimkami", "zdanie z se"],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

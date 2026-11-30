@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10a-mc-two-pronouns",
+  "lessonId": "es-a2-unit-10-recipe",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Daj mi to (el cuchillo).” Co wybierasz?",
+  "explanation": "Najpierw komu (me), potem co (lo), w jednym słowie z tildą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dámelo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo dame."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dame me lo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
