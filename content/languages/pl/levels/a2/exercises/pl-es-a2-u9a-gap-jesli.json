@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-gap-jesli",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el futuro.",
+  "explanation": "Jeśli + futuro, + futuro: będzie padać → będziemy grać.",
+  "configuration": {
+    "text": "Jeśli ___ (padać), ___ (my, grać) w planszówki.",
+    "gaps": [
+      {
+        "accepted": ["będzie padać"]
+      },
+      {
+        "accepted": ["będziemy grać"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

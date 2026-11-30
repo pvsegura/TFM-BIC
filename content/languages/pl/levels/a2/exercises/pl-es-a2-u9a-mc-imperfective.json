@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-mc-imperfective",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«En verano estaré trabajando mucho.» ¿Qué eliges?",
+  "explanation": "Actividad que dura → będę + infinitivo imperfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Latem będę dużo pracować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Latem popracuję będę dużo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Latem będę dużo popracować."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

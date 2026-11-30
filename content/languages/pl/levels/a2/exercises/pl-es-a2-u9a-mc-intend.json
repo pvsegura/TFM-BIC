@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-mc-intend",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "«Pienso quedarme en Varsovia.» ¿Qué eliges?",
+  "explanation": "Zamierzać + infinitivo para una intención.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zamierzam zostać w Warszawie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zamierzam zostanę w Warszawie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zamierzam, że zostać w Warszawie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

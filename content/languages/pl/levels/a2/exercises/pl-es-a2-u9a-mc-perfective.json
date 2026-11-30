@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-mc-perfective",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«En julio iré a España.» ¿Qué frase es correcta?",
+  "explanation": "Pojechać es perfectivo: su presente ya es futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W lipcu pojadę do Hiszpanii."
+      },
+      {
+        "id": "opt-b",
+        "text": "W lipcu będę pojechać do Hiszpanii."
+      },
+      {
+        "id": "opt-c",
+        "text": "W lipcu będę pojadę do Hiszpanii."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

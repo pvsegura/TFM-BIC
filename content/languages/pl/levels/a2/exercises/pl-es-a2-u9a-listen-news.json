@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-listen-news",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha decidido Tomek?",
+  "explanation": "Postanowiłem nie jechać do Krakowa. Zamierzam zostać w Warszawie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quedarse en Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mudarse a Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Volver con sus padres."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-culture-school",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cuándo terminan las vacaciones escolares en Polonia?",
+  "explanation": "El 31 de agosto; el curso empieza en septiembre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 31 de agosto."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 15 de septiembre."
+      },
+      {
+        "id": "opt-c",
+        "text": "El 15 de julio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

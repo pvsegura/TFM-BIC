@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-listen-july",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿adónde irá Javier en julio?",
+  "explanation": "W lipcu pojadę do Hiszpanii odwiedzić rodzinę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A España, a ver a su familia."
+      },
+      {
+        "id": "opt-b",
+        "text": "A los Tatras con su hermano."
+      },
+      {
+        "id": "opt-c",
+        "text": "A Italia con Tomek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

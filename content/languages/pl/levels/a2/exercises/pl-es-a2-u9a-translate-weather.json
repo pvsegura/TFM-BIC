@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-translate-weather",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: Si hace buen tiempo, iremos a la montaña.",
+  "explanation": "Jeśli + futuro (będzie), futuro perfectivo (pojedziemy).",
+  "configuration": {
+    "acceptedAnswers": [
+      "Jeśli będzie ładna pogoda, pojedziemy w góry.",
+      "Jeżeli będzie ładna pogoda, pojedziemy w góry.",
+      "Jeśli będzie dobra pogoda, pojedziemy w góry."
+    ],
+    "caseSensitive": false
+  }
+}

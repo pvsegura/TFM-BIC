@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-listen-august",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hará Javier en agosto?",
+  "explanation": "W sierpniu przejdę z bratem szlak w Tatrach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una ruta por los Tatras con su hermano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trabajar en Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ir al pueblo de su abuela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-mc-schronisko",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es un schronisko en las montañas?",
+  "explanation": "De schronić się, refugiarse.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un refugio de montaña."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un hotel de lujo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una tienda de deporte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-listen-september",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo tendrá Tomek días libres?",
+  "explanation": "We wrześniu będę miał dwa tygodnie wolnego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos semanas en septiembre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Todo agosto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un fin de semana en julio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

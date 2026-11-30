@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-mc-jesli",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«Si tengo dinero, iré a Italia.» ¿Qué eliges?",
+  "explanation": "Después de jeśli, con sentido de futuro, va el futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli będę miał pieniądze, pojadę do Włoch."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli będę miał pieniądze, będę pojechać do Włoch."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli miałem pieniądze, pojadę do Włoch."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

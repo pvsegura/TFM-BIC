@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-reading-masuria",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 31,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué harán los amigos en Masuria si llueve?",
+  "explanation": "Jeśli będzie padać, będziemy grać w planszówki i jeść ryby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jugar a juegos de mesa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir en bicicleta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Volver a casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

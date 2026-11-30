@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-listen-kasia",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué plan tiene Kasia?",
+  "explanation": "Pojadę na wieś do babci, jak zawsze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ir al pueblo de su abuela."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir a la playa con Javier."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabajar todo el verano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

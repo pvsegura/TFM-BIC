@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-mc-aspect",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«Mañana haré la compra (y la terminaré).» ¿Qué eliges?",
+  "explanation": "Un hecho terminado → perfectivo zrobić: zrobię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jutro zrobię zakupy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jutro będę zrobić zakupy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jutro robię zakupy będę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

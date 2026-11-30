@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9a-gap-bede",
+  "lessonId": "pl-es-a2-unit-9-summer-plans",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la forma de być en futuro.",
+  "explanation": "Być: będę, będziesz, będzie, będziemy, będziecie, będą.",
+  "configuration": {
+    "text": "Latem ___ (ja) dużo pracować. Co ___ (wy) robić? Jutro ___ upał.",
+    "gaps": [
+      {
+        "accepted": ["będę"]
+      },
+      {
+        "accepted": ["będziecie"]
+      },
+      {
+        "accepted": ["będzie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
