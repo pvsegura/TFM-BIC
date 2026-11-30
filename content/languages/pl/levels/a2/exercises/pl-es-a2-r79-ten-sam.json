@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-ten-sam",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9970,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con ten sam en acusativo.",
+  "explanation": "Concuerda con el sustantivo: książkę → tę samą; sweter → ten sam.",
+  "configuration": {
+    "text": "Brat dał mi ___ ___ książkę co mama! A Tomek ma ___ ___ sweter co ja.",
+    "gaps": [
+      {
+        "accepted": ["tę"]
+      },
+      {
+        "accepted": ["samą"]
+      },
+      {
+        "accepted": ["ten"]
+      },
+      {
+        "accepted": ["sam"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

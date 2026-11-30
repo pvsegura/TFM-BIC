@@ -296,7 +296,12 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     si + presente + futuro, dentro de; agosto, operación salida, el pueblo, Camino del Norte) y `pl-es-a2-unit-9-summer-plans`
     (order 1090, będę + inf. vs perfectivo pojadę, zamierzam + inf., jeśli + futuro, za + ac.; majówka, 15 de agosto, Mazury,
     schroniska; Tomek decide quedarse en Varsovia), 37 cada una. Foto compartida del usuario `a2-u9-plans.png`.
-  - Siguiente: unidad 9B — y después repaso 7–9.
+  - Unidad 9B escrita en los dos: `es-a2-unit-9-future` (order 95, futuro en predicciones, seguro que / creo que / a lo mejor,
+    creo que no + futuro, esperar + inf., sin cuando + futuro; sabré/querré/pondré/valdrá; noche de San Juan, Hogueras de Alicante)
+    y `pl-es-a2-unit-9-future` (order 1095, przyjdę/przyjadę/znajdę/wezmę, na pewno/chyba/może, kiedy + futuro, mam nadzieję, że;
+    prz → [pš]; noc Kupały, wianki, kwiat paproci, andrzejki), 37 / 36. Repasos 7–9 (24 + 24: es order 1000 en 9B, pl 9900).
+    Foto compartida `a2-u9-san-juan.png`: PENDIENTE (prompt dado al usuario).
+  - Siguiente: unidad 10A (receta: imperativo con pronombres / pokrój, dodaj).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

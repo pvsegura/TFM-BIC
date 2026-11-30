@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-perfective",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Mañana te llamaré (una vez).» ¿Qué eliges?",
+  "explanation": "Un hecho → perfectivo: zadzwonię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jutro do ciebie zadzwonię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jutro będę do ciebie zadzwonić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jutro do ciebie zadzwoniłem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

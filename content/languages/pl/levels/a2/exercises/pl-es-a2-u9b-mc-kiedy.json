@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-mc-kiedy",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "«Cuando tenga cuarenta años, viviré junto al mar.» ¿Qué eliges? (habla un hombre)",
+  "explanation": "Kiedy referido al futuro → futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy będę miał czterdzieści lat, będę mieszkał nad morzem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy mam czterdzieści lat, będę mieszkał nad morzem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy miałem czterdzieści lat, będę mieszkał nad morzem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-pasowac",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9960,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Estos zapatos me quedan pequeños.» ¿Qué eliges?",
+  "explanation": "Pasować + dativo; za + adjetivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te buty nie pasują mi, są za małe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Te buty nie pasuję, są za małe."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te buty mnie pasują małe za."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

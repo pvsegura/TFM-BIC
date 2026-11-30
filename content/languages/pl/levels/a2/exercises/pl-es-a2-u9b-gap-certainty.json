@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-gap-certainty",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "Completa con na pewno, chyba o może.",
+  "explanation": "Seguro → na pewno; supones → chyba; no lo sabes → może.",
+  "configuration": {
+    "text": "Jutro ___ wzejdzie słońce. Nie jestem pewien, ale ___ przyjdę. Nie wiem, ___ tak, ___ nie.",
+    "gaps": [
+      {
+        "accepted": ["na pewno"]
+      },
+      {
+        "accepted": ["chyba"]
+      },
+      {
+        "accepted": ["może"]
+      },
+      {
+        "accepted": ["może"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

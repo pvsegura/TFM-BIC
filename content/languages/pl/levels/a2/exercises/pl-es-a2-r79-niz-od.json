@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-niz-od",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Varsovia es más grande que Cracovia.» ¿Qué frase es correcta?",
+  "explanation": "Niż + nominativo; od + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Warszawa jest większa od Krakowa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Warszawa jest większa niż Krakowa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Warszawa jest większa od Kraków."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

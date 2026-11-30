@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-comparative",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con el comparativo.",
+  "explanation": "Duży → większy; drogi → droższy; dobry → lepszy.",
+  "configuration": {
+    "text": "Warszawa jest ___ (duży) niż Kraków, a mieszkania w Warszawie są ___ (drogi). Klimat w Hiszpanii jest ___ (dobry).",
+    "gaps": [
+      {
+        "accepted": ["większa"]
+      },
+      {
+        "accepted": ["droższe"]
+      },
+      {
+        "accepted": ["lepszy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

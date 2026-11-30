@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-gap-musiec",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Completa con będzie + móc / musieć (habla de una mujer).",
+  "explanation": "Móc y musieć no tienen perfectivo: będzie mogła, będzie musiała.",
+  "configuration": {
+    "text": "Kasia ___ ___ (musieć) nauczyć się hiszpańskiego. Za rok ___ ___ (móc) rozmawiać z Javierem.",
+    "gaps": [
+      {
+        "accepted": ["będzie"]
+      },
+      {
+        "accepted": ["musiała"]
+      },
+      {
+        "accepted": ["będzie"]
+      },
+      {
+        "accepted": ["mogła"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

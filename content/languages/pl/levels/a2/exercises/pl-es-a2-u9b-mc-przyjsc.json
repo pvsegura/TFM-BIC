@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-mc-przyjsc",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«¿Vendrás mañana a la fiesta?» (a pie) ¿Qué eliges?",
+  "explanation": "Przyjść (a pie) → przyjdziesz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyjdziesz jutro na imprezę?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyjedziesz jutro na imprezę pieszo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyjść jutro na imprezę?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

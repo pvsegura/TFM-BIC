@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-mc-least-sure",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 24,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué frase expresa MENOS seguridad?",
+  "explanation": "Na pewno > myślę, że > chyba > może.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Może przyjadę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pewno przyjadę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Myślę, że przyjadę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

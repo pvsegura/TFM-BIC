@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-reading-bike",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 62,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cómo se moverá Kasia por la ciudad?",
+  "explanation": "Będziesz wszędzie jeździć rowerem, jak teraz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En bici."
+      },
+      {
+        "id": "opt-b",
+        "text": "En coche."
+      },
+      {
+        "id": "opt-c",
+        "text": "En metro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

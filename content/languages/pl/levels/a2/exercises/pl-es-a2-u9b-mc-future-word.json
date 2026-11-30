@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-mc-future-word",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 25,
+    "phase": "connect"
+  },
+  "prompt": "¿De qué verbo viene przyszłość?",
+  "explanation": "Lo que viene: przyjść (przyszły).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De przyjść, venir."
+      },
+      {
+        "id": "opt-b",
+        "text": "De pisać, escribir."
+      },
+      {
+        "id": "opt-c",
+        "text": "De szukać, buscar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

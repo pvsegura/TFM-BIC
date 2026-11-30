@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-listen-paella",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hará Javier en la empresa de Tomek?",
+  "explanation": "Zatrudnię ciebie: będziesz robił najlepszą paellę w Warszawie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La mejor paella de Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las cuentas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Clases de español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-mu-jej",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con mu, jej o im.",
+  "explanation": "A él → mu; a ella → jej; a ellos → im.",
+  "configuration": {
+    "text": "Tomek ma urodziny. Co ___ kupimy? Kasia lubi kwiaty, damy ___ róże. Rodzice? Wyślemy ___ zdjęcia.",
+    "gaps": [
+      {
+        "accepted": ["mu"]
+      },
+      {
+        "accepted": ["jej"]
+      },
+      {
+        "accepted": ["im"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

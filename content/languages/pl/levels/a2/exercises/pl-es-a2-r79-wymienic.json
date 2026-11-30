@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-wymienic",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9950,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «¿Puedo cambiarlo por otro?» (el libro) ¿Qué eliges?",
+  "explanation": "Wymienić na + acusativo: na inną (książka).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy mogę ją wymienić na inną?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy mogę ją wymienić za inną?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy mogę ją wymienić do innej?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

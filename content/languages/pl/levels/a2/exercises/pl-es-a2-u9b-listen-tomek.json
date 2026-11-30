@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-listen-tomek",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué se predice Tomek?",
+  "explanation": "Za dziesięć lat będę miał własną firmę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Su propia empresa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un trabajo en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una casa junto al mar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

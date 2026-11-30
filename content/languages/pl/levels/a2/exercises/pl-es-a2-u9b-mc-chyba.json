@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-mc-chyba",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Supones que no lo encontraréis, aunque no estás del todo seguro. ¿Qué dices?",
+  "explanation": "Suposición bastante probable → chyba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chyba go nie znajdziemy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pewno go znajdziemy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Może go znaleźliśmy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

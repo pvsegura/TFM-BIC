@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-bardziej",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Este barrio es más interesante.» ¿Qué eliges?",
+  "explanation": "Adjetivos largos: bardziej + adjetivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta dzielnica jest bardziej interesująca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta dzielnica jest interesującejsza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ta dzielnica jest więcej interesująca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u9b-listen-paper",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hay que escribir en el papel?",
+  "explanation": "Jakie będzie twoje życie za dziesięć lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cómo será tu vida dentro de diez años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Qué hiciste este año."
+      },
+      {
+        "id": "opt-c",
+        "text": "A quién quieres más."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

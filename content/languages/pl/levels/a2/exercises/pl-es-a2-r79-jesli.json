@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r79-jesli",
+  "lessonId": "pl-es-a2-unit-9-future",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Si tengo tiempo, iré a verte.» ¿Qué eliges? (habla un hombre)",
+  "explanation": "Jeśli + futuro con sentido de futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli będę miał czas, przyjdę do ciebie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli miałem czas, przyjdę do ciebie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli będę miał czas, przyszedłem do ciebie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
