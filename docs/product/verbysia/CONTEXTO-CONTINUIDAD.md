@@ -285,7 +285,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Regla de tests: si una respuesta aceptada tiene ó/ł/ż…, la primera aceptada debe llevar ese diacrítico.
   - Unidad 7B escrita en los dos: `es-a2-unit-7-exchange` (order 75, otro sin un, el mismo, cambiar por, quedar) y
     `pl-es-a2-unit-7-exchange` (order 1075, wymienić na, inny / ten sam, pasować, za + adjetivo), 37 y 36 ejercicios.
-    Foto compartida `a2-u7-exchange.png` **pendiente**.
+    Foto compartida del usuario `a2-u7-exchange.png`.
   - Siguiente: unidad 8A (comparar ciudades: comparativos / stopniowanie).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
