@@ -300,7 +300,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     creo que no + futuro, esperar + inf., sin cuando + futuro; sabré/querré/pondré/valdrá; noche de San Juan, Hogueras de Alicante)
     y `pl-es-a2-unit-9-future` (order 1095, przyjdę/przyjadę/znajdę/wezmę, na pewno/chyba/może, kiedy + futuro, mam nadzieję, że;
     prz → [pš]; noc Kupały, wianki, kwiat paproci, andrzejki), 37 / 36. Repasos 7–9 (24 + 24: es order 1000 en 9B, pl 9900).
-    Foto compartida `a2-u9-san-juan.png`: PENDIENTE (prompt dado al usuario).
+    Foto compartida del usuario `a2-u9-san-juan.png` (playa de mar: la escena pl pasa en el Báltico).
   - Siguiente: unidad 10A (receta: imperativo con pronombres / pokrój, dodaj).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
