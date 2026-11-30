@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-listen-colour",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué color compran la bufanda?",
+  "explanation": "Czy jest w kolorze niebieskim? — Tak, proszę bardzo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Azul."
+      },
+      {
+        "id": "opt-b",
+        "text": "Roja."
+      },
+      {
+        "id": "opt-c",
+        "text": "Verde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

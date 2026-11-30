@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-culture-imieniny",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué son las imieniny?",
+  "explanation": "El día del santo o del nombre, que se celebra como un cumpleaños.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El día del santo o del nombre."
+      },
+      {
+        "id": "opt-b",
+        "text": "El día de la boda."
+      },
+      {
+        "id": "opt-c",
+        "text": "El fin de las vacaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

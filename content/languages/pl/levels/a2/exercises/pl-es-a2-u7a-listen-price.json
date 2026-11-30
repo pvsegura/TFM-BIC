@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-listen-price",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto cuesta la bufanda?",
+  "explanation": "Kosztuje sto czterdzieści złotych.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "140 esloti."
+      },
+      {
+        "id": "opt-b",
+        "text": "104 esloti."
+      },
+      {
+        "id": "opt-c",
+        "text": "40 esloti."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

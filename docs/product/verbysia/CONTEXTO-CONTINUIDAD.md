@@ -280,7 +280,10 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     con dos puntos) y `pl-es-a2-unit-6-office` (order 1065, teléfono, presente + właśnie, correo formal con coma), 37 cada
     una; repasos `es-a2-r46-*` y `pl-es-a2-r46-*`, 24 cada uno. Foto compartida del usuario `a2-u6-office.png`.
     Nota: el validador no admite saltos de línea en los textos; usar « / ».
-  - Siguiente: unidad 7A (regalos: pronombres de objeto / dativo en polaco).
+  - Unidad 7A escrita en los dos: `es-a2-unit-7-gift` (order 70, lo/la/le, se lo, a personal) y `pl-es-a2-unit-7-gift`
+    (order 1070, dativo, mu/jej/im y go/ją/je, alternancias), 37 cada una. Foto compartida `a2-u7-gift.png` **pendiente**.
+    Regla de tests: si una respuesta aceptada tiene ó/ł/ż…, la primera aceptada debe llevar ese diacrítico.
+  - Siguiente: unidad 7B (cambiar y devolver en la tienda).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

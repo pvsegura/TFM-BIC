@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-listen-change",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en cuánto tiempo se puede cambiar el regalo?",
+  "explanation": "Z paragonem może go wymienić w ciągu miesiąca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un mes, con el tique."
+      },
+      {
+        "id": "opt-b",
+        "text": "En una semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "No se puede cambiar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

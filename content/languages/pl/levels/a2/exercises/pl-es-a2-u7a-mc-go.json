@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-mc-go",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«¿La bufanda (szalik)? La compramos.» ¿Qué eliges?",
+  "explanation": "Szalik es masculino → go.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szalik? Bierzemy go."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szalik? Bierzemy ją."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szalik? Bierzemy je."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

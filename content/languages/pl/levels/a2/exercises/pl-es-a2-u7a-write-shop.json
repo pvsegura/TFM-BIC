@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-write-shop",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe un diálogo en una tienda: compras un regalo para una amiga, preguntas por el color y el precio, te decides y pides que lo envuelvan. Usa al menos cuatro pronombres.",
+  "explanation": "Comprueba: Czy jest w kolorze…?, Mogę go / ją zobaczyć?, Biorę go / ją, Czy może pani zapakować?, jej / mu…",
+  "configuration": {
+    "modelAnswer": "—Dzień dobry. Szukam prezentu dla przyjaciółki. Czy ta torebka jest w kolorze czarnym? —Tak, proszę bardzo. —Mogę ją zobaczyć? Ile kosztuje? —Dwieście złotych. —Dobrze, biorę ją. Czy może pani ją zapakować? —Oczywiście. —A jeśli jej się nie spodoba, może ją wymienić? —Tak, z paragonem.",
+    "checklist": ["al menos cuatro pronombres", "color y precio", "envolver"],
+    "minWords": 35,
+    "maxWords": 110
+  }
+}

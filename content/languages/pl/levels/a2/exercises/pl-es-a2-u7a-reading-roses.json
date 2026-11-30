@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-reading-roses",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuántas rosas compró la autora?",
+  "explanation": "Siedem, bo w Polsce zawsze daje się nieparzystą liczbę kwiatów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Siete."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seis."
+      },
+      {
+        "id": "opt-c",
+        "text": "Doce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

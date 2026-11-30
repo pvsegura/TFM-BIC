@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-gap-pronouns-acc",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa con go, ją o je.",
+  "explanation": "Masculino → go; femenino → ją; plural de cosas → je.",
+  "configuration": {
+    "text": "Książka? Kasia chce ___. Szalik? Zakładam ___. Kwiaty? Stawiam ___ w wazonie.",
+    "gaps": [
+      {
+        "accepted": ["ją"]
+      },
+      {
+        "accepted": ["go"]
+      },
+      {
+        "accepted": ["je"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

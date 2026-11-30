@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-mc-pomoc",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Te ayudaré.» ¿Qué frase es correcta?",
+  "explanation": "Pomóc pide dativo: ci.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pomogę ci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pomogę cię."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pomogę ciebie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

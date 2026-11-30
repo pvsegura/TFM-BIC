@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-mc-brat",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Le compré una bufanda a mi hermano.» ¿Qué eliges?",
+  "explanation": "Brat → bratu (dativo irregular).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kupiłem bratu szalik."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupiłem bratowi szalik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kupiłem brata szalik."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

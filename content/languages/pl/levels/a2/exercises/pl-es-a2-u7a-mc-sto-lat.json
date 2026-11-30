@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-mc-sto-lat",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es Sto lat?",
+  "explanation": "La canción de cumpleaños: se desea a la persona vivir cien años.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La canción de cumpleaños polaca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un pastel típico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un regalo de boda."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

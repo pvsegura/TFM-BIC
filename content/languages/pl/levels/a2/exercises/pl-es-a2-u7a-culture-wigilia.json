@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-culture-wigilia",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cuándo se abren los regalos de Navidad en Polonia?",
+  "explanation": "La noche del 24 de diciembre, después de la cena de Wigilia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La noche del 24 de diciembre."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 6 de enero."
+      },
+      {
+        "id": "opt-c",
+        "text": "El 25 por la tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

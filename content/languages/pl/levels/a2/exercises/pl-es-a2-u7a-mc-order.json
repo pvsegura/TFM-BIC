@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-mc-order",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«Me lo dio Tomek.» ¿Qué orden es natural?",
+  "explanation": "Los pronombres átonos van detrás del verbo: dał mi go.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dał mi go Tomek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Go mi dał Tomek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mi go Tomek dał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

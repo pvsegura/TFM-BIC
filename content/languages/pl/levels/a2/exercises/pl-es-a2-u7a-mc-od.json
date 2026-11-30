@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-mc-od",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se dice «de parte de Tomek»?",
+  "explanation": "Od + genitivo: od Tomka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "od Tomka"
+      },
+      {
+        "id": "opt-b",
+        "text": "dla Tomka"
+      },
+      {
+        "id": "opt-c",
+        "text": "do Tomka"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

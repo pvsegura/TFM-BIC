@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u7a-listen-why",
+  "lessonId": "pl-es-a2-unit-7-gift",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué propone Javier la bufanda?",
+  "explanation": "Jest piękny, a Kasi zawsze jest zimno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque es preciosa y Kasia siempre tiene frío."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque es barata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque Kasia perdió la suya."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
