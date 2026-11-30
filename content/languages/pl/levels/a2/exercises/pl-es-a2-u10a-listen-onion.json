@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-listen-onion",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué protesta Tomek?",
+  "explanation": "Dlaczego zawsze ja? Od cebuli płaczę!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque la cebolla le hace llorar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque no sabe cocinar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque tiene prisa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

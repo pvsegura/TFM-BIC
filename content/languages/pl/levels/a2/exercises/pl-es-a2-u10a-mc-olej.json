@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-mc-olej",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo pides aceite de oliva en Polonia?",
+  "explanation": "Oliwa es el aceite de oliva; olej, el aceite en general.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "oliwa"
+      },
+      {
+        "id": "opt-b",
+        "text": "olej słonecznikowy"
+      },
+      {
+        "id": "opt-c",
+        "text": "ocet"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

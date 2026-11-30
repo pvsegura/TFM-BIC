@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1100,
+  "unit": 10,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 10A. W kuchni: przepis — una receta y el imperativo",
+  "description": "Cocinas siguiendo una receta y das instrucciones: umyjcie ręce, obierz ziemniaki i zetrzyj je, dodaj jajko, nie przewracaj za wcześnie, placki je się ze śmietaną — el imperativo (ty, wy, my), el aspecto en las órdenes y el infinitivo de las recetas.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Placki ziemniaczane en casa de Kasia" },
+    {
+      "type": "explanation",
+      "text": "Domingo en casa de Kasia. Kasia enseña a Javier y a Tomek a hacer placki ziemniaczane, las tortitas de patata polacas, pero ella solo da instrucciones. Primera escucha: ¿qué hace Javier y qué hace Tomek? Segunda: anota los pasos de la receta. Tercera: fíjate en el imperativo: obierz je, zetrzyj, dodaj, umyjcie, smażcie, y en nie przewracaj, nie żałuj."
+    },
+    {
+      "type": "image",
+      "asset": "a2-pl-u10-placki.png",
+      "alt": "Tres amigos cocinan en una cocina acogedora: un chico ralla patatas, otro fríe tortitas en una sartén y una chica les da instrucciones; en la mesa hay un plato con nata agria."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasia",
+          "text": "Umyjcie ręce i chodźcie do kuchni. Dziś robimy placki ziemniaczane!",
+          "translation": "Lavaos las manos y venid a la cocina. ¡Hoy hacemos tortitas de patata!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Super! Co mam robić?",
+          "translation": "¡Genial! ¿Qué hago?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Weź ziemniaki i obierz je. Tomek, ty obierz cebulę.",
+          "translation": "Coge las patatas y pélalas. Tomek, tú pela la cebolla."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Dlaczego zawsze ja? Od cebuli płaczę!",
+          "translation": "¿Por qué siempre yo? ¡La cebolla me hace llorar!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Bo ty najładniej płaczesz. Javier, teraz zetrzyj ziemniaki na tarce.",
+          "translation": "Porque tú lloras con más estilo. Javier, ahora ralla las patatas."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Wszystkie? To dużo pracy!",
+          "translation": "¿Todas? ¡Es mucho trabajo!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Wszystkie. Potem dobrze je odciśnij. Ale nie wylewaj całej wody!",
+          "translation": "Todas. Luego escúrrelas bien. ¡Pero no tires toda el agua!"
+        },
+        { "speaker": "Javier", "text": "Dlaczego?", "translation": "¿Por qué?" },
+        {
+          "speaker": "Kasia",
+          "text": "Bo na dnie zostaje skrobia. Dodaj ją do ziemniaków, potem wbij jajko i wsyp dwie łyżki mąki.",
+          "translation": "Porque en el fondo queda el almidón. Añádelo a las patatas, luego echa un huevo y dos cucharadas de harina."
+        },
+        { "speaker": "Tomek", "text": "A cebula?", "translation": "¿Y la cebolla?" },
+        {
+          "speaker": "Kasia",
+          "text": "Zetrzyj ją też i dodaj. Teraz posól, popieprz i dobrze wszystko wymieszaj.",
+          "translation": "Rállala también y añádela. Ahora echa sal y pimienta y mézclalo todo bien."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Wygląda trochę jak tortilla de patatas!",
+          "translation": "¡Parece un poco una tortilla de patatas!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Zobaczysz, że to coś innego. Tomek, podgrzej olej na patelni. Nie żałuj go!",
+          "translation": "Ya verás que es otra cosa. Tomek, calienta el aceite en la sartén. ¡No seas tacaño con él!"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Teraz nakładajcie ciasto łyżką i smażcie placki z obu stron, aż będą złote.",
+          "translation": "Ahora poned la masa a cucharadas y freíd las tortitas por los dos lados hasta que estén doradas."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Kiedy je przewrócić?",
+          "translation": "¿Cuándo les doy la vuelta?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Po dwóch, trzech minutach. Ale nie przewracaj ich za wcześnie, bo się rozpadną.",
+          "translation": "A los dos o tres minutos. Pero no les des la vuelta demasiado pronto, que se rompen."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Mmm, pięknie pachną! Z czym się je placki?",
+          "translation": "Mmm, ¡qué bien huelen! ¿Con qué se comen?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Ze śmietaną albo z cukrem. Spróbuj obu i powiedz mi, które są lepsze!",
+          "translation": "Con nata agria o con azúcar. ¡Prueba las dos y dime cuáles están mejor!"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Kasiu, dasz mi przepis?",
+          "translation": "Kasia, ¿me das la receta?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Dam ci go, jak pozmywasz!",
+          "translation": "¡Te la doy cuando friegues los platos!"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "La cocina: acciones, ingredientes y utensilios"
+    },
+    {
+      "type": "table",
+      "caption": "Qué hacemos en la cocina",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["obrać (ziemniaki)", "pelar (patatas)", "pokroić (w kostkę)", "cortar (en dados)"],
+        ["zetrzeć na tarce", "rallar", "umyć", "lavar"],
+        ["dodać / wsypać / wlać", "añadir / echar (sólido / líquido)", "wymieszać", "mezclar"],
+        ["posolić / popieprzyć", "echar sal / pimienta", "wbić jajko", "cascar un huevo"],
+        ["smażyć", "freír", "gotować", "cocer, hervir; cocinar"],
+        ["podgrzać", "calentar", "przewrócić", "dar la vuelta"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Ingredientes, medidas y utensilios",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["ziemniaki", "patatas", "cebula", "cebolla"],
+        ["mąka", "harina", "jajko", "huevo"],
+        ["olej", "aceite (de girasol, de colza)", "śmietana", "nata agria"],
+        ["łyżka / łyżeczka", "cuchara / cucharilla", "szczypta soli", "una pizca de sal"],
+        ["patelnia", "sartén", "garnek", "olla"],
+        ["tarka", "rallador", "deska do krojenia", "tabla de cortar"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Relaciona y recuerda — PATELNIA viene del latín patella, igual que la PAELLA valenciana, que primero fue el nombre de la sartén. ŁYŻKA (cuchara) tiene diminutivo: ŁYŻECZKA, la cucharilla de las recetas. TARKA (rallador) va con el verbo ZETRZEĆ: zetrzeć na tarce, rallar. Y OLEJ y OLIWA vienen del latín oleum y oliva: olej es el aceite en general (de girasol, de colza) y oliwa, el de oliva."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "El imperativo, el aspecto en las órdenes y el infinitivo de las recetas"
+    },
+    {
+      "type": "explanation",
+      "text": "El imperativo para ty se forma casi siempre desde la forma oni del presente o del futuro perfectivo: quita la terminación -ą. Czytają → czytaj, dodadzą → dodaj, pokroją → pokrój, smażą → smaż, wymieszają → wymieszaj. Si queda un grupo de consonantes difícil de pronunciar, se añade -ij o -yj: zetrą → zetrzyj, odcisną → odciśnij. Para wy se añade -cie (dodajcie, smażcie) y para nosotros -my (zróbmy, dodajmy: hagamos, añadamos)."
+    },
+    {
+      "type": "table",
+      "caption": "Imperativo: ty, wy, my",
+      "columns": ["Infinitivo", "oni", "ty", "wy"],
+      "rows": [
+        ["dodać", "dodadzą", "dodaj", "dodajcie"],
+        ["pokroić", "pokroją", "pokrój", "pokrójcie"],
+        ["smażyć", "smażą", "smaż", "smażcie"],
+        ["zetrzeć", "zetrą", "zetrzyj", "zetrzyjcie"],
+        ["wziąć", "wezmą", "weź", "weźcie"],
+        ["obrać", "obiorą", "obierz", "obierzcie"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Algunos imperativos frecuentes son irregulares y conviene aprenderlos de memoria: weź (coge), obierz (pela), daj (da), jedz (come), idź (ve), bądź (sé). Para la forma pan / pani usa niech + tercera persona, como en el A1: Niech pan doda sól (añada sal)."
+    },
+    {
+      "type": "explanation",
+      "text": "El aspecto también cuenta en las órdenes. Para un paso concreto y terminado se usa el perfectivo: pokrój cebulę, dodaj jajko, przewróć placek. Para una acción que dura o se repite, el imperfectivo: smażcie z obu stron, mieszaj cały czas, nakładajcie ciasto łyżką. Y con negación casi siempre imperfectivo: nie przewracaj, nie wylewaj, nie żałuj."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Nie przewróć ich za wcześnie! / Nie wylej całej wody!",
+      "right": "Nie przewracaj ich za wcześnie! / Nie wylewaj całej wody!",
+      "explanation": "Para decir que no se haga algo, el imperativo va en imperfectivo: przewrócić → nie przewracaj, wylać → nie wylewaj."
+    },
+    {
+      "type": "explanation",
+      "text": "Los pronombres van separados del verbo, normalmente detrás: obierz je, dodaj ją, daj mi go. Si hay dos, primero el dativo (a quién) y luego el acusativo (qué), como en español: daj mi go = dámelo. Con negación, el complemento pasa al genitivo, igual que en el A1: przewróć je → nie przewracaj ich; wylej wodę → nie wylewaj wody."
+    },
+    {
+      "type": "comparison",
+      "source": "Dámelo. Córtalas en dados. No les des la vuelta todavía.",
+      "target": "Daj mi go. Pokrój je w kostkę. Jeszcze ich nie przewracaj.",
+      "note": "En español los pronombres se pegan al imperativo; en polaco van separados. Y con negación el polaco cambia también el caso: je → ich."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Obierzje. / Daj go mi. / Nie przewracaj je.",
+      "right": "Obierz je. / Daj mi go. / Nie przewracaj ich.",
+      "explanation": "El pronombre es otra palabra; el dativo (mi) va antes que el acusativo (go); y tras nie, genitivo: ich."
+    },
+    {
+      "type": "explanation",
+      "text": "En los libros de cocina y en internet las recetas polacas suelen escribirse en infinitivo: Ziemniaki obrać i zetrzeć. Dodać jajko. Smażyć z obu stron. Es como el «se pelan las patatas» español. Para costumbres se usa się + tercera persona: Placki je się ze śmietaną (las tortitas se comen con nata agria)."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La ó del imperativo: pokrój, posól, zrób"
+    },
+    {
+      "type": "explanation",
+      "text": "En muchos imperativos la o del infinitivo se convierte en ó, porque la sílaba queda cerrada por consonante: robić → rób, pokroić → pokrój, posolić → posól, nałożyć → nałóż, stać → stój. Recuerda que ó suena exactamente como u: [rup], [pokruj], [posul]. Y la consonante final se ensordece: nałóż suena [nałuš], weź suena [weś], obierz suena [obješ]."
+    },
+    {
+      "type": "table",
+      "caption": "Cómo suena",
+      "columns": ["Infinitivo", "Imperativo", "Se pronuncia"],
+      "rows": [
+        ["zrobić", "zrób", "[zrup]"],
+        ["pokroić", "pokrój", "[pokruj]"],
+        ["posolić", "posól", "[posul]"],
+        ["nałożyć", "nałóż", "[nałuš]"],
+        ["wziąć", "weź", "[weś]"],
+        ["obrać", "obierz", "[obješ]"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "La cocina polaca de casa" },
+    {
+      "type": "reading",
+      "title": "Mizeria (dla czterech osób)",
+      "paragraphs": [
+        "Składniki: dwa duże ogórki, pół szklanki gęstej śmietany, pęczek koperku, łyżeczka soku z cytryny, sól i pieprz.",
+        "Ogórki umyć, obrać i pokroić w cienkie plasterki. Posolić i odstawić na piętnaście minut.",
+        "Potem odlać wodę z ogórków. Koperek drobno posiekać.",
+        "Dodać śmietanę, koperek, sok z cytryny i trochę pieprzu. Wszystko delikatnie wymieszać. Podawać od razu, najlepiej do ziemniaków i kotleta schabowego."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Lo que conviene saber",
+      "paragraphs": [
+        "El obiad del domingo es casi un ritual en muchas casas polacas: primero rosół (caldo de pollo con fideos) y después kotlet schabowy (filete de cerdo empanado) con patatas y mizeria.",
+        "La patata tiene muchos nombres en Polonia: ziemniaki es la palabra general, kartofle es muy común en la lengua hablada, en Wielkopolska (Poznań) se dice pyry y en la región de Podhale, grule.",
+        "Los placki ziemniaczane se comen con nata agria, con azúcar o, en su versión más contundente, como placek po węgiersku: una tortita grande cubierta de gulasz. A pesar del nombre («a la húngara»), es un plato polaco.",
+        "Muchas familias guardan las recetas de la abuela en un cuaderno escrito a mano, y las medidas casi nunca son exactas: szczypta (una pizca), garść (un puñado) o «na oko», a ojo."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: tu receta para amigos polacos" },
+    {
+      "type": "mission",
+      "title": "Enseña a tus amigos polacos a cocinar un plato español",
+      "steps": [
+        "Elige un plato español sencillo (tortilla, gazpacho, pan con tomate…) y escribe los ingredientes con medidas: kilogram ziemniaków, dwie łyżki oliwy, szczypta soli.",
+        "Escribe los pasos para una persona en imperativo: obierz, pokrój, dodaj, wymieszaj, smaż…",
+        "Pasa tres pasos a la forma wy: obierzcie, pokrójcie, dodajcie…",
+        "Usa pronombres: pokrój je, dodaj ją, daj mi go; y un consejo con negación en imperfectivo: nie mieszaj…, nie przewracaj…",
+        "Escribe una línea al estilo de los libros de cocina, en infinitivo: Podawać na zimno.",
+        "Grábate leyendo la receta y cuida la ó: pokrój, posól, zrób."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Umyjcie ręce i chodźcie do kuchni.",
+          "translation": "Lavaos las manos y venid a la cocina."
+        },
+        { "text": "Weź ziemniaki i obierz je.", "translation": "Coge las patatas y pélalas." },
+        { "text": "Zetrzyj ją też i dodaj.", "translation": "Rállala también y añádela." },
+        {
+          "text": "Posól i dobrze wszystko wymieszaj.",
+          "translation": "Echa sal y mézclalo todo bien."
+        },
+        {
+          "text": "Smażcie placki z obu stron.",
+          "translation": "Freíd las tortitas por los dos lados."
+        },
+        {
+          "text": "Nie przewracaj ich za wcześnie.",
+          "translation": "No les des la vuelta demasiado pronto."
+        },
+        { "text": "Z czym się je placki?", "translation": "¿Con qué se comen las tortitas?" },
+        {
+          "text": "Dam ci go, jak pozmywasz.",
+          "translation": "Te la doy cuando friegues los platos."
+        }
+      ],
+      "canDo": [
+        "entender y dar instrucciones en la cocina",
+        "formar el imperativo para ty, wy y my, incluidos weź, obierz, daj",
+        "elegir el aspecto en una orden y usar el imperfectivo con nie",
+        "colocar los pronombres con el imperativo: daj mi go, nie przewracaj ich",
+        "entender una receta escrita en infinitivo",
+        "pronunciar la ó y la consonante final de pokrój, nałóż, weź"
+      ]
+    }
+  ]
+}

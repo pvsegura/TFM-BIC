@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-listen-flour",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánta harina lleva la masa?",
+  "explanation": "Wsyp dwie łyżki mąki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos cucharadas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un kilo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Media taza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

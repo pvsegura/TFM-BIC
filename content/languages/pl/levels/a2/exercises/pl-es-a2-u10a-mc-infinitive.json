@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-mc-infinitive",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo se escribe normalmente un paso en un libro de cocina polaco?",
+  "explanation": "Las recetas suelen ir en infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ogórki obrać i pokroić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ogórki obrałem i pokroiłem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ogórki obrali i pokroili."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

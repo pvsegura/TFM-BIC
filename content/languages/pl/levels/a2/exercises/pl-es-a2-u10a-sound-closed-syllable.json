@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-sound-closed-syllable",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 26,
+    "phase": "sound"
+  },
+  "prompt": "¿Cuál es el imperativo de zrobić?",
+  "explanation": "La o pasa a ó en sílaba cerrada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "zrób"
+      },
+      {
+        "id": "opt-b",
+        "text": "zrob"
+      },
+      {
+        "id": "opt-c",
+        "text": "zrub"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

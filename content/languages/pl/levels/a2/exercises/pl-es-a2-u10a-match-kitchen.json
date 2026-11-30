@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-match-kitchen",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona ingredientes y utensilios con su traducción.",
+  "explanation": "Tarka = rallador, łyżka = cuchara.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "tarka",
+        "right": "rallador"
+      },
+      {
+        "left": "łyżka",
+        "right": "cuchara"
+      },
+      {
+        "left": "mąka",
+        "right": "harina"
+      },
+      {
+        "left": "śmietana",
+        "right": "nata agria"
+      },
+      {
+        "left": "garnek",
+        "right": "olla"
+      }
+    ]
+  }
+}

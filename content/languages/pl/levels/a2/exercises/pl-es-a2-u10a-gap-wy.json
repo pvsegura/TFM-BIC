@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-gap-wy",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el imperativo para wy.",
+  "explanation": "Ty + -cie: umyj → umyjcie, smaż → smażcie.",
+  "configuration": {
+    "text": "___ (umyć) ręce i ___ (chodzić) do kuchni. Potem ___ (smażyć) placki z obu stron.",
+    "gaps": [
+      {
+        "accepted": ["Umyjcie"]
+      },
+      {
+        "accepted": ["chodźcie"]
+      },
+      {
+        "accepted": ["smażcie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

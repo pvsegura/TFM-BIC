@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-gap-negation",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el imperativo negativo (imperfectivo).",
+  "explanation": "Wylać → nie wylewaj; dodać → nie dodawaj.",
+  "configuration": {
+    "text": "Nie ___ (wylać) całej wody! Nie ___ (dodać) za dużo soli!",
+    "gaps": [
+      {
+        "accepted": ["wylewaj"]
+      },
+      {
+        "accepted": ["dodawaj"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

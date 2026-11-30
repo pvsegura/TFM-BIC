@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-mc-negation",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«¡No les des la vuelta demasiado pronto!» ¿Qué eliges?",
+  "explanation": "Con nie, imperativo imperfectivo y genitivo: ich.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie przewracaj ich za wcześnie!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie przewróć je za wcześnie!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie przewracaj je za wcześnie!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

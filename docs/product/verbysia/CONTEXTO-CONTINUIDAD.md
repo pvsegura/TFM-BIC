@@ -301,7 +301,12 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     y `pl-es-a2-unit-9-future` (order 1095, przyjdę/przyjadę/znajdę/wezmę, na pewno/chyba/może, kiedy + futuro, mam nadzieję, że;
     prz → [pš]; noc Kupały, wianki, kwiat paproci, andrzejki), 37 / 36. Repasos 7–9 (24 + 24: es order 1000 en 9B, pl 9900).
     Foto compartida del usuario `a2-u9-san-juan.png` (playa de mar: la escena pl pasa en el Báltico).
-  - Siguiente: unidad 10A (receta: imperativo con pronombres / pokrój, dodaj).
+  - Unidad 10A escrita en los dos: `es-a2-unit-10-recipe` (order 100, paella con Marta: imperativo vosotros y lavaos, imperativo +
+    uno/dos pronombres dámelo/dáselos, se en recetas, no se toca; tilde dámelo/cortadlo; gazpacho, Albufera, socarrat) y
+    `pl-es-a2-unit-10-recipe` (order 1100, placki con Kasia: imperativo ty/wy/my desde la forma oni, weź/obierz, aspecto y nie +
+    imperfectivo con genitivo, recetas en infinitivo; ó en pokrój/posól; mizeria, pyry/grule, placek po węgiersku), 37 / 36.
+    Fotos pendientes del usuario: `a2-u10-paella.png` y `a2-pl-u10-placki.png` (prompts en los scripts 10A). Libros A2: 136 / 134.
+  - Siguiente: unidad 10B (mercado: cantidades y envases / genitivo de cantidad, kilo jabłek).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-mc-patelnia",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué palabra española tiene el mismo origen latino (patella) que patelnia?",
+  "explanation": "La paella valenciana fue primero el nombre de la sartén.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "paella"
+      },
+      {
+        "id": "opt-b",
+        "text": "pala"
+      },
+      {
+        "id": "opt-c",
+        "text": "pastel"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

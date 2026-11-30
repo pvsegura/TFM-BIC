@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-listen-javier",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hace Javier con las patatas después de pelarlas?",
+  "explanation": "Javier, teraz zetrzyj ziemniaki na tarce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las ralla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las corta en dados."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las cuece."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

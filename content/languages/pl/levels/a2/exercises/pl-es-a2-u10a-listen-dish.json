@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-listen-dish",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué cocinan en casa de Kasia?",
+  "explanation": "Dziś robimy placki ziemniaczane!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tortitas de patata."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pierogi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sopa de pepino."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

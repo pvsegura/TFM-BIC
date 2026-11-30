@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-culture-obiad",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué se come tradicionalmente en el obiad del domingo?",
+  "explanation": "Primero caldo, luego filete empanado con patatas y mizeria.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rosół y kotlet schabowy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Placki y café."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pescado frito y ensalada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

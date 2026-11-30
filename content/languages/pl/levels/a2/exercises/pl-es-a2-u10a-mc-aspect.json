@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-mc-aspect",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Remueve todo el tiempo.» ¿Qué eliges?",
+  "explanation": "Acción que dura → imperfectivo: mieszaj.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mieszaj cały czas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wymieszaj cały czas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszasz cały czas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

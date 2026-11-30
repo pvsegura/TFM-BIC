@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-mc-pronouns",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "«Dámelo» (el cuchillo). ¿Qué eliges?",
+  "explanation": "Primero el dativo (mi), luego el acusativo (go), separados del verbo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Daj mi go."
+      },
+      {
+        "id": "opt-b",
+        "text": "Daj go mi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dajmigo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

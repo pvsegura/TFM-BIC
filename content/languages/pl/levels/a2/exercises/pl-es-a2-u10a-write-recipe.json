@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-write-recipe",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe la receta de un plato español sencillo para un amigo polaco: ingredientes y pasos en imperativo (ty), con pronombres y un consejo con nie.",
+  "explanation": "Składniki: …; obierz…, pokrój je…, dodaj…, wymieszaj…, smaż…; nie mieszaj…",
+  "configuration": {
+    "modelAnswer": "Tortilla de patatas. Składniki: kilogram ziemniaków, cebula, sześć jajek, oliwa i sól. Obierz ziemniaki i cebulę i pokrój je w cienkie plasterki. Smaż je na oliwie dwadzieścia minut. Potem wbij jajka do miski, posól i dodaj ziemniaki. Wszystko wymieszaj i wlej na patelnię. Po pięciu minutach przewróć tortillę talerzem. Nie smaż jej za długo!",
+    "checklist": ["składniki", "tryb rozkazujący z zaimkami", "rada z nie"],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

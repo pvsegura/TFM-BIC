@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10a-match-actions",
+  "lessonId": "pl-es-a2-unit-10-recipe",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona cada verbo con su traducción.",
+  "explanation": "Obrać = pelar, zetrzeć = rallar.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "obrać",
+        "right": "pelar"
+      },
+      {
+        "left": "zetrzeć",
+        "right": "rallar"
+      },
+      {
+        "left": "wymieszać",
+        "right": "mezclar"
+      },
+      {
+        "left": "smażyć",
+        "right": "freír"
+      },
+      {
+        "left": "przewrócić",
+        "right": "dar la vuelta"
+      }
+    ]
+  }
+}
