@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-comparative",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «Este restaurante es mejor que aquel.» ¿Qué eliges?",
+  "explanation": "Dobry → lepszy (irregular), con niż.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta restauracja jest lepsza niż tamta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta restauracja jest bardziej dobra niż tamta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ta restauracja jest dobrzejsza niż tamta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

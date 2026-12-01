@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-l2-fry",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 2 (comprensión auditiva). Grabación 2: ¿cuánto tiempo se fríe cada lado?",
+  "explanation": "Około trzech minut z każdej strony.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Unos tres minutos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Diez minutos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

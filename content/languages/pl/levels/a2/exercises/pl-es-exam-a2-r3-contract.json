@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r3-contract",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 70,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 3: ¿para cuánto tiempo es el contrato?",
+  "explanation": "Umowa na cztery miesiące, od czerwca do września.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuatro meses, de junio a septiembre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un año."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo agosto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

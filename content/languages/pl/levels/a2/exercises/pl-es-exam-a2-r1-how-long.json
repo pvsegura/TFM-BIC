@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r1-how-long",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 61,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 1: ¿cuánto tiempo lleva Kasia en España?",
+  "explanation": "Jestem w Hiszpanii już od tygodnia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos días."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un mes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

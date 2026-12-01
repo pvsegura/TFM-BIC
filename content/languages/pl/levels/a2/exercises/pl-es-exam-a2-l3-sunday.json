@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-l3-sunday",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 2 (comprensión auditiva). Grabación 3: ¿qué tiempo hará el domingo?",
+  "explanation": "W niedzielę w całym kraju utrzyma się ładna pogoda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bueno en todo el país."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lluvioso en la costa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Frío y con viento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

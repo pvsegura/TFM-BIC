@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-narration",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 14230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). Completa en pasado (habla un hombre): padać (ono), zostać, być (ono).",
+  "explanation": "Descripción → imperfectivo; un hecho → perfectivo.",
+  "configuration": {
+    "text": "Cały dzień ___, więc ___ w domu. To ___ bardzo nudna niedziela.",
+    "gaps": [
+      {
+        "accepted": ["padało"]
+      },
+      {
+        "accepted": ["zostałem"]
+      },
+      {
+        "accepted": ["była"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

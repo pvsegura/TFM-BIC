@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-already",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «Ya he leído este libro» (habla una mujer). ¿Qué eliges?",
+  "explanation": "Resultado acabado: perfectivo przeczytać, femenino przeczytałam.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Już przeczytałam tę książkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Już czytałam tę książkę codziennie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Już przeczytam tę książkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

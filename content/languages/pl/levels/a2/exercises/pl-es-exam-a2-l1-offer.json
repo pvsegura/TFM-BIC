@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-l1-offer",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 2 (comprensión auditiva). Grabación 1: ¿qué le ofrece el dependiente?",
+  "explanation": "Mogę wymienić kurtkę na inny rozmiar albo dać pani bon.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cambiarla por otra talla o darle un vale."
+      },
+      {
+        "id": "opt-b",
+        "text": "Devolverle el dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un descuento en la próxima compra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

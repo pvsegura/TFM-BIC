@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r1-favour",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 1: ¿qué le pide Kasia a Tomek?",
+  "explanation": "Mógłbyś odebrać mnie z lotniska?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que la recoja en el aeropuerto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que riegue sus plantas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que le reserve un hotel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

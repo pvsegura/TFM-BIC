@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-od",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «Llevo tres años estudiando polaco.» ¿Qué eliges?",
+  "explanation": "Od + genitivo con el verbo en presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uczę się polskiego od trzech lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uczyłem się polskiego od trzy lata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uczę się polskiego trzy lata temu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

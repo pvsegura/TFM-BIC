@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-habit",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «De pequeño, cada verano iba a casa de mi abuela.» ¿Qué eliges?",
+  "explanation": "Costumbre en el pasado: imperfectivo jeździć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jako dziecko co roku latem jeździłem do babci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jako dziecko co roku latem pojechałem do babci."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jako dziecko co roku latem pojadę do babci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

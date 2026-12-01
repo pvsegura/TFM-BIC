@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-numbers",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 14310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). Completa: jabłko (5), gruszka (2), pomidor (3).",
+  "explanation": "2–4 + nominativo plural; 5+ + genitivo plural.",
+  "configuration": {
+    "text": "Kup pięć ___, dwie ___ i trzy ___.",
+    "gaps": [
+      {
+        "accepted": ["jabłek"]
+      },
+      {
+        "accepted": ["gruszki"]
+      },
+      {
+        "accepted": ["pomidory"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

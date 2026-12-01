@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-dative",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «Le he regalado un libro a Marta.» ¿Qué eliges?",
+  "explanation": "¿A quién? → dativo: Marcie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dałem Marcie książkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dałem Marta książkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dałem Martę książkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

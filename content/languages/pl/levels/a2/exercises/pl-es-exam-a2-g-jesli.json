@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-jesli",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «Si mañana hace sol, iremos a la playa.» ¿Qué eliges?",
+  "explanation": "Jeśli + futuro en las dos partes: będzie, pojedziemy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli jutro będzie słonecznie, pojedziemy nad morze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli jutro jest słonecznie, jedziemy nad morze wczoraj."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli jutro byłoby słonecznie, pojechaliśmy nad morze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

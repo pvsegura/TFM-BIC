@@ -330,8 +330,13 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     futuro, na twoim miejscu + condicional, powinieneś/powinnaś, do/w/nad + caso; Łódź/Szczecin/Bydgoszcz/Zakopane; majówka,
     Wieliczka, PKP Intercity, złoty; mail formal con z poważaniem), 36 / 36. Repasos 10–12 (24 + 24: es order 1000 en 12A,
     `es-a2-r1012-*`; pl 9900, `pl-es-a2-r1012-*`); unidad 12: 60 / 60. Foto compartida del usuario: `a2-u12-plan.png`.
-  - Siguiente: unidad 12B = examen final A2 (es y pl). Después: publicar A2 en es (lecciones a published, a2 "available" en
-    language.json, actualizar shipped-content.test.ts).
+  - Unidad 12B = examen final A2 en los dos (modelo propio, no oficial, 60 puntos, aprobado 36 y mitad por parte):
+    `es-a2-unit-12-exam` (order 125, `es-exam-a2-*`, 38 ejercicios, order 2000+: correo de Ola desde Cracovia, pueblo de Teruel
+    antes y ahora, oferta de camarero en Alicante; tienda/devolución, receta de tortilla por radio, previsión del tiempo) y
+    `pl-es-a2-unit-12-exam` (order 1125, `pl-es-exam-a2-*`, 38 ejercicios, order 14000+: correo de Kasia desde Barcelona, wieś
+    na Podlasiu, oferta de kelner en Sopot; kurtka, placki por radio, pogoda). Sin foto. Unidad 12: 98 / 98.
+  - A2 COMPLETO en los dos cursos. Siguiente: publicar A2 en es (lecciones y ejercicios a published, a2 "available" en
+    language.json, actualizar shipped-content.test.ts) cuando el usuario lo pida; después B1.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

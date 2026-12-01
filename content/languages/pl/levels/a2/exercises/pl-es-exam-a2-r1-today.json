@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r1-today",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 63,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 1: ¿qué ha hecho Kasia esta mañana?",
+  "explanation": "Dziś rano zwiedziłam Sagradę Familię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ha visitado la Sagrada Familia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha comprado regalos en el mercado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha ido en tren a Madrid."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

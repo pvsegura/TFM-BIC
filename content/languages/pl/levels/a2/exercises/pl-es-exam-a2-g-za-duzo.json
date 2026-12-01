@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-za-duzo",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 93,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). Reclamación: «La sopa tiene demasiada sal.» ¿Qué eliges?",
+  "explanation": "Za dużo + genitivo: soli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W zupie jest za dużo soli."
+      },
+      {
+        "id": "opt-b",
+        "text": "W zupie jest za dużo sól."
+      },
+      {
+        "id": "opt-c",
+        "text": "W zupie jest bardzo sól."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

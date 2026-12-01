@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-conditional",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 94,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). Una mujer pregunta a su vecina: «¿Podría usted regar mis plantas?» ¿Qué eliges?",
+  "explanation": "A una señora: mogłaby pani.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy mogłaby pani podlać moje kwiaty?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy mógłby pani podlać moje kwiaty?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy mogłabyś pani podlać moje kwiaty?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-superlative",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «Es la ciudad más bonita de Polonia.» ¿Qué eliges?",
+  "explanation": "Naj- + comparativo: najładniejsze; w + locativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To najładniejsze miasto w Polsce."
+      },
+      {
+        "id": "opt-b",
+        "text": "To najbardziej ładniejsze miasto w Polsce."
+      },
+      {
+        "id": "opt-c",
+        "text": "To ładniejsze miasto w Polsce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

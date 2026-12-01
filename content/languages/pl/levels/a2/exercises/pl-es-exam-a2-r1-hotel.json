@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r1-hotel",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 62,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 1: ¿qué problema tuvo Kasia en el hotel?",
+  "explanation": "Okno wychodziło na bardzo głośną ulicę i nie mogłam spać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Había mucho ruido y no podía dormir."
+      },
+      {
+        "id": "opt-b",
+        "text": "La habitación estaba sucia."
+      },
+      {
+        "id": "opt-c",
+        "text": "No había agua caliente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

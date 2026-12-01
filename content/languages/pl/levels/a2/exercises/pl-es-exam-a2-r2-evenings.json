@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r2-evenings",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 67,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 2: ¿qué hacían las familias por la noche?",
+  "explanation": "Rodziny siadały na ławce przed domem i rozmawiały z sąsiadami.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se sentaban delante de casa y hablaban con los vecinos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Veían la televisión."
+      },
+      {
+        "id": "opt-c",
+        "text": "Iban al cine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

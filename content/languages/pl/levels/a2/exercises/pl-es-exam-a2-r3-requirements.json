@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r3-requirements",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 71,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 3: ¿qué pide el restaurante?",
+  "explanation": "Co najmniej rok doświadczenia i angielski na poziomie średnim.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un año de experiencia e inglés intermedio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un título de cocinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Coche y carné de conducir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-g-imperative",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 3 (gramática). «¿Las patatas? Pélalas.» (a un amigo) ¿Qué eliges?",
+  "explanation": "Imperativo irregular obierz + el pronombre detrás: je.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ziemniaki? Obierz je."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ziemniaki? Je obierz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ziemniaki? Obieraj ich."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

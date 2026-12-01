@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-a2-r2-now",
+  "lessonId": "pl-es-a2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14090,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 69,
+    "phase": "review"
+  },
+  "prompt": "Examen A2 · Parte 1 (lectura). Texto 2: ¿cómo es el pueblo ahora comparado con antes?",
+  "explanation": "Wieś jest ładniejsza niż kiedyś, ale mieszka tam tylko około dwustu osób.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Más bonito, pero con menos habitantes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más grande y más ruidoso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Más feo y vacío todo el año."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
