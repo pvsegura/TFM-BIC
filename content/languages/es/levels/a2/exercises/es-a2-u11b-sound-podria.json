@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-sound-podria",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz po-DRÍ-a. Jaka to forma?",
+  "explanation": "Dr przed í → condicional: podría.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Condicional: mógłbym."
+      },
+      {
+        "id": "opt-b",
+        "text": "Imperfecto: mogłem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Futuro: będę mógł."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

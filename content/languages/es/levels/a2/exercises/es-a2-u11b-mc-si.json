@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-si",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Mogę otworzyć okno?” (z te importa). Co wybierasz?",
+  "explanation": "Pozwolenie dla siebie: ¿te importa si + teraźniejszy?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Te importa si abro la ventana?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Te importa abrir la ventana?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Te importa si abrir la ventana?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

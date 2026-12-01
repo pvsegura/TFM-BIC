@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-listen-marta",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Marta nie może wziąć Misi?",
+  "explanation": "Es que mi compañera de piso tiene alergia a los gatos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jej współlokatorka ma alergię na koty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wyjeżdża na urlop."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie lubi kotów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-reading-cactus",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 60,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: jak często trzeba podlewać kaktusa?",
+  "explanation": "El cactus, ¡nunca!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wcale."
+      },
+      {
+        "id": "opt-b",
+        "text": "Raz w tygodniu."
+      },
+      {
+        "id": "opt-c",
+        "text": "W poniedziałek i czwartek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

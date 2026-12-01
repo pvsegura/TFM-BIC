@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 115,
+  "unit": 11,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 11B. ¿Te importaría…? — prośby, przysługi i pozwolenie",
+  "description": "Prosisz o przysługę i o pozwolenie, zgadzasz się i grzecznie odmawiasz: ¿le importaría regar mis plantas?, ¿podrías quedarte con mi gata?, ¿te importa si…?, ¿me dejas tu bici?, me encantaría, pero es que… — tryb warunkowy (condicional) grzecznościowy i jego formy.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Kto zaopiekuje się Misi?" },
+    {
+      "type": "explanation",
+      "text": "W sobotę Ola leci do Polski na dwa tygodnie. Najpierw prosi o przysługę sąsiadkę, panią Carmen, a potem szuka kogoś, kto zaopiekuje się jej kotką Misi. Za pierwszym razem posłuchaj, o co Ola prosi i kogo. Za drugim zapisz, kto się zgadza, a kto odmawia i dlaczego. Za trzecim wyłap formy grzeczne: ¿le importaría…?, ¿podría…?, ¿podrías…?, me encantaría, pero es que…"
+    },
+    {
+      "type": "image",
+      "asset": "a2-u11-favour.png",
+      "alt": "Młoda kobieta na klatce schodowej podaje klucze starszej sąsiadce, która trzyma doniczkę z rośliną; obie się uśmiechają."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Ola",
+          "text": "Buenas tardes, Carmen. ¿Le puedo pedir un favor?",
+          "translation": "Dzień dobry, pani Carmen. Mogę panią prosić o przysługę?"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Claro, hija, dime.",
+          "translation": "Oczywiście, dziecko, mów."
+        },
+        {
+          "speaker": "Ola",
+          "text": "El sábado me voy a Polonia dos semanas. ¿Le importaría regar mis plantas?",
+          "translation": "W sobotę jadę do Polski na dwa tygodnie. Czy mogłaby pani podlewać moje kwiaty?"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "No, mujer, no me importa nada. ¿Cada cuánto las riego?",
+          "translation": "Ależ skąd, wcale mi to nie przeszkadza. Jak często mam je podlewać?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Dos veces por semana, más o menos. ¿Podría también recoger el correo?",
+          "translation": "Mniej więcej dwa razy w tygodniu. Czy mogłaby pani też odbierać pocztę?"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Por supuesto. Déjame una llave y yo me encargo de todo.",
+          "translation": "Oczywiście. Zostaw mi klucz, a ja się wszystkim zajmę."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Muchísimas gracias. Le traeré algo de Polonia.",
+          "translation": "Bardzo dziękuję. Przywiozę pani coś z Polski."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "¡Huy, no hace falta! Bueno… si es chocolate, no digo que no.",
+          "translation": "Ojej, nie trzeba! No… jeśli to czekolada, nie odmówię."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Marta, ¿me harías un favor enorme? ¿Podrías quedarte con Misi dos semanas?",
+          "translation": "Marta, zrobiłabyś mi wielką przysługę? Mogłabyś przez dwa tygodnie zaopiekować się Misi?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Uf, me encantaría, pero es que mi compañera de piso tiene alergia a los gatos.",
+          "translation": "Uf, bardzo bym chciała, ale moja współlokatorka ma alergię na koty."
+        },
+        { "speaker": "Ola", "text": "Vaya… ¿Y Piotr?", "translation": "Szkoda… A Piotr?" },
+        {
+          "speaker": "Marta",
+          "text": "Pregúntale a él. Seguro que te dice que sí.",
+          "translation": "Zapytaj jego. Na pewno się zgodzi."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Piotr, ¿te importaría quedarte con Misi? Solo son dos semanas.",
+          "translation": "Piotr, mógłbyś zaopiekować się Misi? To tylko dwa tygodnie."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Sin problema. Pero ¿me dejas tu bici mientras estás fuera?",
+          "translation": "Nie ma sprawy. Ale pożyczysz mi rower, kiedy cię nie będzie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Claro! Trato hecho. ¿Te importa si te traigo a Misi el viernes?",
+          "translation": "Jasne! Umowa stoi. Nie masz nic przeciwko, żebym przywiozła ci Misi w piątek?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Mejor el jueves, que el viernes trabajo hasta tarde.",
+          "translation": "Lepiej w czwartek, bo w piątek pracuję do późna."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Perfecto. ¡Eres un sol!",
+          "translation": "Świetnie. Jesteś kochany!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Prośby, odpowiedzi i przysługi" },
+    {
+      "type": "table",
+      "caption": "Jak prosić: od prostego do bardzo grzecznego",
+      "columns": ["Do kolegi (tú)", "Do sąsiadki, szefa (usted)", "Polski"],
+      "rows": [
+        ["¿Me ayudas?", "¿Me ayuda?", "Pomożesz / pomoże pan(i)?"],
+        [
+          "¿Puedes regar las plantas?",
+          "¿Puede regar las plantas?",
+          "Możesz / może pan(i) podlać kwiaty?"
+        ],
+        [
+          "¿Podrías regar las plantas?",
+          "¿Podría regar las plantas?",
+          "Mógłbyś / mogłaby pani podlać kwiaty?"
+        ],
+        [
+          "¿Te importaría regar…?",
+          "¿Le importaría regar…?",
+          "Czy nie sprawiłoby ci / pani kłopotu…?"
+        ],
+        ["¿Me harías un favor?", "¿Me haría un favor?", "Zrobiłbyś / zrobiłaby pani mi przysługę?"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Zgoda i odmowa",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        [
+          "Claro. / Por supuesto.",
+          "Jasne. / Oczywiście.",
+          "Lo siento, pero no puedo.",
+          "Przykro mi, ale nie mogę."
+        ],
+        ["Sin problema.", "Nie ma sprawy.", "Me encantaría, pero…", "Bardzo bym chciał(a), ale…"],
+        ["No me importa nada.", "Wcale mi to nie przeszkadza.", "Es que…", "Bo widzisz… (wymówka)"],
+        [
+          "Yo me encargo.",
+          "Ja się tym zajmę.",
+          "Hoy me viene fatal.",
+          "Dziś mi bardzo nie pasuje."
+        ],
+        ["Trato hecho.", "Umowa stoi.", "¡Eres un sol!", "Jesteś kochany / kochana!"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — IMPORTAR to „mieć znaczenie, przeszkadzać”: ¿te importa? to dosłownie „czy to dla ciebie ważne, czy ci to przeszkadza?”, stąd odpowiedź no me importa = zgoda. FAVOR ma ten sam łaciński rdzeń co polska „faworyta”: to coś, co robisz z życzliwości. ENCARGARSE (zajmować się) pochodzi od cargo, ładunek — bierzesz coś na siebie. A ERES UN SOL (jesteś słońcem) to jeden z wielu czułych komplementów: eres un cielo, eres un amor."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Condicional, ¿te importa + bezokolicznik / si…?, ¿puedo…? i ¿me dejas…?"
+    },
+    {
+      "type": "explanation",
+      "text": "Tryb warunkowy (condicional) to po polsku „-bym, -byś”: podría (mógłbym), me gustaría (chciałbym). Na A2 służy przede wszystkim do grzecznych próśb i życzeń. Tworzysz go jak futuro: do całego bezokolicznika dodajesz końcówki -ía, -ías, -ía, -íamos, -íais, -ían, takie same dla wszystkich czasowników. Hablar → hablaría, comer → comería, importar → importaría."
+    },
+    {
+      "type": "table",
+      "caption": "Condicional: formy",
+      "columns": ["Osoba", "importar", "poder", "hacer"],
+      "rows": [
+        ["yo", "importaría", "podría", "haría"],
+        ["tú", "importarías", "podrías", "harías"],
+        ["él / ella / usted", "importaría", "podría", "haría"],
+        ["nosotros / nosotras", "importaríamos", "podríamos", "haríamos"],
+        ["vosotros / vosotras", "importaríais", "podríais", "haríais"],
+        ["ellos / ellas / ustedes", "importarían", "podrían", "harían"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Czasowniki nieregularne mają ten sam rdzeń co w futuro: poder → podr- (podría), tener → tendr- (tendría), hacer → har- (haría), querer → querr- (querría), decir → dir- (diría), venir → vendr- (vendría), salir → saldr- (saldría), poner → pondr- (pondría), saber → sabr- (sabría). Jeśli znasz tendré, znasz też tendría."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Puedería ayudarme? / ¿Haceríais la cena?",
+      "right": "¿Podría ayudarme? / ¿Haríais la cena?",
+      "explanation": "Rdzeń nieregularny jest taki sam jak w futuro: podr-, har-. Końcówki -ía, -ías… zawsze z tildą."
+    },
+    {
+      "type": "comparison",
+      "source": "Mógłbyś mi pomóc? Czy mogłaby pani podlać kwiaty? Chciałabym jechać.",
+      "target": "¿Podrías ayudarme? ¿Podría regar las plantas? Me gustaría ir.",
+      "note": "Polski tryb przypuszczający zmienia się według rodzaju (mógłbyś / mogłabyś). Hiszpański condicional ma jedną formę dla mężczyzny i kobiety: podrías."
+    },
+    {
+      "type": "explanation",
+      "text": "¿Te importa + bezokolicznik? to prośba, żeby ktoś coś zrobił: ¿Te importa cerrar la ventana? (zamkniesz okno?). ¿Te importa si + czas teraźniejszy? to prośba o pozwolenie dla siebie: ¿Te importa si abro la ventana? (mogę otworzyć okno?). Uważaj na odpowiedź: pytasz, czy to komuś przeszkadza, więc No, no me importa albo No, claro que no znaczy „proszę bardzo”. Samo Sí znaczyłoby, że przeszkadza."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¿Te importa si abrir la ventana? — Sí, claro. (w znaczeniu: proszę bardzo)",
+      "right": "¿Te importa si abro la ventana? — No, claro que no.",
+      "explanation": "Po si stoi odmieniony czasownik (abro). Zgoda na ¿te importa? zaczyna się od no: nie, nie przeszkadza mi."
+    },
+    {
+      "type": "explanation",
+      "text": "O pozwolenie pytasz też z ¿Puedo + bezokolicznik?: ¿Puedo pasar? (mogę wejść?). ¿Me dejas…? znaczy „pozwolisz mi” albo „pożyczysz mi”: ¿Me dejas tu bici? (pożyczysz mi rower?), ¿Me dejas pasar? (przepuścisz mnie?). Odmawiając, Hiszpanie rzadko mówią samo no: dodają wymówkę z es que… (bo widzisz…) albo zaczynają od me encantaría, pero…"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "No. (sucho, bez wyjaśnienia)",
+      "right": "Lo siento, es que hoy trabajo hasta tarde. / Me encantaría, pero no puedo.",
+      "explanation": "Suche no brzmi po hiszpańsku niegrzecznie. Grzeczna odmowa ma przeprosiny albo wymówkę z es que."
+    },
+    { "type": "section", "phase": "sound", "title": "Podía czy podría? Akcent i dr" },
+    {
+      "type": "explanation",
+      "text": "Condicional łatwo pomylić z imperfecto: podía (mogłem, dawniej) i podría (mógłbym), tenía i tendría, quería i querría. Oba mają akcent na í, więc różnicę słychać tylko w spółgłoskach przed nią: po-DÍ-a, ale po-DRÍ-a z wyraźnym dr; te-NÍ-a, ale ten-DRÍ-a; que-RÍ-a z jednym r, ale que-RRÍ-a z drżącym rr. W formach regularnych pomaga r przed końcówką: hablaba (imperfecto) i hablaría (condicional)."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Imperfecto", "Condicional", "Różnica"],
+      "rows": [
+        ["podía", "podría", "po-DÍ-a / po-DRÍ-a"],
+        ["tenía", "tendría", "te-NÍ-a / ten-DRÍ-a"],
+        ["quería", "querría", "r / rr"],
+        ["hacía", "haría", "ha-CÍ-a / ha-RÍ-a"],
+        ["hablaba", "hablaría", "-aba / -aría"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Sąsiedzi i przysługi po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Una nota para Carmen",
+      "paragraphs": [
+        "Querida Carmen: ¡muchísimas gracias por ayudarme! Aquí tiene la llave del piso y un pequeño resumen de todo.",
+        "Las plantas del balcón necesitan mucha agua: riéguelas el lunes y el jueves. Las del salón, solo una vez por semana. El cactus, ¡nunca!",
+        "El correo lo puede dejar encima de la mesa de la cocina. Si llega un paquete de Correos, ¿le importaría recogerlo? Es un libro para mi madre.",
+        "Si hay algún problema, llámeme o escríbame por WhatsApp: mi número está en la nevera. Vuelvo el día 20. ¡Le traeré chocolate polaco! Un abrazo, Ola."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W hiszpańskich blokach mieszkańcy tworzą comunidad de vecinos, wspólnotę, która raz na jakiś czas zbiera się na zebraniu (junta de vecinos). W wielu starszych budynkach jest też portero albo conserje, który pilnuje wejścia i odbiera paczki.",
+        "Starsze osoby często mówią do młodszych przez tú i nazywają je hija, hijo, cariño — to oznaka sympatii. Młodsi zwykle zwracają się do starszych sąsiadów przez usted albo po imieniu z uprzejmym tonem.",
+        "Hiszpanie niechętnie mówią wprost no. Zamiast tego usłyszysz wymówkę (es que…), ya veremos (zobaczymy) albo a ver si… — co często oznacza grzeczną odmowę.",
+        "Za przysługę dziękuje się gorąco i często komplementem: ¡eres un sol!, ¡eres un cielo!, ¡qué majo! (jaki miły). Z podróży przywozi się sąsiadom drobny upominek, zwykle coś słodkiego."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: przysługa przed wyjazdem" },
+    {
+      "type": "mission",
+      "title": "Poproś o pomoc przed wyjazdem",
+      "steps": [
+        "Wyjeżdżasz na dwa tygodnie. Wypisz trzy przysługi, których potrzebujesz: kwiaty, poczta, zwierzę…",
+        "Poproś sąsiadkę (usted) grzecznie z condicional: ¿Le importaría…?, ¿Podría…?",
+        "Poproś przyjaciela (tú): ¿Me harías un favor?, ¿Podrías…?, ¿Te importa si…?",
+        "Odegraj jedną zgodę (claro, sin problema) i jedną grzeczną odmowę (me encantaría, pero es que…).",
+        "Napisz krótką kartkę z instrukcjami dla sąsiadki, jak Ola do Carmen.",
+        "Przeczytaj na głos pary podía / podría, tenía / tendría i sprawdź dr."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "¿Le puedo pedir un favor?",
+          "translation": "Mogę panią / pana prosić o przysługę?"
+        },
+        {
+          "text": "¿Le importaría regar mis plantas?",
+          "translation": "Czy mogłaby pani podlewać moje kwiaty?"
+        },
+        { "text": "No, no me importa nada.", "translation": "Nie, wcale mi to nie przeszkadza." },
+        {
+          "text": "¿Podrías quedarte con mi gata?",
+          "translation": "Mógłbyś / mogłabyś zaopiekować się moją kotką?"
+        },
+        {
+          "text": "Me encantaría, pero es que tengo alergia.",
+          "translation": "Bardzo bym chciał(a), ale mam alergię."
+        },
+        { "text": "¿Me dejas tu bici?", "translation": "Pożyczysz mi rower?" },
+        { "text": "¿Te importa si abro la ventana?", "translation": "Mogę otworzyć okno?" },
+        { "text": "¡Eres un sol!", "translation": "Jesteś kochany / kochana!" }
+      ],
+      "canDo": [
+        "poprosić o przysługę na różnych poziomach grzeczności, do tú i do usted",
+        "utworzyć condicional regularny i nieregularny: importaría, podría, haría, tendría",
+        "odróżnić ¿te importa + bezokolicznik? od ¿te importa si + teraźniejszy?",
+        "poprawnie odpowiedzieć na ¿te importa?: no, no me importa",
+        "zapytać o pozwolenie: ¿puedo…?, ¿me dejas…? i grzecznie odmówić z es que…",
+        "odróżnić na słuch podía od podría i tenía od tendría"
+      ]
+    }
+  ]
+}

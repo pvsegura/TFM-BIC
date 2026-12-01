@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-gap-irregular",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional (nieregularny).",
+  "explanation": "Poder → podrías; hacer → haría; tener → tendría.",
+  "configuration": {
+    "text": "¿___ (poder, tú) quedarte con mi gato? ¿Me ___ (hacer, usted) un favor? Yo no ___ (tener) tiempo.",
+    "gaps": [
+      {
+        "accepted": ["Podrías"]
+      },
+      {
+        "accepted": ["haría"]
+      },
+      {
+        "accepted": ["tendría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

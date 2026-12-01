@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-listen-gift",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Carmen chętnie przyjmie z Polski?",
+  "explanation": "Si es chocolate, no digo que no.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekoladę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wódkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Książkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

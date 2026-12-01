@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-infinitive",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "„Zamkniesz drzwi?” (z te importa). Co wybierasz?",
+  "explanation": "Prośba, żeby ktoś coś zrobił: ¿te importa + bezokolicznik?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Te importa cerrar la puerta?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Te importa si cierro la puerta?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Te importa cierras la puerta?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

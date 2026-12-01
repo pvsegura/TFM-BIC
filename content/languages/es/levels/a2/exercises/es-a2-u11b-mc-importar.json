@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-importar",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Co dosłownie znaczy ¿Te importa?",
+  "explanation": "Importar = mieć znaczenie, przeszkadzać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy ci to przeszkadza?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy to importujesz?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy to ważne dla mnie?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

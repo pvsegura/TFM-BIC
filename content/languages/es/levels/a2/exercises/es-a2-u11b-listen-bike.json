@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-listen-bike",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co Piotr prosi w zamian?",
+  "explanation": "¿Me dejas tu bici mientras estás fuera?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O pożyczenie roweru."
+      },
+      {
+        "id": "opt-b",
+        "text": "O czekoladę z Polski."
+      },
+      {
+        "id": "opt-c",
+        "text": "O klucze do mieszkania."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

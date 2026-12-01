@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-gap-regular",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional.",
+  "explanation": "Bezokolicznik + -ía, -ías, -ía…",
+  "configuration": {
+    "text": "¿Te ___ (importar) cerrar la puerta? Me ___ (gustar) ir contigo. ¿Nos ___ (ayudar, vosotros)?",
+    "gaps": [
+      {
+        "accepted": ["importaría"]
+      },
+      {
+        "accepted": ["gustaría"]
+      },
+      {
+        "accepted": ["ayudaríais"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

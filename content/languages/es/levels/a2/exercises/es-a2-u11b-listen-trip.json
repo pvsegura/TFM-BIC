@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-listen-trip",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dokąd i na jak długo jedzie Ola?",
+  "explanation": "El sábado me voy a Polonia dos semanas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do Polski na dwa tygodnie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do Madrytu na weekend."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do Włoch na miesiąc."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

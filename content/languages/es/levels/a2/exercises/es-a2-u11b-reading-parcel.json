@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-reading-parcel",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 61,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co jest w paczce, którą Carmen może odebrać?",
+  "explanation": "Es un libro para mi madre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Książka dla mamy Oli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czekolada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Klucze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

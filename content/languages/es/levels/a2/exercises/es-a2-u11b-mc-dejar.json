@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-dejar",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "„Pożyczysz mi parasol?” Co wybierasz?",
+  "explanation": "Pożyczyć komuś = dejar: ¿me dejas…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Me dejas tu paraguas?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Me pides tu paraguas?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Te dejo tu paraguas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-culture-portero",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: kto w wielu hiszpańskich blokach odbiera paczki i pilnuje wejścia?",
+  "explanation": "W starszych budynkach często pracuje dozorca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Portero albo conserje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Alcalde."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cartero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

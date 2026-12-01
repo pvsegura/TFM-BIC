@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-poder",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Czy mógłby pan mi pomóc?” Co wybierasz?",
+  "explanation": "Poder → podr- + ía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Podría ayudarme?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Puedería ayudarme?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Podía ayudarme mañana?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

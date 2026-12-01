@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-refuse",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Która odmowa brzmi po hiszpańsku najgrzeczniej?",
+  "explanation": "Przeprosiny albo wymówka z es que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me encantaría, pero es que trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "No."
+      },
+      {
+        "id": "opt-c",
+        "text": "No quiero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

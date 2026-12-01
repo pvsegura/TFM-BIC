@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-polite",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "Która prośba do sąsiadki jest najgrzeczniejsza?",
+  "explanation": "Condicional + usted to najwyższy poziom.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Le importaría regar las plantas?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Riegas las plantas?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Riega las plantas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

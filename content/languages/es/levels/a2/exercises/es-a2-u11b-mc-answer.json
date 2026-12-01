@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-mc-answer",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Ktoś pyta: ¿Te importa si me siento aquí? Chcesz się zgodzić. Co odpowiadasz?",
+  "explanation": "Zgoda: nie, nie przeszkadza mi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No, claro que no."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sí, me importa mucho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sí, no."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

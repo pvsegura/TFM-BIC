@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11b-listen-carmen",
+  "lessonId": "es-a2-unit-11-favours",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o jakie dwie przysługi Ola prosi Carmen?",
+  "explanation": "¿Le importaría regar mis plantas? ¿Podría también recoger el correo?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podlewanie kwiatów i odbieranie poczty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Opiekę nad kotką i rowerem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sprzątanie i gotowanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
