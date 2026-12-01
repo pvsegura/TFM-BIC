@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-recipe-inf",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9940,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 40,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. En un libro de recetas, «Pelar las patatas» se escribe…",
+  "explanation": "Las recetas polacas usan a menudo el infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Obrać ziemniaki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Obrałem ziemniaki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Obierasz ziemniaki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

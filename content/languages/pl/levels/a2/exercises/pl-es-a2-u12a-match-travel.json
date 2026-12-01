@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-match-travel",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona las palabras con su traducción.",
+  "explanation": "Nocleg = alojamiento.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "nocleg",
+        "right": "alojamiento"
+      },
+      {
+        "left": "bilet wstępu",
+        "right": "entrada"
+      },
+      {
+        "left": "plan zwiedzania",
+        "right": "itinerario"
+      },
+      {
+        "left": "długi weekend",
+        "right": "puente"
+      },
+      {
+        "left": "z wyprzedzeniem",
+        "right": "con tiempo"
+      }
+    ]
+  }
+}

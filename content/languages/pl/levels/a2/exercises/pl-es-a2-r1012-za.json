@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-za",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 45,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «La sopa está demasiado salada.» ¿Qué eliges?",
+  "explanation": "Za + adjetivo = demasiado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zupa jest za słona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zupa jest bardzo słona za."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zupa jest dużo słona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

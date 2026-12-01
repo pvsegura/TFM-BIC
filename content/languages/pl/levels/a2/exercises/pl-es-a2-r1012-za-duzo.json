@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-za-duzo",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 46,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa con za dużo o za mało + el sustantivo en genitivo.",
+  "explanation": "Za dużo / za mało + genitivo: soli, cukru.",
+  "configuration": {
+    "text": "W zupie jest ___ soli, a w kawie ___ cukru. (demasiada sal, muy poco azúcar)",
+    "gaps": [
+      {
+        "accepted": ["za dużo"]
+      },
+      {
+        "accepted": ["za mało"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

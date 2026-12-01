@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-na-twoim",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Yo que tú iría a la montaña» (habla una mujer). ¿Qué eliges?",
+  "explanation": "Na twoim miejscu + condicional femenino: pojechałabym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na twoim miejscu pojechałabym w góry."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli byłabym tobą, pojadę w góry."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na twoim miejscu pojadę w góry."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

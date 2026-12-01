@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-listen-arrival",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo llegan los padres de Javier y cuánto tiempo se quedan?",
+  "explanation": "Trzeciego maja. Zostaną dziesięć dni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 3 de mayo, diez días."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 10 de mayo, tres días."
+      },
+      {
+        "id": "opt-c",
+        "text": "En agosto, una semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

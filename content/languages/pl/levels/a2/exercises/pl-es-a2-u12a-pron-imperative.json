@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-pron-imperative",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "«¿Las entradas? Compradlas por internet.» ¿Qué eliges?",
+  "explanation": "Imperativo (wy) + el pronombre detrás: kupcie je.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bilety? Kupcie je przez internet."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bilety? Je kupcie przez internet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilety? Kupcie ich przez internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

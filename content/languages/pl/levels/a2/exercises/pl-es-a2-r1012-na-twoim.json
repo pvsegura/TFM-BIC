@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-na-twoim",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 54,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «Yo que tú cogería un paraguas» (habla un hombre). ¿Qué eliges?",
+  "explanation": "Na twoim miejscu + condicional masculino: wziąłbym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na twoim miejscu wziąłbym parasol."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli byłbym tobą, wezmę parasol."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na twoim miejscu wezmę parasol."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

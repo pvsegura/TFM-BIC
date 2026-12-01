@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-gap-advice",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa: powinien (a un hombre), móc (a vosotros, grupo mixto), wynająć (yo, mujer).",
+  "explanation": "Powinien → forma de ty masculina; móc → condicional wy; wynająć → condicional ja femenino.",
+  "configuration": {
+    "text": "___ zarezerwować od razu. ___ pojechać pociągiem. Na twoim miejscu ___ mieszkanie.",
+    "gaps": [
+      {
+        "accepted": ["Powinieneś"]
+      },
+      {
+        "accepted": ["Moglibyście"]
+      },
+      {
+        "accepted": ["wynajęłabym"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

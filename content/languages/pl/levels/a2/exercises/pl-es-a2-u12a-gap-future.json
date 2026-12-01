@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-gap-future",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa en futuro: przyjechać (oni), zostać (oni), zrobić (ja).",
+  "explanation": "Perfectivo en presente = futuro: przyjadą, zostaną, zrobię.",
+  "configuration": {
+    "text": "Moi rodzice ___ trzeciego maja i ___ dziesięć dni. Ja ___ pierogi.",
+    "gaps": [
+      {
+        "accepted": ["przyjadą"]
+      },
+      {
+        "accepted": ["zostaną"]
+      },
+      {
+        "accepted": ["zrobię"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

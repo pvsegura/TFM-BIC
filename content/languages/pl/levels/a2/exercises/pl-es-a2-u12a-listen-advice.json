@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-listen-advice",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le aconseja Kasia sobre el alojamiento?",
+  "explanation": "Na twoim miejscu wynajęłabym mieszkanie. Jest tańsze niż hotel i ma kuchnię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Alquilar un apartamento, porque es más barato y tiene cocina."
+      },
+      {
+        "id": "opt-b",
+        "text": "Reservar un hotel en el centro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dormir en casa de ella."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

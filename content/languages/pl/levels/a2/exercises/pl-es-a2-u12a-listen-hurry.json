@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-listen-hurry",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué hay que reservar enseguida?",
+  "explanation": "Bo to majówka i wszyscy podróżują.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque es el puente de mayo y todo el mundo viaja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque el piso está de oferta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque el dueño se va de viaje."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

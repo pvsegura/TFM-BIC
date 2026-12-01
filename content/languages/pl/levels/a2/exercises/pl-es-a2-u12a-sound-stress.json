@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-sound-stress",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde cae el acento en Zakopane?",
+  "explanation": "En polaco el acento cae casi siempre en la penúltima: za-ko-PA-ne.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la penúltima sílaba (pa)."
+      },
+      {
+        "id": "opt-b",
+        "text": "En la primera sílaba (za)."
+      },
+      {
+        "id": "opt-c",
+        "text": "En la última sílaba (ne)."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

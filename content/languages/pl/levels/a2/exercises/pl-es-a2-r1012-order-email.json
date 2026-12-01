@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-order-email",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 10100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 56,
+    "phase": "review",
+    "lines": 1
+  },
+  "prompt": "Repaso 10–12. Ordena la pregunta del correo: ¿Sería posible llegar antes?",
+  "explanation": "Czy + byłoby możliwe + infinitivo?",
+  "configuration": {
+    "items": ["Czy", "byłoby", "możliwe", "przyjechać wcześniej?"],
+    "joiner": " "
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-gap-vocab",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: nocleg, w obie strony, sezon.",
+  "explanation": "Cada palabra encaja en una sola frase. Ojo: tras nie va el genitivo.",
+  "configuration": {
+    "text": "W sierpniu jest ___ i wszystko jest droższe. Mam już bilet ___. Jeszcze nie znalazłem ___.",
+    "gaps": [
+      {
+        "accepted": ["sezon"]
+      },
+      {
+        "accepted": ["w obie strony"]
+      },
+      {
+        "accepted": ["noclegu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

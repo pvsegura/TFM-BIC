@@ -323,7 +323,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-a2-unit-11-favours` (order 1115, Kasia pide favores antes de ir a España: condicional completo por género, mógłbym/
     mogłabym, byłaby pani tak miła i…, czy mogę…?, pożyczyć komuś / od kogoś; acento zro-BI-li-by-śmy; bloki, vocativo pani Halino),
     36 / 36. Foto compartida del usuario: `a2-u11-favour.png`. Libros A2: 156 / 150.
-  - Siguiente: unidad 12A (tarea final: organizar una estancia en España / en Polonia) y repaso 10–12; después el examen A2.
+  - Unidad 12A escrita en los dos (tarea final A2): `es-a2-unit-12-stay` (order 120, Piotr y Marta planean la visita de los
+    padres de Piotr en octubre: mapa de tiempos A2, yo que tú + condicional, deberías, podríais, ¿sería posible…?; nombres de
+    lugares Jerez/Girona/Alhambra/Málaga; puentes, 9 y 12 de octubre, entradas de la Alhambra, EKUZ; correo de reserva) y
+    `pl-es-a2-unit-12-stay` (order 1120, Kasia y Javier planean la visita de los padres de Javier en mayo: aspecto en pasado y
+    futuro, na twoim miejscu + condicional, powinieneś/powinnaś, do/w/nad + caso; Łódź/Szczecin/Bydgoszcz/Zakopane; majówka,
+    Wieliczka, PKP Intercity, złoty; mail formal con z poważaniem), 36 / 36. Repasos 10–12 (24 + 24: es order 1000 en 12A,
+    `es-a2-r1012-*`; pl 9900, `pl-es-a2-r1012-*`); unidad 12: 60 / 60. Foto compartida pendiente del usuario: `a2-u12-plan.png`
+    (prompt en a2-unit-12a.mjs).
+  - Siguiente: unidad 12B = examen final A2 (es y pl). Después: publicar A2 en es (lecciones a published, a2 "available" en
+    language.json, actualizar shipped-content.test.ts).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

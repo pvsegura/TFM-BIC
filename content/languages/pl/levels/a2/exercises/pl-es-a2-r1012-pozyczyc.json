@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-pozyczyc",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 50,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «Le he pedido prestado el coche a Tomek.» ¿Qué eliges?",
+  "explanation": "Pedir prestado: pożyczyć od + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pożyczyłem samochód od Tomka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pożyczyłem Tomkowi samochód."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pożyczyłem samochód Tomka do."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

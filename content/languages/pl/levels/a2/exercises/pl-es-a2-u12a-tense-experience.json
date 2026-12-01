@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-tense-experience",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«¿Has estado alguna vez en Gdańsk?» (a una mujer). ¿Qué eliges?",
+  "explanation": "Experiencia: być en pasado, femenino: byłaś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Byłaś kiedyś w Gdańsku?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Będziesz kiedyś w Gdańsku?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Byłabyś kiedyś w Gdańsku?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

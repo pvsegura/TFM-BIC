@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-czy-moge",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 51,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «¿Puedo pasar?» ¿Qué eliges?",
+  "explanation": "Permiso: czy mogę + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy mogę wejść?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy możesz wejść?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy mógłby wejść?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

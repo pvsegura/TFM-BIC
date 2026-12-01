@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-numbers",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9950,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 41,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa: bułka (2), jajko (5), cytryna (3).",
+  "explanation": "2–4 + nominativo plural (dwie con femeninos); 5+ + genitivo plural.",
+  "configuration": {
+    "text": "Kup dwie ___, pięć ___ i trzy ___.",
+    "gaps": [
+      {
+        "accepted": ["bułki"]
+      },
+      {
+        "accepted": ["jajek"]
+      },
+      {
+        "accepted": ["cytryny"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

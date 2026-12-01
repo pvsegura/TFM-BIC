@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-troche",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9970,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 43,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «Compra un poco de queso.» ¿Qué eliges?",
+  "explanation": "Trochę + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kup trochę sera."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kup trochę ser."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kup trochę serem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

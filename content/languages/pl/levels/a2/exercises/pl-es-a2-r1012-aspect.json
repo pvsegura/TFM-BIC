@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-aspect",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa en pasado (habla una mujer): być, pojechać, jeździć.",
+  "explanation": "Experiencia → być; un viaje → perfectivo; costumbre → imperfectivo.",
+  "configuration": {
+    "text": "___ kiedyś w Toruniu? — Tak, ___ tam w 2024 roku. Jako dziecko często ___ do babci.",
+    "gaps": [
+      {
+        "accepted": ["Byłaś"]
+      },
+      {
+        "accepted": ["pojechałam"]
+      },
+      {
+        "accepted": ["jeździłam"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

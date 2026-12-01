@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-gap-cases",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: do Gdańska / w Gdańsku, nad morze / nad morzem.",
+  "explanation": "¿Adónde? do + genitivo, nad + acusativo; ¿dónde? w + locativo, nad + instrumental.",
+  "configuration": {
+    "text": "Jutro jedziemy ___. ___ jest piękna starówka. Potem pojedziemy ___ i będziemy cały dzień ___.",
+    "gaps": [
+      {
+        "accepted": ["do Gdańska"]
+      },
+      {
+        "accepted": ["W Gdańsku"]
+      },
+      {
+        "accepted": ["nad morze"]
+      },
+      {
+        "accepted": ["nad morzem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

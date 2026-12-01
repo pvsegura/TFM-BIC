@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-conditional-man",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 49,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Un hombre dice: «Me gustaría ir a Gdańsk.» ¿Qué eliges?",
+  "explanation": "Chciał + bym (hablante masculino).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chciałbym pojechać do Gdańska."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chciałabym pojechać do Gdańska."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chciałbyś pojechać do Gdańska."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

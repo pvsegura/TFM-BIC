@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-tense-habit",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Cada verano íbamos a la playa.» ¿Qué eliges?",
+  "explanation": "Costumbre en el pasado: imperfectivo (jeździć).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co roku latem jeździliśmy nad morze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Co roku latem pojechaliśmy nad morze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co roku latem pojedziemy nad morze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

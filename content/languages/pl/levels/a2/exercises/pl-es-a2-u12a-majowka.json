@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-majowka",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es la majówka?",
+  "explanation": "Maj = mayo: el 1 y el 3 de mayo son festivos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El puente largo de principios de mayo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una fiesta de la cosecha en agosto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las vacaciones de invierno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

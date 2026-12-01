@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-bardzo-za",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 47,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Quieres decir que el café está muy caliente y te gusta así. ¿Qué eliges?",
+  "explanation": "Bardzo describe; za indica un problema.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kawa jest bardzo gorąca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kawa jest za gorąca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kawa jest za bardzo gorąca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

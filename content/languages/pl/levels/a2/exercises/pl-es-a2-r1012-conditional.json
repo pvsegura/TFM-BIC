@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-r1012-conditional",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa el condicional: móc (ty, mujer), pomóc (pan), być (pani).",
+  "explanation": "Pasado + by + terminación: mogła + byś.",
+  "configuration": {
+    "text": "___ mi pomóc? Czy ___ mi pan pomóc? Czy ___ pani tak miła i podlała kwiaty?",
+    "gaps": [
+      {
+        "accepted": ["Mogłabyś"]
+      },
+      {
+        "accepted": ["mógłby"]
+      },
+      {
+        "accepted": ["byłaby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

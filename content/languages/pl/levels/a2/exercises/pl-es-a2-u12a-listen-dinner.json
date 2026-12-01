@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u12a-listen-dinner",
+  "lessonId": "pl-es-a2-unit-12-stay",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hará Kasia para los padres de Javier?",
+  "explanation": "Zrobię im prawdziwe pierogi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Les cocinará pierogi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Les enseñará Gdańsk."
+      },
+      {
+        "id": "opt-c",
+        "text": "Les comprará las entradas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
