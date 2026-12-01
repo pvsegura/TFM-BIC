@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-mc-pozyczyc",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Pożyczyłem rower od Kasi?",
+  "explanation": "Pożyczyć od kogoś = pedir prestado a alguien.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kasia me prestó la bici."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le presté la bici a Kasia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le compré la bici a Kasia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

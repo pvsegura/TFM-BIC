@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-mc-permission",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«¿Puedo abrir la ventana?» ¿Qué eliges?",
+  "explanation": "Permiso: czy mogę + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy mogę otworzyć okno?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy możesz otworzyć okno?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy mogę otworzę okno?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

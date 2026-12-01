@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-mc-lend",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "«¿Me dejas la bici?» ¿Qué eliges?",
+  "explanation": "Pożyczyć komuś = prestar a alguien: pożyczysz mi…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pożyczysz mi rower?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pożyczysz ode mnie rower?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pożyczę ci rower?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

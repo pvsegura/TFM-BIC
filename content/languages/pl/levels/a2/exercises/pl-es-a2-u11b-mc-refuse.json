@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-mc-refuse",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué rechazo suena más educado?",
+  "explanation": "Se suaviza con condicional o con przykro mi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bardzo bym chciała, ale nie mogę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie chcę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

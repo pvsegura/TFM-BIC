@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-listen-turron",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le gustaría probar a la señora Halina?",
+  "explanation": "Chyba że turrón. Tego bym spróbowała.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Turrón."
+      },
+      {
+        "id": "opt-b",
+        "text": "Paella."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vino español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

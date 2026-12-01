@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-mc-polite",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 23,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué petición a la vecina es la más educada?",
+  "explanation": "Condicional + pani + tak miła: el grado más alto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy byłaby pani tak miła i podlała kwiaty?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Podlej kwiaty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Podlewasz kwiaty?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

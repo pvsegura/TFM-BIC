@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-reading-cactus",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 60,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cada cuánto hay que regar el cactus?",
+  "explanation": "Kaktusa — nigdy!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nunca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una vez por semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los lunes y los jueves."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-gap-chciec",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el condicional de chcieć (habla un hombre / una mujer).",
+  "explanation": "Chciałbym (él), chciałabym (ella).",
+  "configuration": {
+    "text": "Javier: Bardzo ___, ale nie mogę. Kasia: A ja ___ pojechać do Walencji.",
+    "gaps": [
+      {
+        "accepted": ["bym chciał", "chciałbym"]
+      },
+      {
+        "accepted": ["chciałabym", "bym chciała"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-mc-plural",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«¿Podríais venir mañana?» (a un grupo de chicos) ¿Qué eliges?",
+  "explanation": "Plural masculino: moglibyście.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Moglibyście przyjść jutro?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mogłybyście przyjść jutro?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mógłbyście przyjść jutro?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

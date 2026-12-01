@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1115,
+  "unit": 11,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 11B. Mógłbyś mi pomóc? — favores, permiso y el condicional",
+  "description": "Pides favores y permiso, aceptas y rechazas con educación: czy mogłaby pani podlewać kwiaty?, mógłbyś wziąć kota?, czy byłaby pani tak miła i…?, pożyczysz mi rower?, bardzo bym chciał, ale… — el condicional (tryb przypuszczający), sus formas según el género y su acento.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "¿Quién cuidará de Mruczek?" },
+    {
+      "type": "explanation",
+      "text": "El sábado Kasia vuela a España dos semanas. Primero pide un favor a su vecina, la señora Halina, y después busca a alguien que cuide de su gato Mruczek. Primera escucha: ¿qué pide Kasia y a quién? Segunda: anota quién acepta, quién no y por qué. Tercera: fíjate en el condicional: mogłabym, mogłaby pani, byłaby pani tak miła, mógłbyś, bardzo bym chciał, pożyczyłabyś."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u11-favour.png",
+      "alt": "Una chica en el rellano de un edificio da las llaves a una vecina mayor que sostiene una maceta; las dos sonríen."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasia",
+          "text": "Dzień dobry, pani Halino. Czy mogłabym panią prosić o przysługę?",
+          "translation": "Buenas tardes, señora Halina. ¿Le podría pedir un favor?"
+        },
+        {
+          "speaker": "Halina",
+          "text": "Oczywiście, kochanie. Słucham.",
+          "translation": "Claro, cariño. Dime."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "W sobotę lecę do Hiszpanii na dwa tygodnie. Czy mogłaby pani podlewać moje kwiaty?",
+          "translation": "El sábado me voy a España dos semanas. ¿Podría regar mis plantas?"
+        },
+        {
+          "speaker": "Halina",
+          "text": "Nie ma sprawy. Jak często mam je podlewać?",
+          "translation": "Sin problema. ¿Cada cuánto las riego?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Mniej więcej dwa razy w tygodniu. I czy byłaby pani tak miła i odebrała paczkę, jeśli przyjdzie?",
+          "translation": "Dos veces por semana, más o menos. ¿Y sería tan amable de recoger un paquete, si llega?"
+        },
+        {
+          "speaker": "Halina",
+          "text": "Oczywiście. Proszę mi zostawić klucz, wszystkim się zajmę.",
+          "translation": "Por supuesto. Déjeme una llave y yo me encargo de todo."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Bardzo dziękuję. Przywiozę pani coś z Hiszpanii.",
+          "translation": "Muchísimas gracias. Le traeré algo de España."
+        },
+        {
+          "speaker": "Halina",
+          "text": "Ależ nie trzeba! No… chyba że turrón. Tego bym spróbowała.",
+          "translation": "¡No hace falta! Bueno… a no ser que sea turrón. Eso sí lo probaría."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Javier, zrobiłbyś mi wielką przysługę? Mógłbyś zaopiekować się Mruczkiem przez dwa tygodnie?",
+          "translation": "Javier, ¿me harías un favor enorme? ¿Podrías quedarte con Mruczek dos semanas?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Bardzo bym chciał, ale mój współlokator ma alergię na koty.",
+          "translation": "Me encantaría, pero es que mi compañero de piso tiene alergia a los gatos."
+        },
+        { "speaker": "Kasia", "text": "Szkoda… A Tomek?", "translation": "Vaya… ¿Y Tomek?" },
+        {
+          "speaker": "Javier",
+          "text": "Zapytaj go. Na pewno się zgodzi.",
+          "translation": "Pregúntale. Seguro que te dice que sí."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Tomek, czy mógłbyś wziąć Mruczka na dwa tygodnie?",
+          "translation": "Tomek, ¿podrías quedarte con Mruczek dos semanas?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Nie ma sprawy. Ale pożyczyłabyś mi rower, kiedy cię nie będzie?",
+          "translation": "Sin problema. Pero ¿me dejarías la bici mientras estás fuera?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Jasne! Umowa stoi. Czy mogę przywieźć ci Mruczka w piątek?",
+          "translation": "¡Claro! Trato hecho. ¿Te puedo traer a Mruczek el viernes?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Lepiej w czwartek, bo w piątek pracuję do późna.",
+          "translation": "Mejor el jueves, que el viernes trabajo hasta tarde."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Świetnie. Jesteś kochany!",
+          "translation": "Perfecto. ¡Eres un sol!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Peticiones, respuestas y favores" },
+    {
+      "type": "table",
+      "caption": "Cómo pedir: de lo sencillo a lo muy educado",
+      "columns": ["A un amigo (ty)", "A una vecina, al jefe (pan / pani)", "Español"],
+      "rows": [
+        ["Pomożesz mi?", "Pomoże mi pan / pani?", "¿Me ayudas / ayuda?"],
+        [
+          "Możesz podlać kwiaty?",
+          "Może pan / pani podlać kwiaty?",
+          "¿Puedes / puede regar las plantas?"
+        ],
+        [
+          "Mógłbyś / mogłabyś podlać kwiaty?",
+          "Czy mógłby pan / mogłaby pani…?",
+          "¿Podrías / podría…?"
+        ],
+        ["Byłbyś tak miły i…?", "Czy byłaby pani tak miła i…?", "¿Serías / sería tan amable de…?"],
+        ["Zrobiłbyś mi przysługę?", "Zrobiłaby mi pani przysługę?", "¿Me harías / haría un favor?"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Aceptar y rechazar",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        [
+          "Jasne. / Oczywiście.",
+          "Claro. / Por supuesto.",
+          "Przykro mi, ale nie mogę.",
+          "Lo siento, pero no puedo."
+        ],
+        ["Nie ma sprawy.", "Sin problema.", "Bardzo bym chciał(a), ale…", "Me encantaría, pero…"],
+        ["Z przyjemnością.", "Con mucho gusto.", "Niestety…", "Desgraciadamente…"],
+        [
+          "Wszystkim się zajmę.",
+          "Yo me encargo de todo.",
+          "Dziś mi nie pasuje.",
+          "Hoy no me viene bien."
+        ],
+        ["Umowa stoi.", "Trato hecho.", "Jesteś kochany / kochana!", "¡Eres un sol!"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Relaciona y recuerda — PRZYSŁUGA (favor) viene de służyć, servir: es «un pequeño servicio». POŻYCZYĆ significa a la vez prestar y pedir prestado; lo aclara la preposición: pożyczyć komuś (prestar a alguien) y pożyczyć od kogoś (pedir prestado a alguien). Y el nombre del gato, MRUCZEK, viene de mruczeć, ronronear: es uno de los nombres de gato más típicos en Polonia."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "El condicional, sus formas por género y pedir permiso"
+    },
+    {
+      "type": "explanation",
+      "text": "El condicional polaco (tryb przypuszczający) equivale a podría, me gustaría, harías. Se forma con el pasado en tercera persona + by + la terminación de persona: zrobił + by + m → zrobiłbym (yo haría, hombre), zrobiła + by + m → zrobiłabym (mujer). Como el pasado, cambia según el género. Ya conoces chciałbym / chciałabym y mógłby pan / mogłaby pani: ahora ves el sistema completo."
+    },
+    {
+      "type": "table",
+      "caption": "Móc en condicional",
+      "columns": ["Persona", "Masculino", "Femenino", "Español"],
+      "rows": [
+        ["ja", "mógłbym", "mogłabym", "podría"],
+        ["ty", "mógłbyś", "mogłabyś", "podrías"],
+        ["on / ona / pan / pani", "mógłby", "mogłaby", "podría"],
+        ["my", "moglibyśmy", "mogłybyśmy", "podríamos"],
+        ["wy", "moglibyście", "mogłybyście", "podríais"],
+        ["oni / one", "mogliby", "mogłyby", "podrían"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Ojo con móc: en masculino singular lleva ó (mógłbym, mógłbyś, mógłby), como el pasado mógł; en femenino y en plural, o (mogłabym, mogliby). La partícula by puede moverse y unirse a otra palabra, sobre todo al hablar: Tego bym spróbowała (eso sí lo probaría), Ja bym chciał… (yo querría). Y como en español, el condicional suaviza una petición: Możesz…? → Mógłbyś…? → Byłbyś tak miły i…?"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Kasia: Czy mógłbym panią prosić o przysługę? / Mogłbyś mi pomóc?",
+      "right": "Kasia: Czy mogłabym panią prosić o przysługę? / Mógłbyś mi pomóc?",
+      "explanation": "Una mujer dice mogłabym; un hombre, mógłbym. En masculino singular, ó: mógłbyś."
+    },
+    {
+      "type": "comparison",
+      "source": "¿Podrías ayudarme? ¿Podría regar las plantas? Me gustaría ir.",
+      "target": "Mógłbyś / mogłabyś mi pomóc? Czy mogłaby pani podlać kwiaty? Chciałbym / chciałabym jechać.",
+      "note": "El condicional español tiene una sola forma para hombre y mujer. El polaco cambia según quién habla y a quién: mógłbyś a un chico, mogłabyś a una chica."
+    },
+    {
+      "type": "explanation",
+      "text": "Para pedir permiso: Czy mogę…? (¿puedo…?) o, más educado, Czy mógłbym / mogłabym…? (¿podría…?): Czy mogę przywieźć ci Mruczka w piątek? Para pedir algo prestado, pożyczyć: Pożyczysz mi rower? (¿me dejas la bici?), Pożyczyłabyś mi rower? (¿me dejarías…?). Al rechazar, los polacos también suelen suavizar: Bardzo bym chciał, ale…, Przykro mi, ale…, Niestety…"
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Pożyczyłem Kasi rower. (queriendo decir: Kasia me lo prestó)",
+      "right": "Pożyczyłem rower od Kasi. / Kasia pożyczyła mi rower.",
+      "explanation": "Pożyczyć komuś es prestar a alguien; pożyczyć od kogoś, pedir prestado a alguien."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "El acento del condicional: zro-BI-li-by-śmy"
+    },
+    {
+      "type": "explanation",
+      "text": "El condicional es una de las pocas excepciones a la regla del acento en la penúltima sílaba. El acento se queda donde estaba en el pasado, sin contar by ni la terminación: zrobili → zro-BI-li-by-śmy, mogli → MO-gli-by-ście, chcieli → CHCIE-li-by. En singular coincide casi siempre con la penúltima: zro-BIŁ-bym, MÓGŁ-byś. En el habla cotidiana muchos polacos ya dicen zrobili-BY-śmy, pero la norma culta mantiene el acento antiguo."
+    },
+    {
+      "type": "table",
+      "caption": "Cómo suena",
+      "columns": ["Forma", "Sílabas", "Acento"],
+      "rows": [
+        ["zrobiłbym", "zro-bił-bym", "en BIŁ"],
+        ["mógłbyś", "mógł-byś", "en MÓGŁ"],
+        ["zrobilibyśmy", "zro-bi-li-by-śmy", "en BI (cuarta por el final)"],
+        ["moglibyście", "mo-gli-by-ście", "en MO (cuarta por el final)"],
+        ["chcieliby", "chcie-li-by", "en CHCIE (tercera por el final)"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Vecinos y favores a la polaca" },
+    {
+      "type": "reading",
+      "title": "Kartka dla pani Haliny",
+      "paragraphs": [
+        "Pani Halino, bardzo dziękuję za pomoc! Zostawiam klucz do mieszkania i krótką listę.",
+        "Kwiaty na balkonie potrzebują dużo wody: proszę je podlewać w poniedziałek i w czwartek. Te w salonie — raz w tygodniu. Kaktusa — nigdy!",
+        "Pocztę może pani zostawić na stole w kuchni. Jeśli przyjdzie paczka, czy mogłaby pani ją odebrać? To książka dla mojej mamy.",
+        "Jeśli będzie jakiś problem, proszę do mnie zadzwonić albo napisać SMS-a: mój numer jest na lodówce. Wracam dwudziestego. Przywiozę pani turrón! Pozdrawiam serdecznie, Kasia."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Lo que conviene saber",
+      "paragraphs": [
+        "Muchos polacos viven en bloki, los grandes edificios de pisos, gestionados por una cooperativa (spółdzielnia) o una comunidad de propietarios (wspólnota mieszkaniowa). En la escalera se saluda siempre a los vecinos con un dzień dobry.",
+        "A una vecina mayor se le habla con pani + el nombre en vocativo: pani Halino, pani Zosiu. Las personas mayores a veces llaman a los jóvenes kochanie (cariño) o dziecko (niño), igual que en España se oye hija o cariño.",
+        "Pedir prestado a los vecinos algo de cocina, un huevo, un poco de sal o una taza de azúcar, es una costumbre clásica: Pożyczyłaby mi pani szklankę cukru?",
+        "Quien hace un favor suele recibir algo dulce como agradecimiento: una caja de bombones o, al volver de un viaje, un recuerdo típico del país."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: un favor antes del viaje" },
+    {
+      "type": "mission",
+      "title": "Pide ayuda antes de irte de viaje",
+      "steps": [
+        "Te vas dos semanas. Escribe tres favores que necesitas: plantas, correo, una mascota…",
+        "Pide un favor a tu vecina (pani) con condicional: Czy mogłaby pani…?, Czy byłaby pani tak miła i…?",
+        "Pide otro a un amigo (ty): Zrobiłbyś mi przysługę?, Mógłbyś / mogłabyś…?",
+        "Representa una respuesta positiva (nie ma sprawy) y un rechazo educado (bardzo bym chciał, ale…).",
+        "Escribe una nota con instrucciones para la vecina, como Kasia a la señora Halina.",
+        "Comprueba el género de cada forma (mógłbym o mogłabym) y lee en voz alta zrobilibyśmy con el acento en BI."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Czy mogłabym panią prosić o przysługę?",
+          "translation": "¿Le podría pedir un favor? (habla una mujer)"
+        },
+        {
+          "text": "Czy mogłaby pani podlewać moje kwiaty?",
+          "translation": "¿Podría regar mis plantas?"
+        },
+        {
+          "text": "Czy byłaby pani tak miła i odebrała paczkę?",
+          "translation": "¿Sería tan amable de recoger el paquete?"
+        },
+        {
+          "text": "Mógłbyś zaopiekować się kotem?",
+          "translation": "¿Podrías cuidar del gato? (a un chico)"
+        },
+        {
+          "text": "Bardzo bym chciał, ale mam alergię.",
+          "translation": "Me encantaría, pero tengo alergia. (habla un hombre)"
+        },
+        { "text": "Pożyczysz mi rower?", "translation": "¿Me dejas la bici?" },
+        { "text": "Nie ma sprawy. Umowa stoi.", "translation": "Sin problema. Trato hecho." },
+        { "text": "Jesteś kochany!", "translation": "¡Eres un sol! (a un chico)" }
+      ],
+      "canDo": [
+        "pedir un favor con distintos grados de cortesía, a ty y a pan / pani",
+        "formar el condicional según la persona y el género: mógłbym / mogłabym, zrobiłbyś / zrobiłabyś",
+        "suavizar una petición: możesz → mógłbyś → byłbyś tak miły i…",
+        "pedir permiso y pedir prestado: czy mogę…?, pożyczysz mi…?, pożyczyć od…",
+        "aceptar y rechazar con educación: nie ma sprawy, bardzo bym chciał, ale…",
+        "poner el acento del condicional en su sitio: zro-BI-li-by-śmy"
+      ]
+    }
+  ]
+}

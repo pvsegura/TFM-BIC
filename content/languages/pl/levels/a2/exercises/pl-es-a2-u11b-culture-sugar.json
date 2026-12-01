@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-culture-sugar",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 58,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué piden prestado tradicionalmente los vecinos polacos?",
+  "explanation": "Cosas de cocina: un huevo, sal, azúcar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una taza de azúcar o un huevo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El coche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dinero para el alquiler."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

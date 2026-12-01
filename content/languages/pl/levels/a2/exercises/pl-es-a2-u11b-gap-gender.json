@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-gap-gender",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el condicional de móc.",
+  "explanation": "Kasia (mujer) → mogłabym; a Tomek → mógłbyś; a la señora → mogłaby pani.",
+  "configuration": {
+    "text": "Kasia: Czy ___ panią prosić o przysługę? Tomek, ___ wziąć kota? Czy ___ pani podlewać kwiaty?",
+    "gaps": [
+      {
+        "accepted": ["mogłabym"]
+      },
+      {
+        "accepted": ["mógłbyś"]
+      },
+      {
+        "accepted": ["mogłaby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

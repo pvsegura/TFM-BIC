@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-listen-bike",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Tomek a cambio?",
+  "explanation": "Pożyczyłabyś mi rower, kiedy cię nie będzie?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que le preste la bici."
+      },
+      {
+        "id": "opt-b",
+        "text": "Turrón de España."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las llaves del coche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-culture-vocative",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cómo saluda Kasia a su vecina Halina?",
+  "explanation": "Pani + nombre en vocativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzień dobry, pani Halino."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cześć, Halina."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dzień dobry, pani Halina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-listen-javier",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Javier no puede cuidar de Mruczek?",
+  "explanation": "Mój współlokator ma alergię na koty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Su compañero de piso tiene alergia a los gatos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se va de vacaciones."
+      },
+      {
+        "id": "opt-c",
+        "text": "No le gustan los gatos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

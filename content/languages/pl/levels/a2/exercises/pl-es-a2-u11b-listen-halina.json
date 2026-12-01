@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11b-listen-halina",
+  "lessonId": "pl-es-a2-unit-11-favours",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dos favores pide Kasia a la señora Halina?",
+  "explanation": "Podlewać kwiaty i odebrać paczkę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Regar las plantas y recoger un paquete."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuidar del gato y de la bici."
+      },
+      {
+        "id": "opt-c",
+        "text": "Limpiar y cocinar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

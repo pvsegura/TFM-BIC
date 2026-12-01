@@ -317,7 +317,13 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     gratis desde 2022, pan en la cuenta, invita la casa) y `pl-es-a2-unit-11-complaints` (order 1110, Kazimierz: za + adj., za dużo /
     za mało + genitivo, dość en sus dos sentidos, bardzo ≠ za; s + consonante sin e; napiwek, kranówka, książka skarg i wniosków),
     37 / 36. Foto compartida del usuario: `a2-u11-complaint.png`. Libros A2: 150 / 146.
-  - Siguiente: unidad 11B (favores y permiso: ¿te importa…?, podría / mógłby pan…?, chciałbym).
+  - Unidad 11B escrita en los dos: `es-a2-unit-11-favours` (order 115, Ola pide favores antes de ir a Polonia: escala de cortesía
+    tú/usted, condicional regular e irregular, ¿te importa + inf. / si + presente? y la respuesta «no, no me importa», ¿puedo…?,
+    ¿me dejas…?, rechazo con es que…; podía/podría y tenía/tendría al oído; comunidad de vecinos, portero, ya veremos) y
+    `pl-es-a2-unit-11-favours` (order 1115, Kasia pide favores antes de ir a España: condicional completo por género, mógłbym/
+    mogłabym, byłaby pani tak miła i…, czy mogę…?, pożyczyć komuś / od kogoś; acento zro-BI-li-by-śmy; bloki, vocativo pani Halino),
+    36 / 36. Foto compartida pendiente del usuario: `a2-u11-favour.png` (prompt en a2-unit-11b.mjs). Libros A2: 156 / 150.
+  - Siguiente: unidad 12A (tarea final: organizar una estancia en España / en Polonia) y repaso 10–12; después el examen A2.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
