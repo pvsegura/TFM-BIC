@@ -64,7 +64,7 @@ describe("the shipped content catalog", () => {
     });
   });
 
-  it("registers Spanish as the active course: A1 available, A2-B2 planned", () => {
+  it("registers Spanish as the active course: A1 and A2 available, B1-B2 planned", () => {
     expect(catalog.languages.find((l) => l.code === ES)).toEqual({
       code: "es",
       name: "Spanish",
@@ -76,7 +76,7 @@ describe("the shipped content catalog", () => {
     const status = Object.fromEntries(
       catalog.languageLevels.filter((l) => l.languageId === ES).map((l) => [l.levelId, l.status]),
     );
-    expect(status).toEqual({ a1: "available", a2: "planned", b1: "planned", b2: "planned" });
+    expect(status).toEqual({ a1: "available", a2: "available", b1: "planned", b2: "planned" });
   });
 
   it("declares every Polish CEFR level as available, and backs each one with published content", () => {
@@ -162,15 +162,11 @@ describe("the shipped content through the real use cases", () => {
     expect(languages.map((l) => l.code).sort()).toEqual(["en", "es", "pl"]);
   });
 
-  it("offers Spanish A1 as selectable and A2-B2 as planned", async () => {
+  it("offers Spanish A1 and A2 as selectable and B1-B2 as planned", async () => {
     const { levels } = await new ListLanguageLevelsUseCase(repository).execute({ languageId: ES });
 
-    expect(levels.filter((l) => l.status === "available").map((l) => l.id)).toEqual(["a1"]);
-    expect(levels.filter((l) => l.status === "planned").map((l) => l.id)).toEqual([
-      "a2",
-      "b1",
-      "b2",
-    ]);
+    expect(levels.filter((l) => l.status === "available").map((l) => l.id)).toEqual(["a1", "a2"]);
+    expect(levels.filter((l) => l.status === "planned").map((l) => l.id)).toEqual(["b1", "b2"]);
   });
 
   it("lists published Spanish A1 content (the 7-day challenge) in order, and every item can be read in full", async () => {
@@ -184,5 +180,17 @@ describe("the shipped content through the real use cases", () => {
       expect(isPublished(full)).toBe(true);
       expect(full.blocks.length).toBeGreaterThan(0);
     }
+  });
+
+  it("lists the whole published Spanish A2 course in order, final exam included", async () => {
+    const items = await new ListContentUseCase(repository).execute({
+      languageId: ES,
+      levelId: "a2",
+    });
+    const ids = items.map((i) => i.id);
+
+    expect(ids).toContain("es-a2-unit-1-experiences");
+    expect(ids).toContain("es-a2-unit-12-exam");
+    expect(items.map((i) => i.order)).toEqual([...items.map((i) => i.order)].sort((a, b) => a - b));
   });
 });

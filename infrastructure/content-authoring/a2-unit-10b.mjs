@@ -3,7 +3,7 @@
 // Images are supplied by the owner (no paid API): a2-u10-market.png.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const A2 = { level: "a2", status: "draft" };
+const A2 = { level: "a2" };
 const b = kit(10, "es-a2-unit-10-market", 400, A2);
 // PERCIBIR
 b.mc(

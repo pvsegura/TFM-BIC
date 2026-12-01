@@ -313,7 +313,7 @@ function DemoQuiz({ ctaTo }: { ctaTo: string }) {
 export function CourseLevels() {
   const levels = [
     { id: "a1", to: "/kurs-a1", available: true },
-    { id: "a2", available: false },
+    { id: "a2", available: true },
     { id: "b1", available: false },
     { id: "b2", available: false },
   ] as const;

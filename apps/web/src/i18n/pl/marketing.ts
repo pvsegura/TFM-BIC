@@ -402,7 +402,7 @@ export const marketing = {
     ],
     levelsTitle: "Kolejne poziomy",
     levelsBody:
-      "A2, B1 i B2 są w przygotowaniu. Nie sprzedajemy poziomów, które jeszcze nie istnieją.",
+      "A2 jest już dostępny w aplikacji. B1 i B2 są w przygotowaniu. Nie sprzedajemy poziomów, które jeszcze nie istnieją.",
     cta: "Zacznij od wyzwania 7 dni",
   },
   pricing: {

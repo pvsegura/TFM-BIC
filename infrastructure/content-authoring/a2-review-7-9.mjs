@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/a2-review-7-9.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const A2 = { level: "a2", status: "draft" };
+const A2 = { level: "a2" };
 const r = kit(9, "es-a2-unit-9-future", 1000, A2);
 const R = "Powtórka 7–9. ";
 // Unit 7: object pronouns, se lo, personal a, shopping

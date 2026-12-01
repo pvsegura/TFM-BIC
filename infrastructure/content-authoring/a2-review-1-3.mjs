@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/a2-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const A2 = { level: "a2", status: "draft" };
+const A2 = { level: "a2" };
 const r = kit(3, "es-a2-unit-3-trip", 1000, A2);
 const R = "Powtórka 1–3. ";
 r.gap(

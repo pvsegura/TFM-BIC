@@ -335,8 +335,11 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     antes y ahora, oferta de camarero en Alicante; tienda/devolución, receta de tortilla por radio, previsión del tiempo) y
     `pl-es-a2-unit-12-exam` (order 1125, `pl-es-exam-a2-*`, 38 ejercicios, order 14000+: correo de Kasia desde Barcelona, wieś
     na Podlasiu, oferta de kelner en Sopot; kurtka, placki por radio, pogoda). Sin foto. Unidad 12: 98 / 98.
-  - A2 COMPLETO en los dos cursos. Siguiente: publicar A2 en es (lecciones y ejercicios a published, a2 "available" en
-    language.json, actualizar shipped-content.test.ts) cuando el usuario lo pida; después B1.
+  - A2 COMPLETO en los dos cursos y PUBLICADO en es (2026-12-01): lecciones y ejercicios de es A2 en "published" (sin
+    campo access → nivel de pago: lo abren COURSE_A2 y Premium), a2 "available" en `content/languages/es/language.json`,
+    shipped-content.test.ts actualizado, scripts `a2-*.mjs` ya sin status draft, portada (CourseLevels) con A2 disponible
+    y texto «A2 jest już dostępny w aplikacji» en la página del curso A1. Pendiente comercial: producto/precio COURSE_A2 en
+    Stripe y página /kurs-a2 (no existe). Siguiente contenido: B1.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

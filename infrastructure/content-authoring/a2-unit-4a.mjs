@@ -3,7 +3,7 @@
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
-const A2 = { level: "a2", status: "draft" };
+const A2 = { level: "a2" };
 const b = kit(4, "es-a2-unit-4-childhood", 0, A2);
 // PERCIBIR
 b.mc(

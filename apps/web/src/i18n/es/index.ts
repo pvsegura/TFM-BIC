@@ -547,7 +547,8 @@ export const es: Messages = {
         "Repaso y evaluación A1",
       ],
       levelsTitle: "Siguientes niveles",
-      levelsBody: "A2, B1 y B2 están en preparación. No vendemos niveles que todavía no existen.",
+      levelsBody:
+        "A2 ya está disponible en la aplicación. B1 y B2 están en preparación. No vendemos niveles que todavía no existen.",
       cta: "Empieza con el reto de 7 días",
     },
     pricing: {

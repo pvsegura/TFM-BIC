@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/a2-review-10-12.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const A2 = { level: "a2", status: "draft" };
+const A2 = { level: "a2" };
 const r = kit(12, "es-a2-unit-12-stay", 1000, A2);
 const R = "Powtórka 10–12. ";
 // Unit 10: imperative with pronouns, vosotros, se in recipes, quantities

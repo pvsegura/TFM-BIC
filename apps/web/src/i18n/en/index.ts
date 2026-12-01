@@ -543,7 +543,8 @@ export const en: Messages = {
         "Review and A1 test",
       ],
       levelsTitle: "Next levels",
-      levelsBody: "A2, B1 and B2 are being prepared. We don't sell levels that don't exist yet.",
+      levelsBody:
+        "A2 is now available in the app. B1 and B2 are being prepared. We don't sell levels that don't exist yet.",
       cta: "Start with the 7-day challenge",
     },
     pricing: {

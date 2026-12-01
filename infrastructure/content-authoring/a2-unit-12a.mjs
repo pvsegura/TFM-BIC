@@ -3,7 +3,7 @@
 // Images are supplied by the owner (no paid API); both courses share a2-u12-plan.png.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const A2 = { level: "a2", status: "draft" };
+const A2 = { level: "a2" };
 const b = kit(12, "es-a2-unit-12-stay", 0, A2);
 // PERCIBIR
 b.mc(
