@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-future",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). Wybierz: Si mañana hace sol, ___ a la playa.",
+  "explanation": "Si + teraźniejszy, a w drugiej części futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "iremos"
+      },
+      {
+        "id": "opt-b",
+        "text": "iríamos ayer"
+      },
+      {
+        "id": "opt-c",
+        "text": "vamos a ir ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

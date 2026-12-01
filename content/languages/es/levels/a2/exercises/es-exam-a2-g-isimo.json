@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-isimo",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). „Ta zupa jest przepyszna.” Co wybierasz?",
+  "explanation": "Rico + -ísimo → riquísimo (c → qu).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Esta sopa está riquísima."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esta sopa está ricísima."
+      },
+      {
+        "id": "opt-c",
+        "text": "Esta sopa está muy riquísima."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

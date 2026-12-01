@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-se-lo",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). „Książka dla Marty? Dałem jej ją wczoraj.” Co wybierasz?",
+  "explanation": "Le + lo → se lo (el libro).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿El libro para Marta? Se lo di ayer."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿El libro para Marta? Le lo di ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿El libro para Marta? Lo le di ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

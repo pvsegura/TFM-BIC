@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-future-irr",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). Uzupełnij futuro: tener (yo), poder (nosotros), hacer (ellos).",
+  "explanation": "Tendr-, podr-, har- + końcówki futuro.",
+  "configuration": {
+    "text": "El año que viene ___ más tiempo, ___ viajar más y mis padres ___ una fiesta.",
+    "gaps": [
+      {
+        "accepted": ["tendré"]
+      },
+      {
+        "accepted": ["podremos"]
+      },
+      {
+        "accepted": ["harán"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-r2-evenings",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 67,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 1 (czytanie). Tekst 2: co robiły rodziny wieczorami?",
+  "explanation": "Las familias se sentaban en la puerta de casa y hablaban con los vecinos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Siadały przed domem i rozmawiały z sąsiadami."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oglądały telewizję."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chodziły do kina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

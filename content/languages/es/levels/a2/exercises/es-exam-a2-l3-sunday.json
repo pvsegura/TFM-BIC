@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-l3-sunday",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 2 (słuchanie). Nagranie 3: jaka pogoda będzie w niedzielę?",
+  "explanation": "El domingo seguirá el buen tiempo en todo el país.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ładna w całym kraju."
+      },
+      {
+        "id": "opt-b",
+        "text": "Deszczowa na wybrzeżu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zimna i wietrzna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

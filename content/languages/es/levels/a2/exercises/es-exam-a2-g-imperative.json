@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-imperative",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 93,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). „Pomidory? Pokrój je w kostkę.” (do kolegi) Co wybierasz?",
+  "explanation": "Zaimek dokleja się do imperativo: corta + los.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Los tomates? Córtalos en dados."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Los tomates? Los corta en dados tú."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Los tomates? Corta los en dados."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

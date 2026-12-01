@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-soler",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). „Zwykle jemy obiad o drugiej.” Co wybierasz?",
+  "explanation": "Soler + bezokolicznik = zwykle coś robić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solemos comer a las dos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solemos comemos a las dos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Soler comer a las dos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

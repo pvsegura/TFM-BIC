@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-yesterday",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). Wybierz: Ayer ___ en casa de mis padres.",
+  "explanation": "Z ayer: indefinido; estar → estuve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "estuve"
+      },
+      {
+        "id": "opt-b",
+        "text": "he estado"
+      },
+      {
+        "id": "opt-c",
+        "text": "estaba siempre"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

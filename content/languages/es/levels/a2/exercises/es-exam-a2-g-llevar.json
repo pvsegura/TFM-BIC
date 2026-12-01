@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-llevar",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). „Uczę się hiszpańskiego od trzech lat.” Co wybierasz?",
+  "explanation": "Llevar + czas + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevo tres años estudiando español."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevo tres años estudio español."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estudio español hace tres años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

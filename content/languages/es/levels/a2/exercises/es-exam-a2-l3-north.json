@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-l3-north",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 2 (słuchanie). Nagranie 3: jaka pogoda będzie jutro na północy?",
+  "explanation": "En el norte lloverá durante todo el día.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Będzie padać cały dzień."
+      },
+      {
+        "id": "opt-b",
+        "text": "Będzie słonecznie i gorąco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rano pochmurno, potem słońce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

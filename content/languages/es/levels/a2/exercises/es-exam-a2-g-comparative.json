@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-comparative",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). „Ta restauracja jest lepsza niż tamta.” Co wybierasz?",
+  "explanation": "Bueno → mejor (nie más bueno), a porównanie robimy z que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Este restaurante es mejor que ese."
+      },
+      {
+        "id": "opt-b",
+        "text": "Este restaurante es más mejor que ese."
+      },
+      {
+        "id": "opt-c",
+        "text": "Este restaurante es mejor de ese."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

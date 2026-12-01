@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-r1-today",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 63,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 1 (czytanie). Tekst 1: co Ola robiła dziś rano?",
+  "explanation": "Esta mañana he visitado la mina de sal de Wieliczka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwiedzała kopalnię soli w Wieliczce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupowała prezenty na rynku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jechała pociągiem do Warszawy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

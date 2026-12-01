@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-narration",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). Uzupełnij: llover (imperfecto), salir (indefinido, nosotros), ser (imperfecto).",
+  "explanation": "Opis tła → imperfecto; wydarzenie → indefinido.",
+  "configuration": {
+    "text": "Cuando ___, no ___ de casa. ___ un domingo muy aburrido.",
+    "gaps": [
+      {
+        "accepted": ["llovía"]
+      },
+      {
+        "accepted": ["salimos"]
+      },
+      {
+        "accepted": ["Era"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

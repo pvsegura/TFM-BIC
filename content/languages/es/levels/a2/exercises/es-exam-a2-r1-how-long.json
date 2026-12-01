@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-r1-how-long",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 61,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 1 (czytanie). Tekst 1: jak długo Ola jest już w Polsce?",
+  "explanation": "Llevo ya una semana en Polonia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od tygodnia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od dwóch dni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od miesiąca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

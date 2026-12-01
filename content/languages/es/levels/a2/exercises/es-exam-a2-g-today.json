@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-a2-g-today",
+  "lessonId": "es-a2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Egzamin A2 · Część 3 (gramatyka). Wybierz: Esta mañana ___ temprano.",
+  "explanation": "Esta mañana to okres, który jeszcze trwa: perfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "me he levantado"
+      },
+      {
+        "id": "opt-b",
+        "text": "me levantaba"
+      },
+      {
+        "id": "opt-c",
+        "text": "me levantaré ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
