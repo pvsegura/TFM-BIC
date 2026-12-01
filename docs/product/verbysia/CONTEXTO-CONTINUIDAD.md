@@ -322,7 +322,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     ¿me dejas…?, rechazo con es que…; podía/podría y tenía/tendría al oído; comunidad de vecinos, portero, ya veremos) y
     `pl-es-a2-unit-11-favours` (order 1115, Kasia pide favores antes de ir a España: condicional completo por género, mógłbym/
     mogłabym, byłaby pani tak miła i…, czy mogę…?, pożyczyć komuś / od kogoś; acento zro-BI-li-by-śmy; bloki, vocativo pani Halino),
-    36 / 36. Foto compartida pendiente del usuario: `a2-u11-favour.png` (prompt en a2-unit-11b.mjs). Libros A2: 156 / 150.
+    36 / 36. Foto compartida del usuario: `a2-u11-favour.png`. Libros A2: 156 / 150.
   - Siguiente: unidad 12A (tarea final: organizar una estancia en España / en Polonia) y repaso 10–12; después el examen A2.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
