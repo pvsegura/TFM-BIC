@@ -310,8 +310,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     doble negación, uno/una en lugar del sustantivo, envases, cuarto y mitad; melodía de enumeración y de «¿… o …?»; Mercadona,
     mercado municipal, jamón a cuchillo) y `pl-es-a2-unit-10-market` (order 1105, imieniny de Kasia: números + sustantivo 1 / 2–4
     (dwa/dwie) / 5+ y 12–14, zostało/zostały y jest/są con números, trochę/kilka/parę + genitivo, deko; e móvil bułek/jajek;
-    niedziele handlowe, Żabka, Hala Mirowska), 37 / 36. Fotos pendientes del usuario: `a2-u10-market.png` y
-    `a2-pl-u10-market.png` (prompts en los scripts 10B). Libros A2: 144 / 140.
+    niedziele handlowe, Żabka, Hala Mirowska), 37 / 36. Fotos del usuario (una por curso): `a2-u10-market.png` y
+    `a2-pl-u10-market.png`. Libros A2: 144 / 140.
   - Siguiente: unidad 11A (quejas: esto no funciona, demasiado/bastante / za dużo, za mało).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
