@@ -305,7 +305,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     uno/dos pronombres dámelo/dáselos, se en recetas, no se toca; tilde dámelo/cortadlo; gazpacho, Albufera, socarrat) y
     `pl-es-a2-unit-10-recipe` (order 1100, placki con Kasia: imperativo ty/wy/my desde la forma oni, weź/obierz, aspecto y nie +
     imperfectivo con genitivo, recetas en infinitivo; ó en pokrój/posól; mizeria, pyry/grule, placek po węgiersku), 37 / 36.
-    Fotos pendientes del usuario: `a2-u10-paella.png` y `a2-pl-u10-placki.png` (prompts en los scripts 10A). Libros A2: 136 / 134.
+    Fotos del usuario (una por curso): `a2-u10-paella.png` y `a2-pl-u10-placki.png`. Libros A2: 136 / 134.
   - Siguiente: unidad 10B (mercado: cantidades y envases / genitivo de cantidad, kilo jabłek).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
