@@ -316,7 +316,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     de la comida, demasiado invariable/concordado, bastante en sus dos sentidos, muy ≠ demasiado; -ado → -ao coloquial; agua del grifo
     gratis desde 2022, pan en la cuenta, invita la casa) y `pl-es-a2-unit-11-complaints` (order 1110, Kazimierz: za + adj., za dużo /
     za mało + genitivo, dość en sus dos sentidos, bardzo ≠ za; s + consonante sin e; napiwek, kranówka, książka skarg i wniosków),
-    37 / 36. Foto compartida pendiente del usuario: `a2-u11-complaint.png` (prompt en a2-unit-11a.mjs). Libros A2: 150 / 146.
+    37 / 36. Foto compartida del usuario: `a2-u11-complaint.png`. Libros A2: 150 / 146.
   - Siguiente: unidad 11B (favores y permiso: ¿te importa…?, podría / mógłby pan…?, chciałbym).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
