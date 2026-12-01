@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-culture-mercadona",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: skąd pochodzi największa sieć supermarketów w Hiszpanii?",
+  "explanation": "Mercadona powstała w Walencji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z Madrytu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z Francji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

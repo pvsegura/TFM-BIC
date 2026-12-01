@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-sound-list",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie głos opada w zdaniu: pan, huevos, queso y cerveza?",
+  "explanation": "Tylko na ostatnim elemencie, po y.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na cerveza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pan."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na każdym słowie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

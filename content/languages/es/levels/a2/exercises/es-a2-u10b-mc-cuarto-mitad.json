@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-mc-cuarto-mitad",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Ile to jest cuarto y mitad?",
+  "explanation": "Ćwierć kilo (250 g) i połowa ćwiartki (125 g).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "375 gramów."
+      },
+      {
+        "id": "opt-b",
+        "text": "250 gramów."
+      },
+      {
+        "id": "opt-c",
+        "text": "750 gramów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

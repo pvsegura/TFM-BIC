@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-mc-ninguno",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Nie zostało żadne jajko.” Co wybierasz?",
+  "explanation": "Podwójne przeczenie: no… ningún, w liczbie pojedynczej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No queda ningún huevo."
+      },
+      {
+        "id": "opt-b",
+        "text": "No queda algún huevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Queda ningún huevo no."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

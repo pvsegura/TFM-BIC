@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-reading-pasado",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 60,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: co znaczy „Me he pasado un poco. ¿Le vale?”",
+  "explanation": "Sprzedawca odciął trochę więcej, niż zamówiłeś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wyszło trochę więcej, czy może być?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Spóźniłem się, przepraszam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Skończył mi się towar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

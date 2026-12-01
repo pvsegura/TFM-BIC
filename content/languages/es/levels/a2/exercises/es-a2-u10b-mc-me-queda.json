@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-mc-me-queda",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "„Zostało mi mało pieniędzy.” Co wybierasz?",
+  "explanation": "Komu zostało → me queda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me queda poco dinero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo quedado poco dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me quedo poco dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

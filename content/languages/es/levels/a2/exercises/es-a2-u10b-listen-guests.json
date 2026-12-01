@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-listen-guests",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile osób przyjdzie na urodziny Marty?",
+  "explanation": "Esta noche vienen ocho personas al cumpleaños de Marta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Osiem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cztery."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwanaście."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

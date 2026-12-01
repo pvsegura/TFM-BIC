@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-gap-quedar",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij queda albo quedan.",
+  "explanation": "Jedna rzecz / niepoliczalne → queda; liczba mnoga → quedan.",
+  "configuration": {
+    "text": "En la nevera ___ poca leche, ___ tres tomates y no ___ nada de pan.",
+    "gaps": [
+      {
+        "accepted": ["queda"]
+      },
+      {
+        "accepted": ["quedan"]
+      },
+      {
+        "accepted": ["queda"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-translate-tomatoes",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 70,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Zostały trzy pomidory.",
+  "explanation": "Liczba mnoga → quedan.",
+  "configuration": {
+    "acceptedAnswers": ["Quedan tres tomates.", "Nos quedan tres tomates."],
+    "caseSensitive": false
+  }
+}

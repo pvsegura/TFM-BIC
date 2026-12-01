@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-mc-quedan",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Zostały dwa jajka.” Co wybierasz?",
+  "explanation": "Huevos — liczba mnoga → quedan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quedan dos huevos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Queda dos huevos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Están quedados dos huevos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

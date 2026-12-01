@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-mc-quedar-meaning",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy quedar w zdaniu: Esta camisa me queda pequeña?",
+  "explanation": "Quedar + przymiotnik o ubraniu: jak leży.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta koszula jest na mnie za mała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostało mi mało koszul."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umówiłem się w koszuli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

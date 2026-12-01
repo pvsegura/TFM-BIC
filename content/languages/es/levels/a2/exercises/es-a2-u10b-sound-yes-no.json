@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-sound-yes-no",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 51,
+    "phase": "sound"
+  },
+  "prompt": "Jak kończy się melodia pytania ¿Tiene aceitunas?",
+  "explanation": "Pytanie tak / nie idzie w górę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W górę."
+      },
+      {
+        "id": "opt-b",
+        "text": "W dół."
+      },
+      {
+        "id": "opt-c",
+        "text": "Płasko."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

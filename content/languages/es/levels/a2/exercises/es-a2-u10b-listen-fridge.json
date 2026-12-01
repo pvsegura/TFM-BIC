@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-listen-fridge",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego wcale nie ma w lodówce?",
+  "explanation": "No queda nada de queso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sera."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mleka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jajek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

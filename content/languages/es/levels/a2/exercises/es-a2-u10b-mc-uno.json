@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-mc-uno",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué queso queréis? Co odpowiesz?",
+  "explanation": "Rzeczownik znika → uno + przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uno semicurado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un semicurado."
+      },
+      {
+        "id": "opt-c",
+        "text": "El uno semicurado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

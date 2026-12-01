@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-write-fridge",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 73,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Wieczorem przychodzą do ciebie goście. Napisz wiadomość do współlokatora: co zostało w lodówce, czego nie ma i co trzeba kupić (z opakowaniami i miarami).",
+  "explanation": "Sprawdź: queda…, quedan…, no queda ningún / ninguna…; una caja de…, un cartón de…, medio kilo de…",
+  "configuration": {
+    "modelAnswer": "Hola, Ana: esta noche vienen seis amigos. En la nevera quedan cuatro huevos y queda un poco de queso, pero no queda nada de leche y no hay ninguna cerveza. ¿Puedes comprar un brick de leche, una caja de cervezas, dos barras de pan y medio kilo de tomates? Yo compro el jamón en el mercado. ¡Gracias!",
+    "checklist": ["co zostało (queda / quedan)", "ningún / ninguna", "opakowania i miary"],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

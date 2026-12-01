@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-write-stall",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 770,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 74,
+    "phase": "express",
+    "lines": 7
+  },
+  "prompt": "Napisz krótki dialog przy stoisku z serami i wędlinami: zamów dwa produkty po wadze, wybierz jeden z uno / una i zapłać.",
+  "explanation": "¿Quién es el último? — Póngame… — ¿Cuál? — Uno… — ¿Algo más? — Nada más, ¿cuánto es?",
+  "configuration": {
+    "modelAnswer": "— Buenos días. Póngame cien gramos de chorizo, por favor. — ¿Picante o dulce? — Uno dulce. Y un trozo de queso tierno. — ¿Este de trescientos gramos te vale? — Sí, perfecto. — ¿Algo más? — No, nada más. ¿Cuánto es? — Son siete con veinte.",
+    "checklist": ["zamówienie po wadze", "uno / una zamiast rzeczownika", "zapłata"],
+    "minWords": 25,
+    "maxWords": 100
+  }
+}

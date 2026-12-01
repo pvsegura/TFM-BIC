@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-listen-olives",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego nie kupują oliwek przy tym stoisku?",
+  "explanation": "Hoy no me queda ninguna. Mirad en el puesto de enfrente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo sprzedawcy się skończyły."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo są za drogie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo Piotr ich nie lubi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

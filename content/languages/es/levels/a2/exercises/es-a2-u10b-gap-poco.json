@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-gap-poco",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij poco, poca, pocos albo pocas.",
+  "explanation": "Poco zgadza się z rzeczownikiem.",
+  "configuration": {
+    "text": "Queda ___ leche y ___ queso. Quedan ___ huevos y ___ cervezas.",
+    "gaps": [
+      {
+        "accepted": ["poca"]
+      },
+      {
+        "accepted": ["poco"]
+      },
+      {
+        "accepted": ["pocos"]
+      },
+      {
+        "accepted": ["pocas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

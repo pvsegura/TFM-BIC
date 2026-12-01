@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-gap-uno",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij uno albo una.",
+  "explanation": "Uno / una zgadza się z rzeczownikiem, którego nie powtarzasz.",
+  "configuration": {
+    "text": "¿Qué barra de pan quieres? ___ grande. ¿Y qué trozo de queso? ___ de medio kilo.",
+    "gaps": [
+      {
+        "accepted": ["Una"]
+      },
+      {
+        "accepted": ["Uno"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-listen-cheese",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile waży ser, który dostają?",
+  "explanation": "Este pesa seiscientos gramos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sześćset gramów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dokładnie pół kilo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwieście gramów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

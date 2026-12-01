@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u10b-gap-algun",
+  "lessonId": "es-a2-unit-10-market",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij algún, alguna, ningún albo ninguna.",
+  "explanation": "Przed rzeczownikiem męskim: algún / ningún; żeńskim: alguna / ninguna.",
+  "configuration": {
+    "text": "¿Hay ___ cerveza en la nevera? No, no queda ___. ¿Y ___ queso? No, no hay ___ queso.",
+    "gaps": [
+      {
+        "accepted": ["alguna"]
+      },
+      {
+        "accepted": ["ninguna"]
+      },
+      {
+        "accepted": ["algún"]
+      },
+      {
+        "accepted": ["ningún"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
