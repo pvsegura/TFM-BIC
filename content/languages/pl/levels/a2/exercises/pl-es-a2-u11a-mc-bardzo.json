@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-bardzo",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "El żurek quema tanto que no se puede comer. ¿Qué dices?",
+  "explanation": "Problema, se pasa del límite → za.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żurek jest za gorący."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żurek jest bardzo gorący, super!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żurek jest dość gorący."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

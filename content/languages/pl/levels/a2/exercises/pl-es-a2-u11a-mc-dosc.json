@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-dosc",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa: Żurek jest dość dobry?",
+  "explanation": "Dość + adjetivo = bastante, más bien.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El żurek está bastante bueno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hay suficiente żurek."
+      },
+      {
+        "id": "opt-c",
+        "text": "El żurek está demasiado bueno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

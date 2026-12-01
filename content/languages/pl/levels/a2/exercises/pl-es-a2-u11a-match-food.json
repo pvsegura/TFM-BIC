@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-match-food",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona los adjetivos con su traducción.",
+  "explanation": "Słony = salado, surowy = crudo.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "słony",
+        "right": "salado"
+      },
+      {
+        "left": "surowy",
+        "right": "crudo"
+      },
+      {
+        "left": "przypalony",
+        "right": "quemado"
+      },
+      {
+        "left": "zimny",
+        "right": "frío"
+      },
+      {
+        "left": "brudny",
+        "right": "sucio"
+      }
+    ]
+  }
+}

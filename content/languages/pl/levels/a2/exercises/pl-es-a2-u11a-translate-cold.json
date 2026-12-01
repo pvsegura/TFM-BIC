@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-translate-cold",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: La sopa está fría.",
+  "explanation": "Zupa jest zimna.",
+  "configuration": {
+    "acceptedAnswers": ["Zupa jest zimna.", "Zupa jest zimna, przepraszam."],
+    "caseSensitive": false
+  }
+}

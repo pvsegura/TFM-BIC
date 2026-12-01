@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-ruskie",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué llevan los pierogi ruskie?",
+  "explanation": "Patata, requesón y cebolla; el nombre alude a la Rutenia histórica.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Patata, requesón y cebolla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Carne de ternera rusa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Col y setas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

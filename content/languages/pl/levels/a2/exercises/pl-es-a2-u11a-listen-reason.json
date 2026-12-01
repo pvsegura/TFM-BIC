@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-listen-reason",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué tarda la comida?",
+  "explanation": "Dziś jest za dużo gości.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hay demasiados clientes."
+      },
+      {
+        "id": "opt-b",
+        "text": "El cocinero está enfermo."
+      },
+      {
+        "id": "opt-c",
+        "text": "No queda sopa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-ich",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "«Son muy pocos» (los pierogi). ¿Qué eliges?",
+  "explanation": "Za mało + genitivo del pronombre: ich.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest ich za mało."
+      },
+      {
+        "id": "opt-b",
+        "text": "Są one za mało."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest oni za mało."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

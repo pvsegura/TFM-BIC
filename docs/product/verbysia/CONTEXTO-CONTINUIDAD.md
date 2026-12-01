@@ -312,7 +312,12 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     (dwa/dwie) / 5+ y 12–14, zostało/zostały y jest/są con números, trochę/kilka/parę + genitivo, deko; e móvil bułek/jajek;
     niedziele handlowe, Żabka, Hala Mirowska), 37 / 36. Fotos del usuario (una por curso): `a2-u10-market.png` y
     `a2-pl-u10-market.png`. Libros A2: 144 / 140.
-  - Siguiente: unidad 11A (quejas: esto no funciona, demasiado/bastante / za dużo, za mało).
+  - Unidad 11A escrita en los dos: `es-a2-unit-11-complaints` (order 110, restaurante en Valencia: fórmulas de queja, estar + estado
+    de la comida, demasiado invariable/concordado, bastante en sus dos sentidos, muy ≠ demasiado; -ado → -ao coloquial; agua del grifo
+    gratis desde 2022, pan en la cuenta, invita la casa) y `pl-es-a2-unit-11-complaints` (order 1110, Kazimierz: za + adj., za dużo /
+    za mało + genitivo, dość en sus dos sentidos, bardzo ≠ za; s + consonante sin e; napiwek, kranówka, książka skarg i wniosków),
+    37 / 36. Foto compartida pendiente del usuario: `a2-u11-complaint.png` (prompt en a2-unit-11a.mjs). Libros A2: 150 / 146.
+  - Siguiente: unidad 11B (favores y permiso: ¿te importa…?, podría / mógłby pan…?, chciałbym).
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

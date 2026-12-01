@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-culture-change",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué dices al camarero si quieres que se quede con el cambio?",
+  "explanation": "Reszty nie trzeba = quédese con el cambio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Reszty nie trzeba."
+      },
+      {
+        "id": "opt-b",
+        "text": "Proszę o rachunek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na koszt firmy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

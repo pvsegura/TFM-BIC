@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-write-review",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe una reseña de un restaurante (tres estrellas): qué estuvo bien, qué no (comida, servicio, cuenta) y si volverás.",
+  "explanation": "Było za…, za dużo…, za mało…, dość…, czekaliśmy…, dostałem / dostałam…, wrócę / nie wrócę.",
+  "configuration": {
+    "modelAnswer": "Byłam tu w piątek z przyjaciółmi. Lokal jest dość ładny, ale było za głośno. Żurek był smaczny, ale schabowy był za suchy, a ziemniaków było za mało. Na deser czekaliśmy pół godziny. W rachunku policzyli nam dwie kawy za dużo, ale kelner szybko poprawił błąd. Wrócę, ale nie w piątek.",
+    "checklist": ["lo bueno y lo malo", "za, za dużo / za mało", "si volverás"],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

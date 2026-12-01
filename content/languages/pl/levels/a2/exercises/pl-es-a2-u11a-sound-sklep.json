@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-sound-sklep",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 240,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se pronuncia sklep?",
+  "explanation": "Sin e delante: la s va directa a la k.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[sklep]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[esklep]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[seklep]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

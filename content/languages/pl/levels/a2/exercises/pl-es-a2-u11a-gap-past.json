@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-gap-past",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el pasado de zamówić (habla un hombre / una mujer / nosotros).",
+  "explanation": "Zamówiłem (él), zamówiłam (ella), zamówiliśmy (nosotros).",
+  "configuration": {
+    "text": "Javier: Ja ___ pierogi ruskie. Kasia: A ja ___ żurek. Razem ___ tylko jedną herbatę.",
+    "gaps": [
+      {
+        "accepted": ["zamówiłem"]
+      },
+      {
+        "accepted": ["zamówiłam"]
+      },
+      {
+        "accepted": ["zamówiliśmy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

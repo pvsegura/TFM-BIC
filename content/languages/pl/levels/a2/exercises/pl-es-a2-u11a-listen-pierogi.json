@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-listen-pierogi",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pierogi había pedido Javier?",
+  "explanation": "Ja zamówiłem pierogi ruskie, nie z mięsem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ruskie."
+      },
+      {
+        "id": "opt-b",
+        "text": "De carne."
+      },
+      {
+        "id": "opt-c",
+        "text": "De fruta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

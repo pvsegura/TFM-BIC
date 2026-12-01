@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-za-duzo",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«Hay demasiada sal.» ¿Qué eliges?",
+  "explanation": "Za dużo + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest za dużo soli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest za dużo sól."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest za solą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

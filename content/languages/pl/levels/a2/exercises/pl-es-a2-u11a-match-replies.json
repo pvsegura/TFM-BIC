@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-match-replies",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona cada queja con la respuesta del camarero.",
+  "explanation": "Cada problema tiene su solución.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Zamówiłem pierogi ruskie.",
+        "right": "Zaraz wymienię."
+      },
+      {
+        "left": "Żurek jest zimny.",
+        "right": "Już niosę gorący."
+      },
+      {
+        "left": "Chyba jest błąd w rachunku.",
+        "right": "Ma pani rację, przepraszam."
+      },
+      {
+        "left": "Czekamy już pół godziny.",
+        "right": "Zaraz przyniosę."
+      }
+    ]
+  }
+}

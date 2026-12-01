@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-za-adj",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Los pierogi están demasiado salados.» ¿Qué eliges?",
+  "explanation": "Delante de un adjetivo basta za.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pierogi są za słone."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pierogi są za dużo słone."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pierogi są zbyt dużo słone."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

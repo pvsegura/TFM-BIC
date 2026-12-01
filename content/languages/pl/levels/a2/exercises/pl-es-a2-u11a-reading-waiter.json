@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-reading-waiter",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿cuántos camareros trabajaban esa noche?",
+  "explanation": "A kelner był tylko jeden.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo uno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cinco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

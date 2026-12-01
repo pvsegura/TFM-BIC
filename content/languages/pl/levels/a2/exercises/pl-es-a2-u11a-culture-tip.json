@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-culture-tip",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿cuánta propina se suele dejar en un restaurante polaco si el servicio ha sido bueno?",
+  "explanation": "Lo habitual: en torno al diez por ciento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Alrededor de un 10 %."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es obligatorio un 25 %."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nunca se deja nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

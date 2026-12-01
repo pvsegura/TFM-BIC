@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-rachunek",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿De qué lengua viene rachunek (la cuenta)?",
+  "explanation": "De Rechnung, «cálculo».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Del alemán."
+      },
+      {
+        "id": "opt-b",
+        "text": "Del latín."
+      },
+      {
+        "id": "opt-c",
+        "text": "Del ruso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

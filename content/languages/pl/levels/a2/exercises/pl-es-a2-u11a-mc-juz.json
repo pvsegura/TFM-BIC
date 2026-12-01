@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u11a-mc-juz",
+  "lessonId": "pl-es-a2-unit-11-complaints",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "«Llevamos veinte minutos esperando.» ¿Qué eliges?",
+  "explanation": "Presente + już para lo que dura hasta ahora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekamy już dwadzieścia minut."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czekaliśmy już dwadzieścia minut temu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Będziemy czekać dwadzieścia minut."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
