@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-queda",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 42,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij queda albo quedan.",
+  "explanation": "Queda + liczba pojedyncza, quedan + mnoga.",
+  "configuration": {
+    "text": "No ___ leche. Solo ___ dos huevos. ¿___ algo de pan?",
+    "gaps": [
+      {
+        "accepted": ["queda"]
+      },
+      {
+        "accepted": ["quedan"]
+      },
+      {
+        "accepted": ["Queda"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

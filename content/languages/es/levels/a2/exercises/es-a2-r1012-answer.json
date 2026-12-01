@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-answer",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 50,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Ktoś pyta: ¿Te importa si me siento aquí? Chcesz się zgodzić. Co odpowiadasz?",
+  "explanation": "Pytanie brzmi „czy ci to przeszkadza?”, więc zgoda zaczyna się od no.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No, claro que no."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sí, me importa mucho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sí, claro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

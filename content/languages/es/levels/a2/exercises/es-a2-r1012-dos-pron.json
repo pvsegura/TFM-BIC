@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-dos-pron",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 41,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Daj mu je” (klucze, do kolegi). Co wybierasz?",
+  "explanation": "Le + las → se las, doklejone do imperativo: da + se + las.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dáselas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dalelas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Da le las."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-tenses",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij: estar (perfecto, tú), ir (indefinido, yo), haber (imperfecto).",
+  "explanation": "Doświadczenie → perfecto; wydarzenie z datą → indefinido; opis → imperfecto.",
+  "configuration": {
+    "text": "¿___ alguna vez en Toledo? — Sí, ___ en 2024. ___ muchos turistas.",
+    "gaps": [
+      {
+        "accepted": ["Has estado"]
+      },
+      {
+        "accepted": ["fui"]
+      },
+      {
+        "accepted": ["Había"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

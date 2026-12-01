@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-vosotros-gap",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 39,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij imperativo vosotros: cortar, poner, venir.",
+  "explanation": "Bezokolicznik: -r → -d.",
+  "configuration": {
+    "text": "___ la cebolla, ___ el aceite en la sartén y ___ a probarlo.",
+    "gaps": [
+      {
+        "accepted": ["Cortad"]
+      },
+      {
+        "accepted": ["poned"]
+      },
+      {
+        "accepted": ["venid"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

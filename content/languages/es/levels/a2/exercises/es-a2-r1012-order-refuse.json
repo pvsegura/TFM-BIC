@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-order-refuse",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 51,
+    "phase": "review",
+    "lines": 1
+  },
+  "prompt": "Powtórka 10–12. Ułóż grzeczną odmowę: Bardzo bym chciała, ale dziś pracuję.",
+  "explanation": "Me encantaría + pero es que + powód.",
+  "configuration": {
+    "items": ["Me encantaría,", "pero es que", "hoy", "trabajo."],
+    "joiner": " "
+  }
+}

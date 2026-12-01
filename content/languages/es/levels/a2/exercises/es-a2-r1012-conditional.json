@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-conditional",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij condicional: poder (usted), importar (a ti), hacer (tú).",
+  "explanation": "Podr-, importar-, har- + -ía, -ías.",
+  "configuration": {
+    "text": "¿___ traerme la cuenta? ¿Te ___ cerrar la ventana? ¿Me ___ un favor?",
+    "gaps": [
+      {
+        "accepted": ["Podría"]
+      },
+      {
+        "accepted": ["importaría"]
+      },
+      {
+        "accepted": ["harías"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-gap-pronouns",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij zaimkiem: lo, los albo se lo.",
+  "explanation": "El apartamento → lo; mis padres → los; le + lo → se lo.",
+  "configuration": {
+    "text": "¿El apartamento? ___ reservo esta noche. ¿Mis padres? ___ llevo a Granada. ¿La noticia a mi madre? ___ digo hoy.",
+    "gaps": [
+      {
+        "accepted": ["Lo"]
+      },
+      {
+        "accepted": ["Los"]
+      },
+      {
+        "accepted": ["Se lo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

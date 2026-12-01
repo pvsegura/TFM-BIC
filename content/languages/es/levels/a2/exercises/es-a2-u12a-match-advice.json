@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-match-advice",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Połącz rady z tłumaczeniem.",
+  "explanation": "Yo que tú… = na twoim miejscu…",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Yo que tú reservaría.",
+        "right": "Na twoim miejscu zarezerwowałbym."
+      },
+      {
+        "left": "Deberías reservar.",
+        "right": "Powinieneś zarezerwować."
+      },
+      {
+        "left": "Podríais reservar.",
+        "right": "Moglibyście zarezerwować."
+      },
+      {
+        "left": "¿Por qué no reservas?",
+        "right": "Może zarezerwujesz?"
+      },
+      {
+        "left": "Reserva ya.",
+        "right": "Zarezerwuj od razu."
+      }
+    ]
+  }
+}

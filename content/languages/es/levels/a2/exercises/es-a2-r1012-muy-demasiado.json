@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-muy-demasiado",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 46,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Ta zupa jest za gorąca, nie da się jej jeść.” Co wybierasz?",
+  "explanation": "Za + przymiotnik (problem) → demasiado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Esta sopa está demasiado caliente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esta sopa es muy caliente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Esta sopa está bastante caliente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

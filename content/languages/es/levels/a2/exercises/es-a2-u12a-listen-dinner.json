@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-listen-dinner",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Marta zrobi dla rodziców Piotra?",
+  "explanation": "Les haré una paella de verdad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ugotuje im paellę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pokaże im Granadę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zarezerwuje im bilety."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-estar-food",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 47,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Reklamacja w restauracji: „Mięso jest zimne.” Co wybierasz?",
+  "explanation": "Stan potrawy w danej chwili: estar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La carne está fría."
+      },
+      {
+        "id": "opt-b",
+        "text": "La carne es fría."
+      },
+      {
+        "id": "opt-c",
+        "text": "La carne tiene fría."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

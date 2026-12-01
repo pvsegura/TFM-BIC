@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-write-email",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 35,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz maila z rezerwacją mieszkania dla gości: przedstaw się, podaj daty i liczbę osób, zadaj dwa grzeczne pytania.",
+  "explanation": "Sprawdź: me llamo…; me gustaría reservar… del… al…; ¿sería posible…?; ¿podría decirme si…?; un saludo.",
+  "configuration": {
+    "modelAnswer": "Hola, Carmen: me llamo Anna y vivo en Sevilla. Mis amigos vienen de Polonia en mayo y me gustaría reservar su apartamento para tres personas, del 10 al 17. ¿Sería posible llegar a las diez de la noche? ¿Podría decirme también si hay aparcamiento cerca? Muchas gracias. Un saludo, Anna.",
+    "checklist": [
+      "przedstawienie się i daty",
+      "me gustaría + bezokolicznik",
+      "dwa pytania w condicional"
+    ],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-gap-vocab",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: alojamiento, ida y vuelta, temporada alta.",
+  "explanation": "Każde słowo pasuje tylko do jednego zdania.",
+  "configuration": {
+    "text": "En agosto es ___ y todo es más caro. Ya tengo el billete de ___. Todavía no he encontrado ___.",
+    "gaps": [
+      {
+        "accepted": ["temporada alta"]
+      },
+      {
+        "accepted": ["ida y vuelta"]
+      },
+      {
+        "accepted": ["alojamiento"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

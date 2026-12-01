@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-gap-advice",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional: deber (tú), poder (vosotros), alquilar (yo).",
+  "explanation": "Condicional: bezokolicznik + -ía…; poder → podr-.",
+  "configuration": {
+    "text": "___ reservar ya. ___ ir a Granada en coche. Yo que tú ___ un apartamento.",
+    "gaps": [
+      {
+        "accepted": ["Deberías"]
+      },
+      {
+        "accepted": ["Podríais"]
+      },
+      {
+        "accepted": ["alquilaría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

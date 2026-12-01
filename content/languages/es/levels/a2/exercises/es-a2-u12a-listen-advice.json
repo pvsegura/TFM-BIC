@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-listen-advice",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co radzi Marta w sprawie noclegu?",
+  "explanation": "Yo que tú alquilaría un apartamento. Es más barato que un hotel y tiene cocina.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wynająć mieszkanie, bo jest tańsze i ma kuchnię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zarezerwować hotel w centrum."
+      },
+      {
+        "id": "opt-c",
+        "text": "Spać u niej w domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

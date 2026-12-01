@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-tense-background",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Było gorąco i było dużo ludzi.” (opis wycieczki) Co wybierasz?",
+  "explanation": "Opis tła w przeszłości: imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hacía calor y había mucha gente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hará calor y habrá mucha gente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha hecho calor y habrá mucha gente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

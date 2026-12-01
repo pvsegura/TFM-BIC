@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-imperative-pron",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 37,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Daj mi go” (nóż, do kolegi). Co wybierasz?",
+  "explanation": "Zaimki doklejamy do imperativo: da + me + lo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dámelo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me lo da."
+      },
+      {
+        "id": "opt-c",
+        "text": "Da me lo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

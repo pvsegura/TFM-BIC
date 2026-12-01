@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-listen-hurry",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego trzeba szybko zarezerwować mieszkanie?",
+  "explanation": "El nueve es fiesta aquí y el doce en toda España.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W październiku są dwa dni świąteczne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mieszkanie jest w promocji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Właściciel wyjeżdża."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

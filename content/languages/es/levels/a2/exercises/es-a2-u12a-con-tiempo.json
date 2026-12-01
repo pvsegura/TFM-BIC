@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-con-tiempo",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "„Kup bilety z wyprzedzeniem.” Co wybierasz?",
+  "explanation": "Con tiempo = wcześniej, zawczasu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Compra las entradas con tiempo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Compra las entradas a tiempo libre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Compra las entradas en el tiempo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-importa-si",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 49,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Mogę otworzyć okno?” Co wybierasz?",
+  "explanation": "Pozwolenie dla siebie: ¿te importa si + teraźniejszy?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Te importa si abro la ventana?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Te importa si abrir la ventana?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Te importa abro la ventana?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

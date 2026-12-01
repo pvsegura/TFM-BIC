@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-tense-lastyear",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„W zeszłym roku pojechaliśmy do Kadyksu.” Co wybierasz?",
+  "explanation": "Z el año pasado: indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El año pasado fuimos a Cádiz."
+      },
+      {
+        "id": "opt-b",
+        "text": "El año pasado hemos ido a Cádiz."
+      },
+      {
+        "id": "opt-c",
+        "text": "El año pasado íbamos a Cádiz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

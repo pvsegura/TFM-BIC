@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-yo-que-tu",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Na twoim miejscu poszedłbym na plażę.” Co wybierasz?",
+  "explanation": "Yo que tú + condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Yo que tú iría a la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si yo sería tú, iría a la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Yo que tú iré a la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-uno",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 44,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij uno albo una (zamiast rzeczownika).",
+  "explanation": "Uno zastępuje rodzaj męski, una żeński.",
+  "configuration": {
+    "text": "¿Tienes un cuchillo? — Sí, aquí tengo ___. ¿Y una bolsa? — Espera, creo que tengo ___.",
+    "gaps": [
+      {
+        "accepted": ["uno"]
+      },
+      {
+        "accepted": ["una"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

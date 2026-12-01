@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-order-advice",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Powinieneś kupić bilety wcześniej.",
+  "explanation": "Deberías + comprar + las entradas + antes.",
+  "configuration": {
+    "items": ["Deberías", "comprar", "las entradas", "antes."],
+    "joiner": " "
+  }
+}

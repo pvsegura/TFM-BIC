@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-yo-que-tu",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 54,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Na twoim miejscu wziąłbym parasol.” Co wybierasz?",
+  "explanation": "Yo que tú + condicional: llevar → llevaría.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Yo que tú llevaría un paraguas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si yo sería tú, llevo un paraguas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Yo que tú llevaré un paraguas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

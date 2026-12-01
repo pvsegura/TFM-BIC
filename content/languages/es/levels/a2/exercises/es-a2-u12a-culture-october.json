@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-culture-october",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Co świętuje się w całej Hiszpanii 12 października?",
+  "explanation": "To Fiesta Nacional de España.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Święto narodowe Hiszpanii."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dzień Wspólnoty Walenckiej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wielki Tydzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

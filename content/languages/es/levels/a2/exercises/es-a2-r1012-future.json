@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-future",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 55,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Przyjadą w piątek i zostaną do niedzieli.” Co wybierasz?",
+  "explanation": "Plan w futuro: vendr-, quedar-.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vendrán el viernes y se quedarán hasta el domingo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Venirán el viernes y se quedarán hasta el domingo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vinieron el viernes y se quedan hasta el domingo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-order-email",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 1200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 56,
+    "phase": "review",
+    "lines": 1
+  },
+  "prompt": "Powtórka 10–12. Ułóż pytanie z maila: Czy byłoby możliwe przyjechać wcześniej?",
+  "explanation": "¿Sería posible + bezokolicznik?",
+  "configuration": {
+    "items": ["¿Sería", "posible", "llegar", "antes?"],
+    "joiner": " "
+  }
+}

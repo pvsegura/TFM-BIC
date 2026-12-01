@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-ninguno",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 43,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Nie mamy żadnego pomidora.” Co wybierasz?",
+  "explanation": "Przed rzeczownikiem męskim ninguno → ningún; no + czasownik + ningún.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No tenemos ningún tomate."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tenemos ningún tomate."
+      },
+      {
+        "id": "opt-c",
+        "text": "No tenemos ninguno tomate."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

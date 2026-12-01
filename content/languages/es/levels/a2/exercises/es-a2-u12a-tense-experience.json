@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-tense-experience",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Byłeś kiedyś w Sewilli?” Co wybierasz?",
+  "explanation": "Doświadczenie bez daty z alguna vez: pretérito perfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Has estado alguna vez en Sevilla?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Estabas alguna vez en Sevilla?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Estarás alguna vez en Sevilla?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-gap-past",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikami w odpowiednim czasie: ir (indefinido), hacer (imperfecto), encantar (indefinido).",
+  "explanation": "Wydarzenie → indefinido; tło → imperfecto.",
+  "configuration": {
+    "text": "El verano pasado ___ a Granada. ___ mucho calor, pero la Alhambra me ___.",
+    "gaps": [
+      {
+        "accepted": ["fui", "fuimos"]
+      },
+      {
+        "accepted": ["Hacía"]
+      },
+      {
+        "accepted": ["encantó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

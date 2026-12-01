@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-se-recipe",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 40,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Jak napiszesz w przepisie: „Ziemniaki obiera się i kroi”?",
+  "explanation": "Se + czasownik w liczbie mnogiej, bo patatas to liczba mnoga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las patatas se pelan y se cortan."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las patatas se pela y se corta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las patatas pelan y cortan."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

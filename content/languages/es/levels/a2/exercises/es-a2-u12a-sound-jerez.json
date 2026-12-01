@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-sound-jerez",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi j w Jerez?",
+  "explanation": "J brzmi jak polskie ch.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak polskie ch."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak polskie j."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak polskie dż."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

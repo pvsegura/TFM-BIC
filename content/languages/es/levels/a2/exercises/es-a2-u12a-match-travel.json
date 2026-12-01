@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-match-travel",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Połącz słowa z tłumaczeniem.",
+  "explanation": "El alojamiento = nocleg.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "el alojamiento",
+        "right": "nocleg"
+      },
+      {
+        "left": "la entrada",
+        "right": "bilet wstępu"
+      },
+      {
+        "left": "el itinerario",
+        "right": "plan podróży"
+      },
+      {
+        "left": "la temporada alta",
+        "right": "wysoki sezon"
+      },
+      {
+        "left": "un puente",
+        "right": "długi weekend"
+      }
+    ]
+  }
+}

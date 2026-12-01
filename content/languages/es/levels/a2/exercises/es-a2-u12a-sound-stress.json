@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-sound-stress",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w słowie Málaga?",
+  "explanation": "Tylda pokazuje akcent: MÁ-la-ga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na pierwszej sylabie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na drugiej sylabie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na ostatniej sylabie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-vosotros",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 38,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Umyjcie ręce!” (do dzieci) Co wybierasz?",
+  "explanation": "Lavad + os → lavaos (d znika przed os).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Lavaos las manos!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Lavados las manos!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Lavad os las manos!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

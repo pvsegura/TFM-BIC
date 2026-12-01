@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-gap-future",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w futuro: llegar (ellos), quedarse (ellos), hacer (yo).",
+  "explanation": "Futuro: bezokolicznik + końcówka; hacer → har-.",
+  "configuration": {
+    "text": "Mis padres ___ el día tres y ___ diez días. Yo les ___ una paella.",
+    "gaps": [
+      {
+        "accepted": ["llegarán"]
+      },
+      {
+        "accepted": ["se quedarán"]
+      },
+      {
+        "accepted": ["haré"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

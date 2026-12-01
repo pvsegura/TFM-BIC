@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-ilusion",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy ¡Qué ilusión!?",
+  "explanation": "Ilusión to radosne oczekiwanie, a nie złudzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ale fajnie, nie mogę się doczekać!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co za złudzenie!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Co za rozczarowanie!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

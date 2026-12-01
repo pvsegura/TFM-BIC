@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-listen-flat",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego rodzice nie będą spać u Piotra?",
+  "explanation": "No, es demasiado pequeño.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jego mieszkanie jest za małe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Piotr ma współlokatora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszkanie jest za daleko od centrum."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

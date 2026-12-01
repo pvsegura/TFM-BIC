@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-listen-arrival",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy przyjeżdżają rodzice Piotra i na jak długo?",
+  "explanation": "El tres de octubre. Se quedarán diez días.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzeciego października, na dziesięć dni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziesiątego października, na trzy dni."
+      },
+      {
+        "id": "opt-c",
+        "text": "W sierpniu, na tydzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-culture-puente",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Co to jest un puente w kalendarzu?",
+  "explanation": "Święto we wtorek albo w czwartek łączy się z weekendem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Długi weekend wokół święta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bilet na pociąg."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nocleg w schronisku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-r1012-demasiado",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 45,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij demasiado, demasiada albo demasiados.",
+  "explanation": "Przed rzeczownikiem demasiado się odmienia; przed przymiotnikiem nie.",
+  "configuration": {
+    "text": "La sopa está ___ salada. Hay ___ gente. Has puesto ___ tomates.",
+    "gaps": [
+      {
+        "accepted": ["demasiado"]
+      },
+      {
+        "accepted": ["demasiada"]
+      },
+      {
+        "accepted": ["demasiados"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u12a-pron-imperative",
+  "lessonId": "es-a2-unit-12-stay",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "„Bilety? Kup je przez internet.” Co wybierasz?",
+  "explanation": "Zaimek dokleja się do imperativo: compra + las.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Las entradas? Cómpralas por internet."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Las entradas? Las compra por internet tú."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Las entradas? Compra las por internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
