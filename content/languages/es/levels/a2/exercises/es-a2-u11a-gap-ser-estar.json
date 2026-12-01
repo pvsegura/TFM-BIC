@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-gap-ser-estar",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij es albo está.",
+  "explanation": "Stan teraz → está; cecha stała → es.",
+  "configuration": {
+    "text": "El restaurante ___ caro, pero bonito. Hoy la carne ___ cruda y la sopa ___ fría.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["está"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

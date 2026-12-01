@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-translate-cold",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Mięso jest zimne.",
+  "explanation": "La carne está fría.",
+  "configuration": {
+    "acceptedAnswers": ["La carne está fría.", "La carne está fría, perdone."],
+    "caseSensitive": false
+  }
+}

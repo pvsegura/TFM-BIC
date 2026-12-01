@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-listen-reason",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego dania się spóźniają?",
+  "explanation": "Hoy tenemos demasiados clientes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest za dużo gości."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kucharz jest chory."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zabrakło ryby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

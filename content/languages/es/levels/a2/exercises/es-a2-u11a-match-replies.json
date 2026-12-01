@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-match-replies",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "matching",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Połącz skargę z odpowiedzią kelnera.",
+  "explanation": "Każdy problem ma swoje rozwiązanie.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "He pedido merluza, no salmón.",
+        "right": "Se lo cambio enseguida."
+      },
+      {
+        "left": "La sopa está fría.",
+        "right": "Ahora se la traigo caliente."
+      },
+      {
+        "left": "Hay un error en la cuenta.",
+        "right": "Tiene razón, lo siento."
+      },
+      {
+        "left": "Llevamos media hora esperando.",
+        "right": "Lo siento, ahora mismo salen."
+      }
+    ]
+  }
+}

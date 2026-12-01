@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-write-complaint",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 370,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "express",
+    "lines": 7
+  },
+  "prompt": "Napisz krótki dialog z kelnerem: dwa problemy z jedzeniem i jeden z rachunkiem; kelner przeprasza i coś proponuje.",
+  "explanation": "Perdone, pero…; está…; creo que hay un error…; lo siento…; se lo cambio…; invita la casa.",
+  "configuration": {
+    "modelAnswer": "— Perdone, la carne está cruda. ¿Me la puede hacer un poco más? — Claro, disculpe. — Y el vino está demasiado caliente. — Ahora le traigo otra botella fría. — Y creo que hay un error en la cuenta: nos han cobrado dos ensaladas. — Tiene razón, lo siento. Los cafés los invita la casa.",
+    "checklist": ["dwa problemy z jedzeniem", "błąd w rachunku", "reakcja kelnera"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

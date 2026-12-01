@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 110,
+  "unit": 11,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 11A. Esto no está bien — skargi w restauracji",
+  "description": "Grzecznie składasz skargę w restauracji: llevamos cuarenta minutos esperando, he pedido merluza, no salmón, la sopa está fría, está demasiado salada, no hay bastante pan, creo que hay un error en la cuenta — demasiado, bastante, estar + przymiotnik i grzeczne formuły skargi.",
+  "blocks": [
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Kolacja, która nie poszła zgodnie z planem"
+    },
+    {
+      "type": "explanation",
+      "text": "Piątkowy wieczór. Ola i Piotr próbują nowej restauracji w centrum Walencji, ale prawie nic nie idzie dobrze. Za pierwszym razem posłuchaj, jakie mają problemy. Za drugim zapisz, jak reaguje kelner. Za trzecim wyłap formuły skargi: perdone, pero…, creo que hay un error, oraz demasiado, bastante i está fría, está salada."
+    },
+    {
+      "type": "image",
+      "asset": "a2-u11-complaint.png",
+      "alt": "Młoda kobieta i młody mężczyzna siedzą przy stoliku w restauracji i rozmawiają z kelnerem; kobieta grzecznie wskazuje na talerz zupy."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Piotr",
+          "text": "Llevamos cuarenta minutos esperando. ¿Llamamos al camarero?",
+          "translation": "Czekamy już czterdzieści minut. Zawołamy kelnera?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí. ¡Perdone! Disculpe, ¿falta mucho para nuestros platos?",
+          "translation": "Tak. Przepraszam! Przepraszam, czy długo jeszcze na nasze dania?"
+        },
+        {
+          "speaker": "Camarero",
+          "text": "Lo siento, hoy tenemos demasiados clientes. Ahora mismo salen.",
+          "translation": "Przepraszam, mamy dziś za dużo gości. Zaraz będą."
+        },
+        {
+          "speaker": "Camarero",
+          "text": "Aquí tienen: la sopa de pescado y el salmón.",
+          "translation": "Proszę bardzo: zupa rybna i łosoś."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Perdone, pero yo he pedido merluza, no salmón.",
+          "translation": "Przepraszam, ale ja zamówiłem morszczuka, nie łososia."
+        },
+        {
+          "speaker": "Camarero",
+          "text": "¡Uy, perdone! Es verdad. Se lo cambio enseguida.",
+          "translation": "Ojej, przepraszam! Rzeczywiście. Zaraz panu wymienię."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Y la sopa está fría. ¿Me la puede calentar, por favor?",
+          "translation": "I zupa jest zimna. Może mi ją pan podgrzać?"
+        },
+        {
+          "speaker": "Camarero",
+          "text": "Claro, disculpe. Ahora se la traigo bien caliente.",
+          "translation": "Oczywiście, przepraszam. Zaraz przyniosę ją pani gorącą."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "La merluza está buena, pero está demasiado salada.",
+          "translation": "Morszczuk jest dobry, ale za słony."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Y no hay bastante pan para los dos: ¡solo nos han traído dos trocitos!",
+          "translation": "I nie ma dość chleba dla nas dwojga: przynieśli nam tylko dwa kawałeczki!"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Bueno, no pasa nada. La sopa ahora está bastante buena, ¿no?",
+          "translation": "No, nic się nie stało. Zupa jest teraz całkiem dobra, nie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, está rica. Pero el servicio es demasiado lento.",
+          "translation": "Tak, smaczna. Ale obsługa jest za wolna."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Mira la cuenta: nos han cobrado tres aguas y solo hemos tomado una.",
+          "translation": "Popatrz na rachunek: policzyli nam trzy wody, a wypiliśmy tylko jedną."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Perdone, creo que hay un error en la cuenta. Solo hemos pedido un agua.",
+          "translation": "Przepraszam, chyba w rachunku jest błąd. Zamówiliśmy tylko jedną wodę."
+        },
+        {
+          "speaker": "Camarero",
+          "text": "Tiene razón, lo siento mucho. Y por las molestias, el postre lo invita la casa.",
+          "translation": "Ma pani rację, bardzo przepraszam. A za kłopot deser na koszt firmy."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¡Muchas gracias! Así da gusto.",
+          "translation": "Dziękujemy bardzo! Tak to miło."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Al final no ha estado tan mal. Pero en la reseña voy a poner tres estrellas, no cinco.",
+          "translation": "W końcu nie było tak źle. Ale w recenzji dam trzy gwiazdki, nie pięć."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Co może pójść nie tak" },
+    {
+      "type": "table",
+      "caption": "Jedzenie i obsługa: problemy",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["está frío / fría", "jest zimny / zimna", "está salado / salada", "jest słony / słona"],
+        [
+          "está crudo / cruda",
+          "jest surowy / niedopieczony",
+          "está quemado / quemada",
+          "jest przypalony"
+        ],
+        [
+          "está demasiado hecho",
+          "jest za bardzo wysmażony",
+          "está soso / sosa",
+          "jest mdły, bez smaku"
+        ],
+        [
+          "el servicio es lento",
+          "obsługa jest powolna",
+          "la mesa está sucia",
+          "stolik jest brudny"
+        ],
+        [
+          "falta un plato",
+          "brakuje jednego dania",
+          "hay un error en la cuenta",
+          "jest błąd w rachunku"
+        ],
+        ["nos han cobrado de más", "policzyli nam za dużo", "por las molestias", "za kłopot"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Skarga i odpowiedź",
+      "columns": ["Klient", "Kelner"],
+      "rows": [
+        ["Perdone, pero he pedido merluza, no salmón.", "¡Uy, perdone! Se lo cambio enseguida."],
+        ["La sopa está fría. ¿Me la puede calentar?", "Claro, disculpe. Ahora se la traigo."],
+        ["Llevamos media hora esperando.", "Lo siento, hoy tenemos mucho trabajo."],
+        ["Creo que hay un error en la cuenta.", "Tiene razón, lo siento mucho."],
+        ["Gracias, muy amable.", "El postre lo invita la casa."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — SOSO (mdły) pochodzi od łacińskiego insulsus, „niesolony”: potrawa sosa to potrawa bez soli i bez smaku. Z tego samego rdzenia sal pochodzi SALADO — i polska „sałatka”, bo dawniej warzywa się soliło. MOLESTIA (kłopot) brzmi jak „molestowanie”, ale znaczy tylko niewygodę: perdone las molestias to „przepraszamy za utrudnienia”. A RESEÑA to recenzja: od seña, „znak”, czyli opis tego, co się zauważyło."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Demasiado, bastante, estar + przymiotnik i grzeczna skarga"
+    },
+    {
+      "type": "explanation",
+      "text": "Hiszpanie skarżą się bezpośrednio, ale grzecznie. Zaczynasz od perdone albo disculpe, mówisz, co jest nie tak, i prosisz o rozwiązanie: Perdone, pero he pedido merluza, no salmón. Creo que hay un error en la cuenta. ¿Me lo puede cambiar? Do tego, co właśnie się stało, używasz pretérito perfecto: nos han traído, nos han cobrado. Do tego, jak długo czekasz, llevar + gerundio: llevamos cuarenta minutos esperando."
+    },
+    {
+      "type": "explanation",
+      "text": "O stanie jedzenia mówisz z estar, bo to stan w tej chwili, a nie cecha: la sopa está fría, la merluza está salada, la carne está cruda. Ser zostawiasz na cechy stałe: el restaurante es caro, el servicio es lento (ogólnie, zawsze)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "La sopa es fría. / La merluza es demasiado salada.",
+      "right": "La sopa está fría. / La merluza está demasiado salada.",
+      "explanation": "Zupa jest zimna teraz, a nie z natury: estar. Z ser zdanie brzmi, jakby to była zupa, która zawsze jest zimna (jak gazpacho)."
+    },
+    {
+      "type": "explanation",
+      "text": "Demasiado to „za, zbyt, za dużo”. Przed przymiotnikiem i przysłówkiem się nie zmienia: demasiado salada, demasiado lento, demasiado tarde. Przed rzeczownikiem zgadza się z nim: demasiada sal, demasiados clientes, demasiadas mesas. Po czasowniku też się nie zmienia: cuesta demasiado, habla demasiado. Uwaga: muy to „bardzo”, a nie „za”: la sopa está muy caliente (bardzo gorąca, dobrze) i la sopa está demasiado caliente (za gorąca, nie da się jeść)."
+    },
+    {
+      "type": "table",
+      "caption": "Demasiado",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Está demasiado salada.", "Jest za słona."],
+        ["Tiene demasiada sal.", "Ma za dużo soli."],
+        ["Hay demasiados clientes.", "Jest za dużo gości."],
+        ["Hay demasiadas mesas.", "Jest za dużo stolików."],
+        ["Cuesta demasiado.", "Kosztuje za dużo."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "La merluza está demasiada salada. / Hay demasiado clientes.",
+      "right": "La merluza está demasiado salada. / Hay demasiados clientes.",
+      "explanation": "Przed przymiotnikiem demasiado się nie zmienia; przed rzeczownikiem zgadza się z nim w rodzaju i liczbie."
+    },
+    {
+      "type": "explanation",
+      "text": "Bastante ma dwa znaczenia. Przed przymiotnikiem znaczy „dość, całkiem”: la sopa está bastante buena (całkiem dobra). Przed rzeczownikiem znaczy „wystarczająco, dosyć” i ma liczbę mnogą bastantes: no hay bastante pan (nie ma dość chleba), no hay bastantes sillas. To samo znaczy suficiente: no hay pan suficiente. Pamiętaj: bastante bueno to pochwała, a no es bastante — skarga."
+    },
+    {
+      "type": "comparison",
+      "source": "Zupa jest za słona. Mamy dziś za dużo gości. Nie ma dość chleba.",
+      "target": "La sopa está demasiado salada. Hoy tenemos demasiados clientes. No hay bastante pan.",
+      "note": "Polskie „za” przed przymiotnikiem i „za dużo” przed rzeczownikiem to po hiszpańsku jedno słowo: demasiado. Przed rzeczownikiem odmienia się: demasiada, demasiados."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "La sopa está muy salada, no la puedo comer.",
+      "right": "La sopa está demasiado salada, no la puedo comer.",
+      "explanation": "Gdy coś przekracza granicę i to problem, mówisz demasiado (za). Muy to tylko „bardzo”."
+    },
+    { "type": "section", "phase": "sound", "title": "Jak brzmi -ado w mowie: salado → salao" },
+    {
+      "type": "explanation",
+      "text": "W szybkiej, potocznej mowie w dużej części Hiszpanii d między samogłoskami w końcówce -ado słabnie albo znika: salado brzmi [sa-LA-o], pescado — [pes-KA-o], cansado — [kan-SA-o], he terminado — [e ter-mi-NA-o]. Na południu znika jeszcze częściej, nawet w -ada i -ido. Warto to rozumieć, bo usłyszysz to w barze i w restauracji, ale samemu lepiej mówić i pisać pełne -ado, z miękkim d."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Napisane", "Starannie", "Potocznie"],
+      "rows": [
+        ["salado", "sa-LA-do", "sa-LA-o"],
+        ["pescado", "pes-KA-do", "pes-KA-o"],
+        ["cansado", "kan-SA-do", "kan-SA-o"],
+        ["he terminado", "e ter-mi-NA-do", "e ter-mi-NA-o"],
+        ["nada", "NA-da", "NA (na południu)"]
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Restauracja po hiszpańsku: prawa i zwyczaje"
+    },
+    {
+      "type": "reading",
+      "title": "Reseña: «Buena comida, servicio demasiado lento» ★★★",
+      "paragraphs": [
+        "Fuimos a cenar el viernes. El local es bonito y bastante tranquilo, pero esa noche había demasiados clientes para solo dos camareros.",
+        "Esperamos cuarenta minutos para el primer plato. Además, me trajeron salmón en vez de merluza y la sopa de mi amiga llegó fría.",
+        "Lo bueno: el camarero fue muy amable, lo cambió todo enseguida y nos invitó al postre. La merluza estaba rica, aunque un poco salada, y la tarta de queso, buenísima.",
+        "Volveremos, pero un día entre semana. Si mejoran el servicio, el restaurante merece cinco estrellas."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii kelnera woła się słowem ¡Perdone! albo ¡Disculpe!, czasem z podniesioną ręką. ¡Oiga! też się słyszy, ale brzmi bardziej obcesowo. Rachunek kelner przynosi dopiero wtedy, gdy o niego poprosisz: La cuenta, por favor.",
+        "Od 2022 roku bary i restauracje w Hiszpanii muszą zawsze zaproponować klientom bezpłatną wodę z kranu (agua del grifo). Możesz o nią po prostu poprosić.",
+        "W wielu restauracjach chleb dolicza się do rachunku. Jeśli go nie chcesz, powiedz od razu: No queremos pan, gracias.",
+        "Gdy coś poszło nie tak, lokal często przeprasza gestem: deser, kawa albo kieliszek likieru na koszt firmy — invita la casa. Coraz więcej osób opisuje swoje doświadczenia w recenzjach w internecie, które bardzo liczą się dla restauracji."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: grzeczna skarga" },
+    {
+      "type": "mission",
+      "title": "Złóż skargę w restauracji i napisz recenzję",
+      "steps": [
+        "Wymyśl trzy problemy w restauracji: jedzenie, obsługa i rachunek.",
+        "Opisz stan jedzenia z estar: está frío, está salado, está crudo…",
+        "Użyj demasiado przed przymiotnikiem i przed rzeczownikiem: demasiado lento, demasiada sal, demasiados clientes.",
+        "Użyj bastante w obu znaczeniach: bastante bueno i no hay bastante…",
+        "Odegraj rozmowę z kelnerem: perdone, pero…, creo que hay un error…, ¿me lo puede cambiar?",
+        "Napisz krótką recenzję z gwiazdkami: co było dobre, co nie i czy wrócisz."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Llevamos cuarenta minutos esperando.",
+          "translation": "Czekamy już czterdzieści minut."
+        },
+        {
+          "text": "Perdone, pero he pedido merluza, no salmón.",
+          "translation": "Przepraszam, ale zamówiłem morszczuka, nie łososia."
+        },
+        {
+          "text": "La sopa está fría. ¿Me la puede calentar?",
+          "translation": "Zupa jest zimna. Może mi ją pan podgrzać?"
+        },
+        { "text": "Está demasiado salada.", "translation": "Jest za słona." },
+        { "text": "Hoy tenemos demasiados clientes.", "translation": "Mamy dziś za dużo gości." },
+        { "text": "No hay bastante pan.", "translation": "Nie ma dość chleba." },
+        {
+          "text": "Creo que hay un error en la cuenta.",
+          "translation": "Chyba w rachunku jest błąd."
+        },
+        { "text": "El postre lo invita la casa.", "translation": "Deser na koszt firmy." }
+      ],
+      "canDo": [
+        "grzecznie złożyć skargę w restauracji: perdone, pero…, creo que hay un error…",
+        "opisać stan jedzenia z estar: está fría, está salada, está cruda",
+        "użyć demasiado przed przymiotnikiem (bez odmiany) i przed rzeczownikiem (z odmianą)",
+        "odróżnić bastante bueno (całkiem dobry) od no hay bastante (nie ma dość)",
+        "odróżnić muy (bardzo) od demasiado (za)",
+        "zrozumieć potoczne -ado wymawiane jak -ao"
+      ]
+    }
+  ]
+}

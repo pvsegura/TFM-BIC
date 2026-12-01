@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-order-polite",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Przepraszam, ale zamówiłem wodę, nie wino.",
+  "explanation": "Perdone, pero + he pedido + agua, no vino.",
+  "configuration": {
+    "items": ["Perdone,", "pero", "he pedido agua,", "no vino."],
+    "joiner": " "
+  }
+}

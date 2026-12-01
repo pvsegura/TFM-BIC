@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-molestias",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy por las molestias?",
+  "explanation": "Molestia = niewygoda, kłopot.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za kłopot."
+      },
+      {
+        "id": "opt-b",
+        "text": "Za napiwek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Za rezerwację."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

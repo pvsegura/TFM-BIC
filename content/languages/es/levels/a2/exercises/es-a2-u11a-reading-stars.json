@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-reading-stars",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ile gwiazdek dostała restauracja w recenzji?",
+  "explanation": "Reseña: ★★★.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pięć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jedną."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

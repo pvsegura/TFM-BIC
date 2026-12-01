@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-estar",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Zupa jest zimna” (dzisiaj, w restauracji). Co wybierasz?",
+  "explanation": "Stan w tej chwili → estar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La sopa está fría."
+      },
+      {
+        "id": "opt-b",
+        "text": "La sopa es fría."
+      },
+      {
+        "id": "opt-c",
+        "text": "La sopa hay fría."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

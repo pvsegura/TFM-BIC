@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-listen-hake",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jest nie tak z morszczukiem?",
+  "explanation": "Está demasiado salada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest za słony."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest surowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest zimny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

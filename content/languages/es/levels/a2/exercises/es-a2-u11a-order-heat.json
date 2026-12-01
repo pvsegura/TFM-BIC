@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-order-heat",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 23,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Może mi ją pan podgrzać? (la sopa)",
+  "explanation": "Me + la + puede + calentar.",
+  "configuration": {
+    "items": ["¿Me la", "puede", "calentar,", "por favor?"],
+    "joiner": " "
+  }
+}

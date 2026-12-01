@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-demasiado-adj",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Morszczuk jest za słony.” Co wybierasz?",
+  "explanation": "Przed przymiotnikiem demasiado się nie odmienia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La merluza está demasiado salada."
+      },
+      {
+        "id": "opt-b",
+        "text": "La merluza está demasiada salada."
+      },
+      {
+        "id": "opt-c",
+        "text": "La merluza está muy demasiado salada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

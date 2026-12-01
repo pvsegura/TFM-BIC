@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-bastante-meaning",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy: La sopa está bastante buena?",
+  "explanation": "Bastante + przymiotnik = całkiem, dość.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zupa jest całkiem dobra."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zupy jest wystarczająco dużo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zupa jest za dobra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

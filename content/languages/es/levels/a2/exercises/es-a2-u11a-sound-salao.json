@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-sound-salao",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz w barze: «Está muy salao». Co to za słowo?",
+  "explanation": "Potoczna wymowa salado: d znika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "salado"
+      },
+      {
+        "id": "opt-b",
+        "text": "salón"
+      },
+      {
+        "id": "opt-c",
+        "text": "salto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

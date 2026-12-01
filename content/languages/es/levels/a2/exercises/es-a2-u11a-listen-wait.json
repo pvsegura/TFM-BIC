@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-listen-wait",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak długo Ola i Piotr czekają na dania?",
+  "explanation": "Llevamos cuarenta minutos esperando.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czterdzieści minut."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziesięć minut."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwie godziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

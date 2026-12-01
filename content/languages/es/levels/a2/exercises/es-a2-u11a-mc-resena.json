@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-resena",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Ola pisze reseña. Co pisze?",
+  "explanation": "Opis i ocenę restauracji w internecie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Recenzję."
+      },
+      {
+        "id": "opt-b",
+        "text": "Reklamację na papierze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rezerwację."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

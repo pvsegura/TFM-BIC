@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-sound-terminado",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 26,
+    "phase": "sound"
+  },
+  "prompt": "Kelner mówi szybko: «¿Han terminao?» O co pyta?",
+  "explanation": "Terminao = terminado: skończyli państwo?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy państwo skończyli?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy państwo czekają?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy państwo zamówili?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

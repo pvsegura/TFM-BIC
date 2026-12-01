@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-listen-fish",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zamówił Piotr?",
+  "explanation": "Yo he pedido merluza, no salmón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Morszczuka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Łososia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zupę rybną."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-muy",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Zupa jest tak gorąca, że nie da się jej jeść. Co mówisz?",
+  "explanation": "Problem, przekroczona granica → demasiado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está demasiado caliente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está muy caliente, ¡qué bien!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Está bastante caliente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

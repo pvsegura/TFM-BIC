@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-culture-call",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: jak najgrzeczniej zawołać kelnera w Hiszpanii?",
+  "explanation": "Grzecznie: perdone albo disculpe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Perdone!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Gwizdnąć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Strzelić palcami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-llevar",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "„Czekamy już pół godziny.” Co wybierasz?",
+  "explanation": "Llevar + czas + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevamos media hora esperando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esperamos desde media hora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estamos media hora esperado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

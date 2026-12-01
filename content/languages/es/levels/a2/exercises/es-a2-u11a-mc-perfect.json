@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-mc-perfect",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Kelner właśnie przyniósł złe danie. Jak to powiesz?",
+  "explanation": "To, co właśnie się stało → pretérito perfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me han traído salmón y he pedido merluza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me traían salmón y pedía merluza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me traerán salmón y pediré merluza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

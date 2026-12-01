@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-gap-demasiado",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij demasiado, demasiada, demasiados albo demasiadas.",
+  "explanation": "Przed przymiotnikiem bez zmian; przed rzeczownikiem zgoda.",
+  "configuration": {
+    "text": "La merluza está ___ salada: tiene ___ sal. Hoy hay ___ clientes y ___ mesas ocupadas.",
+    "gaps": [
+      {
+        "accepted": ["demasiado"]
+      },
+      {
+        "accepted": ["demasiada"]
+      },
+      {
+        "accepted": ["demasiados"]
+      },
+      {
+        "accepted": ["demasiadas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

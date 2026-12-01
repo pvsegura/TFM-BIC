@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-gap-bastante",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij bastante albo bastantes.",
+  "explanation": "Bastante + rzeczownik zgadza się w liczbie: bastantes sillas.",
+  "configuration": {
+    "text": "La sopa está ___ buena. Pero no hay ___ pan ni ___ sillas para todos.",
+    "gaps": [
+      {
+        "accepted": ["bastante"]
+      },
+      {
+        "accepted": ["bastante"]
+      },
+      {
+        "accepted": ["bastantes"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

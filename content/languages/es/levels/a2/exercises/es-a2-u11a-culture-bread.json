@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-culture-bread",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Kultura: nie chcesz chleba, który dolicza się do rachunku. Co mówisz?",
+  "explanation": "Od razu, grzecznie: no queremos pan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No queremos pan, gracias."
+      },
+      {
+        "id": "opt-b",
+        "text": "El pan es demasiado."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Hay pan gratis?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

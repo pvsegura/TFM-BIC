@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-write-review",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz recenzję restauracji (trzy gwiazdki): co było dobre, co nie (jedzenie, obsługa, rachunek) i czy wrócisz.",
+  "explanation": "Sprawdź: estaba frío / salado…, demasiado…, bastante…, no había bastante…, nos trajeron…, volveré / no volveré.",
+  "configuration": {
+    "modelAnswer": "Cenamos en el restaurante el sábado. El local es bastante bonito, pero había demasiado ruido. La paella estaba rica, aunque un poco sosa, y el pescado estaba demasiado hecho. Esperamos media hora para el postre y en la cuenta nos cobraron un café de más. El camarero fue amable y lo cambió enseguida. Volveré, pero no un sábado.",
+    "checklist": ["dobre i złe strony", "demasiado i bastante", "decyzja o powrocie"],
+    "minWords": 40,
+    "maxWords": 120
+  }
+}

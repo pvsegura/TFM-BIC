@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-a2-u11a-listen-bill",
+  "lessonId": "es-a2-unit-11-complaints",
+  "languageId": "es",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki błąd jest w rachunku?",
+  "explanation": "Nos han cobrado tres aguas y solo hemos tomado una.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Policzyli trzy wody zamiast jednej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Policzyli dwa desery."
+      },
+      {
+        "id": "opt-c",
+        "text": "Brakuje zupy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
