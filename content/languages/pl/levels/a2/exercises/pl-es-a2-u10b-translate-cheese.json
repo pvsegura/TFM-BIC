@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-translate-cheese",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 70,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco: No hay queso.",
+  "explanation": "Negación → genitivo: ser → sera.",
+  "configuration": {
+    "acceptedAnswers": ["Nie ma sera.", "Sera nie ma."],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-listen-occasion",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué celebran el sábado?",
+  "explanation": "W sobotę są imieniny Kasi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El santo de Kasia."
+      },
+      {
+        "id": "opt-b",
+        "text": "El cumpleaños de Tomek."
+      },
+      {
+        "id": "opt-c",
+        "text": "La Navidad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

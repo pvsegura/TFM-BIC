@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-culture-hala",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 60,
+    "phase": "culture"
+  },
+  "prompt": "Cultura: ¿qué es Hala Mirowska?",
+  "explanation": "Un mercado cubierto de ladrillo en Varsovia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un mercado cubierto de Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un supermercado alemán."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una estación de tren."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

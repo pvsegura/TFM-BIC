@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-order-ham",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "ordering",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 45,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Póngame doscientos gramos de jamón, por favor.",
+  "explanation": "Poproszę + dwadzieścia deko + szynki.",
+  "configuration": {
+    "items": ["Poproszę", "dwadzieścia deko", "szynki."],
+    "joiner": " "
+  }
+}

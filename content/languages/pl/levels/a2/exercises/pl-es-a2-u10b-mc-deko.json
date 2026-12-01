@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-mc-deko",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "¿Cuántos gramos son trzydzieści deko?",
+  "explanation": "Deko = 10 gramos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "300 gramos."
+      },
+      {
+        "id": "opt-b",
+        "text": "30 gramos."
+      },
+      {
+        "id": "opt-c",
+        "text": "3 kilos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

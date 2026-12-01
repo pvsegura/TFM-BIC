@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-reading-saturday",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 61,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿por qué hay colas largas los sábados?",
+  "explanation": "Dlatego w sobotę w supermarketach są długie kolejki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque el domingo las tiendas cierran."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque el sábado hay ofertas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque es día de mercado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

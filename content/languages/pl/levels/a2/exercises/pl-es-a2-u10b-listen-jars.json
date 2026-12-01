@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-listen-jars",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuántos tarros de pepinillos compra Javier al final?",
+  "explanation": "Jeden słoik… albo nie, dwa słoiki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uno."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cinco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

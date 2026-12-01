@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-gap-numbers",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la forma correcta de butelka.",
+  "explanation": "1 → butelka; 2–4 → butelki; 5+ → butelek.",
+  "configuration": {
+    "text": "Jedna ___ wody, dwie ___ wina i pięć ___ piwa.",
+    "gaps": [
+      {
+        "accepted": ["butelka"]
+      },
+      {
+        "accepted": ["butelki"]
+      },
+      {
+        "accepted": ["butelek"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

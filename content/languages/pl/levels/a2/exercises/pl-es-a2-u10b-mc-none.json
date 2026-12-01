@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-mc-none",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "«No queda ni un huevo.» ¿Qué eliges?",
+  "explanation": "Negación → genitivo: ani jednego jajka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie zostało ani jednego jajka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie zostało ani jedno jajko."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie zostały żadne jajka nie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

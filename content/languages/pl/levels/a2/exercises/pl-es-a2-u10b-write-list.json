@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-write-list",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 72,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Escribe un mensaje a tu compañero de piso: qué queda en la nevera, qué falta y qué tiene que comprar para la fiesta (con números y envases).",
+  "explanation": "Zostało trochę…, zostały dwa…, nie ma…; kup dwie butelki…, pięć bułek…, kilka…",
+  "configuration": {
+    "modelAnswer": "Cześć! W lodówce zostało trochę sera i zostały trzy jajka, ale nie ma mleka i nie zostało ani jednego piwa. Kup, proszę, dwie butelki wina, zgrzewkę piwa, dziesięć bułek i kilka opakowań paluszków. Ja kupię szynkę na targu. Dzięki!",
+    "checklist": ["zostało / zostały", "números 2–4 y 5+", "envases"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

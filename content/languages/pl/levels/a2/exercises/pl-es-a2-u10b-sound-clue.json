@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-sound-clue",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 52,
+    "phase": "sound"
+  },
+  "prompt": "Oyes «kilka paczek». ¿Qué te dice la e de paczek?",
+  "explanation": "Es la pista de un genitivo plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que es genitivo plural."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que es femenino singular."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que es un verbo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-a2-u10b-mc-dwie",
+  "lessonId": "pl-es-a2-unit-10-market",
+  "languageId": "pl",
+  "levelId": "a2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Dos paquetes» (paczka). ¿Qué eliges?",
+  "explanation": "Paczka es femenino → dwie; con 2–4, nominativo plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dwie paczki"
+      },
+      {
+        "id": "opt-b",
+        "text": "dwa paczki"
+      },
+      {
+        "id": "opt-c",
+        "text": "dwie paczek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
