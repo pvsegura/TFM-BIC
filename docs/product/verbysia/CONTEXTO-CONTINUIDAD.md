@@ -347,8 +347,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     pluscuamperfecto, cuatro tiempos en un relato, había impersonal / auxiliar, equivocarse de; hiato había / diptongo
     historia; bodas, interrumpir al escuchar) y `pl-es-b1-unit-1-anecdotes` (order 1010; aspecto en el relato, anterioridad
     con już / jeszcze nie / wcześniej / zanim, wejść / wyjść / podejść / odejść, usiąść; w → f; gorzko, chleb i sól), 36 / 36.
-    Foto compartida pendiente del usuario: `b1-u1-wedding.png` (prompt en b1-unit-1a.mjs). NO subir antes de tenerla: la
-    lección pl está en "published" y sin la foto el contenido no valida.
+    Foto compartida del usuario: `b1-u1-wedding.png`.
   - Siguiente: unidad 1B «Una historia de misterio» / hilar un relato.
   - Aviso: load-content-repositories.test.ts carga el contenido tres veces (~7 s cada una) y en la suite completa puede pasar
     de los 30 s; aislado pasa.
