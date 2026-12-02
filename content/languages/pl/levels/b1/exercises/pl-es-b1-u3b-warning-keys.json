@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-warning-keys",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Un amigo sale de casa con prisa: «¡No te olvides de las llaves!» ¿Qué eliges?",
+  "explanation": "Es un descuido posible, no una prohibición.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie zapomnij kluczy!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie zapominaj kluczy!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie zapomnieć kluczy!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

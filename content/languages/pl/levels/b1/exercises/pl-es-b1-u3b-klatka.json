@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-klatka",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Un vecino dice: Zgubiłem klucze na klatce. ¿Dónde los ha perdido?",
+  "explanation": "Klatka tiene dos significados; aquí no hay ningún animal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la escalera del edificio."
+      },
+      {
+        "id": "opt-b",
+        "text": "En la jaula del loro."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el ascensor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

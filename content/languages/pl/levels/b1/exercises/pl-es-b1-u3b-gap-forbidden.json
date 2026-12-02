@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-gap-forbidden",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa con: nie wolno, zakaz, proszę nie.",
+  "explanation": "Infinitivo sin persona, sustantivo en genitivo, petición educada.",
+  "configuration": {
+    "text": "W szpitalu ___ palić. ___ dotykać obrazów, dziękuję. Na drzwiach wisi kartka: „___ wstępu”.",
+    "gaps": [
+      {
+        "accepted": ["nie wolno"]
+      },
+      {
+        "accepted": ["Proszę nie"]
+      },
+      {
+        "accepted": ["Zakaz"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

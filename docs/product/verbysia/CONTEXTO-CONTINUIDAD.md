@@ -368,7 +368,14 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     consejo; b y g suaves; tila, siesta, consultorio) y `pl-es-b1-unit-3-advice` (order 1030; radzić + dat. + inf. / żeby,
     lepiej / najlepiej / ważne, warto / trzeba / można, aspecto en los consejos; ś + consonante; melisa, syrop z cebuli),
     36 / 36. Foto compartida del usuario: `b1-u3-advice.png`.
-  - Siguiente: unidad 3B «No lo hagas» (normas y advertencias, imperativo negativo) + repaso 1–3 (es kit 1000, pl 9900).
+  - Unidad 3B escrita en los dos (la vecina de la 11B de A2 deja su loro, que repite secretos): `es-b1-unit-3-rules` (order 35,
+    draft; imperativo negativo en todas las personas, hazlo / no lo hagas, está prohibido / no + inf., ten cuidado con;
+    habléis / comáis; refranes con imperativo negativo) y `pl-es-b1-unit-3-rules` (order 1035; powiedz / nie mów, aviso en
+    perfectivo nie zgub / nie zapomnij, proszę nie, nie wolno, zakaz + gen.; acento NIE mów / nie MÓWcie; refranes), 36 / 36.
+    Repasos 1–3 (24 + 24: `es-b1-r13-*`, order 1000+; `pl-es-b1-r13-*`, 9900+). Foto compartida pendiente del usuario:
+    `b1-u3-parrot.png` (prompt en b1-unit-3b.mjs). NO subir antes de tenerla: la lección pl está en "published".
+  - En Windows, un comando de shell muy largo no se ejecuta: lecciones y scripts se escriben con la herramienta de archivos.
+  - Siguiente: unidad 4A «Me alegro de que estés aquí» (emociones; cieszyć się, bać się, tęsknić).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-hope",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «Espero que vengáis a mi boda.» ¿Qué eliges?",
+  "explanation": "Mieć nadzieję pide że + futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam nadzieję, że przyjedziecie na mój ślub."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mam nadzieję, żebyście przyjechali na mój ślub."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam nadzieję przyjechać wam na mój ślub."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

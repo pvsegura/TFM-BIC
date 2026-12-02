@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-story",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Elige el aspecto (habla una mujer): szłam / poszłam, zobaczyłam / widziałam, siedział / usiadł.",
+  "explanation": "Acción en curso, hecho repentino y descripción.",
+  "configuration": {
+    "text": "___ przez park, kiedy nagle ___ psa. Pies ___ pod drzewem i był sam.",
+    "gaps": [
+      {
+        "accepted": ["Szłam"]
+      },
+      {
+        "accepted": ["zobaczyłam"]
+      },
+      {
+        "accepted": ["siedział"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-advice",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con odpocząć: infinitivo o forma en -ł (a un hombre).",
+  "explanation": "Con żebyś, forma en -ł; sin żebyś, infinitivo.",
+  "configuration": {
+    "text": "Radzę ci ___. Ważne, żebyś ___. Po pracy warto ___.",
+    "gaps": [
+      {
+        "accepted": ["odpocząć"]
+      },
+      {
+        "accepted": ["odpoczął"]
+      },
+      {
+        "accepted": ["odpocząć"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

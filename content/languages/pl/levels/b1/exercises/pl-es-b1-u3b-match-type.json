@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-match-type",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "¿Prohibición, aviso, cartel o petición?",
+  "explanation": "Mira el aspecto y la forma del verbo.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Nie dotykaj wazonu.",
+        "right": "prohibición a una persona"
+      },
+      {
+        "left": "Nie stłucz wazonu!",
+        "right": "aviso: puede pasar sin querer"
+      },
+      {
+        "left": "Nie dotykać.",
+        "right": "cartel para todo el mundo"
+      },
+      {
+        "left": "Postaw wazon na stole.",
+        "right": "petición"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-earlier",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9910,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «Cuando llegamos, la película ya había empezado.» ¿Qué eliges?",
+  "explanation": "Acción anterior y completa: już + perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy przyszliśmy, film już się zaczął."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy przyszliśmy, film już się zaczynał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy przychodziliśmy, film już się zacznie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

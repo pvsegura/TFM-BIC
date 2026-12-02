@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-dative",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "«No puedes entrar ahí (te está prohibido).» ¿Qué eliges?",
+  "explanation": "Nie wolno es impersonal; la persona va en dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie wolno ci tam wchodzić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie wolnosz tam wchodzić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wolno cię tam wejdziesz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

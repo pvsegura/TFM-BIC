@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-gap-genitive",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Completa en genitivo: okno, kawa, ten list, te drzwi.",
+  "explanation": "Tras la negación, el objeto va en genitivo.",
+  "configuration": {
+    "text": "Nie otwieraj ___. Nie pij tej ___. Nie czytaj ___. Nie zamykaj ___.",
+    "gaps": [
+      {
+        "accepted": ["okna"]
+      },
+      {
+        "accepted": ["kawy"]
+      },
+      {
+        "accepted": ["tego listu"]
+      },
+      {
+        "accepted": ["tych drzwi"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

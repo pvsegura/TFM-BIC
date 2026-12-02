@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-zyczyc",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa en genitivo: szczęście, zdrowie, miłość.",
+  "explanation": "Życzyć + dativo + genitivo.",
+  "configuration": {
+    "text": "Życzę ci ___ w nowej pracy. Życzymy babci dużo ___. Życzę wam ___ na całe życie.",
+    "gaps": [
+      {
+        "accepted": ["szczęścia"]
+      },
+      {
+        "accepted": ["zdrowia"]
+      },
+      {
+        "accepted": ["miłości"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

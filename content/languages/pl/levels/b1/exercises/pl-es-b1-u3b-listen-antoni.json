@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-listen-antoni",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién es Antoni?",
+  "explanation": "Przewodniczący naszej wspólnoty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El presidente de la comunidad."
+      },
+      {
+        "id": "opt-b",
+        "text": "El cartero."
+      },
+      {
+        "id": "opt-c",
+        "text": "El marido de Halina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

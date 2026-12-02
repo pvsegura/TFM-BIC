@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-warning",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «¡No pierdas el pasaporte!» ¿Qué eliges?",
+  "explanation": "Es un aviso: perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie zgub paszportu!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie gub paszport!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wolno zgubić paszport!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

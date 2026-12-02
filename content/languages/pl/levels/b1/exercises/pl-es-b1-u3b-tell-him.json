@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-tell-him",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«No se lo digas (a él).» ¿Qué eliges?",
+  "explanation": "Imperfectivo, dativo de persona y genitivo de cosa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie mów mu tego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie powiedz mu to."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie mów go temu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

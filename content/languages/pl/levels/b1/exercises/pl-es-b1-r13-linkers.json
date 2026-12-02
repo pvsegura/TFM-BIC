@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-linkers",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9960,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con: po, zanim, aż, gdy tylko.",
+  "explanation": "Uno va con sustantivo; los demás, con verbo conjugado.",
+  "configuration": {
+    "text": "___ kolacji graliśmy w karty. ___ wyszłam z domu, zgasiłam światło. Czekaliśmy, ___ przestało padać. ___ otworzyłam drzwi, kot uciekł.",
+    "gaps": [
+      {
+        "accepted": ["Po"]
+      },
+      {
+        "accepted": ["Zanim"]
+      },
+      {
+        "accepted": ["aż"]
+      },
+      {
+        "accepted": ["Gdy tylko"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

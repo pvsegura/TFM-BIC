@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-polite",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Tranquilizas a una señora mayor: «No se preocupe». ¿Qué eliges?",
+  "explanation": "Proszę + nie + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Proszę się nie martwić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie martw się."
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę się nie martw."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

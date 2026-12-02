@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-gap-ty",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Prohíbe (ty): otworzyć, kupić, dać, zamknąć.",
+  "explanation": "Busca la pareja imperfectiva: otwierać, kupować, dawać, zamykać.",
+  "configuration": {
+    "text": "Nie ___ okna, jest zimno. Nie ___ tego chleba, jest stary. Nie ___ psu czekolady. Nie ___ drzwi, zaraz wracam.",
+    "gaps": [
+      {
+        "accepted": ["otwieraj"]
+      },
+      {
+        "accepted": ["kupuj"]
+      },
+      {
+        "accepted": ["dawaj"]
+      },
+      {
+        "accepted": ["zamykaj"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

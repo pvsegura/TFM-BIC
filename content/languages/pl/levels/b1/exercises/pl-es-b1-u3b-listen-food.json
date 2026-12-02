@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-listen-food",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué no hay que darle al loro?",
+  "explanation": "Nie dawajcie mu czekolady ani awokado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chocolate y aguacate."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pan y queso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fruta y nueces."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-read-dishes",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Texto Dziennik tygodnia z Guciem: ¿qué aprende el loro de Kasia?",
+  "explanation": "„Javier, pozmywaj naczynia!” Mówi to dokładnie moim głosem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A recordarle a Javier que friegue los platos."
+      },
+      {
+        "id": "opt-b",
+        "text": "A cantar una canción española."
+      },
+      {
+        "id": "opt-c",
+        "text": "A preguntar quién llama."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

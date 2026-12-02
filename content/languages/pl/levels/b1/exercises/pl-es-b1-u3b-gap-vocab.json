@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-gap-vocab",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: uważaj, zakaz, zasady, stłukła.",
+  "explanation": "Cuidado, prohibición, normas y algo roto.",
+  "configuration": {
+    "text": "___ na zupę, jest bardzo gorąca! W tym parku obowiązuje ___ jazdy na rowerze. W naszym domu są trzy proste ___. Ania ___ mój ulubiony kubek.",
+    "gaps": [
+      {
+        "accepted": ["Uważaj"]
+      },
+      {
+        "accepted": ["zakaz"]
+      },
+      {
+        "accepted": ["zasady"]
+      },
+      {
+        "accepted": ["stłukła"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-zeby",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con żebym, żebyś, żeby o żebyście.",
+  "explanation": "La persona está en la conjunción.",
+  "configuration": {
+    "text": "Chcę, ___ (ty) wróciła. Mama chce, ___ (ja) zadzwonił. Chcemy, ___ (wy) przyszli. Chcę, ___ Ania była szczęśliwa.",
+    "gaps": [
+      {
+        "accepted": ["żebyś"]
+      },
+      {
+        "accepted": ["żebym"]
+      },
+      {
+        "accepted": ["żebyście"]
+      },
+      {
+        "accepted": ["żeby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

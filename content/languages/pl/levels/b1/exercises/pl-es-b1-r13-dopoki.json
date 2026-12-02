@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r13-dopoki",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «No saldrás hasta que termines.» ¿Qué eliges?",
+  "explanation": "«Hasta que» lleva negación en polaco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie wyjdziesz, dopóki nie skończysz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie wyjdziesz, dopóki skończysz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wyjdziesz, kiedy nie skończysz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

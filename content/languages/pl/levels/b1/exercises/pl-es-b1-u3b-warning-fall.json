@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3b-warning-fall",
+  "lessonId": "pl-es-b1-unit-3-rules",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Tu hermano está subido a una escalera. ¿Qué le dices?",
+  "explanation": "Nadie quiere caerse: avisa en perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie spadnij!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie spadaj nigdy!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zakaz spadania!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
