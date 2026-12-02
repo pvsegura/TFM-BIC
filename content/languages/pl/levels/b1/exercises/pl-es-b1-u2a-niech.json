@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-niech",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Hablas de Tomek con su hermana: «¡Que venga mañana!» ¿Qué eliges?",
+  "explanation": "Niech + tercera persona en futuro perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Niech przyjdzie jutro!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Niech przyszedł jutro!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Niech przyjść jutro!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

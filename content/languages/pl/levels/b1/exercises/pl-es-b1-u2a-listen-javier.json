@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-listen-javier",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué desea Javier y por qué?",
+  "explanation": "Obyś znalazła mieszkanie z ogrzewaniem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un piso con calefacción, porque en las casas de Valencia puede hacer frío."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un piso con terraza, porque hace mucho sol."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un piso barato, porque los alquileres han subido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

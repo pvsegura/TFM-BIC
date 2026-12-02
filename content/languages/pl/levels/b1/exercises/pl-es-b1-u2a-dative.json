@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-dative",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«Te deseo suerte.» ¿Qué eliges?",
+  "explanation": "La persona va en dativo y lo deseado, en genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Życzę ci szczęścia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Życzę cię szczęście."
+      },
+      {
+        "id": "opt-c",
+        "text": "Życzę ci szczęście."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-same-person",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Quiero volver a Varsovia» (habla un hombre). ¿Qué eliges?",
+  "explanation": "La persona no cambia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chcę wrócić do Warszawy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chcę, żebym wrócił do Warszawy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chcę, że wrócę do Warszawy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

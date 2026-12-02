@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-culture-oplatek",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Estás invitado a una Wigilia y alguien se te acerca con una oblea. ¿Qué haces?",
+  "explanation": "Es el momento de los deseos, antes de empezar la cena.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Parto un trozo de la suya y le deseo algo bueno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me la como entera y doy las gracias."
+      },
+      {
+        "id": "opt-c",
+        "text": "La guardo hasta el final de la cena."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-gap-choose",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa con że o żeby.",
+  "explanation": "Una esperanza o un pensamiento frente a un deseo sobre otra persona.",
+  "configuration": {
+    "text": "Mam nadzieję, ___ zdasz egzamin. Chcę, ___ Ania była szczęśliwa. Myślę, ___ masz rację. Babcia chce, ___ dzieci więcej jadły.",
+    "gaps": [
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["żeby"]
+      },
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["żeby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

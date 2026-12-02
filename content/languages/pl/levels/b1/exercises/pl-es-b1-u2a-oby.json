@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-oby",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«¡Ojalá no llueva!» ¿Qué eliges?",
+  "explanation": "Oby va con forma de pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Oby nie padało!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Oby nie będzie padać!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Oby nie padać!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

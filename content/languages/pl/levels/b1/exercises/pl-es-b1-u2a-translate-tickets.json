@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-translate-tickets",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco con oby: ¡Ojalá haya entradas! (entradas = bilety)",
+  "explanation": "Być en pasado, plural no masculino personal.",
+  "configuration": {
+    "acceptedAnswers": ["Oby były bilety!", "Oby były bilety.", "Oby bilety były!"],
+    "caseSensitive": false
+  }
+}

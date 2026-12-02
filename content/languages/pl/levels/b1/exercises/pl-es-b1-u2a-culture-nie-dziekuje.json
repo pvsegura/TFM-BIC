@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-culture-nie-dziekuje",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Dices Powodzenia! y te contestan Nie dziękuję! ¿Por qué?",
+  "explanation": "Dar las gracias estropearía la suerte, según la superstición.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para no atraer la mala suerte."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque están enfadados."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque ya han hecho el examen."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

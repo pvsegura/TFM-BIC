@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-other-person",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Quiero que vengas a mi fiesta» (a una mujer). ¿Qué eliges?",
+  "explanation": "Conjunción con terminación personal + verbo sin ella.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chcę, żebyś przyszła na moją imprezę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chcę, że przyjdziesz na moją imprezę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chcę, żeby przyszłaś na moją imprezę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

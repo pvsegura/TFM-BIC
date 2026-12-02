@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-listen-tomek",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué no escribió Tomek, aunque es lo que quiere?",
+  "explanation": "Tak naprawdę chcę, żebyś szybko wróciła.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Ania vuelva pronto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que Ania tenga suerte."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que Ania haga amigos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

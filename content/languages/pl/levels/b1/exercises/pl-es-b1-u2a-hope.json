@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-hope",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Espero que vuelvas pronto.» ¿Qué eliges?",
+  "explanation": "Mieć nadzieję pide że + futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam nadzieję, że szybko wrócisz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mam nadzieję, żebyś szybko wróciła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam nadzieję szybko wrócisz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

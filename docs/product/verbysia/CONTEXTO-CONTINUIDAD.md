@@ -353,7 +353,13 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     después de / al + infinitivo; melodía con pausa; los amantes de Teruel) y `pl-es-b1-unit-1-mystery` (order 1015; duración
     / resultado, mieć + infinitivo, gdy tylko / aż / zanim, po + loc., przed + instr., który básico; krz / skrz; pan
     Twardowski), 36 / 36. Foto compartida del usuario: `b1-u1-goat.png`.
-  - Siguiente: unidad 2A «¡Que te vaya bien!» (deseos; primer subjuntivo en es, żeby / oby en pl).
+  - Unidad 2A escrita en los dos (despedida con una caja de deseos): `es-b1-unit-2-wishes` (order 20, draft; Sofía se va a
+    Cracovia: subjuntivo presente regular e irregular, querer / esperar que, ojalá, ¡que…!, espero volver / que vuelvas;
+    llegue / busque / empiece; uvas, que aproveche) y `pl-es-b1-unit-2-wishes` (order 1020; Ania se va a Valencia: żeby +
+    pasado, mam nadzieję, że + futuro, życzyć + dat. + gen., oby, niech; pronunciar szczęścia; opłatek, połamania pióra),
+    36 / 36. Foto compartida pendiente del usuario: `b1-u2-wishes.png` (prompt en b1-unit-2a.mjs). NO subir antes de tenerla:
+    la lección pl está en "published".
+  - Siguiente: unidad 2B «Cuando sea mayor…» (cuando + subjuntivo; kiedy / jak tylko + futuro).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los

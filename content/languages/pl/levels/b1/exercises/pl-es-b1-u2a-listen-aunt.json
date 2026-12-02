@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-listen-aunt",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién espera a Ania el domingo en Valencia?",
+  "explanation": "Moja ciocia mieszka w Walencji i chce, żebyś w niedzielę zjadła z nią obiad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La tía de Javier."
+      },
+      {
+        "id": "opt-b",
+        "text": "La hermana de Kasia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Su nuevo jefe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-powodzenia-case",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Por qué Powodzenia! está en genitivo?",
+  "explanation": "Detrás de la palabra hay un verbo que no se dice.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque se sobreentiende życzę ci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque es una negación."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque es un plural."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

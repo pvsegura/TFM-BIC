@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2a-szczescie",
+  "lessonId": "pl-es-b1-unit-2-wishes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué dos palabras españolas caben en szczęście?",
+  "explanation": "Compara mieć szczęście y być szczęśliwym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Suerte y felicidad."
+      },
+      {
+        "id": "opt-b",
+        "text": "Salud y dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Amor y amistad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
