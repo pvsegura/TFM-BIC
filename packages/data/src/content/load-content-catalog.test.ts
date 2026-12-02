@@ -53,6 +53,35 @@ describe("loadContentCatalog", () => {
     expect(result.catalog.languages.map((l) => l.code)).toEqual(["xx", "yy"]);
   });
 
+  // More files than are read at once, so the result must not depend on which read ends first.
+  const MANY = Array.from({ length: 150 }, (_, i) => `xx-many-${String(i).padStart(3, "0")}`);
+
+  it("keeps file-name order in a folder with many files", async () => {
+    const many = Object.fromEntries(
+      MANY.map((id, i) => [
+        `languages/xx/levels/a1/content/${id}.json`,
+        contentFile(id, "xx", "a1", { order: 1000 + i }),
+      ]),
+    );
+
+    const result = await load({ ...validTree("xx"), ...many });
+
+    if (!result.ok) throw new Error("expected success");
+    expect(result.catalog.content.map((c) => c.id)).toEqual([...MANY, "xx-one"]);
+  });
+
+  it("reports the problems of many files in file-name order", async () => {
+    const broken = Object.fromEntries(
+      MANY.map((id) => [`languages/xx/levels/a1/content/${id}.json`, "{ not json"]),
+    );
+
+    const issues = await issuesOf({ ...validTree("xx"), ...broken });
+
+    expect(issues.map((i) => i.location)).toEqual(
+      MANY.map((id) => `languages/xx/levels/a1/content/${id}.json`),
+    );
+  });
+
   it("does not carry file-format fields (schemaVersion) into the catalog", async () => {
     const result = await load(validTree());
 

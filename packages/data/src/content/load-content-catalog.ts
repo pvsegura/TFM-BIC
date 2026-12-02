@@ -30,6 +30,10 @@ import type { ContentIssue } from "./content-validation.error.js";
  * (or malicious) huge file is rejected before it is read into memory. */
 export const MAX_CONTENT_FILE_BYTES = 256 * 1024;
 
+/** How many files of a folder are read at once. The tree holds thousands of small files, so reading
+ * them one by one is mostly waiting; a bound keeps open files and memory low. */
+const FILES_READ_AT_ONCE = 64;
+
 export type LoadContentResult =
   { ok: true; catalog: ContentCatalog } | { ok: false; issues: ContentIssue[] };
 
@@ -282,7 +286,8 @@ async function loadPhoneticFile(
   };
 }
 
-/** Reads every `.json` file in one folder with `load`, in name order, handing on what is valid. */
+/** Reads every `.json` file in one folder with `load`, several at once, handing on what is valid and
+ * recording the problems in name order, whichever read ends first. */
 async function loadFolder<T>(
   directory: string,
   location: string,
@@ -291,19 +296,27 @@ async function loadFolder<T>(
   onLoaded: (loaded: T) => void,
   issues: ContentIssue[],
 ): Promise<void> {
-  const files = (await readDirectory(directory)) ?? [];
-  for (const file of files) {
-    if (!file.isFile() || !file.name.endsWith(".json")) {
-      continue;
-    }
-    const loaded = await load(
-      path.join(directory, file.name),
-      `${location}/${file.name}`,
-      { ...scope, fileName: file.name },
-      issues,
+  const files = ((await readDirectory(directory)) ?? []).filter(
+    (file) => file.isFile() && file.name.endsWith(".json"),
+  );
+  for (let start = 0; start < files.length; start += FILES_READ_AT_ONCE) {
+    const batch = await Promise.all(
+      files.slice(start, start + FILES_READ_AT_ONCE).map(async (file) => {
+        const fileIssues: ContentIssue[] = [];
+        const loaded = await load(
+          path.join(directory, file.name),
+          `${location}/${file.name}`,
+          { ...scope, fileName: file.name },
+          fileIssues,
+        );
+        return { loaded, fileIssues };
+      }),
     );
-    if (loaded) {
-      onLoaded(loaded);
+    for (const { loaded, fileIssues } of batch) {
+      issues.push(...fileIssues);
+      if (loaded) {
+        onLoaded(loaded);
+      }
     }
   }
 }

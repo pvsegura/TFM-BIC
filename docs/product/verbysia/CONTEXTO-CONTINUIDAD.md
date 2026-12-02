@@ -349,8 +349,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     con już / jeszcze nie / wcześniej / zanim, wejść / wyjść / podejść / odejść, usiąść; w → f; gorzko, chleb i sól), 36 / 36.
     Foto compartida del usuario: `b1-u1-wedding.png`.
   - Siguiente: unidad 1B «Una historia de misterio» / hilar un relato.
-  - Aviso: load-content-repositories.test.ts carga el contenido tres veces (~7 s cada una) y en la suite completa puede pasar
-    de los 30 s; aislado pasa.
+  - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
+    uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.
