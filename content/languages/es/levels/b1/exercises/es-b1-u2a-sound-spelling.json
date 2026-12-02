@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-sound-spelling",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "Uzupełnij subjuntivo i uważaj na pisownię: llegar (tú), buscar (él), empezar (la película), sacar (tú).",
+  "explanation": "Dźwięk ma zostać ten sam: gu, qu, c.",
+  "configuration": {
+    "text": "Espero que ___ bien a casa. Quiero que Pablo ___ las llaves. Ojalá ___ pronto la película. ¡Que ___ buena nota!",
+    "gaps": [
+      {
+        "accepted": ["llegues"]
+      },
+      {
+        "accepted": ["busque"]
+      },
+      {
+        "accepted": ["empiece"]
+      },
+      {
+        "accepted": ["saques"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-gap-yo-stem",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: tener (tú), hacer (nosotros), venir (vosotros), salir (él).",
+  "explanation": "Weź formę yo (tengo, hago…) i zamień -o na końcówkę z a.",
+  "configuration": {
+    "text": "¡Que ___ suerte! El profesor quiere que ___ los deberes. Espero que ___ a la fiesta. Ojalá todo ___ bien.",
+    "gaps": [
+      {
+        "accepted": ["tengas"]
+      },
+      {
+        "accepted": ["hagamos"]
+      },
+      {
+        "accepted": ["vengáis"]
+      },
+      {
+        "accepted": ["salga"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

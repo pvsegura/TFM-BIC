@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-gap-stem-change",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: encontrar (tú), encontrar (nosotros), volver (ellos), volver (vosotros).",
+  "explanation": "W nosotros i vosotros samogłoska się nie zmienia.",
+  "configuration": {
+    "text": "Ojalá ___ trabajo. Ojalá ___ mesa en el restaurante. Espero que ___ pronto. Quiero que ___ antes de las diez.",
+    "gaps": [
+      {
+        "accepted": ["encuentres"]
+      },
+      {
+        "accepted": ["encontremos"]
+      },
+      {
+        "accepted": ["vuelvan"]
+      },
+      {
+        "accepted": ["volváis"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

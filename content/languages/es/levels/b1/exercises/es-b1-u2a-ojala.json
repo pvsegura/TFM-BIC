@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-ojala",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Oby jutro było słońce!” Co wybierasz?",
+  "explanation": "Po ojalá zawsze subjuntivo: hago → haga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Ojalá haga sol mañana!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Ojalá hace sol mañana!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Ojalá hacer sol mañana!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

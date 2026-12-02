@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-usted",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Żegnasz się z sąsiadką (usted): „Miłego dnia!” Co wybierasz?",
+  "explanation": "Usted ma formę trzeciej osoby: tenga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Que tenga un buen día!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Que tengas un buen día!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Que tiene un buen día!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

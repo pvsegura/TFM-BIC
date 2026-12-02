@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-listen-aunt",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto czeka na Sofíę w Krakowie w niedzielę?",
+  "explanation": "Mi tía vive en Cracovia y quiere que comas con ella el domingo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ciocia Oli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siostra Marty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nowy szef."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

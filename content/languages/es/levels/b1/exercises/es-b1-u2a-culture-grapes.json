@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-culture-grapes",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Co Hiszpanie jedzą o północy w sylwestra?",
+  "explanation": "Jedno na każde uderzenie zegara.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwanaście winogron."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwanaście oliwek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kawałek turrónu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

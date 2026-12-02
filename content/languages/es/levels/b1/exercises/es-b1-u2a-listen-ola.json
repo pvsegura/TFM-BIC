@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-listen-ola",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego życzy Ola?",
+  "explanation": "Ojalá encuentres pronto un abrigo de verdad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby Sofía znalazła ciepły płaszcz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby Sofía pojechała na plażę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby Sofía nauczyła się polskiego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

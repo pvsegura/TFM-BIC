@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-other-person",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Chcę, żebyś przyszła na moją imprezę.” Co wybierasz?",
+  "explanation": "Dwie różne osoby: que + subjuntivo, bez para.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quiero que vengas a mi fiesta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero que vienes a mi fiesta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiero para que vengas a mi fiesta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-gap-choose",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij bezokolicznikiem albo subjuntivo: volver (yo), volver (tú), ser (yo), ser (mis hijos).",
+  "explanation": "Sprawdź, czy w obu częściach zdania chodzi o tę samą osobę.",
+  "configuration": {
+    "text": "Espero ___ pronto a casa. Espero que tú ___ pronto a casa. De pequeño quería ___ astronauta. Quiero que mis hijos ___ felices.",
+    "gaps": [
+      {
+        "accepted": ["volver"]
+      },
+      {
+        "accepted": ["vuelvas"]
+      },
+      {
+        "accepted": ["ser"]
+      },
+      {
+        "accepted": ["sean"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

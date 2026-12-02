@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-exam-wish",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Koleżanka ma jutro egzamin. Co jej powiesz?",
+  "explanation": "Salir bien znaczy tu „udać się, pójść dobrze”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Que te salga bien!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Que aproveche!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Que te mejores!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

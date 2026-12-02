@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-order-aunt",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Moja ciocia chce, żebyś zjadła z nią obiad.",
+  "explanation": "Osoba, querer, que i subjuntivo.",
+  "configuration": {
+    "items": ["Mi tía", "quiere", "que", "comas", "con ella."],
+    "joiner": " "
+  }
+}

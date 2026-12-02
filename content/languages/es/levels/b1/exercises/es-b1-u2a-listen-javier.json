@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-listen-javier",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego Javier nie napisał, choć naprawdę tego chce?",
+  "explanation": "La verdad, yo quiero que vuelvas pronto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby Sofía szybko wróciła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby Sofía miała szczęście."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby Sofía znalazła przyjaciół."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-gap-irregular",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: ser (tú), estar (vosotros), ir (3. osoba), haber (3. osoba).",
+  "explanation": "To czasowniki, których rdzeń nie wynika z formy yo.",
+  "configuration": {
+    "text": "Quiero que ___ feliz. Espero que ___ todos bien. ¡Que te ___ bien en el trabajo! Ojalá ___ entradas para el concierto.",
+    "gaps": [
+      {
+        "accepted": ["seas"]
+      },
+      {
+        "accepted": ["estéis"]
+      },
+      {
+        "accepted": ["vaya"]
+      },
+      {
+        "accepted": ["haya"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

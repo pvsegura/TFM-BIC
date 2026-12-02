@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-gap-regular",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 10,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: hablar (tú), comer (nosotros), vivir (ellos), trabajar (él).",
+  "explanation": "-ar dostaje e, a -er i -ir dostają a.",
+  "configuration": {
+    "text": "Quiero que ___ con ella. Mi abuela quiere que ___ más. Espero que ___ cerca de aquí. Ojalá Dani no ___ el sábado.",
+    "gaps": [
+      {
+        "accepted": ["hables"]
+      },
+      {
+        "accepted": ["comamos"]
+      },
+      {
+        "accepted": ["vivan"]
+      },
+      {
+        "accepted": ["trabaje"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

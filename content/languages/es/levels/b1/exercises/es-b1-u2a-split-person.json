@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-split-person",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 28,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zmień osobę w drugiej części na tú: Espero llegar a tiempo.",
+  "explanation": "Nowa osoba wymaga que i subjuntivo; pamiętaj o gu.",
+  "configuration": {
+    "acceptedAnswers": ["Espero que llegues a tiempo.", "Espero que tú llegues a tiempo."],
+    "caseSensitive": false
+  }
+}

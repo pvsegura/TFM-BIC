@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-gap-vocab",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: brindis, menos, olvides, agradezco.",
+  "explanation": "Toast, tęsknota, pamięć i wdzięczność.",
+  "configuration": {
+    "text": "Quiero hacer un ___ por los novios. Echo de ___ a mi familia. ¡Que no te ___ de escribirme! Te ___ mucho tu ayuda.",
+    "gaps": [
+      {
+        "accepted": ["brindis"]
+      },
+      {
+        "accepted": ["menos"]
+      },
+      {
+        "accepted": ["olvides"]
+      },
+      {
+        "accepted": ["agradezco"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

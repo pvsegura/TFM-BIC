@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-translate-rain",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Oby nie padało! (llover → llueva)",
+  "explanation": "No stoi między ojalá a czasownikiem.",
+  "configuration": {
+    "acceptedAnswers": ["¡Ojalá no llueva!", "Ojalá no llueva.", "¡Ojalá que no llueva!"],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-write-toast",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Napisz krótki toast na ślub albo urodziny bliskiej osoby.",
+  "explanation": "Sprawdź: zwrot do gości, jedno wspomnienie w czasach przeszłych, życzenia w subjuntivo, zakończenie ¡Por…!",
+  "configuration": {
+    "modelAnswer": "¡Un momento, por favor! Conocí a Laura hace diez años, el primer día de universidad. Ella había perdido la mochila y yo había perdido el autobús. Desde entonces hemos reído mucho juntas. Laura, Pablo: os deseo una vida larga y divertida. Que seáis muy felices, que viajéis mucho y que siempre tengáis tiempo para los amigos. ¡Por los novios!",
+    "checklist": ["zwrot do gości", "wspomnienie", "życzenia w subjuntivo", "zakończenie toastu"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}

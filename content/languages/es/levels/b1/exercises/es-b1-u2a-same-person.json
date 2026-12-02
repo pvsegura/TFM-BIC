@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-same-person",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Mam nadzieję, że zdam egzamin.” (o sobie) Co wybierasz?",
+  "explanation": "Osoba się nie zmienia, więc que nie jest potrzebne.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Espero aprobar el examen."
+      },
+      {
+        "id": "opt-b",
+        "text": "Espero que apruebo el examen."
+      },
+      {
+        "id": "opt-c",
+        "text": "Espero que apruebes el examen."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

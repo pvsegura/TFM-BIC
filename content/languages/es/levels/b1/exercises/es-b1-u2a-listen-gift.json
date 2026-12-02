@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-listen-gift",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co przyjaciele dają Sofíi?",
+  "explanation": "Son deseos. Queremos que abras uno cada domingo en Cracovia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pudełko z życzeniami, po jednym na każdą niedzielę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Płaszcz na zimę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilet na samolot w marcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

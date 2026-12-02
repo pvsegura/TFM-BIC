@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2a-translate-happy",
+  "lessonId": "es-b1-unit-2-wishes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Mam nadzieję, że jesteście szczęśliwi. (vosotros, ser)",
+  "explanation": "Esperar que + subjuntivo czasownika ser.",
+  "configuration": {
+    "acceptedAnswers": ["Espero que seáis felices."],
+    "caseSensitive": false
+  }
+}
