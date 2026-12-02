@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-listen-notice",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy Piotr zrozumiał, że jest na złym weselu?",
+  "explanation": "Entraron los novios. ¡Y el novio no era Dani!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy zobaczył pana młodego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy zadzwonił Dani."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy kelner zapytał go o nazwisko."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

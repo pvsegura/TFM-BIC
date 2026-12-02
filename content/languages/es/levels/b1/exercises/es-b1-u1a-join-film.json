@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-join-film",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Połącz zdania, zacznij od Cuando llegué: La película empezó a las ocho. Yo llegué a las ocho y diez. (użyj ya)",
+  "explanation": "Film zaczął się wcześniej: empezar w pluscuamperfecto.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Cuando llegué, la película ya había empezado.",
+      "Cuando llegué, ya había empezado la película."
+    ],
+    "caseSensitive": false
+  }
+}

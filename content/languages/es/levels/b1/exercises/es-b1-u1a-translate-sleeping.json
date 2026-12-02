@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-translate-sleeping",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Spałem, kiedy zadzwoniłaś.",
+  "explanation": "Czynność w trakcie + jedno wydarzenie.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Estaba durmiendo cuando llamaste.",
+      "Estaba durmiendo cuando me llamaste.",
+      "Dormía cuando llamaste.",
+      "Dormía cuando me llamaste.",
+      "Cuando llamaste, estaba durmiendo.",
+      "Cuando me llamaste, estaba durmiendo."
+    ],
+    "caseSensitive": false
+  }
+}

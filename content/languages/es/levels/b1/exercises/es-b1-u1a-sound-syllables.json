@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-sound-syllables",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab ma había?",
+  "explanation": "Tylda na í rozdziela samogłoski.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cztery."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

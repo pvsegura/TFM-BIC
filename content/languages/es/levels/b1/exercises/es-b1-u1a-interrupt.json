@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-interrupt",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "Wybierz poprawne zdanie.",
+  "explanation": "Trwającą czynność przerywa jedno krótkie wydarzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me estaba duchando cuando sonó el teléfono."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me duché cuando sonaba el teléfono de repente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me había duchado cuando estaba sonando de repente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

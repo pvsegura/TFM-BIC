@@ -36,7 +36,7 @@ Al final del reto el alumno puede participar en una conversación **básica y gu
 | 11  | La salud                   | Decir qué te duele, en la farmacia                | Doler, tener + sensaciones                       | Tener vs. estar             |
 | 12  | Repaso y evaluación A1     | Tarea final: organizar un fin de semana en España | Integración                                      | Todas las de A1             |
 
-## A2 — Básico (en elaboración desde 2026-11-29)
+## A2 — Básico (completo y publicado el 2026-12-01)
 
 Pasado reciente y biografía (pretérito perfecto vs. indefinido), recuerdos de la infancia (imperfecto), viajes y
 alojamiento, trabajo y estudios, pronombres de objeto directo e indirecto, la «a» personal, comparativos y
@@ -82,11 +82,45 @@ Mismos temas y situaciones que el curso de español, con la progresión gramatic
 | 11  | Quejas; favores y permiso       | Condicional (mógłby pan…?, chciałbym), za dużo / za mało                     |
 | 12  | Tarea final y examen A2         | Integración — repaso 10–12                                                   |
 
-## B1 — Intermedio (planificado)
+## B1 — Intermedio (en elaboración desde 2026-12-02)
 
-Contraste de pasados en narraciones, subjuntivo presente (deseos, consejos, emociones), opinión y argumento,
-condicional, estilo indirecto básico, cartas y correos formales, vivir y trabajar en España (trámites, alquiler,
-entrevista), medios y actualidad, tarea final.
+Ids `es-b1-unit-{n}-*` y `order` = 10·n (A) y 10·n + 5 (B), en `content/languages/es/levels/b1`. El subjuntivo y el
+imperativo negativo no aparecen antes de la unidad en que se enseñan (salvo fórmulas fijas como «¡no me digas!»).
+
+| #   | Lección A                                  | Lección B                                        | Gramática en contexto                                                           | Matriz PL→ES                                       |
+| --- | ------------------------------------------ | ------------------------------------------------ | ------------------------------------------------------------------------------- | -------------------------------------------------- |
+| 1   | ¡No os lo vais a creer! — contar anécdotas | Una historia de misterio — hilar un relato       | Pluscuamperfecto; los tres pasados juntos; estaba + gerundio; iba a + inf.      | Sin pluscuamperfecto en polaco: «już» + perfectivo |
+| 2   | ¡Que te vaya bien! — deseos                | Cuando sea mayor… — sueños y proyectos           | Subjuntivo presente (querer / esperar que, ojalá); cuando + subjuntivo          | «Żeby» + pasado; «kiedy» + futuro                  |
+| 3   | Te recomiendo que… — consejos              | No lo hagas — normas y advertencias              | Recomendar / es mejor que + subjuntivo; imperativo negativo — repaso 1–3        | «Nie» + imperfectivo                               |
+| 4   | Me alegro de que estés aquí — emociones    | Nos llevamos bien — relaciones y carácter        | Me alegra / molesta que + subjuntivo; caer, llevarse, parecerse; ser / estar    | «Cieszę się, że» + indicativo                      |
+| 5   | No creo que sea verdad — opinar            | Por un lado… — debatir                           | Creo que / no creo que; es verdad que / es lógico que; conectores de argumento  | «Nie sądzę, żeby»                                  |
+| 6   | ¿Qué harías tú? — situaciones imaginarias  | ¿Dónde estará? — suposiciones                    | Condicional simple; futuro de probabilidad; quizás / a lo mejor — repaso 4–6    | «Pewnie», «chyba» en lugar de un tiempo            |
+| 7   | Me ha dicho que… — transmitir mensajes     | Me preguntó si… — contar una conversación        | Estilo indirecto en presente y en pasado; peticiones con que + subjuntivo       | En polaco el tiempo no cambia                      |
+| 8   | Estimada señora: — correos formales        | Una reclamación por escrito                      | Registro formal; para que, antes de que, sin que + subjuntivo                   | «Żeby», «zanim»                                    |
+| 9   | Busco un piso que tenga… — alquilar        | Papeles y trámites                               | Relativas con indicativo / subjuntivo; se pasivo e impersonal — repaso 7–9      | «Który» en todos los casos                         |
+| 10  | La entrevista de trabajo                   | Empezar de nuevo — cambios de vida               | Perífrasis: acabar de, dejar de, volver a, seguir + gerundio; hace… que / desde | El aspecto y los prefijos polacos                  |
+| 11  | ¿Has visto las noticias?                   | Lo que me preocupa — actualidad y medio ambiente | Pasiva con ser y con se; lo que, donde, quien; porcentajes                      | «Został» + participio; formas en -no / -to         |
+| 12  | Tarea final: un reportaje sobre tu ciudad  | Examen B1                                        | Integración — repaso 10–12                                                      | Todas las de B1                                    |
+
+### Polaco para hispanohablantes (pl-es) — B1
+
+Mismos temas y situaciones, con la progresión propia del polaco. Ids `pl-es-b1-unit-{n}-*`, `order` = 1000 + 10·n (A)
+y + 5 (B), en `content/languages/pl/levels/b1` (conviven con las 9 lecciones antiguas explicadas en inglés).
+
+| #   | Tema                             | Gramática en contexto                                                              |
+| --- | -------------------------------- | ---------------------------------------------------------------------------------- |
+| 1   | Anécdotas; hilar un relato       | Aspecto en la narración, anterioridad con już / wcześniej, wejść / wyjść / podejść |
+| 2   | Deseos; sueños                   | Chcę, żeby…; oby; życzyć + dativo + genitivo; kiedy / jak tylko + futuro           |
+| 3   | Consejos; normas — repaso 1–3    | Radzić, żeby…; warto, należy, nie wolno; imperativo negativo y aspecto             |
+| 4   | Emociones; relaciones            | Cieszyć się z / że, bać się + genitivo, tęsknić za; siebie, się, sobie; carácter   |
+| 5   | Opinar; debatir                  | Uważam, że / nie sądzę, żeby; conectores; plural masculino personal                |
+| 6   | Hipótesis; suposiciones — repaso | Gdyby + condicional; pewnie, chyba, musi być                                       |
+| 7   | Transmitir mensajes              | Mowa zależna: powiedział, że; zapytał, czy; poprosił, żeby                         |
+| 8   | Correos formales; reclamaciones  | Registro oficial, sustantivos verbales (-anie, -enie), w związku z, zanim          |
+| 9   | Alquiler; trámites — repaso 7–9  | Który en todos los casos; declinación del plural; formas impersonales              |
+| 10  | Entrevista; cambios de vida      | Prefijos y aspecto (przestać, zacząć, skończyć), participios en -ąc                |
+| 11  | Noticias; medio ambiente         | Pasiva con być / zostać, formas en -no / -to; porcentajes y números                |
+| 12  | Tarea final y examen B1          | Integración — repaso 10–12                                                         |
 
 ## B2 — Intermedio alto (planificado)
 

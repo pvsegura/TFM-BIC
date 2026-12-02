@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-listen-order",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 7,
+    "phase": "perceive",
+    "lines": 1
+  },
+  "prompt": "Ułóż wydarzenia w kolejności, w jakiej naprawdę nastąpiły.",
+  "explanation": "Opowieść cofa się w czasie, ale fakty mają jedną kolejność.",
+  "configuration": {
+    "items": [
+      "Termina la ceremonia.",
+      "Piotr llega al hotel.",
+      "Piotr come el primer plato.",
+      "Entran los novios.",
+      "Piotr encuentra a Dani."
+    ],
+    "joiner": " / "
+  }
+}

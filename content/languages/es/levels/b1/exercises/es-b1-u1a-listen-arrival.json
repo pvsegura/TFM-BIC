@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-listen-arrival",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co się działo, kiedy Piotr przyjechał do hotelu?",
+  "explanation": "La ceremonia ya había terminado y los invitados estaban entrando en el salón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Goście właśnie wchodzili na salę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trwała ceremonia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Goście już wychodzili."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

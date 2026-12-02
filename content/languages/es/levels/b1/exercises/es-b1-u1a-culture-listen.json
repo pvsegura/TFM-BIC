@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-culture-listen",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Opowiadasz coś Hiszpanom, a oni co chwilę wtrącają ¡no me digas! i ¿y entonces? Co to znaczy?",
+  "explanation": "Wtrącenia pokazują zaangażowanie słuchacza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Historia ich wciągnęła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chcą zmienić temat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wierzą w ani jedno słowo i są źli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

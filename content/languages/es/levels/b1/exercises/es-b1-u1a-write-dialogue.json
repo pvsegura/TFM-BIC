@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-write-dialogue",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz dialog: kolega opowiada, jak zgubił i odzyskał portfel, a ty reagujesz co najmniej cztery razy.",
+  "explanation": "Sprawdź: reakcje pasują do treści, a opowiadający cofa się w czasie za pomocą había + imiesłów.",
+  "configuration": {
+    "modelAnswer": "— ¿Sabes qué me pasó ayer? Perdí la cartera. — ¡No me digas! ¿Dónde? — No lo sabía. Fui a pagar el café y no la tenía. — ¡Qué vergüenza! ¿Y qué hiciste? — Volví a la panadería, porque había estado allí antes. — ¿Y entonces? — La había dejado encima del mostrador y la dependienta me la había guardado. — ¡Menos mal!",
+    "checklist": ["cztery reakcje", "pluscuamperfecto", "szczęśliwe zakończenie"],
+    "minWords": 45,
+    "maxWords": 120
+  }
+}

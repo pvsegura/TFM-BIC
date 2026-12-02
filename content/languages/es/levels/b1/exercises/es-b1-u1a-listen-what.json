@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-listen-what",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co przydarzyło się Piotrowi?",
+  "explanation": "Resulta que comí en la boda de otra pareja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zjadł obiad na weselu obcych ludzi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pomylił dzień ślubu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zgubił się w drodze i wrócił do domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

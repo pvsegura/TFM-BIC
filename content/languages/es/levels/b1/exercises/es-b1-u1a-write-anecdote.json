@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-write-anecdote",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 35,
+    "phase": "express",
+    "lines": 11
+  },
+  "prompt": "Napisz anegdotę o pomyłce albo pechowym dniu (prawdziwą lub zmyśloną). Użyj wszystkich czterech czasów z lekcji.",
+  "explanation": "Sprawdź: początek (Resulta que…), tło w imperfecto, estaba + gerundio, zwrot z de repente, co najmniej dwa razy pluscuamperfecto, puenta.",
+  "configuration": {
+    "modelAnswer": "¡No os lo vais a creer! Resulta que el lunes tenía una reunión muy importante. Llovía y yo iba tarde, porque no había oído el despertador. Cuando llegué a la oficina, no había nadie. Me senté y esperé. Estaba leyendo mis notas cuando, de repente, entró la señora de la limpieza y me preguntó: «¿Qué hace usted aquí? ¡Hoy es fiesta!». Lo había olvidado completamente. Al principio me enfadé, pero al final volví a casa y dormí hasta las doce.",
+    "checklist": [
+      "wstęp i tło w imperfecto",
+      "zwrot akcji w indefinido",
+      "dwa razy pluscuamperfecto",
+      "puenta"
+    ],
+    "minWords": 70,
+    "maxWords": 150
+  }
+}

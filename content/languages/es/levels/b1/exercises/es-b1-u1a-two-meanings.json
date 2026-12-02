@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-two-meanings",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Cuando entró la novia, los invitados se levantaron. Co było najpierw?",
+  "explanation": "Dwa razy indefinido: wydarzenia idą po kolei.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Weszła panna młoda, potem goście wstali."
+      },
+      {
+        "id": "opt-b",
+        "text": "Goście wstali, potem weszła panna młoda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie da się tego ustalić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

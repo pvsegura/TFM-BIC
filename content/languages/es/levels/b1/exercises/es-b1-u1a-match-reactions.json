@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-match-reactions",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Połącz fragment historii z najlepszą reakcją.",
+  "explanation": "Reakcja zależy od tego, czy słyszysz pech, ulgę, wstyd czy przerwaną opowieść.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Perdí el móvil, pero me lo devolvieron.",
+        "right": "¡Menos mal!"
+      },
+      {
+        "left": "Llovió los siete días de mis vacaciones.",
+        "right": "¡Qué mala suerte!"
+      },
+      {
+        "left": "Llamé «mamá» a mi profesora.",
+        "right": "¡Qué vergüenza!"
+      },
+      {
+        "left": "Abrí la puerta y vi una sombra…",
+        "right": "¿Y entonces?"
+      }
+    ]
+  }
+}

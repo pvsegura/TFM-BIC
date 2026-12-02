@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-two-meanings-b",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Cuando entró la novia, los invitados ya se habían levantado. Co było najpierw?",
+  "explanation": "Pluscuamperfecto cofa nas do wcześniejszego zdarzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Goście wstali, potem weszła panna młoda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Weszła panna młoda, potem goście wstali."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszystko stało się w tej samej chwili."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

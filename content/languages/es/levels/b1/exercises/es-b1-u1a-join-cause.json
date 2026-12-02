@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-join-cause",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Połącz zdania za pomocą porque: Perdí el avión. Me equivoqué de puerta antes.",
+  "explanation": "Przyczyna jest wcześniejsza niż skutek.",
+  "configuration": {
+    "acceptedAnswers": ["Perdí el avión porque me había equivocado de puerta."],
+    "caseSensitive": false
+  }
+}

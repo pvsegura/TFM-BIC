@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-habia-hay",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu había znaczy „były”?",
+  "explanation": "Bezosobowe había łączy się z rzeczownikiem, a nie z imiesłowem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Había dos bodas en el hotel."
+      },
+      {
+        "id": "opt-b",
+        "text": "Había comido en el hotel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ya había salido del hotel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

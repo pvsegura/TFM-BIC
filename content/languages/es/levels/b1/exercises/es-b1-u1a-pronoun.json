@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-pronoun",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Zostawiłam go w taksówce” (parasol, zanim przyszłam). Co wybierasz?",
+  "explanation": "Zaimek stoi przed haber, a haber i imiesłów trzymają się razem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo había dejado en el taxi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Había lo dejado en el taxi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Había dejadolo en el taxi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-novios",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "Na weselu ktoś mówi: Ahí están los novios. O kim mówi?",
+  "explanation": "W dniu ślubu to słowo oznacza parę, która bierze ślub.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O młodej parze."
+      },
+      {
+        "id": "opt-b",
+        "text": "O nowych sąsiadach."
+      },
+      {
+        "id": "opt-c",
+        "text": "O wszystkich gościach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

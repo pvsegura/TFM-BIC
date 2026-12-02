@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1a-already-left",
+  "lessonId": "es-b1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Kiedy dotarliśmy na dworzec, pociąg już odjechał.” Co wybierasz?",
+  "explanation": "Odjazd był wcześniejszy niż przyjście na dworzec.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuando llegamos a la estación, el tren ya había salido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuando llegamos a la estación, el tren ya salió."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuando habíamos llegado a la estación, el tren ya salía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
