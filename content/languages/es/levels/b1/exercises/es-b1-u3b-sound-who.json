@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-sound-who",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Do ilu osób mówisz? Przeczytaj na głos i połącz.",
+  "explanation": "Akcent na końcu zdradza vosotros.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "No toques eso.",
+        "right": "do jednej osoby, na ty"
+      },
+      {
+        "left": "No toquéis eso.",
+        "right": "do kilku osób, na wy"
+      },
+      {
+        "left": "No toque eso.",
+        "right": "do jednej osoby, na usted"
+      },
+      {
+        "left": "No toquen eso.",
+        "right": "do kilku osób, na ustedes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-earlier",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Wróciłem do domu, bo zapomniałem telefonu.” Co wybierasz?",
+  "explanation": "Przyczyna jest wcześniejsza niż powrót.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Volví a casa porque había olvidado el móvil."
+      },
+      {
+        "id": "opt-b",
+        "text": "Había vuelto a casa porque olvidaba el móvil."
+      },
+      {
+        "id": "opt-c",
+        "text": "Volvía a casa porque olvidaré el móvil."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

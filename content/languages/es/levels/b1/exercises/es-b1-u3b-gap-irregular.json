@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-gap-irregular",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij zakaz (tú): hacer, decir, ir, ser.",
+  "explanation": "To formy subjuntivo z jednostki 2.",
+  "configuration": {
+    "text": "No ___ ruido, el niño duerme. No ___ mentiras. No te ___ todavía, es pronto. ¡No ___ tan pesimista!",
+    "gaps": [
+      {
+        "accepted": ["hagas"]
+      },
+      {
+        "accepted": ["digas"]
+      },
+      {
+        "accepted": ["vayas"]
+      },
+      {
+        "accepted": ["seas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

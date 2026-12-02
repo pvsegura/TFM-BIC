@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-indirect",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Nie wiem, kiedy wróci Ana.” Co wybierasz?",
+  "explanation": "Ukryte pytanie ma akcent i zwykłe futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No sé cuándo volverá Ana."
+      },
+      {
+        "id": "opt-b",
+        "text": "No sé cuando vuelva Ana."
+      },
+      {
+        "id": "opt-c",
+        "text": "No sé cuando volver Ana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

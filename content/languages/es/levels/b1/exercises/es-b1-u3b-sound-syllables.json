@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-sound-syllables",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab ma comáis?",
+  "explanation": "Á oraz i stoją razem, jak w polskim „daj”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cztery."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

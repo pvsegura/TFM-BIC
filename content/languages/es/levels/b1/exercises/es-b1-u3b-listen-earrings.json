@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-listen-earrings",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola ma nie zakładać kolczyków?",
+  "explanation": "Ten cuidado con los pendientes: le encantan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo Pepe je uwielbia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo można je zgubić na balkonie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo Pepe boi się błyszczących rzeczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

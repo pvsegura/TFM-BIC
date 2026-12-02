@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-reaction",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Kolega mówi: Perdí la cartera, pero la encontró mi vecina. Jak reagujesz?",
+  "explanation": "Historia skończyła się dobrze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Menos mal!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué vergüenza!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Que aproveche!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

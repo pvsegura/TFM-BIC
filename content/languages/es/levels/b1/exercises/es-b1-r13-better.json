@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-better",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Lepiej, żebyś nie jadł kolacji tak późno.” Co wybierasz?",
+  "explanation": "Rada dla konkretnej osoby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es mejor que no cenes tan tarde."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es mejor que no cenar tan tarde."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es mejor que no cenas tan tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-sound-stress",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w no habléis?",
+  "explanation": "Tylda pokazuje sylabę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na ostatnią sylabę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pierwszą sylabę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na no."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

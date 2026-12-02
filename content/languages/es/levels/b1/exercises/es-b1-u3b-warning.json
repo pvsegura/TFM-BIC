@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-warning",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "„Uważaj na stopień!” Co wybierasz?",
+  "explanation": "Tener cuidado łączy się z con.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Ten cuidado con el escalón!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Ten cuidado de escalón!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡No cuidado el escalón!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

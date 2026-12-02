@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-subjunctive",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij subjuntivo: venir (tú), ser (ellos), poder (nosotros), hacer (el tiempo).",
+  "explanation": "Po querer que, esperar que i ojalá.",
+  "configuration": {
+    "text": "Quiero que ___ a mi boda. Espero que ___ felices. Ojalá ___ ir juntos. Ojalá ___ buen tiempo.",
+    "gaps": [
+      {
+        "accepted": ["vengas"]
+      },
+      {
+        "accepted": ["sean"]
+      },
+      {
+        "accepted": ["podamos"]
+      },
+      {
+        "accepted": ["haga"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

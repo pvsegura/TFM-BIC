@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-read-dishes",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst Diario de una semana con Pepe: czego papuga nauczyła się od Oli?",
+  "explanation": "«¡Piotr, friega los platos!» Lo dice exactamente con mi voz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przypominać Piotrowi o zmywaniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Śpiewać polską piosenkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pytać, kto dzwoni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

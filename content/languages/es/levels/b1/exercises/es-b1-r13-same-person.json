@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-same-person",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Mam nadzieję, że cię zobaczę w sobotę.” Co wybierasz?",
+  "explanation": "Ta sama osoba w obu częściach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Espero verte el sábado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Espero que te veo el sábado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Espero te vea el sábado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-pluperfect",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij pluscuamperfecto: salir (el tren), ver (yo), romper (ellos).",
+  "explanation": "Había, habían + imiesłów; dwa z nich są nieregularne.",
+  "configuration": {
+    "text": "Cuando llegamos, el tren ya ___. Nunca ___ tanta nieve. Los niños ___ un vaso, pero no dijeron nada.",
+    "gaps": [
+      {
+        "accepted": ["había salido"]
+      },
+      {
+        "accepted": ["había visto"]
+      },
+      {
+        "accepted": ["habían roto"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

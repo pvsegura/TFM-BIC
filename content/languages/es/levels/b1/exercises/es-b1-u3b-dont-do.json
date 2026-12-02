@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-dont-do",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Nie rób tego!” (do kolegi) Co wybierasz?",
+  "explanation": "Rytm zakazu: no, zaimek, subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡No lo hagas!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡No hazlo!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡No hagaslo!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

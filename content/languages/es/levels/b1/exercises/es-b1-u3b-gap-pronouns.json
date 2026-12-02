@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-gap-pronouns",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Zabroń tego samego (tú), wpisz zaimek i czasownik: Ábrela. Dáselo. Cómelas.",
+  "explanation": "No + zaimek + subjuntivo.",
+  "configuration": {
+    "text": "No ___. No ___. No ___.",
+    "gaps": [
+      {
+        "accepted": ["la abras"]
+      },
+      {
+        "accepted": ["se lo des"]
+      },
+      {
+        "accepted": ["las comas", "te las comas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

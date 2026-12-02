@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-gap-vocab",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: cuidado, caso, prohibido, normas.",
+  "explanation": "Uwaga, posłuch, zakaz i zasady.",
+  "configuration": {
+    "text": "Ten ___ con la sopa, está muy caliente. Mi hijo nunca me hace ___. Está ___ aparcar aquí. En este edificio hay tres ___ muy claras.",
+    "gaps": [
+      {
+        "accepted": ["cuidado"]
+      },
+      {
+        "accepted": ["caso"]
+      },
+      {
+        "accepted": ["prohibido"]
+      },
+      {
+        "accepted": ["normas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

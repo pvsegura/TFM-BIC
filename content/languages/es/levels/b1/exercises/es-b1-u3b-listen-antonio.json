@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-listen-antonio",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim jest Antonio?",
+  "explanation": "El presidente de la comunidad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przewodniczącym wspólnoty mieszkańców."
+      },
+      {
+        "id": "opt-b",
+        "text": "Listonoszem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mężem Carmen."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

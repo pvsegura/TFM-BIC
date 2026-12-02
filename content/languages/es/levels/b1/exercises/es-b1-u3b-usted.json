@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-usted",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uspokajasz sąsiadkę (usted): „Proszę się nie martwić”. Co wybierasz?",
+  "explanation": "Zaimek trzeciej osoby i forma usted.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No se preocupe."
+      },
+      {
+        "id": "opt-b",
+        "text": "No te preocupes."
+      },
+      {
+        "id": "opt-c",
+        "text": "No preocúpese."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r13-linkers",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij: al, hasta que, mientras, después de.",
+  "explanation": "Dwa z nich łączą się z bezokolicznikiem.",
+  "configuration": {
+    "text": "___ cenar, jugamos a las cartas. ___ entrar en casa, oí música. ___ yo cocinaba, Marta leía. Nos quedamos allí ___ dejó de llover.",
+    "gaps": [
+      {
+        "accepted": ["Después de"]
+      },
+      {
+        "accepted": ["Al"]
+      },
+      {
+        "accepted": ["Mientras"]
+      },
+      {
+        "accepted": ["hasta que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

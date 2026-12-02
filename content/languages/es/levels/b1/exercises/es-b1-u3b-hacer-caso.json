@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-hacer-caso",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Ktoś ci dokucza, a przyjaciółka mówi: No le hagas caso. Co radzi?",
+  "explanation": "Hacer caso to zwracać na kogoś uwagę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie przejmuj się nim."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie rób mu krzywdy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wnoś sprawy do sądu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

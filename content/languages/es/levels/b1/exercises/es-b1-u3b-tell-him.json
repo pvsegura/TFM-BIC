@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-tell-him",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Nie mów mu tego.” Co wybierasz?",
+  "explanation": "Le + lo → se lo, oba przed czasownikiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No se lo digas."
+      },
+      {
+        "id": "opt-b",
+        "text": "No díselo."
+      },
+      {
+        "id": "opt-c",
+        "text": "No le lo digas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

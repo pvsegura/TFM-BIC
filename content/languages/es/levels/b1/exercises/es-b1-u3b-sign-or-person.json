@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-sign-or-person",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Dziecko biegnie po mokrej podłodze. Co do niego wołasz?",
+  "explanation": "Bezokolicznik jest na znaki, a nie do osoby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡No corras!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡No correr!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡No corre!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

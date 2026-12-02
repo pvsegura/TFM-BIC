@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 35,
+  "unit": 3,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 3B. ¡No se lo digas! — zakazy, zasady i ostrzeżenia",
+  "description": "Zabraniasz, ostrzegasz i ustalasz zasady: no lo toques, no se preocupe, no abráis la puerta, no se lo digas a nadie, ten cuidado con… Tworzysz przeczący tryb rozkazujący we wszystkich osobach, ustawiasz przy nim zaimki i rozumiesz znaki z zakazami.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Papuga, która mówi za dużo" },
+    {
+      "type": "explanation",
+      "text": "Pamiętasz Carmen, sąsiadkę, która podlewała kwiaty Oli? Teraz to ona wyjeżdża na tydzień i prosi Olę i Piotra o opiekę nad papugą. Zostawia im listę zasad. Za pierwszym razem posłuchaj, jakie są zasady i jaki sekret wychodzi na jaw. Za drugim zapisz wszystkie zakazy. Za trzecim porównaj: kiedy zaimek stoi przed czasownikiem (no le deis), a kiedy jest do niego doklejony (cállate)?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u3-parrot.png",
+      "alt": "Starsza pani z uniesionym palcem tłumaczy coś młodej kobiecie i mężczyźnie, który notuje; na oparciu krzesła siedzi kolorowa papuga z otwartym dziobem."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Carmen",
+          "text": "Gracias por quedaros con Pepe esta semana. Os he escrito unas normas.",
+          "translation": "Dziękuję, że zaopiekujecie się Pepe w tym tygodniu. Napisałam wam kilka zasad."
+        },
+        {
+          "speaker": "Ola",
+          "text": "No se preocupe, Carmen. Un loro no puede dar mucho trabajo.",
+          "translation": "Proszę się nie martwić, pani Carmen. Z papugą nie może być dużo pracy."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Primera norma: no le deis chocolate ni aguacate. Son veneno para él.",
+          "translation": "Pierwsza zasada: nie dawajcie mu czekolady ani awokado. To dla niego trucizna."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Ni chocolate ni aguacate. Apuntado.",
+          "translation": "Ani czekolady, ani awokado. Zapisane."
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Segunda: no dejéis la ventana abierta y no pongáis la jaula al sol.",
+          "translation": "Druga: nie zostawiajcie otwartego okna i nie stawiajcie klatki na słońcu."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Y puede salir de la jaula?",
+          "translation": "A może wychodzić z klatki?"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Un rato por la tarde. Pero ten cuidado con los pendientes, Ola: le encantan. No te los pongas.",
+          "translation": "Na chwilę po południu. Tylko uważaj na kolczyki, Olu: uwielbia je. Nie zakładaj ich."
+        },
+        {
+          "speaker": "Pepe",
+          "text": "¡No me toques! ¡No me toques!",
+          "translation": "Nie dotykaj mnie! Nie dotykaj mnie!"
+        },
+        { "speaker": "Piotr", "text": "¡Pero si habla!", "translation": "Przecież on mówi!" },
+        {
+          "speaker": "Carmen",
+          "text": "Demasiado. Tercera norma, y la más importante: no contéis secretos delante de él. Lo repite todo.",
+          "translation": "Za dużo. Trzecia zasada, najważniejsza: nie opowiadajcie przy nim sekretów. Wszystko powtarza."
+        },
+        { "speaker": "Ola", "text": "¿Todo?", "translation": "Wszystko?" },
+        {
+          "speaker": "Pepe",
+          "text": "¡No se lo digas a Antonio! ¡No se lo digas a Antonio!",
+          "translation": "Nie mów tego Antoniowi! Nie mów tego Antoniowi!"
+        },
+        { "speaker": "Piotr", "text": "¿Quién es Antonio?", "translation": "Kto to jest Antonio?" },
+        {
+          "speaker": "Carmen",
+          "text": "El presidente de la comunidad. No le hagáis caso al loro.",
+          "translation": "Przewodniczący wspólnoty. Nie zwracajcie uwagi na papugę."
+        },
+        {
+          "speaker": "Pepe",
+          "text": "¡Carmen rompió la maceta! ¡Carmen rompió la maceta!",
+          "translation": "Carmen stłukła doniczkę! Carmen stłukła doniczkę!"
+        },
+        { "speaker": "Carmen", "text": "¡Pepe, cállate!", "translation": "Pepe, cicho bądź!" },
+        {
+          "speaker": "Piotr",
+          "text": "¿La maceta del portal? ¡Todos creen que la rompió el cartero!",
+          "translation": "Doniczkę przy wejściu? Wszyscy myślą, że stłukł ją listonosz!"
+        },
+        {
+          "speaker": "Carmen",
+          "text": "Cuarta norma: si viene Antonio, no abráis la puerta.",
+          "translation": "Czwarta zasada: jeśli przyjdzie Antonio, nie otwierajcie drzwi."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Tranquila, Carmen. No diremos nada.",
+          "translation": "Spokojnie, pani Carmen. Nic nie powiemy."
+        },
+        {
+          "speaker": "Pepe",
+          "text": "¡No diremos nada! ¡No diremos nada!",
+          "translation": "Nic nie powiemy! Nic nie powiemy!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Zasady, znaki i ostrzeżenia" },
+    {
+      "type": "table",
+      "caption": "Zwierzę w domu i sąsiedzi",
+      "columns": ["Hiszpański", "Polski", "Hiszpański", "Polski"],
+      "rows": [
+        ["el loro", "papuga", "la norma", "zasada, przepis"],
+        ["la jaula", "klatka (dla zwierząt)", "el veneno", "trucizna"],
+        ["el portal", "wejście do budynku, brama", "romper algo", "stłuc, zepsuć coś"],
+        ["la maceta", "doniczka", "tener cuidado con", "uważać na"],
+        ["los pendientes", "kolczyki", "hacer caso a alguien", "słuchać kogoś, zważać na kogoś"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Co mówią znaki",
+      "columns": ["Znak", "Polski", "Gdzie"],
+      "rows": [
+        ["Prohibido fumar", "Zakaz palenia", "szpital, stacja benzynowa"],
+        ["Prohibido el paso", "Zakaz wstępu", "budowa, teren prywatny"],
+        ["No tocar", "Nie dotykać", "muzeum"],
+        ["No molestar", "Nie przeszkadzać", "drzwi pokoju hotelowego"],
+        ["No se admiten perros", "Zakaz wprowadzania psów", "sklep, restauracja"],
+        ["Cuidado con el perro", "Uwaga, zły pies", "brama domu"],
+        ["Cuidado con el escalón", "Uwaga na stopień", "sklep, zabytek"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — HACER CASO to zwracać na kogoś uwagę, słuchać się: no le hagas caso znaczy „nie przejmuj się nim, nie słuchaj go”. ¡CUIDADO! zawołane w ostatniej chwili to „uwaga!”. PROHIBIDO ma ten sam łaciński rdzeń co „prohibicja”, czyli zakaz sprzedaży alkoholu. PENDIENTES to kolczyki, bo wiszą (pender, wisieć); ale asuntos pendientes to sprawy „wiszące”, czyli niezałatwione."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Zrób to i nie rób tego: hazlo, no lo hagas"
+    },
+    {
+      "type": "explanation",
+      "text": "Po polsku do zakazu potrzebujesz „nie”. Po hiszpańsku samo no nie wystarczy: po nim zawsze stoi subjuntivo, we wszystkich osobach. Habla (mów), ale no hables (nie mów). Hablad, ale no habléis. Formy już znasz z jednostki 2, więc nie musisz uczyć się nowej odmiany. Przy usted i ustedes forma twierdząca i przecząca są takie same: hable, no hable."
+    },
+    {
+      "type": "table",
+      "caption": "Rozkaz i zakaz",
+      "columns": ["Osoba", "Twierdząco", "Przecząco", "Nieregularny: poner"],
+      "rows": [
+        ["tú", "habla, come, abre", "no hables, no comas, no abras", "pon / no pongas"],
+        ["usted", "hable, coma, abra", "no hable, no coma, no abra", "ponga / no ponga"],
+        [
+          "vosotros",
+          "hablad, comed, abrid",
+          "no habléis, no comáis, no abráis",
+          "poned / no pongáis"
+        ],
+        ["ustedes", "hablen, coman, abran", "no hablen, no coman, no abran", "pongan / no pongan"]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¡No habla! / ¡No abrid la puerta! / ¡No haz ruido!",
+      "right": "¡No hables! / ¡No abráis la puerta! / ¡No hagas ruido!",
+      "explanation": "Formy twierdzącej nie można zaprzeczyć samym no. No habla istnieje, ale znaczy „on nie mówi”."
+    },
+    {
+      "type": "explanation",
+      "text": "Zmienia się też miejsce zaimków. W rozkazie są doklejone na końcu: hazlo, dímelo, cállate. W zakazie wracają przed czasownik, zaraz po no: no lo hagas, no me lo digas, no te calles. Kolejność jest taka jak zwykle: najpierw osoba, potem rzecz, a le + lo zamienia się w se lo: no se lo digas a Antonio."
+    },
+    {
+      "type": "table",
+      "caption": "Gdzie stoi zaimek?",
+      "columns": ["Rozkaz: na końcu", "Zakaz: przed czasownikiem", "Polski"],
+      "rows": [
+        ["Hazlo.", "No lo hagas.", "Zrób to. / Nie rób tego."],
+        ["Dímelo.", "No me lo digas.", "Powiedz mi to. / Nie mów mi tego."],
+        ["Dáselo.", "No se lo des.", "Daj mu to. / Nie dawaj mu tego."],
+        ["Póntelos.", "No te los pongas.", "Załóż je. / Nie zakładaj ich."],
+        ["Sentaos.", "No os sentéis.", "Usiądźcie. / Nie siadajcie."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "¡No hazlo! / ¡No hagaslo! / ¡No digas me eso!",
+      "right": "¡No lo hagas! / ¡No me digas eso!",
+      "explanation": "W zakazie zaimek nigdy nie dokleja się do czasownika. Zapamiętaj rytm: no + zaimek + subjuntivo."
+    },
+    {
+      "type": "comparison",
+      "source": "Powiedz mu to. Nie mów mu tego.",
+      "target": "Díselo. No se lo digas.",
+      "note": "Polski zmienia aspekt (powiedz / nie mów) i przypadek (to / tego). Hiszpański zmienia tryb i miejsce zaimków."
+    },
+    {
+      "type": "explanation",
+      "text": "Zakaz ogólny, bez konkretnej osoby, wyrażasz inaczej. Está prohibido + bezokolicznik: Está prohibido fumar aquí. No se puede + bezokolicznik: No se puede aparcar en el portal. Na znakach wystarczy no + bezokolicznik: No tocar. Ale uwaga: do osoby tak nie mówimy. No correr to napis na basenie, a do dziecka powiesz ¡No corras!"
+    },
+    {
+      "type": "explanation",
+      "text": "Ostrzegasz za pomocą ten cuidado con + rzeczownik: Ten cuidado con el escalón. Przed tym, co może się przydarzyć, ostrzegasz zakazem: ¡No te caigas! (nie przewróć się!), ¡No lo pierdas! (nie zgub tego!), No te olvides de las llaves (nie zapomnij kluczy). Zakazem też pocieszasz: No te preocupes (nie martw się)."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "No abráis, no habléis: ái i éi w jednej sylabie"
+    },
+    {
+      "type": "explanation",
+      "text": "W formach vosotros akcent pada na ostatnią sylabę: no ha-BLÉIS, no co-MÁIS, no a-BRÁIS. Litery ái i éi tworzą jedną sylabę, jak w polskich słowach „daj” i „klej”: habléis brzmi [a-BLEJS]. Nie rozdzielaj ich na dwie sylaby. Dla porównania tú ma akcent wcześniej i bez tyldy: no HA-bles, no CO-mas, no A-bras."
+    },
+    {
+      "type": "table",
+      "caption": "Jedna osoba czy kilka?",
+      "columns": ["Tú", "Vosotros", "Co słychać"],
+      "rows": [
+        ["no hables", "no habléis", "akcent na ha / na bléis"],
+        ["no comas", "no comáis", "akcent na co / na máis"],
+        ["no toques", "no toquéis", "akcent na to / na quéis"],
+        ["no vayas", "no vayáis", "akcent na va / na yáis"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Zakazy, które stały się przysłowiami" },
+    {
+      "type": "reading",
+      "title": "Diario de una semana con Pepe",
+      "paragraphs": [
+        "Lunes. Carmen nos ha dejado una lista de normas en la nevera. «No le deis chocolate. No dejéis la ventana abierta. No contéis secretos.» Piotr dice que es más fácil cuidar a un bebé.",
+        "Miércoles. Pepe ha aprendido a decir «¡Piotr, friega los platos!». Lo dice exactamente con mi voz. Yo no he sido. Bueno, quizá lo he dicho un par de veces.",
+        "Viernes. Vino Antonio, el presidente de la comunidad. Habíamos decidido no abrir, pero llamó diez veces. «No os preocupéis, solo vengo a saludar», dijo. Entonces Pepe gritó: «¡No se lo digas a Antonio!». Antonio se quedó muy quieto y preguntó: «¿Y qué es lo que no me tenéis que decir?».",
+        "Domingo. Ha vuelto Carmen. Le hemos contado la visita y se ha puesto roja como un tomate. Pero Antonio ya lo sabía todo: el año pasado el loro se había quedado una semana en su casa. «No se lo digáis a Carmen», nos había pedido él. «La otra maceta la rompí yo.»"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Wiele hiszpańskich przysłów to zakazy w subjuntivo. No dejes para mañana lo que puedas hacer hoy: nie odkładaj na jutro tego, co możesz zrobić dziś.",
+        "A caballo regalado, no le mires el diente: darowanemu koniowi w zęby się nie zagląda. Mówi się tak, gdy prezent nie jest idealny.",
+        "Nunca digas de esta agua no beberé: nigdy nie mów „nigdy”, dosłownie „nigdy nie mów: tej wody pić nie będę”. Po nunca na początku zdania nie stawia się już no.",
+        "Na wielu plażach znaki informują, czego robić nie wolno: grać w piłkę, wprowadzać psów latem, używać mydła pod prysznicem. Zasady ustala gmina, więc na każdej plaży mogą być inne."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: twoja lista zasad" },
+    {
+      "type": "mission",
+      "title": "Ułóż zasady dla kogoś, kto zostaje w twoim domu",
+      "steps": [
+        "Zdecyduj, kto zostaje (kolega, dwoje znajomych, starsza ciocia) i wybierz tú, vosotros albo usted.",
+        "Napisz pięć zakazów z przeczącym trybem rozkazującym i co najmniej w trzech użyj zaimka: no la abras, no se lo des…",
+        "Dodaj trzy polecenia twierdzące i porównaj miejsce zaimków: ciérrala, dáselo…",
+        "Dodaj dwa ostrzeżenia: ten cuidado con…, no te olvides de…",
+        "Narysuj trzy znaki do mieszkania: prohibido…, no + bezokolicznik, cuidado con…",
+        "Odczytaj zasady na głos surowo, a potem łagodnie, i zakończ: no te preocupes. Przy vosotros akcentuj ostatnią sylabę."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¡No lo toques!", "translation": "Nie dotykaj tego!" },
+        { "text": "No se lo digas a nadie.", "translation": "Nie mów tego nikomu." },
+        { "text": "No abráis la puerta.", "translation": "Nie otwierajcie drzwi." },
+        { "text": "No se preocupe.", "translation": "Proszę się nie martwić." },
+        { "text": "No te olvides de las llaves.", "translation": "Nie zapomnij kluczy." },
+        { "text": "Ten cuidado con el escalón.", "translation": "Uważaj na stopień." },
+        { "text": "Está prohibido fumar aquí.", "translation": "Tu nie wolno palić." },
+        { "text": "No le hagas caso.", "translation": "Nie przejmuj się nim / nią." }
+      ],
+      "canDo": [
+        "zabronić czegoś jednej osobie i kilku osobom: no hables, no habléis, no hable",
+        "ustawić zaimki w rozkazie i w zakazie: hazlo, no lo hagas",
+        "zrozumieć i napisać znaki: prohibido…, no tocar, cuidado con…",
+        "ostrzec i uspokoić: ten cuidado con…, no te preocupes",
+        "zrozumieć przysłowia z przeczącym trybem rozkazującym",
+        "wymówić habléis i comáis z akcentem na ostatniej sylabie"
+      ]
+    }
+  ]
+}

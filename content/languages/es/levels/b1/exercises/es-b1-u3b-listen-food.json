@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3b-listen-food",
+  "lessonId": "es-b1-unit-3-rules",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego nie wolno dawać papudze?",
+  "explanation": "No le deis chocolate ni aguacate.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekolady i awokado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chleba i sera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Owoców i orzechów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
