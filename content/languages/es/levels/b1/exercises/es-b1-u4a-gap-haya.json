@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-gap-haya",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij haya, hayas, hayáis albo hayan.",
+  "explanation": "Haber w subjuntivo zgadza się z osobą po que.",
+  "configuration": {
+    "text": "Me alegro de que (tú) ___ aprobado. Siento que (ustedes) ___ esperado tanto. Me sorprende que Ana no ___ llamado. Me encanta que (vosotros) ___ venido.",
+    "gaps": [
+      {
+        "accepted": ["hayas"]
+      },
+      {
+        "accepted": ["hayan"]
+      },
+      {
+        "accepted": ["haya"]
+      },
+      {
+        "accepted": ["hayáis"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

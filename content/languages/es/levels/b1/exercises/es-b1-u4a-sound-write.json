@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-sound-write",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Wpisz haya albo allá.",
+  "explanation": "Pomyśl: forma haber czy miejsce?",
+  "configuration": {
+    "text": "Ojalá ___ sitio. Mi abuela vive ___, en la montaña. Me alegro de que ___ venido tu hermano.",
+    "gaps": [
+      {
+        "accepted": ["haya"]
+      },
+      {
+        "accepted": ["allá"]
+      },
+      {
+        "accepted": ["haya"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

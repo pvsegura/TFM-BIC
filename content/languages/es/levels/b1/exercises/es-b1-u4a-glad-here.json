@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-glad-here",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "„Cieszę się, że tu jesteś.” Co wybierasz?",
+  "explanation": "Alegrarse de que + subjuntivo, choć to fakt.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me alegro de que estés aquí."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me alegro de que estás aquí."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me alegro que aquí estar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

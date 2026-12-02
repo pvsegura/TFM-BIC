@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-culture-ninot",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Co dzieje się z ninot indultat?",
+  "explanation": "Zwiedzający głosują, żeby go ocalić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trafia do muzeum zamiast do ognia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Płonie jako pierwszy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wygrywa go burmistrz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

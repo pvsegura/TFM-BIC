@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-nervioso",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Estoy nervioso. Co to znaczy?",
+  "explanation": "O złości mówimy enfadado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem zdenerwowany, spięty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem wściekły."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem wzruszony."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

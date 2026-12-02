@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-gap-choose",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikiem esperar albo gritar: bezokolicznik czy subjuntivo?",
+  "explanation": "Sprawdź, czy osoba się zmienia.",
+  "configuration": {
+    "text": "Me molesta ___ el autobús bajo la lluvia. Me molesta que los vecinos ___ por la noche. Me da vergüenza ___ en la calle. Me preocupa que Sofía nos ___ en otra puerta.",
+    "gaps": [
+      {
+        "accepted": ["esperar"]
+      },
+      {
+        "accepted": ["griten"]
+      },
+      {
+        "accepted": ["gritar"]
+      },
+      {
+        "accepted": ["espere"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

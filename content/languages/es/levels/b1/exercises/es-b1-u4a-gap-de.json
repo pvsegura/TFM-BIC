@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-gap-de",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Wpisz de albo –, jeśli przyimek nie jest potrzebny.",
+  "explanation": "Me alegro i estoy contento potrzebują przyimka, me alegra i siento nie.",
+  "configuration": {
+    "text": "Me alegro ___ que estés bien. Me alegra ___ que estés bien. Estoy contenta ___ vivir aquí. Siento ___ que no puedas venir.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["–", "-", "—"]
+      },
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["–", "-", "—"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

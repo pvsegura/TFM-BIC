@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-read-sent",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst Un mensaje para Sofía: co stało się z wiadomością?",
+  "explanation": "Mensaje enviado a las 23:47 al grupo «Fallas con Sofía».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Javier wysłał ją przez pomyłkę do całej grupy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Javier ją skasował."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sofía nigdy jej nie przeczytała."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

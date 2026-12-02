@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-sound-pair",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Które dwa słowa brzmią w większości Hiszpanii tak samo?",
+  "explanation": "H jest nieme, a y i ll zlewają się w jeden dźwięk.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "haya i halla"
+      },
+      {
+        "id": "opt-b",
+        "text": "haya i allá"
+      },
+      {
+        "id": "opt-c",
+        "text": "allá i halla"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

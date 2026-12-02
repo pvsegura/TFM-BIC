@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-thing-person",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "„Denerwują mnie egzaminy.” Co wybierasz?",
+  "explanation": "Egzaminy są sprawcą, więc czasownik jest w liczbie mnogiej i bez się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los exámenes me ponen nervioso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Los exámenes me pongo nervioso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los exámenes se ponen nervioso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

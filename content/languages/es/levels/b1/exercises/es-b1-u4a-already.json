@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-already",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Cieszę się, że przyszłaś.” (już tu jesteś) Co wybierasz?",
+  "explanation": "Zdarzenie zakończone: haber + imiesłów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me alegro de que hayas venido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me alegro de que vengas mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me alegro de que has venido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

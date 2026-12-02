@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-listen-flowers",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Javier tłumaczy, że ma kwiaty?",
+  "explanation": "Me da vergüenza venir con las manos vacías.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Głupio mu przyjść bez niczego."
+      },
+      {
+        "id": "opt-b",
+        "text": "To prezent od Oli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kupił je dla mamy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

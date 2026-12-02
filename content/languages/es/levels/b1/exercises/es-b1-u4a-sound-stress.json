@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-sound-stress",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w hayáis?",
+  "explanation": "Tylda wskazuje sylabę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na ostatnią sylabę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pierwszą sylabę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na obie jednakowo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

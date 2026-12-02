@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-same-person",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Boję się latać samolotem.” Co wybierasz?",
+  "explanation": "Boisz się własnej czynności, więc bez que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me da miedo volar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me da miedo que vuele."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me da miedo que volar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

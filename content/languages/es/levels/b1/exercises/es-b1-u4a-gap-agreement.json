@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-gap-agreement",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij preocupar, molestar, encantar w liczbie pojedynczej albo mnogiej.",
+  "explanation": "Czasownik zgadza się z rzeczą, jak gustar; po que zawsze pojedyncza.",
+  "configuration": {
+    "text": "Me ___ los exámenes de mañana. Nos ___ el ruido de la obra. A Sofía le ___ las margaritas. Me ___ que me escribas.",
+    "gaps": [
+      {
+        "accepted": ["preocupan"]
+      },
+      {
+        "accepted": ["molesta"]
+      },
+      {
+        "accepted": ["encantan"]
+      },
+      {
+        "accepted": ["encanta"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

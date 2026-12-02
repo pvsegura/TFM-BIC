@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-listen-jealous",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Javier mówi do Kuby „za dobrze”?",
+  "explanation": "¿Y quién es ese chico que lleva tu maleta?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest zazdrosny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie rozumie, co Kuba mówi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uczy go hiszpańskiego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

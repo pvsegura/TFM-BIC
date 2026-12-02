@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-listen-cousin",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim naprawdę jest Kuba?",
+  "explanation": "Es mi primo, el hijo de mi tía de Cracovia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kuzynem Oli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chłopakiem Sofíi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szefem Sofíi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

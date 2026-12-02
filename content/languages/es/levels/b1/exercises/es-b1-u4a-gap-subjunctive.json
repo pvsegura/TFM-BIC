@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-gap-subjunctive",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: estar (tú), llegar (él), poder (vosotros), tener (ellos).",
+  "explanation": "Emocja + que → subjuntivo.",
+  "configuration": {
+    "text": "Me alegro de que ___ mejor. Me molesta que siempre ___ tarde. Siento que no ___ venir. Me preocupa que no ___ trabajo.",
+    "gaps": [
+      {
+        "accepted": ["estés"]
+      },
+      {
+        "accepted": ["llegue"]
+      },
+      {
+        "accepted": ["podáis"]
+      },
+      {
+        "accepted": ["tengan"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

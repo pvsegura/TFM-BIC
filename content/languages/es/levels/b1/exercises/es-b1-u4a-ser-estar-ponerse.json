@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-ser-estar-ponerse",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "„Marta zdenerwowała się, gdy usłyszała swoje nazwisko.” Co wybierasz?",
+  "explanation": "Nagła zmiana, a nie charakter.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Marta se puso nerviosa al oír su nombre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Marta era nerviosa al oír su nombre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Marta ponía nerviosa al oír su nombre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

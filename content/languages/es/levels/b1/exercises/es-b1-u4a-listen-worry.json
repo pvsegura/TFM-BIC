@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-listen-worry",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego na początku boi się Javier?",
+  "explanation": "Me preocupa que haya perdido el avión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że Sofía nie zdążyła na samolot."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że pomylił lotnisko."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że zapomniał kwiatów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

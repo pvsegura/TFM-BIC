@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4a-gap-dar",
+  "lessonId": "es-b1-unit-4-emotions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: miedo, vergüenza, pena.",
+  "explanation": "Strach, wstyd i żal.",
+  "configuration": {
+    "text": "Me da ___ cantar delante de la gente, me pongo rojo. Me dan ___ las arañas, siempre grito. Me da ___ que se vayan los abuelos, los echaré de menos.",
+    "gaps": [
+      {
+        "accepted": ["vergüenza"]
+      },
+      {
+        "accepted": ["miedo"]
+      },
+      {
+        "accepted": ["pena"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
