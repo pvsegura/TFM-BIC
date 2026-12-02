@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-recommend",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Radzę ci odstawić kawę.” Co wybierasz?",
+  "explanation": "Krótki zaimek jest obowiązkowy, a po que stoi subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te recomiendo que dejes el café."
+      },
+      {
+        "id": "opt-b",
+        "text": "Te recomiendo que dejas el café."
+      },
+      {
+        "id": "opt-c",
+        "text": "Recomiendo a ti que dejes el café."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

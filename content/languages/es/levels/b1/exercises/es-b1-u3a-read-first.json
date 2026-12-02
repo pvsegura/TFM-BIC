@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-read-first",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst Consultorio: co radzi Valeria, gdy ktoś prosi o przysługę?",
+  "explanation": "Es mejor que no contestes enseguida.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dać sobie czas na odpowiedź."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od razu odmówić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zgodzić się i poprosić o coś w zamian."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

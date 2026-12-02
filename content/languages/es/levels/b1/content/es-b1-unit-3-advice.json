@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 30,
+  "unit": 3,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 3A. Te recomiendo que… — rady na każdy kłopot",
+  "description": "Doradzasz znajomym i odpowiadasz na rady: te recomiendo que te tomes una tila, es mejor que dejes el café, lo mejor es que salgas a andar. Wybierasz między radą ogólną (es importante dormir) a radą dla konkretnej osoby (es importante que duermas).",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Piotr nie może spać" },
+    {
+      "type": "explanation",
+      "text": "Piotr od tygodnia prawie nie śpi. Siedzi na kanapie u Oli, a Ola i Javier prześcigają się w radach. Za pierwszym razem posłuchaj, ile rad dostaje Piotr i jak kończy się rozmowa. Za drugim zapisz, z czym Ola i Javier się nie zgadzają. Za trzecim wyłap początki rad: te recomiendo que, es mejor que, es importante que, lo mejor es que. Jaki tryb stoi po nich?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u3-advice.png",
+      "alt": "Mężczyzna śpi z otwartymi ustami na kanapie z kubkiem kawy na stoliku, a obok kobieta i mężczyzna żywo dyskutują, nie zauważając tego."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Ola",
+          "text": "Piotr, tienes muy mala cara. ¿Qué te pasa?",
+          "translation": "Piotr, bardzo źle wyglądasz. Co ci jest?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Llevo una semana sin dormir. Me acuesto a las doce y a las cuatro sigo mirando el techo.",
+          "translation": "Od tygodnia nie śpię. Kładę się o dwunastej, a o czwartej dalej patrzę w sufit."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Te recomiendo que te tomes una tila antes de acostarte.",
+          "translation": "Radzę ci wypić przed snem herbatę z lipy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Una tila? Es mejor que deje el café. ¿Cuántos tomas al día, Piotr?",
+          "translation": "Lipę? Lepiej, żeby odstawił kawę. Ile kaw dziennie pijesz, Piotr?"
+        },
+        { "speaker": "Piotr", "text": "Cuatro. O cinco.", "translation": "Cztery. Albo pięć." },
+        {
+          "speaker": "Ola",
+          "text": "¡Cinco! Es importante que no tomes café después de comer.",
+          "translation": "Pięć! Ważne, żebyś nie pił kawy po obiedzie."
+        },
+        {
+          "speaker": "Javier",
+          "text": "A mí me funciona el deporte. Te aconsejo que salgas a correr por la noche.",
+          "translation": "Na mnie działa sport. Radzę ci, żebyś biegał wieczorem."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Por la noche? ¡Pero si eso te despierta! Es mejor hacer deporte por la mañana.",
+          "translation": "Wieczorem? Przecież to rozbudza! Lepiej ćwiczyć rano."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Por la mañana no puedo ni abrir los ojos…",
+          "translation": "Rano nie mogę nawet otworzyć oczu…"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Mi abuela siempre decía: «Cuenta ovejas».",
+          "translation": "Moja babcia zawsze mówiła: „Licz owce”."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Ya lo he intentado. Llegué a dos mil trescientas.",
+          "translation": "Już próbowałem. Doszedłem do dwóch tysięcy trzystu."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Lo mejor es que dejes el móvil fuera de la habitación. La luz de la pantalla no ayuda.",
+          "translation": "Najlepiej, żebyś zostawiał telefon poza sypialnią. Światło ekranu nie pomaga."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Y te sugiero que leas algo aburrido. Yo leo las instrucciones de la lavadora.",
+          "translation": "I proponuję, żebyś czytał coś nudnego. Ja czytam instrukcję obsługi pralki."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Si no mejora, conviene que vaya al médico, ¿no crees?",
+          "translation": "Jeśli mu się nie poprawi, dobrze by było, żeby poszedł do lekarza, nie sądzisz?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Sí. Y es necesario que tenga un horario: hay que acostarse siempre a la misma hora.",
+          "translation": "Tak. I musi mieć stały rytm: trzeba kłaść się zawsze o tej samej porze."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Piotr, ¿tú qué opinas?… ¿Piotr?",
+          "translation": "Piotr, a ty co o tym myślisz?… Piotr?"
+        },
+        { "speaker": "Javier", "text": "Se ha dormido.", "translation": "Zasnął." },
+        {
+          "speaker": "Ola",
+          "text": "Pues ya sabemos qué funciona: ¡nuestros consejos son aburridísimos!",
+          "translation": "No to już wiemy, co działa: nasze rady są strasznie nudne!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Kłopoty, rady i domowe sposoby" },
+    {
+      "type": "table",
+      "caption": "Kłopot i rada",
+      "columns": ["Kłopot", "Polski", "Rada", "Polski"],
+      "rows": [
+        ["no puedo dormir", "nie mogę spać", "tomarse una tila", "wypić herbatę z lipy"],
+        [
+          "estoy agobiado/a",
+          "jestem przytłoczony/a",
+          "tomarse un descanso",
+          "zrobić sobie przerwę"
+        ],
+        ["me duele la espalda", "bolą mnie plecy", "estirarse", "rozciągać się"],
+        [
+          "discuto con mi pareja",
+          "kłócę się z partnerem",
+          "hablarlo con calma",
+          "spokojnie o tym porozmawiać"
+        ],
+        [
+          "no llego a fin de mes",
+          "nie starcza mi do pierwszego",
+          "apuntar los gastos",
+          "zapisywać wydatki"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Jak zacząć radę i jak na nią odpowiedzieć",
+      "columns": ["Rada", "Polski", "Reakcja", "Polski"],
+      "rows": [
+        [
+          "Te recomiendo que…",
+          "Polecam ci… / Radzę ci…",
+          "Buena idea, lo voy a probar.",
+          "Dobry pomysł, spróbuję."
+        ],
+        ["Te aconsejo que…", "Radzę ci…", "Ya lo he intentado.", "Już próbowałem / próbowałam."],
+        ["Te sugiero que…", "Proponuję, żebyś…", "Tienes razón.", "Masz rację."],
+        ["Lo mejor es que…", "Najlepiej, żebyś…", "Es que no puedo…", "Tylko że nie mogę…"],
+        ["Conviene que…", "Dobrze by było, żeby…", "Gracias por el consejo.", "Dzięki za radę."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — CONSEJO (rada) ma krewnego w polskim słowie „konsylium”, naradzie lekarzy. CONVENIR znaczy „być dobrym, opłacalnym w danej sytuacji”, stąd conviene que. TENER MALA CARA nie oznacza brzydkiej twarzy, tylko to, że ktoś źle wygląda, bo jest chory albo zmęczony. Uwaga na TILA: to napar z lipy, a nie ryba tilapia."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Es mejor dormir czy es mejor que duermas?"
+    },
+    {
+      "type": "explanation",
+      "text": "Recomendar, aconsejar i sugerir działają tak samo: mówisz, komu radzisz (me, te, le, nos, os, les), a po que wstawiasz subjuntivo: Te recomiendo que dejes el café, Le aconsejo que vaya al médico. Rada to nie fakt, tylko coś, co ktoś powinien dopiero zrobić. W jaki sposób odmienia się recomendar i sugerir? Recomiendo, recomiendas…, ale recomendamos; sugiero, sugieres…, ale sugerimos."
+    },
+    {
+      "type": "table",
+      "caption": "Komu radzisz i co ma zrobić",
+      "columns": ["Komu", "Początek", "Rada w subjuntivo"],
+      "rows": [
+        ["tobie", "te recomiendo que", "duermas más"],
+        ["panu / pani, jemu, jej", "le aconsejo que", "duerma más"],
+        ["wam", "os sugiero que", "durmáis más"],
+        ["państwu, im", "les recomiendo que", "duerman más"],
+        ["nam (radzi lekarz)", "el médico nos recomienda que", "durmamos más"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Wyrażenia es mejor, es importante, es necesario, es bueno, conviene i lo mejor es mają dwa warianty. Rada ogólna, dla wszystkich: bezokolicznik. Es mejor hacer deporte por la mañana (lepiej ćwiczyć rano). Rada dla konkretnej osoby: que + subjuntivo. Es mejor que hagas deporte por la mañana (lepiej, żebyś ćwiczył rano). To ta sama zasada co espero volver i espero que vuelvas."
+    },
+    {
+      "type": "table",
+      "caption": "Dla wszystkich czy dla ciebie?",
+      "columns": ["Rada ogólna", "Rada dla konkretnej osoby"],
+      "rows": [
+        ["Es importante descansar.", "Es importante que descanses."],
+        ["Es necesario tener un horario.", "Es necesario que tengas un horario."],
+        ["Conviene ir al médico.", "Conviene que vayas al médico."],
+        ["Lo mejor es hablar con ella.", "Lo mejor es que hables con ella."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Es importante que descansar más. / Te recomiendo que descansas más.",
+      "right": "Es importante descansar más. / Te recomiendo que descanses más.",
+      "explanation": "Po que nie stoi ani bezokolicznik, ani indicativo. Albo sam bezokolicznik, albo que + subjuntivo."
+    },
+    {
+      "type": "comparison",
+      "source": "Radzę ci odstawić kawę. Lepiej, żebyś nie pił kawy wieczorem.",
+      "target": "Te recomiendo que dejes el café. Es mejor que no tomes café por la noche.",
+      "note": "Po „radzę ci” polski chętnie używa bezokolicznika. Hiszpański też tak może (te recomiendo dejar el café), ale que + subjuntivo jest bardzo częste."
+    },
+    {
+      "type": "explanation",
+      "text": "Z recomendar i aconsejar możesz więc użyć bezokolicznika nawet wtedy, gdy rada jest dla konkretnej osoby, bo zaimek te już mówi, dla kogo: Te recomiendo dejar el café. Możesz też polecić rzecz: Te recomiendo este libro. Z polecaną osobą albo miejscem jest tak samo: ¿Me recomiendas un buen médico?"
+    },
+    {
+      "type": "explanation",
+      "text": "Rady mają różną siłę. Najłagodniej brzmi condicional, który znasz z A2: Yo que tú hablaría con ella, Podrías hablar con ella. Dalej te sugiero que, te recomiendo que, te aconsejo que, deberías. Mocno brzmi tienes que hablar con ella i es necesario que hables con ella. Kiedy nikt cię o radę nie prosił, zacznij od najłagodniejszej."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Recomiendo a ti que vayas al médico.",
+      "right": "Te recomiendo que vayas al médico. / A ti te recomiendo que vayas al médico.",
+      "explanation": "Krótki zaimek (te, le, os…) jest obowiązkowy. A ti możesz dodać tylko dla podkreślenia, nigdy zamiast niego."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Miękkie b i g: lavadora, abuela, agua, luego"
+    },
+    {
+      "type": "explanation",
+      "text": "Między samogłoskami hiszpańskie b, v i g są znacznie słabsze niż polskie. W lavadora wargi tylko się do siebie zbliżają i nie zamykają do końca, a powietrze płynie dalej: to coś między b a w. W agua tył języka zbliża się do podniebienia, ale go nie dotyka. Mocne b i g usłyszysz na początku wypowiedzi i po n albo m: ¡Vale!, un beso, tengo. Polskie, twarde b w abuela nie przeszkadza w zrozumieniu, ale od razu zdradza akcent."
+    },
+    {
+      "type": "table",
+      "caption": "Mocne czy miękkie?",
+      "columns": ["Mocne", "Miękkie", "Dlaczego"],
+      "rows": [
+        ["¡Vale!", "no vale", "początek / między samogłoskami"],
+        ["un beso", "dos o tres besos", "po n / po s"],
+        ["tengo", "luego", "po n / między samogłoskami"],
+        ["¡Gracias!", "muchas gracias, agua", "początek / wewnątrz wypowiedzi"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Kto, komu i co radzi" },
+    {
+      "type": "reading",
+      "title": "Consultorio: «No sé decir que no»",
+      "paragraphs": [
+        "Hola, Valeria: tengo treinta y un años y un problema: no sé decir que no. Mis compañeros me piden favores todo el día, mi hermana me deja a sus hijos los fines de semana y mi vecino usa mi coche más que yo. Estoy agobiada. ¿Qué me aconsejas? Una que siempre dice que sí.",
+        "Querida amiga: lo primero, es bueno que lo cuentes. Te recomiendo que empieces por algo pequeño. La próxima vez que alguien te pida un favor, es mejor que no contestes enseguida. Una frase como «Lo pienso y te digo algo» te da tiempo.",
+        "También te aconsejo que apuntes durante una semana todos los favores que haces. Seguro que te sorprendes. Después, elige dos que no quieras hacer más y habla con esas personas con calma. No es necesario que des muchas explicaciones: «Este fin de semana no puedo» es una frase completa.",
+        "Y lo más importante: es normal que al principio te sientas mal. Se pasa. Por cierto, sobre el coche: te sugiero que hoy mismo le pidas las llaves a tu vecino. Un abrazo, Valeria."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Hiszpanie chętnie doradzają, także nieproszeni: w kolejce, w autobusie, na placu zabaw. Zdanie Tú lo que tienes que hacer es… (musisz po prostu…) to zwykle znak troski, a nie pouczanie.",
+        "Na nerwy i bezsenność klasycznym domowym sposobem jest tila, napar z lipy, albo manzanilla, czyli rumianek. Jedno i drugie zamówisz w każdym barze, tak jak kawę.",
+        "Siesta nie jest codziennością. W badaniach prawie sześć osób na dziesięć mówi, że nigdy jej nie śpi, a codziennie robi to mniej więcej jedna na sześć.",
+        "Jeśli nie chcesz skorzystać z rady, nie mów wprost, że jest zła. Wystarczy lo tendré en cuenta (wezmę to pod uwagę) albo gracias por el consejo."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: kącik porad" },
+    {
+      "type": "mission",
+      "title": "Zostań na jeden dzień doradcą",
+      "steps": [
+        "Wymyśl albo zbierz od znajomych trzy kłopoty: ze snem, z pieniędzmi, z sąsiadem, z nauką hiszpańskiego.",
+        "Do każdego dobierz jedną radę ogólną (es mejor + bezokolicznik) i dwie osobiste (te recomiendo que…, es importante que…).",
+        "Dla jednego kłopotu ułóż trzy rady o rosnącej sile: yo que tú…, te aconsejo que…, es necesario que…",
+        "Odegraj rozmowę, w której dwoje doradców się nie zgadza, a osoba z kłopotem odpowiada: ya lo he intentado, es que…",
+        "Napisz odpowiedź do kącika porad (około 100 słów), jak Valeria.",
+        "Przeczytaj ją na głos i zmiękcz b oraz g między samogłoskami: abuela, trabajo, luego, agobiada."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Te recomiendo que dejes el café.", "translation": "Radzę ci odstawić kawę." },
+        {
+          "text": "Le aconsejo que vaya al médico.",
+          "translation": "Radzę panu / pani pójść do lekarza."
+        },
+        { "text": "Es mejor hacer deporte por la mañana.", "translation": "Lepiej ćwiczyć rano." },
+        {
+          "text": "Es importante que descanses.",
+          "translation": "Ważne, żebyś odpoczął / odpoczęła."
+        },
+        {
+          "text": "Lo mejor es que hables con ella.",
+          "translation": "Najlepiej, żebyś z nią porozmawiał / porozmawiała."
+        },
+        { "text": "Ya lo he intentado.", "translation": "Już próbowałem / próbowałam." },
+        { "text": "Lo tendré en cuenta.", "translation": "Wezmę to pod uwagę." },
+        { "text": "Tienes mala cara.", "translation": "Źle wyglądasz." }
+      ],
+      "canDo": [
+        "poradzić coś konkretnej osobie: te recomiendo que…, le aconsejo que…",
+        "sformułować radę ogólną: es mejor + bezokolicznik",
+        "wybrać między es importante descansar a es importante que descanses",
+        "dobrać siłę rady, od yo que tú… do es necesario que…",
+        "przyjąć radę albo grzecznie ją odłożyć: lo tendré en cuenta",
+        "wymówić miękkie b i g między samogłoskami"
+      ]
+    }
+  ]
+}

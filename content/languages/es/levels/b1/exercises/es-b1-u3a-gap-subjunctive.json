@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-gap-subjunctive",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: dormir (tú), ir (usted), hacer (vosotros), beber (ellos).",
+  "explanation": "Zaimek przed recomendar i aconsejar podpowiada osobę.",
+  "configuration": {
+    "text": "Te recomiendo que ___ ocho horas. Le aconsejo que ___ al médico. Os sugiero que ___ una lista. Les recomiendo que ___ más agua.",
+    "gaps": [
+      {
+        "accepted": ["duermas"]
+      },
+      {
+        "accepted": ["vaya"]
+      },
+      {
+        "accepted": ["hagáis"]
+      },
+      {
+        "accepted": ["beban"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

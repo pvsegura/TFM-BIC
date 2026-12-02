@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-listen-washing",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Javier czyta do snu?",
+  "explanation": "Yo leo las instrucciones de la lavadora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Instrukcję obsługi pralki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powieść kryminalną."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wiadomości w telefonie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

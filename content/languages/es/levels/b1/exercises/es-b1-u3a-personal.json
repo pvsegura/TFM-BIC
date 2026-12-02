@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-personal",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Lepiej, żebyś porozmawiała z nią jutro.” Co wybierasz?",
+  "explanation": "Rada dla konkretnej osoby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es mejor que hables con ella mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es mejor que hablar con ella mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es mejor que hablas con ella mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

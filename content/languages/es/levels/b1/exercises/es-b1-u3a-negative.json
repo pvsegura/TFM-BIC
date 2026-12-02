@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-negative",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "„Lepiej, żebyś nie pił kawy wieczorem.” Co wybierasz?",
+  "explanation": "Przeczenie stoi przed czasownikiem w subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es mejor que no tomes café por la noche."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es mejor que no tomas café por la noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "No es mejor que tomes café por la noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

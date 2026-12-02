@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-general",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Ważne jest, żeby dobrze spać.” (w ogóle, dla wszystkich) Co wybierasz?",
+  "explanation": "Nie ma konkretnej osoby, więc que nie jest potrzebne.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es importante dormir bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es importante que dormir bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es importante que duermes bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

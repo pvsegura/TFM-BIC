@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-listen-coffee",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola uważa za przyczynę?",
+  "explanation": "Es importante que no tomes café después de comer.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za dużo kawy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Za mało sportu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hałas u sąsiadów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

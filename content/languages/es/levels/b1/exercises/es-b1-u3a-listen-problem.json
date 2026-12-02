@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-listen-problem",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki kłopot ma Piotr?",
+  "explanation": "Me acuesto a las doce y a las cuatro sigo mirando el techo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie może zasnąć."
+      },
+      {
+        "id": "opt-b",
+        "text": "Śpi za długo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Boli go głowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

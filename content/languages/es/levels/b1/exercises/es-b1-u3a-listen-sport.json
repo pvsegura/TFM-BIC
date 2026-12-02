@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-listen-sport",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: w czym Ola i Javier się nie zgadzają?",
+  "explanation": "¿Por la noche? ¡Pero si eso te despierta!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O jakiej porze uprawiać sport."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy czytać przed snem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy iść do lekarza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

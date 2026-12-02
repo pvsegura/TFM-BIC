@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-match-strength",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Połącz radę z jej siłą.",
+  "explanation": "Condicional łagodzi, tener que naciska.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Podrías ir al médico.",
+        "right": "łagodna propozycja"
+      },
+      {
+        "left": "Te aconsejo que vayas al médico.",
+        "right": "wyraźna rada"
+      },
+      {
+        "left": "Tienes que ir al médico.",
+        "right": "niemal polecenie"
+      },
+      {
+        "left": "¿Me recomiendas un médico?",
+        "right": "prośba o polecenie kogoś"
+      }
+    ]
+  }
+}

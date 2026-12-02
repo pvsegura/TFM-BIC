@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-culture-siesta",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Ilu Hiszpanów mówi w badaniach, że nigdy nie śpi w porze siesty?",
+  "explanation": "Stereotyp nie zgadza się z liczbami.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prawie sześciu na dziesięciu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeden na dziesięciu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Prawie nikt."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

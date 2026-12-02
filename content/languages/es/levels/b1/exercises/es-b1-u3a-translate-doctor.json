@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-translate-doctor",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku (usted): Radzę pani pójść do lekarza. (użyj aconsejar)",
+  "explanation": "Le + aconsejo; ir w subjuntivo albo w bezokoliczniku.",
+  "configuration": {
+    "acceptedAnswers": ["Le aconsejo que vaya al médico.", "Le aconsejo ir al médico."],
+    "caseSensitive": false
+  }
+}

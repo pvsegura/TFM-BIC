@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-gap-vocab",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: agobiada, descanso, gastos, cara.",
+  "explanation": "Przytłoczenie, przerwa, wydatki i wygląd.",
+  "configuration": {
+    "text": "Tengo demasiado trabajo, estoy ___. Necesitas tomarte un ___. Cada noche apunto mis ___. Tienes mala ___, ¿estás enfermo?",
+    "gaps": [
+      {
+        "accepted": ["agobiada"]
+      },
+      {
+        "accepted": ["descanso"]
+      },
+      {
+        "accepted": ["gastos"]
+      },
+      {
+        "accepted": ["cara"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

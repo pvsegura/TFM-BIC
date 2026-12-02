@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-gap-pronouns",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij zaimkiem: te, le, os, nos.",
+  "explanation": "Spójrz na osobę czasownika po que.",
+  "configuration": {
+    "text": "___ recomiendo que descanses. ___ aconsejo que hable con su jefe, señora. ___ sugiero que salgáis antes. El médico ___ recomienda que comamos más fruta.",
+    "gaps": [
+      {
+        "accepted": ["Te"]
+      },
+      {
+        "accepted": ["Le"]
+      },
+      {
+        "accepted": ["Os"]
+      },
+      {
+        "accepted": ["nos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

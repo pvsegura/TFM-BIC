@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-force",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "Nowa koleżanka nie prosiła cię o radę. Która forma jest najłagodniejsza?",
+  "explanation": "Condicional niczego nie narzuca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Yo que tú hablaría con ella."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tienes que hablar con ella."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es necesario que hables con ella."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

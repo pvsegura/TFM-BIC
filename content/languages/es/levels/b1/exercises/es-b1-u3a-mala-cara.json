@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-mala-cara",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Kolega mówi ci: Tienes mala cara. Co ma na myśli?",
+  "explanation": "Mowa o zmęczeniu albo chorobie, nie o urodzie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Źle wyglądasz, co ci jest?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Masz brzydką twarz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jesteś niemiły."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

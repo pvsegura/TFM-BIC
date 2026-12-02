@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u3a-write-dialogue",
+  "lessonId": "es-b1-unit-3-advice",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz dialog: ktoś narzeka, że nie starcza mu do pierwszego, a dwoje przyjaciół daje sprzeczne rady.",
+  "explanation": "Sprawdź: te recomiendo que…, es mejor que…, reakcja ya lo he intentado albo es que…, zabawne zakończenie.",
+  "configuration": {
+    "modelAnswer": "— No llego a fin de mes. — Te recomiendo que apuntes todos tus gastos. — ¡Qué aburrido! Es mejor que busques otro trabajo. — Ya lo he intentado. — Entonces es importante que cocines en casa. — ¿En casa? Lo mejor es que cenes en la mía: mi madre siempre hace comida para diez. — ¡Ese consejo sí que me gusta! ¿A qué hora voy?",
+    "checklist": ["dwie sprzeczne rady", "que + subjuntivo", "reakcja na radę", "zakończenie"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}
