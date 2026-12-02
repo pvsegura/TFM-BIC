@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-gap-linkers",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: en cuanto, hasta que, mientras, cada vez que.",
+  "explanation": "Pierwsza chwila, granica końcowa, „tak długo jak” i powtarzanie.",
+  "configuration": {
+    "text": "No saldrás ___ termines los deberes. ___ sepa algo, te lo digo. ___ viva en España, comeré fruta todos los días. ___ voy a Cracovia, visito a mi tía.",
+    "gaps": [
+      {
+        "accepted": ["hasta que"]
+      },
+      {
+        "accepted": ["En cuanto", "Cuando"]
+      },
+      {
+        "accepted": ["Mientras"]
+      },
+      {
+        "accepted": ["Cada vez que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

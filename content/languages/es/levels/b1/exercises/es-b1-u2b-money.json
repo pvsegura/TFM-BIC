@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-money",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Kiedy będę miał pieniądze, kupię samochód.” Co wybierasz?",
+  "explanation": "Futuro tylko w głównej części zdania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuando tenga dinero, compraré un coche."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuando tendré dinero, compraré un coche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuando tenga dinero, compre un coche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

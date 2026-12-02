@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-indirect",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Nie wiem, kiedy przyjedzie pociąg.” Co wybierasz?",
+  "explanation": "To ukryte pytanie, a nie zdanie czasowe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No sé cuándo llegará el tren."
+      },
+      {
+        "id": "opt-b",
+        "text": "No sé cuando llegue el tren."
+      },
+      {
+        "id": "opt-c",
+        "text": "No sé cuando llegar el tren."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

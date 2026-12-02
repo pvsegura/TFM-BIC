@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-sound-tilde",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 47,
+    "phase": "sound"
+  },
+  "prompt": "Wpisz cuando albo cuándo.",
+  "explanation": "Akcent mają pytania, także ukryte.",
+  "configuration": {
+    "text": "¿___ es tu cumpleaños? Te lo diré ___ lo sepa. Nadie sabe ___ empieza la película. Siempre canto ___ cocino.",
+    "gaps": [
+      {
+        "accepted": ["Cuándo"]
+      },
+      {
+        "accepted": ["cuando"]
+      },
+      {
+        "accepted": ["cuándo"]
+      },
+      {
+        "accepted": ["cuando"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

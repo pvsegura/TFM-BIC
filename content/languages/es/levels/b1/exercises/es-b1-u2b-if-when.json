@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-if-when",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Jeśli będę miała czas, przyjdę.” (nie jestem pewna) Co wybierasz?",
+  "explanation": "Si nigdy nie łączy się z subjuntivo presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si tengo tiempo, iré."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si tenga tiempo, iré."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si tendré tiempo, iré."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

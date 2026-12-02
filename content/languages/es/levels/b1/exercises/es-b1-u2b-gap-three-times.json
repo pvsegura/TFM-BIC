@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-gap-three-times",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikiem salir (yo): teraźniejszy, indefinido albo subjuntivo.",
+  "explanation": "Szukaj wskazówek: siempre, ayer, mañana.",
+  "configuration": {
+    "text": "Siempre que ___ del trabajo tarde, ceno fuera. Ayer, cuando ___ del trabajo, llovía. Mañana, cuando ___ del trabajo, te llamaré.",
+    "gaps": [
+      {
+        "accepted": ["salgo"]
+      },
+      {
+        "accepted": ["salí"]
+      },
+      {
+        "accepted": ["salga"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

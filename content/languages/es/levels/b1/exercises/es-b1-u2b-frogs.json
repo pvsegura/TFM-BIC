@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-frogs",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "connect"
+  },
+  "prompt": "— ¿Cuándo va a limpiar Pablo su cuarto? — Cuando las ranas críen pelo. Kiedy Pablo posprząta?",
+  "explanation": "Żaby nie mają włosów i mieć nie będą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nigdy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wiosną."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bardzo szybko."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

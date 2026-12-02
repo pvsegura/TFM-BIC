@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-gap-vocab",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: carrera, ahorro, jubiló, negocio.",
+  "explanation": "Studia, oszczędzanie, emerytura i firma.",
+  "configuration": {
+    "text": "Cada mes ___ cien euros. Mi abuelo se ___ a los sesenta y cinco. Cuando termine la ___, buscaré trabajo. Mi hermana quiere montar un ___ de flores.",
+    "gaps": [
+      {
+        "accepted": ["ahorro"]
+      },
+      {
+        "accepted": ["jubiló"]
+      },
+      {
+        "accepted": ["carrera"]
+      },
+      {
+        "accepted": ["negocio"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

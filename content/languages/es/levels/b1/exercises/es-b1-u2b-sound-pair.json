@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-sound-pair",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "W którym zdaniu que wymawia się z akcentem?",
+  "explanation": "Akcent zapisany tyldą słychać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué quieres comer?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero que comas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dice que come mucho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

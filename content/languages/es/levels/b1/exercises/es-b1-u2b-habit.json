@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-habit",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "„Kiedy wracam z pracy, jestem zmęczona.” (codziennie) Co wybierasz?",
+  "explanation": "Zwyczaj to fakt, więc indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuando vuelvo del trabajo, estoy cansada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuando vuelva del trabajo, estoy cansada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuando volveré del trabajo, estaré cansada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

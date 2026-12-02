@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-match-time",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 32,
+    "phase": "structure"
+  },
+  "prompt": "Połącz zdanie z tym, o czym mówi.",
+  "explanation": "Decyduje czasownik po cuando.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Cuando llego a casa, me ducho.",
+        "right": "zwyczaj"
+      },
+      {
+        "left": "Cuando llegué a casa, me duché.",
+        "right": "jeden raz w przeszłości"
+      },
+      {
+        "left": "Cuando llegue a casa, me ducharé.",
+        "right": "przyszłość"
+      },
+      {
+        "left": "¿Cuándo llegas a casa?",
+        "right": "pytanie"
+      }
+    ]
+  }
+}

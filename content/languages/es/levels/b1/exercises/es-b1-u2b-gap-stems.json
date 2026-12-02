@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-gap-stems",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: poder (yo), dormir (nosotros), pedir (tú), sentirse (él).",
+  "explanation": "Czasowniki na -ir zmieniają samogłoskę także w nosotros.",
+  "configuration": {
+    "text": "Iré a verte en cuanto ___. Cuando ___ ocho horas, estaremos de mejor humor. Cuando ___ la cuenta, avísame. Volverá al trabajo cuando se ___ mejor.",
+    "gaps": [
+      {
+        "accepted": ["pueda"]
+      },
+      {
+        "accepted": ["durmamos"]
+      },
+      {
+        "accepted": ["pidas"]
+      },
+      {
+        "accepted": ["sienta"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-listen-keep",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Marta myśli, że nadaje się do przechowania listu?",
+  "explanation": "Siempre aparece cuando pasan veinte años.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To, co zgubi, i tak po latach się znajduje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nigdy niczego nie gubi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ma w domu sejf."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

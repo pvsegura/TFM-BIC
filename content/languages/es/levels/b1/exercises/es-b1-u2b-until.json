@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-until",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Poczekam, aż wrócisz.” Co wybierasz?",
+  "explanation": "Powrót jest w przyszłości; hasta que nie potrzebuje tu przeczenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Esperaré hasta que vuelvas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esperaré hasta que volverás."
+      },
+      {
+        "id": "opt-c",
+        "text": "Esperaré hasta vuelves."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

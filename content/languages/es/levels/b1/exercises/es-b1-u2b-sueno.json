@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-sueno",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Tengo un sueño: dar la vuelta al mundo. Co tu znaczy sueño?",
+  "explanation": "Z rodzajnikiem un i celem na przyszłość to nie potrzeba snu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Marzenie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Senność."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sen w nocy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-listen-letter",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: do kogo był adresowany list?",
+  "explanation": "A mí misma. «Querida Marta del futuro…»",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do Marty z przyszłości."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do babci Marty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do Świętego Mikołaja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

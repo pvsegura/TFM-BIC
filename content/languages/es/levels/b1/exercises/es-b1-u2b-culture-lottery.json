@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-culture-lottery",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 53,
+    "phase": "culture"
+  },
+  "prompt": "Kto śpiewa numery podczas losowania 22 grudnia?",
+  "explanation": "To tradycja szkoły San Ildefonso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzieci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Znani piosenkarze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zwycięzcy z poprzedniego roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

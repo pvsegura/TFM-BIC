@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-imperative",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Zadzwoń do mnie, jak dojedziesz.” Co wybierasz?",
+  "explanation": "W głównej części stoi tryb rozkazujący, a dojazd jest przyszły.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llámame cuando llegues."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llámame cuando llegas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llámame cuando llegarás."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

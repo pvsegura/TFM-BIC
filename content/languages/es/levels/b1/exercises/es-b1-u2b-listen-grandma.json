@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-listen-grandma",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki warunek stawia babcia?",
+  "explanation": "Vendrá a vivir conmigo cuando haya piscina.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Musi być basen."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie może być psów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dom musi być blisko morza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

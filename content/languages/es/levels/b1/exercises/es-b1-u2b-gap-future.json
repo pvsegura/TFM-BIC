@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u2b-gap-future",
+  "lessonId": "es-b1-unit-2-dreams",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: ser (yo), terminar (tú), llegar (ellos), hacer (el tiempo).",
+  "explanation": "Wszystko to jeszcze się nie wydarzyło.",
+  "configuration": {
+    "text": "Cuando ___ mayor, seré médica. Avísame cuando ___. En cuanto ___ los invitados, cenaremos. Iremos a la playa cuando ___ calor.",
+    "gaps": [
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["termines"]
+      },
+      {
+        "accepted": ["lleguen"]
+      },
+      {
+        "accepted": ["haga"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
