@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-listen-mood",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo cambia el humor de Tomek?",
+  "explanation": "De los nervios a los celos y, al final, al alivio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está nervioso, luego celoso y al final feliz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está aburrido todo el rato."
+      },
+      {
+        "id": "opt-c",
+        "text": "Empieza contento y acaba enfadado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

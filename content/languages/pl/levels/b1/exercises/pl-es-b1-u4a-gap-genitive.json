@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-gap-genitive",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Completa en genitivo: pies, egzamin, ciemność, prezent.",
+  "explanation": "Bać się va sin preposición; cieszyć się, con z.",
+  "configuration": {
+    "text": "Moja siostra boi się ___. Wszyscy boją się ___. Mały Staś boi się ___. Babcia cieszy się z ___.",
+    "gaps": [
+      {
+        "accepted": ["psa"]
+      },
+      {
+        "accepted": ["egzaminu"]
+      },
+      {
+        "accepted": ["ciemności"]
+      },
+      {
+        "accepted": ["prezentu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-culture-flowers",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué ramo llevas a una cena en Polonia?",
+  "explanation": "El número par y cierta flor recuerdan a los cementerios.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Siete tulipanes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seis rosas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cinco crisantemos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

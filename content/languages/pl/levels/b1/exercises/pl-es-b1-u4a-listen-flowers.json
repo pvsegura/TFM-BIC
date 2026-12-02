@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-listen-flowers",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo explica Tomek las flores?",
+  "explanation": "Wstyd mi przychodzić z pustymi rękami.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le da vergüenza ir sin nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Son un regalo de Javier."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las ha comprado para su madre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

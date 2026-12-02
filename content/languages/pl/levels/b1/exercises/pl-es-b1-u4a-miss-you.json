@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-miss-you",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Te echo de menos.» ¿Qué eliges?",
+  "explanation": "Za + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tęsknię za tobą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tęsknię ciebie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tęsknię o ciebie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

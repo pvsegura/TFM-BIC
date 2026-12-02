@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-gap-vocab",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: cieszę, boję, martwię, nudzę.",
+  "explanation": "Alegría, miedo, preocupación y aburrimiento.",
+  "configuration": {
+    "text": "___ się, że zdałeś egzamin! ___ się ciemności, dlatego śpię przy lampce. ___ się o dziadka, jest chory. ___ się na tym filmie, chodźmy do domu.",
+    "gaps": [
+      {
+        "accepted": ["Cieszę"]
+      },
+      {
+        "accepted": ["Boję"]
+      },
+      {
+        "accepted": ["Martwię"]
+      },
+      {
+        "accepted": ["Nudzę"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

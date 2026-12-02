@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-gap-instrumental",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Completa en instrumental: dom, mama, wy, morze.",
+  "explanation": "Tęsknić za + instrumental.",
+  "configuration": {
+    "text": "Tęsknię za ___. Dzieci tęsknią za ___. Bardzo za ___ tęsknimy. Ania tęskni za ___.",
+    "gaps": [
+      {
+        "accepted": ["domem"]
+      },
+      {
+        "accepted": ["mamą"]
+      },
+      {
+        "accepted": ["wami"]
+      },
+      {
+        "accepted": ["morzem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

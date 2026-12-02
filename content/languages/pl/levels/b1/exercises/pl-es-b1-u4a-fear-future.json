@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-fear-future",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 23,
+    "phase": "structure"
+  },
+  "prompt": "«Tengo miedo de que Ania llegue tarde mañana.» ¿Qué eliges?",
+  "explanation": "Que + subjuntivo se convierte aquí en że + futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Boję się, że Ania się jutro spóźni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Boję się, żeby Ania się jutro spóźniła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Boję się, że Ania się jutro spóźniła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

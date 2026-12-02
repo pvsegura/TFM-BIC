@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-glad-here",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Me alegro de que estés aquí.» ¿Qué eliges?",
+  "explanation": "Emoción: że + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cieszę się, że tu jesteś."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cieszę się, żebyś tu był."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cieszę się, że tu byś był."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

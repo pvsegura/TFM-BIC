@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-read-sent",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Texto Wiadomość do Ani: ¿qué pasó con el mensaje?",
+  "explanation": "Wiadomość wysłana o 23:47 do grupy „Święta z Anią”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tomek lo mandó por error a todo el grupo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tomek lo borró."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ania no lo leyó nunca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

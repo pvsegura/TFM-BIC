@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-listen-worry",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué tiene miedo Tomek al principio?",
+  "explanation": "Boję się, że spóźniła się na samolot.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De que Ania haya perdido el avión."
+      },
+      {
+        "id": "opt-b",
+        "text": "De haberse equivocado de aeropuerto."
+      },
+      {
+        "id": "opt-c",
+        "text": "De haber olvidado las flores."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

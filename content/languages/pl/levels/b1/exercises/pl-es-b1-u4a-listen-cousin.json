@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-listen-cousin",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién es en realidad Pablo?",
+  "explanation": "To mój kuzyn, syn cioci z Walencji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El primo de Javier."
+      },
+      {
+        "id": "opt-b",
+        "text": "El novio de Ania."
+      },
+      {
+        "id": "opt-c",
+        "text": "El jefe de Ania."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-culture-threshold",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Un amigo polaco te abre la puerta y no te da la mano. ¿Por qué?",
+  "explanation": "Hay una superstición sobre el umbral.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Espera a que hayas entrado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está enfadado."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Polonia nunca se da la mano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

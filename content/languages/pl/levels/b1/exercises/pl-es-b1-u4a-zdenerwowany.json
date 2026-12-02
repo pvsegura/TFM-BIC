@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-zdenerwowany",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Jestem zdenerwowana, zaraz mam egzamin. ¿Cómo está esta persona?",
+  "explanation": "La palabra lleva dentro nerw.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nerviosa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Emocionada y feliz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aburrida."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

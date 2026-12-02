@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-gap-prepositions",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa con za, o, z, na.",
+  "explanation": "Cada emoción tiene su preposición.",
+  "configuration": {
+    "text": "Tęsknię ___ Hiszpanią. Martwię się ___ ciebie. Cieszę się ___ twojej wizyty. Cieszymy się ___ wakacje. Nie złość się ___ mnie!",
+    "gaps": [
+      {
+        "accepted": ["za"]
+      },
+      {
+        "accepted": ["o"]
+      },
+      {
+        "accepted": ["z"]
+      },
+      {
+        "accepted": ["na"]
+      },
+      {
+        "accepted": ["na"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

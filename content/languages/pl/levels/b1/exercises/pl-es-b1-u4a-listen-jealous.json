@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-listen-jealous",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué le dice Tomek a Pablo «za dobrze»?",
+  "explanation": "A kim jest ten chłopak, który niesie twoją walizkę?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque está celoso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque no entiende lo que dice Pablo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque es su profesor de polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

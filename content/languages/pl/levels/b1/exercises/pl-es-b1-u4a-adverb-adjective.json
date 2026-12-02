@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-adverb-adjective",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Con dativo va un adverbio; con jestem, un adjetivo que concuerda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest mi smutno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest mi smutna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem smutno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4a-sound-how",
+  "lessonId": "pl-es-b1-unit-4-emotions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena się en una conversación normal?",
+  "explanation": "La ę final pierde la nasal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[śe], corta y sin acento."
+      },
+      {
+        "id": "opt-b",
+        "text": "[sien], con acento."
+      },
+      {
+        "id": "opt-c",
+        "text": "[sje], con acento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
