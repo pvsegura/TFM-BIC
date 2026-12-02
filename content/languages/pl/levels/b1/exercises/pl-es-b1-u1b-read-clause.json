@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-read-clause",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Pan Twardowski: ¿qué truco puso en el contrato?",
+  "explanation": "Diabeł może zabrać jego duszę tylko w Rzymie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El diablo solo podía llevarse su alma en Roma."
+      },
+      {
+        "id": "opt-b",
+        "text": "El diablo tenía que esperar cien años."
+      },
+      {
+        "id": "opt-c",
+        "text": "El contrato no valía de noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

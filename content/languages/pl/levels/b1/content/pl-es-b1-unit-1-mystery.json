@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1015,
+  "unit": 1,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 1B. Kroki w kuchni — hilar una historia con intriga",
+  "description": "Cuentas una historia de miedo y unes las frases: kiedy, gdy tylko, aż, zanim, po kolacji, następnego dnia. Dices lo que estaba a punto de pasar (już miałam zasnąć, kiedy…) y distingues duración y resultado: czytałem dwie godziny, przeczytałem w dwie godziny.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "¿Quién anda de noche por la cocina?" },
+    {
+      "type": "explanation",
+      "text": "Kasia y Javier han pasado el fin de semana en una casa de campo de los montes Bieszczady. Han vuelto sin dormir y le cuentan a Tomek por qué. Primera escucha: intenta adivinar la solución antes de que la digan. Segunda: anota qué pasó la primera noche y qué pasó la segunda. Tercera: busca las palabras que unen el relato: po kolacji, kiedy, aż, gdy tylko, następnego dnia."
+    },
+    {
+      "type": "image",
+      "asset": "b1-u1-goat.png",
+      "alt": "En una cocina rústica a oscuras, una cabra está subida a la mesa, iluminada por una linterna; en la puerta, una chica y un chico la miran sorprendidos."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Tomek",
+          "text": "No i jak było w Bieszczadach? Wyglądacie na niewyspanych.",
+          "translation": "¿Qué tal en los Bieszczady? Tenéis cara de sueño."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Bo prawie nie spaliśmy. Opowiedzieć ci straszną historię?",
+          "translation": "Es que casi no dormimos. ¿Te contamos una historia de miedo?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Jasne! Zamieniam się w słuch.",
+          "translation": "¡Venga! Soy todo oídos."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Przyjechaliśmy w piątek wieczorem. Dom stał pod samym lasem i nie było zasięgu.",
+          "translation": "Llegamos el viernes por la noche. La casa estaba justo al lado del bosque y no había cobertura."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Po kolacji rozmawialiśmy do pierwszej. Już miałam zasnąć, kiedy usłyszałam kroki w kuchni.",
+          "translation": "Después de cenar estuvimos hablando hasta la una. Estaba a punto de dormirme cuando oí unos pasos en la cocina."
+        },
+        { "speaker": "Tomek", "text": "I to nie był Javier?", "translation": "¿Y no era Javier?" },
+        {
+          "speaker": "Javier",
+          "text": "Nie, ja już spałem. Kasia mnie obudziła, zeszliśmy do kuchni… i nikogo tam nie było.",
+          "translation": "No, yo ya estaba dormido. Kasia me despertó, bajamos a la cocina… y no había nadie."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Ale chleb, który zostawiliśmy na stole, zniknął. A drzwi były zamknięte na klucz.",
+          "translation": "Pero el pan que habíamos dejado en la mesa había desaparecido. Y la puerta estaba cerrada con llave."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Ale strach! I co zrobiliście?",
+          "translation": "¡Qué miedo! ¿Y qué hicisteis?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Zamknęliśmy się w salonie i siedzieliśmy tam, aż zrobiło się jasno.",
+          "translation": "Nos encerramos en el salón y nos quedamos allí hasta que se hizo de día."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Następnego dnia mieliśmy zadzwonić do właściciela, ale dalej nie było zasięgu. Więc w nocy schowaliśmy się za drzwiami z latarką.",
+          "translation": "Al día siguiente íbamos a llamar al dueño, pero seguíamos sin cobertura. Así que por la noche nos escondimos detrás de la puerta con una linterna."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "I kroki wróciły?",
+          "translation": "¿Y volvieron los pasos?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Punktualnie o trzeciej. Czekaliśmy w ciszy i nagle znowu je usłyszeliśmy. Stuk, stuk, stuk…",
+          "translation": "A las tres en punto. Estábamos esperando en silencio y, de repente, los oímos otra vez. Toc, toc, toc…"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Gdy tylko coś weszło do kuchni, zapaliłem latarkę. I wszystko było jasne!",
+          "translation": "En cuanto algo entró en la cocina, encendí la linterna. ¡Y todo quedó claro!"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Mówcie wreszcie! Kto to był?",
+          "translation": "¡Contádmelo ya! ¿Quién era?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Koza! Stała na stole i jadła nasz ser.",
+          "translation": "¡Una cabra! Estaba encima de la mesa comiéndose nuestro queso."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Koza? A którędy weszła?",
+          "translation": "¿Una cabra? ¿Y por dónde había entrado?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Przez małe drzwiczki za stertą drewna. Wcześniej ich nie zauważyliśmy.",
+          "translation": "Por una puertecita que había detrás de la leña. Antes no la habíamos visto."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "W niedzielę przyjechał właściciel i wszystko nam wyjaśnił. Dawniej w tej kuchni była obora i koza się tam urodziła.",
+          "translation": "El domingo vino el dueño y nos lo explicó todo. Antes, la cocina era un establo, y la cabra había nacido allí."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Czyli to my byliśmy intruzami.",
+          "translation": "O sea, que los intrusos éramos nosotros."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "La noche, el miedo y las palabras que unen"
+    },
+    {
+      "type": "table",
+      "caption": "Casa de campo y noche de miedo",
+      "columns": ["Polaco", "Español", "Polaco", "Español"],
+      "rows": [
+        ["właściciel / właścicielka", "dueño / dueña", "kroki", "pasos"],
+        ["zasięg", "cobertura", "hałas", "ruido"],
+        ["sterta drewna", "montón de leña", "latarka", "linterna"],
+        ["obora", "establo", "intruz", "intruso"],
+        ["robi się jasno / ciemno", "se hace de día / de noche", "schować się", "esconderse"],
+        ["zniknąć", "desaparecer", "zamknąć się", "encerrarse"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Cuándo pasó cada cosa",
+      "columns": ["Polaco", "Español", "Ejemplo"],
+      "rows": [
+        ["kiedy / gdy", "cuando, mientras", "Kiedy czekaliśmy, padał deszcz."],
+        ["gdy tylko / jak tylko", "en cuanto", "Gdy tylko wszedł, zapaliłem latarkę."],
+        ["aż", "hasta que", "Siedzieliśmy tam, aż zrobiło się jasno."],
+        ["zanim", "antes de (que)", "Zanim zasnęłam, usłyszałam kroki."],
+        ["po + locativo", "después de", "Po kolacji długo rozmawialiśmy."],
+        ["przed + instrumental", "antes de", "Przed kolacją poszliśmy na spacer."],
+        ["następnego dnia", "al día siguiente", "Następnego dnia przyjechał właściciel."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Relaciona y recuerda — ZAMIENIAĆ SIĘ W SŁUCH es «convertirse en oído»: nuestro «soy todo oídos». KROK es «paso», y lo tienes dentro de przekroczyć (cruzar, traspasar). STUK imita el golpe y da el verbo stukać (dar golpecitos). ZASIĘG viene de sięgać (alcanzar): es hasta donde llega la señal. Y drzwi (puerta) solo existe en plural, así que su diminutivo drzwiczki también: małe drzwiczki, una puertecita."
+    },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Duración, resultado y lo que iba a pasar"
+    },
+    {
+      "type": "explanation",
+      "text": "El español distingue «estaba hablando» de «estuve hablando hasta la una». El polaco usa el imperfectivo para las dos cosas, porque le interesa el proceso: Rozmawialiśmy, kiedy usłyszałam kroki; Rozmawialiśmy do pierwszej. La duración se dice con acusativo sin preposición o con przez: czekałem dwie godziny, czekałem przez dwie godziny. El perfectivo aparece cuando importa el resultado."
+    },
+    {
+      "type": "table",
+      "caption": "¿Cuánto duró o en cuánto tiempo se terminó?",
+      "columns": ["Imperfectivo: duración", "Perfectivo: resultado", "Qué dice"],
+      "rows": [
+        [
+          "Czytałem książkę dwie godziny.",
+          "Przeczytałem książkę w dwie godziny.",
+          "estuve leyendo / la terminé"
+        ],
+        [
+          "Pisała list cały wieczór.",
+          "Napisała list w pół godziny.",
+          "estuvo escribiendo / lo escribió"
+        ],
+        [
+          "Gotowaliśmy obiad do drugiej.",
+          "Ugotowaliśmy obiad w godzinę.",
+          "estuvimos cocinando / quedó hecha"
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Przeczytałem tę książkę dwie godziny i nie skończyłem.",
+      "right": "Czytałem tę książkę dwie godziny i nie skończyłem.",
+      "explanation": "Przeczytałem significa que llegaste al final. Si solo dices cuánto tiempo estuviste leyendo, usa el imperfectivo."
+    },
+    {
+      "type": "explanation",
+      "text": "Para lo que iba a pasar, el polaco usa mieć en pasado + infinitivo. Mieliśmy zadzwonić, ale nie było zasięgu: era el plan, y no se cumplió. Con już delante y kiedy detrás, es el último instante antes de algo: Już miałam zasnąć, kiedy usłyszałam kroki. El infinitivo suele ser perfectivo, porque hablas de un hecho completo que no llegó a ocurrir."
+    },
+    {
+      "type": "comparison",
+      "source": "Estaba a punto de dormirme cuando oí unos pasos. Íbamos a llamar, pero no había cobertura.",
+      "target": "Już miałam zasnąć, kiedy usłyszałam kroki. Mieliśmy zadzwonić, ale nie było zasięgu.",
+      "note": "Dos expresiones españolas, un solo verbo polaco: mieć en pasado + infinitivo. Już marca el último instante."
+    },
+    {
+      "type": "explanation",
+      "text": "Aż y gdy tylko señalan un momento concreto, así que en pasado van con perfectivo: aż zrobiło się jasno, gdy tylko weszła. Zanim también lleva verbo conjugado, aunque la persona sea la misma: Zanim wyszłam, zamknęłam okno (antes de salir, cerré la ventana). Con un sustantivo es más corto: po kolacji, po pracy, przed obiadem, przed snem."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Po zjeść kolację poszliśmy na spacer. / Przed wyjść zamknęłam okno.",
+      "right": "Po kolacji poszliśmy na spacer. / Zanim wyszłam, zamknęłam okno.",
+      "explanation": "En polaco no hay infinitivo después de po o przed. Usa un sustantivo (po kolacji) o una frase con kiedy o zanim y el verbo conjugado."
+    },
+    {
+      "type": "explanation",
+      "text": "También puedes unir frases con który (que), precedido siempre de coma: Chleb, który zostawiliśmy na stole, zniknął. Concuerda en género y número con el sustantivo: chleb, który…; lampa, która…; drzwi, które… De momento úsalo como aquí, en nominativo o en acusativo de cosa (lampa, którą kupiłam); los demás casos llegan en la unidad 9."
+    },
+    { "type": "section", "phase": "sound", "title": "Ruidos de miedo: skrz, krz, str, zgrz" },
+    {
+      "type": "explanation",
+      "text": "Las palabras polacas de miedo suenan a miedo: skrzypieć (chirriar), krzyk (grito), strach (miedo), zgrzyt (chirrido de metal). Después de k, la rz pierde la voz y suena sz: krzyk [kszyk], skrzypieć [skszypieć]. Después de g conserva la voz: zgrzyt [zgżyt]. No metas vocales en medio ni una e delante de s: strach [strach], no [estrach]. Practica despacio, añadiendo una consonante cada vez: szy, kszy, skszy."
+    },
+    {
+      "type": "table",
+      "caption": "Así suena",
+      "columns": ["Palabra", "Suena", "Significado"],
+      "rows": [
+        ["krzyk", "[kszyk]", "grito"],
+        ["skrzypieć", "[skszypieć]", "chirriar (una puerta, el suelo)"],
+        ["zgrzyt", "[zgżyt]", "chirrido metálico"],
+        ["strach", "[strach]", "miedo"],
+        ["szept", "[szept]", "susurro"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Leyendas y cuentos a la polaca" },
+    {
+      "type": "reading",
+      "title": "Pan Twardowski",
+      "paragraphs": [
+        "Dawno temu mieszkał w Krakowie szlachcic, pan Twardowski. Znał się na magii, ale chciał wiedzieć i mieć jeszcze więcej. Dlatego podpisał umowę z diabłem: diabeł miał spełniać wszystkie jego życzenia, a w zamian miał dostać jego duszę.",
+        "Twardowski był jednak sprytny. W umowie napisał, że diabeł może zabrać jego duszę tylko w Rzymie. A do Rzymu wcale nie miał zamiaru jechać! Przez wiele lat diabeł pracował dla niego i czekał.",
+        "Pewnego wieczoru ktoś poprosił Twardowskiego o pomoc i zaprowadził go do karczmy. Gdy tylko szlachcic wszedł do środka, zjawił się diabeł. Okazało się, że karczma nazywała się „Rzym”!",
+        "Diabeł złapał Twardowskiego i poleciał z nim w górę. Wtedy szlachcic przypomniał sobie pobożną pieśń z dzieciństwa i zaczął śpiewać. Diabeł musiał go puścić, ale Twardowski nie spadł na ziemię. Został na Księżycu i, jak mówi legenda, siedzi tam do dziś."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Lo que conviene saber",
+      "paragraphs": [
+        "Pan Twardowski es el «Fausto polaco». Todos lo conocen desde niños, en parte gracias a la balada humorística Pani Twardowska, de Adam Mickiewicz, en la que el diablo huye al enterarse de que tiene que vivir un año con la mujer del mago.",
+        "Los cuentos polacos empiezan con Dawno, dawno temu… o Za górami, za lasami… (más allá de los montes, más allá de los bosques). Terminan con I żyli długo i szczęśliwie (y vivieron mucho tiempo y felices).",
+        "Hay otro final tradicional, con rima: I ja tam byłem, miód i wino piłem (yo también estuve allí, y bebí hidromiel y vino). El narrador asegura así, en broma, que lo vio todo.",
+        "La versión polaca de la casa rural es la agroturystyka: habitaciones o una casa en el campo, a menudo con los dueños al lado y comida casera. Los Bieszczady, en el extremo sureste, son una de las zonas menos pobladas del país."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: una historia con intriga" },
+    {
+      "type": "mission",
+      "title": "Cuenta una historia que mantenga la tensión",
+      "steps": [
+        "Elige un lugar y un misterio: una casa vacía, un tren nocturno, una desaparición, un ruido raro. Inventa primero la solución, mejor si es divertida.",
+        "Escribe el fondo en tres frases con imperfectivo: dónde estabais, qué tiempo hacía, qué estaba pasando.",
+        "Añade un plan frustrado o un último instante: mieliśmy…, ale…; już miałem / miałam…, kiedy nagle…",
+        "Une los hechos con al menos cinco enlaces: po…, kiedy, gdy tylko, aż, zanim, następnego dnia.",
+        "Cuenta la historia en voz alta (2–3 minutos). Antes de la solución, haz una pausa larga y deja que quien escucha adivine.",
+        "Escucha la grabación: ¿krzyk y skrzypieć suenan con sz y sin vocales de más?"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Zamieniam się w słuch.", "translation": "Soy todo oídos. / Soy toda oídos." },
+        {
+          "text": "Rozmawialiśmy do pierwszej.",
+          "translation": "Estuvimos hablando hasta la una."
+        },
+        {
+          "text": "Już miałam zasnąć, kiedy usłyszałam kroki.",
+          "translation": "Estaba a punto de dormirme cuando oí unos pasos. (habla una mujer)"
+        },
+        {
+          "text": "Mieliśmy zadzwonić, ale nie było zasięgu.",
+          "translation": "Íbamos a llamar, pero no había cobertura."
+        },
+        {
+          "text": "Gdy tylko wszedł, zapaliłem latarkę.",
+          "translation": "En cuanto entró, encendí la linterna. (habla un hombre)"
+        },
+        {
+          "text": "Siedzieliśmy tam, aż zrobiło się jasno.",
+          "translation": "Nos quedamos allí hasta que se hizo de día."
+        },
+        {
+          "text": "Zanim wyszłam, zamknęłam okno.",
+          "translation": "Antes de salir, cerré la ventana. (habla una mujer)"
+        },
+        {
+          "text": "Przeczytałem tę książkę w dwa dni.",
+          "translation": "Me leí ese libro en dos días. (habla un hombre)"
+        }
+      ],
+      "canDo": [
+        "construir un relato con fondo, intriga y solución",
+        "distinguir duración y resultado: czytałem dwie godziny, przeczytałem w dwie godziny",
+        "decir lo que iba a pasar: mieliśmy zadzwonić, już miałam zasnąć",
+        "unir los hechos con kiedy, gdy tylko, aż, zanim, po kolacji y przed snem",
+        "entender una leyenda polaca contada en pasado",
+        "pronunciar grupos como krz, skrz y str sin añadir vocales"
+      ]
+    }
+  ]
+}

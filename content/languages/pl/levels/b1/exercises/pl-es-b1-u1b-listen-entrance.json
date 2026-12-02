@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-listen-entrance",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por dónde entraba la cabra?",
+  "explanation": "Przez małe drzwiczki za stertą drewna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por una puertecita que nadie había visto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por la ventana del salón."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por la puerta principal."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

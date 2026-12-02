@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-culture-tale",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 740,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 57,
+    "phase": "culture"
+  },
+  "prompt": "¿Cómo empiezan muchos cuentos polacos?",
+  "explanation": "Los montes y los bosques sitúan la historia muy lejos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za górami, za lasami…"
+      },
+      {
+        "id": "opt-b",
+        "text": "I żyli długo i szczęśliwie."
+      },
+      {
+        "id": "opt-c",
+        "text": "I ja tam byłem, miód i wino piłem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

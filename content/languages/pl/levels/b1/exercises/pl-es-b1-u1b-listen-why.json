@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-listen-why",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué iba la cabra precisamente a la cocina?",
+  "explanation": "Dawniej w tej kuchni była obora i koza się tam urodziła.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Había nacido allí."
+      },
+      {
+        "id": "opt-b",
+        "text": "El dueño le dejaba comida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Huía de un perro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-all-ears",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Tomek dice: Zamieniam się w słuch. ¿Qué quiere decir?",
+  "explanation": "Literalmente: me convierto en oído.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te escucho con mucha atención."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me duelen los oídos."
+      },
+      {
+        "id": "opt-c",
+        "text": "No oigo nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-duration",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Estuve esperándote dos horas» (habla un hombre a una mujer). ¿Qué eliges?",
+  "explanation": "Se dice cuánto duró, no qué resultado tuvo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekałem na ciebie dwie godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poczekałem na ciebie w dwie godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zaczekałem na ciebie od dwóch godzin."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

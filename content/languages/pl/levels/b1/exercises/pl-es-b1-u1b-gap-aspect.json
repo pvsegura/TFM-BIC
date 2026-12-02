@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-gap-aspect",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Elige la forma correcta: pisała / napisała, gotowaliśmy / ugotowaliśmy, czytałem / przeczytałem.",
+  "explanation": "Cały wieczór y do + hora miden la duración; w + tiempo mide el resultado.",
+  "configuration": {
+    "text": "Ania ___ ten raport cały wieczór i jeszcze nie skończyła. ___ obiad w godzinę i zaraz usiedliśmy do stołu. Wczoraj ___ gazetę do północy.",
+    "gaps": [
+      {
+        "accepted": ["pisała"]
+      },
+      {
+        "accepted": ["Ugotowaliśmy"]
+      },
+      {
+        "accepted": ["czytałem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

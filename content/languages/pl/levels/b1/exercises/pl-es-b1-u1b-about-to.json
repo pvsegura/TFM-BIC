@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-about-to",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Estaba a punto de salir cuando sonó el teléfono» (habla una mujer). ¿Qué eliges?",
+  "explanation": "Último instante: już + mieć en pasado + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Już miałam wyjść, kiedy zadzwonił telefon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Już wyszłam, kiedy zadzwonił telefon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Już miałam wyszłam, kiedy dzwonił telefon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

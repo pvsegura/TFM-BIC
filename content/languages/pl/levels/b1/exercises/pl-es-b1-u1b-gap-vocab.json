@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-gap-vocab",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 22,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: zasięgu, hałas, drewno, latarkę.",
+  "explanation": "Señal, ruido, leña y luz; fíjate también en el caso.",
+  "configuration": {
+    "text": "Nie było prądu, więc zapaliłam ___. Nie mogę tu dzwonić, bo nie ma ___. Było zimno, więc przyniosłem ___ na ogień. Nagle usłyszeliśmy głośny ___.",
+    "gaps": [
+      {
+        "accepted": ["latarkę"]
+      },
+      {
+        "accepted": ["zasięgu"]
+      },
+      {
+        "accepted": ["drewno"]
+      },
+      {
+        "accepted": ["hałas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

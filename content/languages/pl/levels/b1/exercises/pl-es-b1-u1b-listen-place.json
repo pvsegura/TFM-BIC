@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-listen-place",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Kasia y Javier no pudieron llamar al dueño?",
+  "explanation": "Dalej nie było zasięgu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No había cobertura."
+      },
+      {
+        "id": "opt-b",
+        "text": "Habían perdido los móviles."
+      },
+      {
+        "id": "opt-c",
+        "text": "No tenían su número."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

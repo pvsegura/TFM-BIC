@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-translate-beach",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (grupo mixto): Íbamos a ir a la playa, pero empezó a llover. (playa = plaża)",
+  "explanation": "Plan frustrado: mieć en pasado + infinitivo; na + acusativo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Mieliśmy iść na plażę, ale zaczęło padać.",
+      "Mieliśmy pójść na plażę, ale zaczęło padać.",
+      "Mieliśmy jechać na plażę, ale zaczęło padać.",
+      "Mieliśmy pojechać na plażę, ale zaczęło padać.",
+      "Mieliśmy iść na plażę, ale zaczął padać deszcz."
+    ],
+    "caseSensitive": false
+  }
+}

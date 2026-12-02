@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-until",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "«Esperamos hasta que llegó el autobús.» ¿Qué eliges?",
+  "explanation": "Espera larga en imperfectivo y límite concreto en perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekaliśmy, aż przyjechał autobus."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czekaliśmy, aż przyjeżdżał autobus."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poczekaliśmy, zanim przyjeżdżał autobus."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

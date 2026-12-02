@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-result",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Me leí el libro entero en un día» (habla una mujer). ¿Qué eliges?",
+  "explanation": "Resultado completo y tiempo empleado: w + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przeczytałam całą książkę w jeden dzień."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czytałam całą książkę w jeden dzień."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przeczytałam całą książkę od jednego dnia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-before-leaving",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Antes de salir, cerré la ventana» (habla un hombre). ¿Qué eliges?",
+  "explanation": "Zanim pide un verbo conjugado, aunque la persona no cambie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zanim wyszedłem, zamknąłem okno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zanim wyjść, zamknąłem okno."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przed wyszedłem zamknąłem okno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

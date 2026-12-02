@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-join-before",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 650,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Une las frases y empieza por Zanim: Zamknęłam okna. Potem wyszłam z domu.",
+  "explanation": "Lo que pasó después va con zanim.",
+  "configuration": {
+    "acceptedAnswers": ["Zanim wyszłam z domu, zamknęłam okna.", "Zanim wyszłam, zamknęłam okna."],
+    "caseSensitive": false
+  }
+}

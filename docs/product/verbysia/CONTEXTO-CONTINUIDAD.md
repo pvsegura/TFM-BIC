@@ -348,7 +348,13 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     historia; bodas, interrumpir al escuchar) y `pl-es-b1-unit-1-anecdotes` (order 1010; aspecto en el relato, anterioridad
     con już / jeszcze nie / wcześniej / zanim, wejść / wyjść / podejść / odejść, usiąść; w → f; gorzko, chleb i sól), 36 / 36.
     Foto compartida del usuario: `b1-u1-wedding.png`.
-  - Siguiente: unidad 1B «Una historia de misterio» / hilar un relato.
+  - Unidad 1B escrita en los dos (misma historia: pasos en la cocina de una casa rural; era una cabra): `es-b1-unit-1-mystery`
+    (order 15, draft; estaba / estuve + gerundio, iba a, estar a punto de, mientras / en cuanto / hasta que, antes de /
+    después de / al + infinitivo; melodía con pausa; los amantes de Teruel) y `pl-es-b1-unit-1-mystery` (order 1015; duración
+    / resultado, mieć + infinitivo, gdy tylko / aż / zanim, po + loc., przed + instr., który básico; krz / skrz; pan
+    Twardowski), 36 / 36. Foto compartida pendiente del usuario: `b1-u1-goat.png` (prompt en b1-unit-1b.mjs). NO subir antes
+    de tenerla: la lección pl está en "published".
+  - Siguiente: unidad 2A «¡Que te vaya bien!» (deseos; primer subjuntivo en es, żeby / oby en pl).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los

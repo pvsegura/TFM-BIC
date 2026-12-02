@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1b-gap-linkers",
+  "lessonId": "pl-es-b1-unit-1-mystery",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa con: aż, gdy tylko, zanim, następnego dnia.",
+  "explanation": "Límite final, primer instante, orden inverso y salto de un día.",
+  "configuration": {
+    "text": "___ otworzyłam drzwi, kot uciekł. Czekaliśmy w kawiarni, ___ przestało padać. ___ wyjechaliśmy, sprawdziliśmy samochód. W piątek zwiedzaliśmy miasto, a ___ poszliśmy w góry.",
+    "gaps": [
+      {
+        "accepted": ["Gdy tylko"]
+      },
+      {
+        "accepted": ["aż"]
+      },
+      {
+        "accepted": ["Zanim"]
+      },
+      {
+        "accepted": ["następnego dnia"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
