@@ -357,8 +357,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Cracovia: subjuntivo presente regular e irregular, querer / esperar que, ojalá, ¡que…!, espero volver / que vuelvas;
     llegue / busque / empiece; uvas, que aproveche) y `pl-es-b1-unit-2-wishes` (order 1020; Ania se va a Valencia: żeby +
     pasado, mam nadzieję, że + futuro, życzyć + dat. + gen., oby, niech; pronunciar szczęścia; opłatek, połamania pióra),
-    36 / 36. Foto compartida pendiente del usuario: `b1-u2-wishes.png` (prompt en b1-unit-2a.mjs). NO subir antes de tenerla:
-    la lección pl está en "published".
+    36 / 36. Foto compartida del usuario: `b1-u2-wishes.png`.
   - Siguiente: unidad 2B «Cuando sea mayor…» (cuando + subjuntivo; kiedy / jak tylko + futuro).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
