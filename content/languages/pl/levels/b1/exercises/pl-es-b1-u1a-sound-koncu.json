@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-sound-koncu",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena w końcu?",
+  "explanation": "La preposición se pega a la palabra y la k es sorda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[fkońcu]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[vekońcu]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[ukońcu]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

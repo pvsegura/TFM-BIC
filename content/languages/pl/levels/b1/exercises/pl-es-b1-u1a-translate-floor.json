@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-translate-floor",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla una mujer): Me equivoqué de piso (de planta).",
+  "explanation": "Planta = piętro, en acusativo.",
+  "configuration": {
+    "acceptedAnswers": ["Pomyliłam piętro.", "Pomyliłam piętra."],
+    "caseSensitive": false
+  }
+}

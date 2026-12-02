@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-cudzy",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "connect"
+  },
+  "prompt": "To jest cudzy parasol. ¿De quién es el paraguas?",
+  "explanation": "Cudzy se opone a mój y własny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De otra persona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mío."
+      },
+      {
+        "id": "opt-c",
+        "text": "De nadie: es nuevo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

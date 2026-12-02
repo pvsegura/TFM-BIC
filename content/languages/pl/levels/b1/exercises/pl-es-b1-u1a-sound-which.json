@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-sound-which",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿En qué palabra suena f la w inicial?",
+  "explanation": "Mira la letra siguiente: ante consonante sorda pierde la voz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "wstał"
+      },
+      {
+        "id": "opt-b",
+        "text": "weszła"
+      },
+      {
+        "id": "opt-c",
+        "text": "wesele"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

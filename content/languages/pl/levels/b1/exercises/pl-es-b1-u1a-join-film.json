@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-join-film",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 240,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Une las frases y empieza por Kiedy przyszedłem: Film zaczął się o ósmej. Przyszedłem dziesięć minut później. (usa już)",
+  "explanation": "La película empezó antes: już + perfectivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Kiedy przyszedłem, film już się zaczął.",
+      "Kiedy przyszedłem, już zaczął się film."
+    ],
+    "caseSensitive": false
+  }
+}

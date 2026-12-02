@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-listen-what",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasó a Tomek?",
+  "explanation": "Okazało się, że zjadłem obiad na cudzym weselu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Comió en la boda de unos desconocidos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se equivocó de día."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se perdió y volvió a casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

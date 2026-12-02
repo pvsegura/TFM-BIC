@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-listen-notice",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo entendió Tomek que estaba en otra boda?",
+  "explanation": "Weszła młoda para. I pan młody to nie był Michał!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuando vio al novio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuando lo llamó Michał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuando un camarero le preguntó el apellido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

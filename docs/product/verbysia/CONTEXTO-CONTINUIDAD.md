@@ -340,6 +340,18 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     shipped-content.test.ts actualizado, scripts `a2-*.mjs` ya sin status draft, portada (CourseLevels) con A2 disponible
     y texto «A2 jest już dostępny w aplikacji» en la página del curso A1. Pendiente comercial: producto/precio COURSE_A2 en
     Stripe y página /kurs-a2 (no existe). Siguiente contenido: B1.
+    Subido a `main` y comprobado en la API de producción (a2 "available").
+- **B1 (desde 2026-12-02):** temario detallado de los dos cursos en CURRICULO.md. Regla: nada de subjuntivo ni imperativo
+  negativo antes de su unidad (2 y 3), salvo fórmulas fijas.
+  - Unidad 1A escrita en los dos (misma anécdota: comer en la boda equivocada): `es-b1-unit-1-anecdotes` (order 10, draft;
+    pluscuamperfecto, cuatro tiempos en un relato, había impersonal / auxiliar, equivocarse de; hiato había / diptongo
+    historia; bodas, interrumpir al escuchar) y `pl-es-b1-unit-1-anecdotes` (order 1010; aspecto en el relato, anterioridad
+    con już / jeszcze nie / wcześniej / zanim, wejść / wyjść / podejść / odejść, usiąść; w → f; gorzko, chleb i sól), 36 / 36.
+    Foto compartida pendiente del usuario: `b1-u1-wedding.png` (prompt en b1-unit-1a.mjs). NO subir antes de tenerla: la
+    lección pl está en "published" y sin la foto el contenido no valida.
+  - Siguiente: unidad 1B «Una historia de misterio» / hilar un relato.
+  - Aviso: load-content-repositories.test.ts carga el contenido tres veces (~7 s cada una) y en la suite completa puede pasar
+    de los 30 s; aislado pasa.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los
   diálogos de la parte auditiva de los exámenes: pendiente (Piper, voz es_ES-mls_10246; para polaco falta elegir voz).
 - Commits grandes (más de ~60 ficheros) fallan en el pre-commit por «línea de comandos demasiado larga»: dividirlos en dos.

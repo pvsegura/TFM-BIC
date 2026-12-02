@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-pomylic",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "«Me equivoqué de número» (habla una mujer). ¿Qué eliges?",
+  "explanation": "Pomylić va directamente con acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pomyliłam numer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pomyliłam z numeru."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pomyliłam się od numeru."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

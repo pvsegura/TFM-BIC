@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-was-leaving",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Kiedy wszedłem na peron, pociąg właśnie odjeżdżał. ¿Qué vio esta persona?",
+  "explanation": "Właśnie + imperfectivo: la acción está en curso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El tren en el momento de salir."
+      },
+      {
+        "id": "opt-b",
+        "text": "El andén vacío: el tren se había ido."
+      },
+      {
+        "id": "opt-c",
+        "text": "El tren parado con las puertas abiertas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

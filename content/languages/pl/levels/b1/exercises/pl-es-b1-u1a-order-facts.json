@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-order-facts",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Zanim weszła młoda para, goście usiedli. ¿Qué pasó primero?",
+  "explanation": "Zanim introduce el hecho que ocurre después.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los invitados se sentaron."
+      },
+      {
+        "id": "opt-b",
+        "text": "Entraron los novios."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todo pasó a la vez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

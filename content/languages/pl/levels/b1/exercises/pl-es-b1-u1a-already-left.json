@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-already-left",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Cuando llegamos a la estación, el tren ya había salido.» ¿Qué eliges?",
+  "explanation": "Acción anterior y completa: już + perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy dotarliśmy na dworzec, pociąg już odjechał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy dotarliśmy na dworzec, pociąg już odjeżdżał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy docieraliśmy na dworzec, pociąg już odjedzie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

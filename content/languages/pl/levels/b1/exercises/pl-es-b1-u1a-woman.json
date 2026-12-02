@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-woman",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Kasia cuenta que entró y se acercó a la ventana. ¿Qué dice?",
+  "explanation": "Habla una mujer: la raíz masculina no sirve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Weszłam i podeszłam do okna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wszedłam i podszedłam do okna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszedłem i podszedłem do okna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

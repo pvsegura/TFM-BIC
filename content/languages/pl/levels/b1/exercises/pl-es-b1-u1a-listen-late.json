@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-listen-late",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué llegó tarde Tomek?",
+  "explanation": "Jechałem samochodem i był straszny korek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Había un atasco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se quedó dormido."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se le estropeó el coche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

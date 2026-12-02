@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-translate-never",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla un hombre): Nunca antes había visto el mar.",
+  "explanation": "Doble negación: nigdy + nie; el objeto va en genitivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Nigdy wcześniej nie widziałem morza.",
+      "Wcześniej nigdy nie widziałem morza.",
+      "Nigdy przedtem nie widziałem morza."
+    ],
+    "caseSensitive": false
+  }
+}

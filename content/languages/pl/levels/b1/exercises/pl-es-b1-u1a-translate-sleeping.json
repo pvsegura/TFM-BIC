@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-translate-sleeping",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla un hombre a una mujer): Estaba durmiendo cuando llamaste.",
+  "explanation": "Acción en curso en imperfectivo, llamada en perfectivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Spałem, kiedy zadzwoniłaś.",
+      "Spałem, gdy zadzwoniłaś.",
+      "Kiedy zadzwoniłaś, spałem.",
+      "Gdy zadzwoniłaś, spałem."
+    ],
+    "caseSensitive": false
+  }
+}

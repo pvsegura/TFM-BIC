@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-culture-gorzko",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "En una boda polaca todos gritan Gorzko! ¿Qué tienen que hacer los novios?",
+  "explanation": "La broma es que el vodka está amargo y hay que endulzarlo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Besarse."
+      },
+      {
+        "id": "opt-b",
+        "text": "Servir más azúcar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cambiar la música."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

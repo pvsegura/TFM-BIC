@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u1a-match-reactions",
+  "lessonId": "pl-es-b1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona cada frase con la mejor reacción.",
+  "explanation": "Fíjate en si la frase habla de mala suerte, de alivio, de vergüenza o deja la historia a medias.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Zgubiłem telefon, ale ktoś mi go oddał.",
+        "right": "Całe szczęście!"
+      },
+      {
+        "left": "Cały urlop padał deszcz.",
+        "right": "Ale pech!"
+      },
+      {
+        "left": "Powiedziałam do szefa „tato”.",
+        "right": "Ale wstyd!"
+      },
+      {
+        "left": "Otworzyłem drzwi i zobaczyłem cień…",
+        "right": "I co było dalej?"
+      }
+    ]
+  }
+}
