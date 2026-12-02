@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-read-return",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Carta de Javier: ¿cuándo volverá a España para siempre?",
+  "explanation": "Wrócę, kiedy znudzą mi się pierogi. A prędzej mi kaktus na ręku wyrośnie!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Seguramente nunca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dentro de diez años."
+      },
+      {
+        "id": "opt-c",
+        "text": "En cuanto ahorre un poco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

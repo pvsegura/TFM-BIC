@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-cactus",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "connect"
+  },
+  "prompt": "— Kiedy Paweł posprząta pokój? — Prędzej mi kaktus na ręku wyrośnie! ¿Cuándo lo ordenará?",
+  "explanation": "En una mano no crecen plantas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nunca."
+      },
+      {
+        "id": "opt-b",
+        "text": "En primavera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Enseguida."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

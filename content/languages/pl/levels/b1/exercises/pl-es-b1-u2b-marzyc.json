@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-marzyc",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "«Sueño con unas vacaciones en las montañas.» ¿Qué eliges?",
+  "explanation": "Marzyć o + locativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Marzę o wakacjach w górach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Marzę z wakacjami w górach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Marzę wakacje w górach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

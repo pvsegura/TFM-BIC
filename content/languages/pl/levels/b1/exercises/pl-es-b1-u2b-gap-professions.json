@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-gap-professions",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Completa en instrumental: lekarka, pilot, artysta, nauczycielka.",
+  "explanation": "Masculinos en -em; femeninos y masculinos en -a, en -ą.",
+  "configuration": {
+    "text": "Ania chce zostać ___. Tomek chce zostać ___. Mój brat zawsze chciał zostać ___. Po studiach zostałam ___.",
+    "gaps": [
+      {
+        "accepted": ["lekarką"]
+      },
+      {
+        "accepted": ["pilotem"]
+      },
+      {
+        "accepted": ["artystą"]
+      },
+      {
+        "accepted": ["nauczycielką"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-listen-job",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué quería ser la pequeña Kasia?",
+  "explanation": "Kiedy będę duża, zostanę lekarką dinozaurów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Médica de dinosaurios."
+      },
+      {
+        "id": "opt-b",
+        "text": "Arqueóloga."
+      },
+      {
+        "id": "opt-c",
+        "text": "Adiestradora de perros."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

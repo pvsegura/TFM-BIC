@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-sound-a",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ą final de lekarką?",
+  "explanation": "La letra engaña: no es una a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como una o nasal, sin cerrar la boca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como una a nasal."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como «om», cerrando los labios."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-translate-live",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla una mujer): Cuando viva en Polonia, compraré una bici.",
+  "explanation": "Będę + mieszkać o będę + mieszkała; después, perfectivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Kiedy będę mieszkać w Polsce, kupię rower.",
+      "Kiedy będę mieszkała w Polsce, kupię rower.",
+      "Gdy będę mieszkać w Polsce, kupię rower.",
+      "Gdy będę mieszkała w Polsce, kupię rower.",
+      "Kiedy będę mieszkać w Polsce, kupię sobie rower.",
+      "Kiedy będę mieszkała w Polsce, kupię sobie rower."
+    ],
+    "caseSensitive": false
+  }
+}

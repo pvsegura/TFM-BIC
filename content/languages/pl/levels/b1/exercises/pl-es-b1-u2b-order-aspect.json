@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-order-aspect",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Kiedy będę wracać z pracy, kupię chleb. ¿Cuándo comprará el pan?",
+  "explanation": "Będę + imperfectivo es el fondo de la otra acción.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De camino a casa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de llegar a casa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Antes de ir al trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

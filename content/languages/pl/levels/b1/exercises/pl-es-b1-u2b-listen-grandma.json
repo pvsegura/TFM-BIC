@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-listen-grandma",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué condición pone la abuela?",
+  "explanation": "Mówi, że się do mnie nie wprowadzi, dopóki nie będzie basenu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tiene que haber piscina."
+      },
+      {
+        "id": "opt-b",
+        "text": "No puede haber perros."
+      },
+      {
+        "id": "opt-c",
+        "text": "La casa tiene que estar cerca del mar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

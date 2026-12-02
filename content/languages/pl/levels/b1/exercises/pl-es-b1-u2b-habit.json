@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-habit",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "«Cuando tengo tiempo, leo» (siempre lo hago; habla una mujer). ¿Qué eliges?",
+  "explanation": "Las costumbres van en presente en las dos partes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy mam czas, czytam."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy będę miała czas, czytam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy miałam czas, przeczytam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

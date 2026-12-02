@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-arrive",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Llámame cuando llegues» (en coche, a un amigo). ¿Qué eliges?",
+  "explanation": "Primero termina el viaje y luego viene la llamada: perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zadzwoń, jak dojedziesz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zadzwoń, jak dojeżdżasz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zadzwoń, jak dojechałeś."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

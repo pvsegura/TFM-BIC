@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-until",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Esperaré hasta que vuelvas.» ¿Qué eliges?",
+  "explanation": "Límite final: hace falta la negación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poczekam, dopóki nie wrócisz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poczekam, dopóki wrócisz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poczekam, zanim nie wracasz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

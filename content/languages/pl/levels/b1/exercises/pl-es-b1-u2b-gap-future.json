@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-gap-future",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Completa en futuro: dorosnąć (ja), skończyć (ty), przyjść (goście), być (ciepło).",
+  "explanation": "Todo está por pasar.",
+  "configuration": {
+    "text": "Kiedy ___, zostanę pilotem. Daj mi znać, jak ___. Gdy tylko ___ goście, zjemy kolację. Pojedziemy nad morze, kiedy ___ ciepło.",
+    "gaps": [
+      {
+        "accepted": ["dorosnę"]
+      },
+      {
+        "accepted": ["skończysz"]
+      },
+      {
+        "accepted": ["przyjdą"]
+      },
+      {
+        "accepted": ["będzie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

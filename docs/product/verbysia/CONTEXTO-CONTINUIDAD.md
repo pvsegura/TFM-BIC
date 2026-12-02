@@ -358,7 +358,13 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     llegue / busque / empiece; uvas, que aproveche) y `pl-es-b1-unit-2-wishes` (order 1020; Ania se va a Valencia: żeby +
     pasado, mam nadzieję, że + futuro, życzyć + dat. + gen., oby, niech; pronunciar szczęścia; opłatek, połamania pióra),
     36 / 36. Foto compartida del usuario: `b1-u2-wishes.png`.
-  - Siguiente: unidad 2B «Cuando sea mayor…» (cuando + subjuntivo; kiedy / jak tylko + futuro).
+  - Unidad 2B escrita en los dos (una carta escrita con diez años al yo del futuro): `es-b1-unit-2-dreams` (order 25, draft;
+    cuando / en cuanto / hasta que / mientras + subjuntivo frente a costumbre y pasado, si + presente, no sé cuándo + futuro,
+    subjuntivo de poder / dormir / sentir / pedir; cuándo tónico / cuando átono; Gordo, emancipación, cuando las ranas críen
+    pelo) y `pl-es-b1-unit-2-dreams` (order 1025; futuro en las dos partes, dopóki / dopóki nie / aż, zanim, aspecto con kiedy,
+    zostać + instr., marzyć o + loc.; ą final; roczek, kaktus), 36 / 36. Foto compartida pendiente del usuario:
+    `b1-u2-letter.png` (prompt en b1-unit-2b.mjs). NO subir antes de tenerla: la lección pl está en "published".
+  - Siguiente: unidad 3A «Te recomiendo que…» (consejos; radzić, żeby…); con la 3B va el repaso 1–3.
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los

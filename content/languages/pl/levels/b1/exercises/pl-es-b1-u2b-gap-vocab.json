@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-gap-vocab",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: oszczędzam, emeryturę, studia, firmę.",
+  "explanation": "Ahorro, jubilación, carrera y negocio.",
+  "configuration": {
+    "text": "Co miesiąc ___ dwieście złotych. Dziadek przeszedł na ___ w zeszłym roku. Kiedy skończę ___, poszukam pracy. Siostra chce założyć własną ___.",
+    "gaps": [
+      {
+        "accepted": ["oszczędzam"]
+      },
+      {
+        "accepted": ["emeryturę"]
+      },
+      {
+        "accepted": ["studia"]
+      },
+      {
+        "accepted": ["firmę"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

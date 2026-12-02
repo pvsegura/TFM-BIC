@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-culture-roczek",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "En un roczek, el niño coge un libro de la bandeja. ¿Qué dice en broma la familia?",
+  "explanation": "Cada objeto anuncia un futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que le gustará estudiar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que será rico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que será cura."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

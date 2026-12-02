@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-kim",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Preguntas a una niña qué quiere ser de mayor. ¿Qué eliges?",
+  "explanation": "Zostać pide instrumental, también en la pregunta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kim chcesz zostać, jak dorośniesz?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kto chcesz zostać, jak dorośniesz?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kogo chcesz zostać, jak dorośniesz?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

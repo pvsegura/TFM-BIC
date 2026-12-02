@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-listen-dog",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo adoptará Kasia un perro?",
+  "explanation": "Gdy tylko się przeprowadzę, adoptuję jednego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En cuanto cambie de piso."
+      },
+      {
+        "id": "opt-b",
+        "text": "En cuanto compre una casa con piscina."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dentro de diez años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

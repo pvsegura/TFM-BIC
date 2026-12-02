@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u2b-money",
+  "lessonId": "pl-es-b1-unit-2-dreams",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«Cuando tenga dinero, compraré un coche» (habla un hombre). ¿Qué eliges?",
+  "explanation": "Futuro en las dos partes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy będę miał pieniądze, kupię samochód."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy mam pieniądze, kupię samochód."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy miałbym pieniądze, kupię samochód."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
