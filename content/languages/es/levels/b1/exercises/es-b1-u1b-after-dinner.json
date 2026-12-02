@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-after-dinner",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Po kolacji wyszliśmy do ogrodu.” Co wybierasz?",
+  "explanation": "Po przyimku de stoi bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Después de cenar, salimos al jardín."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de cenamos, salimos al jardín."
+      },
+      {
+        "id": "opt-c",
+        "text": "Después cenar, salimos al jardín."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

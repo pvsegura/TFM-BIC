@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-listen-place",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola i Javier nie mogli zadzwonić do właściciela?",
+  "explanation": "Seguíamos sin cobertura.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie było zasięgu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zgubili telefony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie mieli jego numeru."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

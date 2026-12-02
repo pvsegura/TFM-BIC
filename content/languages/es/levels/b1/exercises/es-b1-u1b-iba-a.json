@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-iba-a",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Iba a llamarte, pero me quedé sin batería. Czy ta osoba zadzwoniła?",
+  "explanation": "Iba a opisuje zamiar, a pero mówi, co go zatrzymało.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie, tylko miała taki zamiar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tak, ale krótko."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tak, a potem rozładował się telefon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

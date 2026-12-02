@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-gap-infinitive",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij bezokolicznikiem z zaimkiem: acostarse (yo), ver (a ella), ducharse (nosotros).",
+  "explanation": "Zaimek dokleja się do bezokolicznika i zgadza się z osobą.",
+  "configuration": {
+    "text": "Siempre leo un poco antes de ___. Al ___, la reconocí enseguida. Después de ___, bajamos a desayunar.",
+    "gaps": [
+      {
+        "accepted": ["acostarme"]
+      },
+      {
+        "accepted": ["verla"]
+      },
+      {
+        "accepted": ["ducharnos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

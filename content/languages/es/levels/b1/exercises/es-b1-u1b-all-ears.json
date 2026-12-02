@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-all-ears",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "Marta mówi: Soy toda oídos. Co to znaczy?",
+  "explanation": "Dosłownie: jestem cała uszami.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Słucham bardzo uważnie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bolą mnie uszy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic nie słyszę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

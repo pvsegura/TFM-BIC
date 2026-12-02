@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-listen-missing",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zniknęło pierwszej nocy?",
+  "explanation": "El pan que habíamos dejado en la mesa había desaparecido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chleb."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ser."
+      },
+      {
+        "id": "opt-c",
+        "text": "Latarka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-listen-second",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zrobili drugiej nocy?",
+  "explanation": "Nos escondimos detrás de la puerta con una linterna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekali w ukryciu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wrócili do Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Spali w samochodzie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

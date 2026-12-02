@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-gap-story",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: viajar (nosotros, estaba + gerundio), pararse (el tren, indefinido), dormirse (yo, pluscuamperfecto), esperar (nosotros, estuve + gerundio).",
+  "explanation": "W toku, nagłe wydarzenie, coś wcześniejszego i czynność z podanym czasem.",
+  "configuration": {
+    "text": "___ a Teruel cuando, de repente, ___ el tren. Yo no oí nada porque ___. Al final ___ dos horas en medio del campo.",
+    "gaps": [
+      {
+        "accepted": ["Estábamos viajando"]
+      },
+      {
+        "accepted": ["se paró"]
+      },
+      {
+        "accepted": ["me había dormido"]
+      },
+      {
+        "accepted": ["estuvimos esperando"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

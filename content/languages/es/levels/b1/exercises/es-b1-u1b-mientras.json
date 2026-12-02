@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-mientras",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "„Kiedy ja spałem, ktoś wszedł do domu.” Co wybierasz?",
+  "explanation": "Tło w toku po mientras, a jedno wydarzenie w drugiej części.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mientras yo dormía, alguien entró en casa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mientras yo dormí, alguien entraba en casa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mientras dormir, alguien entró en casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

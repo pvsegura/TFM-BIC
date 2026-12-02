@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-estuve-hours",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Czekałem na ciebie dwie godziny.” (już nie czekam) Co wybierasz?",
+  "explanation": "Podany czas trwania zamyka czynność.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estuve esperándote dos horas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estaba esperándote dos horas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy esperándote dos horas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

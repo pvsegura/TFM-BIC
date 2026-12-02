@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-listen-why",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego koza przychodziła właśnie do kuchni?",
+  "explanation": "Antes, la cocina era el establo, y la cabra había nacido allí.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tam się urodziła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Właściciel zostawiał jej tam jedzenie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uciekała przed psem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

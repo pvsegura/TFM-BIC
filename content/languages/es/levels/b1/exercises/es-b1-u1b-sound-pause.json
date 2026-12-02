@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-sound-pause",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie najlepiej zrobić pauzę? (znak |)",
+  "explanation": "Pauza oddziela całe grupy słów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al entrar en la cocina | vi una sombra."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al entrar en la | cocina vi una sombra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Al | entrar en la cocina vi una | sombra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-punto-de",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Już miałam wyjść, kiedy zadzwonił telefon.” Co wybierasz?",
+  "explanation": "Ostatnia chwila przed wydarzeniem, w imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estaba a punto de salir cuando sonó el teléfono."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estaba a punto de salía cuando sonó el teléfono."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estuve en el punto de salir cuando sonaba el teléfono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u1b-read-years",
+  "lessonId": "es-b1-unit-1-mystery",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Los amantes de Teruel: dlaczego Diego wyjechał?",
+  "explanation": "Se fue a la guerra para hacer fortuna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chciał zdobyć majątek, żeby móc poślubić Isabel."
+      },
+      {
+        "id": "opt-b",
+        "text": "Isabel go o to poprosiła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pokłócił się ze swoim ojcem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
