@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-listen-sport",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué no están de acuerdo Kasia y Javier?",
+  "explanation": "Wieczorem? Przecież to go obudzi!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la hora de hacer deporte."
+      },
+      {
+        "id": "opt-b",
+        "text": "En si hay que leer antes de dormir."
+      },
+      {
+        "id": "opt-c",
+        "text": "En si tiene que ir al médico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

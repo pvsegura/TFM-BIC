@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-listen-coffee",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál cree Kasia que es la causa?",
+  "explanation": "Ważne, żebyś nie pił kawy po obiedzie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Demasiado café."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poco deporte."
+      },
+      {
+        "id": "opt-c",
+        "text": "El ruido de los vecinos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-negative",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«Te aconsejo que no tomes café por la noche.» ¿Qué eliges?",
+  "explanation": "Tras nie: imperfectivo y genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Radzę ci nie pić kawy wieczorem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Radzę ci nie wypić kawę wieczorem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie radzę ci pić kawę wieczorem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

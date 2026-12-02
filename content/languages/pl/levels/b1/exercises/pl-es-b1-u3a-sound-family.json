@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-sound-family",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Completa con la forma de spać: ja, ty, infinitivo.",
+  "explanation": "La familia alterna s y ś.",
+  "configuration": {
+    "text": "Ja zawsze ___ do ósmej. A ty jak długo ___? Chce mi się ___.",
+    "gaps": [
+      {
+        "accepted": ["śpię"]
+      },
+      {
+        "accepted": ["śpisz"]
+      },
+      {
+        "accepted": ["spać"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

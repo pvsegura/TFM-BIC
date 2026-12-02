@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-warto",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«Merece la pena leer este libro.» ¿Qué eliges?",
+  "explanation": "Warto es impersonal y solo admite una forma detrás.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Warto przeczytać tę książkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Warto, że przeczytasz tę książkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Warto przeczytasz tę książkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

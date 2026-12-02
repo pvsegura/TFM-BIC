@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-general",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Es mejor hacer deporte por la mañana» (en general). ¿Qué eliges?",
+  "explanation": "Para todo el mundo basta el infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lepiej ćwiczyć rano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lepiej, żeby ćwiczyć rano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lepiej, że ćwiczysz rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

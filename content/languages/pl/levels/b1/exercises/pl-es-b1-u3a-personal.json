@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-personal",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Es mejor que hables con ella mañana» (a un hombre). ¿Qué eliges?",
+  "explanation": "Una persona concreta: żeby con terminación personal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lepiej, żebyś porozmawiał z nią jutro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lepiej, żeby porozmawiałeś z nią jutro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lepiej, że porozmawiasz z nią jutro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

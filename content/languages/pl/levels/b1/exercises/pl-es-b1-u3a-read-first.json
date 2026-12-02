@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-read-first",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Texto Kącik porad: ¿qué aconseja Waleria cuando alguien pide un favor?",
+  "explanation": "Lepiej nie odpowiadać od razu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Darse tiempo antes de contestar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Negarse al momento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aceptar y pedir algo a cambio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

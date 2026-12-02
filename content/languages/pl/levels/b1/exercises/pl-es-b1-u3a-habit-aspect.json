@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-habit-aspect",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Quieres aconsejar una infusión todas las noches. ¿Qué eliges?",
+  "explanation": "Un hábito va en imperfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Radzę ci codziennie pić melisę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Radzę ci codziennie wypić melisę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Radzę ci codziennie wypijesz melisę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

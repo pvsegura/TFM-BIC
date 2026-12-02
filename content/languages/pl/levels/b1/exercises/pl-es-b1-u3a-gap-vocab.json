@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-gap-vocab",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: przemęczona, przerwę, wydatki, pierwszego.",
+  "explanation": "Agotamiento, descanso, gastos y fin de mes.",
+  "configuration": {
+    "text": "Mam za dużo pracy, jestem ___. Zrób sobie krótką ___. Co wieczór zapisuję swoje ___. Znowu nie starczy nam do ___.",
+    "gaps": [
+      {
+        "accepted": ["przemęczona"]
+      },
+      {
+        "accepted": ["przerwę"]
+      },
+      {
+        "accepted": ["wydatki"]
+      },
+      {
+        "accepted": ["pierwszego"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

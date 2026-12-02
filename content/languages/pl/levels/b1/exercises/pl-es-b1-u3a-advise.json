@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-advise",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Te aconsejo que dejes el café.» ¿Qué eliges?",
+  "explanation": "Dativo + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Radzę ci odstawić kawę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Radzę cię odstawić kawę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Radzę ci, że odstawisz kawę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

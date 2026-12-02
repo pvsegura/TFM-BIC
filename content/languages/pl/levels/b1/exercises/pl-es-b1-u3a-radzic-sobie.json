@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-radzic-sobie",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "— Potrzebujesz pomocy? — Nie, dziękuję, radzę sobie. ¿Qué responde esta persona?",
+  "explanation": "Con sobie, el verbo cambia de significado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que se las apaña."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que se aconseja a sí misma ir al médico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que necesita un consejo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

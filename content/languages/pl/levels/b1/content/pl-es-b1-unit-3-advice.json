@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1030,
+  "unit": 3,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 3A. Radzę ci, żebyś… — consejos para todo",
+  "description": "Aconsejas a tus amigos y respondes a los consejos: radzę ci odstawić kawę, lepiej, żebyś nie pił kawy wieczorem, warto czytać, dobrze by było, żeby poszedł do lekarza. Eliges entre el consejo general (infinitivo) y el personal (żeby + pasado).",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Tomek no puede dormir" },
+    {
+      "type": "explanation",
+      "text": "Tomek lleva una semana casi sin dormir. Está en el sofá de Kasia, y Kasia y Javier compiten por darle consejos. Primera escucha: ¿cuántos consejos recibe y cómo acaba la conversación? Segunda: anota en qué no se ponen de acuerdo Kasia y Javier. Tercera: busca cómo empieza cada consejo: radzę ci, lepiej, ważne, warto, trzeba. ¿Cuáles llevan infinitivo y cuáles żeby?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u3-advice.png",
+      "alt": "Un chico duerme en el sofá con la boca abierta y tazas de café en la mesa; a su lado, una chica y un chico discuten animadamente sin darse cuenta."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasia",
+          "text": "Tomek, bardzo źle wyglądasz. Co się dzieje?",
+          "translation": "Tomek, tienes muy mala cara. ¿Qué te pasa?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Od tygodnia nie mogę spać. Kładę się o dwunastej, a o czwartej dalej patrzę w sufit.",
+          "translation": "Llevo una semana sin poder dormir. Me acuesto a las doce y a las cuatro sigo mirando el techo."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Radzę ci wypić przed snem herbatę z melisy.",
+          "translation": "Te aconsejo que te tomes una infusión de melisa antes de dormir."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Melisę? Lepiej, żeby odstawił kawę. Ile kaw dziennie pijesz, Tomek?",
+          "translation": "¿Melisa? Es mejor que deje el café. ¿Cuántos cafés tomas al día, Tomek?"
+        },
+        { "speaker": "Tomek", "text": "Cztery. Albo pięć.", "translation": "Cuatro. O cinco." },
+        {
+          "speaker": "Kasia",
+          "text": "Pięć! Ważne, żebyś nie pił kawy po obiedzie.",
+          "translation": "¡Cinco! Es importante que no tomes café después de comer."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Mnie pomaga sport. Proponuję, żebyś biegał wieczorem.",
+          "translation": "A mí me funciona el deporte. Te sugiero que salgas a correr por la noche."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Wieczorem? Przecież to go obudzi! Lepiej ćwiczyć rano.",
+          "translation": "¿Por la noche? ¡Pero si eso lo va a despertar! Es mejor hacer deporte por la mañana."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Rano nie mogę nawet otworzyć oczu…",
+          "translation": "Por la mañana no puedo ni abrir los ojos…"
+        },
+        {
+          "speaker": "Javier",
+          "text": "To może licz barany?",
+          "translation": "¿Y si cuentas ovejas?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Już próbowałem. Doliczyłem do dwóch tysięcy trzystu.",
+          "translation": "Ya lo he intentado. Llegué a dos mil trescientas."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Najlepiej, żebyś zostawiał telefon w kuchni. Światło ekranu nie pomaga.",
+          "translation": "Lo mejor es que dejes el móvil en la cocina. La luz de la pantalla no ayuda."
+        },
+        {
+          "speaker": "Javier",
+          "text": "I warto poczytać coś nudnego. Ja czytam instrukcję obsługi pralki.",
+          "translation": "Y conviene leer algo aburrido. Yo leo las instrucciones de la lavadora."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Jeśli to nie pomoże, dobrze by było, żeby poszedł do lekarza, nie sądzisz?",
+          "translation": "Si eso no funciona, convendría que fuera al médico, ¿no crees?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Tak. I trzeba się kłaść zawsze o tej samej porze.",
+          "translation": "Sí. Y hay que acostarse siempre a la misma hora."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Tomek, a ty co o tym myślisz?… Tomek?",
+          "translation": "Tomek, ¿tú qué opinas?… ¿Tomek?"
+        },
+        { "speaker": "Javier", "text": "Zasnął.", "translation": "Se ha dormido." },
+        {
+          "speaker": "Kasia",
+          "text": "No to już wiemy, co działa: nasze rady są strasznie nudne!",
+          "translation": "Pues ya sabemos qué funciona: ¡nuestros consejos son aburridísimos!"
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Problemas, consejos y respuestas" },
+    {
+      "type": "table",
+      "caption": "El problema y el consejo",
+      "columns": ["Problema", "Español", "Consejo", "Español"],
+      "rows": [
+        ["nie mogę spać", "no puedo dormir", "odstawić kawę", "dejar el café"],
+        [
+          "jestem przemęczony / przemęczona",
+          "estoy agotado/a",
+          "zrobić sobie przerwę",
+          "tomarse un descanso"
+        ],
+        ["bolą mnie plecy", "me duele la espalda", "rozciągać się", "estirarse"],
+        [
+          "kłócę się z siostrą",
+          "discuto con mi hermana",
+          "spokojnie porozmawiać",
+          "hablar con calma"
+        ],
+        [
+          "nie starcza mi do pierwszego",
+          "no llego a fin de mes",
+          "zapisywać wydatki",
+          "apuntar los gastos"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Empezar un consejo y responder",
+      "columns": ["Consejo", "Español", "Respuesta", "Español"],
+      "rows": [
+        ["Radzę ci…", "Te aconsejo…", "Dobry pomysł, spróbuję.", "Buena idea, lo voy a probar."],
+        [
+          "Proponuję, żebyś…",
+          "Te sugiero que…",
+          "Już próbowałem / próbowałam.",
+          "Ya lo he intentado."
+        ],
+        ["Lepiej…", "Es mejor…", "Masz rację.", "Tienes razón."],
+        ["Warto…", "Merece la pena… / Conviene…", "Tylko że nie mogę…", "Es que no puedo…"],
+        [
+          "Najlepiej, żebyś…",
+          "Lo mejor es que…",
+          "Dzięki za radę, pomyślę o tym.",
+          "Gracias por el consejo, lo pensaré."
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Relaciona y recuerda — RADA es «consejo» y radzić, «aconsejar»; radzić sobie, en cambio, es «apañárselas»: Radzę sobie (me las apaño). WARTO está en la familia de wartość (valor): si algo tiene valor, merece la pena. LEPIEJ ya lo conoces como comparativo de dobrze; solo, al principio de una frase, aconseja. Y DO PIERWSZEGO es «hasta el día uno»: el primer día del mes, cuando llega el sueldo."
+    },
+    { "type": "section", "phase": "structure", "title": "Lepiej spać o lepiej, żebyś spał" },
+    {
+      "type": "explanation",
+      "text": "Radzić pide la persona en dativo: radzę ci, radzę panu, radzę wam. Detrás, lo más natural es el infinitivo, aunque el consejo sea para una persona concreta: Radzę ci odstawić kawę (te aconsejo que dejes el café). También puedes usar żeby + pasado, como en la unidad 2: Radzę ci, żebyś odstawił kawę. Con proponuję (propongo, sugiero) se usa żeby: Proponuję, żebyś biegał wieczorem."
+    },
+    {
+      "type": "table",
+      "caption": "Radzić + dativo",
+      "columns": ["¿A quién?", "Con infinitivo", "Con żeby + pasado"],
+      "rows": [
+        ["a ti (hombre)", "Radzę ci więcej spać.", "Radzę ci, żebyś więcej spał."],
+        ["a usted (señora)", "Radzę pani więcej spać.", "Radzę pani, żeby pani więcej spała."],
+        ["a vosotros", "Radzę wam więcej spać.", "Radzę wam, żebyście więcej spali."],
+        ["a él", "Radzę mu więcej spać.", "Radzę mu, żeby więcej spał."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Con lepiej, najlepiej, ważne y dobrze tienes dos opciones, igual que en español. Consejo general, para todo el mundo: infinitivo. Lepiej ćwiczyć rano (es mejor hacer deporte por la mañana). Consejo para alguien concreto: żeby + pasado, con coma delante. Lepiej, żebyś ćwiczył rano (es mejor que hagas deporte por la mañana). Con ważne, la versión general lleva jest: Ważne jest, żeby dobrze spać."
+    },
+    {
+      "type": "table",
+      "caption": "¿Para todos o para ti?",
+      "columns": ["Consejo general", "Consejo personal (a una mujer)"],
+      "rows": [
+        ["Lepiej odpocząć.", "Lepiej, żebyś odpoczęła."],
+        ["Najlepiej z nią porozmawiać.", "Najlepiej, żebyś z nią porozmawiała."],
+        ["Dobrze jest mieć plan.", "Dobrze by było, żebyś miała plan."],
+        ["Ważne jest, żeby dobrze spać.", "Ważne, żebyś dobrze spała."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Warto, trzeba y można son impersonales: nunca cambian de forma y siempre van con infinitivo. Warto poczytać coś nudnego (conviene leer algo aburrido), Trzeba się kłaść o tej samej porze (hay que acostarse a la misma hora), Można spróbować (se puede probar). Si quieres decir claramente quién tiene que hacerlo, usa musieć: Musisz odpocząć."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Warto, że czytasz. / Lepiej żeby spać.",
+      "right": "Warto czytać. / Lepiej spać. / Lepiej, żebyś spał.",
+      "explanation": "Warto va siempre con infinitivo. Con lepiej, o infinitivo solo o żeby con persona; no mezcles los dos."
+    },
+    {
+      "type": "comparison",
+      "source": "Te aconsejo que dejes el café. Es mejor que no tomes café por la noche.",
+      "target": "Radzę ci odstawić kawę. Lepiej, żebyś nie pił kawy wieczorem.",
+      "note": "El español suele usar «que» + subjuntivo en los dos casos. El polaco prefiere el infinitivo con radzę ci, y żeby + pasado con lepiej cuando hay una persona."
+    },
+    {
+      "type": "explanation",
+      "text": "El aspecto también aconseja. Para una acción única que hay que hacer, perfectivo: Radzę ci wypić melisę (hoy, una taza). Para un hábito, imperfectivo: Radzę ci pić melisę (todas las noches). Y cuando aconsejas no hacer algo, casi siempre imperfectivo: Radzę ci nie pić kawy, Lepiej, żebyś nie pił kawy; fíjate también en el genitivo tras la negación."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Radzę cię nie wypić kawę wieczorem.",
+      "right": "Radzę ci nie pić kawy wieczorem.",
+      "explanation": "Tres cambios: dativo (ci), imperfectivo tras la negación (nie pić) y genitivo del objeto (kawy)."
+    },
+    {
+      "type": "explanation",
+      "text": "Los consejos tienen distinta fuerza. Lo más suave es el condicional de A2: Na twoim miejscu porozmawiałbym z nią, Mógłbyś z nią porozmawiać. Después vienen może…? (¿y si…?), proponuję, żebyś, radzę ci y powinieneś. Lo más fuerte es musisz z nią porozmawiać. Si nadie te ha pedido consejo, empieza por abajo."
+    },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Ś pegada a otra consonante: śpi, śniadanie, świetnie"
+    },
+    {
+      "type": "explanation",
+      "text": "En śpisz (duermes) la ś va pegada a la p, sin vocal en medio. Para decirla, sonríe, acerca el centro de la lengua al paladar y deja salir un soplo fino: ś es más suave que la «sh» inglesa. Luego cierra los labios para la p. Los españoles suelen añadir una e delante o convertirla en s: di [śpisz], no [espis]. Fíjate en cómo cambia la familia: spać y sen llevan s, pero śpię y śnić llevan ś."
+    },
+    {
+      "type": "table",
+      "caption": "Con s y con ś",
+      "columns": ["Con s", "Con ś", "Significado"],
+      "rows": [
+        ["spać", "śpię, śpisz", "dormir / duermo, duermes"],
+        ["sen", "śnić", "sueño / soñar (durmiendo)"],
+        ["smak", "śmiać się", "sabor / reírse"],
+        ["sport", "śpiewać", "deporte / cantar"],
+        ["swój", "świetnie", "su propio / genial"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Quién aconseja, a quién y qué" },
+    {
+      "type": "reading",
+      "title": "Kącik porad: „Nie umiem odmawiać”",
+      "paragraphs": [
+        "Dzień dobry, pani Walerio! Mam trzydzieści jeden lat i jeden problem: nie umiem odmawiać. Koledzy z pracy cały dzień proszą mnie o przysługi, siostra zostawia mi dzieci na weekend, a sąsiad jeździ moim samochodem częściej niż ja. Jestem przemęczona. Co mi pani radzi? Ta, która zawsze mówi „tak”.",
+        "Droga Czytelniczko! Po pierwsze, dobrze, że pani o tym pisze. Radzę zacząć od czegoś małego. Kiedy ktoś znowu poprosi o przysługę, lepiej nie odpowiadać od razu. Zdanie „Pomyślę i dam ci znać” daje czas.",
+        "Proponuję też, żeby przez tydzień zapisywała pani wszystkie przysługi. Na pewno się pani zdziwi! Potem warto wybrać dwie, których nie chce pani więcej robić, i spokojnie porozmawiać z tymi osobami. Nie trzeba długo tłumaczyć: „W ten weekend nie mogę” to pełne zdanie.",
+        "I najważniejsze: na początku może się pani czuć źle. To normalne i to mija. A co do samochodu: radzę jeszcze dzisiaj odebrać sąsiadowi kluczyki. Pozdrawiam serdecznie, Waleria."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Lo que conviene saber",
+      "paragraphs": [
+        "Para los nervios y el insomnio, el remedio casero clásico es la melisa, que se vende en bolsitas en cualquier supermercado. Para el resfriado, la abuela preparará syrop z cebuli, un jarabe de cebolla y azúcar o miel.",
+        "Cuando un buen consejo acaba en desastre, alguien citará el refrán Dobrymi chęciami piekło jest wybrukowane (el infierno está empedrado de buenas intenciones).",
+        "Un consejo a una persona mayor o desconocida suena mejor con pan / pani y en condicional: Może mogłaby pani…? (¿quizá podría usted…?).",
+        "Si no vas a seguir el consejo, no hace falta discutirlo: Dziękuję, pomyślę o tym (gracias, lo pensaré) cierra el tema con elegancia."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: tu propio consultorio" },
+    {
+      "type": "mission",
+      "title": "Sé consejero por un día",
+      "steps": [
+        "Inventa o pide a tus amigos tres problemas: de sueño, de dinero, con un vecino, con el polaco.",
+        "Para cada uno, escribe un consejo general (lepiej, warto o trzeba + infinitivo) y dos personales (radzę ci…, lepiej, żebyś…).",
+        "Para uno de los problemas, da tres consejos de fuerza creciente: na twoim miejscu…, radzę ci…, musisz…",
+        "Representa una conversación en la que dos consejeros no se ponen de acuerdo y la persona responde: już próbowałem / próbowałam, tylko że…",
+        "Escribe una respuesta de consultorio (unas 80 palabras), como Waleria.",
+        "Léela en voz alta y cuida la ś pegada a otra consonante: śpij, świetnie, śniadanie."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Radzę ci odstawić kawę.", "translation": "Te aconsejo que dejes el café." },
+        {
+          "text": "Radzę pani pójść do lekarza.",
+          "translation": "Le aconsejo que vaya al médico. (a una señora)"
+        },
+        { "text": "Lepiej ćwiczyć rano.", "translation": "Es mejor hacer deporte por la mañana." },
+        {
+          "text": "Ważne, żebyś odpoczęła.",
+          "translation": "Es importante que descanses. (a una mujer)"
+        },
+        {
+          "text": "Najlepiej, żebyś z nią porozmawiał.",
+          "translation": "Lo mejor es que hables con ella. (a un hombre)"
+        },
+        { "text": "Warto spróbować.", "translation": "Merece la pena probar." },
+        { "text": "Już próbowałam.", "translation": "Ya lo he intentado. (habla una mujer)" },
+        { "text": "Dziękuję, pomyślę o tym.", "translation": "Gracias, lo pensaré." }
+      ],
+      "canDo": [
+        "aconsejar a alguien con radzić + dativo e infinitivo",
+        "dar un consejo general: lepiej, warto, trzeba + infinitivo",
+        "dar un consejo personal: lepiej, żebyś…; ważne, żebyś…",
+        "elegir el aspecto: wypić (una vez), pić (hábito), nie pić (negación)",
+        "graduar la fuerza del consejo y responder con educación",
+        "pronunciar ś pegada a otra consonante: śpisz, świetnie"
+      ]
+    }
+  ]
+}

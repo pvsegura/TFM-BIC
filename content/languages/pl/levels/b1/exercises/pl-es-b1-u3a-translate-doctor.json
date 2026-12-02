@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-translate-doctor",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (a un señor): Le aconsejo que vaya al médico.",
+  "explanation": "Pan en dativo: panu.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Radzę panu pójść do lekarza.",
+      "Radzę panu iść do lekarza.",
+      "Radzę panu, żeby pan poszedł do lekarza."
+    ],
+    "caseSensitive": false
+  }
+}

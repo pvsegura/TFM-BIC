@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-listen-problem",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problema tiene Tomek?",
+  "explanation": "Kładę się o dwunastej, a o czwartej dalej patrzę w sufit.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No consigue dormirse."
+      },
+      {
+        "id": "opt-b",
+        "text": "Duerme demasiado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le duele la cabeza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

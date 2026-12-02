@@ -363,7 +363,13 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     subjuntivo de poder / dormir / sentir / pedir; cuándo tónico / cuando átono; Gordo, emancipación, cuando las ranas críen
     pelo) y `pl-es-b1-unit-2-dreams` (order 1025; futuro en las dos partes, dopóki / dopóki nie / aż, zanim, aspecto con kiedy,
     zostać + instr., marzyć o + loc.; ą final; roczek, kaktus), 36 / 36. Foto compartida del usuario: `b1-u2-letter.png`.
-  - Siguiente: unidad 3A «Te recomiendo que…» (consejos; radzić, żeby…); con la 3B va el repaso 1–3.
+  - Unidad 3A escrita en los dos (un amigo con insomnio y dos consejeros que no se ponen de acuerdo): `es-b1-unit-3-advice`
+    (order 30, draft; recomendar / aconsejar / sugerir que + subjuntivo o infinitivo, es mejor + inf. / que + subj., fuerza del
+    consejo; b y g suaves; tila, siesta, consultorio) y `pl-es-b1-unit-3-advice` (order 1030; radzić + dat. + inf. / żeby,
+    lepiej / najlepiej / ważne, warto / trzeba / można, aspecto en los consejos; ś + consonante; melisa, syrop z cebuli),
+    36 / 36. Foto compartida pendiente del usuario: `b1-u3-advice.png` (prompt en b1-unit-3a.mjs). NO subir antes de
+    tenerla: la lección pl está en "published".
+  - Siguiente: unidad 3B «No lo hagas» (normas y advertencias, imperativo negativo) + repaso 1–3 (es kit 1000, pl 9900).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los

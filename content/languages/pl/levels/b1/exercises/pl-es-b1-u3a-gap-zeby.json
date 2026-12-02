@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-gap-zeby",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con żebyś, żebyście o żeby.",
+  "explanation": "La persona está en el resto de la frase.",
+  "configuration": {
+    "text": "Ważne, ___ (ty) nie pił tyle kawy. Proponuję, ___ (wy) wyjechali w piątek. Dobrze by było, ___ Tomek poszedł do lekarza. Najlepiej, ___ pani do nas zadzwoniła.",
+    "gaps": [
+      {
+        "accepted": ["żebyś"]
+      },
+      {
+        "accepted": ["żebyście"]
+      },
+      {
+        "accepted": ["żeby"]
+      },
+      {
+        "accepted": ["żeby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

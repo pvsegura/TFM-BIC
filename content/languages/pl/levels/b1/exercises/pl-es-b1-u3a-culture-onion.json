@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-culture-onion",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Para qué sirve el syrop z cebuli?",
+  "explanation": "Es un remedio casero de cebolla y azúcar o miel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para el resfriado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Para aliñar ensaladas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para dormir mejor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

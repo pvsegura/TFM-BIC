@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u3a-once-aspect",
+  "lessonId": "pl-es-b1-unit-3-advice",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 23,
+    "phase": "structure"
+  },
+  "prompt": "Aconsejas a una amiga leer un artículo concreto, una vez, hasta el final. ¿Qué eliges?",
+  "explanation": "Una acción única y completa va en perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Radzę ci przeczytać ten artykuł."
+      },
+      {
+        "id": "opt-b",
+        "text": "Radzę ci czytać ten artykuł codziennie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Radzę ci nie czytać tego artykułu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
