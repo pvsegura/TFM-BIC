@@ -63,6 +63,15 @@ export function OtherCoursesPage() {
                   >
                     {t.lessons}
                   </Link>
+                  {course.landing ? (
+                    <Link
+                      to={course.landing.path}
+                      className="underline underline-offset-2"
+                      lang={course.instruction}
+                    >
+                      {course.landing.label}
+                    </Link>
+                  ) : null}
                 </p>
               </Card>
             </li>

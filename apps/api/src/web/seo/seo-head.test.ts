@@ -1,0 +1,193 @@
+import { describe, expect, it } from "vitest";
+
+import {
+  buildSitemap,
+  classifySpaPath,
+  noindexShell,
+  seoHeadTags,
+  shellForPage,
+} from "./seo-head.js";
+import { SEO_PAGES, SPA_ROUTE_SEGMENTS, type SeoPage } from "./seo-pages.js";
+
+const SHELL = `<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Old title</title>
+    <meta
+      name="description"
+      content="Old description"
+    />
+    <meta property="og:title" content="Old" />
+    <meta property="og:locale" content="pl_PL" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>`;
+
+const page = (path: string): SeoPage => {
+  const found = SEO_PAGES.find((p) => p.path === path);
+  if (!found) throw new Error(path);
+  return found;
+};
+
+function jsonLdBlocks(html: string): Record<string, unknown>[] {
+  return [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(
+    (match) => JSON.parse(match[1] ?? "") as Record<string, unknown>,
+  );
+}
+
+describe("the page list", () => {
+  it("has unique paths and titles, and snippet-sized titles and descriptions", () => {
+    expect(new Set(SEO_PAGES.map((p) => p.path)).size).toBe(SEO_PAGES.length);
+    expect(new Set(SEO_PAGES.map((p) => p.title)).size).toBe(SEO_PAGES.length);
+    for (const p of SEO_PAGES) {
+      expect(p.title.length, p.path).toBeLessThanOrEqual(65);
+      expect(p.description.length, p.path).toBeGreaterThanOrEqual(50);
+      expect(p.description.length, p.path).toBeLessThanOrEqual(170);
+    }
+  });
+
+  it("lists only paths the SPA routes", () => {
+    for (const p of SEO_PAGES.filter((p) => p.path !== "/")) {
+      expect(SPA_ROUTE_SEGMENTS.has(p.path.split("/")[1] ?? ""), p.path).toBe(true);
+    }
+  });
+
+  it("has a Spanish landing page for Spain and Polish pages for Poland", () => {
+    expect(SEO_PAGES.filter((p) => p.language === "es").map((p) => p.path)).toContain(
+      "/es/curso-de-polaco",
+    );
+    expect(SEO_PAGES.filter((p) => p.language === "pl").length).toBeGreaterThan(5);
+  });
+});
+
+describe("shellForPage", () => {
+  it("replaces the shell's own title, description and Open Graph tags instead of duplicating them", () => {
+    const html = shellForPage(SHELL, page("/cennik"));
+
+    expect(html.match(/<title>/g)).toHaveLength(1);
+    expect(html.match(/name="description"/g)).toHaveLength(1);
+    expect(html.match(/property="og:title"/g)).toHaveLength(1);
+    expect(html).not.toContain("Old");
+    expect(html).toContain("<title>Cennik kursu hiszpańskiego online | Verbysia</title>");
+    expect(html).toContain('<link rel="icon" href="/favicon.svg"');
+    expect(html).toContain('<script type="module" src="/src/main.tsx">');
+  });
+
+  it("sets the document language, og:locale and a self-referencing hreflang per market", () => {
+    const polish = shellForPage(SHELL, page("/"));
+    const spanish = shellForPage(SHELL, page("/es/curso-de-polaco"));
+
+    expect(polish).toContain('<html lang="pl">');
+    expect(polish).toContain('hreflang="pl" href="https://www.verbysia.com/"');
+    expect(polish).toContain('hreflang="x-default" href="https://www.verbysia.com/"');
+    expect(spanish).toContain('<html lang="es">');
+    expect(spanish).toContain('<meta property="og:locale" content="es_ES" />');
+    expect(spanish).toContain('hreflang="es" href="https://www.verbysia.com/es/curso-de-polaco"');
+    // Different products: the Spanish course page is not an alternate of the Polish home.
+    expect(spanish).not.toContain('hreflang="pl"');
+  });
+
+  it("adds a lang attribute when the shell has none", () => {
+    expect(shellForPage("<html><head></head></html>", page("/faq"))).toContain('<html lang="pl">');
+  });
+
+  it("escapes values so no text can break out of an attribute or a script", () => {
+    const tags = seoHeadTags({
+      ...page("/faq"),
+      title: 'A "quoted" <title> & more',
+      description: "</script><script>alert(1)</script> padding padding padding padding",
+    });
+
+    expect(tags).toContain("A &quot;quoted&quot; &lt;title&gt; &amp; more");
+    expect(tags).not.toContain("<script>alert");
+    for (const block of jsonLdBlocks(tags)) expect(block["@context"]).toBe("https://schema.org");
+  });
+});
+
+describe("structured data", () => {
+  it("describes the organisation and the website on the home page", () => {
+    const types = jsonLdBlocks(seoHeadTags(page("/"))).map((b) => b["@type"]);
+    expect(types).toEqual(["Organization", "WebSite"]);
+  });
+
+  it("describes the paid Spanish course and the free Polish course as online courses", () => {
+    const [spanish] = jsonLdBlocks(seoHeadTags(page("/kurs-a1")));
+    const [polish] = jsonLdBlocks(seoHeadTags(page("/es/curso-de-polaco")));
+
+    expect(spanish).toMatchObject({
+      "@type": "Course",
+      inLanguage: "pl",
+      isAccessibleForFree: false,
+    });
+    expect(spanish).not.toHaveProperty("offers");
+    expect(polish).toMatchObject({
+      "@type": "Course",
+      inLanguage: "es",
+      isAccessibleForFree: true,
+      offers: { price: 0 },
+      hasCourseInstance: { courseMode: "Online" },
+    });
+  });
+
+  it("gives every inner page a breadcrumb rooted at its market's landing page", () => {
+    const blocks = jsonLdBlocks(seoHeadTags(page("/metoda-puente")));
+    expect(blocks.at(-1)).toMatchObject({
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { position: 1, item: "https://www.verbysia.com/" },
+        { position: 2, name: "Metoda PUENTE", item: "https://www.verbysia.com/metoda-puente" },
+      ],
+    });
+  });
+});
+
+describe("noindexShell", () => {
+  it("marks the page noindex and drops the default description", () => {
+    const html = noindexShell(SHELL, "Nie znaleziono");
+
+    expect(html).toContain('<meta name="robots" content="noindex, follow" />');
+    expect(html).toContain("<title>Nie znaleziono</title>");
+    expect(html).not.toContain("Old description");
+  });
+});
+
+describe("classifySpaPath", () => {
+  it.each([
+    ["/", "seo-page"],
+    ["/es/curso-de-polaco", "seo-page"],
+    ["/learn/pl/a1", "spa"],
+    ["/dashboard", "spa"],
+    ["/wyzwanie-7-dni/demo/x", "spa"],
+    ["/login", "noindex"],
+    ["/zakup/sukces", "noindex"],
+    ["/es", "not-found"],
+    ["/es/otra", "not-found"],
+    ["/nope", "not-found"],
+    ["/.env", "not-found"],
+  ])("%s → %s", (path, kind) => {
+    expect(classifySpaPath(path)).toBe(kind);
+  });
+});
+
+describe("buildSitemap", () => {
+  it("lists every indexable page once, as absolute URLs", () => {
+    const xml = buildSitemap();
+
+    expect(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>')).toBe(true);
+    expect(xml.match(/<url>/g)).toHaveLength(SEO_PAGES.length);
+    expect(xml).toContain("<loc>https://www.verbysia.com/</loc>");
+    expect(xml).toContain("<priority>1.0</priority>");
+  });
+
+  it("adds hreflang links only for pages with true translations", () => {
+    const xml = buildSitemap([
+      { ...page("/cennik"), alternates: { es: "/es/precios" } },
+      page("/faq"),
+    ]);
+
+    expect(xml.match(/xhtml:link/g)).toHaveLength(2);
+    expect(xml).toContain('hreflang="es" href="https://www.verbysia.com/es/precios"');
+  });
+});

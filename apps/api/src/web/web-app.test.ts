@@ -58,7 +58,9 @@ describe("the SPA shell", () => {
 
     expect(response.statusCode).toBe(200);
     expect(response.headers["content-type"]).toBe("text/html; charset=utf-8");
-    expect(response.body).toBe(INDEX_HTML);
+    // The home page's own head (seo-head.test.ts) is written into the shell.
+    expect(response.body).toContain('<script type="module" src="/assets/index-AbC123.js">');
+    expect(response.body).toContain('<link rel="canonical" href="https://www.verbysia.com/" />');
     expect(response.headers["content-security-policy"]).toBe(CONTENT_SECURITY_POLICY);
     expect(response.headers["x-frame-options"]).toBe("DENY");
     expect(response.headers["x-content-type-options"]).toBe("nosniff");
@@ -69,7 +71,7 @@ describe("the SPA shell", () => {
     expect(response.headers["x-request-id"]).toBeDefined();
   });
 
-  it.each(["/learn/lessons/pl-a1-01", "/dashboard", "/privacy", "/newsletter/confirm"])(
+  it.each(["/learn/lessons/pl-a1-01", "/dashboard", "/learn/pl/a1"])(
     "answers a browser navigation to the client-side route %s with the shell",
     async (url) => {
       const response = await server().inject({ method: "GET", url, headers: NAVIGATION });
@@ -79,6 +81,62 @@ describe("the SPA shell", () => {
       expect(response.headers["content-security-policy"]).toBe(CONTENT_SECURITY_POLICY);
     },
   );
+
+  it.each(["/newsletter/confirm", "/login", "/reset-password"])(
+    "serves the public utility page %s with a noindex shell",
+    async (url) => {
+      const response = await server().inject({ method: "GET", url, headers: NAVIGATION });
+
+      expect(response.statusCode).toBe(200);
+      expect(response.body).toContain('<meta name="robots" content="noindex, follow" />');
+      expect(response.body).toContain('src="/assets/index-AbC123.js"');
+    },
+  );
+
+  it.each(["/does-not-exist", "/cennik-stary/x", "/es/no-existe", "/wp-login.php"])(
+    "answers a navigation to %s, which no SPA route matches, with the shell and a real 404",
+    async (url) => {
+      const response = await server().inject({ method: "GET", url, headers: NAVIGATION });
+
+      expect(response.statusCode).toBe(404);
+      expect(response.body).toContain('<meta name="robots" content="noindex, follow" />');
+      expect(response.body).toContain('src="/assets/index-AbC123.js"');
+      expect(response.headers["content-security-policy"]).toBe(CONTENT_SECURITY_POLICY);
+    },
+  );
+
+  it.each([
+    ["/cennik", "https://www.verbysia.com/cennik"],
+    ["/privacy", "https://www.verbysia.com/privacy"],
+    ["/es/curso-de-polaco", "https://www.verbysia.com/es/curso-de-polaco"],
+  ])("serves the indexable page %s with its own canonical URL", async (url, canonical) => {
+    const response = await server().inject({ method: "GET", url, headers: NAVIGATION });
+
+    expect(response.statusCode).toBe(200);
+    expect(response.body).toContain(`<link rel="canonical" href="${canonical}" />`);
+    expect(response.body).not.toContain("noindex");
+    expect(response.headers["cache-control"]).toBe("no-cache");
+  });
+
+  it("redirects an indexable page's trailing-slash address to the canonical one, keeping the query", async () => {
+    const response = await server().inject({
+      method: "GET",
+      url: "/kurs-a1/?utm_source=x",
+      headers: NAVIGATION,
+    });
+
+    expect(response.statusCode).toBe(301);
+    expect(response.headers.location).toBe("/kurs-a1?utm_source=x");
+  });
+
+  it("serves a sitemap built from the indexable pages, never a stale file", async () => {
+    const response = await server().inject({ method: "GET", url: "/sitemap.xml" });
+
+    expect(response.statusCode).toBe(200);
+    expect(response.headers["content-type"]).toBe("application/xml; charset=utf-8");
+    expect(response.body).toContain("<loc>https://www.verbysia.com/es/curso-de-polaco</loc>");
+    expect(response.body).not.toContain("/dashboard");
+  });
 
   it("keeps JSON 404s for anything that is not a page navigation", async () => {
     const fetchLike = await server().inject({

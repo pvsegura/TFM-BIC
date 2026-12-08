@@ -1,0 +1,232 @@
+/**
+ * Verbysia's indexable pages, as search engines and link previews should see them before any
+ * JavaScript runs. The server writes each page's own `<title>`, description, canonical URL,
+ * hreflang, Open Graph tags and structured data into the SPA shell (seo-head.ts), and builds
+ * /sitemap.xml from this same list, so a page is indexable exactly when it is listed here.
+ *
+ * Two markets, two languages:
+ * - Poland (`pl`): Polish speakers learning Spanish — the main, paid course, Polish slugs.
+ * - Spain (`es`): Spanish speakers learning Polish — the free course, Spanish slugs under /es/.
+ * The two courses are different products, so their pages are not hreflang alternates of each
+ * other; `alternates` lists only true translations of the same page.
+ *
+ * Keep titles and descriptions in step with the client's own `useDocumentMeta` texts (the
+ * i18n catalogs): Google renders the page and reads the client's title too.
+ */
+
+export const SITE_ORIGIN = "https://www.verbysia.com";
+export const SITE_NAME = "Verbysia";
+
+export type SeoLanguage = "pl" | "es";
+
+/** Which structured data (schema.org JSON-LD) the page carries besides its breadcrumb. */
+export type SeoSchema = "home" | "course-es-for-pl" | "course-pl-for-es" | "none";
+
+export interface SeoPage {
+  path: string;
+  language: SeoLanguage;
+  title: string;
+  description: string;
+  /** Short name for the breadcrumb trail (the home page has none). */
+  breadcrumb?: string;
+  schema: SeoSchema;
+  /** True translations of this page, by language (hreflang). The page itself is added. */
+  alternates?: Partial<Record<SeoLanguage, string>>;
+  /** The page hreflang `x-default` points to, for visitors whose language has no version. */
+  xDefault?: boolean;
+  sitemap: { priority: number; changefreq: "weekly" | "monthly" | "yearly" };
+}
+
+export const OG_LOCALES: Readonly<Record<SeoLanguage, string>> = { pl: "pl_PL", es: "es_ES" };
+
+/** The landing page of each market, the root of its breadcrumb trail. */
+export const MARKET_HOME: Readonly<Record<SeoLanguage, { path: string; name: string }>> = {
+  pl: { path: "/", name: "Verbysia" },
+  es: { path: "/es/curso-de-polaco", name: "Curso de polaco" },
+};
+
+export const SEO_PAGES: readonly SeoPage[] = [
+  // ── Poland: Spanish for Polish speakers ────────────────────────────────────────────────────
+  {
+    path: "/",
+    language: "pl",
+    title: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
+    description:
+      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, kurs A1 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
+    schema: "home",
+    xDefault: true,
+    sitemap: { priority: 1, changefreq: "weekly" },
+  },
+  {
+    path: "/wyzwanie-7-dni",
+    language: "pl",
+    title: "Darmowe wyzwanie 7 dni — hiszpański od zera | Verbysia",
+    description:
+      "Darmowy, 7-dniowy program dla początkujących: powitania, ser i estar, pytania, kawiarnia, mówienie o sobie, słuchanie i pierwsza rozmowa. Wyjaśnienia po polsku.",
+    breadcrumb: "Wyzwanie 7 dni",
+    schema: "none",
+    sitemap: { priority: 0.9, changefreq: "monthly" },
+  },
+  {
+    path: "/kurs-a1",
+    language: "pl",
+    title: "Kurs hiszpańskiego A1 online dla Polaków | Verbysia",
+    description:
+      "Hiszpański A1 od podstaw metodą PUENTE: lekcje z wyjaśnieniami po polsku, ćwiczenia, trener pamięci i nagrania. Zacznij od darmowego wyzwania 7 dni.",
+    breadcrumb: "Kurs A1",
+    schema: "course-es-for-pl",
+    sitemap: { priority: 0.8, changefreq: "monthly" },
+  },
+  {
+    path: "/metoda-puente",
+    language: "pl",
+    title: "Metoda PUENTE — jak uczymy hiszpańskiego | Verbysia",
+    description:
+      "Metoda PUENTE łączy powtórki w odstępach, aktywne przypominanie, skojarzenia i praktykę mówienia. Poznaj sześć kroków i to, na czym się opieramy.",
+    breadcrumb: "Metoda PUENTE",
+    schema: "none",
+    sitemap: { priority: 0.8, changefreq: "monthly" },
+  },
+  {
+    path: "/test-sluchu",
+    language: "pl",
+    title: "Darmowy test rozumienia ze słuchu — hiszpański | Verbysia",
+    description:
+      "Sprawdź, ile rozumiesz ze słuchu po hiszpańsku: 4 sytuacje z życia, 40 pytań po polsku i orientacyjny poziom. Bez konta.",
+    breadcrumb: "Test słuchu",
+    schema: "none",
+    sitemap: { priority: 0.7, changefreq: "monthly" },
+  },
+  {
+    path: "/cennik",
+    language: "pl",
+    title: "Cennik kursu hiszpańskiego online | Verbysia",
+    description:
+      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kurs A1 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
+    breadcrumb: "Cennik",
+    schema: "none",
+    sitemap: { priority: 0.7, changefreq: "monthly" },
+  },
+  {
+    path: "/ksiazka",
+    language: "pl",
+    title: "Książka „Hiszpański metodą PUENTE · A1” z kodami QR | Verbysia",
+    description:
+      "Cyfrowa książka do hiszpańskiego A1 z wyjaśnieniami po polsku. Każdy rozdział ma kod QR, który otwiera lekcję i ćwiczenia w aplikacji. Pobierz bezpłatną próbkę.",
+    breadcrumb: "Książka",
+    schema: "none",
+    sitemap: { priority: 0.6, changefreq: "monthly" },
+  },
+  {
+    path: "/faq",
+    language: "pl",
+    title: "Nauka hiszpańskiego — najczęstsze pytania | Verbysia",
+    description:
+      "Odpowiedzi na pytania o naukę hiszpańskiego w Verbysii: dla kogo jest kurs, ile czasu potrzeba, ile kosztuje i jak działa trener pamięci.",
+    breadcrumb: "Najczęstsze pytania",
+    schema: "none",
+    sitemap: { priority: 0.6, changefreq: "monthly" },
+  },
+  {
+    path: "/inne-kursy",
+    language: "pl",
+    title: "Nasze kursy — Verbysia",
+    description:
+      "Każdy kurs nazywamy w języku osób, które się go uczą. Kurs główny to hiszpański dla Polaków; pozostałe są bezpłatne.",
+    breadcrumb: "Nasze kursy",
+    schema: "none",
+    sitemap: { priority: 0.4, changefreq: "monthly" },
+  },
+  {
+    path: "/kontakt",
+    language: "pl",
+    title: "Kontakt — Verbysia",
+    description:
+      "Napisz do nas przez WhatsApp lub e-mail. Odpowiadamy na pytania o kurs, ceny i dostęp.",
+    breadcrumb: "Kontakt",
+    schema: "none",
+    sitemap: { priority: 0.4, changefreq: "yearly" },
+  },
+  {
+    path: "/regulamin",
+    language: "pl",
+    title: "Regulamin — Verbysia",
+    description: "Regulamin sprzedaży i korzystania z serwisu Verbysia.",
+    breadcrumb: "Regulamin",
+    schema: "none",
+    sitemap: { priority: 0.2, changefreq: "yearly" },
+  },
+  {
+    path: "/privacy",
+    language: "pl",
+    title: "Polityka prywatności — Verbysia",
+    description: "Jakie dane przetwarza Verbysia, w jakim celu i jakie masz prawa.",
+    breadcrumb: "Polityka prywatności",
+    schema: "none",
+    sitemap: { priority: 0.2, changefreq: "yearly" },
+  },
+
+  // ── Spain: Polish for Spanish speakers ─────────────────────────────────────────────────────
+  {
+    path: "/es/curso-de-polaco",
+    language: "es",
+    title: "Curso de polaco online gratis desde cero | Verbysia",
+    description:
+      "Aprende polaco con explicaciones en español: reto gratis de 7 días, curso A1 completo (12 unidades, más de 1000 ejercicios, audio y examen) y nivel A2 en marcha.",
+    schema: "course-pl-for-es",
+    sitemap: { priority: 0.9, changefreq: "weekly" },
+  },
+];
+
+/**
+ * First path segments the SPA routes (apps/web/src/router.tsx). A page navigation to any other
+ * path is answered with the shell *and a 404 status*, so search engines never index the SPA's
+ * not-found page as a real page (no "soft 404"). Keep in step with the router.
+ */
+export const SPA_ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
+  // public
+  "metoda-puente",
+  "wyzwanie-7-dni",
+  "kurs-a1",
+  "cennik",
+  "inne-kursy",
+  "test-sluchu",
+  "ksiazka",
+  "kontakt",
+  "regulamin",
+  "faq",
+  "es",
+  "login",
+  "register",
+  "verify-email",
+  "forgot-password",
+  "reset-password",
+  "newsletter",
+  "privacy",
+  "account-deleted",
+  "learn",
+  // signed-in
+  "dashboard",
+  "progress",
+  "achievements",
+  "profile",
+  "zakup",
+  "settings",
+  "admin",
+  "teacher",
+]);
+
+/**
+ * Public SPA paths that are useful to people but not as search results; their shell carries
+ * `noindex`. Signed-in areas are already kept out by robots.txt.
+ */
+export const NOINDEX_SEGMENTS: ReadonlySet<string> = new Set([
+  "login",
+  "register",
+  "verify-email",
+  "forgot-password",
+  "reset-password",
+  "newsletter",
+  "account-deleted",
+  "zakup",
+]);

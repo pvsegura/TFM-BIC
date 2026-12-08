@@ -119,6 +119,15 @@ const MARKETING_ROUTES: RouteObject[] = [
     lazy: () =>
       import("./pages/public/terms-page.js").then(({ TermsPage }) => ({ Component: TermsPage })),
   },
+  // Spain market: Polish for Spanish speakers, in Spanish, under /es/ (which also switches the
+  // interface to Spanish — i18n/index.ts). Its search metadata: apps/api/src/web/seo/seo-pages.ts.
+  {
+    path: "es/curso-de-polaco",
+    lazy: () =>
+      import("./pages/public/course-landing-page.js").then(({ PolishCourseLandingPage }) => ({
+        Component: PolishCourseLandingPage,
+      })),
+  },
   {
     path: "faq",
     lazy: () =>

@@ -11,6 +11,8 @@ export interface CourseLabel {
   instruction: string;
   name: string;
   description: string;
+  /** The course's own landing page for its market, and the link text in its learners' language. */
+  landing?: { path: string; label: string };
 }
 
 export const COURSES: readonly CourseLabel[] = [
@@ -27,6 +29,7 @@ export const COURSES: readonly CourseLabel[] = [
     name: "Polaco para hispanohablantes",
     description:
       "Método PUENTE, explicaciones en español, libro y cuaderno de ejercicios. En construcción: nuevas lecciones cada semana.",
+    landing: { path: "/es/curso-de-polaco", label: "Más sobre el curso" },
   },
   {
     language: "pl",

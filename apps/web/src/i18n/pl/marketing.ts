@@ -100,7 +100,7 @@ export const marketing = {
     floatingLabel: "Napisz na WhatsApp",
   },
   home: {
-    metaTitle: "Verbysia — nauka hiszpańskiego od podstaw dla Polaków",
+    metaTitle: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     metaDescription:
       "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, kurs A1 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
     eyebrow: "Hiszpański dla Polaków",
@@ -296,7 +296,7 @@ export const marketing = {
     nameNote: "Nazwa „Metoda PUENTE” jest nazwą roboczą.",
   },
   challenge: {
-    metaTitle: "Darmowe wyzwanie: 7 dni, żeby zacząć mówić po hiszpańsku | Verbysia",
+    metaTitle: "Darmowe wyzwanie 7 dni — hiszpański od zera | Verbysia",
     metaDescription:
       "Darmowy, 7-dniowy program dla początkujących: powitania, ser i estar, pytania, kawiarnia, mówienie o sobie, słuchanie i pierwsza rozmowa. Wyjaśnienia po polsku.",
     title: "7 dni, żeby zacząć mówić po hiszpańsku",
@@ -406,7 +406,7 @@ export const marketing = {
     cta: "Zacznij od wyzwania 7 dni",
   },
   pricing: {
-    metaTitle: "Cennik — Verbysia",
+    metaTitle: "Cennik kursu hiszpańskiego online | Verbysia",
     metaDescription:
       "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kurs A1 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
     title: "Cennik",
@@ -448,7 +448,7 @@ export const marketing = {
     tableTitle: "Porównanie planów",
   },
   faq: {
-    metaTitle: "Najczęstsze pytania — Verbysia",
+    metaTitle: "Nauka hiszpańskiego — najczęstsze pytania | Verbysia",
     metaDescription:
       "Odpowiedzi na pytania o naukę hiszpańskiego w Verbysii: dla kogo jest kurs, ile czasu potrzeba, ile kosztuje i jak działa trener pamięci.",
     title: "Najczęstsze pytania",

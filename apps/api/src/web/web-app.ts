@@ -5,6 +5,9 @@ import { brotliCompressSync, constants as zlib, gzipSync } from "node:zlib";
 import { WEB_SECURITY_HEADERS } from "@verbysia/contracts";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 
+import { buildSitemap, classifySpaPath, noindexShell, shellForPage } from "./seo/seo-head.js";
+import { SEO_PAGES } from "./seo/seo-pages.js";
+
 /**
  * Serving the built SPA from the API's own origin (M17, ADR-028) — staging/production only
  * (`WEB_DIST_DIR`); in development/test Vite serves it. One origin keeps the `SameSite=Strict`
@@ -28,6 +31,12 @@ export interface WebApp {
   /** URL path → file. */
   files: ReadonlyMap<string, WebFile>;
   shell: WebFile;
+  /** Indexable page path → the shell with that page's own head (SEO, seo/seo-pages.ts). */
+  pages: ReadonlyMap<string, WebFile>;
+  /** The shell for public utility pages search engines should not index. */
+  noindex: WebFile;
+  /** The shell sent with a 404 status to a navigation no SPA route matches. */
+  notFound: WebFile;
 }
 
 const CONTENT_TYPES: Readonly<Record<string, string>> = {
@@ -69,8 +78,25 @@ function cacheControlFor(urlPath: string): string {
   return "public, max-age=3600";
 }
 
-const COMPRESSIBLE = /^(text\/|application\/(json|manifest\+json)|image\/svg\+xml)/;
+const COMPRESSIBLE = /^(text\/|application\/(json|manifest\+json|xml)|image\/svg\+xml)/;
 const MIN_COMPRESS_BYTES = 1024;
+
+function webFile(body: Buffer, contentType: string, cacheControl: string): WebFile {
+  const compress = COMPRESSIBLE.test(contentType) && body.length >= MIN_COMPRESS_BYTES;
+  return {
+    body,
+    contentType,
+    cacheControl,
+    ...(compress
+      ? {
+          brotli: brotliCompressSync(body, { params: { [zlib.BROTLI_PARAM_QUALITY]: 9 } }),
+          gzip: gzipSync(body, { level: 9 }),
+        }
+      : {}),
+  };
+}
+
+const HTML = "text/html; charset=utf-8";
 
 function listFiles(dir: string, prefix = ""): string[] {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -97,24 +123,35 @@ export function loadWebApp(distDir: string): WebApp {
     }
     const urlPath = `/${relative}`;
     const body = readFileSync(path.join(distDir, relative));
-    const compress = COMPRESSIBLE.test(contentType) && body.length >= MIN_COMPRESS_BYTES;
-    files.set(urlPath, {
-      body,
-      contentType,
-      cacheControl: cacheControlFor(urlPath),
-      ...(compress
-        ? {
-            brotli: brotliCompressSync(body, { params: { [zlib.BROTLI_PARAM_QUALITY]: 9 } }),
-            gzip: gzipSync(body, { level: 9 }),
-          }
-        : {}),
-    });
+    files.set(urlPath, webFile(body, contentType, cacheControlFor(urlPath)));
   }
   const shell = files.get("/index.html");
   if (!shell) {
     throw new Error("WEB_DIST_DIR index.html could not be loaded.");
   }
-  return { files, shell };
+  // SEO: the sitemap is built from the indexable page list, never taken from the build.
+  files.set(
+    "/sitemap.xml",
+    webFile(Buffer.from(buildSitemap()), "application/xml; charset=utf-8", "public, max-age=3600"),
+  );
+  const html = shell.body.toString("utf8");
+  const pages = new Map(
+    SEO_PAGES.map((page) => [
+      page.path,
+      webFile(Buffer.from(shellForPage(html, page)), HTML, "no-cache"),
+    ]),
+  );
+  return {
+    files,
+    shell,
+    pages,
+    noindex: webFile(Buffer.from(noindexShell(html, "Verbysia")), HTML, "no-cache"),
+    notFound: webFile(
+      Buffer.from(noindexShell(html, "Nie znaleziono strony — Verbysia")),
+      HTML,
+      "no-cache",
+    ),
+  };
 }
 
 /** Encodings the client accepts (q > 0), from Accept-Encoding. */
@@ -164,10 +201,27 @@ export function registerWebApp(app: FastifyInstance, webApp: WebApp): void {
   for (const [urlPath, file] of webApp.files) {
     app.get(urlPath, (request, reply) => sendWebFile(request, reply, file));
   }
-  app.get("/", (request, reply) => sendWebFile(request, reply, webApp.shell));
+  // Each indexable page (and /) gets its own shell: its own title, canonical, structured data.
+  for (const [urlPath, file] of webApp.pages) {
+    app.get(urlPath, (request, reply) => sendWebFile(request, reply, file));
+  }
+  if (!webApp.pages.has("/")) {
+    app.get("/", (request, reply) => sendWebFile(request, reply, webApp.shell));
+  }
 
   app.addHook("onRequest", (request, reply, done) => {
-    const pathname = request.url.split("?", 1)[0] ?? "";
+    const [pathname = "", query] = request.url.split("?", 2);
+    // One URL per page: /cennik/ → /cennik (301), so a trailing slash never splits a page's
+    // ranking between two addresses.
+    const withoutSlash = pathname.replace(/\/+$/, "");
+    if (
+      (request.method === "GET" || request.method === "HEAD") &&
+      withoutSlash !== pathname &&
+      webApp.pages.has(withoutSlash)
+    ) {
+      void reply.redirect(query === undefined ? withoutSlash : `${withoutSlash}?${query}`, 301);
+      return;
+    }
     if (
       (request.method === "GET" || request.method === "HEAD") &&
       PAGES_SHARING_AN_API_PATH.has(pathname) &&
@@ -182,12 +236,24 @@ export function registerWebApp(app: FastifyInstance, webApp: WebApp): void {
 
 /**
  * The not-found fallback for client-side routes: a page navigation to a path no route matched
- * gets the SPA shell (the SPA shows its own not-found page); everything else stays a JSON 404.
- * Returns undefined when it does not apply.
+ * gets the SPA shell (the SPA shows its own page or its not-found page); everything else stays a
+ * JSON 404. A path no SPA route can match gets the shell with a 404 status and `noindex`, so
+ * search engines never index the not-found page (no "soft 404"). Returns undefined when it does
+ * not apply.
  */
 export function spaShellFallback(webApp: WebApp) {
-  return (request: FastifyRequest, reply: FastifyReply): FastifyReply | undefined =>
-    (request.method === "GET" || request.method === "HEAD") && isPageNavigation(request)
-      ? sendWebFile(request, reply, webApp.shell)
-      : undefined;
+  return (request: FastifyRequest, reply: FastifyReply): FastifyReply | undefined => {
+    if ((request.method !== "GET" && request.method !== "HEAD") || !isPageNavigation(request)) {
+      return undefined;
+    }
+    const pathname = request.url.split("?", 1)[0] ?? "";
+    switch (classifySpaPath(pathname)) {
+      case "not-found":
+        return sendWebFile(request, reply.code(404), webApp.notFound);
+      case "noindex":
+        return sendWebFile(request, reply, webApp.noindex);
+      default:
+        return sendWebFile(request, reply, webApp.shell);
+    }
+  };
 }

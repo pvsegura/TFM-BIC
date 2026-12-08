@@ -30,7 +30,27 @@ function isInterfaceLanguage(value: unknown): value is InterfaceLanguage {
   return INTERFACE_LANGUAGES.some((language) => language.code === value);
 }
 
+/**
+ * Pages written for one market live under that language's prefix (/es/…, the Spanish pages for
+ * Spain) and always show the interface in it — that is how a search result in Spanish opens in
+ * Spanish. The choice is remembered, so the rest of the visit stays in that language.
+ */
+function pathLanguage(): InterfaceLanguage | undefined {
+  const path = globalThis.location?.pathname ?? "";
+  const prefix = path.split("/")[1];
+  return prefix !== "pl" && isInterfaceLanguage(prefix) ? prefix : undefined;
+}
+
 function storedLanguage(): InterfaceLanguage {
+  const fromPath = pathLanguage();
+  if (fromPath) {
+    try {
+      globalThis.localStorage?.setItem(STORAGE_KEY, fromPath);
+    } catch {
+      // Storage blocked: the page still shows in its language.
+    }
+    return fromPath;
+  }
   try {
     const value = globalThis.localStorage?.getItem(STORAGE_KEY);
     return isInterfaceLanguage(value) ? value : DEFAULT_LANGUAGE;
