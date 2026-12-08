@@ -378,7 +378,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `es-b1-unit-4-emotions` (order 40, draft; Sofía vuelve en Fallas; emoción + inf. / que + subjuntivo, me alegro de que, que
     hayas venido, ponerse + adj.; haya / allá / hayáis; ninot indultat) y `pl-es-b1-unit-4-emotions` (order 1040; Ania vuelve
     en Navidad; że + indicativo frente a żeby, caso de cada emoción, jest mi + adverbio; posición de się; umbral, flores
-    impares), 36 / 36. Foto compartida pendiente del usuario: `b1-u4-airport.png` (prompt en b1-unit-4a.mjs). NO subir antes de
+    impares), 36 / 36. Foto compartida pendiente del usuario: `b1-u4-airport.png` (prompt en b1-unit-4a.mjs). El 2026-12-08 se quitó el bloque `image` de las dos lecciones para poder desplegar (el build de Render falla con una imagen que no existe); al recibirla, volver a añadir el bloque (tras la primera `explanation`, alt en el commit «content(b1): drop pending 4A image»). Antes:
     tenerla: la lección pl está en "published".
   - Siguiente: unidad 4B «Nos llevamos bien» (relaciones y carácter; siebie, sobie, sobą).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
