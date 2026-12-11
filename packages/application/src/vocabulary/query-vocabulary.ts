@@ -4,6 +4,7 @@ import {
   LanguageNotFoundError,
   LevelNotAvailableError,
   matchesVocabularySearch,
+  resolveCourse,
   type LanguageId,
   type LevelId,
   type UserVocabularyEntry,
@@ -25,6 +26,9 @@ export interface VocabularyQueryFilters {
   limit: number;
   /** The id of the last entry of the previous page. */
   after?: VocabularyItemId | undefined;
+  /** The learner's language: picks the course when the language is taught in several. Left out,
+   * every course is listed. */
+  instructionLanguage?: string | undefined;
 }
 
 export interface VocabularyQueryEntry {
@@ -77,9 +81,14 @@ export async function queryVisibleVocabulary(
     declaredLevels.filter(isLevelSelectable).map((entry) => entry.levelId),
   );
 
+  const course =
+    filters.instructionLanguage === undefined
+      ? null
+      : resolveCourse(language, filters.instructionLanguage);
   const categoryById = new Map<VocabularyCategoryId, VocabularyCategory>(
     (await vocabulary.listCategories(filters.languageId))
       .filter(isPublished)
+      .filter((category) => course === null || category.instructionLanguage === course)
       .map((category) => [category.id, category]),
   );
 

@@ -70,7 +70,11 @@ export type GrammarFile = z.infer<typeof grammarFileSchema>;
 
 // --- API -----------------------------------------------------------------------------------
 
-export const grammarListQuerySchema = z.strictObject({ language: languageIdSchema });
+export const grammarListQuerySchema = z.strictObject({
+  language: languageIdSchema,
+  /** The learner's language: picks the course when the language is taught in several. */
+  instruction: languageIdSchema.optional(),
+});
 
 export const grammarTopicParamSchema = z.strictObject({ topicId: grammarTopicIdSchema });
 

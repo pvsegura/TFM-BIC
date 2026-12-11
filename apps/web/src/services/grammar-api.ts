@@ -6,13 +6,17 @@ import {
 } from "@verbysia/contracts";
 
 import { requestJson } from "./api-request.js";
+import { instructionFor } from "./course-choice.js";
 
 const enc = encodeURIComponent;
 
-/** A language's grammar reference topics (M23). Public: no session needed. */
+/** A language's grammar reference topics (M23), from the learner's course only. Public: no session
+ * needed. */
 export async function fetchGrammarTopics(languageCode: string): Promise<GrammarListResponse> {
   return grammarListResponseSchema.parse(
-    await requestJson(`/grammar?language=${enc(languageCode)}`),
+    await requestJson(
+      `/grammar?language=${enc(languageCode)}&instruction=${enc(instructionFor(languageCode))}`,
+    ),
   );
 }
 

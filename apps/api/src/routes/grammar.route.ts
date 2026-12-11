@@ -42,7 +42,10 @@ export function registerGrammarRoutes(
     if (!query.success) {
       return reply.code(400).send(INVALID_REQUEST);
     }
-    const topics = await list.execute({ languageId: query.data.language });
+    const topics = await list.execute({
+      languageId: query.data.language,
+      instructionLanguage: query.data.instruction,
+    });
     return grammarListResponseSchema.parse({ topics: topics.map(summary) });
   });
 

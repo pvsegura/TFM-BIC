@@ -23,6 +23,9 @@ export interface ListUserVocabularyInput {
   q?: string | undefined;
   limit: number;
   after?: VocabularyItemId | undefined;
+  /** The learner's language: picks the course when the language is taught in several. Left out,
+   * every course is listed. */
+  instructionLanguage?: string | undefined;
 }
 
 /**

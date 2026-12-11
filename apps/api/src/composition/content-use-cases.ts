@@ -39,7 +39,7 @@ export function createContentUseCases(deps: ContentDependencies): ContentUseCase
     listLanguageLevels: new ListLanguageLevelsUseCase(deps.contentRepository),
     listContent: new ListContentUseCase(deps.contentRepository),
     getContent: new GetContentUseCase(deps.contentRepository),
-    listGrammarTopics: new ListGrammarTopicsUseCase(grammar),
+    listGrammarTopics: new ListGrammarTopicsUseCase(grammar, deps.contentRepository),
     getGrammarTopic: new GetGrammarTopicUseCase(grammar),
     getContentMedia: new GetContentMediaUseCase({
       contentRepository: deps.contentRepository,

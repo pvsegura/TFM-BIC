@@ -11,6 +11,7 @@ import {
 } from "@verbysia/contracts";
 
 import { requestJson } from "./api-request.js";
+import { instructionFor } from "./course-choice.js";
 
 /**
  * Vocabulary is per-student, so — like lessons and exercises — every request carries the session
@@ -31,7 +32,11 @@ export interface VocabularyFilters {
 }
 
 function queryString(languageCode: string, filters: VocabularyFilters): string {
-  const params = new URLSearchParams({ language: languageCode });
+  // The learner's course: a language taught in several courses never mixes their explanations.
+  const params = new URLSearchParams({
+    language: languageCode,
+    instruction: instructionFor(languageCode),
+  });
   if (filters.level !== undefined) params.set("level", filters.level);
   if (filters.category !== undefined) params.set("category", filters.category);
   if (filters.status !== undefined) params.set("status", filters.status);
@@ -63,7 +68,9 @@ export async function fetchVocabularyCategories(
   languageCode: string,
 ): Promise<VocabularyCategoriesResponse> {
   return vocabularyCategoriesResponseSchema.parse(
-    await requestJson(`/vocabulary/categories?language=${enc(languageCode)}`),
+    await requestJson(
+      `/vocabulary/categories?language=${enc(languageCode)}&instruction=${enc(instructionFor(languageCode))}`,
+    ),
   );
 }
 

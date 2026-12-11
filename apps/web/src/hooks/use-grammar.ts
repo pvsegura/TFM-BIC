@@ -1,5 +1,6 @@
 import { skipToken, useQuery } from "@tanstack/react-query";
 
+import { instructionFor } from "../services/course-choice.js";
 import { fetchGrammarTopic, fetchGrammarTopics } from "../services/grammar-api.js";
 
 /**
@@ -10,7 +11,7 @@ const STALE_MS = 10 * 60 * 1000;
 
 export function useGrammarTopics(languageCode: string | undefined) {
   return useQuery({
-    queryKey: ["grammar", "list", languageCode],
+    queryKey: ["grammar", "list", languageCode, instructionFor(languageCode ?? "")],
     queryFn: languageCode === undefined ? skipToken : () => fetchGrammarTopics(languageCode),
     staleTime: STALE_MS,
     retry: 1,

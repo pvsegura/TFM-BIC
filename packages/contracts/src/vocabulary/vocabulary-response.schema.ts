@@ -122,6 +122,8 @@ const listFilters = {
     .default(DEFAULT_VOCABULARY_PAGE_SIZE),
   /** The id of the last entry of the previous page. */
   after: vocabularyItemIdSchema.optional(),
+  /** The learner's language: picks the course when the language is taught in several. */
+  instruction: languageIdSchema.optional(),
 };
 
 /**
@@ -145,7 +147,11 @@ export const userVocabularyQuerySchema = z.strictObject({
 export type UserVocabularyQuery = z.infer<typeof userVocabularyQuerySchema>;
 
 /** `GET /vocabulary/categories?language=` */
-export const vocabularyCategoriesQuerySchema = z.strictObject({ language: languageIdSchema });
+export const vocabularyCategoriesQuerySchema = z.strictObject({
+  language: languageIdSchema,
+  /** The learner's language: picks the course when the language is taught in several. */
+  instruction: languageIdSchema.optional(),
+});
 export type VocabularyCategoriesQuery = z.infer<typeof vocabularyCategoriesQuerySchema>;
 
 /** An entry is addressed by its permanent id, so the same strict pattern applies: nothing here can carry a path, markup or SQL. */

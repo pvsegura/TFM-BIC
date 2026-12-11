@@ -144,6 +144,7 @@ export function registerVocabularyRoutes(
         q: query.data.q,
         limit: query.data.limit,
         after: query.data.after,
+        instructionLanguage: query.data.instruction,
       });
       return toListResponse(result);
     });
@@ -162,6 +163,7 @@ export function registerVocabularyRoutes(
         const result = await useCases.listVocabularyCategories.execute({
           userId: sessionUserId(request),
           languageId: query.data.language,
+          instructionLanguage: query.data.instruction,
         });
         return toCategoriesResponse(result);
       });
@@ -206,6 +208,7 @@ export function registerVocabularyRoutes(
           q: query.data.q,
           limit: query.data.limit,
           after: query.data.after,
+          instructionLanguage: query.data.instruction,
         });
         return toListResponse(result);
       });

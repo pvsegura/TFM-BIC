@@ -1,9 +1,11 @@
 import {
   GrammarTopicNotFoundError,
   isPublished,
+  resolveCourse,
   sortGrammarTopics,
   type GrammarTopic,
   type GrammarTopicId,
+  type Language,
   type LanguageId,
 } from "@verbysia/domain";
 
@@ -16,13 +18,36 @@ export interface GrammarReferenceRepository {
   findTopic(topicId: GrammarTopicId): Promise<GrammarTopic | null>;
 }
 
-/** A language's published grammar topics, shelf by shelf. An unknown language has none. */
-export class ListGrammarTopicsUseCase {
-  constructor(private readonly repository: GrammarReferenceRepository) {}
+/** Where a language's courses come from, to pick the learner's one. */
+export interface GrammarLanguageLookup {
+  findLanguage(languageId: LanguageId): Promise<Pick<Language, "courses"> | null>;
+}
 
-  async execute(input: { languageId: LanguageId }): Promise<GrammarTopic[]> {
-    const topics = await this.repository.listTopics(input.languageId);
-    return sortGrammarTopics(topics.filter(isPublished));
+/**
+ * A language's published grammar topics, shelf by shelf. An unknown language has none. When the
+ * language is taught in several courses and the learner's language is given, only that course's
+ * topics are listed (the language's first course when the learner's has none), so one page never
+ * mixes explanations in two languages.
+ */
+export class ListGrammarTopicsUseCase {
+  constructor(
+    private readonly repository: GrammarReferenceRepository,
+    private readonly languages?: GrammarLanguageLookup,
+  ) {}
+
+  async execute(input: {
+    languageId: LanguageId;
+    instructionLanguage?: string | undefined;
+  }): Promise<GrammarTopic[]> {
+    const topics = (await this.repository.listTopics(input.languageId)).filter(isPublished);
+    const language =
+      input.instructionLanguage === undefined || !this.languages
+        ? null
+        : await this.languages.findLanguage(input.languageId);
+    const course = language ? resolveCourse(language, input.instructionLanguage) : null;
+    return sortGrammarTopics(
+      topics.filter((topic) => course === null || topic.instructionLanguage === course),
+    );
   }
 }
 

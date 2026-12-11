@@ -2,6 +2,7 @@ import {
   isLevelSelectable,
   isPublished,
   LanguageNotFoundError,
+  resolveCourse,
   type LanguageId,
   type VocabularyCategory,
   type VocabularyItem,
@@ -15,6 +16,9 @@ export interface ListVocabularyCategoriesInput {
   /** Must come from the authenticated session — never from client input. */
   userId: string;
   languageId: LanguageId;
+  /** The learner's language: picks the course when the language is taught in several. Left out,
+   * every course is listed. */
+  instructionLanguage?: string | undefined;
 }
 
 export interface VocabularyProgressView {
@@ -65,8 +69,13 @@ export class ListVocabularyCategoriesUseCase {
       declaredLevels.filter(isLevelSelectable).map((entry) => entry.levelId),
     );
 
+    const course =
+      input.instructionLanguage === undefined
+        ? null
+        : resolveCourse(language, input.instructionLanguage);
     const categories = [...(await this.vocabulary.listCategories(input.languageId))]
       .filter(isPublished)
+      .filter((category) => course === null || category.instructionLanguage === course)
       .sort((a, b) => (a.order !== b.order ? a.order - b.order : a.id < b.id ? -1 : 1));
     const categoryIds = new Set(categories.map((category) => category.id));
 

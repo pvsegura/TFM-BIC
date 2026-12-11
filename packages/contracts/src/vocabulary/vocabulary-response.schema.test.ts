@@ -215,11 +215,28 @@ describe("userVocabularyQuerySchema", () => {
 });
 
 describe("vocabularyCategoriesQuerySchema", () => {
-  it("takes the language and nothing else", () => {
+  it("takes the language, an optional course, and nothing else", () => {
     expect(vocabularyCategoriesQuerySchema.parse({ language: "pl" })).toEqual({ language: "pl" });
     expect(vocabularyCategoriesQuerySchema.safeParse({}).success).toBe(false);
     expect(
       vocabularyCategoriesQuerySchema.safeParse({ language: "pl", userId: "u-1" }).success,
+    ).toBe(false);
+  });
+});
+
+describe("the learner's course in vocabulary queries", () => {
+  it("accepts an optional instruction language and rejects one that is not a language id", () => {
+    expect(
+      vocabularyCategoriesQuerySchema.parse({ language: "pl", instruction: "es" }).instruction,
+    ).toBe("es");
+    expect(vocabularyListQuerySchema.parse({ language: "pl", instruction: "es" }).instruction).toBe(
+      "es",
+    );
+    expect(userVocabularyQuerySchema.parse({ language: "pl", instruction: "en" }).instruction).toBe(
+      "en",
+    );
+    expect(
+      vocabularyListQuerySchema.safeParse({ language: "pl", instruction: "Español!" }).success,
     ).toBe(false);
   });
 });

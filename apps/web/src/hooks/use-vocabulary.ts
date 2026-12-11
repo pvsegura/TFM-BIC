@@ -16,6 +16,7 @@ import {
   updateVocabularyStatus,
   type VocabularyFilters,
 } from "../services/vocabulary-api.js";
+import { instructionFor } from "../services/course-choice.js";
 import { endSessionIfUnauthorized } from "./session-cache.js";
 import { useUserScopedQuery } from "./use-user-scoped-query.js";
 import { useSingleFlight } from "./use-single-flight.js";
@@ -38,7 +39,7 @@ const detailKey = (vocabularyId: string) =>
  * with the student's own state. Idle until a language is known. */
 export function useVocabulary(languageCode: string | undefined, filters: VocabularyFilters = {}) {
   return useUserScopedQuery(
-    [...LIST_KEY, languageCode, filters],
+    [...LIST_KEY, languageCode, instructionFor(languageCode ?? ""), filters],
     languageCode === undefined ? undefined : () => fetchVocabulary(languageCode, filters),
   );
 }
@@ -49,7 +50,7 @@ export function useUserVocabulary(
   filters: VocabularyFilters = {},
 ) {
   return useUserScopedQuery(
-    [...MINE_KEY, languageCode, filters],
+    [...MINE_KEY, languageCode, instructionFor(languageCode ?? ""), filters],
     languageCode === undefined ? undefined : () => fetchUserVocabulary(languageCode, filters),
   );
 }
@@ -57,7 +58,7 @@ export function useUserVocabulary(
 /** A language's vocabulary topics, each with the student's progress, and the language's total. */
 export function useVocabularyCategories(languageCode: string | undefined) {
   return useUserScopedQuery(
-    [...CATEGORIES_KEY, languageCode],
+    [...CATEGORIES_KEY, languageCode, instructionFor(languageCode ?? "")],
     languageCode === undefined ? undefined : () => fetchVocabularyCategories(languageCode),
   );
 }
