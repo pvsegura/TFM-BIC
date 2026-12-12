@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-soften",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie brzmi naturalnie?",
+  "explanation": "Un poco łagodzi tylko krytykę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es un poco desordenado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es un poco simpático."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es un poco generoso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

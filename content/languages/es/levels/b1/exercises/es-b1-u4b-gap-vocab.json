@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-gap-vocab",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Uzupełnij: tacaño, cabezota, vaga, sincera.",
+  "explanation": "Skąpstwo, upór, lenistwo i szczerość.",
+  "configuration": {
+    "text": "Nunca paga un café, es muy ___. Mi hermana no hace nada en casa, es un poco ___. Es muy ___: nunca cambia de opinión. Siempre dice la verdad, es muy ___.",
+    "gaps": [
+      {
+        "accepted": ["tacaño"]
+      },
+      {
+        "accepted": ["vaga"]
+      },
+      {
+        "accepted": ["cabezota"]
+      },
+      {
+        "accepted": ["sincera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-listen-labels",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Kuba mówi, że Javier jest „za bardzo” porządny?",
+  "explanation": "Ha puesto etiquetas en todos los cajones.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ponaklejał etykiety na szuflady."
+      },
+      {
+        "id": "opt-b",
+        "text": "Codziennie myje okna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie pozwala gotować."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

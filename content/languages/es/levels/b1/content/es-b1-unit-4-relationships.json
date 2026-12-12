@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 45,
+  "unit": 4,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 4B. Nos llevamos bien — relacje i charakter",
+  "description": "Opisujesz charakter ludzi i relacje między nimi: me cae genial, nos llevamos bien, nos parecemos mucho, es tímido, pero hoy estaba callado. Odróżniasz ser od estar przy przymiotnikach, które zmieniają znaczenie (es listo / está listo), i używasz się we wzajemnym znaczeniu.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Tydzień pod jednym dachem" },
+    {
+      "type": "explanation",
+      "text": "Kuba, kuzyn Oli, został w Walencji na tydzień i mieszka u Javiera. Ola pyta każdego z nich osobno, jak im się razem mieszka. Za pierwszym razem posłuchaj, co obaj myślą o sobie nawzajem. Za drugim zapisz cechy charakteru, które każdy wymienia. Za trzecim zwróć uwagę na pary: es tímido i estaba callado, es simpático i estaba buenísima. Kiedy pojawia się ser, a kiedy estar?"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Ola",
+          "text": "Bueno, Javier, ¿qué tal con Kuba? Ya lleváis una semana juntos.",
+          "translation": "No, Javier, jak tam z Kubą? Mieszkacie razem już tydzień."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Muy bien. Me cae genial. Nos llevamos como hermanos.",
+          "translation": "Bardzo dobrze. Bardzo go lubię. Dogadujemy się jak bracia."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿En serio? ¿No te molesta nada?",
+          "translation": "Naprawdę? Nic ci nie przeszkadza?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Bueno… es un poco desordenado. Deja los calcetines en la cocina.",
+          "translation": "No… jest trochę bałaganiarzem. Zostawia skarpetki w kuchni."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Eso es de familia. ¿Y qué más?",
+          "translation": "To rodzinne. A co jeszcze?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Es muy generoso: ayer me hizo pierogi. Pero es tímido con la gente que no conoce.",
+          "translation": "Jest bardzo hojny: wczoraj zrobił mi pierogi. Ale jest nieśmiały wobec ludzi, których nie zna."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¿Tímido? ¡Si Kuba es la persona más abierta del mundo!",
+          "translation": "Nieśmiały? Przecież Kuba to najbardziej otwarta osoba na świecie!"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Pues el primer día estaba muy callado.",
+          "translation": "No to pierwszego dnia był bardzo milczący."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Porque estaba cansado del viaje. Ya verás.",
+          "translation": "Bo był zmęczony podróżą. Zobaczysz."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Kuba, ¿y tú qué tal con Javier?",
+          "translation": "Kuba, a ty, jak ci się mieszka z Javierem?"
+        },
+        {
+          "speaker": "Kuba",
+          "text": "Me cae muy bien. Es divertidísimo y muy ordenado. Quizás demasiado.",
+          "translation": "Bardzo go lubię. Jest strasznie zabawny i bardzo porządny. Może nawet za bardzo."
+        },
+        { "speaker": "Ola", "text": "¿Demasiado?", "translation": "Za bardzo?" },
+        {
+          "speaker": "Kuba",
+          "text": "Ha puesto etiquetas en todos los cajones. Y se enfada si dejo los calcetines en la cocina.",
+          "translation": "Ponaklejał etykiety na wszystkie szuflady. I złości się, kiedy zostawiam skarpetki w kuchni."
+        },
+        { "speaker": "Ola", "text": "¿Y de qué habláis?", "translation": "A o czym rozmawiacie?" },
+        {
+          "speaker": "Kuba",
+          "text": "De todo. Bueno, sobre todo de Sofía. Está enamoradísimo.",
+          "translation": "O wszystkim. No, głównie o Sofíi. Jest zakochany po uszy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Ya. ¿Y os parecéis en algo?",
+          "translation": "Jasne. A jesteście do siebie w czymś podobni?"
+        },
+        {
+          "speaker": "Kuba",
+          "text": "Sí, los dos somos muy cabezotas. Ayer discutimos una hora sobre quién hace mejor la tortilla.",
+          "translation": "Tak, obaj jesteśmy bardzo uparci. Wczoraj przez godzinę kłóciliśmy się, kto robi lepszą tortillę."
+        },
+        { "speaker": "Ola", "text": "¿Y quién ganó?", "translation": "I kto wygrał?" },
+        {
+          "speaker": "Kuba",
+          "text": "Nadie. Al final nos comimos las dos sin hablar. ¡Estaban buenísimas!",
+          "translation": "Nikt. W końcu zjedliśmy obie w milczeniu. Były pyszne!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Es que, en el fondo, os entendéis muy bien.",
+          "translation": "Bo w gruncie rzeczy świetnie się rozumiecie."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Jaki on jest? Charakter w słowach" },
+    {
+      "type": "table",
+      "caption": "Cechy charakteru",
+      "columns": ["Hiszpański", "Polski", "Przeciwieństwo", "Polski"],
+      "rows": [
+        ["abierto / abierta", "otwarty", "tímido / tímida", "nieśmiały"],
+        ["generoso / generosa", "hojny", "tacaño / tacaña", "skąpy"],
+        ["ordenado / ordenada", "porządny, schludny", "desordenado / desordenada", "bałaganiarz"],
+        ["tranquilo / tranquila", "spokojny", "nervioso / nerviosa", "nerwowy"],
+        ["trabajador / trabajadora", "pracowity", "vago / vaga", "leniwy"],
+        ["sincero / sincera", "szczery", "cabezota", "uparty (dla obu rodzajów)"],
+        ["majo / maja", "sympatyczny, fajny", "pesado / pesada", "męczący, upierdliwy"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Relacje",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Me cae bien / mal / genial.", "Lubię go / nie lubię go / bardzo go lubię."],
+        ["Nos llevamos bien.", "Dobrze się dogadujemy."],
+        ["Nos entendemos.", "Rozumiemy się."],
+        ["Se conocieron en Cracovia.", "Poznali się w Krakowie."],
+        ["Me parezco a mi madre.", "Jestem podobna do mamy."],
+        ["Son como dos gotas de agua.", "Są podobni jak dwie krople wody."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — CABEZOTA pochodzi od cabeza (głowa): ktoś z „wielką głową”, której nie da się przekonać, czyli uparciuch. VAGO to leniwy, a nie „niejasny”. MAJO to słowo z Hiszpanii na kogoś miłego i fajnego: ¡Qué majo es tu primo! W Meksyku czy Argentynie zabrzmi dziwnie. PESADO dosłownie znaczy „ciężki”: o osobie to ktoś, kto męczy i nie daje spokoju."
+    },
+    { "type": "section", "phase": "structure", "title": "Es tímido, pero estaba callado" },
+    {
+      "type": "explanation",
+      "text": "Ser opisuje charakter, czyli to, jaki ktoś jest zawsze: Kuba es abierto. Estar opisuje stan albo zachowanie w danej chwili: Kuba estaba callado (był wtedy milczący), estaba cansado. Dlatego to samo zdanie może mieć dwa znaczenia: Javier es muy nervioso (z natury) i Javier está muy nervioso (teraz, przed spotkaniem). O jedzeniu mówisz z estar, kiedy oceniasz smak: la tortilla está buenísima."
+    },
+    {
+      "type": "table",
+      "caption": "Przymiotniki, które zmieniają znaczenie",
+      "columns": ["Przymiotnik", "Z ser", "Z estar"],
+      "rows": [
+        ["listo", "es listo: jest bystry", "está listo: jest gotowy"],
+        ["aburrido", "es aburrido: jest nudny", "está aburrido: nudzi się"],
+        ["malo", "es malo: jest zły, niedobry", "está malo: jest chory albo zepsuty"],
+        ["rico", "es rico: jest bogaty", "está rico: jest smaczne"],
+        ["abierto", "es abierto: jest otwarty (charakter)", "está abierto: jest otwarte (sklep)"],
+        [
+          "bueno",
+          "es bueno: jest dobry (człowiek, film)",
+          "está bueno: jest smaczne (albo przystojny, potocznie)"
+        ]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Mi hermano está muy listo, siempre saca buenas notas. / Esta película está aburrida.",
+      "right": "Mi hermano es muy listo, siempre saca buenas notas. / Esta película es aburrida.",
+      "explanation": "Bystrość i nudny film to cechy stałe: ser. Está listo znaczyłoby, że brat jest gotowy, a está aburrida, że film się nudzi."
+    },
+    {
+      "type": "explanation",
+      "text": "Caer bien działa jak gustar: zaimek mówi, kto ocenia, a czasownik zgadza się z osobą ocenianą. Me cae bien Kuba (lubię Kubę), me caen bien tus amigos (lubię twoich przyjaciół), ¿Qué tal te cae? (jak go oceniasz?). Mówi się tak o ludziach, a o rzeczach używasz gustar. Na początku znajomości caer bien jest naturalniejsze niż gustar, które o osobie może zabrzmieć jak zauroczenie."
+    },
+    {
+      "type": "comparison",
+      "source": "Lubię twojego kuzyna. Dobrze się dogadujemy.",
+      "target": "Me cae bien tu primo. Nos llevamos bien.",
+      "note": "Polskie „lubię” obsługuje i ludzi, i rzeczy. Hiszpański o ludziach mówi zwykle caer bien, a me gusta tu primo może znaczyć „podoba mi się, jest w moim typie”."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Yo caigo bien a Javier. / Me cae bien tus amigos.",
+      "right": "Javier me cae bien. / Me caen bien tus amigos.",
+      "explanation": "Jak w gustar: osoba, która ocenia, stoi w zaimku (me, te, le), a czasownik zgadza się z tym, kogo się ocenia."
+    },
+    {
+      "type": "explanation",
+      "text": "Się w liczbie mnogiej często znaczy „siebie nawzajem”: nos llevamos bien, os entendéis, se conocieron en 2020, se quieren mucho. Llevarse łączy się z bien, mal, genial i fatal oraz z con: me llevo bien con mi hermana. Parecerse (być podobnym) wymaga a przed osobą i en przed cechą: Kuba se parece a Ola en los ojos; los dos se parecen en que son cabezotas."
+    },
+    {
+      "type": "explanation",
+      "text": "Krytykę łagodzisz po hiszpańsku jak po polsku. Un poco i algo stawiasz tylko przy cechach negatywnych: es un poco desordenado, es algo tímida. Przy pozytywnych to dziwnie brzmi, więc nie mów un poco simpático, tylko bastante simpático. Demasiado znaczy „za bardzo”, czyli ma wydźwięk krytyczny nawet przy zaletach: es demasiado ordenado."
+    },
+    { "type": "section", "phase": "sound", "title": "X i cc: extrovertido, exigente, reacción" },
+    {
+      "type": "explanation",
+      "text": "Litera x między samogłoskami brzmi jak polskie ks: exigente [eksiHENte], exacto. Przed spółgłoską w swobodnej mowie wielu Hiszpanów wymawia samo s: extrovertido [estroβerTIðo], explicar [esplikar]; staranna wymowa z ks też jest poprawna. Podwójne cc w słowach takich jak reacción czy atracción to dwa dźwięki: k i θ (jak angielskie th w think): [reakθjon]. W Ameryce Łacińskiej drugie c brzmi jak s."
+    },
+    {
+      "type": "table",
+      "caption": "Jak to brzmi",
+      "columns": ["Słowo", "Wymowa w przybliżeniu", "Na co uważać"],
+      "rows": [
+        ["exigente", "[eksiHENte]", "x między samogłoskami = ks"],
+        ["extrovertido", "[estroberTIdo]", "x przed spółgłoską ≈ s"],
+        ["reacción", "[reakθJON]", "cc = k + θ"],
+        ["atractivo", "[atrakTIbo]", "ct: wyraźne k"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Przyjaźń po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Test: ¿qué tipo de compañero de piso eres?",
+      "paragraphs": [
+        "Responde con sinceridad. Es sábado por la mañana y tu compañero ha dejado los platos sin fregar. a) Los friego yo, no pasa nada. b) Le dejo una nota con mucho humor. c) Le pongo los platos encima de la cama.",
+        "Tu compañero ha invitado a diez amigos a casa y tú tienes un examen el lunes. a) Me uno a la fiesta: el examen puede esperar. b) Le pido que pongan la música más baja. c) Me voy a casa de mis padres hasta el lunes.",
+        "Mayoría de a): eres muy generoso y tranquilo, quizás demasiado. Te llevas bien con todo el mundo, pero ten cuidado: algunos compañeros son muy listos y se aprovechan de los que son buenos.",
+        "Mayoría de b): eres sincero y diplomático. Dices lo que piensas sin hacer daño. Mayoría de c): eres un poco cabezota y algo exigente, pero tu casa siempre está limpia. ¿Te pareces a Javier?"
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Hiszpanie dużo mówią o swojej pandilla, czyli paczce przyjaciół. Często to amigos de toda la vida, ludzie znani od szkoły albo z tej samej wsi. Nowe osoby poznaje się zwykle przez znajomych, a nie przez samodzielne podchodzenie do obcych.",
+        "Majo, maja to typowe w Hiszpanii słowo na sympatyczną osobę. W Andaluzji ktoś dowcipny to salado (dosłownie „słony”), a w potocznej mowie młodzieży kogoś bardzo fajnego nazywa się crack.",
+        "Mówić wprost o czyimś charakterze to w Hiszpanii nic złego, zwłaszcza w żartach między przyjaciółmi: Eres un cabezota! może być wręcz czułe. Lepiej jednak nie zaczynać od krytyki z osobą, którą dopiero poznajesz.",
+        "Przy pierwszym spotkaniu z przyjaciółmi partnera albo kuzyna nikt nie oczekuje formalności: wystarczy dos besos, uśmiech i pytanie ¿qué tal?. Usted rezerwuje się raczej dla starszych osób i sytuacji służbowych."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: portret kogoś bliskiego" },
+    {
+      "type": "mission",
+      "title": "Opisz kogoś, z kim mieszkasz albo pracujesz",
+      "steps": [
+        "Wybierz osobę: współlokatora, brata, kolegę z pracy, partnera.",
+        "Opisz jej charakter trzema przymiotnikami z ser i jedną krytyką złagodzoną przez un poco albo algo.",
+        "Opowiedz o jednej sytuacji, w której zachowała się inaczej niż zwykle: aquel día estaba…",
+        "Powiedz, jak się dogadujecie: nos llevamos…, me cae…, nos parecemos en…",
+        "Napisz odpowiedź na test o współlokatorze i porównaj wynik z kimś z kursu.",
+        "Przeczytaj na głos przymiotniki z x i cc: exigente, extrovertido, atractivo."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Me cae genial.", "translation": "Bardzo go / ją lubię." },
+        { "text": "Nos llevamos como hermanos.", "translation": "Dogadujemy się jak bracia." },
+        {
+          "text": "Es tímido, pero hoy está muy hablador.",
+          "translation": "Jest nieśmiały, ale dziś jest bardzo rozmowny."
+        },
+        { "text": "Es un poco desordenado.", "translation": "Jest trochę bałaganiarzem." },
+        {
+          "text": "Nos parecemos en que somos cabezotas.",
+          "translation": "Jesteśmy podobni w tym, że jesteśmy uparci."
+        },
+        { "text": "Se conocieron en Cracovia.", "translation": "Poznali się w Krakowie." },
+        { "text": "La tortilla está buenísima.", "translation": "Tortilla jest pyszna." },
+        { "text": "¿Qué tal te cae?", "translation": "Jak go / ją oceniasz? Lubisz go / ją?" }
+      ],
+      "canDo": [
+        "opisać charakter i złagodzić krytykę: un poco, algo, demasiado",
+        "odróżnić ser (charakter) od estar (stan w danej chwili)",
+        "użyć przymiotników zmieniających znaczenie: es listo / está listo",
+        "powiedzieć, kogo lubisz, z caer bien jak z gustar",
+        "mówić o relacjach: nos llevamos bien, nos parecemos, se conocieron",
+        "wymówić x i cc: exigente, extrovertido, reacción"
+      ]
+    }
+  ]
+}

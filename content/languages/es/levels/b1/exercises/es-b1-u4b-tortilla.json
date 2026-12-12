@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-tortilla",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Próbujesz tortilli i chcesz pochwalić jej smak. Co mówisz?",
+  "explanation": "Oceniasz smak w tej chwili.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Está riquísima!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Es riquísima!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Es muy rica persona!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

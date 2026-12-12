@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-gap-ser-estar",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą ser albo estar w czasie teraźniejszym.",
+  "explanation": "Charakter czy stan w tej chwili?",
+  "configuration": {
+    "text": "Javier ___ muy ordenado. Hoy ___ nervioso porque viene Sofía. Mi abuela ___ muy generosa. ¿Por qué ___ tan callado hoy, Kuba?",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["estás"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

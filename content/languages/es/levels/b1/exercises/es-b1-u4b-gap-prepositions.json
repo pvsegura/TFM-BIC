@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-gap-prepositions",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimkiem: con, a, en.",
+  "explanation": "Llevarse con, parecerse a (osoba) i en (cecha).",
+  "configuration": {
+    "text": "Me llevo genial ___ mi cuñado. Ana se parece mucho ___ su abuela. Nos parecemos ___ que los dos somos tímidos.",
+    "gaps": [
+      {
+        "accepted": ["con"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["en"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

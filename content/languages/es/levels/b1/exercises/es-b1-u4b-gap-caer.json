@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-gap-caer",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij caer w czasie teraźniejszym i zaimek: (a mí) Kuba, (a ella) tus amigos, (a nosotros) los vecinos.",
+  "explanation": "Jak gustar: zaimek + czasownik zgodny z oceniana osobą.",
+  "configuration": {
+    "text": "A mí Kuba ___ ___ genial. A Sofía ___ ___ bien tus amigos. A nosotros los vecinos ___ ___ fatal.",
+    "gaps": [
+      {
+        "accepted": ["me"]
+      },
+      {
+        "accepted": ["cae"]
+      },
+      {
+        "accepted": ["le"]
+      },
+      {
+        "accepted": ["caen"]
+      },
+      {
+        "accepted": ["nos"]
+      },
+      {
+        "accepted": ["caen"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-gustar-person",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Koleżanka mówi o twoim kuzynie: Me gusta tu primo. Co to zwykle sugeruje?",
+  "explanation": "O ludziach me gusta często oznacza zauroczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że jej się podoba jako mężczyzna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że po prostu go lubi jako kolegę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że go nie zna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

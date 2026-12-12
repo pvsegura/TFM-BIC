@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-film",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Ten film jest nudny.” Co wybierasz?",
+  "explanation": "Cecha filmu, nie jego nastrój.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Esta película es aburrida."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esta película está aburrida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Esta película se aburre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

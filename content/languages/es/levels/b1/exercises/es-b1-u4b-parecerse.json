@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-parecerse",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Jestem podobna do taty.” Co wybierasz?",
+  "explanation": "Parecerse a + osoba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me parezco a mi padre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Parezco mi padre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me parezco con mi padre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

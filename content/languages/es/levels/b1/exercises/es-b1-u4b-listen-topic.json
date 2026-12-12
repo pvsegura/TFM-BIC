@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u4b-listen-topic",
+  "lessonId": "es-b1-unit-4-relationships",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym najczęściej rozmawiają?",
+  "explanation": "Sobre todo de Sofía. Está enamoradísimo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O Sofíi."
+      },
+      {
+        "id": "opt-b",
+        "text": "O piłce nożnej."
+      },
+      {
+        "id": "opt-c",
+        "text": "O pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
