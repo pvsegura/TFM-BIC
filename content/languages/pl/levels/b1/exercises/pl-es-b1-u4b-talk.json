@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-talk",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«Hablamos entre nosotros.» ¿Qué eliges?",
+  "explanation": "Z + instrumental; z se convierte en ze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rozmawiamy ze sobą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rozmawiamy z siebie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rozmawiamy się."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-match-friends",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Relaciona cada palabra con su grado de amistad.",
+  "explanation": "De menos a más confianza.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "znajomy",
+        "right": "un conocido"
+      },
+      {
+        "left": "kolega",
+        "right": "un compañero, un amigo de diario"
+      },
+      {
+        "left": "kumpel",
+        "right": "un colega de confianza"
+      },
+      {
+        "left": "przyjaciel",
+        "right": "un amigo íntimo"
+      }
+    ]
+  }
+}

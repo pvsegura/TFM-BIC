@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-gap-instrumental",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa en instrumental: bałaganiarz, przyjaciółka, pracoholik.",
+  "explanation": "Być + sustantivo de persona va en instrumental.",
+  "configuration": {
+    "text": "Mój brat jest okropnym ___. Ania jest moją najlepszą ___. Tata jest prawdziwym ___.",
+    "gaps": [
+      {
+        "accepted": ["bałaganiarzem"]
+      },
+      {
+        "accepted": ["przyjaciółką"]
+      },
+      {
+        "accepted": ["pracoholikiem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-podobny",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "«Pablo se parece a Javier.» ¿Qué eliges?",
+  "explanation": "Podobny do + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pablo jest podobny do Javiera."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pablo jest podobny Javierowi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pablo jest podobny z Javierem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

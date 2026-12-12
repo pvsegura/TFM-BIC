@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-gap-vocab",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: skąpy, leniwa, uparty, szczera.",
+  "explanation": "Tacañería, pereza, cabezonería y sinceridad.",
+  "configuration": {
+    "text": "Nigdy nie płaci za kawę, jest strasznie ___. Moja siostra nic nie robi w domu, jest trochę ___. Jest bardzo ___: nigdy nie zmienia zdania. Zawsze mówi prawdę, jest bardzo ___.",
+    "gaps": [
+      {
+        "accepted": ["skąpy"]
+      },
+      {
+        "accepted": ["leniwa"]
+      },
+      {
+        "accepted": ["uparty"]
+      },
+      {
+        "accepted": ["szczera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-gap-forms",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Completa con się, siebie, sobie o sobą.",
+  "explanation": "Mira qué caso pide el verbo o la preposición.",
+  "configuration": {
+    "text": "Znamy ___ od dziecka. Kupiłam ___ nowy płaszcz. Rozmawiamy ze ___ codziennie. Jest z ___ bardzo zadowolony.",
+    "gaps": [
+      {
+        "accepted": ["się"]
+      },
+      {
+        "accepted": ["sobie"]
+      },
+      {
+        "accepted": ["sobą"]
+      },
+      {
+        "accepted": ["siebie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

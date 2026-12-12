@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-gap-like",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 45,
+    "phase": "structure"
+  },
+  "prompt": "Completa con lubię o podoba mi się.",
+  "explanation": "Cariño o atracción.",
+  "configuration": {
+    "text": "Bardzo ___ moją babcię. Kasia mówi: „___ ten aktor, jest przystojny”. ___ moich kolegów z pracy.",
+    "gaps": [
+      {
+        "accepted": ["lubię"]
+      },
+      {
+        "accepted": ["Podoba mi się"]
+      },
+      {
+        "accepted": ["Lubię"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

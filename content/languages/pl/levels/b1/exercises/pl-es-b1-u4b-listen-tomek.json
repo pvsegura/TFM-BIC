@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-listen-tomek",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué piensa Tomek de Pablo?",
+  "explanation": "Bardzo go lubię. Dogadujemy się jak bracia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le cae genial y se llevan muy bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "No se entienden."
+      },
+      {
+        "id": "opt-c",
+        "text": "Casi no lo conoce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -380,7 +380,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     en Navidad; że + indicativo frente a żeby, caso de cada emoción, jest mi + adverbio; posición de się; umbral, flores
     impares), 36 / 36. Foto compartida pendiente del usuario: `b1-u4-airport.png` (prompt en b1-unit-4a.mjs). El 2026-12-08 se quitó el bloque `image` de las dos lecciones para poder desplegar (el build de Render falla con una imagen que no existe); al recibirla, volver a añadir el bloque (tras la primera `explanation`, alt en el commit «content(b1): drop pending 4A image»). Antes:
     tenerla: la lección pl está en "published".
-  - Siguiente: unidad 4B «Nos llevamos bien» (relaciones y carácter; siebie, sobie, sobą).
+  - Unidad 4B escrita en los dos (el primo se queda una semana en casa del que estaba celoso; continúa la 4A):
+    `es-b1-unit-4-relationships` (order 45, draft; Javier y Kuba: carácter, ser / estar con adjetivos que cambian de sentido,
+    caer bien como gustar, se recíproco, parecerse a / en, un poco solo con defectos; x y cc; pandilla, majo) y
+    `pl-es-b1-unit-4-relationships` (order 1045; Tomek y Pablo: się / siebie / sobie / sobą, nawzajem, nudny / znudzony,
+    lubić / podobać się, podobny do; ś en się / siebie, s en sobie / sobą; znajomy / kolega / kumpel / przyjaciel,
+    bruderszaft), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u4-flatmates.png` (prompt en b1-unit-4b.mjs); igual que
+    la 4A, que espera `b1-u4-airport.png`.
+  - Siguiente: unidad 5A «No creo que sea verdad» (opinar; nie sądzę, żeby…).
+  - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
+    y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
     uno y los tests de contenido superaban su límite de 30 s.
 - Pendiente: revisar si los libros A1 deben recortarse para quedar en 170–190 páginas. Audio de los

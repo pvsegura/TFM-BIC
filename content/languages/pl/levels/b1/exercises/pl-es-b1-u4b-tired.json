@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-tired",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«Este viaje es agotador.» ¿Qué eliges?",
+  "explanation": "Lo que cansa: męczący.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta podróż jest bardzo męcząca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta podróż jest bardzo zmęczona."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ta podróż się męczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

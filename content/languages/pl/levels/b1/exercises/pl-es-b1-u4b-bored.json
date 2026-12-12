@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-bored",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Me aburro, vámonos ya.» ¿Qué eliges?",
+  "explanation": "Quien se aburre ahora no es un aburrido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nudzę się, chodźmy już."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem nudny, chodźmy już."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nudzę siebie, chodźmy już."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

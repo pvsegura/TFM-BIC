@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-read-c",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Test del compañero de piso: ¿cómo es quien elige sobre todo c)?",
+  "explanation": "Jesteś trochę uparty i wymagający, ale w twoim domu zawsze jest czysto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un poco cabezota y exigente, pero con la casa limpia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Muy generoso y tranquilo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sincero y diplomático."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

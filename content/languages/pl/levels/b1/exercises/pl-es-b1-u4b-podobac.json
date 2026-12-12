@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u4b-podobac",
+  "lessonId": "pl-es-b1-unit-4-relationships",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Una amiga dice de tu primo: Podoba mi się twój kuzyn. ¿Qué quiere decir?",
+  "explanation": "Con personas, podobać się habla de atracción.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que le parece atractivo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que le cae bien como compañero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no lo conoce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
