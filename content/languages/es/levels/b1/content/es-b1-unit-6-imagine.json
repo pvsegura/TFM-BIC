@@ -11,10 +11,19 @@
   "title": "Jednostka 6A. ¿Qué harías tú? — sytuacje wyobrażone",
   "description": "Mówisz o tym, co byś zrobił, i dajesz rady: ¿qué harías con…?, yo dejaría el trabajo, yo que tú…, en tu lugar…, podríamos… Utrwalasz condicional z formami nieregularnymi i odróżniasz comería od comía.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Jeden los na czworo" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Jeden los na czworo"
+    },
     {
       "type": "explanation",
       "text": "Grudzień, ten sam bar co w lekcji 5A. Javier kupił jeden los świątecznej loterii dla całej czwórki. Zanim nadejdzie losowanie, wszyscy już wiedzą, co by zrobili z wygraną. Za pierwszym razem posłuchaj, co planuje każda osoba. Za drugim zapisz formy, którymi mówią o marzeniach: dejaría, viajaría… Za trzecim: co dzieje się 22 grudnia?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u6-lottery.png",
+      "alt": "Czwórka przyjaciół przy stoliku w świątecznie udekorowanym barze z tapas: chłopak z dumą pokazuje los, dziewczyna się śmieje, blondynka sceptycznie rozkłada ręce, a drugi chłopak marzy z ręką na sercu."
     },
     {
       "type": "dialogue",
@@ -111,7 +120,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Marzenia i rady" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Marzenia i rady"
+    },
     {
       "type": "table",
       "caption": "Co byś zrobił?",
@@ -141,7 +154,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — DÉCIMO to „dziesiąta część”: los świątecznej loterii dzieli się na dziesięć kuponów i zwykle kupuje się właśnie jeden. TOCAR to „dotykać”, ale też „wygrać na loterii”: Me ha tocado la lotería, dosłownie „dotknęła mnie loteria”. EL GORDO, „gruby”, to główna wygrana. HACIENDA to po prostu urząd skarbowy. A OJO, „oko”, w rozmowie znaczy „uwaga!”."
     },
-    { "type": "section", "phase": "structure", "title": "Condicional: co byś zrobił" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Condicional: co byś zrobił"
+    },
     {
       "type": "explanation",
       "text": "Condicional znasz już z próśb: ¿podrías…?, me gustaría… Teraz używasz go do sytuacji wyobrażonych. Tworzysz go od całego bezokolicznika z końcówkami -ía, -ías, -ía, -íamos, -íais, -ían, takimi samymi dla -ar, -er i -ir: dejar → dejaría, volver → volvería, vivir → viviría. Jedna forma dla mężczyzny i kobiety: yo viajaría to i „podróżowałbym”, i „podróżowałabym”."
@@ -190,7 +207,11 @@
       "right": "Yo podría ayudarte, si quieres. / Con un millón, compraría una casa.",
       "explanation": "Podía i compraba to imperfecto, czyli przeszłość: mogłem, kupowałem. Podría i compraría to condicional: mógłbym, kupiłbym. Zwróć uwagę na -r- przed końcówką."
     },
-    { "type": "section", "phase": "sound", "title": "Comería czy comía?" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Comería czy comía?"
+    },
     {
       "type": "explanation",
       "text": "Imperfecto i condicional mają tę samą końcówkę -ía, więc różnicę słychać tylko w środku słowa. W condicional przed -ía zawsze stoi r z bezokolicznika: comía → comería, vivía → viviría, tenía → tendría, hacía → haría. Akcent pada na í: co-me-RÍ-a, ten-DRÍ-a. I i a wymawiasz jako dwie sylaby, bez polskiego „j” pomiędzy: tendría, a nie „tendrja”."
@@ -208,7 +229,11 @@
         ["decía", "diría"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El Gordo de Navidad" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El Gordo de Navidad"
+    },
     {
       "type": "reading",
       "title": "¿Qué harías con un año libre?",
@@ -229,7 +254,11 @@
         "Kto nie wygrał, ma drugą szansę 6 stycznia, w Święto Trzech Króli, w losowaniu el Niño."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: co byś zrobił?" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: co byś zrobił?"
+    },
     {
       "type": "mission",
       "title": "Gra „¿Qué harías tú?”",
@@ -244,20 +273,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¿Qué harías tú?", "translation": "Co ty byś zrobił?" },
-        { "text": "Yo dejaría el trabajo.", "translation": "Rzuciłbym pracę." },
+        {
+          "text": "¿Qué harías tú?",
+          "translation": "Co ty byś zrobił?"
+        },
+        {
+          "text": "Yo dejaría el trabajo.",
+          "translation": "Rzuciłbym pracę."
+        },
         {
           "text": "Con cien mil euros, viajaría.",
           "translation": "Mając sto tysięcy euro, podróżowałbym."
         },
-        { "text": "Yo que tú, me iría.", "translation": "Na twoim miejscu wyjechałbym." },
+        {
+          "text": "Yo que tú, me iría.",
+          "translation": "Na twoim miejscu wyjechałbym."
+        },
         {
           "text": "Yo en tu lugar, no diría nada.",
           "translation": "Na twoim miejscu nic bym nie mówił."
         },
-        { "text": "Podríamos hacer una fiesta.", "translation": "Moglibyśmy zrobić imprezę." },
-        { "text": "No sabría qué hacer.", "translation": "Nie wiedziałbym, co robić." },
-        { "text": "Nos ha tocado la lotería.", "translation": "Wygraliśmy na loterii." }
+        {
+          "text": "Podríamos hacer una fiesta.",
+          "translation": "Moglibyśmy zrobić imprezę."
+        },
+        {
+          "text": "No sabría qué hacer.",
+          "translation": "Nie wiedziałbym, co robić."
+        },
+        {
+          "text": "Nos ha tocado la lotería.",
+          "translation": "Wygraliśmy na loterii."
+        }
       ],
       "canDo": [
         "mówić o sytuacjach wyobrażonych: ¿qué harías con…?",

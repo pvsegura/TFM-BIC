@@ -408,8 +408,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     décimo 20 €, Gordo 400 000 € al décimo, retención del 20 % por encima de 40 000 €, reintegro, el Niño) y
     `pl-es-b1-unit-6-imagine` (order 1060; condicional hombre / mujer / plural -li / -ły, gdyby + persona + pasado, by
     móvil, na twoim miejscu, moglibyśmy; acento del plural en la 4.ª sílaba desde el final, wyGRAlibyśmy; Lotto de
-    Totalizator Sportowy mar / jue / sáb 22:00, kumulacja, totek, «Gdyby babcia miała wąsy…»), 36 / 36. SIN bloque de
-    imagen hasta que llegue `b1-u6-lottery.png` (prompt en b1-unit-6a.mjs), compartida por los dos cursos.
+    Totalizator Sportowy mar / jue / sáb 22:00, kumulacja, totek, «Gdyby babcia miała wąsy…»), 36 / 36. Foto `b1-u6-lottery.png` del usuario añadida el 2026-12-13 (compartida).
   - Siguiente: unidad 6B «¿Dónde estará?» (futuro de probabilidad, quizás / a lo mejor; pl pewnie, chyba, musi być) y
     repaso 4–6.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
