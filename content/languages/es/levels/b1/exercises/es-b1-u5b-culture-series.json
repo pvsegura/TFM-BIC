@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-culture-series",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "O czym opowiada serial Aquí no hay quien viva?",
+  "explanation": "Sąsiedzi kłócą się na każdym zebraniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O sąsiadach z jednej kamienicy."
+      },
+      {
+        "id": "opt-b",
+        "text": "O szpitalu w Madrycie."
+      },
+      {
+        "id": "opt-c",
+        "text": "O drużynie piłkarskiej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

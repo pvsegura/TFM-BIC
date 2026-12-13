@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-listen-vote",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak kończy się głosowanie?",
+  "explanation": "Siete a favor y tres en contra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Siedem osób jest za, trzy przeciw."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wszyscy są przeciw."
+      },
+      {
+        "id": "opt-c",
+        "text": "Głosowanie przełożono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

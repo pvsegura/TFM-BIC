@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-lo-bueno",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Dobre jest to, że możemy spłacić w ratach.” Co wybierasz?",
+  "explanation": "Lo bueno es que + zdanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo bueno es que podemos pagarlo a plazos."
+      },
+      {
+        "id": "opt-b",
+        "text": "La buena es que podemos pagarlo a plazos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bueno es eso que podemos pagarlo a plazos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

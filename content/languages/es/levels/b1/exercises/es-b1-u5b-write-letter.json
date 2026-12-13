@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-write-letter",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz krótką wypowiedź na zebranie: jesteś za czy przeciw kamerom na klatce schodowej?",
+  "explanation": "Sprawdź: stanowisko (a favor / en contra), trzy argumenty po kolei, aunque, además, wniosek z así que.",
+  "configuration": {
+    "modelAnswer": "Estoy a favor de las cámaras, aunque entiendo a los vecinos que están en contra. En primer lugar, el mes pasado robaron dos bicis del portal. En segundo lugar, muchas personas mayores viven solas en el edificio. Además, las cámaras no son caras. Por último, solo graban la entrada, es decir, nadie va a ver quién entra en cada piso. Así que, en mi opinión, debemos votar a favor.",
+    "checklist": ["stanowisko", "trzy argumenty po kolei", "aunque i además", "wniosek"],
+    "minWords": 50,
+    "maxWords": 130
+  }
+}

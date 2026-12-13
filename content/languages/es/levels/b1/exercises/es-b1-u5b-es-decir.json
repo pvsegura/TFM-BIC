@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-es-decir",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Chcesz wyjaśnić to samo innymi słowami. Co wybierasz?",
+  "explanation": "To znaczy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No es un gasto; es decir, es una inversión."
+      },
+      {
+        "id": "opt-b",
+        "text": "No es un gasto; sin embargo, es una inversión."
+      },
+      {
+        "id": "opt-c",
+        "text": "No es un gasto; por un lado, es una inversión."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-listen-topic",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym rozmawiają sąsiedzi?",
+  "explanation": "Primer punto: el ascensor. Por fin tenemos el presupuesto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O tym, czy zainstalować windę."
+      },
+      {
+        "id": "opt-b",
+        "text": "O hałasie na klatce schodowej."
+      },
+      {
+        "id": "opt-c",
+        "text": "O nowym prezesie wspólnoty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

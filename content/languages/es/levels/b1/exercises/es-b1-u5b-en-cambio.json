@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-en-cambio",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Zestawiasz dwie osoby: „Ola chce windy, Andrés natomiast nie.” Co wybierasz?",
+  "explanation": "Natomiast przy dwóch różnych osobach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ola quiere el ascensor; Andrés, en cambio, no."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ola quiere el ascensor; Andrés, es decir, no."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ola quiere el ascensor; Andrés, además, no."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-listen-wish",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co prosi Andrés na koniec?",
+  "explanation": "Por lo menos, que el ascensor pare en el bajo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby winda zatrzymywała się na parterze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby mógł płacić mniej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby remont był latem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

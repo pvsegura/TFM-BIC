@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-listen-andres",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Andrés nie chce płacić?",
+  "explanation": "Yo vivo en el bajo. ¿Para qué quiero yo un ascensor?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo mieszka na parterze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo wkrótce się wyprowadza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo boi się wind."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

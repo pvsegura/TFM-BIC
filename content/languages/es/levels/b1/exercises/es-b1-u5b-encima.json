@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-encima",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Andrés narzeka: „Jest drogo, a w dodatku brzydko.” Co wybierasz?",
+  "explanation": "Potoczne „w dodatku” z pretensją.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es caro y, encima, feo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es caro y, en cambio, feo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es caro y, es decir, feo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

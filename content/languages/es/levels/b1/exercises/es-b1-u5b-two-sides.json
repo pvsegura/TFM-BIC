@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-two-sides",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Z jednej strony to drogie, z drugiej strony bardzo potrzebne.” Co wybierasz?",
+  "explanation": "Obie strony wprowadza por.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por un lado es caro; por otro, muy necesario."
+      },
+      {
+        "id": "opt-b",
+        "text": "De un lado es caro; de otro, muy necesario."
+      },
+      {
+        "id": "opt-c",
+        "text": "En una mano es caro; en la otra, muy necesario."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

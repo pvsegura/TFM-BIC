@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-gap-cause",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: porque, por eso, así que.",
+  "explanation": "Przyczyna czy skutek?",
+  "configuration": {
+    "text": "No subo a la calle ___ no hay ascensor. No hay ascensor. ___ no salgo. Somos diez pisos, ___ sale a nueve mil.",
+    "gaps": [
+      {
+        "accepted": ["porque"]
+      },
+      {
+        "accepted": ["Por eso", "por eso"]
+      },
+      {
+        "accepted": ["así que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

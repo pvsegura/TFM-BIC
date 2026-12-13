@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-sound-por-eso",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 710,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Jak wymawiasz Por eso no quiero pagar?",
+  "explanation": "Por eso nie ma po sobie przecinka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jednym tchem, bez pauzy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z długą pauzą po por eso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak pytanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

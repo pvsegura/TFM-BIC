@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-culture-president",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Co się dzieje, jeśli nikt nie chce być prezesem wspólnoty w Hiszpanii?",
+  "explanation": "Funkcja jest obowiązkowa; zwolnić może tylko sąd.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ustala się kolejkę albo losuje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prezesem zostaje najstarszy sąsiad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wspólnota przestaje istnieć."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

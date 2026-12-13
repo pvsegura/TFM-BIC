@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5b-gap-contrast",
+  "lessonId": "es-b1-unit-5-debate",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: pero, sin embargo, en cambio.",
+  "explanation": "Jedno zdanie, nowe zdanie, zestawienie dwóch osób.",
+  "configuration": {
+    "text": "Es caro, ___ lo necesitamos. Lo entiendo. ___, es mucho dinero. Tú vives en el cuarto; yo, ___, en el bajo.",
+    "gaps": [
+      {
+        "accepted": ["pero"]
+      },
+      {
+        "accepted": ["Sin embargo", "sin embargo"]
+      },
+      {
+        "accepted": ["en cambio"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
