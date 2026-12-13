@@ -1,0 +1,20 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api-test",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "set NODE_ENV=test&& set PORT=3000&& set APP_BASE_URL=http://localhost:5173&& set AUTH_SESSION_SECRET=local-preview-secret-not-real&& set E2E_RELAXED_RATE_LIMITS=true&& pnpm --filter @verbysia/api start:test"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "pnpm.cmd",
+      "runtimeArgs": ["--filter", "@verbysia/web", "dev"],
+      "port": 5173
+    }
+  ]
+}
