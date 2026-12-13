@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-natomiast",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Javier quiere el ascensor; el señor Zbigniew, en cambio, no.» ¿Qué eliges?",
+  "explanation": "En cambio, entre dos personas distintas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Javier chce windy, pan Zbigniew natomiast nie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Javier chce windy, pan Zbigniew to znaczy nie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Javier chce windy, pan Zbigniew poza tym nie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

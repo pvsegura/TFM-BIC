@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-mimo-gen",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«A pesar del ruido, duermo bien.» ¿Qué eliges?",
+  "explanation": "Mimo + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mimo hałasu dobrze śpię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mimo hałas dobrze śpię."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mimo że hałasu dobrze śpię."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

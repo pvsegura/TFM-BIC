@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-glos",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Siedem głosów za. ¿Qué significa aquí głos?",
+  "explanation": "Głos es también «voz».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Voto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Grito."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vecino."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

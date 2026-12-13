@@ -393,7 +393,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-b1-unit-5-opinions` (order 1050; uważam / myślę, że; nie sądzę, że / żeby; valoraciones con że; mieć rację / nie
     mieć racji; zgadzać się z / co do; plural masculino personal zmęczeni / mili / dobrzy / wysocy; Polacy, dobrzy; voto del
     Parlamento Europeo de 2019), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u5-debate.png` (prompt en b1-unit-5a.mjs).
-  - Siguiente: unidad 5B «Por un lado…» (debatir: conectores de argumento).
+  - Unidad 5B escrita en los dos (junta de vecinos de una casa antigua sin ascensor; el vecino del bajo no quiere pagar,
+    gana el sí 7–3): `es-b1-unit-5-debate` (order 55, draft; por un lado / por otro, en primer lugar…, además, encima,
+    pero / sin embargo / en cambio, aunque + ind., por eso / así que / por lo tanto, es decir, en resumen; lo bueno / lo
+    malo es que; melodía de enumeración ↗…↘; comunidad de vecinos, presidente obligatorio por elección, turno o sorteo,
+    Aquí no hay quien viva, La que se avecina) y `pl-es-b1-unit-5-debate` (order 1055; Cracovia; z jednej / z drugiej
+    strony, po pierwsze, poza tym, jednak, natomiast, chociaż / mimo że, mimo + gen., dlatego / więc / zatem, to znaczy,
+    podsumowując; być za + instr. / przeciw + dat.; pasado -li / -ły, mieli / miały; acento na-TO-miast; spółdzielnia vs
+    wspólnota, votos por cuota (art. 23 ustawa o własności lokali), panie Zbyszku, Alternatywy 4), 36 / 36. SIN bloque de
+    imagen hasta que llegue `b1-u5-meeting.png` (prompt en b1-unit-5b.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 6A «¿Qué harías tú?» (condicional simple; pl gdyby + condicional).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

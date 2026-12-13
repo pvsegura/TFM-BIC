@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-culture-address",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Cómo se dirige Javier al señor Zbigniew?",
+  "explanation": "Pan + nombre en vocativo, a menudo en diminutivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Panie Zbyszku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zbigniew, ty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kolego Zbigniewie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

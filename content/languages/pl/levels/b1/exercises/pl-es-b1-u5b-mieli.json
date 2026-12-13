@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-mieli",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«Las vecinas tenían razón.» ¿Qué eliges?",
+  "explanation": "Verbos en -eć: delante de -ły la e pasa a a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sąsiadki miały rację."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sąsiadki mieły rację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sąsiadki mieli rację."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

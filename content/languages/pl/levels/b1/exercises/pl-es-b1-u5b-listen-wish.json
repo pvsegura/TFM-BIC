@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-listen-wish",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide el señor Zbigniew al final?",
+  "explanation": "To przynajmniej niech zatrzymuje się na parterze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que el ascensor pare en la planta baja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pagar menos que los demás."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hacer las obras en verano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

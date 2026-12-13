@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-przeciw",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«Estoy en contra del ascensor.» ¿Qué eliges?",
+  "explanation": "Przeciw + dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem przeciw windzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem przeciw windę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem przeciw windą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

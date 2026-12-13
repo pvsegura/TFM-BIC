@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-listen-topic",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué hablan los vecinos?",
+  "explanation": "Punkt pierwszy: winda. Mamy wreszcie kosztorys.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De poner un ascensor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Del ruido en la escalera."
+      },
+      {
+        "id": "opt-c",
+        "text": "De elegir un nuevo presidente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

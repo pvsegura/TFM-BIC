@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-listen-zbigniew",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué el señor Zbigniew no quiere pagar?",
+  "explanation": "Ja mieszkam na parterze. Po co mi winda?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque vive en la planta baja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque se muda pronto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque le dan miedo los ascensores."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

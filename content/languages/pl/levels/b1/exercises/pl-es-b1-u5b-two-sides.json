@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-two-sides",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«Por un lado es caro; por otro, muy necesario.» ¿Qué eliges?",
+  "explanation": "Las dos caras: z jednej… z drugiej…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z jednej strony jest drogo, z drugiej strony bardzo potrzebne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Po jednej stronie jest drogo, po drugiej bardzo potrzebne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na jednej ręce jest drogo, na drugiej bardzo potrzebne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

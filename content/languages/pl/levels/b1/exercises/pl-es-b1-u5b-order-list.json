@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-order-list",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "published",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 43,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena la enumeración de argumentos.",
+  "explanation": "En primer lugar, en segundo lugar, por último.",
+  "configuration": {
+    "items": [
+      "Po pierwsze, jest drogo;",
+      "po drugie, remont trwa długo;",
+      "na koniec, mieszkam na parterze."
+    ],
+    "joiner": " "
+  }
+}

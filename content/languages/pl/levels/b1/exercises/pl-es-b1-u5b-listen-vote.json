@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-listen-vote",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién votó en contra?",
+  "explanation": "Wszystkie panie głosowały za, a panowie z parteru byli przeciw.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los señores de la planta baja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Todas las señoras."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nadie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

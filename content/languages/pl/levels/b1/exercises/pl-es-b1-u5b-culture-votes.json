@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5b-culture-votes",
+  "lessonId": "pl-es-b1-unit-5-debate",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "En una wspólnota mieszkaniowa, ¿cómo se cuentan por ley los votos?",
+  "explanation": "Quien tiene un piso más grande pesa más.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Según la cuota de cada propietario."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un voto por persona que vive en el edificio."
+      },
+      {
+        "id": "opt-c",
+        "text": "Decide solo el presidente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
