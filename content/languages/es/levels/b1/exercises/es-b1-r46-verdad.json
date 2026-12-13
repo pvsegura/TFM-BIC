@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-verdad",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „To nieprawda, że mało śpimy.” Co wybierasz?",
+  "explanation": "Zaprzeczony fakt: subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No es verdad que durmamos poco."
+      },
+      {
+        "id": "opt-b",
+        "text": "No es verdad que dormimos poco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es verdad que no durmamos poco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

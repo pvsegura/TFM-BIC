@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-deber-de",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Zgadujesz: „Musi być zmęczona.” Co wybierasz?",
+  "explanation": "Przypuszczenie: deber de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Debe de estar cansada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene que estar cansada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Debe que estar cansada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-puede-que",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Możliwe, że pada.” Co wybierasz?",
+  "explanation": "Puede que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Puede que llueva."
+      },
+      {
+        "id": "opt-b",
+        "text": "Puede que llueve."
+      },
+      {
+        "id": "opt-c",
+        "text": "Puede llover que."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-listen-end",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co odpowiada Marta na pomysł, że są dwa pociągi?",
+  "explanation": "Y en el otro irás tú solo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że Javier pojedzie tym drugim sam."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że wszyscy pojadą na Chamartín."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że wracają do domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

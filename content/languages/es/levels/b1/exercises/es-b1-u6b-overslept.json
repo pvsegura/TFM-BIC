@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-overslept",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "„Zaspałem.” Co wybierasz?",
+  "explanation": "Zasnąć wtedy, kiedy nie trzeba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me he quedado dormido."
+      },
+      {
+        "id": "opt-b",
+        "text": "He dormido mucho tiempo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me he ido a dormir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

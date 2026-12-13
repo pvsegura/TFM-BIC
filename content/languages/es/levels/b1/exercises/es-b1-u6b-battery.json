@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-battery",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "„Rozładował mi się telefon.” Co wybierasz?",
+  "explanation": "Zostać bez czegoś: quedarse sin.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me he quedado sin batería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me he quedado con batería."
+      },
+      {
+        "id": "opt-c",
+        "text": "He perdido la batería del todo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-past-guess",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Pewnie zapomniał.” Co wybierasz?",
+  "explanation": "Haber w futuro + imiesłów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se le habrá olvidado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se le olvidará."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se le olvidaba."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

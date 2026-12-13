@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-culture-stations",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 53,
+    "phase": "culture"
+  },
+  "prompt": "Dlaczego w Madrycie warto sprawdzić dworzec na bilecie?",
+  "explanation": "Atocha i Chamartín.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo pociągi dużych prędkości odjeżdżają z dwóch głównych dworców."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo bilety są ważne tylko na jednym peronie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo dworce zmieniają nazwy co roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

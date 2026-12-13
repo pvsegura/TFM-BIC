@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-two-sides",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Z jednej strony…, z drugiej strony…” Co wybierasz?",
+  "explanation": "Obie strony z por.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por un lado…, por otro…"
+      },
+      {
+        "id": "opt-b",
+        "text": "De un lado…, de otro…"
+      },
+      {
+        "id": "opt-c",
+        "text": "En una mano…, en otra…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

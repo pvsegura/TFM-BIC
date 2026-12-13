@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-deber-de",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Zgadujesz: „Musi być zmęczony, pracował całą noc.” Co wybierasz?",
+  "explanation": "Przypuszczenie: deber de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Debe de estar cansado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Debe estar a las nueve."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tiene que estar a las nueve."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

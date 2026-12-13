@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-gap-mood",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij estar: indicativo czy subjuntivo?",
+  "explanation": "A lo mejor, puede que, seguro que.",
+  "configuration": {
+    "text": "A lo mejor ___ en la cafetería. Puede que ___ en la cafetería. Seguro que ___ en la cafetería.",
+    "gaps": [
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["esté"]
+      },
+      {
+        "accepted": ["está"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

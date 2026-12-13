@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-listen-ola",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Javier może nie odbierać według Oli?",
+  "explanation": "A lo mejor se ha quedado sin batería.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo mógł rozładować mu się telefon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jest obrażony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo jest w kinie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

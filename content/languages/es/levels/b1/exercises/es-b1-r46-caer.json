@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-caer",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Bardzo lubię twojego brata.” (sympatia) Co wybierasz?",
+  "explanation": "Caer bien: jak gustar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tu hermano me cae muy bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Yo caigo muy bien a tu hermano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tu hermano me lleva muy bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

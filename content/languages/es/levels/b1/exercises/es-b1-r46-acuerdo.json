@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-acuerdo",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Zgadzam się z tobą.” Co wybierasz?",
+  "explanation": "Estar de acuerdo con.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estoy de acuerdo contigo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Soy de acuerdo contigo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy de acuerdo en ti."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

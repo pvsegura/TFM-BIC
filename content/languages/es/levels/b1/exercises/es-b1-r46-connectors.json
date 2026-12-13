@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-connectors",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij: sin embargo, en cambio, por eso, además.",
+  "explanation": "Przeciwstawienie, zestawienie, skutek, dodanie.",
+  "configuration": {
+    "text": "Es caro. ___, lo necesitamos. Tú vives en el cuarto; yo, ___, en el bajo. No hay ascensor; ___ no salgo. ___, el piso vale más.",
+    "gaps": [
+      {
+        "accepted": ["Sin embargo", "sin embargo"]
+      },
+      {
+        "accepted": ["en cambio"]
+      },
+      {
+        "accepted": ["por eso"]
+      },
+      {
+        "accepted": ["Además", "además"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-sound-pair",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz: tendrá. Co to znaczy?",
+  "explanation": "Akcent na końcu: futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pewnie ma."
+      },
+      {
+        "id": "opt-b",
+        "text": "Miał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Miałby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

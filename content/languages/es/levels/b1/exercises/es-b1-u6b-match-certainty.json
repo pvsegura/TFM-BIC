@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-match-certainty",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 470,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Połącz zdanie z jego znaczeniem.",
+  "explanation": "Od pewności do wątpliwości.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Seguro que está en casa.",
+        "right": "Na pewno jest w domu."
+      },
+      {
+        "left": "Debe de estar en casa.",
+        "right": "Musi być w domu."
+      },
+      {
+        "left": "Estará en casa.",
+        "right": "Pewnie jest w domu."
+      },
+      {
+        "left": "A lo mejor está en casa.",
+        "right": "Może jest w domu."
+      }
+    ]
+  }
+}

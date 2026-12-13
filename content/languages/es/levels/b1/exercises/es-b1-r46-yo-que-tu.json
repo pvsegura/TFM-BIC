@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-yo-que-tu",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Na twoim miejscu zadzwoniłbym do niej.” Co wybierasz?",
+  "explanation": "Rada: condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Yo que tú, la llamaría."
+      },
+      {
+        "id": "opt-b",
+        "text": "Yo que tú, la llamaba."
+      },
+      {
+        "id": "opt-c",
+        "text": "Yo que tú, la llamaré."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-listen-where",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie naprawdę jest Javier?",
+  "explanation": "Yo… en Chamartín.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na innym dworcu."
+      },
+      {
+        "id": "opt-b",
+        "text": "W domu w łóżku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Już w Walencji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

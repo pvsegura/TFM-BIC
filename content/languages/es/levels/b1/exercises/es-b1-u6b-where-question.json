@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-where-question",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "„Gdzie on może być?” Co wybierasz?",
+  "explanation": "Pytanie-przypuszczenie: futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Dónde estará?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Dónde estaba?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Dónde esté?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

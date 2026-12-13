@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-reciprocal",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Znamy się od dziecka.” Co wybierasz?",
+  "explanation": "Wzajemność: nos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nos conocemos desde niños."
+      },
+      {
+        "id": "opt-b",
+        "text": "Conocemos a nosotros desde niños."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se conocemos desde niños."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

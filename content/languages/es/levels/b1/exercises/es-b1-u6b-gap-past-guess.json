@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-gap-past-guess",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij habrá + imiesłów: dormirse (él), perder (ellos), salir (el tren).",
+  "explanation": "Przypuszczenie o tym, co już się stało.",
+  "configuration": {
+    "text": "Se ___ dormido. ___ perdido el tren. El tren ya ___ salido.",
+    "gaps": [
+      {
+        "accepted": ["habrá"]
+      },
+      {
+        "accepted": ["Habrán", "habrán"]
+      },
+      {
+        "accepted": ["habrá"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

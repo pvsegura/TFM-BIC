@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-maybe",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij estar: a lo mejor, puede que, seguro que.",
+  "explanation": "Tylko puede que wymaga subjuntivo.",
+  "configuration": {
+    "text": "A lo mejor ___ en casa. Puede que ___ en casa. Seguro que ___ en casa.",
+    "gaps": [
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["esté"]
+      },
+      {
+        "accepted": ["está"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

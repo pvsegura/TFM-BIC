@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-translate-sure",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 68,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Napisz po hiszpańsku: Na pewno jest głodny.",
+  "explanation": "Seguro que + indicativo.",
+  "configuration": {
+    "acceptedAnswers": ["Seguro que tiene hambre.", "Seguro que está hambriento."],
+    "caseSensitive": false
+  }
+}

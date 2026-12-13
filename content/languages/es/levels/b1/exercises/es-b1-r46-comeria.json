@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-comeria",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Zjadłbym coś.” Co wybierasz?",
+  "explanation": "Condicional ma r przed -ía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Comería algo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Comía algo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Comeré algo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

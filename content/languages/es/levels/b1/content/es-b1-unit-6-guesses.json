@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 65,
+  "unit": 6,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 6B. ¿Dónde estará? — przypuszczenia",
+  "description": "Zgadujesz i przypuszczasz: estará en el metro, se habrá dormido, a lo mejor…, quizás…, puede que…, seguro que…, debe de… Odróżniasz debe de (pewnie) od debe (musi) i mówisz, jak bardzo jesteś pewien.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Gdzie jest Javier?" },
+    {
+      "type": "explanation",
+      "text": "Dworzec Atocha w Madrycie, sobota rano. Marta, Ola i Piotr jadą na weekend do Walencji. Pociąg odjeżdża o 9:40, jest 9:25, a Javiera nie ma. Telefon nie odpowiada. Za pierwszym razem posłuchaj, co przyjaciele przypuszczają. Za drugim zapisz, jak wyrażają pewność i wątpliwość: estará, a lo mejor, seguro que… Za trzecim: gdzie naprawdę jest Javier?"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Marta",
+          "text": "Son las nueve y veinticinco y Javier no ha llegado. ¿Dónde estará?",
+          "translation": "Jest dziewiąta dwadzieścia pięć, a Javiera nie ma. Gdzie on może być?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Estará en el metro. Ya sabes que siempre llega en el último minuto.",
+          "translation": "Pewnie jest w metrze. Wiesz przecież, że zawsze przychodzi w ostatniej chwili."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Lo he llamado tres veces y no contesta. A lo mejor se ha quedado sin batería.",
+          "translation": "Dzwoniłam do niego trzy razy i nie odbiera. Może rozładował mu się telefon."
+        },
+        {
+          "speaker": "Marta",
+          "text": "O se habrá dormido. Anoche salió con los compañeros del trabajo.",
+          "translation": "Albo pewnie zaspał. Wczoraj wieczorem wyszedł z kolegami z pracy."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "No creo. Ayer me dijo: «Mañana a las nueve en la estación». Debe de estar cerca.",
+          "translation": "Nie sądzę. Wczoraj powiedział mi: „Jutro o dziewiątej na dworcu”. Musi być gdzieś blisko."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Quizás está en la cafetería comprando un bocadillo. Seguro que tiene hambre.",
+          "translation": "Może jest w kawiarni i kupuje kanapkę. Na pewno jest głodny."
+        },
+        {
+          "speaker": "Marta",
+          "text": "¿Javier, con hambre a las nueve de la mañana? Puede que sí. Voy a mirar.",
+          "translation": "Javier głodny o dziewiątej rano? Możliwe. Pójdę zobaczyć."
+        },
+        {
+          "speaker": "Marta",
+          "text": "(9:32) En la cafetería no está. ¿Y si ha confundido el día?",
+          "translation": "(9:32) W kawiarni go nie ma. A może pomylił dzień?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Imposible. Ayer me escribió tres veces para preguntar qué ropa tenía que llevar.",
+          "translation": "Niemożliwe. Wczoraj trzy razy do mnie pisał, żeby zapytać, jakie ubrania zabrać."
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡Me está llamando! ¿Javier? ¿Dónde estás?",
+          "translation": "Dzwoni do mnie! Javier? Gdzie jesteś?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "¡En el andén! El tren sale en ocho minutos. ¿Dónde estáis vosotros?",
+          "translation": "Na peronie! Pociąg odjeżdża za osiem minut. A wy gdzie jesteście?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "En Atocha, en la puerta de la cafetería. ¿Y tú?",
+          "translation": "Na Atochy, przy wejściu do kawiarni. A ty?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Yo… en Chamartín.",
+          "translation": "Ja… na Chamartín."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "¿Chamartín? ¡Pero si nuestro tren sale de Atocha! Lo pone en el billete.",
+          "translation": "Chamartín? Przecież nasz pociąg odjeżdża z Atochy! Jest napisane na bilecie."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Ah… Pues habrá dos trenes a Valencia, ¿no?",
+          "translation": "Aha… No to pewnie są dwa pociągi do Walencji, nie?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Seguro que sí. Y en el otro irás tú solo.",
+          "translation": "Na pewno. I tym drugim pojedziesz sam."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Od pewności do wątpliwości" },
+    {
+      "type": "table",
+      "caption": "Jak bardzo jesteś pewien?",
+      "columns": ["Pewność", "Hiszpański", "Polski"],
+      "rows": [
+        ["100 %", "Seguro que está en el metro.", "Na pewno jest w metrze."],
+        ["prawie pewne", "Debe de estar en el metro.", "Musi być w metrze."],
+        ["prawdopodobne", "Estará en el metro.", "Pewnie jest w metrze."],
+        ["możliwe", "A lo mejor / Quizás está en el metro.", "Może jest w metrze."],
+        ["możliwe", "Puede que esté en el metro.", "Możliwe, że jest w metrze."],
+        ["mało prawdopodobne", "No creo que esté en el metro.", "Nie sądzę, żeby był w metrze."]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Na dworcu",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["la estación", "dworzec"],
+        ["el andén", "peron"],
+        ["la vía", "tor"],
+        ["el billete", "bilet"],
+        ["el tren sale de / llega a…", "pociąg odjeżdża z / przyjeżdża do…"],
+        ["quedarse sin batería", "rozładować się (o telefonie)"],
+        ["quedarse dormido", "zaspać"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — ANDÉN to peron, a VÍA to tor: el tren sale de la vía 5. QUEDARSE SIN coś znaczy „zostać bez czegoś”: me he quedado sin batería, sin dinero, sin palabras. QUEDARSE DORMIDO to zasnąć wtedy, kiedy nie trzeba, czyli też „zaspać”. A ¿Y SI…? na początku zdania to szybkie „a może…?”: ¿Y si ha confundido el día?"
+    },
+    { "type": "section", "phase": "structure", "title": "Estará en el metro" },
+    {
+      "type": "explanation",
+      "text": "Czas przyszły nie zawsze mówi o przyszłości. Po hiszpańsku służy też do przypuszczeń o teraźniejszości: ¿Dónde estará? to „gdzie on może być?”, a Estará en el metro to „pewnie jest w metrze”. Formy znasz już z czasu przyszłego: estará, tendrá, será, habrá. Tak samo zgadujesz godzinę albo wiek: Serán las diez (pewnie jest dziesiąta), Tendrá unos cuarenta años (ma chyba ze czterdzieści lat)."
+    },
+    {
+      "type": "table",
+      "caption": "Fakt czy przypuszczenie?",
+      "columns": ["Wiem: presente", "Przypuszczam: futuro", "Polski"],
+      "rows": [
+        ["Está en el metro.", "Estará en el metro.", "Pewnie jest w metrze."],
+        ["Son las diez.", "Serán las diez.", "Pewnie jest dziesiąta."],
+        ["Tiene cuarenta años.", "Tendrá cuarenta años.", "Ma chyba czterdzieści lat."],
+        ["Hay dos trenes.", "Habrá dos trenes.", "Pewnie są dwa pociągi."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Jeśli zgadujesz, co już się stało, używasz habrá + imiesłów, czyli przypuszczenia o pretérito perfecto: Se ha dormido (zaspał) → Se habrá dormido (pewnie zaspał). Ha perdido el tren → Habrá perdido el tren (pewnie spóźnił się na pociąg). Forma haber w czasie przyszłym jest ta sama co zawsze: habré, habrás, habrá, habremos, habréis, habrán."
+    },
+    {
+      "type": "comparison",
+      "source": "Pewnie jest w metrze. / Pewnie zaspał.",
+      "target": "Estará en el metro. / Se habrá dormido.",
+      "note": "Polski dodaje słowo „pewnie” i zostawia zwykły czas. Hiszpański może zrobić to samo (seguramente está), ale bardzo często zmienia sam czas: futuro zamiast presente, habrá + imiesłów zamiast perfecto."
+    },
+    {
+      "type": "explanation",
+      "text": "Słowa przypuszczenia mają swoje tryby. A LO MEJOR łączy się zawsze z indicativo: a lo mejor está en la cafetería. QUIZÁS i TAL VEZ łączą się z indicativo albo z subjuntivo; subjuntivo dodaje więcej wątpliwości: quizás está / quizás esté. PUEDE QUE i ES POSIBLE QUE wymagają subjuntivo: puede que esté en la cafetería. SEGURO QUE i SEGURAMENTE idą z indicativo: seguro que tiene hambre."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "A lo mejor esté en la cafetería. / Puede que está en la cafetería.",
+      "right": "A lo mejor está en la cafetería. / Puede que esté en la cafetería.",
+      "explanation": "A lo mejor zawsze z indicativo. Puede que zawsze z subjuntivo, tak jak inne wyrażenia z que, które nie stwierdzają faktu."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Debe estar cerca. (kiedy zgadujesz)",
+      "right": "Debe de estar cerca.",
+      "explanation": "DEBER DE + bezokolicznik to przypuszczenie: „musi być gdzieś blisko”. DEBER + bezokolicznik to obowiązek: Debes estar a las nueve, „masz być o dziewiątej”. W mowie wielu Hiszpanów miesza te formy, ale w piśmie warto je odróżniać."
+    },
+    { "type": "section", "phase": "sound", "title": "estaRÁ, estaBA: gdzie akcent?" },
+    {
+      "type": "explanation",
+      "text": "Formy czasu przyszłego mają akcent na końcu i piszesz go z kreską: es-ta-RÁ, ten-DRÁ, se-RÁN, ha-BRÁ. Imperfecto ma akcent wcześniej: es-TA-ba, te-NÍ-a. Jeśli przesuniesz akcent, zmienisz sens: estaba (był) i estará (pewnie jest) różnią się nie tylko jedną spółgłoską. W pytaniu ¿Dónde estará? głos idzie w dół na końcu, jak w każdym pytaniu z dónde, ale mocno akcentujesz -rá."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj parami",
+      "columns": ["Imperfecto: był / miał", "Futuro: pewnie jest / ma"],
+      "rows": [
+        ["estaba", "estará"],
+        ["tenía", "tendrá"],
+        ["era", "será"],
+        ["había", "habrá"],
+        ["sabía", "sabrá"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Hiszpanie i punktualność" },
+    {
+      "type": "reading",
+      "title": "El misterio del vecino del quinto",
+      "paragraphs": [
+        "En mi edificio vive un hombre misterioso. Sale de casa todos los días a las cinco de la mañana y vuelve a medianoche. Nunca habla con nadie. Los vecinos tienen muchas teorías.",
+        "Doña Pilar está segura de que es policía: «Seguro que trabaja de noche, por eso tiene esas ojeras». Andrés no está de acuerdo: «Qué va. Será panadero. A las cinco de la mañana solo se levantan los panaderos».",
+        "Mi hermana cree que a lo mejor es músico y toca en un bar por las noches. Yo pienso que puede que tenga dos trabajos, porque los pisos en Madrid son muy caros.",
+        "Ayer por fin lo vi en el ascensor con una maleta de cuero. Le pregunté a qué se dedicaba. Sonrió y me dijo: «Soy piloto». Nadie había pensado en eso. Ahora, cada vez que pasa un avión, doña Pilar mira al cielo y dice: «Ahí irá el del quinto»."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Wśród przyjaciół w Hiszpanii krótkie spóźnienie zwykle nikogo nie dziwi. Kiedy ktoś mówi quedamos a las nueve, wiele osób przychodzi kilka minut później i nikt nie uważa tego za niegrzeczne. Z pracą, lekarzem i pociągiem jest inaczej: tam liczy się zegarek.",
+        "Madryt ma dwa główne dworce: Atocha i Chamartín. Pociągi dużych prędkości jeżdżą z obu, dlatego przed podróżą warto sprawdzić na bilecie, z którego dworca odjeżdża twój pociąg.",
+        "Na dworcach w Hiszpanii na pociągi dalekobieżne często wchodzi się przez kontrolę bagażu, jak na lotnisku. Dlatego lepiej przyjść kilka minut wcześniej niż w ostatniej chwili.",
+        "Przy spóźnieniu przydaje się kilka zwrotów: Perdona, llego tarde (przepraszam, spóźnię się), Estoy llegando (już dochodzę), które często znaczy, że wciąż jesteś w domu, oraz Ya voy (już idę)."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: zgadnij" },
+    {
+      "type": "mission",
+      "title": "Detektyw na co dzień",
+      "steps": [
+        "Wybierz tajemnicę: kolega nie przyszedł na zajęcia, sąsiad co rano wychodzi z wielką torbą, ktoś zostawił kwiaty pod twoimi drzwiami.",
+        "Zapisz pięć przypuszczeń, od najbardziej do najmniej pewnego: seguro que…, debe de…, estará…, a lo mejor…, puede que…",
+        "Dodaj dwa przypuszczenia o tym, co już się stało: se habrá…, habrá perdido…",
+        "Zgadnij godzinę i wiek osoby ze zdjęcia: serán las…, tendrá unos… años.",
+        "Nagraj się i zwróć uwagę na akcent: estará, tendrá, habrá."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "¿Dónde estará?", "translation": "Gdzie on może być?" },
+        { "text": "Estará en el metro.", "translation": "Pewnie jest w metrze." },
+        { "text": "Se habrá dormido.", "translation": "Pewnie zaspał." },
+        {
+          "text": "A lo mejor se ha quedado sin batería.",
+          "translation": "Może rozładował mu się telefon."
+        },
+        {
+          "text": "Puede que esté en la cafetería.",
+          "translation": "Możliwe, że jest w kawiarni."
+        },
+        { "text": "Debe de estar cerca.", "translation": "Musi być gdzieś blisko." },
+        { "text": "Seguro que tiene hambre.", "translation": "Na pewno jest głodny." },
+        { "text": "Serán las diez.", "translation": "Pewnie jest dziesiąta." }
+      ],
+      "canDo": [
+        "zgadywać o teraźniejszości z futuro: estará, tendrá, serán las diez",
+        "zgadywać o tym, co już się stało: se habrá dormido",
+        "stopniować pewność: seguro que, debe de, a lo mejor, quizás, puede que",
+        "dobrać tryb: a lo mejor + indicativo, puede que + subjuntivo",
+        "odróżnić debe de (przypuszczenie) od debe (obowiązek)",
+        "akcentować formy przyszłe: estaRÁ, tenDRÁ"
+      ]
+    }
+  ]
+}

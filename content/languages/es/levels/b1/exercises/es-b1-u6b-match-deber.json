@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-match-deber",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Obowiązek czy przypuszczenie?",
+  "explanation": "Deber czy deber de?",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Debes llegar a las nueve.",
+        "right": "obowiązek: masz przyjść"
+      },
+      {
+        "left": "Debe de tener hambre.",
+        "right": "przypuszczenie: pewnie jest głodny"
+      },
+      {
+        "left": "Debéis comprar los billetes.",
+        "right": "obowiązek: musicie kupić"
+      },
+      {
+        "left": "Deben de ser las diez.",
+        "right": "przypuszczenie: pewnie dziesiąta"
+      }
+    ]
+  }
+}

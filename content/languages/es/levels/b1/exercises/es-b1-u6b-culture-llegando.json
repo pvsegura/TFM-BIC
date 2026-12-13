@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-culture-llegando",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Przyjaciel pisze: Estoy llegando. Co to często znaczy w praktyce?",
+  "explanation": "Już dochodzę… albo wciąż jestem w domu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że jeszcze trochę mu zajmie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że już stoi przy drzwiach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że nie przyjdzie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

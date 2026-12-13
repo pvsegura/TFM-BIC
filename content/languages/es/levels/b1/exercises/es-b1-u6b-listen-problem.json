@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-listen-problem",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki mają problem przyjaciele?",
+  "explanation": "Son las nueve y veinticinco y Javier no ha llegado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Javier się spóźnia, a pociąg zaraz odjeżdża."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pociąg jest odwołany."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zgubili bilety."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

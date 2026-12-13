@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-time",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Nie masz zegarka: „Pewnie jest koło dziesiątej.” Co wybierasz?",
+  "explanation": "Ser w futuro: przypuszczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Serán las diez."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estarán las diez."
+      },
+      {
+        "id": "opt-c",
+        "text": "Son las diez seguramente que."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

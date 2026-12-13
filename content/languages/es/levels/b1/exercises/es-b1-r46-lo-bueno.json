@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-lo-bueno",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Najgorszy jest hałas.” Co wybierasz?",
+  "explanation": "Lo + przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo peor es el ruido."
+      },
+      {
+        "id": "opt-b",
+        "text": "El peor es el ruido."
+      },
+      {
+        "id": "opt-c",
+        "text": "La peor es el ruido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

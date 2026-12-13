@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r46-same-subject",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Cieszę się, że cię widzę.” Co wybierasz?",
+  "explanation": "Ta sama osoba: bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me alegro de verte."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me alegro de que te vea."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me alegro que veo a ti."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

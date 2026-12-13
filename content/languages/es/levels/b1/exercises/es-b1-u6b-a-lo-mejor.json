@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6b-a-lo-mejor",
+  "lessonId": "es-b1-unit-6-guesses",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Co jest poprawne?",
+  "explanation": "A lo mejor zawsze z indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A lo mejor llega tarde."
+      },
+      {
+        "id": "opt-b",
+        "text": "A lo mejor llegue tarde."
+      },
+      {
+        "id": "opt-c",
+        "text": "A lo mejor llegar tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
