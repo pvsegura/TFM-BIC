@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-racja",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "«No tienes razón.» ¿Qué eliges?",
+  "explanation": "La negación pide genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie masz racji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie masz rację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie jesteś racja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

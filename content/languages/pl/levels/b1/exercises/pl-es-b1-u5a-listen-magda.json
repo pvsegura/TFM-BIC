@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-listen-magda",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué opina Magda?",
+  "explanation": "Uważam, że przestawianie zegarków dwa razy w roku to absurd.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que cambiar la hora dos veces al año es absurdo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que todo está bien como está."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que hay que acostarse antes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

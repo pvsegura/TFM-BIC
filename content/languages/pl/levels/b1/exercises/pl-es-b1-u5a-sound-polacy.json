@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-sound-polacy",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena Polacy?",
+  "explanation": "La k se convierte en c.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[polatsy]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[polaky]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[polaki]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

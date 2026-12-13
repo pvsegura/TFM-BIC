@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-wydaje",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "«Me parece que va a llover.» ¿Qué eliges?",
+  "explanation": "Wydaje mi się, że + futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wydaje mi się, że będzie padać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wydaje mi się, żeby padało."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wydaję się, że będzie padać."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

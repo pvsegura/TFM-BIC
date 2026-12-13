@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-think",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Creo que tienes razón.» ¿Qué eliges?",
+  "explanation": "Afirmación: że + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Myślę, że masz rację."
+      },
+      {
+        "id": "opt-b",
+        "text": "Myślę, żebyś miał rację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Myślę mieć rację."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

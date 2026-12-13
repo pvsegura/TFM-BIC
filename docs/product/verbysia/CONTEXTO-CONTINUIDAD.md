@@ -386,7 +386,14 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-b1-unit-4-relationships` (order 1045; Tomek y Pablo: się / siebie / sobie / sobą, nawzajem, nudny / znudzony,
     lubić / podobać się, podobny do; ś en się / siebie, s en sobie / sobą; znajomy / kolega / kumpel / przyjaciel,
     bruderszaft), 36 / 36. Fotos compartidas del usuario: `b1-u4-airport.png` (4A) y `b1-u4-flatmates.png` (4B), añadidas el 2026-12-13.
-  - Siguiente: unidad 5A «No creo que sea verdad» (opinar; nie sądzę, żeby…).
+  - Unidad 5A escrita en los dos (discusión en un bar sobre el cambio de hora; pierden el último metro / tranvía):
+    `es-b1-unit-5-opinions` (order 50, draft; creo que + ind. / no creo que + subj., es verdad que + ind. / no es verdad que +
+    subj., valoraciones es normal / absurdo / una pena que + subj., estar de acuerdo con / en, depende de; melodía es verdad
+    que…, pero…; tertulias, España con la hora de Europa central desde 1940, con el debate sobre el motivo) y
+    `pl-es-b1-unit-5-opinions` (order 1050; uważam / myślę, że; nie sądzę, że / żeby; valoraciones con że; mieć rację / nie
+    mieć racji; zgadzać się z / co do; plural masculino personal zmęczeni / mili / dobrzy / wysocy; Polacy, dobrzy; voto del
+    Parlamento Europeo de 2019), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u5-debate.png` (prompt en b1-unit-5a.mjs).
+  - Siguiente: unidad 5B «Por un lado…» (debatir: conectores de argumento).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

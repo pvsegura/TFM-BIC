@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-culture-interrupt",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "En una discusión polaca, ¿qué suele considerarse de mala educación?",
+  "explanation": "Se espera a que el otro termine la frase.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Interrumpir mucho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dar tu opinión."
+      },
+      {
+        "id": "opt-c",
+        "text": "Decir que no estás de acuerdo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

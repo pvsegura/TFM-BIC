@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-read-2019",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Texto Czy czas zmienić czas?: ¿qué pasó en 2019?",
+  "explanation": "W 2019 roku Parlament Europejski zagłosował za tym, żeby skończyć ze zmianą czasu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El Parlamento Europeo votó a favor de acabar con el cambio de hora."
+      },
+      {
+        "id": "opt-b",
+        "text": "Polonia dejó de cambiar la hora."
+      },
+      {
+        "id": "opt-c",
+        "text": "La UE eligió el horario de invierno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

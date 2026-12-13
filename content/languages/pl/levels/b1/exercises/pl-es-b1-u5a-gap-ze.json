@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-gap-ze",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa con że o żeby.",
+  "explanation": "Valoración y afirmación con że; duda marcada con żeby.",
+  "configuration": {
+    "text": "Szkoda, ___ nie przyszedłeś. Wątpię, ___ to się udało. To prawda, ___ mało śpimy. Dziwne, ___ tramwaj się spóźnia.",
+    "gaps": [
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["żeby"]
+      },
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["że"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

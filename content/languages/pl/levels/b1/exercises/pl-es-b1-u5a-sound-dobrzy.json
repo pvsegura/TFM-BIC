@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-sound-dobrzy",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la rz de dobrzy?",
+  "explanation": "Tras b, sonora, conserva la voz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como ż."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como una r española."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como sz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

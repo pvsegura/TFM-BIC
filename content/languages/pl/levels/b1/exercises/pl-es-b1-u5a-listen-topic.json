@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-listen-topic",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué discuten los amigos?",
+  "explanation": "Znowu mówią o tym, żeby zlikwidować zmianę czasu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De si hay que quitar el cambio de hora."
+      },
+      {
+        "id": "opt-b",
+        "text": "Del precio del tranvía."
+      },
+      {
+        "id": "opt-c",
+        "text": "De una serie nueva."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

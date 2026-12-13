@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-listen-tomek",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué depende la opinión de Tomek?",
+  "explanation": "Jeśli zmiana czasu oznacza, że bar wcześniej zamykają, to się nie zgadzam.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De si el bar cerrará antes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Del tiempo en invierno."
+      },
+      {
+        "id": "opt-c",
+        "text": "De lo que piense Kasia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

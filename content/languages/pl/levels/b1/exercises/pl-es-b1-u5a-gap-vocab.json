@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-gap-vocab",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Completa con: zdaniem, sądzisz, zgadzam, zależy.",
+  "explanation": "Opinión, pregunta, acuerdo y dependencia.",
+  "configuration": {
+    "text": "Moim ___ to za drogie. A ty co o tym ___? Całkowicie się z tobą ___. Wszystko ___ od pogody.",
+    "gaps": [
+      {
+        "accepted": ["zdaniem"]
+      },
+      {
+        "accepted": ["sądzisz"]
+      },
+      {
+        "accepted": ["zgadzam"]
+      },
+      {
+        "accepted": ["zależy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

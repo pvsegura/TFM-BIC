@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-virile-women",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«Mis hermanas están cansadas.» ¿Qué eliges?",
+  "explanation": "Sin hombres en el grupo no hay forma personal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Moje siostry są zmęczone."
+      },
+      {
+        "id": "opt-b",
+        "text": "Moje siostry są zmęczeni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Moje siostry są zmęczona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

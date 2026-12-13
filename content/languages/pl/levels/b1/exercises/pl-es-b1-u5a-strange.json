@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-strange",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Es raro que no diga nada.» ¿Qué eliges?",
+  "explanation": "Para valorar, że + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziwne, że nic nie mówi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziwne, żeby nic nie mówił."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dziwne, że nic nie mówiłby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

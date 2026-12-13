@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-not-true",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«No es verdad que durmamos poco.» ¿Qué eliges?",
+  "explanation": "To nieprawda, że + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To nieprawda, że mało śpimy."
+      },
+      {
+        "id": "opt-b",
+        "text": "To nieprawda, żebyśmy mało spali."
+      },
+      {
+        "id": "opt-c",
+        "text": "To nieprawda mało spać."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

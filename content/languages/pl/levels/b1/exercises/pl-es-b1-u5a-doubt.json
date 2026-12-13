@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u5a-doubt",
+  "lessonId": "pl-es-b1-unit-5-opinions",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«No creo que sea verdad» (con duda marcada). ¿Qué eliges?",
+  "explanation": "La duda marcada usa żeby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie sądzę, żeby to była prawda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie sądzę, żeby to jest prawda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie sądzę, że to byłaby prawda."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
