@@ -11,10 +11,19 @@
   "title": "Jednostka 6B. ¿Dónde estará? — przypuszczenia",
   "description": "Zgadujesz i przypuszczasz: estará en el metro, se habrá dormido, a lo mejor…, quizás…, puede que…, seguro que…, debe de… Odróżniasz debe de (pewnie) od debe (musi) i mówisz, jak bardzo jesteś pewien.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Gdzie jest Javier?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Gdzie jest Javier?"
+    },
     {
       "type": "explanation",
       "text": "Dworzec Atocha w Madrycie, sobota rano. Marta, Ola i Piotr jadą na weekend do Walencji. Pociąg odjeżdża o 9:40, jest 9:25, a Javiera nie ma. Telefon nie odpowiada. Za pierwszym razem posłuchaj, co przyjaciele przypuszczają. Za drugim zapisz, jak wyrażają pewność i wątpliwość: estará, a lo mejor, seguro que… Za trzecim: gdzie naprawdę jest Javier?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u6-station.png",
+      "alt": "Troje przyjaciół z plecakami na peronie dużego dworca z przeszklonym dachem: jedna dziewczyna z niepokojem rozmawia przez telefon, druga rozgląda się, a chłopak patrzy na zegarek. Za nimi stoi szybki pociąg."
     },
     {
       "type": "dialogue",
@@ -101,7 +110,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Od pewności do wątpliwości" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Od pewności do wątpliwości"
+    },
     {
       "type": "table",
       "caption": "Jak bardzo jesteś pewien?",
@@ -133,7 +146,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — ANDÉN to peron, a VÍA to tor: el tren sale de la vía 5. QUEDARSE SIN coś znaczy „zostać bez czegoś”: me he quedado sin batería, sin dinero, sin palabras. QUEDARSE DORMIDO to zasnąć wtedy, kiedy nie trzeba, czyli też „zaspać”. A ¿Y SI…? na początku zdania to szybkie „a może…?”: ¿Y si ha confundido el día?"
     },
-    { "type": "section", "phase": "structure", "title": "Estará en el metro" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Estará en el metro"
+    },
     {
       "type": "explanation",
       "text": "Czas przyszły nie zawsze mówi o przyszłości. Po hiszpańsku służy też do przypuszczeń o teraźniejszości: ¿Dónde estará? to „gdzie on może być?”, a Estará en el metro to „pewnie jest w metrze”. Formy znasz już z czasu przyszłego: estará, tendrá, será, habrá. Tak samo zgadujesz godzinę albo wiek: Serán las diez (pewnie jest dziesiąta), Tendrá unos cuarenta años (ma chyba ze czterdzieści lat)."
@@ -175,7 +192,11 @@
       "right": "Debe de estar cerca.",
       "explanation": "DEBER DE + bezokolicznik to przypuszczenie: „musi być gdzieś blisko”. DEBER + bezokolicznik to obowiązek: Debes estar a las nueve, „masz być o dziewiątej”. W mowie wielu Hiszpanów miesza te formy, ale w piśmie warto je odróżniać."
     },
-    { "type": "section", "phase": "sound", "title": "estaRÁ, estaBA: gdzie akcent?" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "estaRÁ, estaBA: gdzie akcent?"
+    },
     {
       "type": "explanation",
       "text": "Formy czasu przyszłego mają akcent na końcu i piszesz go z kreską: es-ta-RÁ, ten-DRÁ, se-RÁN, ha-BRÁ. Imperfecto ma akcent wcześniej: es-TA-ba, te-NÍ-a. Jeśli przesuniesz akcent, zmienisz sens: estaba (był) i estará (pewnie jest) różnią się nie tylko jedną spółgłoską. W pytaniu ¿Dónde estará? głos idzie w dół na końcu, jak w każdym pytaniu z dónde, ale mocno akcentujesz -rá."
@@ -192,7 +213,11 @@
         ["sabía", "sabrá"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Hiszpanie i punktualność" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Hiszpanie i punktualność"
+    },
     {
       "type": "reading",
       "title": "El misterio del vecino del quinto",
@@ -213,7 +238,11 @@
         "Przy spóźnieniu przydaje się kilka zwrotów: Perdona, llego tarde (przepraszam, spóźnię się), Estoy llegando (już dochodzę), które często znaczy, że wciąż jesteś w domu, oraz Ya voy (już idę)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: zgadnij" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: zgadnij"
+    },
     {
       "type": "mission",
       "title": "Detektyw na co dzień",
@@ -228,9 +257,18 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¿Dónde estará?", "translation": "Gdzie on może być?" },
-        { "text": "Estará en el metro.", "translation": "Pewnie jest w metrze." },
-        { "text": "Se habrá dormido.", "translation": "Pewnie zaspał." },
+        {
+          "text": "¿Dónde estará?",
+          "translation": "Gdzie on może być?"
+        },
+        {
+          "text": "Estará en el metro.",
+          "translation": "Pewnie jest w metrze."
+        },
+        {
+          "text": "Se habrá dormido.",
+          "translation": "Pewnie zaspał."
+        },
         {
           "text": "A lo mejor se ha quedado sin batería.",
           "translation": "Może rozładował mu się telefon."
@@ -239,9 +277,18 @@
           "text": "Puede que esté en la cafetería.",
           "translation": "Możliwe, że jest w kawiarni."
         },
-        { "text": "Debe de estar cerca.", "translation": "Musi być gdzieś blisko." },
-        { "text": "Seguro que tiene hambre.", "translation": "Na pewno jest głodny." },
-        { "text": "Serán las diez.", "translation": "Pewnie jest dziesiąta." }
+        {
+          "text": "Debe de estar cerca.",
+          "translation": "Musi być gdzieś blisko."
+        },
+        {
+          "text": "Seguro que tiene hambre.",
+          "translation": "Na pewno jest głodny."
+        },
+        {
+          "text": "Serán las diez.",
+          "translation": "Pewnie jest dziesiąta."
+        }
       ],
       "canDo": [
         "zgadywać o teraźniejszości z futuro: estará, tendrá, serán las diez",

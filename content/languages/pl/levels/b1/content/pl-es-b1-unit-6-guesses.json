@@ -12,10 +12,19 @@
   "title": "Unidad 6B. Gdzie on może być? — suposiciones",
   "description": "Adivinas y supones: pewnie jest w tramwaju, chyba zaspał, może…, na pewno…, musi być blisko, musiał zapomnieć, ma ze trzydzieści lat. Gradúas lo seguro que estás y distingues musi (obligación) de musi (deducción).",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "¿Dónde está Javier?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "¿Dónde está Javier?"
+    },
     {
       "type": "explanation",
       "text": "Estación central de Cracovia, sábado a las 6:40. Kasia, Tomek y Magda se van de fin de semana a Zakopane. El tren sale a las siete y Javier no aparece. No contesta al teléfono. Primera escucha: ¿qué suponen los amigos? Segunda: anota cómo expresan seguridad y duda: pewnie, chyba, może, na pewno… Tercera: ¿dónde está Javier de verdad?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u6-station.png",
+      "alt": "Tres amigos con mochilas en el andén de una gran estación con techo de cristal: una chica habla preocupada por teléfono, otra mira a su alrededor y un chico consulta el reloj. Detrás hay un tren de alta velocidad."
     },
     {
       "type": "dialogue",
@@ -102,7 +111,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "De la certeza a la duda" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "De la certeza a la duda"
+    },
     {
       "type": "table",
       "caption": "¿Cómo de seguro estás?",
@@ -134,7 +147,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — PEWNIE viene de pewny (seguro), pero significa «probablemente», no «seguro»: el 100 % es NA PEWNO. Y entre amigos, Pewnie! sola es «¡claro!». CHYBA es «creo que, me parece», y CHYBA ŻARTUJESZ es «estarás de broma». BUS no es el autobús urbano (autobus), sino el microbús que une ciudades y pueblos. ZDĄŻYĆ es una palabra que el español no tiene: «llegar a tiempo»."
     },
-    { "type": "section", "phase": "structure", "title": "Pewnie, chyba, może" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Pewnie, chyba, może"
+    },
     {
       "type": "explanation",
       "text": "El español puede suponer cambiando el tiempo verbal: estará, se habrá dormido. El polaco no tiene ese futuro de probabilidad. Mantiene el tiempo normal y añade una palabra: pewnie (probablemente), chyba (creo que), może (quizás), na pewno (seguro), raczej (más bien). Pewnie jest w tramwaju = Estará en el tranvía. Chyba zaspał = Se habrá dormido. El verbo no cambia: solo la palabra que va delante."
@@ -165,7 +182,11 @@
       "right": "Na pewno jest w domu. / Chyba jest w domu.",
       "explanation": "Chyba (creo que) y na pewno (seguro) dicen cosas opuestas. Elige uno según cuánto sepas: no mezcles duda y certeza en la misma frase."
     },
-    { "type": "section", "phase": "sound", "title": "Chyba, pewnie, raczej" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Chyba, pewnie, raczej"
+    },
     {
       "type": "explanation",
       "text": "Estas palabras se oyen en cada conversación, así que merece la pena pronunciarlas bien. La ch de chyba suena como la j española: [jyba], y la y es la vocal polaca intermedia, no la i. En pewnie, ni suena como ñ: [pevñe], y la w como v. En raczej, cz es una ch española fuerte y j es nuestra y: [ráchei]. Todas llevan el acento en la penúltima: CHY-ba, PEW-nie, RA-czej."
@@ -182,7 +203,11 @@
         ["może", "[MO-zhe]", "quizás"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Puntualidad a la polaca" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Puntualidad a la polaca"
+    },
     {
       "type": "reading",
       "title": "Tajemnica sąsiada z piątego piętra",
@@ -203,7 +228,11 @@
         "Frases útiles para el que llega tarde: Przepraszam za spóźnienie (perdón por el retraso), Już jestem w drodze (ya estoy de camino) y Zaraz będę (llego enseguida), que a veces significa que todavía estás en casa."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: adivina" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: adivina"
+    },
     {
       "type": "mission",
       "title": "Detective de cada día",
@@ -218,14 +247,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Gdzie on może być?", "translation": "¿Dónde estará?" },
-        { "text": "Pewnie jest w tramwaju.", "translation": "Estará en el tranvía." },
-        { "text": "Chyba zaspał.", "translation": "Creo que se ha dormido." },
-        { "text": "Może kupuje kawę.", "translation": "A lo mejor está comprando café." },
-        { "text": "Musi być gdzieś blisko.", "translation": "Debe de estar cerca." },
-        { "text": "Musiał zapomnieć.", "translation": "Se le habrá olvidado." },
-        { "text": "Na pewno jest głodny.", "translation": "Seguro que tiene hambre." },
-        { "text": "Może mieć ze trzydzieści lat.", "translation": "Tendrá unos treinta años." }
+        {
+          "text": "Gdzie on może być?",
+          "translation": "¿Dónde estará?"
+        },
+        {
+          "text": "Pewnie jest w tramwaju.",
+          "translation": "Estará en el tranvía."
+        },
+        {
+          "text": "Chyba zaspał.",
+          "translation": "Creo que se ha dormido."
+        },
+        {
+          "text": "Może kupuje kawę.",
+          "translation": "A lo mejor está comprando café."
+        },
+        {
+          "text": "Musi być gdzieś blisko.",
+          "translation": "Debe de estar cerca."
+        },
+        {
+          "text": "Musiał zapomnieć.",
+          "translation": "Se le habrá olvidado."
+        },
+        {
+          "text": "Na pewno jest głodny.",
+          "translation": "Seguro que tiene hambre."
+        },
+        {
+          "text": "Może mieć ze trzydzieści lat.",
+          "translation": "Tendrá unos treinta años."
+        }
       ],
       "canDo": [
         "suponer con pewnie, chyba, może, raczej y na pewno",

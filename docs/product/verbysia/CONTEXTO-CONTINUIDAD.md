@@ -415,8 +415,8 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     estaRÁ vs estaBA; Atocha y Chamartín con alta velocidad, control de equipaje, «estoy llegando») y
     `pl-es-b1-unit-6-guesses` (order 1065; Kraków Główny y los buses a Zakopane; pewnie / chyba / może / raczej / na
     pewno, musi + inf. y musiał + inf. de deducción, z / ze + cifra, może mieć ze… lat; chyba, pewnie, raczej;
-    kwadrans akademicki, «zaraz będę»), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u6-station.png` (prompt en
-    b1-unit-6b.mjs), compartida por los dos cursos.
+    kwadrans akademicki, «zaraz będę»), 36 / 36. Foto `b1-u6-station.png` del usuario añadida el 2026-12-13
+    (compartida).
   - Repaso 4–6: `b1-review-4-6.mjs` (24, es-b1-r46-_, order 1000+ en la unidad 6) y `pl-es-b1-review-4-6.mjs` (24,
     pl-es-b1-r46-_, order 9900+), fase review, con los ejercicios de la 6B.
   - Aviso 2026-12-13: hay trabajo de otra sesión sin commit en la misma carpeta (tablas de verbos en
