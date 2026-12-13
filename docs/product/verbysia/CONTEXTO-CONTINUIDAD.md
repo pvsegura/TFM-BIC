@@ -385,8 +385,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     caer bien como gustar, se recíproco, parecerse a / en, un poco solo con defectos; x y cc; pandilla, majo) y
     `pl-es-b1-unit-4-relationships` (order 1045; Tomek y Pablo: się / siebie / sobie / sobą, nawzajem, nudny / znudzony,
     lubić / podobać się, podobny do; ś en się / siebie, s en sobie / sobą; znajomy / kolega / kumpel / przyjaciel,
-    bruderszaft), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u4-flatmates.png` (prompt en b1-unit-4b.mjs); igual que
-    la 4A, que espera `b1-u4-airport.png`.
+    bruderszaft), 36 / 36. Fotos compartidas del usuario: `b1-u4-airport.png` (4A) y `b1-u4-flatmates.png` (4B), añadidas el 2026-12-13.
   - Siguiente: unidad 5A «No creo que sea verdad» (opinar; nie sądzę, żeby…).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).

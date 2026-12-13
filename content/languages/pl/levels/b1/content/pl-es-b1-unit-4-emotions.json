@@ -12,10 +12,19 @@
   "title": "Unidad 4A. Cieszę się, że jesteś! — emociones",
   "description": "Dices lo que te alegra, te preocupa, te da miedo o te da vergüenza: cieszę się, że przyszliście, martwię się o ciebie, boję się egzaminu, tęsknię za wami, jest mi smutno, wstyd mi. Aprendes qué caso pide cada emoción y dónde colocar się.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Flores en el aeropuerto" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Flores en el aeropuerto"
+    },
     {
       "type": "explanation",
       "text": "Ania ha cumplido su palabra: llega de Valencia para pasar la Navidad. En el aeropuerto de Varsovia la esperan Javier y un Tomek muy nervioso. Primera escucha: ¿por qué cambia tan deprisa el humor de Tomek? Segunda: anota las emociones, quién se preocupa, quién se extraña, quién se alegra y de qué. Tercera: fíjate en lo que va detrás de cieszę się, boję się y dziwię się."
+    },
+    {
+      "type": "image",
+      "asset": "b1-u4-airport.png",
+      "alt": "En la zona de llegadas de un aeropuerto, un chico con un ramo de margaritas mira sorprendido a una chica sonriente con abrigo; a su lado, otro chico lleva la maleta de ella."
     },
     {
       "type": "dialogue",
@@ -35,13 +44,21 @@
           "text": "Nie jestem zdenerwowany. Po prostu nie lubię czekać.",
           "translation": "No estoy nervioso. Es que no me gusta esperar."
         },
-        { "speaker": "Javier", "text": "Jasne. A kwiaty?", "translation": "Ya. ¿Y las flores?" },
+        {
+          "speaker": "Javier",
+          "text": "Jasne. A kwiaty?",
+          "translation": "Ya. ¿Y las flores?"
+        },
         {
           "speaker": "Tomek",
           "text": "Wstyd mi przychodzić z pustymi rękami.",
           "translation": "Me da vergüenza venir con las manos vacías."
         },
-        { "speaker": "Javier", "text": "Patrz, idzie!", "translation": "¡Mira, ahí viene!" },
+        {
+          "speaker": "Javier",
+          "text": "Patrz, idzie!",
+          "translation": "¡Mira, ahí viene!"
+        },
         {
           "speaker": "Ania",
           "text": "Chłopaki! Tak się cieszę, że przyszliście!",
@@ -119,7 +136,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Diccionario de emociones" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Diccionario de emociones"
+    },
     {
       "type": "table",
       "caption": "Emociones con się",
@@ -148,7 +169,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — ZDENERWOWANY lleva dentro nerw (nervio): significa «nervioso», y a menudo también «molesto». CIESZYĆ SIĘ es pariente de pocieszyć (consolar): devolver a alguien la alegría. WSTYD (vergüenza) suele aparecer sin verbo: wstyd mi. Y MIŁO MI, que conoces desde A1 para las presentaciones, sirve para cualquier alegría: Miło mi, że pamiętasz (me alegra que te acuerdes)."
     },
-    { "type": "section", "phase": "structure", "title": "Cada emoción con su caso" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cada emoción con su caso"
+    },
     {
       "type": "explanation",
       "text": "Si la emoción la provoca lo que hace alguien, el polaco usa że + indicativo normal, con la coma delante. Cieszę się, że jesteś (me alegro de que estés aquí); Boję się, że się spóźni (tengo miedo de que llegue tarde); Przykro mi, że nie możesz przyjść (siento que no puedas venir). Nada de żeby aquí: żeby es para lo que quieres, no para lo que sientes."
@@ -202,7 +227,11 @@
       "type": "explanation",
       "text": "Jest mi + adverbio describe un estado, y la persona va en dativo, como en jest mi zimno. Jest mi smutno, jest jej wstyd, było nam bardzo miło. No cambia según el género: lo dicen igual un hombre y una mujer. Los adjetivos, en cambio, concuerdan: jestem smutny / smutna, jestem zdenerwowany / zdenerwowana."
     },
-    { "type": "section", "phase": "sound", "title": "Się: corta, sin acento y nunca la primera" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Się: corta, sin acento y nunca la primera"
+    },
     {
       "type": "explanation",
       "text": "Się no tiene acento propio y en la conversación normal suena [śe], sin nasal. Se apoya en la palabra anterior: cieszę się suena casi como una sola palabra, [CIE-sze-śe]. Por eso nunca empieza la frase. Puede ir detrás del verbo (Boję się) o saltar delante si hay otra palabra en la que apoyarse: Tak się cieszę!, Nie boję się, Czego się boisz? Al final de una frase larga suena pesada; mejor adelántala."
@@ -222,7 +251,11 @@
         ]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Emociones a la polaca" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Emociones a la polaca"
+    },
     {
       "type": "reading",
       "title": "Wiadomość do Ani",
@@ -243,7 +276,11 @@
         "Kocham cię (te quiero) es una frase muy seria: se reserva para la pareja y la familia más cercana. A un amigo le dirás Bardzo cię lubię (me caes muy bien) sin que suene a poco."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: el mensaje que nunca mandas" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: el mensaje que nunca mandas"
+    },
     {
       "type": "mission",
       "title": "Dile a alguien lo que sientes",
@@ -259,23 +296,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Cieszę się, że tu jesteś.", "translation": "Me alegro de que estés aquí." },
+        {
+          "text": "Cieszę się, że tu jesteś.",
+          "translation": "Me alegro de que estés aquí."
+        },
         {
           "text": "Tak się cieszę, że przyszliście!",
           "translation": "¡Me alegro muchísimo de que hayáis venido!"
         },
-        { "text": "Boję się, że się spóźni.", "translation": "Tengo miedo de que llegue tarde." },
+        {
+          "text": "Boję się, że się spóźni.",
+          "translation": "Tengo miedo de que llegue tarde."
+        },
         {
           "text": "Martwię się o ciebie.",
           "translation": "Me preocupas. / Estoy preocupado por ti."
         },
-        { "text": "Bardzo za tobą tęsknię.", "translation": "Te echo mucho de menos." },
-        { "text": "Wstyd mi.", "translation": "Me da vergüenza." },
+        {
+          "text": "Bardzo za tobą tęsknię.",
+          "translation": "Te echo mucho de menos."
+        },
+        {
+          "text": "Wstyd mi.",
+          "translation": "Me da vergüenza."
+        },
         {
           "text": "Przykro mi, że nie możesz przyjść.",
           "translation": "Siento que no puedas venir."
         },
-        { "text": "Jest mi smutno.", "translation": "Estoy triste." }
+        {
+          "text": "Jest mi smutno.",
+          "translation": "Estoy triste."
+        }
       ],
       "canDo": [
         "nombrar emociones con się y con jest mi…",
