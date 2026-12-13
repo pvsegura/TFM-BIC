@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-musial",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Se habrá dormido, seguro.» (él) ¿Qué eliges?",
+  "explanation": "Deducción sobre el pasado: musiał + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Musiał zaspać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Musi zaspał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Będzie zaspał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

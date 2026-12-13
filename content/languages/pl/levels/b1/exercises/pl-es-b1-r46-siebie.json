@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-siebie",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9930,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con się, siebie, sobie o sobą.",
+  "explanation": "Cada caso tiene su forma.",
+  "configuration": {
+    "text": "Dobrze ___ dogadujemy. Myślą tylko o ___. Kupiłem ___ nowy telefon. Rozmawiamy ze ___ codziennie.",
+    "gaps": [
+      {
+        "accepted": ["się"]
+      },
+      {
+        "accepted": ["sobie"]
+      },
+      {
+        "accepted": ["sobie"]
+      },
+      {
+        "accepted": ["sobą"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

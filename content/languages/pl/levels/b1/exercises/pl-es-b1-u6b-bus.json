@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-bus",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 21,
+    "phase": "connect"
+  },
+  "prompt": "En el diálogo, ¿qué es un bus?",
+  "explanation": "No es el autobús de la ciudad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un microbús que une ciudades y pueblos."
+      },
+      {
+        "id": "opt-b",
+        "text": "El tranvía de Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un tren rápido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-culture-zaraz",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Un amigo escribe Zaraz będę. ¿Qué puede significar en la práctica?",
+  "explanation": "Llego enseguida… o todavía estoy en casa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que aún tardará un poco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que ya está en la puerta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no va a venir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

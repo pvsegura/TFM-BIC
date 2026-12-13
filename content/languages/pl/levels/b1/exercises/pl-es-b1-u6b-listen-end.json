@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-listen-end",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo acaba la historia?",
+  "explanation": "Jest! Ale chyba zgubił po drodze czapkę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Javier llega, pero sin gorro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Javier pierde el tren."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todos se van en autobús."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

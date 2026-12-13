@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-raczej",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "«Me parece que no va a venir.» ¿Qué eliges?",
+  "explanation": "Raczej nie: más bien no.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Raczej nie przyjdzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pewno przyjdzie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Raczej przyjdzie na pewno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

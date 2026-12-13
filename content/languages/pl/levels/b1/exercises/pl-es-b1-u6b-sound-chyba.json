@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-sound-chyba",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ch de chyba?",
+  "explanation": "Como la j de jamón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como la j española."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como la ch española."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como la k."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

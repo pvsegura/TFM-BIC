@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-age",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Tendrá unos cuarenta años.» ¿Qué eliges?",
+  "explanation": "Może mieć + ze + cifra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Może mieć ze czterdzieści lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Będzie miał czterdzieści lata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ma ze czterdziestu lat pewnie na pewno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

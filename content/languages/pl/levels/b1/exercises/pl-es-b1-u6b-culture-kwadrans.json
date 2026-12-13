@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-culture-kwadrans",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué es el kwadrans akademicki?",
+  "explanation": "Una tradición universitaria.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los quince minutos que se espera al profesor antes de irse."
+      },
+      {
+        "id": "opt-b",
+        "text": "La pausa del café entre clases."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un examen de un cuarto de hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

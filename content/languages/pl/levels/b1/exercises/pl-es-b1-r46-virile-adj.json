@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-virile-adj",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Los polacos están cansados en invierno.» ¿Qué eliges?",
+  "explanation": "Plural masculino personal: zmęczeni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Polacy są zimą zmęczeni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Polacy są zimą zmęczone."
+      },
+      {
+        "id": "opt-c",
+        "text": "Polaki są zimą zmęczeni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

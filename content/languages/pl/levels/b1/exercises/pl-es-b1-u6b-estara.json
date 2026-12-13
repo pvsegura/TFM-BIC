@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-estara",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Estará en el tranvía» (ahora). ¿Qué eliges?",
+  "explanation": "El polaco no cambia el tiempo: añade una palabra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pewnie jest w tramwaju."
+      },
+      {
+        "id": "opt-b",
+        "text": "Będzie w tramwaju."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pewnie był w tramwaju."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

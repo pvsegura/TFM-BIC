@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-gdyby",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Si tuviera tiempo, te ayudaría.» (habla un hombre) ¿Qué eliges?",
+  "explanation": "Gdybym + pasado, sin otro by.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybym miał czas, pomógłbym ci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdybym miałbym czas, pomógłbym ci."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli mam czas, pomógłbym ci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

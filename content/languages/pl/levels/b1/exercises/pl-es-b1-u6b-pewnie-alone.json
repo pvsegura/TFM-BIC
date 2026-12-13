@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-pewnie-alone",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Un amigo pregunta: Idziesz z nami? Contestas Pewnie! ¿Qué significa?",
+  "explanation": "Sola, en respuesta, pewnie es otra cosa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Claro!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Probablemente no."
+      },
+      {
+        "id": "opt-c",
+        "text": "No lo sé."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

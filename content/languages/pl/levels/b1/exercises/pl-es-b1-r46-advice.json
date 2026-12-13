@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-advice",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Yo que tú, no diría nada.» (habla una mujer) ¿Qué eliges?",
+  "explanation": "Na twoim miejscu + condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na twoim miejscu nic bym nie mówiła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na twoim miejscu nic nie powiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na twoje miejsce nic nie mówiłam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

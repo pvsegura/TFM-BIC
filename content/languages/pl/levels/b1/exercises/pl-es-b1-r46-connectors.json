@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-connectors",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con jednak, natomiast, dlatego, poza tym.",
+  "explanation": "Oposición, contraste entre personas, consecuencia, añadido.",
+  "configuration": {
+    "text": "To drogie. ___ tego potrzebujemy. Ty mieszkasz na czwartym, ja ___ na parterze. Nie ma windy, ___ nie wychodzę. ___ mieszkanie z windą jest więcej warte.",
+    "gaps": [
+      {
+        "accepted": ["Jednak", "jednak"]
+      },
+      {
+        "accepted": ["natomiast"]
+      },
+      {
+        "accepted": ["dlatego"]
+      },
+      {
+        "accepted": ["Poza tym", "poza tym"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

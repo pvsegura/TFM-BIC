@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-musi-deduction",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "¿En qué frase musieć es una deducción?",
+  "explanation": "Musi być = debe de estar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Musi być gdzieś blisko."
+      },
+      {
+        "id": "opt-b",
+        "text": "Musisz być na dworcu o siódmej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Musimy kupić bilety."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

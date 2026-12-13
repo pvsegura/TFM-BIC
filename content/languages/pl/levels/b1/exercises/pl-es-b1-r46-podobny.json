@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-podobny",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9950,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Te pareces a tu madre.» ¿Qué eliges?",
+  "explanation": "Podobny do + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jesteś podobny do mamy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jesteś podobny mamie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jesteś podobny z mamą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

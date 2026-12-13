@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-guess",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con na pewno, pewnie, chyba.",
+  "explanation": "100 %, probable, creo que sí.",
+  "configuration": {
+    "text": "Widziałam go przed chwilą, ___ jest w domu. O tej porze zwykle śpi, więc ___ śpi. Nie wiem, ale ___ wyszedł.",
+    "gaps": [
+      {
+        "accepted": ["na pewno"]
+      },
+      {
+        "accepted": ["pewnie"]
+      },
+      {
+        "accepted": ["chyba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

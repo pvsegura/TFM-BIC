@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-listen-tomek",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué supone Tomek al principio?",
+  "explanation": "Pewnie jest w tramwaju.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Javier está en el tranvía."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que Javier está enfermo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que Javier ya está en el tren."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-gap-musial",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Completa la deducción sobre el pasado: musieć (on), musieć (ona), zapomnieć, zaspać.",
+  "explanation": "Musiał / musiała + infinitivo.",
+  "configuration": {
+    "text": "Nie przyszedł. ___ ___. Nie zadzwoniła. ___ ___.",
+    "gaps": [
+      {
+        "accepted": ["Musiał", "musiał"]
+      },
+      {
+        "accepted": ["zaspać"]
+      },
+      {
+        "accepted": ["Musiała", "musiała"]
+      },
+      {
+        "accepted": ["zapomnieć"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

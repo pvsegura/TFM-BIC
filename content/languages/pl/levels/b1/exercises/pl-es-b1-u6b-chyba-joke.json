@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-chyba-joke",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Chyba żartujesz?",
+  "explanation": "Chyba + duda irónica.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estarás de broma."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seguro que es verdad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuéntame un chiste."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

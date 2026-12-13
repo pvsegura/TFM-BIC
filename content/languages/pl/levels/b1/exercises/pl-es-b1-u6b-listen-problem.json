@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-listen-problem",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problema tienen los amigos?",
+  "explanation": "Jest za dwadzieścia siódma, a Javiera nie ma.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Javier no llega y el tren sale pronto."
+      },
+      {
+        "id": "opt-b",
+        "text": "El tren está cancelado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Han perdido los billetes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

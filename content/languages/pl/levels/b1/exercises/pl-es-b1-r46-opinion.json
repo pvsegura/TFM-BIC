@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-opinion",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9960,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con że o żeby.",
+  "explanation": "Afirmo con że; dudo con żeby + pasado.",
+  "configuration": {
+    "text": "Uważam, ___ to dobry pomysł. Nie sądzę, ___ to był dobry pomysł. Myślę, ___ masz rację.",
+    "gaps": [
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["żeby"]
+      },
+      {
+        "accepted": ["że"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

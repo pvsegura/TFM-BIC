@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-listen-magda",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: según Magda, ¿por qué no contesta Javier?",
+  "explanation": "Może rozładował mu się telefon.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quizás se ha quedado sin batería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está enfadado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Está en el cine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

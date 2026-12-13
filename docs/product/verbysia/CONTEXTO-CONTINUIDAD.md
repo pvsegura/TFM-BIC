@@ -409,8 +409,20 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-b1-unit-6-imagine` (order 1060; condicional hombre / mujer / plural -li / -ły, gdyby + persona + pasado, by
     móvil, na twoim miejscu, moglibyśmy; acento del plural en la 4.ª sílaba desde el final, wyGRAlibyśmy; Lotto de
     Totalizator Sportowy mar / jue / sáb 22:00, kumulacja, totek, «Gdyby babcia miała wąsy…»), 36 / 36. Foto `b1-u6-lottery.png` del usuario añadida el 2026-12-13 (compartida).
-  - Siguiente: unidad 6B «¿Dónde estará?» (futuro de probabilidad, quizás / a lo mejor; pl pewnie, chyba, musi być) y
-    repaso 4–6.
+  - Unidad 6B escrita en los dos (amigos esperando en la estación a Javier, que está en otra estación / en los buses):
+    `es-b1-unit-6-guesses` (order 65, draft; futuro de probabilidad estará / serán las diez / tendrá unos…, habrá +
+    participio, seguro que / debe de / a lo mejor + ind. / quizás / puede que + subj., deber de vs deber, ¿y si…?; acento
+    estaRÁ vs estaBA; Atocha y Chamartín con alta velocidad, control de equipaje, «estoy llegando») y
+    `pl-es-b1-unit-6-guesses` (order 1065; Kraków Główny y los buses a Zakopane; pewnie / chyba / może / raczej / na
+    pewno, musi + inf. y musiał + inf. de deducción, z / ze + cifra, może mieć ze… lat; chyba, pewnie, raczej;
+    kwadrans akademicki, «zaraz będę»), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u6-station.png` (prompt en
+    b1-unit-6b.mjs), compartida por los dos cursos.
+  - Repaso 4–6: `b1-review-4-6.mjs` (24, es-b1-r46-_, order 1000+ en la unidad 6) y `pl-es-b1-review-4-6.mjs` (24,
+    pl-es-b1-r46-_, order 9900+), fase review, con los ejercicios de la 6B.
+  - Aviso 2026-12-13: hay trabajo de otra sesión sin commit en la misma carpeta (tablas de verbos en
+    content/languages/es/verbs, API, web). content:validate falla por el tamaño de esas tablas; no son mías. Hacer
+    commit solo de rutas propias, nunca `git add -A`.
+  - Siguiente: unidad 7A «Me ha dicho que…» (estilo indirecto en presente; pl mowa zależna: powiedział, że).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

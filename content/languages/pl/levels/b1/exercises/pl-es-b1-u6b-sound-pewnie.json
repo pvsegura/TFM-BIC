@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-sound-pewnie",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena pewnie, más o menos?",
+  "explanation": "Ni = ñ; w = v.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[PEV-ñe]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[PEU-nie]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[pe-UÍ-ne]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

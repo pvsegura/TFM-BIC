@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6b-listen-where",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde está Javier de verdad?",
+  "explanation": "Na dworcu, przy busach do Zakopanego!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Junto a los autobuses a Zakopane."
+      },
+      {
+        "id": "opt-b",
+        "text": "En su casa, en la cama."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ya en Zakopane."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r46-past-plural",
+  "lessonId": "pl-es-b1-unit-6-guesses",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa en pasado: głosować (sąsiedzi), głosować (sąsiadki), mieć (Kasia i Tomek).",
+  "explanation": "-li con algún hombre; -ły solo mujeres.",
+  "configuration": {
+    "text": "Sąsiedzi ___ za. Sąsiadki ___ przeciw. Kasia i Tomek ___ rację.",
+    "gaps": [
+      {
+        "accepted": ["głosowali"]
+      },
+      {
+        "accepted": ["głosowały"]
+      },
+      {
+        "accepted": ["mieli"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
