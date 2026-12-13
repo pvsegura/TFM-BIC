@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-listen-piotr",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zrobiłby Piotr?",
+  "explanation": "Yo pagaría la hipoteca de mis padres.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spłaciłby kredyt hipoteczny rodziców."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pojechałby na Bali."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zrobiłby imprezę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

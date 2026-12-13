@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-imperfect-vs-cond",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Mógłbym ci pomóc, jeśli chcesz.” Co wybierasz?",
+  "explanation": "Podía znaczy „mogłem”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podría ayudarte, si quieres."
+      },
+      {
+        "id": "opt-b",
+        "text": "Podía ayudarte, si quieres."
+      },
+      {
+        "id": "opt-c",
+        "text": "Puedría ayudarte, si quieres."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

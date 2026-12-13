@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-listen-prize",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co wygrali 22 grudnia?",
+  "explanation": "Nos ha tocado el reintegro: veinte euros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwrot dwudziestu euro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Główną wygraną."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

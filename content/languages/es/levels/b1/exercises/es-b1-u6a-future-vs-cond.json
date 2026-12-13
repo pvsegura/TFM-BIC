@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-future-vs-cond",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Co byś zrobił z milionem?” Co wybierasz?",
+  "explanation": "Haré to czas przyszły.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué harías con un millón?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué harás con un millón?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué hacías con un millón?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

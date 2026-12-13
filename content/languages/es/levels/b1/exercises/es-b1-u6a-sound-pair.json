@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-sound-pair",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz: comería. Co to znaczy?",
+  "explanation": "Przed -ía stoi r: to condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zjadłbym."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jadłem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zjem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

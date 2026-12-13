@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-gap-dialogue",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional: hacer (vosotros), dejar (yo), ir (yo), volver (tú).",
+  "explanation": "Marzenia i odpowiedź z przekąsem.",
+  "configuration": {
+    "text": "¿Qué ___ con el dinero? Yo ___ el trabajo y me ___ a Bali. Y tú ___ sin un euro.",
+    "gaps": [
+      {
+        "accepted": ["haríais"]
+      },
+      {
+        "accepted": ["dejaría"]
+      },
+      {
+        "accepted": ["iría"]
+      },
+      {
+        "accepted": ["volverías"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

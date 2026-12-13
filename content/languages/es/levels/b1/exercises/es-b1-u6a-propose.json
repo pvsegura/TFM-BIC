@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-propose",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Proponujesz przyjaciołom: „Moglibyśmy zrobić imprezę.” Co wybierasz?",
+  "explanation": "Poder w condicional, forma nosotros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podríamos hacer una fiesta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Podemos hicimos una fiesta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Podíamos a hacer una fiesta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

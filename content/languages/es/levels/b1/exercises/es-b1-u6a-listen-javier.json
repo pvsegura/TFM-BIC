@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-listen-javier",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co najpierw chce zrobić Javier z wygraną?",
+  "explanation": "Yo dejaría el trabajo mañana mismo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rzucić pracę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupić mieszkanie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Spłacić kredyt rodziców."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

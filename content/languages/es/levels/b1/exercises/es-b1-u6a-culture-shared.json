@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-culture-shared",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Jak Hiszpanie zwykle kupują świąteczny los?",
+  "explanation": "W pracy, w barze, w rodzinie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Razem z innymi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko przez internet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko dzieci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

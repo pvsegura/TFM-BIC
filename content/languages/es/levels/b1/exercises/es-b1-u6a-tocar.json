@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-tocar",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Wygrałem na loterii.” Co wybierasz?",
+  "explanation": "Loteria cię „dotyka”: tocar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me ha tocado la lotería."
+      },
+      {
+        "id": "opt-b",
+        "text": "He tocado la lotería."
+      },
+      {
+        "id": "opt-c",
+        "text": "He ganado a la lotería."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

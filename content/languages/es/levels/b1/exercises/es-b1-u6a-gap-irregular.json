@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-gap-irregular",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional: tener (nosotros), hacer (tú), poder (vosotros), salir (yo).",
+  "explanation": "Ten sam temat co w czasie przyszłym.",
+  "configuration": {
+    "text": "___ un poco menos. ¿Qué ___ tú? ___ hacer una fiesta. Yo no ___ de casa.",
+    "gaps": [
+      {
+        "accepted": ["Tendríamos", "tendríamos"]
+      },
+      {
+        "accepted": ["harías"]
+      },
+      {
+        "accepted": ["Podríais", "podríais"]
+      },
+      {
+        "accepted": ["saldría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

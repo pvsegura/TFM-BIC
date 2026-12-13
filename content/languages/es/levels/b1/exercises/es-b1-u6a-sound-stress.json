@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-sound-stress",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w tendría?",
+  "explanation": "Akcent na í: dwie oddzielne sylaby i-a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ten-DRÍ-a"
+      },
+      {
+        "id": "opt-b",
+        "text": "TEN-dria"
+      },
+      {
+        "id": "opt-c",
+        "text": "ten-dri-A"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-listen-end",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Javier zrobi z pięcioma euro?",
+  "explanation": "Compraría otro décimo para el sorteo del Niño.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kupi kolejny los."
+      },
+      {
+        "id": "opt-b",
+        "text": "Postawi wszystkim kawę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Odłoży je do banku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

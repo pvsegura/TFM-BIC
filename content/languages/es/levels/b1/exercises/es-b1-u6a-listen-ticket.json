@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-listen-ticket",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co kupił Javier?",
+  "explanation": "He comprado un décimo de Navidad para los cuatro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los świątecznej loterii dla czwórki przyjaciół."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bilety na koncert."
+      },
+      {
+        "id": "opt-c",
+        "text": "Prezenty świąteczne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

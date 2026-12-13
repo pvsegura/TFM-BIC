@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-ojo",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Ojo! w rozmowie?",
+  "explanation": "Dosłownie „oko”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uwaga!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Patrz, jak ładnie!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Dobranoc!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

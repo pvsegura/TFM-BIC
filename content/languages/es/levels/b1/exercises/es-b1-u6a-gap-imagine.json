@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-gap-imagine",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: con, sin, en.",
+  "explanation": "Wyobrażasz sobie sytuację bez gdyby.",
+  "configuration": {
+    "text": "___ un millón, me compraría una casa. ___ móvil, no sabría vivir. ___ una isla desierta, me aburriría.",
+    "gaps": [
+      {
+        "accepted": ["Con", "con"]
+      },
+      {
+        "accepted": ["Sin", "sin"]
+      },
+      {
+        "accepted": ["En", "en"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

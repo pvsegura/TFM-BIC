@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u6a-gap-regular",
+  "lessonId": "es-b1-unit-6-imagine",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional: viajar (yo), vivir (tú), comprar (nosotros), volver (ellos).",
+  "explanation": "Cały bezokolicznik + -ía.",
+  "configuration": {
+    "text": "Yo ___ por Asia. Tú no ___ ni tres años en Madrid. Nosotros ___ una casa. Ellos ___ sin un euro.",
+    "gaps": [
+      {
+        "accepted": ["viajaría"]
+      },
+      {
+        "accepted": ["vivirías"]
+      },
+      {
+        "accepted": ["compraríamos"]
+      },
+      {
+        "accepted": ["volverían"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
