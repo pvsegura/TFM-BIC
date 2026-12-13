@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-przypomina",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "«Te recuerda que mañana hay clase.» ¿Qué eliges?",
+  "explanation": "Información: przypomina, że…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przypomina ci, że jutro są zajęcia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przypomina ci, czy jutro są zajęcia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przypomina ci, żeby jutro są zajęcia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

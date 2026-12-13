@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-gap-statement",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Transmite lo que dice Tomek: „Jestem zmęczony.” „Nie mogę przyjść.” „Mój samochód jest zepsuty.”",
+  "explanation": "El tiempo no cambia; cambian la persona y el posesivo.",
+  "configuration": {
+    "text": "Tomek mówi, że ___ zmęczony. Mówi, że nie ___ przyjść. Mówi, że ___ samochód jest zepsuty.",
+    "gaps": [
+      {
+        "accepted": ["jest"]
+      },
+      {
+        "accepted": ["może"]
+      },
+      {
+        "accepted": ["jego"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

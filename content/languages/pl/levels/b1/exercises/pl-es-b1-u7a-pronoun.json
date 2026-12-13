@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-pronoun",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "La madre dijo a Magda: „Zadzwoń do mnie”. Kasia se lo transmite a Magda. ¿Qué dice?",
+  "explanation": "Do mnie (a mí, la madre) → do niej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mama prosi, żebyś do niej zadzwoniła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mama prosi, żebyś do mnie zadzwoniła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mama prosi, żebym do niej zadzwoniła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-gap-questions",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Transmite las preguntas de Javier: „Przyjdziesz?” „Co chcesz?” „Gdzie jesteś?”",
+  "explanation": "Sí o no: czy; con co / gdzie: sin czy.",
+  "configuration": {
+    "text": "Javier pyta, ___ przyjdziesz. Pyta, ___ chcesz. Pyta, ___ jesteś.",
+    "gaps": [
+      {
+        "accepted": ["czy"]
+      },
+      {
+        "accepted": ["co"]
+      },
+      {
+        "accepted": ["gdzie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

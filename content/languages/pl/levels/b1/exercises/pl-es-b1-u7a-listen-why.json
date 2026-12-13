@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-listen-why",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué todos han llamado a Kasia?",
+  "explanation": "Znowu bez baterii? Wszyscy do ciebie dzwonili.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque Magda se ha quedado sin batería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque es el cumpleaños de Kasia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque se ha roto la caldera."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

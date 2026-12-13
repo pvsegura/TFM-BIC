@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-regards",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Te dicen Pozdrów rodziców! ¿Qué contestas?",
+  "explanation": "«Gracias, se lo diré.»",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziękuję, przekażę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziękuję, pozdrawiam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę bardzo, pozdrów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

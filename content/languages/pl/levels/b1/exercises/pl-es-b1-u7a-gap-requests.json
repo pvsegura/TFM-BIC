@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-gap-requests",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Transmite las peticiones de la madre a Magda: „Zadzwoń!” „Jedz dobrze!” „Nie wychodź!”",
+  "explanation": "Żebyś + pasado en femenino.",
+  "configuration": {
+    "text": "Prosi, żebyś ___. Prosi, żebyś dobrze ___. Prosi, żebyś nie ___.",
+    "gaps": [
+      {
+        "accepted": ["zadzwoniła"]
+      },
+      {
+        "accepted": ["jadła"]
+      },
+      {
+        "accepted": ["wychodziła"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

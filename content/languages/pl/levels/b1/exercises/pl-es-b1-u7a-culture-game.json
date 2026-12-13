@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-culture-game",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "¿Cómo se llama en polaco el juego del teléfono escacharrado?",
+  "explanation": "Literalmente «teléfono sordo».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Głuchy telefon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zepsuty telefon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cichy telefon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

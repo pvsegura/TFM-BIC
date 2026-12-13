@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-czy",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Pregunta si vienes.» ¿Qué eliges?",
+  "explanation": "El «si» de las preguntas: czy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pyta, czy przyjdziesz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pyta, że przyjdziesz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pyta, jeśli przyjdziesz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

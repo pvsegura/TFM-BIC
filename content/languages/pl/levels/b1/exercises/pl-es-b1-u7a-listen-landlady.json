@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-listen-landlady",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dice la casera?",
+  "explanation": "Jutro o dziewiątej przyjdzie hydraulik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que mañana a las nueve viene el fontanero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que sube el alquiler."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que vende el piso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

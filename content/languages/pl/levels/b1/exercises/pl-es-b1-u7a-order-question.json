@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-order-question",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Pregunta si estarás en casa por la tarde.",
+  "explanation": "Pyta + czy + frase.",
+  "configuration": {
+    "items": ["Pyta,", "czy", "będziesz w domu", "po południu."],
+    "joiner": " "
+  }
+}

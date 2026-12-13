@@ -422,7 +422,15 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - Aviso 2026-12-13: hay trabajo de otra sesión sin commit en la misma carpeta (tablas de verbos en
     content/languages/es/verbs, API, web). content:validate falla por el tamaño de esas tablas; no son mías. Hacer
     commit solo de rutas propias, nunca `git add -A`.
-  - Siguiente: unidad 7A «Me ha dicho que…» (estilo indirecto en presente; pl mowa zależna: powiedział, że).
+  - Unidad 7A escrita en los dos (la compañera de piso transmite los mensajes que llegaron mientras la otra estaba sin
+    batería; equívoco final: «te quiere… devolver el libro» / «czy wyjdziesz za… z jego psem»):
+    `es-b1-unit-7-messages` (order 70, draft; dice que + mismo tiempo, cambio de personas y posesivos, pregunta si / qué,
+    dice que / pide que + subjuntivo, recordar, avisar, mandar recuerdos / de tu parte; si / sí, que / qué; teléfono
+    escacharrado, audios, casero; lectura en presente para no adelantar el estilo indirecto en pasado de la 7B) y
+    `pl-es-b1-unit-7-messages` (order 1070; mówi, że; pyta, czy / co; prosi, żebyś + pasado; kazać + inf.; przekazać,
+    pozdrawiać / przekażę; wyjść za kogoś vs wyjść z psem; że, żeby, czy; głuchy telefon, pani en el colegio), 36 / 36.
+    SIN bloque de imagen hasta que llegue `b1-u7-messages.png` (prompt en b1-unit-7a.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 7B «Me preguntó si…» (estilo indirecto en pasado; pl el tiempo no cambia: powiedział, że jest).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

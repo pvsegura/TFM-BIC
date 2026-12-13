@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-culture-pani",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "En el colegio, un alumno dice Pani mówi, że… ¿A quién se refiere?",
+  "explanation": "Pani: la profe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A la profesora."
+      },
+      {
+        "id": "opt-b",
+        "text": "A su madre."
+      },
+      {
+        "id": "opt-c",
+        "text": "A la directora de un banco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-write-note",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Deja una nota a tu compañero de piso con los mensajes de tres personas que llamaron mientras no estaba.",
+  "explanation": "Comprueba: mówi, że…, pyta, czy…, pyta, kiedy / co…, prosi, żebyś… y saludos.",
+  "configuration": {
+    "modelAnswer": "Cześć, Paweł! Dzwonił twój brat. Mówi, że przyjeżdża w piątek pociągiem o szóstej, i pyta, czy możesz po niego wyjść na dworzec. Dzwoniła też właścicielka mieszkania. Mówi, że jutro przyjdzie hydraulik, i prosi, żebyś nie zamykał drzwi na klucz. A babcia pyta, kiedy ją odwiedzisz. Mówi, że tęskni, i prosi, żebyś zadzwonił w weekend. Pozdrawia cię. Na razie!",
+    "checklist": ["mówi, że", "pyta, czy / kiedy", "prosi, żebyś", "saludos"],
+    "minWords": 50,
+    "maxWords": 120
+  }
+}

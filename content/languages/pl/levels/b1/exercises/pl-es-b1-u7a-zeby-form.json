@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-zeby-form",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Pide que la llames» (a un hombre). ¿Qué eliges?",
+  "explanation": "Żebyś + pasado masculino.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prosi, żebyś do niej zadzwonił."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prosi, żebyś do niej zadzwonisz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Prosi, że do niej zadzwonił."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

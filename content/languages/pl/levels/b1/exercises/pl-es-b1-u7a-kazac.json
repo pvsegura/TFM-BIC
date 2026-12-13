@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-kazac",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Me ha mandado que te pregunte.» ¿Qué eliges?",
+  "explanation": "Kazać + dativo + infinitivo, sin żeby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kazał mi cię zapytać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kazał mi, że cię zapytam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kazał mnie cię pytać żeby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

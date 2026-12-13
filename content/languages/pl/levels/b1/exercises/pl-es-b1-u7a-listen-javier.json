@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-listen-javier",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pregunta Javier?",
+  "explanation": "Pyta, czy przyjdziesz w sobotę na jego urodziny i co chcesz na kolację.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si irá a su cumpleaños y qué quiere cenar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dónde está Magda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si le ha devuelto el libro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

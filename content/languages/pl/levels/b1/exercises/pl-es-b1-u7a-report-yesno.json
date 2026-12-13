@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-report-yesno",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 240,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Transmite la pregunta de Javier, empezando por Pyta: „Jesteś głodna?”",
+  "explanation": "Pyta, czy…",
+  "configuration": {
+    "acceptedAnswers": ["Pyta, czy jesteś głodna."],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-listen-tomek",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pregunta Tomek de verdad?",
+  "explanation": "Czy wyjdziesz z jego psem w sobotę rano.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si Magda puede sacar a su perro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si Magda se casa con él."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si Magda va a su cumpleaños."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

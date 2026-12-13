@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7a-listen-mother",
+  "lessonId": "pl-es-b1-unit-7-messages",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide la madre de Magda?",
+  "explanation": "Prosi, żebyś zadzwoniła jeszcze dziś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que la llame hoy mismo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que vaya a verla."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que cargue el móvil."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
