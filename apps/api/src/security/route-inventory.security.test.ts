@@ -40,6 +40,9 @@ const PUBLIC_ROUTES = new Set([
   // M23: the grammar reference — public, read-only lookup tables (no progress, no user data).
   "GET /grammar",
   "GET /grammar/:topicId",
+  // Verb tables — public, read-only conjugations with pronunciation (no progress, no user data).
+  "GET /verbs",
+  "GET /verbs/:verbId",
   // The books' QR short links: a redirect to a page that applies its own access rules.
   "GET /k/:course/:unit",
   // Page numbers of the printed books — not personal, no paid content.

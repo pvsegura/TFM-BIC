@@ -27,6 +27,7 @@ import { ProfilePage } from "./pages/profile-page.js";
 import { RegisterPage } from "./pages/register-page.js";
 import { ResetPasswordPage } from "./pages/reset-password-page.js";
 import { NotFoundPage } from "./pages/not-found-page.js";
+import { VerbsPage } from "./pages/verbs-page.js";
 import { VerifyEmailPage } from "./pages/verify-email-page.js";
 import { VideosPage } from "./pages/videos-page.js";
 import { VocabularyDetailPage } from "./pages/vocabulary-detail-page.js";
@@ -180,6 +181,10 @@ const GRAMMAR_ROUTES = [
   { path: "learn/grammar/:topicId", element: <GrammarTopicPage /> },
 ];
 
+/** Verb tables: every verb collapsed to one row; a row opens its full conjugation. Under `/learn`
+ * because `/verbs` is the API path, the same reasoning as Grammar. */
+const VERB_ROUTES = [{ path: "learn/verbs", element: <VerbsPage /> }];
+
 /** The AI Learning Coach (M23, ADR-034) — one page for every language and mode; contextual entry
  * points land on it with a query parameter (`?lesson=`, `?exercise=`, `?vocabulary=`, `?video=`,
  * `?phonetic=`). Under `/learn` because `/ai-coach` is the API path: the dev proxy matches API
@@ -262,6 +267,7 @@ const APP_ROUTES = [
   ...PHONETICS_ROUTES,
   ...VIDEO_ROUTES,
   ...GRAMMAR_ROUTES,
+  ...VERB_ROUTES,
   ...COACH_ROUTES,
   ...MEMORY_ROUTES,
   ...TEACHER_ROUTES,

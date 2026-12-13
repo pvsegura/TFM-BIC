@@ -527,6 +527,14 @@ export {
   type GrammarReferenceRepository,
 } from "./grammar/grammar-reference.js";
 
+// Verb tables: read-only conjugation reference.
+export {
+  GetVerbUseCase,
+  ListVerbTablesUseCase,
+  type VerbLanguageLookup,
+  type VerbTableRepository,
+} from "./verbs/verb-tables.js";
+
 // AI Learning Coach (M23, ADR-034): the agent port, the tool registry, the versioned instructions
 // and the orchestrating use case. Nothing exported here names Gemini — the adapter lives in
 // packages/data and is selected by AI_COACH_PROVIDER.

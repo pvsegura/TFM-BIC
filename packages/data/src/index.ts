@@ -29,6 +29,11 @@ export {
   loadGrammarReference,
   type LoadGrammarResult,
 } from "./content/load-grammar-reference.js";
+export {
+  CatalogVerbRepository,
+  loadVerbTables,
+  type LoadVerbTablesResult,
+} from "./content/load-verb-tables.js";
 
 // Student Profile (M4).
 export { createProfileDb, type ProfileDb, type ProfileDbHandle } from "./profile/db/client.js";

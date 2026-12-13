@@ -301,6 +301,22 @@ export {
   type GrammarTopicSummaryResponse,
 } from "./grammar/grammar.schema.js";
 
+// Verb tables: the on-disk table file and the public, read-only API shapes.
+export {
+  verbIdSchema,
+  verbListQuerySchema,
+  verbListResponseSchema,
+  verbParamSchema,
+  verbResponseSchema,
+  verbSummaryResponseSchema,
+  verbTableFileSchema,
+  verbTableIdSchema,
+  type VerbListResponse,
+  type VerbResponse,
+  type VerbSummaryResponse,
+  type VerbTableFile,
+} from "./verbs/verbs.schema.js";
+
 // AI Learning Coach (M23, ADR-034): the request/response shapes of POST /ai-coach/messages and
 // GET /ai-coach/status. Strict objects built on the domain's own limits.
 export {

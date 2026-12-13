@@ -69,6 +69,7 @@ export const en: Messages = {
       { to: "/learn/memory", label: "Memory trainer" },
       { to: "/learn/vocabulary", label: "Vocabulary" },
       { to: "/learn/grammar", label: "Grammar" },
+      { to: "/learn/verbs", label: "Verbs" },
       { to: "/learn/phonetics", label: "Pronunciation" },
       { to: "/learn/coach", label: "AI assistant" },
       { to: "/inne-kursy", label: "Other courses" },

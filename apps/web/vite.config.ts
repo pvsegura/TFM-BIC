@@ -58,6 +58,8 @@ export default defineConfig({
       // Grammar reference (M23): `/grammar` and `/grammar/:topicId`. The pages live under
       // /learn/grammar, so it needs no page-vs-API bypass.
       "/grammar": { target: "http://localhost:3000", changeOrigin: true },
+      // Verb tables: `/verbs` and `/verbs/:verbId`. The page lives under /learn/verbs.
+      "/verbs": { target: "http://localhost:3000", changeOrigin: true },
       // AI Learning Coach (M23, ADR-034): `/ai-coach/status` and `/ai-coach/messages`. The page
       // lives at /learn/coach, so this needs no page-vs-API bypass.
       "/ai-coach": { target: "http://localhost:3000", changeOrigin: true },

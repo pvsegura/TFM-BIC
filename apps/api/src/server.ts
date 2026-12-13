@@ -32,6 +32,7 @@ import { registerHealthRoutes } from "./routes/health.route.js";
 import { registerLanguageRoutes } from "./routes/languages.route.js";
 import { registerLessonRoutes } from "./routes/lessons.route.js";
 import { registerGrammarRoutes } from "./routes/grammar.route.js";
+import { registerVerbRoutes } from "./routes/verbs.route.js";
 import { registerMediaRoutes } from "./routes/media.route.js";
 import { registerShortLinkRoutes } from "./routes/short-links.route.js";
 import { registerBookRoutes } from "./routes/books.route.js";
@@ -243,6 +244,8 @@ export function buildServer(
     });
     // Grammar reference (M23): public, read-only lookup tables — no session, no user data.
     registerGrammarRoutes(app, { useCases: contentUseCases, env });
+    // Verb tables: public, read-only conjugations with pronunciation — no session, no user data.
+    registerVerbRoutes(app, { useCases: contentUseCases, env });
 
     // Gamification (M8): points and achievements. Rewards are granted only inside the exercise and
     // lesson use cases below (through `awardRewards`), never by a route that asks for them.

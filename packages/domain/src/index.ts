@@ -564,6 +564,22 @@ export {
   type GrammarTopic,
   type GrammarTopicId,
 } from "./grammar/grammar-topic.js";
+// Verb tables: conjugated forms with pronunciation, generated offline into content files.
+export {
+  InvalidVerbIdError,
+  VerbNotFoundError,
+  createVerbId,
+  createVerbTableId,
+  isValidVerbId,
+  sortVerbTables,
+  type SpokenForm,
+  type Verb,
+  type VerbConstruction,
+  type VerbId,
+  type VerbLabel,
+  type VerbTable,
+  type VerbTableId,
+} from "./verbs/verb-table.js";
 // AI Learning Coach (M23, ADR-034): the vocabulary of a coaching conversation. Nothing here names
 // a provider, a model or an API — the domain does not know Gemini exists.
 export {

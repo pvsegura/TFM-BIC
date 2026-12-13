@@ -3,6 +3,7 @@ import type {
   ContentRepository,
   ExerciseRepository,
   GrammarReferenceRepository,
+  VerbTableRepository,
   PhoneticContentRepository,
   VocabularyRepository,
 } from "@verbysia/application";
@@ -35,6 +36,8 @@ export interface ContentDependencies {
   mediaCatalog?: FileContentMediaCatalog;
   /** The grammar reference (M23). Optional for hand-built fixtures; absent means "no topics". */
   grammarRepository?: GrammarReferenceRepository;
+  /** The verb tables. Optional for hand-built fixtures; absent means "no verbs". */
+  verbRepository?: VerbTableRepository;
   /** Page numbers of the printed books (content/books). Optional for hand-built fixtures. */
   bookIndexRepository?: BookIndexRepository;
 }

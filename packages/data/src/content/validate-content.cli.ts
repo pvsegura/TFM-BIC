@@ -2,6 +2,7 @@ import { formatContentReport } from "./content-report.js";
 import { DEFAULT_CONTENT_ROOT } from "./content-root.js";
 import { loadContentCatalog } from "./load-content-catalog.js";
 import { loadGrammarReference } from "./load-grammar-reference.js";
+import { loadVerbTables } from "./load-verb-tables.js";
 
 /**
  * `pnpm content:validate [contentRoot]` — validates every content file, and
@@ -21,6 +22,16 @@ if (result.ok) {
   } else {
     exitCode = 1;
     text += `\nGrammar reference has ${String(grammar.issues.length)} problem(s):\n${grammar.issues
+      .map((issue) => `  ${issue.location}: ${issue.message}`)
+      .join("\n")}`;
+  }
+  const verbs = await loadVerbTables(contentRoot, result.catalog);
+  if (verbs.ok) {
+    const count = verbs.tables.reduce((sum, table) => sum + table.verbs.length, 0);
+    text += `\nVerb tables are valid: ${String(verbs.tables.length)} tables, ${String(count)} verbs.`;
+  } else {
+    exitCode = 1;
+    text += `\nVerb tables have ${String(verbs.issues.length)} problem(s):\n${verbs.issues
       .map((issue) => `  ${issue.location}: ${issue.message}`)
       .join("\n")}`;
   }

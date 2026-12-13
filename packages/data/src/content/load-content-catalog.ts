@@ -64,13 +64,14 @@ export async function readJson(
   absolute: string,
   location: string,
   issues: ContentIssue[],
+  maxBytes: number = MAX_CONTENT_FILE_BYTES,
 ): Promise<unknown> {
   try {
     const { size } = await stat(absolute);
-    if (size > MAX_CONTENT_FILE_BYTES) {
+    if (size > maxBytes) {
       issues.push({
         location,
-        message: `File is too large (${String(size)} bytes; the limit is ${String(MAX_CONTENT_FILE_BYTES)}).`,
+        message: `File is too large (${String(size)} bytes; the limit is ${String(maxBytes)}).`,
       });
       return undefined;
     }
@@ -96,8 +97,9 @@ export async function readParsedJson<T>(
   absolute: string,
   location: string,
   issues: ContentIssue[],
+  maxBytes?: number,
 ): Promise<T | undefined> {
-  const raw = await readJson(absolute, location, issues);
+  const raw = await readJson(absolute, location, issues, maxBytes);
   if (raw === undefined) {
     return undefined;
   }

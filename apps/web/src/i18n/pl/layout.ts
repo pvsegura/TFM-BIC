@@ -24,6 +24,7 @@ export const layout = {
     { to: "/learn/memory", label: "Trener pamięci" },
     { to: "/learn/vocabulary", label: "Słownictwo" },
     { to: "/learn/grammar", label: "Gramatyka" },
+    { to: "/learn/verbs", label: "Czasowniki" },
     { to: "/learn/phonetics", label: "Wymowa" },
     { to: "/learn/coach", label: "Asystent AI" },
     { to: "/inne-kursy", label: "Inne kursy" },

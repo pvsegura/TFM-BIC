@@ -2,6 +2,7 @@ import type {
   ContentRepository,
   ExerciseRepository,
   GrammarReferenceRepository,
+  VerbTableRepository,
   PhoneticContentRepository,
   VocabularyRepository,
 } from "@verbysia/application";
@@ -14,6 +15,7 @@ import { ContentValidationError } from "./content-validation.error.js";
 import { DEFAULT_CONTENT_ROOT } from "./content-root.js";
 import { loadContentCatalog } from "./load-content-catalog.js";
 import { CatalogGrammarRepository, loadGrammarReference } from "./load-grammar-reference.js";
+import { CatalogVerbRepository, loadVerbTables } from "./load-verb-tables.js";
 
 export interface ContentRepositories {
   contentRepository: ContentRepository;
@@ -22,6 +24,8 @@ export interface ContentRepositories {
   phoneticRepository: PhoneticContentRepository;
   /** The grammar reference (M23), checked against the same catalog. */
   grammarRepository: GrammarReferenceRepository;
+  /** The verb tables, checked against the same catalog. */
+  verbRepository: VerbTableRepository;
 }
 
 /**
@@ -45,11 +49,16 @@ export async function loadContentRepositories(
   if (!grammar.ok) {
     throw new ContentValidationError(grammar.issues);
   }
+  const verbs = await loadVerbTables(contentRoot, result.catalog);
+  if (!verbs.ok) {
+    throw new ContentValidationError(verbs.issues);
+  }
   return {
     contentRepository: new CatalogContentRepository(result.catalog),
     exerciseRepository: new CatalogExerciseRepository(result.catalog),
     vocabularyRepository: new CatalogVocabularyRepository(result.catalog),
     phoneticRepository: new CatalogPhoneticRepository(result.catalog),
     grammarRepository: new CatalogGrammarRepository(grammar.topics),
+    verbRepository: new CatalogVerbRepository(verbs.tables),
   };
 }

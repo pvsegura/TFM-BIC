@@ -70,6 +70,7 @@ export const es: Messages = {
       { to: "/learn/memory", label: "Entrenador de memoria" },
       { to: "/learn/vocabulary", label: "Vocabulario" },
       { to: "/learn/grammar", label: "Gramática" },
+      { to: "/learn/verbs", label: "Verbos" },
       { to: "/learn/phonetics", label: "Pronunciación" },
       { to: "/learn/coach", label: "Asistente IA" },
       { to: "/inne-kursy", label: "Otros cursos" },
