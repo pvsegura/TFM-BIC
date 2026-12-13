@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-pedir",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Poprosił, żebym ci coś przekazała.” Co wybierasz?",
+  "explanation": "Pedir que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me ha pedido que te diga una cosa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me ha pedido que te digo una cosa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me ha preguntado que te diga una cosa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

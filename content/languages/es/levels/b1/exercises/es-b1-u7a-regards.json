@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-regards",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Mama cię pozdrawia.” Co wybierasz?",
+  "explanation": "Pozdrowienia to recuerdos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tu madre te manda recuerdos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tu madre te manda memorias."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tu madre te saluda los recuerdos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

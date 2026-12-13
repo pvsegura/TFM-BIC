@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-request-mood",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Mówi, żebyś dobrze jadła.” Co wybierasz?",
+  "explanation": "„Żeby” = que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dice que comas bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dice que comes bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dice comer bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

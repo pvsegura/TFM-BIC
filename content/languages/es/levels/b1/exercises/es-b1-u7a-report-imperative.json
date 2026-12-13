@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-report-imperative",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przekaż prośbę Piotra: „Tráeme el libro.” (Piotr = on)",
+  "explanation": "Tráeme → que le traigas.",
+  "configuration": {
+    "acceptedAnswers": ["Dice que le traigas el libro.", "Pide que le traigas el libro."],
+    "caseSensitive": false
+  }
+}

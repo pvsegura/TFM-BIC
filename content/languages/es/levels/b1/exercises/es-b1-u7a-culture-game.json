@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-culture-game",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Jak w Hiszpanii nazywa się zabawa „głuchy telefon”?",
+  "explanation": "Escacharrado znaczy „zepsuty”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El teléfono escacharrado."
+      },
+      {
+        "id": "opt-b",
+        "text": "El teléfono sordo."
+      },
+      {
+        "id": "opt-c",
+        "text": "El móvil mudo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

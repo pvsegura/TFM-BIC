@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-recordar",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "„Przypomina ci, że jutro są zajęcia.” Co wybierasz?",
+  "explanation": "Recordar que + indicativo przy informacji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te recuerda que mañana hay clase."
+      },
+      {
+        "id": "opt-b",
+        "text": "Te recuerda que mañana haya clase."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te recuerda si mañana hay clase."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

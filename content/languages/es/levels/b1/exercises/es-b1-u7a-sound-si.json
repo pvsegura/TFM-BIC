@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-sound-si",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "W którym zdaniu si jest akcentowane (sí)?",
+  "explanation": "Sí = tak.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dice que sí."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pregunta si vienes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si puedes, llama."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-listen-mother",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co prosi mama Oli?",
+  "explanation": "Dice que está preocupada y que la llames hoy mismo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby Ola zadzwoniła jeszcze dziś."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby Ola przyjechała do domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby Ola naładowała telefon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

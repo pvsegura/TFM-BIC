@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-match-info-request",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Informacja czy prośba?",
+  "explanation": "Tryb pokazuje różnicę.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Dice que sales mucho.",
+        "right": "mówi, że dużo wychodzisz"
+      },
+      {
+        "left": "Dice que salgas más.",
+        "right": "mówi, żebyś więcej wychodziła"
+      },
+      {
+        "left": "Dice que la llamas poco.",
+        "right": "mówi, że rzadko do niej dzwonisz"
+      },
+      {
+        "left": "Dice que la llames hoy.",
+        "right": "mówi, żebyś do niej dziś zadzwoniła"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-gap-questions",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Przekaż pytania Javiera: „¿Vienes?” „¿Qué quieres cenar?” „¿Dónde estás?”",
+  "explanation": "Tak/nie: si; z qué / dónde: bez si.",
+  "configuration": {
+    "text": "Javier pregunta ___ vienes. Pregunta ___ quieres cenar. Pregunta ___ estás.",
+    "gaps": [
+      {
+        "accepted": ["si"]
+      },
+      {
+        "accepted": ["qué"]
+      },
+      {
+        "accepted": ["dónde"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

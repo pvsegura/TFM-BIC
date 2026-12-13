@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-listen-javier",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co pyta Javier?",
+  "explanation": "Pregunta si vas el sábado a su cumpleaños y qué quieres cenar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy Ola przyjdzie na urodziny i co chce na kolację."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdzie jest Ola."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy Ola oddała mu książkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

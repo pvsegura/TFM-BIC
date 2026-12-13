@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-sound-que",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "W którym zdaniu słychać mocne qué?",
+  "explanation": "Qué = co.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pregunta qué quieres."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dice que vienes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dice que comas bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

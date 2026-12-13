@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-gap-requests",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Przekaż prośby mamy: „¡Llámame!” „¡Come bien!” „¡No salgas!”",
+  "explanation": "Prośba: que + subjuntivo; me → la.",
+  "configuration": {
+    "text": "Dice que la ___. Dice que ___ bien. Dice que no ___.",
+    "gaps": [
+      {
+        "accepted": ["llames"]
+      },
+      {
+        "accepted": ["comas"]
+      },
+      {
+        "accepted": ["salgas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

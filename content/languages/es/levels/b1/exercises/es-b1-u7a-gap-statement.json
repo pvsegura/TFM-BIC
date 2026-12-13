@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-gap-statement",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Przekaż: „Estoy cansado.” „No puedo ir.” „Mi coche está roto.” (mówi Piotr)",
+  "explanation": "Czas się nie zmienia; zmienia się osoba i dzierżawczy.",
+  "configuration": {
+    "text": "Piotr dice que ___ cansado. Dice que no ___ ir. Dice que ___ coche está roto.",
+    "gaps": [
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["puede"]
+      },
+      {
+        "accepted": ["su"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

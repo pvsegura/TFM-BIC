@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7a-order-question",
+  "lessonId": "es-b1-unit-7-messages",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Pyta, czy będziesz w domu po południu.",
+  "explanation": "Pregunta + si + zdanie.",
+  "configuration": {
+    "items": ["Pregunta", "si", "estás en casa", "por la tarde."],
+    "joiner": " "
+  }
+}
