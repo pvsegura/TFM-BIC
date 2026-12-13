@@ -400,8 +400,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Aquí no hay quien viva, La que se avecina) y `pl-es-b1-unit-5-debate` (order 1055; Cracovia; z jednej / z drugiej
     strony, po pierwsze, poza tym, jednak, natomiast, chociaż / mimo że, mimo + gen., dlatego / więc / zatem, to znaczy,
     podsumowując; być za + instr. / przeciw + dat.; pasado -li / -ły, mieli / miały; acento na-TO-miast; spółdzielnia vs
-    wspólnota, votos por cuota (art. 23 ustawa o własności lokali), panie Zbyszku, Alternatywy 4), 36 / 36. SIN bloque de
-    imagen hasta que llegue `b1-u5-meeting.png` (prompt en b1-unit-5b.mjs), compartida por los dos cursos.
+    wspólnota, votos por cuota (art. 23 ustawa o własności lokali), panie Zbyszku, Alternatywy 4), 36 / 36. Foto `b1-u5-meeting.png` del usuario añadida el 2026-12-13 (compartida).
   - Siguiente: unidad 6A «¿Qué harías tú?» (condicional simple; pl gdyby + condicional).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).

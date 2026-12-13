@@ -11,10 +11,19 @@
   "title": "Jednostka 5B. Por un lado… — dyskutujemy i argumentujemy",
   "description": "Porządkujesz argumenty i prowadzisz dyskusję: por un lado… por otro…, en primer lugar, además, sin embargo, en cambio, aunque, por eso, es decir, en resumen. Mówisz, co jest dobre, a co złe: lo bueno es que…, lo malo es que…",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Zebranie wspólnoty" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Zebranie wspólnoty"
+    },
     {
       "type": "explanation",
       "text": "Stara kamienica w Madrycie, pięć pięter i ani jednej windy. Sąsiedzi zebrali się na klatce schodowej, bo jest wreszcie kosztorys windy. Sergio prowadzi zebranie, pani Pilar mieszka na czwartym piętrze, Andrés na parterze, a Ola na piątym. Za pierwszym razem posłuchaj, kto jest za, a kto przeciw. Za drugim zapisz argumenty. Za trzecim wypisz słowa, którymi łączą argumenty: por un lado, sin embargo, además…"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u5-meeting.png",
+      "alt": "Zebranie sąsiadów w holu starej kamienicy z drewnianymi schodami: starsza pani z laską siedzi na krześle, mężczyzna stoi z założonymi rękami, młoda blondynka coś tłumaczy, a mężczyzna z podkładką notuje głosy podniesionych rąk."
     },
     {
       "type": "dialogue",
@@ -24,7 +33,11 @@
           "text": "Buenas tardes a todos. Primer punto: el ascensor. Por fin tenemos el presupuesto.",
           "translation": "Dzień dobry wszystkim. Punkt pierwszy: winda. Wreszcie mamy kosztorys."
         },
-        { "speaker": "Andrés", "text": "A ver, ¿cuánto?", "translation": "No to ile?" },
+        {
+          "speaker": "Andrés",
+          "text": "A ver, ¿cuánto?",
+          "translation": "No to ile?"
+        },
         {
           "speaker": "Sergio",
           "text": "Noventa mil euros. Somos diez pisos, así que sale a nueve mil por vecino.",
@@ -117,7 +130,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa, które łączą argumenty" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa, które łączą argumenty"
+    },
     {
       "type": "table",
       "caption": "Spójniki i wyrażenia do dyskusji",
@@ -166,7 +183,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PRESUPUESTO to kosztorys albo budżet, a nie „przypuszczenie” (to jest suposición). OBRAS w liczbie mnogiej to remont lub budowa: estamos de obras, mamy remont. EL BAJO to parter, a piętra liczy się jak w Polsce: el primero to pierwsze piętro nad parterem. EL MALO DE LA PELÍCULA to „zły z filmu”, czyli czarny charakter. A ENCIMA dosłownie znaczy „na górze”, ale w dyskusji to „w dodatku”, zwykle z pretensją: Es caro y, encima, feo."
     },
-    { "type": "section", "phase": "structure", "title": "Por un lado…, por otro…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Por un lado…, por otro…"
+    },
     {
       "type": "explanation",
       "text": "Pero, sin embargo i en cambio przeciwstawiają, ale nie są wymienne. PERO łączy dwie części jednego zdania: Es caro, pero lo necesitamos. SIN EMBARGO jest mocniejsze i bardziej staranne; zwykle zaczyna nowe zdanie i ma po sobie przecinek: Lo entiendo. Sin embargo, es mucho dinero. EN CAMBIO zestawia dwie różne rzeczy lub osoby, jak polskie „natomiast”: Vuestro piso vale más; en cambio, el mío vale lo mismo."
@@ -228,7 +249,11 @@
         ["Lo curioso es que nadie se queja.", "Ciekawe jest to, że nikt nie narzeka."]
       ]
     },
-    { "type": "section", "phase": "sound", "title": "En primer lugar ↗…, y por último ↘" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "En primer lugar ↗…, y por último ↘"
+    },
     {
       "type": "explanation",
       "text": "Kiedy wyliczasz argumenty, melodia mówi słuchaczom, że jeszcze nie skończyłeś. Po każdym punkcie, oprócz ostatniego, głos lekko idzie w górę: en primer lugar, es caro ↗; en segundo lugar, es lento ↗; y, por último, es feo ↘. Na ostatnim opada i to jest sygnał końca. Po sin embargo, además, es decir i en resumen robisz krótką pauzę, tak jak przecinek w piśmie. Por eso i así que mówisz za to razem z dalszą częścią zdania, bez pauzy."
@@ -245,7 +270,11 @@
         ["Por eso no quiero pagar.", "jednym tchem"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Życie we wspólnocie" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Życie we wspólnocie"
+    },
     {
       "type": "reading",
       "title": "Cómo ganar un debate (o, por lo menos, no perderlo)",
@@ -266,7 +295,11 @@
         "W starych kamienicach w centrum miast wiele budynków nie ma windy. Kiedy mieszkańcy się starzeją, pytanie o windę wraca na każde zebranie."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twój argument" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twój argument"
+    },
     {
       "type": "mission",
       "title": "Przekonaj sąsiadów",
@@ -286,8 +319,14 @@
           "text": "Por un lado…, por otro lado…",
           "translation": "Z jednej strony…, z drugiej strony…"
         },
-        { "text": "En primer lugar…, por último…", "translation": "Po pierwsze…, na koniec…" },
-        { "text": "Sin embargo, es mucho dinero.", "translation": "Jednak to dużo pieniędzy." },
+        {
+          "text": "En primer lugar…, por último…",
+          "translation": "Po pierwsze…, na koniec…"
+        },
+        {
+          "text": "Sin embargo, es mucho dinero.",
+          "translation": "Jednak to dużo pieniędzy."
+        },
         {
           "text": "Yo, en cambio, vivo en el bajo.",
           "translation": "Ja natomiast mieszkam na parterze."
@@ -300,8 +339,14 @@
           "text": "Lo bueno es que…, lo malo es que…",
           "translation": "Dobre jest to, że…, złe jest to, że…"
         },
-        { "text": "Es decir…", "translation": "To znaczy…" },
-        { "text": "En resumen…", "translation": "Podsumowując…" }
+        {
+          "text": "Es decir…",
+          "translation": "To znaczy…"
+        },
+        {
+          "text": "En resumen…",
+          "translation": "Podsumowując…"
+        }
       ],
       "canDo": [
         "uporządkować argumenty: en primer lugar…, por último…",

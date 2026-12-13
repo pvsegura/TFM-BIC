@@ -12,10 +12,19 @@
   "title": "Unidad 5B. Z jednej strony… — debatir y argumentar",
   "description": "Ordenas argumentos y participas en un debate: z jednej strony… z drugiej strony…, po pierwsze, poza tym, jednak, natomiast, chociaż, mimo że, dlatego, to znaczy, podsumowując. Estás za o przeciw, y cuentas quién votó: sąsiedzi głosowali, sąsiadki głosowały.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La junta de vecinos" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La junta de vecinos"
+    },
     {
       "type": "explanation",
       "text": "Una kamienica antigua de Cracovia: cinco pisos y ningún ascensor. Los vecinos se reúnen en el portal porque por fin hay presupuesto para la winda. Tomek lleva la reunión, la señora Halina vive en el cuarto, el señor Zbigniew en la planta baja y Javier en el quinto. Primera escucha: ¿quién está a favor y quién en contra? Segunda: anota los argumentos. Tercera: apunta las palabras que unen los argumentos: z jednej strony, jednak, poza tym…"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u5-meeting.png",
+      "alt": "Junta de vecinos en el portal de una casa antigua con escalera de madera: una señora mayor con bastón sentada en una silla, un hombre de brazos cruzados, una chica rubia que explica algo y un chico con una carpeta que apunta los votos a mano alzada."
     },
     {
       "type": "dialogue",
@@ -25,7 +34,11 @@
           "text": "Dobry wieczór wszystkim. Punkt pierwszy: winda. Mamy wreszcie kosztorys.",
           "translation": "Buenas tardes a todos. Primer punto: el ascensor. Por fin tenemos el presupuesto."
         },
-        { "speaker": "Zbigniew", "text": "No to ile?", "translation": "A ver, ¿cuánto?" },
+        {
+          "speaker": "Zbigniew",
+          "text": "No to ile?",
+          "translation": "A ver, ¿cuánto?"
+        },
         {
           "speaker": "Tomek",
           "text": "Trzysta tysięcy złotych. Jest nas dziesięć mieszkań, więc wychodzi trzydzieści tysięcy na mieszkanie.",
@@ -118,7 +131,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Palabras que unen argumentos" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Palabras que unen argumentos"
+    },
     {
       "type": "table",
       "caption": "Conectores para debatir",
@@ -163,7 +180,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — GŁOS es a la vez «voz» y «voto»: siedem głosów za, siete votos a favor. KOSZTORYS viene de koszt (coste) y es el presupuesto de una obra; el presupuesto de un país o de una casa es budżet. REMONT es cualquier obra en casa, de pintar a cambiar la cocina. Y TEN ZŁY es «el malo» de una película: to ja jestem ten zły, el malo soy yo."
     },
-    { "type": "section", "phase": "structure", "title": "Z jednej strony…, z drugiej strony…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Z jednej strony…, z drugiej strony…"
+    },
     {
       "type": "explanation",
       "text": "Para oponer tienes varias opciones. ALE une dos partes de una frase: Jest drogo, ale warto. JEDNAK es más fuerte y más cuidado, como sin embargo; puede abrir la frase o ir en segunda posición: Jednak to dużo pieniędzy / To jednak dużo pieniędzy. NATOMIAST contrapone dos personas o cosas, como en cambio, y suele ir detrás de la primera palabra: Wasze mieszkania są więcej warte. Moje natomiast jest warte tyle samo."
@@ -267,7 +288,11 @@
         ["podsumowując", "pod-su-mo-wu-jąc", "pod-su-mo-WU-jąc"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Vivir en comunidad, a la polaca" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Vivir en comunidad, a la polaca"
+    },
     {
       "type": "reading",
       "title": "Jak wygrać dyskusję (albo przynajmniej jej nie przegrać)",
@@ -288,7 +313,11 @@
         "La vida en un bloque es tema clásico del humor polaco. Alternatywy 4, la serie de Stanisław Bareja de los años ochenta, cuenta la vida de los vecinos de un bloque nuevo de Varsovia y de su conserje, y muchas de sus frases se citan todavía hoy."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: tu argumento" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: tu argumento"
+    },
     {
       "type": "mission",
       "title": "Convence a tus vecinos",
@@ -304,12 +333,18 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Z jednej strony…, z drugiej strony…", "translation": "Por un lado…, por otro…" },
+        {
+          "text": "Z jednej strony…, z drugiej strony…",
+          "translation": "Por un lado…, por otro…"
+        },
         {
           "text": "Po pierwsze…, po drugie…, na koniec…",
           "translation": "En primer lugar…, en segundo…, por último…"
         },
-        { "text": "Jednak to dużo pieniędzy.", "translation": "Sin embargo, es mucho dinero." },
+        {
+          "text": "Jednak to dużo pieniędzy.",
+          "translation": "Sin embargo, es mucho dinero."
+        },
         {
           "text": "Moje natomiast jest warte tyle samo.",
           "translation": "El mío, en cambio, vale lo mismo."
@@ -322,8 +357,14 @@
           "text": "Jestem za windą. / Jestem przeciw.",
           "translation": "Estoy a favor del ascensor. / Estoy en contra."
         },
-        { "text": "Sąsiedzi głosowali za.", "translation": "Los vecinos votaron a favor." },
-        { "text": "Podsumowując…", "translation": "En resumen…" }
+        {
+          "text": "Sąsiedzi głosowali za.",
+          "translation": "Los vecinos votaron a favor."
+        },
+        {
+          "text": "Podsumowując…",
+          "translation": "En resumen…"
+        }
       ],
       "canDo": [
         "ordenar argumentos: po pierwsze…, na koniec…",
