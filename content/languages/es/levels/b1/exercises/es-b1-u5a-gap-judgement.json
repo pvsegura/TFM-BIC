@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-gap-judgement",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo: no querer (él), haber, estar (vosotros).",
+  "explanation": "Po ocenie zawsze subjuntivo.",
+  "configuration": {
+    "text": "Es una pena que no ___ venir. Es lógico que ___ tanta gente en agosto. Es normal que ___ cansados después del viaje.",
+    "gaps": [
+      {
+        "accepted": ["quiera"]
+      },
+      {
+        "accepted": ["haya"]
+      },
+      {
+        "accepted": ["estéis"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

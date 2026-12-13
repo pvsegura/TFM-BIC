@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-think",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Myślę, że masz rację.” Co wybierasz?",
+  "explanation": "Twierdzenie zostaje w indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pienso que tienes razón."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pienso que tengas razón."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pienso tener razón."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

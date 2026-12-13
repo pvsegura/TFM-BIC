@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-depende",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "„To zależy od ceny.” Co wybierasz?",
+  "explanation": "Depender de; de + el → del.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Depende del precio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Depende en el precio."
+      },
+      {
+        "id": "opt-c",
+        "text": "Depende con el precio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

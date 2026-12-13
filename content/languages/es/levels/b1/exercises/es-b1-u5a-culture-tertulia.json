@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-culture-tertulia",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Co to jest tertulia w hiszpańskiej telewizji?",
+  "explanation": "Kilka osób przy stole komentuje wydarzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Program dyskusyjny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Teleturniej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Serial obyczajowy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

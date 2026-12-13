@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-gap-creo",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownik: indicativo czy subjuntivo? ser, tener (tú), venir (ella), haber.",
+  "explanation": "Twierdzenie czy przeczenie?",
+  "configuration": {
+    "text": "Creo que ___ una buena idea. No creo que ___ razón. Me parece que ___ mañana. No pienso que ___ un problema.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["tengas"]
+      },
+      {
+        "accepted": ["viene"]
+      },
+      {
+        "accepted": ["haya"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

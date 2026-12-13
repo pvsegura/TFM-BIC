@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-to-judgement",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zamień stwierdzenie na ocenę, zacznij od Es una pena que: Es verdad que no puedes venir.",
+  "explanation": "Ocena wymaga subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": ["Es una pena que no puedas venir."],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-listen-topic",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym dyskutują przyjaciele?",
+  "explanation": "Otra vez se habla de volver a la hora de Londres.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O tym, w jakiej strefie czasowej powinna być Hiszpania."
+      },
+      {
+        "id": "opt-b",
+        "text": "O cenach biletów na metro."
+      },
+      {
+        "id": "opt-c",
+        "text": "O nowym serialu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

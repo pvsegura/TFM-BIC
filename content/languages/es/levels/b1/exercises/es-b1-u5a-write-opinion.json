@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-write-opinion",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz krótki komentarz na forum: czy praca z domu jest lepsza niż w biurze?",
+  "explanation": "Sprawdź: dwie opinie z indicativo, jedno zaprzeczenie z subjuntivo, jedna ocena z subjuntivo, częściowa zgoda z pero.",
+  "configuration": {
+    "modelAnswer": "En mi opinión, trabajar desde casa es más cómodo, pero no creo que sea mejor para todo el mundo. Creo que ahorramos tiempo y dinero, porque no hay que coger el metro. Es verdad que en casa hay más silencio, pero también es cierto que te sientes solo. Me parece una pena que algunas empresas no dejen elegir. Lo ideal, para mí, es trabajar dos o tres días en casa y el resto en la oficina.",
+    "checklist": [
+      "dwie opinie z indicativo",
+      "zaprzeczenie z subjuntivo",
+      "ocena z subjuntivo",
+      "częściowa zgoda"
+    ],
+    "minWords": 50,
+    "maxWords": 130
+  }
+}

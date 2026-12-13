@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-razon",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Masz rację.” Co wybierasz?",
+  "explanation": "Rację się „ma”, tak jak po polsku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tienes razón."
+      },
+      {
+        "id": "opt-b",
+        "text": "Eres razón."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estás razón."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-sound-first",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi pierwsza część: Es verdad que vemos muchas series?",
+  "explanation": "To przyznanie racji, a nie sprzeciw.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spokojnie, z opadającą melodią."
+      },
+      {
+        "id": "opt-b",
+        "text": "Głośno i z podniesionym głosem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak pytanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

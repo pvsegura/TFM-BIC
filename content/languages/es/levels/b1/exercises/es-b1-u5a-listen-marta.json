@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-listen-marta",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co uważa Marta?",
+  "explanation": "Creo que vivimos con la hora equivocada desde 1940.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że od 1940 roku Hiszpania ma złą strefę czasową."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że wszystko jest w porządku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że trzeba wcześniej chodzić spać."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

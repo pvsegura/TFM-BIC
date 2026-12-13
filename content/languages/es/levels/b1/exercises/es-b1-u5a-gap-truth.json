@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-gap-truth",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownik cenar (nosotros): indicativo czy subjuntivo?",
+  "explanation": "Stwierdzenie faktu, jego zaprzeczenie i ocena.",
+  "configuration": {
+    "text": "Es verdad que ___ muy tarde. No es verdad que ___ muy tarde. Es normal que ___ tarde en verano.",
+    "gaps": [
+      {
+        "accepted": ["cenamos"]
+      },
+      {
+        "accepted": ["cenemos"]
+      },
+      {
+        "accepted": ["cenemos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

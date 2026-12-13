@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-general",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Zmienianie czasu dwa razy w roku to absurd.” (ogólnie) Co wybierasz?",
+  "explanation": "Bez konkretnej osoby: bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es absurdo cambiar la hora dos veces al año."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es absurdo que cambiar la hora dos veces al año."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es absurdo que cambia la hora dos veces al año."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

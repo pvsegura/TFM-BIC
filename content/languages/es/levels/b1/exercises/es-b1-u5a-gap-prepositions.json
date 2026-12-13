@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-gap-prepositions",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimkiem: con, en, de.",
+  "explanation": "Zgadzasz się z kimś, w czymś; coś zależy od czegoś.",
+  "configuration": {
+    "text": "Estoy de acuerdo ___ Marta. Estamos de acuerdo ___ lo más importante. Todo depende ___ tiempo que haga.",
+    "gaps": [
+      {
+        "accepted": ["con"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["del"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

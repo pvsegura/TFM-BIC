@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-write-debate",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz dialog dwóch osób, które mają różne zdanie o telefonach w szkole.",
+  "explanation": "Sprawdź: ¿tú qué opinas?, opinie i zaprzeczenia, częściowa zgoda, zakończenie z humorem.",
+  "configuration": {
+    "modelAnswer": "— ¿Tú qué opinas de los móviles en clase? — Creo que hay que prohibirlos. Los niños no prestan atención. — Ya, pero no creo que el problema sea el móvil. Es normal que se aburran si la clase es aburrida. — En eso tienes razón, pero me parece absurdo que miren TikTok en clase de matemáticas. — Bueno, cada uno tiene su opinión. — Exacto. ¿Me prestas tu móvil? El mío no tiene batería.",
+    "checklist": ["pytanie o zdanie", "opinie i zaprzeczenia", "częściowa zgoda", "zakończenie"],
+    "minWords": 45,
+    "maxWords": 120
+  }
+}

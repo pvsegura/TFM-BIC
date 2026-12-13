@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-listen-piotr",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od czego Piotr uzależnia swoje zdanie?",
+  "explanation": "Si cambiar la hora significa que el bar cierra antes, no estoy de acuerdo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od tego, czy bar będzie wcześniej zamykany."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od pogody w zimie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od zdania Oli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

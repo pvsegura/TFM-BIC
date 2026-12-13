@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-sound-pero",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Es verdad que es caro, pero merece la pena. Gdzie głos idzie w górę?",
+  "explanation": "Sprzeciw zaczyna się wyraźnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na pero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na es verdad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na caro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

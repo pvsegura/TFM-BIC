@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-question",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Pytasz koleżankę: „Myślisz, że on ma rację?” Co wybierasz?",
+  "explanation": "W pytaniu o opinię zwykle zostaje indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Crees que tiene razón?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Crees que tener razón?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Crees tiene que razón?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

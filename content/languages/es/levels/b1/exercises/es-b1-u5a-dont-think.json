@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-dont-think",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "„Nie sądzę, żeby to była prawda.” Co wybierasz?",
+  "explanation": "Po no creo que stoi subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No creo que sea verdad."
+      },
+      {
+        "id": "opt-b",
+        "text": "No creo que es verdad."
+      },
+      {
+        "id": "opt-c",
+        "text": "No creo ser verdad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

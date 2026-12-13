@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-listen-end",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak kończy się dyskusja?",
+  "explanation": "¡Se nos ha escapado el último metro!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uciekło im ostatnie metro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Javier przyznaje rację Oli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bar zamyka się przed czasem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

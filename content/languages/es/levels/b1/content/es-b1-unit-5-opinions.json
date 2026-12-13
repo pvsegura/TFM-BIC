@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 50,
+  "unit": 5,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 5A. No creo que sea verdad — wyrażamy opinię",
+  "description": "Mówisz, co myślisz, zgadzasz się i nie zgadzasz: creo que…, no creo que sea verdad, es verdad que…, pero…, me parece absurdo que…, tienes razón, depende. Wiesz, kiedy opinia wymaga indicativo, a kiedy subjuntivo.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Która godzina jest naprawdę?" },
+    {
+      "type": "explanation",
+      "text": "W barze telewizor podaje wiadomość: znów dyskutuje się o tym, czy Hiszpania powinna mieć czas Londynu zamiast czasu Berlina. Marta, Javier, Ola i Piotr od razu się kłócą. Za pierwszym razem posłuchaj, kto jest za zmianą, a kto przeciw. Za drugim zapisz argumenty każdej osoby. Za trzecim porównaj: creo que vivimos i no creo que sea. Co się zmienia po przeczeniu?"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Javier",
+          "text": "¿Habéis oído la noticia? Otra vez se habla de volver a la hora de Londres.",
+          "translation": "Słyszeliście wiadomość? Znowu mówi się o powrocie do czasu Londynu."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Ya era hora. Creo que vivimos con la hora equivocada desde 1940.",
+          "translation": "Najwyższy czas. Uważam, że od 1940 roku żyjemy w złej strefie czasowej."
+        },
+        { "speaker": "Piotr", "text": "¿Desde 1940? ¿Y eso?", "translation": "Od 1940? Jak to?" },
+        {
+          "speaker": "Marta",
+          "text": "Franco adelantó los relojes una hora, y se dice que fue para tener la hora de Alemania.",
+          "translation": "Franco przestawił zegarki o godzinę do przodu i mówi się, że chodziło o czas Niemiec."
+        },
+        {
+          "speaker": "Ola",
+          "text": "No creo que sea tan sencillo. Ese año otros países también cambiaron la hora.",
+          "translation": "Nie sądzę, żeby to było takie proste. W tym roku inne kraje też zmieniły czas."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Puede ser, pero el resultado es el mismo: cenamos tardísimo y dormimos poco.",
+          "translation": "Możliwe, ale skutek jest ten sam: jemy kolację bardzo późno i mało śpimy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "No es verdad que durmamos poco por culpa de la hora. Dormimos poco porque vemos series hasta la una.",
+          "translation": "To nieprawda, że mało śpimy przez strefę czasową. Mało śpimy, bo oglądamy seriale do pierwszej."
+        },
+        { "speaker": "Piotr", "text": "En eso tienes razón.", "translation": "W tym masz rację." },
+        {
+          "speaker": "Marta",
+          "text": "Es verdad que vemos muchas series, pero también es cierto que en Galicia, en diciembre, amanece casi a las nueve.",
+          "translation": "To prawda, że oglądamy dużo seriali, ale prawdą jest też, że w Galicji w grudniu świta prawie o dziewiątej."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Exacto. Me parece absurdo que los niños vayan al colegio de noche.",
+          "translation": "Właśnie. Uważam, że to absurd, że dzieci idą do szkoły po ciemku."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Pues yo no estoy de acuerdo. En Polonia, en diciembre, a las cuatro ya es de noche y nadie se queja.",
+          "translation": "A ja się nie zgadzam. W Polsce w grudniu o czwartej jest już ciemno i nikt nie narzeka."
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Hombre, yo sí me quejo.",
+          "translation": "No wiesz, ja narzekam."
+        },
+        {
+          "speaker": "Marta",
+          "text": "¿Y tú qué opinas, Piotr? ¿Hora de Londres o de Berlín?",
+          "translation": "A ty co o tym myślisz, Piotr? Czas Londynu czy Berlina?"
+        },
+        {
+          "speaker": "Piotr",
+          "text": "Depende. Si cambiar la hora significa que el bar cierra antes, no estoy de acuerdo.",
+          "translation": "To zależy. Jeśli zmiana czasu oznacza, że bar wcześniej zamyka, to się nie zgadzam."
+        },
+        {
+          "speaker": "Javier",
+          "text": "¡Uy! ¿Qué hora es? ¡Se nos ha escapado el último metro!",
+          "translation": "Ojej! Która godzina? Uciekło nam ostatnie metro!"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Pues no creo que el metro espere a nadie, ni con la hora de Londres ni con la de Berlín.",
+          "translation": "No to nie sądzę, żeby metro na kogoś czekało, ani według czasu Londynu, ani Berlina."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Opinia, zgoda i sprzeciw" },
+    {
+      "type": "table",
+      "caption": "Jak powiedzieć, co myślisz",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["Creo que… / Pienso que…", "Uważam, że… / Myślę, że…"],
+        ["Me parece que…", "Wydaje mi się, że…"],
+        ["En mi opinión… / Para mí…", "Moim zdaniem… / Dla mnie…"],
+        ["Me parece absurdo / normal / bien que…", "Uważam za absurd / za normalne / dobrze, że…"],
+        ["¿Tú qué opinas? / ¿Y tú qué crees?", "A ty co myślisz?"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Zgoda i sprzeciw",
+      "columns": ["Zgoda", "Polski", "Sprzeciw", "Polski"],
+      "rows": [
+        ["Tienes razón.", "Masz rację.", "No tienes razón.", "Nie masz racji."],
+        [
+          "Estoy de acuerdo contigo.",
+          "Zgadzam się z tobą.",
+          "No estoy de acuerdo.",
+          "Nie zgadzam się."
+        ],
+        ["Exacto. / Eso es.", "Właśnie. / Dokładnie.", "Para nada. / Qué va.", "Ależ skąd."],
+        ["En eso tienes razón.", "W tym masz rację.", "Ya, pero…", "No tak, ale…"],
+        ["Puede ser.", "Możliwe.", "Depende.", "To zależy."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — ESTAR DE ACUERDO to „być w zgodzie”: zgadzasz się z kimś (con alguien) albo w czymś (en algo). TENER RAZÓN to dosłownie „mieć rację”, tak samo jak po polsku, ale z czasownikiem tener. QUÉ VA! to bardzo potoczne „ależ skąd!”. A YA, PERO… to typowy hiszpański początek sprzeciwu: najpierw przyznajesz, że słyszysz, a potem się nie zgadzasz."
+    },
+    { "type": "section", "phase": "structure", "title": "Creo que es, no creo que sea" },
+    {
+      "type": "explanation",
+      "text": "Twierdzenie, w które wierzysz, stoi w indicativo: Creo que tienes razón, Pienso que es verdad, Me parece que llueve. Kiedy zaprzeczasz opinii, w drugiej części zdania pojawia się subjuntivo: No creo que tengas razón, No pienso que sea verdad, No me parece que llueva. Przeczenie zamienia twierdzenie w wątpliwość, a wątpliwość, tak jak życzenie, wymaga subjuntivo."
+    },
+    {
+      "type": "table",
+      "caption": "Twierdzenie i przeczenie",
+      "columns": ["Wierzę w to: indicativo", "Wątpię: subjuntivo"],
+      "rows": [
+        ["Creo que es verdad.", "No creo que sea verdad."],
+        ["Pienso que tienes razón.", "No pienso que tengas razón."],
+        ["Me parece que viene.", "No me parece que venga."],
+        ["Es verdad que dormimos poco.", "No es verdad que durmamos poco."],
+        ["Está claro que hay un problema.", "No está claro que haya un problema."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "No creo que es verdad. / Creo que sea verdad.",
+      "right": "No creo que sea verdad. / Creo que es verdad.",
+      "explanation": "Przeczenie przed creo zmienia tryb w drugiej części zdania. Bez przeczenia zostajesz przy indicativo."
+    },
+    {
+      "type": "comparison",
+      "source": "Nie sądzę, żeby to była prawda. Nie sądzę, że to prawda.",
+      "target": "No creo que sea verdad.",
+      "note": "Polski ma dwie możliwości: „żeby” podkreśla wątpliwość, „że” jest bardziej neutralne. Hiszpański ma jedną: no creo que + subjuntivo."
+    },
+    {
+      "type": "explanation",
+      "text": "Wyrażenia, które stwierdzają fakt, działają tak samo: es verdad que, es cierto que, está claro que, es evidente que łączą się z indicativo, a po przeczeniu z subjuntivo. Inaczej jest z ocenami. Es absurdo que, es normal que, es lógico que, es una pena que, me parece bien que zawsze wymagają subjuntivo, bo oceniasz fakt, a nie go stwierdzasz: Me parece absurdo que los niños vayan al colegio de noche."
+    },
+    {
+      "type": "table",
+      "caption": "Stwierdzam czy oceniam?",
+      "columns": ["Stwierdzam: indicativo", "Oceniam: subjuntivo"],
+      "rows": [
+        ["Es verdad que cenan tarde.", "Es normal que cenen tarde."],
+        ["Está claro que no quiere venir.", "Es una pena que no quiera venir."],
+        ["Es evidente que hay demasiados coches.", "Me parece absurdo que haya tantos coches."]
+      ]
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Es normal que cenamos tarde. / Es verdad que cenemos tarde.",
+      "right": "Es normal que cenemos tarde. / Es verdad que cenamos tarde.",
+      "explanation": "Ocena (normal, absurdo, una pena) wymaga subjuntivo. Stwierdzenie faktu (verdad, cierto, claro) wymaga indicativo, chyba że je zaprzeczasz."
+    },
+    {
+      "type": "explanation",
+      "text": "W pytaniu o opinię zwykle zostaje indicativo: ¿Crees que tiene razón? Przy ocenie innych łączysz to z bezokolicznikiem, jeśli nie mówisz o konkretnej osobie: Es absurdo cambiar la hora dos veces al año. Wtrącenie depende stawiasz samodzielnie albo z de: depende del día, depende de lo que digan los médicos."
+    },
+    { "type": "section", "phase": "sound", "title": "Es verdad que…, pero…: melodia ustępstwa" },
+    {
+      "type": "explanation",
+      "text": "Dobra dyskusja ma melodię. Najpierw przyznajesz rozmówcy rację głosem opadającym i spokojnym: Es verdad que vemos muchas series ↘. Krótka pauza. Potem pero, wyraźnie podniesione, i twój argument: pero ↗ también es cierto que… Ya, pero… mówi się szybko, prawie jednym tchem, z akcentem na pero. Jeśli pero wypowiesz płasko, sprzeciw zabrzmi niepewnie."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj z melodią",
+      "columns": ["Przyznaję ↘", "Sprzeciw ↗"],
+      "rows": [
+        ["Es verdad que es más barato,", "pero es mucho más lento."],
+        ["Puede ser,", "pero el resultado es el mismo."],
+        ["Ya,", "pero yo no lo veo así."],
+        ["En eso tienes razón,", "pero en lo otro no."]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Dyskusja po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "¿Hora de cambiar la hora?",
+      "paragraphs": [
+        "Dos veces al año, en marzo y en octubre, los españoles cambian los relojes y, dos veces al año, vuelve el mismo debate. Unos piensan que el cambio ahorra energía. Otros no creen que el ahorro sea importante y prefieren dormir tranquilos.",
+        "Pero en España hay una segunda pregunta: ¿qué hora debería tener el país? Desde 1940, España usa la hora de Europa central, aunque Madrid está más al oeste que Londres. Muchos expertos creen que por eso cenamos y nos acostamos tan tarde.",
+        "Otros no están de acuerdo. Para ellos, no es verdad que los horarios dependan solo del reloj: dependen también del clima, del trabajo y de las costumbres. «Es absurdo que pensemos que, si cambiamos la hora, vamos a cenar a las siete», dice una socióloga.",
+        "¿Y tú qué opinas? Antes de contestar, mira tu reloj. Si es más tarde de lo que creías, es posible que tengas la respuesta."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Hiszpanie lubią dyskutować głośno i z emocjami, także o polityce czy piłce nożnej. Przerywanie sobie nawzajem nie jest uważane za niegrzeczne, a podniesiony głos nie zawsze oznacza kłótnię.",
+        "W telewizji bardzo popularne są tertulias, programy, w których kilka osób przy stole komentuje bieżące wydarzenia. Słyszysz w nich wszystkie formy z tej lekcji naraz.",
+        "Od 1940 roku Hiszpania ma czas środkowoeuropejski, ten sam co Polska, chociaż leży znacznie dalej na zachód. Dlatego w Hiszpanii latem jest jasno do dziesiątej wieczorem, a w Galicji zimą świta bardzo późno.",
+        "Kiedy dyskusja robi się zbyt gorąca, można ją zakończyć z humorem: Bueno, cada uno tiene su opinión (każdy ma swoje zdanie) albo Dejémoslo aquí (zostawmy to)."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: twoje zdanie" },
+    {
+      "type": "mission",
+      "title": "Weź udział w dyskusji",
+      "steps": [
+        "Wybierz temat: zmiana czasu, praca z domu, telefony w szkole, sjesta.",
+        "Zapisz swoją opinię w trzech zdaniach z creo que…, me parece que…, en mi opinión…",
+        "Zapisz dwa zdania, w które nie wierzysz, i zaprzecz im: no creo que…, no es verdad que…",
+        "Oceń dwie rzeczy z subjuntivo: me parece absurdo que…, es normal que…",
+        "Odegraj krótką dyskusję: przyznaj rozmówcy rację w jednym punkcie, a potem się sprzeciw: es verdad que…, pero…",
+        "Nagraj się i sprawdź melodię: spokojne przyznanie, podniesione pero."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Creo que tienes razón.", "translation": "Uważam, że masz rację." },
+        {
+          "text": "No creo que sea tan sencillo.",
+          "translation": "Nie sądzę, żeby to było takie proste."
+        },
+        {
+          "text": "No es verdad que durmamos poco.",
+          "translation": "To nieprawda, że mało śpimy."
+        },
+        {
+          "text": "Me parece absurdo que cierren tan pronto.",
+          "translation": "Uważam za absurd, że zamykają tak wcześnie."
+        },
+        { "text": "Es verdad que…, pero…", "translation": "To prawda, że…, ale…" },
+        { "text": "No estoy de acuerdo.", "translation": "Nie zgadzam się." },
+        { "text": "¿Y tú qué opinas?", "translation": "A ty co myślisz?" },
+        { "text": "Depende.", "translation": "To zależy." }
+      ],
+      "canDo": [
+        "wyrazić opinię: creo que…, me parece que…, en mi opinión…",
+        "zaprzeczyć opinii z subjuntivo: no creo que sea…",
+        "odróżnić stwierdzenie (es verdad que + indicativo) od oceny (es normal que + subjuntivo)",
+        "zgodzić się, nie zgodzić i częściowo przyznać rację",
+        "zapytać o zdanie: ¿tú qué opinas?",
+        "dyskutować z właściwą melodią: es verdad que…, pero…"
+      ]
+    }
+  ]
+}

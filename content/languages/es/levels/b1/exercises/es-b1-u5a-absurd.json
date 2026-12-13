@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-absurd",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Uważam za absurd, że zamykają tak wcześnie.” Co wybierasz?",
+  "explanation": "Ocena zawsze z subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me parece absurdo que cierren tan pronto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me parece absurdo que cierran tan pronto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me parece absurdo que cerrar tan pronto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

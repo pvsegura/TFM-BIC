@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-match-mood",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Połącz początek z trybem, którego wymaga.",
+  "explanation": "Stwierdzam, wątpię czy oceniam?",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Está claro que…",
+        "right": "indicativo: stwierdzam fakt"
+      },
+      {
+        "left": "No está claro que…",
+        "right": "subjuntivo: wątpię"
+      },
+      {
+        "left": "Me parece absurdo que…",
+        "right": "subjuntivo: oceniam"
+      },
+      {
+        "left": "Creo que…",
+        "right": "indicativo: wierzę w to"
+      }
+    ]
+  }
+}

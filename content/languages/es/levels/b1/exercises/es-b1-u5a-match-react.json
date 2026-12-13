@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-match-react",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Połącz wypowiedź z najlepszą reakcją.",
+  "explanation": "Zgoda, częściowa zgoda czy sprzeciw?",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Los lunes son el peor día de la semana.",
+        "right": "Exacto, eso es."
+      },
+      {
+        "left": "Es mejor no cenar nunca.",
+        "right": "¡Qué va! Para nada."
+      },
+      {
+        "left": "El tren es más cómodo que el avión.",
+        "right": "Ya, pero es más lento."
+      },
+      {
+        "left": "¿Es mejor vivir en el centro o fuera?",
+        "right": "Depende de tu trabajo."
+      }
+    ]
+  }
+}

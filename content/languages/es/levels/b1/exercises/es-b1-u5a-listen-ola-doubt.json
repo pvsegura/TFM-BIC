@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u5a-listen-ola-doubt",
+  "lessonId": "es-b1-unit-5-opinions",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola wątpi w historię o Niemczech?",
+  "explanation": "Ese año otros países también cambiaron la hora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo w tym samym roku inne kraje też zmieniły czas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo Franco nie znał Niemiec."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo zmiana była dopiero w 1980 roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
