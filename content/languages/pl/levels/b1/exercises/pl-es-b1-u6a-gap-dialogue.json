@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-gap-dialogue",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "Completa: zrobić (wy, grupo mixto), rzucić (ja, hombre), wrócić (ty, hombre).",
+  "explanation": "Sueños y una respuesta irónica.",
+  "configuration": {
+    "text": "Co ___ z pieniędzmi? Ja ___ pracę. A ty ___ z Bali bez grosza.",
+    "gaps": [
+      {
+        "accepted": ["zrobilibyście"]
+      },
+      {
+        "accepted": ["rzuciłbym"]
+      },
+      {
+        "accepted": ["wróciłbyś"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

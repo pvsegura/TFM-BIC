@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-past-unreal",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Gdybym wiedział, nie przyszedłbym. ¿Cómo se puede traducir?",
+  "explanation": "La misma forma polaca sirve para presente y pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si lo hubiera sabido, no habría venido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si lo sé, no vengo nunca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuando lo supe, no vine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

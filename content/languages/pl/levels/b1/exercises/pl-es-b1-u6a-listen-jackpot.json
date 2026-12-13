@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-listen-jackpot",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué noticia da Tomek?",
+  "explanation": "W Lotto jest kumulacja: czterdzieści milionów złotych.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que hay un bote de cuarenta millones en el Lotto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que le ha tocado la lotería."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que el Lotto ya no existe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-advice",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Yo que tú, aceptaría el trabajo.» (habla un hombre) ¿Qué eliges?",
+  "explanation": "En tu lugar: condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na twoim miejscu przyjąłbym tę pracę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na twoim miejscu przyjmę tę pracę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na twoje miejsce przyjąłem tę pracę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

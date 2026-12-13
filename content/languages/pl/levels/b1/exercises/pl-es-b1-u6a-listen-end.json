@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-listen-end",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué habría comprado Javier si lo hubiera sabido?",
+  "explanation": "Gdybym wiedział, kupiłbym pierogi zamiast kuponu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pierogi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Otro cupón."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un billete a Bali."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-translate-if",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Escribe en polaco (habla un hombre): Si tuviera un millón, viajaría por el mundo.",
+  "explanation": "Gdybym miał…, podróżowałbym…",
+  "configuration": {
+    "acceptedAnswers": [
+      "Gdybym miał milion, podróżowałbym po świecie.",
+      "Gdybym miał milion, to podróżowałbym po świecie.",
+      "Gdybym miał milion, podróżowałbym po całym świecie."
+    ],
+    "caseSensitive": false
+  }
+}

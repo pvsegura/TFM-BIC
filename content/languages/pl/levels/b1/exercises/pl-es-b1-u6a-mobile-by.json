@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-mobile-by",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Cuál es la pregunta más natural para «¿Qué harías?» (a un hombre)?",
+  "explanation": "By se pega a la primera palabra: co.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co byś zrobił?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co zrobiłbyś byś?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Co zrobił byś?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

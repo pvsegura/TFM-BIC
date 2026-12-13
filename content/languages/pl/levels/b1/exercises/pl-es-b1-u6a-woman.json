@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-woman",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Una mujer dice «Me aburriría». ¿Qué elige?",
+  "explanation": "En femenino: -łabym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nudziłabym się."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nudziłbym się."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nudziłam się."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

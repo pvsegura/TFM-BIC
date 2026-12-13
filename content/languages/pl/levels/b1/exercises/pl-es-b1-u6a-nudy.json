@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-nudy",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Javier dice Ale nudy! ¿Qué significa?",
+  "explanation": "Viene de nuda, aburrimiento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Qué aburrido!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué suerte!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Qué caro!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

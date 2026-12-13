@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-listen-result",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuántos números aciertan?",
+  "explanation": "Trafiliśmy… dwie liczby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos, y no ganan nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tres, y ganan un premio pequeño."
+      },
+      {
+        "id": "opt-c",
+        "text": "Seis."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

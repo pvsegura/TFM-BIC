@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-culture-totek",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué significa grać w totka?",
+  "explanation": "Totek es el nombre coloquial del Lotto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jugar a la lotería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jugar a las cartas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jugar al fútbol."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

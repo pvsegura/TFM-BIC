@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-listen-javier",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué haría Javier con diez millones?",
+  "explanation": "Gdybym miał dziesięć milionów, rzuciłbym pracę od razu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dejaría el trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se compraría un piso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pagaría la hipoteca de sus padres."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

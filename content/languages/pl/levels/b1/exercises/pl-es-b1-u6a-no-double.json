@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-no-double",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Si tuviera tiempo, te ayudaría.» ¿Qué eliges?",
+  "explanation": "Bym va una sola vez en cada parte.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybym miał czas, pomógłbym ci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdybym miałbym czas, pomógłbym ci."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdyby ja miałem czas, pomógłbym ci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

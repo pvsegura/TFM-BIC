@@ -401,7 +401,17 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     strony, po pierwsze, poza tym, jednak, natomiast, chociaż / mimo że, mimo + gen., dlatego / więc / zatem, to znaczy,
     podsumowując; być za + instr. / przeciw + dat.; pasado -li / -ły, mieli / miały; acento na-TO-miast; spółdzielnia vs
     wspólnota, votos por cuota (art. 23 ustawa o własności lokali), panie Zbyszku, Alternatywy 4), 36 / 36. Foto `b1-u5-meeting.png` del usuario añadida el 2026-12-13 (compartida).
-  - Siguiente: unidad 6A «¿Qué harías tú?» (condicional simple; pl gdyby + condicional).
+  - Unidad 6A escrita en los dos (un décimo / cupón compartido entre cuatro amigos; cada uno sueña qué haría; al final,
+    reintegro en España / dos aciertos sin premio en Polonia): `es-b1-unit-6-imagine` (order 60, draft; condicional
+    regular e irregular, yo que tú / yo en tu lugar, deberías / podrías / podríamos; situaciones imaginarias con con / sin
+    / en, SIN oraciones con si + subj. imperfecto, que son de B2; comería / comía; Lotería de Navidad: 22 de diciembre,
+    décimo 20 €, Gordo 400 000 € al décimo, retención del 20 % por encima de 40 000 €, reintegro, el Niño) y
+    `pl-es-b1-unit-6-imagine` (order 1060; condicional hombre / mujer / plural -li / -ły, gdyby + persona + pasado, by
+    móvil, na twoim miejscu, moglibyśmy; acento del plural en la 4.ª sílaba desde el final, wyGRAlibyśmy; Lotto de
+    Totalizator Sportowy mar / jue / sáb 22:00, kumulacja, totek, «Gdyby babcia miała wąsy…»), 36 / 36. SIN bloque de
+    imagen hasta que llegue `b1-u6-lottery.png` (prompt en b1-unit-6a.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 6B «¿Dónde estará?» (futuro de probabilidad, quizás / a lo mejor; pl pewnie, chyba, musi być) y
+    repaso 4–6.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

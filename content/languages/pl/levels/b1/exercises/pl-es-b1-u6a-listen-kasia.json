@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u6a-listen-kasia",
+  "lessonId": "pl-es-b1-unit-6-imagine",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué se compraría Kasia?",
+  "explanation": "Kupiłabym małe mieszkanie na Kazimierzu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un piso pequeño en Kazimierz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un coche nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un viaje a Bali."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
