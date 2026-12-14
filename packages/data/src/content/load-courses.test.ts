@@ -12,6 +12,8 @@ const course = (language: string, instruction: string, pathPrefix: string) => ({
   pathPrefix,
   name: `Course ${language}-${instruction}`,
   description: "A course.",
+  home: "/start",
+  cta: "Open",
 });
 
 async function load(files: Record<string, unknown>) {

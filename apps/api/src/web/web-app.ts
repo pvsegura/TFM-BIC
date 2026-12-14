@@ -6,7 +6,7 @@ import { WEB_SECURITY_HEADERS } from "@verbysia/contracts";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 
 import { buildSitemap, classifySpaPath, noindexShell, shellForPage } from "./seo/seo-head.js";
-import { SEO_PAGES } from "./seo/seo-pages.js";
+import { MOVED_PAGES, SEO_PAGES } from "./seo/seo-pages.js";
 
 /**
  * Serving the built SPA from the API's own origin (M17, ADR-028) — staging/production only
@@ -214,6 +214,11 @@ export function registerWebApp(app: FastifyInstance, webApp: WebApp): void {
     // One URL per page: /cennik/ → /cennik (301), so a trailing slash never splits a page's
     // ranking between two addresses.
     const withoutSlash = pathname.replace(/\/+$/, "");
+    const movedTo = MOVED_PAGES.get(withoutSlash);
+    if ((request.method === "GET" || request.method === "HEAD") && movedTo !== undefined) {
+      void reply.redirect(movedTo, 301);
+      return;
+    }
     if (
       (request.method === "GET" || request.method === "HEAD") &&
       withoutSlash !== pathname &&

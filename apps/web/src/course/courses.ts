@@ -7,7 +7,8 @@ import coursesFile from "../../../../content/courses.json";
  * so the course of a page — and with it the interface language — is known before anything loads.
  *
  * Which course a page belongs to:
- * 1. its URL prefix (`/es/…` is the course whose `pathPrefix` is `/es`);
+ * 1. its URL: a course prefix (`/es/…` is the course whose `pathPrefix` is `/es`), or one of the
+ *    pages a course declares as its own (`pages`, e.g. the root course's `/kurs-a1`);
  * 2. otherwise the course the visitor last chose in this browser (pages shared by every course,
  *    such as the study sections, until they get their own prefixes);
  * 3. otherwise the course served from the site root.
@@ -36,6 +37,15 @@ export function coursePrefixing(courses: readonly Course[], pathname: string): C
   );
 }
 
+/** The course that owns the page: by prefix, or by the first path segment it lists in `pages`. */
+export function courseOwning(courses: readonly Course[], pathname: string): Course | undefined {
+  const segment = pathname.split("/")[1] ?? "";
+  return (
+    coursePrefixing(courses, pathname) ??
+    courses.find((course) => segment !== "" && course.pages.includes(segment))
+  );
+}
+
 function read(key: string): string | null {
   try {
     return globalThis.localStorage?.getItem(key) ?? null;
@@ -61,7 +71,13 @@ export function rememberedCourse(courses: readonly Course[] = COURSES): Course |
   return legacy === null ? undefined : courses.find((course) => course.instruction === legacy);
 }
 
-export type CourseSource = "path" | "remembered" | "default";
+/**
+ * - `path`: the URL's course prefix — an explicit choice, remembered;
+ * - `page`: a page the course owns without its prefix — shown in its course, but a glance at it
+ *   does not change the visitor's course;
+ * - `remembered` / `default`: no course in the URL.
+ */
+export type CourseSource = "path" | "page" | "remembered" | "default";
 
 export function resolveCourse(
   courses: readonly Course[],
@@ -72,6 +88,8 @@ export function resolveCourse(
     rememberCourse(prefixed.id);
     return { course: prefixed, source: "path" };
   }
+  const owner = courseOwning(courses, pathname);
+  if (owner) return { course: owner, source: "page" };
   const remembered = rememberedCourse(courses);
   if (remembered) return { course: remembered, source: "remembered" };
   return { course: rootCourse(courses), source: "default" };
@@ -84,10 +102,13 @@ export const ACTIVE_COURSE: Course = resolved.course;
 /** Where ACTIVE_COURSE came from: an explicit URL wins over the account's choice; memory does not. */
 export const ACTIVE_COURSE_SOURCE: CourseSource = resolved.source;
 
-/** The home page of a course: its prefix, or `/` for the root course. */
+/** The home page of a course (the site root is the course chooser). */
 export function courseHome(course: Course): string {
-  return course.pathPrefix === "" ? "/" : course.pathPrefix;
+  return course.home;
 }
+
+/** The page that lets a visitor choose a course; `?choose` keeps it from sending them on. */
+export const COURSE_CHOOSER = "/?choose";
 
 /**
  * The learner's language for content of `language`: the active course's when it teaches that

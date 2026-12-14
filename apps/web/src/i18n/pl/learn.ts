@@ -4,17 +4,6 @@ export const learn = {
     textbookPage: (page: string) => `Podręcznik s. ${page}`,
     workbookPage: (page: string) => `Zeszyt ćwiczeń s. ${page}`,
   },
-  otherCourses: {
-    title: "Nasze kursy",
-    lead: "Każdy kurs nazywamy w języku osób, które się go uczą. Kurs główny to hiszpański dla Polaków; pozostałe są bezpłatne.",
-    main: "Kurs główny",
-    free: "Bezpłatny",
-    browse: "Przeglądaj materiały",
-    lessons: "Lekcje",
-    note: "Bezpłatne kursy nie korzystają z planu Premium ani z trenera pamięci.",
-    loading: "Wczytywanie kursów…",
-    empty: "Brak innych kursów.",
-  },
   languageNames: { es: "hiszpański", pl: "polski", en: "angielski" } as Record<string, string>,
   chooseLanguage: "Wybierz kurs",
   dashboard: {

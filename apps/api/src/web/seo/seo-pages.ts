@@ -4,6 +4,8 @@
  * hreflang, Open Graph tags and structured data into the SPA shell (seo-head.ts), and builds
  * /sitemap.xml from this same list, so a page is indexable exactly when it is listed here.
  *
+ * The site root (/) is the course chooser, for both markets; each course has its own home page.
+ *
  * Two markets, two languages:
  * - Poland (`pl`): Polish speakers learning Spanish — the main, paid course, Polish slugs.
  * - Spain (`es`): Spanish speakers learning Polish — the free course, Spanish slugs under /es/.
@@ -41,20 +43,31 @@ export const OG_LOCALES: Readonly<Record<SeoLanguage, string>> = { pl: "pl_PL", 
 
 /** The landing page of each market, the root of its breadcrumb trail. */
 export const MARKET_HOME: Readonly<Record<SeoLanguage, { path: string; name: string }>> = {
-  pl: { path: "/", name: "Verbysia" },
+  pl: { path: "/hiszpanski", name: "Hiszpański dla Polaków" },
   es: { path: "/es/curso-de-polaco", name: "Curso de polaco" },
 };
 
 export const SEO_PAGES: readonly SeoPage[] = [
-  // ── Poland: Spanish for Polish speakers ────────────────────────────────────────────────────
+  // ── The course chooser: both courses, each door in its learners' language ──────────────────
+  // Keep in step with apps/web/src/pages/public/course-chooser-texts.ts.
   {
     path: "/",
+    language: "pl",
+    title: "Verbysia — hiszpański dla Polaków · polaco para hispanohablantes",
+    description:
+      "Verbysia: kurs hiszpańskiego dla Polaków z wyjaśnieniami po polsku · curso de polaco para hispanohablantes con explicaciones en español. Metoda PUENTE / método PUENTE.",
+    schema: "home",
+    xDefault: true,
+    sitemap: { priority: 1, changefreq: "weekly" },
+  },
+  // ── Poland: Spanish for Polish speakers ────────────────────────────────────────────────────
+  {
+    path: "/hiszpanski",
     language: "pl",
     title: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     description:
       "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, kurs A1 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
-    schema: "home",
-    xDefault: true,
+    schema: "course-es-for-pl",
     sitemap: { priority: 1, changefreq: "weekly" },
   },
   {
@@ -128,16 +141,6 @@ export const SEO_PAGES: readonly SeoPage[] = [
     sitemap: { priority: 0.6, changefreq: "monthly" },
   },
   {
-    path: "/inne-kursy",
-    language: "pl",
-    title: "Nasze kursy — Verbysia",
-    description:
-      "Każdy kurs nazywamy w języku osób, które się go uczą. Kurs główny to hiszpański dla Polaków; pozostałe są bezpłatne.",
-    breadcrumb: "Nasze kursy",
-    schema: "none",
-    sitemap: { priority: 0.4, changefreq: "monthly" },
-  },
-  {
     path: "/kontakt",
     language: "pl",
     title: "Kontakt — Verbysia",
@@ -183,12 +186,16 @@ export const SEO_PAGES: readonly SeoPage[] = [
  * path is answered with the shell *and a 404 status*, so search engines never index the SPA's
  * not-found page as a real page (no "soft 404"). Keep in step with the router.
  */
+/** Pages that moved: a permanent redirect keeps their links and ranking. */
+export const MOVED_PAGES: ReadonlyMap<string, string> = new Map([["/inne-kursy", "/"]]);
+
 export const SPA_ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
   // public
   "metoda-puente",
   "wyzwanie-7-dni",
   "kurs-a1",
   "cennik",
+  "hiszpanski",
   "inne-kursy",
   "test-sluchu",
   "ksiazka",

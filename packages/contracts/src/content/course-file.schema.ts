@@ -20,13 +20,20 @@ export const courseEntrySchema = z
     instruction: languageIdSchema,
     /** `""` for the course served from the site root, otherwise e.g. `/xx`. */
     pathPrefix: z.string().max(11),
+    /** The course's home page: where choosing the course leads (the site root is the course chooser). */
+    home: z.string().startsWith("/").max(100),
+    /**
+     * First path segments of pages that belong to this course without carrying its prefix (the
+     * root course's marketing pages, e.g. "kurs-a1"): they always show this course.
+     */
+    pages: z
+      .array(z.string().regex(/^[a-z0-9-]{1,40}$/))
+      .max(50)
+      .default([]),
     name: z.string().min(1).max(80),
     description: z.string().min(1).max(300),
-    /** The course's own landing page for its market, with the link text. */
-    landing: z
-      .object({ path: z.string().startsWith("/").max(100), label: z.string().min(1).max(60) })
-      .strict()
-      .optional(),
+    /** The button that opens the course on the course chooser (/). */
+    cta: z.string().min(1).max(60),
   })
   .strict();
 
@@ -35,7 +42,14 @@ export const courseFileSchema = z
     schemaVersion: z.literal(1),
     courses: z.array(courseEntrySchema).min(1).max(20),
   })
-  .strict();
+  .strict()
+  .refine(
+    (file) => {
+      const pages = file.courses.flatMap((course) => course.pages);
+      return new Set(pages).size === pages.length;
+    },
+    { error: "A page belongs to one course only." },
+  );
 
 export type CourseEntry = z.infer<typeof courseEntrySchema>;
 export type CourseFile = z.infer<typeof courseFileSchema>;

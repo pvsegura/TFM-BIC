@@ -7,8 +7,10 @@ const ENTRY = {
   language: "aa",
   instruction: "bb",
   pathPrefix: "",
+  home: "/aa",
   name: "Aa for Bb speakers",
   description: "A course.",
+  cta: "Open",
 };
 
 describe("courseFileSchema", () => {
@@ -27,5 +29,18 @@ describe("courseFileSchema", () => {
       courseFileSchema.safeParse({ schemaVersion: 1, courses: [{ ...ENTRY, paid: true }] }).success,
     ).toBe(false);
     expect(courseFileSchema.safeParse({ schemaVersion: 1, courses: [] }).success).toBe(false);
+  });
+
+  it("rejects a page claimed by two courses", () => {
+    const other = { ...ENTRY, id: "bb-aa", language: "bb", instruction: "aa", pathPrefix: "/aa" };
+    expect(
+      courseFileSchema.safeParse({
+        schemaVersion: 1,
+        courses: [
+          { ...ENTRY, pages: ["same"] },
+          { ...other, pages: ["same"] },
+        ],
+      }).success,
+    ).toBe(false);
   });
 });

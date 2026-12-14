@@ -290,3 +290,36 @@ describe("configuration", () => {
     );
   });
 });
+
+describe("the course chooser and moved pages", () => {
+  it("serves the course chooser at / with a head in both courses' languages", async () => {
+    const response = await server().inject({ method: "GET", url: "/", headers: NAVIGATION });
+
+    expect(response.statusCode).toBe(200);
+    expect(response.body).toContain("hiszpański dla Polaków · polaco para hispanohablantes");
+  });
+
+  it("serves the Spanish course's home page at /hiszpanski", async () => {
+    const response = await server().inject({
+      method: "GET",
+      url: "/hiszpanski",
+      headers: NAVIGATION,
+    });
+
+    expect(response.statusCode).toBe(200);
+    expect(response.body).toContain(
+      '<link rel="canonical" href="https://www.verbysia.com/hiszpanski" />',
+    );
+  });
+
+  it("sends the old 'other courses' page permanently to the course chooser", async () => {
+    const response = await server().inject({
+      method: "GET",
+      url: "/inne-kursy",
+      headers: NAVIGATION,
+    });
+
+    expect(response.statusCode).toBe(301);
+    expect(response.headers.location).toBe("/");
+  });
+});

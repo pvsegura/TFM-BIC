@@ -136,7 +136,7 @@ describe("structured data", () => {
     expect(blocks.at(-1)).toMatchObject({
       "@type": "BreadcrumbList",
       itemListElement: [
-        { position: 1, item: "https://www.verbysia.com/" },
+        { position: 1, item: "https://www.verbysia.com/hiszpanski" },
         { position: 2, name: "Metoda PUENTE", item: "https://www.verbysia.com/metoda-puente" },
       ],
     });

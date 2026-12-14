@@ -150,11 +150,11 @@ describe("public homepage (M20A)", () => {
     expect(isBehindLogin("/")).toBe(false);
   });
 
-  it("loads the homepage in its own chunk, so the rest of the app does not carry it", async () => {
+  it("loads the course chooser (the site root) in its own chunk, so the rest of the app does not carry it", async () => {
     const lazy = home()?.lazy;
     expect(typeof lazy).toBe("function");
     const loaded = typeof lazy === "function" ? await lazy() : undefined;
-    expect(loaded?.Component?.name).toBe("VerbysiaHomePage");
+    expect(loaded?.Component?.name).toBe("CourseChooserPage");
   });
 });
 

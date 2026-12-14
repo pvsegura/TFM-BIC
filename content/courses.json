@@ -6,17 +6,31 @@
       "language": "es",
       "instruction": "pl",
       "pathPrefix": "",
+      "home": "/hiszpanski",
+      "pages": [
+        "hiszpanski",
+        "metoda-puente",
+        "wyzwanie-7-dni",
+        "kurs-a1",
+        "cennik",
+        "test-sluchu",
+        "ksiazka",
+        "faq"
+      ],
       "name": "Hiszpański dla Polaków",
-      "description": "Kurs główny Verbysii — metoda PUENTE, wyjaśnienia po polsku, podręcznik i zeszyt ćwiczeń."
+      "description": "Kurs główny Verbysii — metoda PUENTE, wyjaśnienia po polsku, podręcznik i zeszyt ćwiczeń.",
+      "cta": "Wybieram hiszpański"
     },
     {
       "id": "pl-es",
       "language": "pl",
       "instruction": "es",
       "pathPrefix": "/es",
+      "home": "/es/curso-de-polaco",
+      "pages": [],
       "name": "Polaco para hispanohablantes",
-      "description": "Método PUENTE, explicaciones en español, libro y cuaderno de ejercicios. En construcción: nuevas lecciones cada semana.",
-      "landing": { "path": "/es/curso-de-polaco", "label": "Más sobre el curso" }
+      "description": "Método PUENTE: explicaciones en español, niveles A1–B1, libro y cuaderno de ejercicios.",
+      "cta": "Elijo polaco"
     }
   ]
 }

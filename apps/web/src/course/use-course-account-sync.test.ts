@@ -28,4 +28,8 @@ describe("decideCourseSync", () => {
       course: B,
     });
   });
+
+  it("leaves the account alone on a page a course owns without its prefix", () => {
+    expect(decideCourseSync("bb-aa", A, "page", COURSES)).toEqual({ kind: "none" });
+  });
 });

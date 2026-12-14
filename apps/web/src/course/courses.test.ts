@@ -17,6 +17,8 @@ const ROOT: Course = {
   language: "aa",
   instruction: "bb",
   pathPrefix: "",
+  home: "/start",
+  pages: ["aa-offer"],
   name: "Aa",
   description: "Aa course.",
 } as Course;
@@ -26,7 +28,9 @@ const PREFIXED: Course = {
   language: "bb",
   instruction: "aa",
   pathPrefix: "/aa",
-} as Course;
+  home: "/aa",
+  pages: [],
+} as unknown as Course;
 const FICTIONAL = [ROOT, PREFIXED];
 
 afterEach(() => {
@@ -57,6 +61,12 @@ describe("resolveCourse", () => {
     expect(rememberedCourse(FICTIONAL)).toBe(PREFIXED);
   });
 
+  it("puts a page a course declares as its own in that course, whatever was remembered", () => {
+    rememberCourse("bb-aa");
+    expect(resolveCourse(FICTIONAL, "/aa-offer/details")).toEqual({ course: ROOT, source: "page" });
+    expect(rememberedCourse(FICTIONAL)).toBe(PREFIXED);
+  });
+
   it("uses the remembered course on a page without a prefix", () => {
     rememberCourse("bb-aa");
     expect(resolveCourse(FICTIONAL, "/learn")).toEqual({ course: PREFIXED, source: "remembered" });
@@ -81,7 +91,7 @@ describe("coursePrefixing and courseHome", () => {
   it("match whole path segments only", () => {
     expect(coursePrefixing(FICTIONAL, "/aa")).toBe(PREFIXED);
     expect(coursePrefixing(FICTIONAL, "/aardvark")).toBeUndefined();
-    expect(courseHome(ROOT)).toBe("/");
+    expect(courseHome(ROOT)).toBe("/start");
     expect(courseHome(PREFIXED)).toBe("/aa");
   });
 });

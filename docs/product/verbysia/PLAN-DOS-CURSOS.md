@@ -109,6 +109,14 @@ del curso; sus selectores de idioma se quitan en la fase 4.
 - Menú y pie de página **por curso**: cada curso tiene su propia lista de enlaces, definida en sus textos.
 - Eliminar `/inne-kursy` (redirección 301 a la portada) y el selector de banderas.
 
+**Hecho (2026-12-14).** `/` es la portada de elección (bilingüe, `course-chooser-page.tsx`); quien ya eligió en
+ese navegador va directo a su curso, y `/?choose` (enlace "Wszystkie kursy · Todos los cursos" del pie) la
+mantiene. La portada del curso de español pasa a `/hiszpanski`; la del curso de polaco es `/es/curso-de-polaco`
+(campo `home` de `content/courses.json`). Las páginas comerciales del curso de español (`/kurs-a1`, `/cennik`…)
+se declaran en `pages` y siempre se ven en su curso, sin cambiar el curso elegido. Junto al logo: el curso activo y
+"Zmień kurs / Cambiar de curso", que lleva al otro curso (a su panel con sesión iniciada). Menú y pie por curso en
+sus catálogos; las banderas y `/inne-kursy` (301 → `/`) desaparecen.
+
 ### Fase 4: secciones de estudio por curso
 
 - Lecciones, vocabulario, mi vocabulario, gramática, verbos, fonética, vídeos, entrenador de memoria, asistente

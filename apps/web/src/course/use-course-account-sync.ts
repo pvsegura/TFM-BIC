@@ -16,6 +16,7 @@ export type CourseSyncAction =
 
 /**
  * What to do when a signed-in student's account and this page disagree about the course:
+ * - a page a course owns without its prefix (`page`) → nothing: looking at it changes no choice;
  * - an explicit URL (`/es/…`) or an account without a (known) course → the account records the
  *   page's course;
  * - otherwise (the course only came from this browser's memory or the default) → the page follows
@@ -27,7 +28,7 @@ export function decideCourseSync(
   source: CourseSource,
   courses: readonly Course[],
 ): CourseSyncAction {
-  if (accountCourseId === active.id) return { kind: "none" };
+  if (accountCourseId === active.id || source === "page") return { kind: "none" };
   const accountCourse = courses.find((course) => course.id === accountCourseId);
   if (source === "path" || accountCourse === undefined) return { kind: "record" };
   return { kind: "follow", course: accountCourse };

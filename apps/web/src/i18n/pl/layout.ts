@@ -5,14 +5,13 @@ export const layout = {
   footerNavLabel: "Stopka",
   menu: "Menu",
   publicLinks: [
-    { to: "/", label: "Strona główna" },
+    { to: "/hiszpanski", label: "Strona główna" },
     { to: "/metoda-puente", label: "Metoda PUENTE" },
     { to: "/kurs-a1", label: "Kurs A1" },
     { to: "/ksiazka", label: "Książka" },
     { to: "/wyzwanie-7-dni", label: "Wyzwanie 7 dni" },
     { to: "/cennik", label: "Cennik" },
     { to: "/faq", label: "FAQ" },
-    { to: "/inne-kursy", label: "Inne kursy" },
     { to: "/kontakt", label: "Kontakt" },
   ],
   login: "Zaloguj się",
@@ -27,7 +26,6 @@ export const layout = {
     { to: "/learn/verbs", label: "Czasowniki" },
     { to: "/learn/phonetics", label: "Wymowa" },
     { to: "/learn/coach", label: "Asystent AI" },
-    { to: "/inne-kursy", label: "Inne kursy" },
     { to: "/achievements", label: "Osiągnięcia" },
   ],
   teaching: "Panel nauczyciela",
@@ -35,11 +33,15 @@ export const layout = {
   profile: "Profil",
   logout: "Wyloguj się",
   themeToggleLabel: "Przełącz tryb ciemny",
-  coursesLabel: "Kursy / Cursos",
+  /** Next to the logo: the course the site is showing, and the way to the other one. */
+  currentCourse: "Twój kurs",
+  changeCourse: "Zmień kurs",
   themeDark: "Tryb ciemny",
   themeLight: "Tryb jasny",
   footerGroups: [
     {
+      /** The course's own links: left out on the course chooser (/). */
+      course: true,
       title: "Nauka",
       links: [
         { to: "/metoda-puente", label: "Metoda PUENTE" },
@@ -68,6 +70,7 @@ export const layout = {
       links: [
         { to: "/kontakt", label: "Kontakt" },
         { to: "/privacy#privacy-who", label: "Kto odpowiada za dane" },
+        { to: "/?choose", label: "Wszystkie kursy · Todos los cursos" },
       ],
     },
   ],

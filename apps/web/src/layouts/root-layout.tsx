@@ -4,7 +4,9 @@ import { Outlet, useLocation, useMatches } from "react-router";
 import { Link } from "../components/app-link.js";
 
 import { ContactButtons, FloatingWhatsApp } from "../components/contact-links.js";
-import { CourseSwitcher } from "../components/course-switcher.js";
+import { CourseBadge } from "../components/course-badge.js";
+import { courseHome } from "../course/courses.js";
+import { useCourse } from "../course/use-course.js";
 import { useCourseAccountSync } from "../course/use-course-account-sync.js";
 import { useCurrentUser } from "../hooks/use-current-user.js";
 import { useLogout } from "../hooks/use-logout.js";
@@ -19,6 +21,13 @@ const supportsViewTransitions =
   typeof document !== "undefined" && "startViewTransition" in document;
 
 /** A route opts out of the centred column (the public homepage, M20A) with `handle: { fullBleed: true }`. */
+/** The course chooser (/) belongs to no course: `handle: { courseless: true }` hides the course menus. */
+function isCourselessHandle(handle: unknown): boolean {
+  return typeof handle === "object" && handle !== null && "courseless" in handle
+    ? handle.courseless === true
+    : false;
+}
+
 function isFullBleedHandle(handle: unknown): boolean {
   return typeof handle === "object" && handle !== null && "fullBleed" in handle
     ? handle.fullBleed === true
@@ -44,7 +53,10 @@ export function RootLayout() {
       window.clearTimeout(timer);
     };
   }, [pathname, hash]);
-  const fullBleed = useMatches().some((match) => isFullBleedHandle(match.handle));
+  const matches = useMatches();
+  const fullBleed = matches.some((match) => isFullBleedHandle(match.handle));
+  const courseless = matches.some((match) => isCourselessHandle(match.handle));
+  const course = useCourse();
   const frameWidth = fullBleed ? "max-w-7xl" : "max-w-5xl";
   // M21: the signed-in navigation needs the wider frame to stay on one row; content keeps its column.
   const headerWidth = "max-w-7xl";
@@ -82,12 +94,15 @@ export function RootLayout() {
         <div
           className={`mx-auto flex ${headerWidth} flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-4`}
         >
-          <Link
-            to="/"
-            className="font-display text-lg font-bold tracking-tight underline decoration-accent decoration-2 underline-offset-[6px]"
-          >
-            {t.brand}
-          </Link>
+          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <Link
+              to={courseless ? "/" : courseHome(course)}
+              className="font-display text-lg font-bold tracking-tight underline decoration-accent decoration-2 underline-offset-[6px]"
+            >
+              {t.brand}
+            </Link>
+            {courseless ? null : <CourseBadge />}
+          </div>
 
           <nav
             aria-label={t.primaryNavLabel}
@@ -112,7 +127,7 @@ export function RootLayout() {
             >
               {currentUser ? (
                 <>
-                  {t.signedInLinks.map((link) => (
+                  {(courseless ? [] : t.signedInLinks).map((link) => (
                     <li key={link.to}>
                       <Link to={link.to} className="text-sm hover:underline">
                         {link.label}
@@ -157,7 +172,7 @@ export function RootLayout() {
                 </>
               ) : (
                 <>
-                  {t.publicLinks.map((link) => (
+                  {(courseless ? [] : t.publicLinks).map((link) => (
                     <li key={link.to}>
                       <Link to={link.to} className="text-sm hover:underline">
                         {link.label}
@@ -177,8 +192,6 @@ export function RootLayout() {
                 </>
               )}
             </ul>
-
-            <CourseSwitcher />
 
             <Button
               variant="secondary"
@@ -209,22 +222,24 @@ export function RootLayout() {
       >
         <div className={`mx-auto ${frameWidth} px-4 py-8 font-display text-[0.95rem]`}>
           <nav aria-label={t.footerNavLabel} className="grid gap-6 sm:grid-cols-3">
-            {t.footerGroups.map((group) => (
-              <div key={group.title}>
-                <h2 className="text-base font-bold tracking-tight text-accent-ink dark:text-accent">
-                  {group.title}
-                </h2>
-                <ul className="mt-2 space-y-1.5 font-medium">
-                  {group.links.map((link) => (
-                    <li key={link.to}>
-                      <Link to={link.to} className="hover:underline">
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            {t.footerGroups
+              .filter((group) => !(courseless && "course" in group && group.course))
+              .map((group) => (
+                <div key={group.title}>
+                  <h2 className="text-base font-bold tracking-tight text-accent-ink dark:text-accent">
+                    {group.title}
+                  </h2>
+                  <ul className="mt-2 space-y-1.5 font-medium">
+                    {group.links.map((link) => (
+                      <li key={link.to}>
+                        <Link to={link.to} className="hover:underline">
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
           </nav>
           <div className="mt-6">
             <ContactButtons compact />

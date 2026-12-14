@@ -89,11 +89,14 @@ const MARKETING_ROUTES: RouteObject[] = [
         Component: PricingPage,
       })),
   },
+  // The old "other courses" page: the course chooser (/) replaced it. The server answers it with a 301.
+  { path: "inne-kursy", element: <Navigate to="/?choose" replace /> },
+  // The home page of Spanish for Polish speakers (the site root is the course chooser).
   {
-    path: "inne-kursy",
+    path: "hiszpanski",
     lazy: () =>
-      import("./pages/public/other-courses-page.js").then(({ OtherCoursesPage }) => ({
-        Component: OtherCoursesPage,
+      import("./pages/public/verbysia-home-page.js").then(({ VerbysiaHomePage }) => ({
+        Component: VerbysiaHomePage,
       })),
   },
   {
@@ -302,12 +305,14 @@ export const routes: RouteObject[] = [
       <div aria-busy="true" className="min-h-screen bg-surface dark:bg-surface-dark" />
     ),
     children: [
-      // The Polish public homepage, in its own chunk.
+      // The site root: the course chooser, for every visitor (docs/product/verbysia/PLAN-DOS-CURSOS.md).
+      // It belongs to no course, so the layout leaves out the course menus.
       {
         index: true,
+        handle: { courseless: true },
         lazy: () =>
-          import("./pages/public/verbysia-home-page.js").then(({ VerbysiaHomePage }) => ({
-            Component: VerbysiaHomePage,
+          import("./pages/public/course-chooser-page.js").then(({ CourseChooserPage }) => ({
+            Component: CourseChooserPage,
           })),
       },
       ...MARKETING_ROUTES,
