@@ -7,6 +7,7 @@ import { renderWithProviders } from "@verbysia/testing";
 import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { createRoutesStub } from "react-router";
+import type * as UseCourse from "../course/use-course.js";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { RootLayout } from "../layouts/root-layout.js";
@@ -15,6 +16,13 @@ import * as authApi from "../services/auth-api.js";
 import * as catalogApi from "../services/catalog-api.js";
 import { useThemeStore } from "../state/theme-store.js";
 import { LearnPage } from "./learn-page.js";
+
+// The page shows the course's language; these tests set it (a fictional one included).
+let courseLanguage = "pl";
+vi.mock("../course/use-course.js", async (importOriginal) => {
+  const original = await importOriginal<typeof UseCourse>();
+  return { ...original, useCourse: () => ({ ...original.useCourse(), language: courseLanguage }) };
+});
 
 const POLISH = {
   code: "pl",
@@ -67,16 +75,6 @@ const POLISH_A1 = {
   ],
 } as unknown as ContentListResponse;
 
-function deferred<T>() {
-  let resolve!: (value: T) => void;
-  let reject!: (reason: unknown) => void;
-  const promise = new Promise<T>((res, rej) => {
-    resolve = res;
-    reject = rej;
-  });
-  return { promise, resolve, reject };
-}
-
 function mockApi() {
   return {
     languages: vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES),
@@ -127,69 +125,27 @@ beforeEach(() => {
 
 afterEach(() => {
   vi.restoreAllMocks();
+  courseLanguage = "pl";
 });
 
-describe("LearnPage: language discovery (/learn)", () => {
-  it("shows the available languages from the catalog, with their native names", async () => {
-    mockApi();
-    renderAt("/learn");
-
-    const polish = await screen.findByRole("link", { name: /polski/ });
-    expect(polish).toHaveAccessibleName(/polski/);
-    expect(polish).toHaveAttribute("href", "/learn/pl");
-    expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
-  });
-
-  it("offers a second language with no page-specific code, just because it is in the catalog", async () => {
-    mockApi();
-    renderAt("/learn");
-
-    expect(await screen.findByRole("link", { name: /Testlandic/ })).toHaveAttribute(
-      "href",
-      "/learn/xx",
-    );
-  });
-
-  it("does not ask for levels or content until a language is chosen", async () => {
+describe("LearnPage: the course's language (/learn)", () => {
+  it("opens the course's own language: no language to choose", async () => {
     const api = mockApi();
     renderAt("/learn");
-    await screen.findByRole("link", { name: /polski/ });
 
-    expect(api.levels).not.toHaveBeenCalled();
-    expect(api.content).not.toHaveBeenCalled();
+    const nav = await screen.findByRole("navigation", { name: "Poziomy" });
+    expect(within(nav).getByRole("link", { name: "A1" })).toHaveAttribute("href", "/learn/pl/a1");
+    expect(screen.queryByRole("link", { name: /polski|Testlandic/ })).not.toBeInTheDocument();
+    expect(api.languages).not.toHaveBeenCalled();
   });
 
-  it("announces loading while the catalog is fetched", async () => {
-    const pending = deferred<LanguagesResponse>();
-    vi.spyOn(catalogApi, "fetchLanguages").mockReturnValue(pending.promise);
-    renderAt("/learn");
+  it("sends another language's address to the course's own language", async () => {
+    const api = mockApi();
+    renderAt("/learn/xx/a1");
 
-    expect(await screen.findByRole("status")).toHaveTextContent(/Wczytywanie kursów/i);
-
-    pending.resolve(LANGUAGES);
-    expect(await screen.findByRole("link", { name: /polski/ })).toBeInTheDocument();
-  });
-
-  it("shows a safe error with a retry when the catalog cannot be loaded", async () => {
-    const user = userEvent.setup();
-    const languages = vi
-      .spyOn(catalogApi, "fetchLanguages")
-      .mockRejectedValueOnce(new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500))
-      .mockResolvedValue(LANGUAGES);
-    renderAt("/learn");
-
-    expect(await screen.findByRole("alert")).toHaveTextContent(/Nie udało się wczytać kursów/i);
-    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
-
-    expect(await screen.findByRole("link", { name: /polski/ })).toBeInTheDocument();
-    expect(languages).toHaveBeenCalledTimes(2);
-  });
-
-  it("says so when no language is available yet", async () => {
-    vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue({ languages: [] });
-    renderAt("/learn");
-
-    expect(await screen.findByText(/Nie ma jeszcze dostępnych kursów/i)).toBeInTheDocument();
+    expect(await screen.findByRole("navigation", { name: "Poziomy" })).toBeInTheDocument();
+    expect(api.levels).toHaveBeenCalledWith("pl");
+    expect(api.levels).not.toHaveBeenCalledWith("xx");
   });
 });
 
@@ -204,47 +160,12 @@ describe("LearnPage: level selection (/learn/:languageCode)", () => {
     expect(within(nav).getAllByText("Wkrótce")).toHaveLength(2);
   });
 
-  it("marks the chosen language in the language list", async () => {
-    mockApi();
-    renderAt("/learn/pl");
-
-    expect(await screen.findByRole("link", { name: /polski/ })).toHaveAttribute(
-      "aria-current",
-      "true",
-    );
-    expect(screen.getByRole("link", { name: /Testlandic/ })).not.toHaveAttribute("aria-current");
-  });
-
   it("does not load content until an available level is chosen", async () => {
     const api = mockApi();
     renderAt("/learn/pl");
     await screen.findByRole("navigation", { name: "Poziomy" });
 
     expect(api.content).not.toHaveBeenCalled();
-  });
-
-  it("shows a safe not-found state for an unknown language, with a way back", async () => {
-    const api = mockApi();
-    renderAt("/learn/zz");
-
-    expect(
-      await screen.findByRole("heading", { name: /nie znaleziono kursu/i }),
-    ).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /Wybierz kurs/i })).toHaveAttribute("href", "/learn");
-    expect(api.content).not.toHaveBeenCalled();
-  });
-
-  it("treats a malformed language code the same way: not found, nothing echoed", async () => {
-    vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
-    vi.spyOn(catalogApi, "fetchLanguageLevels").mockRejectedValue(
-      new ApiError("Invalid request.", 400),
-    );
-    renderAt("/learn/%3Cscript%3E");
-
-    expect(
-      await screen.findByRole("heading", { name: /nie znaleziono kursu/i }),
-    ).toBeInTheDocument();
-    expect(document.body.textContent).not.toContain("<script>");
   });
 
   it("shows a retryable error, not a not-found, when levels fail for another reason", async () => {
@@ -332,6 +253,7 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
   });
 
   it("serves a second, fictional language and level through exactly the same page", async () => {
+    courseLanguage = "xx";
     mockApi();
     renderAt("/learn/xx/a1");
 
@@ -348,7 +270,6 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual([
-      "Kurs",
       "Poziom — polski",
       "Materiały",
     ]);
@@ -378,8 +299,6 @@ describe("LearnPage: theme", () => {
     await user.click(screen.getByRole("button", { name: "Przełącz tryb ciemny" }));
 
     expect(document.documentElement).toHaveClass("dark");
-    const polish = screen.getByRole("link", { name: /polski/ });
-    expect(polish.className).toMatch(/dark:/);
     expect(screen.getByRole("link", { name: "A1" })).toBeInTheDocument();
     expect(screen.getByRole("navigation", { name: "Poziomy" }).innerHTML).toContain("dark:");
   });

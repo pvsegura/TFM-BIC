@@ -7,6 +7,7 @@ import { renderWithProviders } from "@verbysia/testing";
 import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { createRoutesStub } from "react-router";
+import type * as UseCourse from "../course/use-course.js";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { ApiError } from "../services/api-error.js";
@@ -14,6 +15,13 @@ import * as authApi from "../services/auth-api.js";
 import * as catalogApi from "../services/catalog-api.js";
 import * as lessonsApi from "../services/lessons-api.js";
 import { LessonsPage } from "./lessons-page.js";
+
+// The page shows the course's language; these tests set it (a fictional one included).
+let courseLanguage = "pl";
+vi.mock("../course/use-course.js", async (importOriginal) => {
+  const original = await importOriginal<typeof UseCourse>();
+  return { ...original, useCourse: () => ({ ...original.useCourse(), language: courseLanguage }) };
+});
 
 const POLISH = {
   code: "pl",
@@ -109,73 +117,42 @@ beforeEach(() => {
 });
 
 afterEach(() => {
+  courseLanguage = "pl";
   vi.restoreAllMocks();
 });
 
 describe("LessonsPage: language (/learn/lessons)", () => {
-  it("has one level-one heading and lists the catalog's languages, linking within the lessons page", async () => {
-    mockApi();
+  it("has one level-one heading and opens the course's language at A1, with no language to choose", async () => {
+    const api = mockApi();
     renderAt("/learn/lessons");
 
-    const polish = await screen.findByRole("link", { name: /polski/ });
+    expect(await screen.findByRole("list", { name: "Lekcje" })).toBeInTheDocument();
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Lekcje");
-    expect(polish).toHaveAttribute("href", "/learn/lessons?language=pl");
-    expect(screen.getByRole("link", { name: /Testlandic/ })).toBeInTheDocument();
-  });
-
-  it("asks for no lessons until a level is chosen", async () => {
-    const api = mockApi();
-    renderAt("/learn/lessons?language=pl");
-    await screen.findByRole("link", { name: /polski/ });
-
-    expect(api.lessons).not.toHaveBeenCalled();
-  });
-
-  it("shows a loading message, not an empty one, while languages load", () => {
-    vi.spyOn(catalogApi, "fetchLanguages").mockReturnValue(new Promise(() => undefined));
-    renderAt("/learn/lessons?language=pl");
-
-    expect(screen.getByText("Wczytywanie kursów…")).toHaveAttribute("role", "status");
-    expect(screen.queryByText(/Nie ma jeszcze dostępnych kursów/i)).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /polski|Testlandic/ })).not.toBeInTheDocument();
+    expect(api.lessons).toHaveBeenCalledWith("pl", "a1");
   });
 });
 
 describe("LessonsPage: level (/learn/lessons?language=pl)", () => {
   it("offers the language's levels, linking with both choices in the query, and keeps planned levels unselectable", async () => {
     mockApi();
-    renderAt("/learn/lessons?language=pl");
+    renderAt("/learn/lessons");
 
     const levels = await screen.findByRole("navigation", { name: "Poziomy" });
     expect(within(levels).getByRole("link", { name: "A1" })).toHaveAttribute(
       "href",
-      "/learn/lessons?language=pl&level=a1",
+      "/learn/lessons?level=a1",
     );
     expect(within(levels).getAllByRole("link")).toHaveLength(1);
     expect(within(levels).getByText("Wkrótce")).toBeInTheDocument();
   });
-
-  it("says a language that does not exist is not available", async () => {
-    mockApi();
-    renderAt("/learn/lessons?language=zz");
-
-    expect(await screen.findByText("Nie znaleziono kursu")).toBeInTheDocument();
-  });
-
-  it("treats a markup-looking language as not found, and shows it as nothing but text", async () => {
-    vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
-    vi.spyOn(catalogApi, "fetchLanguageLevels").mockRejectedValue(new ApiError("Invalid", 400));
-    renderAt(`/learn/lessons?language=${encodeURIComponent("<script>alert(1)</script>")}`);
-
-    expect(await screen.findByText("Nie znaleziono kursu")).toBeInTheDocument();
-    expect(document.querySelector("main script, script[src]")).toBeNull();
-  });
 });
 
-describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
+describe("LessonsPage: lessons (/learn/lessons?level=a1)", () => {
   it("lists the lessons for that language and level with their state, in the order the API gave", async () => {
     const api = mockApi();
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     const list = await screen.findByRole("list", { name: "Lekcje" });
     const cards = within(list).getAllByRole("listitem");
@@ -189,7 +166,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
 
   it("links each lesson to its page and gives each an action named after the lesson", async () => {
     mockApi();
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     expect(
       await screen.findByRole("link", { name: "Powtórz lekcję: Greetings and goodbyes" }),
@@ -205,7 +182,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
   it("opens a lesson from its action", async () => {
     const user = userEvent.setup();
     mockApi();
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     await user.click(await screen.findByRole("link", { name: /Zacznij lekcję/ }));
 
@@ -216,7 +193,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
     vi.spyOn(catalogApi, "fetchLanguageLevels").mockResolvedValue(POLISH_LEVELS);
     vi.spyOn(lessonsApi, "fetchLessons").mockReturnValue(new Promise(() => undefined));
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     expect(await screen.findByText("Wczytywanie lekcji…")).toBeInTheDocument();
     expect(screen.queryByText(/no lessons/i)).not.toBeInTheDocument();
@@ -227,7 +204,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     vi.spyOn(lessonsApi, "fetchLessons").mockResolvedValue({
       lessons: [],
     });
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     expect(await screen.findByText("Na tym poziomie nie ma jeszcze lekcji.")).toBeVisible();
   });
@@ -238,7 +215,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     api.lessons.mockRejectedValueOnce(
       new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
     );
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     expect(await screen.findByRole("alert")).toHaveTextContent("Nie udało się wczytać lekcji");
     await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
@@ -252,7 +229,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     vi.spyOn(lessonsApi, "fetchLessons").mockRejectedValue(
       new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
     );
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     const alert = await screen.findByRole("alert");
     expect(alert).not.toHaveTextContent(/sql|stack|postgres|error:/i);
@@ -260,7 +237,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
 
   it("does not request lessons for a planned level, and says it is coming soon", async () => {
     const api = mockApi();
-    renderAt("/learn/lessons?language=pl&level=a2");
+    renderAt("/learn/lessons?level=a2");
 
     expect(await screen.findByText(/Poziom A2 jest w przygotowaniu/)).toBeInTheDocument();
     expect(api.lessons).not.toHaveBeenCalled();
@@ -268,14 +245,15 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
 
   it("says a level the language does not offer is not found", async () => {
     mockApi();
-    renderAt("/learn/lessons?language=pl&level=c2");
+    renderAt("/learn/lessons?level=c2");
 
     expect(await screen.findByText("Nie znaleziono poziomu")).toBeInTheDocument();
   });
 
   it("works unchanged for another language: nothing here is specific to Polish", async () => {
+    courseLanguage = "xx";
     const api = mockApi();
-    renderAt("/learn/lessons?language=xx&level=a1");
+    renderAt("/learn/lessons?level=a1");
 
     expect(
       await screen.findByRole("link", { name: "Zacznij lekcję: Only lesson" }),
@@ -285,11 +263,11 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
 
   it("keeps a clear heading hierarchy: h1 page, h2 sections, h3 lessons", async () => {
     mockApi();
-    renderAt("/learn/lessons?language=pl&level=a1");
+    renderAt("/learn/lessons?level=a1");
     await screen.findByRole("list", { name: "Lekcje" });
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(screen.getAllByRole("heading", { level: 2 }).length).toBeGreaterThanOrEqual(3);
+    expect(screen.getAllByRole("heading", { level: 2 }).length).toBeGreaterThanOrEqual(2);
     expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(3);
   });
 });

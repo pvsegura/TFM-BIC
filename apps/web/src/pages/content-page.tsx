@@ -9,6 +9,7 @@ import { useLessonMedia } from "../hooks/use-media.js";
 import { useContentItem, useLanguages } from "../hooks/use-catalog.js";
 import { m } from "../i18n/index.js";
 import { isNotFoundError } from "../services/api-error.js";
+import { learnPath } from "../course/courses.js";
 
 const NOT_FOUND = (
   <NotFoundNotice title="Content not found" message="That content is not available." />
@@ -90,7 +91,7 @@ export function ContentPage() {
   return (
     <div className="mx-auto max-w-3xl py-8">
       <Link
-        to={`/learn/${encodeURIComponent(languageCode ?? "")}/${encodeURIComponent(levelId ?? "")}`}
+        to={`${learnPath()}/${encodeURIComponent(languageCode ?? "")}/${encodeURIComponent(levelId ?? "")}`}
         className="text-sm underline underline-offset-2"
       >
         Back to the content list

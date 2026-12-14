@@ -20,9 +20,10 @@ import {
 import { useLessonMedia } from "../hooks/use-media.js";
 import { isNotFoundError } from "../services/api-error.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
-const LESSONS_HREF = "/learn/lessons";
+const LESSONS_HREF = learnPath("/lessons");
 
 /**
  * One lesson for the signed-in student: it loads the lesson (with the student's
@@ -77,7 +78,7 @@ export function LessonPage() {
 
     const siblings = [...(siblingsQuery.data?.lessons ?? [])].sort((a, b) => a.order - b.order);
     const next = siblings[siblings.findIndex((l) => l.id === lesson.id) + 1];
-    const vocabularyHref = `/learn/vocabulary?language=${enc(lesson.languageId)}`;
+    const vocabularyHref = `${learnPath()}/vocabulary?language=${enc(lesson.languageId)}`;
 
     return (
       <div className="mx-auto max-w-3xl py-8">

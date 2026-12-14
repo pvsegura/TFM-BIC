@@ -164,6 +164,9 @@ describe("classifySpaPath", () => {
     ["/zakup/sukces", "noindex"],
     ["/es", "not-found"],
     ["/es/otra", "not-found"],
+    ["/es/aprender", "spa"],
+    ["/es/aprender/lessons/pl-a1-01", "spa"],
+    ["/es/aprenderx", "not-found"],
     ["/nope", "not-found"],
     ["/.env", "not-found"],
   ])("%s → %s", (path, kind) => {

@@ -22,6 +22,8 @@ export const courseEntrySchema = z
     pathPrefix: z.string().max(11),
     /** The course's home page: where choosing the course leads (the site root is the course chooser). */
     home: z.string().startsWith("/").max(100),
+    /** Where the course's study sections live (lessons, vocabulary, grammar…), e.g. `/xx/learn`. */
+    studyBase: z.string().regex(/^(\/[a-z0-9-]{1,20}){1,3}$/),
     /**
      * First path segments of pages that belong to this course without carrying its prefix (the
      * root course's marketing pages, e.g. "kurs-a1"): they always show this course.

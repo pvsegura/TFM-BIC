@@ -5,6 +5,8 @@ import { useLessons } from "../hooks/use-lessons.js";
 import { useMediaIndex } from "../hooks/use-media.js";
 import { formatDuration } from "./format-duration.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
+import { useCourse } from "../course/use-course.js";
 
 const t = m.learn.continue;
 
@@ -13,23 +15,20 @@ const enc = encodeURIComponent;
 /**
  * "Continue learning" on the dashboard (M21): the next lesson to open — the first one in progress,
  * else the first not started — with its video when it has one, so the dashboard leads into the
- * learning flow (watch → understand → practise) instead of ending at a points total. The profile
- * has no language preference, so it shows one card per catalog language. Within a language it
- * starts at the first available level and moves to the next one once every lesson there is
- * completed; nothing here names a language.
+ * learning flow (watch → understand → practise) instead of ending at a points total. It follows the
+ * course the site is showing (one language): it starts at the first available level and moves to
+ * the next one once every lesson there is completed; nothing here names a language.
  */
 export function ContinueLearning() {
   const languages = useLanguages();
-  // One card per language the catalog offers (M22: more than one language).
+  const { language: languageCode } = useCourse();
+  const language = languages.data?.languages.find((candidate) => candidate.code === languageCode);
   return (
     <div className="grid gap-4">
-      {(languages.data?.languages ?? []).map((language) => (
-        <ContinueLanguage
-          key={language.code}
-          languageCode={language.code}
-          languageName={m.learn.languageNames[language.code] ?? language.name}
-        />
-      ))}
+      <ContinueLanguage
+        languageCode={languageCode}
+        languageName={m.learn.languageNames[languageCode] ?? language?.name ?? languageCode}
+      />
     </div>
   );
 }
@@ -96,10 +95,10 @@ function ContinueLevel({
         <h2 className="text-lg font-semibold">{t.allDoneTitle}</h2>
         <p className="mt-1 text-sm text-primary/75 dark:text-surface/75">{t.allDoneBody}</p>
         <p className="mt-3 flex flex-wrap gap-x-5 text-sm">
-          <Link to="/learn/memory" className="underline underline-offset-2">
+          <Link to={learnPath("/memory")} className="underline underline-offset-2">
             {t.reviewWords}
           </Link>
-          <Link to="/learn/videos" className="underline underline-offset-2">
+          <Link to={learnPath("/videos")} className="underline underline-offset-2">
             {t.watchVideos}
           </Link>
         </p>
@@ -127,7 +126,7 @@ function ContinueLevel({
         <h2 className="mt-1 text-xl font-semibold">{next.title}</h2>
         <p className="mt-1 text-sm text-primary/75 dark:text-surface/75">{next.description}</p>
         <Link
-          to={`/learn/lessons/${enc(next.id)}`}
+          to={`${learnPath()}/lessons/${enc(next.id)}`}
           className="mt-4 inline-flex items-center rounded-md bg-accent px-4 py-2 text-sm font-medium text-primary hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {entry?.hasVideo

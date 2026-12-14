@@ -6,6 +6,7 @@ import {
   SITE_NAME,
   SITE_ORIGIN,
   SPA_ROUTE_SEGMENTS,
+  SPANISH_SPA_SEGMENTS,
   type SeoLanguage,
   type SeoPage,
 } from "./seo-pages.js";
@@ -181,8 +182,11 @@ const SEO_PATHS = new Set(SEO_PAGES.map((page) => page.path));
 export function classifySpaPath(pathname: string): SpaPathKind {
   if (SEO_PATHS.has(pathname)) return "seo-page";
   const segment = pathname.split("/")[1] ?? "";
-  // /es/… holds only the listed Spanish pages; anything else there is a real 404.
-  if (segment === "es" || !SPA_ROUTE_SEGMENTS.has(segment)) return "not-found";
+  // /es/… holds only the listed Spanish pages and the Polish course's study sections.
+  if (segment === "es") {
+    return SPANISH_SPA_SEGMENTS.has(pathname.split("/")[2] ?? "") ? "spa" : "not-found";
+  }
+  if (!SPA_ROUTE_SEGMENTS.has(segment)) return "not-found";
   return NOINDEX_SEGMENTS.has(segment) ? "noindex" : "spa";
 }
 

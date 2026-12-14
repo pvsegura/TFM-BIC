@@ -2,6 +2,7 @@ import { Link } from "./app-link.js";
 
 import { useContentItem } from "../hooks/use-catalog.js";
 import { useMediaIndex } from "../hooks/use-media.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 
@@ -22,8 +23,8 @@ export function RelatedLesson({ vocabularyId }: { vocabularyId: string }) {
   const item = lesson.data;
   const href =
     item.type === "lesson"
-      ? `/learn/lessons/${enc(item.id)}`
-      : `/learn/${enc(item.languageId)}/${enc(item.levelId)}/${enc(item.id)}`;
+      ? `${learnPath()}/lessons/${enc(item.id)}`
+      : `${learnPath()}/${enc(item.languageId)}/${enc(item.levelId)}/${enc(item.id)}`;
   return (
     <Link to={href} className="font-medium underline underline-offset-2">
       See it in a lesson: {item.title} →

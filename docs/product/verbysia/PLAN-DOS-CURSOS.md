@@ -125,6 +125,13 @@ sus catálogos; las banderas y `/inne-kursy` (301 → `/`) desaparecen.
   curso español se quedan en `/learn/...`.
 - Logros y progreso: filtrados por el curso activo.
 
+**Hecho (2026-12-14).** Cada curso declara `studyBase` en `content/courses.json` (`/learn` y `/es/aprender`); el router
+registra las mismas secciones de estudio bajo cada base (`STUDY_ROUTES`) y todos los enlaces pasan por `learnPath()`.
+Quien abre la dirección de estudio de otro curso llega a la misma página bajo la base de su curso (`StudyBase`).
+Temario, lecciones, vocabulario, mi vocabulario, fonética, gramática, verbos, vídeos y «Continuar» del panel usan
+solo el idioma del curso: los selectores de idioma desaparecen. El servidor sirve `/es/aprender/...` como SPA.
+Pendiente: logros y estadísticas de puntos siguen siendo de toda la cuenta (no dependen del idioma).
+
 ### Fase 5: páginas comerciales del curso polaco
 
 - Equivalentes en español de lo que necesita: `/es/curso-de-polaco` (ya existe), `/es/preguntas-frecuentes`,

@@ -7,6 +7,7 @@ import { PointsSummary } from "../components/points-summary.js";
 import { useDemoProgressSync } from "../hooks/use-demo-progress-sync.js";
 import { useGamificationSummary } from "../hooks/use-gamification.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const t = m.learn.dashboard;
 
@@ -55,16 +56,16 @@ export function DashboardPage() {
         <Link to="/wyzwanie-7-dni" className="underline underline-offset-2">
           {t.goChallenge}
         </Link>
-        <Link to="/learn/lessons" className="underline underline-offset-2">
+        <Link to={learnPath("/lessons")} className="underline underline-offset-2">
           {t.goLessons}
         </Link>
-        <Link to="/learn/memory" className="underline underline-offset-2">
+        <Link to={learnPath("/memory")} className="underline underline-offset-2">
           {t.goMemory}
         </Link>
-        <Link to="/learn/vocabulary" className="underline underline-offset-2">
+        <Link to={learnPath("/vocabulary")} className="underline underline-offset-2">
           {t.goVocabulary}
         </Link>
-        <Link to="/learn/videos" className="underline underline-offset-2">
+        <Link to={learnPath("/videos")} className="underline underline-offset-2">
           {t.goVideos}
         </Link>
       </p>

@@ -2,6 +2,7 @@ import { useLessonExercises } from "../hooks/use-exercises.js";
 import { LoadError } from "./catalog-notices.js";
 import { ExerciseList } from "./exercise-list.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 
@@ -45,7 +46,7 @@ export function LessonExercises({ lessonId }: { lessonId: string }) {
       <div className="mt-3">
         <ExerciseList
           exercises={exercises}
-          getHref={(exercise) => `/learn/exercises/${enc(exercise.id)}`}
+          getHref={(exercise) => `${learnPath()}/exercises/${enc(exercise.id)}`}
         />
       </div>
     </section>

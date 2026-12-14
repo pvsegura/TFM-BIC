@@ -1,12 +1,11 @@
-import { useSearchParams } from "react-router";
-
 import { LoadError } from "../components/catalog-notices.js";
-import { LanguagePickerSection } from "../components/language-picker-section.js";
+import { useCourse } from "../course/use-course.js";
 import { PhoneticList } from "../components/phonetic-list.js";
 import { PhoneticTopicList } from "../components/phonetic-topic-list.js";
 import { usePhonetics, usePhoneticTopics } from "../hooks/use-phonetics.js";
 import { useSearchParamFilters } from "../hooks/use-search-param-filters.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const t = m.study.phonetics;
 
@@ -53,7 +52,7 @@ function PhoneticsSection({ languageCode }: { languageCode: string }) {
         ) : (
           <PhoneticList
             items={phoneticsQuery.data.items}
-            getHref={(representation) => `/learn/phonetics/${enc(representation.id)}`}
+            getHref={(representation) => `${learnPath()}/phonetics/${enc(representation.id)}`}
             label={t.listLabel}
           />
         )}
@@ -69,20 +68,15 @@ function PhoneticsSection({ languageCode }: { languageCode: string }) {
  * too, so the page is linkable. Nothing here names a language.
  */
 export function PhoneticsPage() {
-  const [searchParams] = useSearchParams();
-  const languageCode = searchParams.get("language") ?? undefined;
+  // The course decides the language: no language choice inside a course (PLAN-DOS-CURSOS.md, fase 4).
+  const languageCode = useCourse().language;
 
   return (
     <section aria-labelledby="phonetics-page-heading" className="mx-auto max-w-3xl py-8">
       <h1 id="phonetics-page-heading" className="text-2xl font-semibold">
         {t.title}
       </h1>
-      <LanguagePickerSection
-        headingId="phonetics-language-heading"
-        selectedCode={languageCode}
-        getHref={(code) => `/learn/phonetics?language=${enc(code)}`}
-      />
-      {languageCode === undefined ? null : <PhoneticsSection languageCode={languageCode} />}
+      <PhoneticsSection languageCode={languageCode} />
     </section>
   );
 }

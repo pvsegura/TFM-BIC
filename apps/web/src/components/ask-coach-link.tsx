@@ -1,4 +1,5 @@
 import { Link } from "./app-link.js";
+import { learnPath } from "../course/courses.js";
 
 /**
  * A contextual entry point into the AI Coach (M23, ADR-034).
@@ -40,7 +41,7 @@ function hrefFor(context: AskCoachContext, languageCode: string | undefined): st
   if (languageCode !== undefined) {
     params.set("language", languageCode);
   }
-  return `/learn/coach?${params.toString()}`;
+  return `${learnPath()}/coach?${params.toString()}`;
 }
 
 export function AskCoachLink({

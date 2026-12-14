@@ -8,9 +8,10 @@ import { useLanguages } from "../hooks/use-catalog.js";
 import { useExercise, useLessonExercises, useSubmitAnswer } from "../hooks/use-exercises.js";
 import { isNotFoundError } from "../services/api-error.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
-const LESSONS_HREF = "/learn/lessons";
+const LESSONS_HREF = learnPath("/lessons");
 
 /**
  * One exercise for the signed-in student. The page loads the exercise (as a
@@ -60,7 +61,7 @@ function ExerciseScreen({ exerciseId }: { exerciseId: string | undefined }) {
           language={language}
           position={listed && index >= 0 ? index + 1 : null}
           total={listed && index >= 0 ? listed.exercises.length : null}
-          nextHref={next ? `/learn/exercises/${enc(next.id)}` : null}
+          nextHref={next ? `${learnPath()}/exercises/${enc(next.id)}` : null}
           lessonHref={`${LESSONS_HREF}/${enc(exercise.lessonId)}`}
           lessonFinished={
             listed !== undefined &&

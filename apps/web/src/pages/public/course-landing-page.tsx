@@ -2,6 +2,7 @@ import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import type { CourseLanding } from "../../i18n/course-landings.js";
 import { POLISH_FOR_SPANISH_SPEAKERS } from "../../i18n/course-landings.js";
 import { Card, CheckList, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
+import { learnPath } from "../../course/courses.js";
 
 /**
  * A course's landing page for its own market (SEO): one page per course, written in its
@@ -16,7 +17,7 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
       <PageHero eyebrow={landing.eyebrow} title={landing.title} lead={landing.lead}>
         {/* The page's /es/ prefix already made this the visitor's course (course/courses.ts). */}
         <PrimaryLink to="/register">{landing.primaryCta}</PrimaryLink>
-        <SecondaryLink to={`/learn/${encodeURIComponent(landing.language)}`}>
+        <SecondaryLink to={`${learnPath()}/${encodeURIComponent(landing.language)}`}>
           {landing.secondaryCta}
         </SecondaryLink>
       </PageHero>

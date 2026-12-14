@@ -107,6 +107,15 @@ export function courseHome(course: Course): string {
   return course.home;
 }
 
+/**
+ * A study page of the page's course: `learnPath("/lessons")` is `/learn/lessons` in one course and
+ * `/es/aprender/lessons` in another (courses.json `studyBase`). Every link into the study sections
+ * goes through here, so the learner never leaves their course.
+ */
+export function learnPath(sub = ""): string {
+  return `${ACTIVE_COURSE.studyBase}${sub}`;
+}
+
 /** The page that lets a visitor choose a course; `?choose` keeps it from sending them on. */
 export const COURSE_CHOOSER = "/?choose";
 

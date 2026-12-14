@@ -1,6 +1,5 @@
 import type { ContentSummaryResponse } from "@verbysia/contracts";
 import { useQueries } from "@tanstack/react-query";
-import { useSearchParams } from "react-router";
 import { Link } from "../components/app-link.js";
 
 import { formatDuration } from "../components/format-duration.js";
@@ -9,6 +8,7 @@ import { useMediaIndex } from "../hooks/use-media.js";
 import { m } from "../i18n/index.js";
 import { fetchContentList } from "../services/catalog-api.js";
 import { useCourse } from "../course/use-course.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 const t = m.study.videos;
@@ -16,8 +16,8 @@ const t = m.study.videos;
 function contentHref(item: ContentSummaryResponse): string {
   // Lessons open in the lesson player (progress, practice); explanations in the reading view.
   return item.type === "lesson"
-    ? `/learn/lessons/${enc(item.id)}`
-    : `/learn/${enc(item.languageId)}/${enc(item.levelId)}/${enc(item.id)}`;
+    ? `${learnPath()}/lessons/${enc(item.id)}`
+    : `${learnPath()}/${enc(item.languageId)}/${enc(item.levelId)}/${enc(item.id)}`;
 }
 
 function PlayIcon() {
@@ -36,14 +36,11 @@ function PlayIcon() {
  * downloads no video at all.
  */
 export function VideosPage() {
-  const [searchParams] = useSearchParams();
   const languagesQuery = useLanguages();
   // The catalog API lists active languages only.
   const languages = languagesQuery.data?.languages ?? [];
-  const course = useCourse();
-  const languageCode =
-    searchParams.get("language") ??
-    (languages.some((l) => l.code === course.language) ? course.language : languages[0]?.code);
+  // The course decides the language: no language choice inside a course (PLAN-DOS-CURSOS.md, fase 4).
+  const languageCode = useCourse().language;
   const language = languages.find((l) => l.code === languageCode);
 
   const levelsQuery = useLanguageLevels(languageCode);
@@ -51,7 +48,7 @@ export function VideosPage() {
   const contentQueries = useQueries({
     queries: levels.map((level) => ({
       queryKey: ["catalog", "content", languageCode, level.id],
-      queryFn: () => fetchContentList(languageCode ?? "", level.id),
+      queryFn: () => fetchContentList(languageCode, level.id),
       staleTime: 10 * 60_000,
     })),
   });
@@ -70,24 +67,6 @@ export function VideosPage() {
   return (
     <div className="mx-auto max-w-5xl py-8">
       <h1 className="font-display text-3xl font-bold tracking-tight">{t.title}</h1>
-      {languages.length > 1 ? (
-        <nav aria-label={t.languageNav} className="mt-3 flex flex-wrap gap-2">
-          {languages.map((l) => (
-            <Link
-              key={l.code}
-              to={`/learn/videos?language=${enc(l.code)}`}
-              aria-current={l.code === languageCode ? "page" : undefined}
-              className={`rounded-full border px-3 py-1 text-sm ${
-                l.code === languageCode
-                  ? "border-accent bg-accent/15 font-semibold"
-                  : "border-primary/25 hover:border-accent dark:border-surface/25"
-              }`}
-            >
-              <span lang={l.code}>{l.name}</span>
-            </Link>
-          ))}
-        </nav>
-      ) : null}
       <p className="mt-2 max-w-2xl text-primary/75 dark:text-surface/75">
         {t.intro(language?.name ?? null)}
       </p>

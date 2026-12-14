@@ -18,6 +18,7 @@ const ROOT: Course = {
   instruction: "bb",
   pathPrefix: "",
   home: "/start",
+  studyBase: "/study",
   pages: ["aa-offer"],
   name: "Aa",
   description: "Aa course.",
@@ -29,6 +30,7 @@ const PREFIXED: Course = {
   instruction: "aa",
   pathPrefix: "/aa",
   home: "/aa",
+  studyBase: "/aa/study",
   pages: [],
 } as unknown as Course;
 const FICTIONAL = [ROOT, PREFIXED];

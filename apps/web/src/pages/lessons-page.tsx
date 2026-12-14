@@ -7,11 +7,11 @@ import { LessonList } from "../components/lesson-list.js";
 import { useLessons } from "../hooks/use-lessons.js";
 import { m } from "../i18n/index.js";
 import { useCourse } from "../course/use-course.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 
-const languageHref = (code: string) => `/learn/lessons?language=${enc(code)}`;
-const levelHref = (code: string, id: string) => `${languageHref(code)}&level=${enc(id)}`;
+const levelHref = (_code: string, id: string) => `${learnPath()}/lessons?level=${enc(id)}`;
 
 function LessonsSection({ languageCode, levelId }: { languageCode: string; levelId: string }) {
   const lessonsQuery = useLessons(languageCode, levelId);
@@ -29,7 +29,7 @@ function LessonsSection({ languageCode, levelId }: { languageCode: string; level
     body = (
       <LessonList
         lessons={lessonsQuery.data.lessons}
-        getHref={(lesson) => `/learn/lessons/${enc(lesson.id)}`}
+        getHref={(lesson) => `${learnPath()}/lessons/${enc(lesson.id)}`}
       />
     );
   }
@@ -45,9 +45,8 @@ function LessonsSection({ languageCode, levelId }: { languageCode: string; level
 }
 
 /**
- * The student's lessons: language, then level, then the lessons available there
- * with each one's own progress — for *every* language. The choice lives in the
- * URL (`?language=pl&level=a1`), so it is linkable and needs no client state;
+ * The student's lessons in the course's language: level, then the lessons available
+ * there with each one's own progress. The choice lives in the URL (`?level=a1`), so it is linkable and needs no client state;
  * the student's progress is server state (TanStack Query). Everything shown
  * comes from the catalog and lesson APIs; nothing here names a language. The
  * page is behind the login route, but the API is the real boundary. It sits
@@ -55,10 +54,9 @@ function LessonsSection({ languageCode, levelId }: { languageCode: string; level
  */
 export function LessonsPage() {
   const [searchParams] = useSearchParams();
-  // With nothing chosen, the course's own language opens at A1.
-  const course = useCourse();
-  const languageCode = searchParams.get("language") ?? course.language;
-  const levelId = searchParams.get("level") ?? (searchParams.get("language") ? undefined : "a1");
+  // The course's language; with no level chosen, A1 opens.
+  const languageCode = useCourse().language;
+  const levelId = searchParams.get("level") ?? "a1";
 
   return (
     <section aria-labelledby="lessons-page-heading" className="mx-auto max-w-3xl py-8">
@@ -68,7 +66,6 @@ export function LessonsPage() {
       <LanguageLevelPicker
         languageCode={languageCode}
         levelId={levelId}
-        getLanguageHref={languageHref}
         getLevelHref={levelHref}
         renderAvailableLevel={(code, id) => <LessonsSection languageCode={code} levelId={id} />}
       />

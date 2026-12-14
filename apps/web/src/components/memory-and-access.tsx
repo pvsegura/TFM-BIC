@@ -3,6 +3,7 @@ import { m } from "../i18n/index.js";
 import { fetchMyAccess } from "../services/commerce-api.js";
 import { fetchMemoryStats } from "../services/memory-api.js";
 import { Link } from "./app-link.js";
+import { learnPath } from "../course/courses.js";
 
 const t = m.learn.dashboard;
 
@@ -40,7 +41,7 @@ export function MemoryAndAccess() {
           </dl>
         ) : null}
         <Link
-          to="/learn/memory"
+          to={learnPath("/memory")}
           className="mt-4 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-medium text-primary"
         >
           {t.memoryCta}

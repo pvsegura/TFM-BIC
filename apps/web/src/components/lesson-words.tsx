@@ -4,6 +4,7 @@ import { useVocabulary } from "../hooks/use-vocabulary.js";
 import { useMediaIndex } from "../hooks/use-media.js";
 import { WordAudioButton } from "./word-audio-button.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 
@@ -26,7 +27,7 @@ export function LessonWords({ languageId, ids }: { languageId: string; ids: stri
         {words.map((word) => (
           <li key={word.id}>
             <Link
-              to={`/learn/vocabulary/${enc(word.id)}`}
+              to={`${learnPath()}/vocabulary/${enc(word.id)}`}
               className="flex items-center justify-between gap-3 rounded-lg border border-primary/15 px-3 py-2 hover:border-accent dark:border-surface/15"
             >
               <span>

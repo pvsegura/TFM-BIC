@@ -1,6 +1,7 @@
 import { Button } from "@verbysia/ui";
 import { Link } from "./app-link.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 export interface NotFoundNoticeProps {
   title: string;
@@ -15,7 +16,7 @@ export interface NotFoundNoticeProps {
 export function NotFoundNotice({
   title,
   message,
-  backTo = "/learn",
+  backTo = learnPath(),
   backLabel = m.learn.chooseLanguage,
 }: NotFoundNoticeProps) {
   return (

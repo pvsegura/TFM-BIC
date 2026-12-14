@@ -8,6 +8,7 @@ const ENTRY = {
   instruction: "bb",
   pathPrefix: "",
   home: "/aa",
+  studyBase: "/study",
   name: "Aa for Bb speakers",
   description: "A course.",
   cta: "Open",

@@ -4,14 +4,12 @@ import type { ReactNode } from "react";
 import { useLanguageLevels } from "../hooks/use-catalog.js";
 import { isNotFoundError } from "../services/api-error.js";
 import { LoadError, NotFoundNotice } from "./catalog-notices.js";
-import { LanguagePickerSection } from "./language-picker-section.js";
 import { LevelSelector } from "./level-selector.js";
 import { m } from "../i18n/index.js";
 
 export interface LanguageLevelPickerProps {
-  languageCode: string | undefined;
+  languageCode: string;
   levelId: string | undefined;
-  getLanguageHref: (languageCode: string) => string;
   getLevelHref: (languageCode: string, levelId: string) => string;
   /** What to show for a selected level the catalog says is `available` — only
    * such a level is ever asked for, so a planned one never requests anything. */
@@ -110,33 +108,23 @@ function LevelSection({
 }
 
 /**
- * The language → level chooser shared by every page that works "for one language
- * and level" (the public content browser and the lessons page): the catalog
- * decides what exists and what is selectable, the caller decides where each
- * choice links and what an available level shows. Nothing here names a language.
+ * The level chooser shared by every page that works "for one level" of the course's language (the
+ * public content browser and the lessons page): the catalog decides which levels exist and which
+ * can be opened, the caller decides where each choice links and what an available level shows. The
+ * language is the course's — there is no language choice inside a course (PLAN-DOS-CURSOS.md, fase 4).
  */
 export function LanguageLevelPicker({
   languageCode,
   levelId,
-  getLanguageHref,
   getLevelHref,
   renderAvailableLevel,
 }: LanguageLevelPickerProps) {
   return (
-    <>
-      <LanguagePickerSection
-        headingId="language-heading"
-        selectedCode={languageCode}
-        getHref={getLanguageHref}
-      />
-      {languageCode === undefined ? null : (
-        <LevelSection
-          languageCode={languageCode}
-          levelId={levelId}
-          getLevelHref={getLevelHref}
-          renderAvailableLevel={renderAvailableLevel}
-        />
-      )}
-    </>
+    <LevelSection
+      languageCode={languageCode}
+      levelId={levelId}
+      getLevelHref={getLevelHref}
+      renderAvailableLevel={renderAvailableLevel}
+    />
   );
 }

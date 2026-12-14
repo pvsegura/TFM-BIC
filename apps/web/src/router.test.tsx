@@ -1,5 +1,5 @@
 import { isValidElement } from "react";
-import { matchRoutes } from "react-router";
+import { matchRoutes, type RouteObject } from "react-router";
 import { describe, expect, it } from "vitest";
 
 import { ProtectedRoute } from "./components/protected-route.js";
@@ -162,5 +162,22 @@ describe("initial load of a lazy route (M20A)", () => {
   it("has a quiet placeholder while the homepage chunk loads on a first visit", () => {
     const [root] = routes;
     expect(isValidElement(root?.hydrateFallbackElement)).toBe(true);
+  });
+});
+
+describe("study sections per course (PLAN-DOS-CURSOS.md, fase 4)", () => {
+  it("registers the same study pages under every course's study base", async () => {
+    const { STUDY_ROUTES } = await import("./router.js");
+    const { COURSES } = await import("./course/courses.js");
+    const paths = (list: readonly RouteObject[]): string[] =>
+      list.flatMap((route) => [route.path ?? "", ...paths(route.children ?? [])]);
+    const all = paths(STUDY_ROUTES);
+
+    for (const course of COURSES) {
+      const base = course.studyBase.slice(1);
+      expect(all, course.id).toContain(`${base}/lessons/:lessonId`);
+      expect(all, course.id).toContain(`${base}/vocabulary/mine`);
+      expect(all, course.id).toContain(`${base}/grammar/:topicId`);
+    }
   });
 });

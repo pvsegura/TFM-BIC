@@ -1,17 +1,13 @@
 import type { VerbResponse, VerbSummaryResponse } from "@verbysia/contracts";
 import { useState } from "react";
-import { useSearchParams } from "react-router";
 
-import { Link } from "../components/app-link.js";
 import { LoadError } from "../components/catalog-notices.js";
 import { useLanguages } from "../hooks/use-catalog.js";
-import { useVerb, useVerbTables, useVerbTablesOf } from "../hooks/use-verbs.js";
+import { useVerb, useVerbTables } from "../hooks/use-verbs.js";
 import { m } from "../i18n/index.js";
 import { useCourse } from "../course/use-course.js";
 
 const t = m.study.verbs;
-
-const enc = encodeURIComponent;
 
 /** Accent-insensitive matching, so "reir" finds "reír" and "robic" finds "robić". */
 function normalise(text: string): string {
@@ -31,21 +27,12 @@ const PRONUNCIATION = "font-mono text-xs text-primary/65 dark:text-surface/65";
  * Public and read-only: nothing here records progress.
  */
 export function VerbsPage() {
-  const [searchParams] = useSearchParams();
   const [filter, setFilter] = useState("");
   const [tableFilter, setTableFilter] = useState<string | null>(null);
   const languagesQuery = useLanguages();
   const languages = languagesQuery.data?.languages ?? [];
-  // Only languages that have verb tables are offered; the course's own language opens by default.
-  const course = useCourse();
-  const perLanguage = useVerbTablesOf(languages.map((l) => l.code));
-  const withVerbs = languages.filter((_, i) => (perLanguage[i]?.data?.tables.length ?? 0) > 0);
-  const settled = perLanguage.every((q) => !q.isPending);
-  const languageCode =
-    searchParams.get("language") ??
-    withVerbs.find((l) => l.code === course.language)?.code ??
-    withVerbs[0]?.code ??
-    (settled ? languages[0]?.code : undefined);
+  // The course decides the language: no language choice inside a course (PLAN-DOS-CURSOS.md, fase 4).
+  const languageCode = useCourse().language;
   const language = languages.find((l) => l.code === languageCode);
   const tablesQuery = useVerbTables(languageCode);
 
@@ -68,24 +55,6 @@ export function VerbsPage() {
   return (
     <div className="mx-auto max-w-5xl py-8">
       <h1 className="font-display text-3xl font-bold tracking-tight">{t.title}</h1>
-      {withVerbs.length > 1 ? (
-        <nav aria-label={t.languageNav} className="mt-3 flex flex-wrap gap-2">
-          {withVerbs.map((l) => (
-            <Link
-              key={l.code}
-              to={`/learn/verbs?language=${enc(l.code)}`}
-              aria-current={l.code === languageCode ? "page" : undefined}
-              className={`rounded-full border px-3 py-1 text-sm ${
-                l.code === languageCode
-                  ? "border-accent bg-accent/15 font-semibold"
-                  : "border-primary/25 hover:border-accent dark:border-surface/25"
-              }`}
-            >
-              <span lang={l.code}>{l.name}</span>
-            </Link>
-          ))}
-        </nav>
-      ) : null}
       <p className="mt-2 max-w-2xl text-primary/75 dark:text-surface/75">
         {t.intro(language?.name ?? null)}
       </p>

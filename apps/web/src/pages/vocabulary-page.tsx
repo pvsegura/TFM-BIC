@@ -1,8 +1,7 @@
-import { useSearchParams } from "react-router";
 import { Link } from "../components/app-link.js";
 
 import { LoadError } from "../components/catalog-notices.js";
-import { LanguagePickerSection } from "../components/language-picker-section.js";
+import { useCourse } from "../course/use-course.js";
 import { VocabularyCategoryList } from "../components/vocabulary-category-list.js";
 import {
   VocabularyFilters,
@@ -12,6 +11,7 @@ import { VocabularyList } from "../components/vocabulary-list.js";
 import { useVocabulary, useVocabularyCategories } from "../hooks/use-vocabulary.js";
 import { useSearchParamFilters } from "../hooks/use-search-param-filters.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 
@@ -66,7 +66,7 @@ function VocabularySection({ languageCode }: { languageCode: string }) {
         ) : (
           <VocabularyList
             items={vocabularyQuery.data.items}
-            getHref={(item) => `/learn/vocabulary/${enc(item.id)}`}
+            getHref={(item) => `${learnPath()}/vocabulary/${enc(item.id)}`}
             label={m.vocabulary.listLabel}
           />
         )}
@@ -82,8 +82,8 @@ function VocabularySection({ languageCode }: { languageCode: string }) {
  * too, so the page is linkable. Nothing here names a language.
  */
 export function VocabularyPage() {
-  const [searchParams] = useSearchParams();
-  const languageCode = searchParams.get("language") ?? undefined;
+  // The course decides the language: no language choice inside a course (PLAN-DOS-CURSOS.md, fase 4).
+  const languageCode = useCourse().language;
 
   return (
     <section aria-labelledby="vocabulary-page-heading" className="mx-auto max-w-3xl py-8">
@@ -91,16 +91,11 @@ export function VocabularyPage() {
         <h1 id="vocabulary-page-heading" className="text-2xl font-semibold">
           {m.vocabulary.title}
         </h1>
-        <Link to="/learn/vocabulary/mine" className="text-sm underline underline-offset-2">
+        <Link to={learnPath("/vocabulary/mine")} className="text-sm underline underline-offset-2">
           {m.vocabulary.mine}
         </Link>
       </div>
-      <LanguagePickerSection
-        headingId="vocabulary-language-heading"
-        selectedCode={languageCode}
-        getHref={(code) => `/learn/vocabulary?language=${enc(code)}`}
-      />
-      {languageCode === undefined ? null : <VocabularySection languageCode={languageCode} />}
+      <VocabularySection languageCode={languageCode} />
     </section>
   );
 }

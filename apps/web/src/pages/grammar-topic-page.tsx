@@ -9,6 +9,7 @@ import { useGrammarTopic } from "../hooks/use-grammar.js";
 import { useGrammarMedia } from "../hooks/use-media.js";
 import { m } from "../i18n/index.js";
 import { isNotFoundError } from "../services/api-error.js";
+import { learnPath } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 const t = m.study.grammar;
@@ -136,8 +137,8 @@ export function GrammarTopicPage() {
   const { topicId } = useParams();
   const topicQuery = useGrammarTopic(topicId);
   const backTo = topicQuery.data
-    ? `/learn/grammar?language=${enc(topicQuery.data.languageId)}`
-    : "/learn/grammar";
+    ? `${learnPath()}/grammar?language=${enc(topicQuery.data.languageId)}`
+    : learnPath("/grammar");
 
   let body: ReactNode;
   if (topicQuery.isPending) {
@@ -151,7 +152,7 @@ export function GrammarTopicPage() {
       <NotFoundNotice
         title={t.notFoundTitle}
         message={t.notFoundMessage}
-        backTo="/learn/grammar"
+        backTo={learnPath("/grammar")}
         backLabel={t.back}
       />
     ) : (

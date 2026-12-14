@@ -15,6 +15,7 @@ import { useCoachConversation, useCoachStatus } from "../hooks/use-coach.js";
 import type { CoachMode } from "../services/coach-api.js";
 import { m } from "../i18n/index.js";
 import { useCourse } from "../course/use-course.js";
+import { learnPath } from "../course/courses.js";
 
 /**
  * The AI Coach (M23, ADR-034).
@@ -174,7 +175,7 @@ export function AiCoachPage() {
           {failedToLoad ? (
             <p role="status" className="rounded-lg border border-primary/20 p-4">
               {t.failedBefore}
-              <Link to="/learn/lessons">{t.lessonsLink}</Link>
+              <Link to={learnPath("/lessons")}>{t.lessonsLink}</Link>
               {t.failedAfter}
             </p>
           ) : null}
@@ -182,10 +183,10 @@ export function AiCoachPage() {
           {unavailable ? (
             <p role="status" className="rounded-lg border border-primary/20 p-4">
               {t.unavailableBefore}
-              <Link to="/learn/lessons">{t.lessonsLink}</Link>,{" "}
-              <Link to="/learn/exercises">{t.exercisesLink}</Link>
+              <Link to={learnPath("/lessons")}>{t.lessonsLink}</Link>,{" "}
+              <Link to={learnPath("/exercises")}>{t.exercisesLink}</Link>
               {t.and}
-              <Link to="/learn/vocabulary">{t.vocabularyLink}</Link>
+              <Link to={learnPath("/vocabulary")}>{t.vocabularyLink}</Link>
               {t.unavailableAfter}
             </p>
           ) : null}

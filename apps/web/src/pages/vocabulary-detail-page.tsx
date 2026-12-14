@@ -14,8 +14,9 @@ import { useVocabularyMedia } from "../hooks/use-media.js";
 import { useVocabulary, useVocabularyItem } from "../hooks/use-vocabulary.js";
 import { isNotFoundError } from "../services/api-error.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
 
-const VOCABULARY_HREF = "/learn/vocabulary";
+const VOCABULARY_HREF = learnPath("/vocabulary");
 const enc = encodeURIComponent;
 
 /** One labelled fact, shown only when the entry actually has it — a lesson never sees an empty "Plural:". */
@@ -167,7 +168,7 @@ export function VocabularyDetailPage() {
           {nextStep}
           <RelatedLesson vocabularyId={item.id} />
           <Link
-            to={`/learn/phonetics?language=${enc(item.languageId)}`}
+            to={`${learnPath()}/phonetics?language=${enc(item.languageId)}`}
             className="underline underline-offset-2"
           >
             {m.vocabulary.pronunciationGuide}

@@ -52,6 +52,7 @@ export const learn = {
     tryAgain: "Spróbuj ponownie",
   },
   catalog: {
+    title: "Program kursu",
     loadingLanguages: "Wczytywanie kursów…",
     languagesError: "Nie udało się wczytać kursów. Spróbuj ponownie.",
     loadingContent: "Wczytywanie treści…",

@@ -5,6 +5,7 @@ import { useCurrentUser } from "../../hooks/use-current-user.js";
 import { useLessons } from "../../hooks/use-lessons.js";
 import { DEMO_DAYS } from "./demo-lesson-page.js";
 import { Card, CheckList, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
+import { learnPath } from "../../course/courses.js";
 
 const t = m.marketing.challenge;
 
@@ -27,7 +28,7 @@ export function ChallengePage() {
     <div>
       <PageHero eyebrow={m.common.levels.a1} title={t.title} lead={t.lead}>
         {user && nextDay ? (
-          <PrimaryLink to={`/learn/lessons/${nextDay.lessonId}`}>
+          <PrimaryLink to={`${learnPath()}/lessons/${nextDay.lessonId}`}>
             {`${t.dayLabel} ${String(nextDay.day)}: ${nextDay.title}`}
           </PrimaryLink>
         ) : (
@@ -66,7 +67,7 @@ export function ChallengePage() {
                   <p className="mt-1 text-primary/80 dark:text-surface/80">{day.body}</p>
                   {user ? (
                     <Link
-                      to={`/learn/lessons/${day.lessonId}`}
+                      to={`${learnPath()}/lessons/${day.lessonId}`}
                       className="mt-3 inline-block font-bold underline underline-offset-2"
                     >
                       {t.dayOpen}

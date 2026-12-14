@@ -1,4 +1,4 @@
-import { skipToken, useQueries, useQuery } from "@tanstack/react-query";
+import { skipToken, useQuery } from "@tanstack/react-query";
 
 import { instructionFor } from "../course/courses.js";
 import { fetchVerb, fetchVerbTables } from "../services/verbs-api.js";
@@ -22,18 +22,5 @@ export function useVerb(verbId: string | undefined) {
     queryFn: verbId === undefined ? skipToken : () => fetchVerb(verbId),
     staleTime: STALE_MS,
     retry: 1,
-  });
-}
-
-/** The tables of several languages at once (same cache entries as `useVerbTables`), to find
- * which languages have verbs at all. */
-export function useVerbTablesOf(languageCodes: readonly string[]) {
-  return useQueries({
-    queries: languageCodes.map((code) => ({
-      queryKey: ["verbs", "list", code, instructionFor(code)],
-      queryFn: () => fetchVerbTables(code),
-      staleTime: STALE_MS,
-      retry: 1,
-    })),
   });
 }

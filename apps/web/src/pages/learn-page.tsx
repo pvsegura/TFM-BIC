@@ -1,13 +1,15 @@
 import type { ReactNode } from "react";
-import { useParams } from "react-router";
+import { Navigate, useParams } from "react-router";
 
 import { LoadError } from "../components/catalog-notices.js";
 import { ContentList } from "../components/content-list.js";
 import { LanguageLevelPicker } from "../components/language-level-picker.js";
 import { useContentList } from "../hooks/use-catalog.js";
 import { m } from "../i18n/index.js";
+import { learnPath } from "../course/courses.js";
+import { useCourse } from "../course/use-course.js";
 
-const languageHref = (code: string) => `/learn/${encodeURIComponent(code)}`;
+const languageHref = (code: string) => `${learnPath()}/${encodeURIComponent(code)}`;
 const levelHref = (code: string, id: string) => `${languageHref(code)}/${encodeURIComponent(id)}`;
 
 function ContentSection({ languageCode, levelId }: { languageCode: string; levelId: string }) {
@@ -30,7 +32,7 @@ function ContentSection({ languageCode, levelId }: { languageCode: string; level
       <ContentList
         items={contentQuery.data.items}
         getHref={(item) =>
-          `/learn/${encodeURIComponent(item.languageId)}/${encodeURIComponent(item.levelId)}/${encodeURIComponent(item.id)}`
+          `${learnPath()}/${encodeURIComponent(item.languageId)}/${encodeURIComponent(item.levelId)}/${encodeURIComponent(item.id)}`
         }
       />
     );
@@ -47,25 +49,25 @@ function ContentSection({ languageCode, levelId }: { languageCode: string; level
 }
 
 /**
- * The one page for choosing what to learn — language, then level, then the
- * content available there — for *every* language. The choice lives in the URL
- * (`/learn`, `/learn/:languageCode`, `/learn/:languageCode/:levelId`), so it is
- * linkable and needs no client state. Everything shown comes from the catalog
- * API; nothing here names a language. Public — the API is too — and only
- * `available` levels ever request content.
+ * The course's syllabus: its language's levels, then the content available in one of them. The
+ * choice lives in the URL (`<studyBase>/:languageCode/:levelId`), so it is linkable and needs no
+ * client state; the language in it is always the course's (`<studyBase>` alone, or another
+ * language, opens the course's own). Everything shown comes from the catalog API. Public — the API
+ * is too — and only `available` levels ever request content.
  */
 export function LearnPage() {
   const { languageCode, levelId } = useParams();
+  const language = useCourse().language;
+  if (languageCode !== language) return <Navigate to={languageHref(language)} replace />;
 
   return (
     <section aria-labelledby="learn-heading" className="mx-auto max-w-3xl py-8">
       <h1 id="learn-heading" className="text-2xl font-semibold">
-        Choose what to learn
+        {m.learn.catalog.title}
       </h1>
       <LanguageLevelPicker
         languageCode={languageCode}
         levelId={levelId}
-        getLanguageHref={languageHref}
         getLevelHref={levelHref}
         renderAvailableLevel={(code, id) => <ContentSection languageCode={code} levelId={id} />}
       />

@@ -2,6 +2,8 @@ import { createBrowserRouter, Navigate, type RouteObject } from "react-router";
 
 import { ProtectedRoute } from "./components/protected-route.js";
 import { RouteErrorFallback } from "./components/route-error-fallback.js";
+import { StudyBase } from "./components/study-base.js";
+import { COURSES } from "./course/courses.js";
 import { AdminRoute } from "./components/admin-route.js";
 import { TeacherRoute } from "./components/teacher-route.js";
 import { RootLayout } from "./layouts/root-layout.js";
@@ -266,15 +268,6 @@ const TEACHER_ROUTES: RouteObject[] = [
  * use the API under `/gamification`, so no page-vs-API path clash. */
 const APP_ROUTES = [
   { path: "dashboard", element: <DashboardPage /> },
-  ...LESSON_ROUTES,
-  ...EXERCISE_ROUTES,
-  ...VOCABULARY_ROUTES,
-  ...PHONETICS_ROUTES,
-  ...VIDEO_ROUTES,
-  ...GRAMMAR_ROUTES,
-  ...VERB_ROUTES,
-  ...COACH_ROUTES,
-  ...MEMORY_ROUTES,
   ...TEACHER_ROUTES,
   ...ADMIN_ROUTES,
   // M21: former Milestone-1 placeholders now lead somewhere real — progress lives on the dashboard,
@@ -292,6 +285,46 @@ const APP_ROUTES = [
   },
   { path: "settings", element: <Navigate to="/profile" replace /> },
 ];
+
+/** The study sections, written under `learn/`, that need a signed-in learner. */
+const SIGNED_IN_STUDY_ROUTES: RouteObject[] = [
+  ...LESSON_ROUTES,
+  ...EXERCISE_ROUTES,
+  ...VOCABULARY_ROUTES,
+  ...PHONETICS_ROUTES,
+  ...VIDEO_ROUTES,
+  ...GRAMMAR_ROUTES,
+  ...VERB_ROUTES,
+  ...COACH_ROUTES,
+  ...MEMORY_ROUTES,
+];
+
+/** Moves a study route written under `learn/` to a course's own study base (`/es/aprender`…). */
+function underBase(route: RouteObject, segment: string): RouteObject {
+  return route.path === undefined
+    ? route
+    : { ...route, path: route.path.replace(/^learn(?=\/|$)/, segment) };
+}
+
+/**
+ * Every course gets the same study sections under its own base (courses.json `studyBase`):
+ * `/learn/lessons` in one course, `/es/aprender/lessons` in the other (PLAN-DOS-CURSOS.md, fase 4).
+ */
+export const STUDY_ROUTES: RouteObject[] = [
+  ...new Set(COURSES.map((course) => course.studyBase)),
+].map((base) => {
+  const segment = base.slice(1);
+  return {
+    element: <StudyBase base={base} />,
+    children: [
+      ...LEARN_ROUTES.map((route) => underBase(route, segment)),
+      {
+        element: <ProtectedRoute />,
+        children: SIGNED_IN_STUDY_ROUTES.map((route) => underBase(route, segment)),
+      },
+    ],
+  };
+});
 
 export const routes: RouteObject[] = [
   {
@@ -317,7 +350,7 @@ export const routes: RouteObject[] = [
       },
       ...MARKETING_ROUTES,
       ...PUBLIC_ROUTES,
-      ...LEARN_ROUTES,
+      ...STUDY_ROUTES,
       {
         element: <ProtectedRoute />,
         children: APP_ROUTES,

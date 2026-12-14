@@ -1,6 +1,5 @@
 import type { GrammarTopicSummaryResponse } from "@verbysia/contracts";
 import { useState } from "react";
-import { useSearchParams } from "react-router";
 
 import { Link } from "../components/app-link.js";
 import { LoadError } from "../components/catalog-notices.js";
@@ -8,6 +7,7 @@ import { useLanguages } from "../hooks/use-catalog.js";
 import { useGrammarTopics } from "../hooks/use-grammar.js";
 import { m } from "../i18n/index.js";
 import { useCourse } from "../course/use-course.js";
+import { learnPath } from "../course/courses.js";
 
 const t = m.study.grammar;
 
@@ -30,14 +30,11 @@ function normalise(text: string): string {
  * here records progress. Every topic opens on its own page with its tables and examples.
  */
 export function GrammarPage() {
-  const [searchParams] = useSearchParams();
   const [filter, setFilter] = useState("");
   const languagesQuery = useLanguages();
   const languages = languagesQuery.data?.languages ?? [];
-  const course = useCourse();
-  const languageCode =
-    searchParams.get("language") ??
-    (languages.some((l) => l.code === course.language) ? course.language : languages[0]?.code);
+  // The course decides the language: no language choice inside a course (PLAN-DOS-CURSOS.md, fase 4).
+  const languageCode = useCourse().language;
   const language = languages.find((l) => l.code === languageCode);
   const topicsQuery = useGrammarTopics(languageCode);
 
@@ -50,24 +47,6 @@ export function GrammarPage() {
   return (
     <div className="mx-auto max-w-5xl py-8">
       <h1 className="font-display text-3xl font-bold tracking-tight">{t.title}</h1>
-      {languages.length > 1 ? (
-        <nav aria-label={t.languageNav} className="mt-3 flex flex-wrap gap-2">
-          {languages.map((l) => (
-            <Link
-              key={l.code}
-              to={`/learn/grammar?language=${enc(l.code)}`}
-              aria-current={l.code === languageCode ? "page" : undefined}
-              className={`rounded-full border px-3 py-1 text-sm ${
-                l.code === languageCode
-                  ? "border-accent bg-accent/15 font-semibold"
-                  : "border-primary/25 hover:border-accent dark:border-surface/25"
-              }`}
-            >
-              <span lang={l.code}>{l.name}</span>
-            </Link>
-          ))}
-        </nav>
-      ) : null}
       <p className="mt-2 max-w-2xl text-primary/75 dark:text-surface/75">
         {t.intro(language?.name ?? null)}
       </p>
@@ -109,7 +88,7 @@ export function GrammarPage() {
               {inShelf.map((topic) => (
                 <li key={topic.id}>
                   <Link
-                    to={`/learn/grammar/${enc(topic.id)}`}
+                    to={`${learnPath()}/grammar/${enc(topic.id)}`}
                     className="block h-full rounded-xl border border-primary/15 p-4 hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent dark:border-surface/15"
                   >
                     <span className="flex items-start justify-between gap-2">

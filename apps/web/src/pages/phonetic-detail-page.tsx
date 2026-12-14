@@ -8,8 +8,9 @@ import { PhoneticProgressBadge } from "../components/phonetic-progress-badge.js"
 import { usePhonetic, useRecordPhoneticViewOnOpen } from "../hooks/use-phonetics.js";
 import { m } from "../i18n/index.js";
 import { isNotFoundError } from "../services/api-error.js";
+import { learnPath } from "../course/courses.js";
 
-const PHONETICS_HREF = "/learn/phonetics";
+const PHONETICS_HREF = learnPath("/phonetics");
 const t = m.study.phonetics;
 
 /** One labelled fact, shown only when the representation actually has it — a sound never sees an

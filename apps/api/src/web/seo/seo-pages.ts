@@ -227,6 +227,12 @@ export const SPA_ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
  * Public SPA paths that are useful to people but not as search results; their shell carries
  * `noindex`. Signed-in areas are already kept out by robots.txt.
  */
+/**
+ * Under /es/, besides the listed Spanish pages: the Polish course's study sections (courses.json
+ * `studyBase` `/es/aprender`), served like /learn.
+ */
+export const SPANISH_SPA_SEGMENTS: ReadonlySet<string> = new Set(["aprender"]);
+
 export const NOINDEX_SEGMENTS: ReadonlySet<string> = new Set([
   "login",
   "register",
