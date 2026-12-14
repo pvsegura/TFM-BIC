@@ -1,4 +1,5 @@
 import {
+  type CourseId,
   MAX_NICKNAME_LENGTH,
   MAX_PROFILE_NAME_LENGTH,
   MIN_NICKNAME_LENGTH,
@@ -90,6 +91,7 @@ describe("DrizzleProfileRepository", () => {
       expect(Object.keys(profile ?? {}).sort()).toEqual(
         [
           "avatarId",
+          "courseId",
           "createdAt",
           "firstName",
           "lastName",
@@ -113,6 +115,7 @@ describe("DrizzleProfileRepository", () => {
         lastName: null,
         nickname: null,
         avatarId: null,
+        courseId: null,
       });
       expect(profile.createdAt).toBeInstanceOf(Date);
       expect(profile.updatedAt).toBeInstanceOf(Date);
@@ -382,5 +385,14 @@ describe("DrizzleProfileRepository", () => {
         handle.rawExecute(sql`INSERT INTO student_profiles (user_id) VALUES (${userId})`),
       ).resolves.toBeDefined();
     });
+  });
+  it("saves and reads the chosen course, leaving the other fields alone", async () => {
+    const userId = await handle.seedUser();
+    await repository.upsert(userId, { firstName: "Ana" });
+
+    const saved = await repository.upsert(userId, { courseId: "pl-es" as CourseId });
+
+    expect(saved).toMatchObject({ firstName: "Ana", courseId: "pl-es" });
+    expect((await repository.findByUserId(userId))?.courseId).toBe("pl-es");
   });
 });

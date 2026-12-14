@@ -15,6 +15,7 @@ function toStudentProfile(row: typeof studentProfiles.$inferSelect): StudentProf
     // since left the catalog degrades to "no avatar" instead of leaking an
     // unknown value to callers or failing the whole read.
     avatarId: row.avatarId !== null && isValidAvatarId(row.avatarId) ? row.avatarId : null,
+    courseId: row.courseId,
     createdAt: row.createdAt,
     updatedAt: row.updatedAt,
   };
@@ -32,7 +33,7 @@ export class DrizzleProfileRepository implements ProfileRepository {
   }
 
   async upsert(userId: string, patch: ProfilePatch): Promise<StudentProfile> {
-    // Explicit field-by-field mapping: only the four profile fields can ever
+    // Explicit field-by-field mapping: only the five profile fields can ever
     // reach the statement, and only the ones present in the patch (an
     // omitted field is left alone, an explicit `null` clears it).
     const changes: Partial<typeof studentProfiles.$inferInsert> = {};
@@ -47,6 +48,9 @@ export class DrizzleProfileRepository implements ProfileRepository {
     }
     if (patch.avatarId !== undefined) {
       changes.avatarId = patch.avatarId;
+    }
+    if (patch.courseId !== undefined) {
+      changes.courseId = patch.courseId;
     }
 
     // One atomic statement: two concurrent first-time saves cannot race into

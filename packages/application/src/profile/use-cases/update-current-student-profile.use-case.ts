@@ -1,5 +1,6 @@
 import {
   createAvatarId,
+  createCourseId,
   createNickname,
   createProfileName,
   type StudentProfile,
@@ -15,10 +16,11 @@ export interface UpdateCurrentStudentProfileInput {
   lastName?: string | null | undefined;
   nickname?: string | null | undefined;
   avatarId?: string | undefined;
+  courseId?: string | undefined;
 }
 
 /**
- * The input type carries only `userId` plus the four editable profile
+ * The input type carries only `userId` plus the five editable profile
  * fields — there is no `role`, `email` or any authentication field for a
  * route to accidentally forward from a request body (mass-assignment
  * prevention, see docs/security/security-baseline.md). Each field is mapped
@@ -32,7 +34,14 @@ export interface UpdateCurrentStudentProfileInput {
  * invalid field saves nothing.
  */
 export class UpdateCurrentStudentProfileUseCase {
-  constructor(private readonly profileRepository: ProfileRepository) {}
+  /**
+   * `offeredCourses`: the ids in content/courses.json. Without them no course can be saved (an
+   * unknown course is always rejected, never stored).
+   */
+  constructor(
+    private readonly profileRepository: ProfileRepository,
+    private readonly offeredCourses: ReadonlySet<string> = new Set(),
+  ) {}
 
   async execute(input: UpdateCurrentStudentProfileInput): Promise<StudentProfile> {
     const patch: ProfilePatch = {};
@@ -47,6 +56,9 @@ export class UpdateCurrentStudentProfileUseCase {
     }
     if (input.avatarId !== undefined) {
       patch.avatarId = createAvatarId(input.avatarId);
+    }
+    if (input.courseId !== undefined) {
+      patch.courseId = createCourseId(input.courseId, this.offeredCourses);
     }
 
     return this.profileRepository.upsert(input.userId, patch);

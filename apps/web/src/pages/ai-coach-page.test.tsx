@@ -98,8 +98,9 @@ describe("AiCoachPage", () => {
     // Not the tool's name: the learner reads what was consulted, not an internal identifier.
     expect(screen.getByText(/Sprawdzono: Twoją odpowiedź w tym ćwiczeniu/)).toBeInTheDocument();
     expect(screen.queryByText(/get_exercise_context/)).not.toBeInTheDocument();
+    // Without a language in the link, the coach works on the course's language (Spanish here).
     expect(send).toHaveBeenCalledWith(
-      expect.objectContaining({ message: "Why was my answer wrong?", languageCode: "pl" }),
+      expect.objectContaining({ message: "Why was my answer wrong?", languageCode: "es" }),
     );
   });
 

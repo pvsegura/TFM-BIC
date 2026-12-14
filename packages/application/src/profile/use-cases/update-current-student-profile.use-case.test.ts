@@ -1,5 +1,6 @@
 import {
   InvalidAvatarIdError,
+  InvalidCourseIdError,
   InvalidNicknameError,
   InvalidProfileNameError,
 } from "@verbysia/domain";
@@ -12,7 +13,10 @@ import { UpdateCurrentStudentProfileUseCase } from "./update-current-student-pro
 function setup() {
   const clock = new FixedClock(new Date("2026-01-01T00:00:00.000Z"));
   const profileRepository = new FakeProfileRepository(clock);
-  const useCase = new UpdateCurrentStudentProfileUseCase(profileRepository);
+  const useCase = new UpdateCurrentStudentProfileUseCase(
+    profileRepository,
+    new Set(["aa-bb", "bb-aa"]),
+  );
   return { clock, profileRepository, useCase };
 }
 
@@ -241,5 +245,25 @@ describe("UpdateCurrentStudentProfileUseCase", () => {
     const profile = await useCase.execute({ userId: "user-1" });
 
     expect(profile.firstName).toBe("Ana");
+  });
+
+  it("saves the course the student chose, and only an offered one", async () => {
+    const { useCase, profileRepository } = setup();
+
+    expect((await useCase.execute({ userId: "user-1", courseId: "aa-bb" })).courseId).toBe("aa-bb");
+    expect((await useCase.execute({ userId: "user-1", courseId: "bb-aa" })).courseId).toBe("bb-aa");
+    await expect(useCase.execute({ userId: "user-1", courseId: "cc-dd" })).rejects.toThrow(
+      InvalidCourseIdError,
+    );
+    expect((await profileRepository.findByUserId("user-1"))?.courseId).toBe("bb-aa");
+  });
+
+  it("rejects every course when none is offered", async () => {
+    const clock = new FixedClock(new Date("2026-01-01T00:00:00.000Z"));
+    const useCase = new UpdateCurrentStudentProfileUseCase(new FakeProfileRepository(clock));
+
+    await expect(useCase.execute({ userId: "user-1", courseId: "aa-bb" })).rejects.toThrow(
+      InvalidCourseIdError,
+    );
   });
 });

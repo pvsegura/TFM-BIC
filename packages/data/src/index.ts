@@ -29,6 +29,7 @@ export {
   loadGrammarReference,
   type LoadGrammarResult,
 } from "./content/load-grammar-reference.js";
+export { COURSES_FILE, loadCourses, type LoadCoursesResult } from "./content/load-courses.js";
 export {
   CatalogVerbRepository,
   loadVerbTables,

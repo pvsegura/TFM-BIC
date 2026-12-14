@@ -4,7 +4,8 @@ import { Outlet, useLocation, useMatches } from "react-router";
 import { Link } from "../components/app-link.js";
 
 import { ContactButtons, FloatingWhatsApp } from "../components/contact-links.js";
-import { LanguageSwitcher } from "../components/language-switcher.js";
+import { CourseSwitcher } from "../components/course-switcher.js";
+import { useCourseAccountSync } from "../course/use-course-account-sync.js";
 import { useCurrentUser } from "../hooks/use-current-user.js";
 import { useLogout } from "../hooks/use-logout.js";
 import { m } from "../i18n/index.js";
@@ -28,6 +29,7 @@ export function RootLayout() {
   const theme = useThemeStore((state) => state.theme);
   const toggleTheme = useThemeStore((state) => state.toggleTheme);
   const { data: currentUser } = useCurrentUser();
+  useCourseAccountSync(Boolean(currentUser));
   const logoutMutation = useLogout();
   const { pathname, hash } = useLocation();
 
@@ -176,7 +178,7 @@ export function RootLayout() {
               )}
             </ul>
 
-            <LanguageSwitcher />
+            <CourseSwitcher />
 
             <Button
               variant="secondary"

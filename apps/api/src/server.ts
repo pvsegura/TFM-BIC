@@ -206,7 +206,10 @@ export function buildServer(
     // Profile routes reuse auth's session resolution: identity always comes
     // from the authenticated session, never from the request.
     registerProfileRoutes(app, {
-      useCases: createProfileUseCases(profileDeps),
+      useCases: createProfileUseCases(
+        profileDeps,
+        new Set((contentDeps.courses ?? []).map((course) => course.id)),
+      ),
       resolveSession: authUseCases.resolveSession,
       env,
     });

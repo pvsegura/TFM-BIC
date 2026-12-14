@@ -1,6 +1,6 @@
 import { skipToken, useQuery } from "@tanstack/react-query";
 
-import { instructionFor } from "../services/course-choice.js";
+import { instructionFor } from "../course/courses.js";
 import { fetchGrammarTopic, fetchGrammarTopics } from "../services/grammar-api.js";
 
 /**

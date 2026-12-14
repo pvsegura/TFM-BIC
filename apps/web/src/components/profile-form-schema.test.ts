@@ -15,6 +15,7 @@ describe("toFormValues", () => {
         lastName: null,
         nickname: null,
         avatarId: null,
+        courseId: null,
         email: "a@example.com",
         role: "STUDENT",
       }),
@@ -28,6 +29,7 @@ describe("toFormValues", () => {
       lastName: "Kowalski",
       nickname: "lukas",
       avatarId: "avatar-02",
+      courseId: null,
       email: "a@example.com",
       role: "TEACHER",
     });

@@ -1,4 +1,4 @@
-import type { AvatarId, StudentProfile } from "@verbysia/domain";
+import type { AvatarId, CourseId, StudentProfile } from "@verbysia/domain";
 
 /**
  * The fields a student may change. Every field is optional: an omitted
@@ -13,6 +13,7 @@ export interface ProfilePatch {
   lastName?: string | null;
   nickname?: string | null;
   avatarId?: AvatarId;
+  courseId?: CourseId;
 }
 
 /**

@@ -2,6 +2,7 @@ import { formatContentReport } from "./content-report.js";
 import { DEFAULT_CONTENT_ROOT } from "./content-root.js";
 import { loadContentCatalog } from "./load-content-catalog.js";
 import { loadGrammarReference } from "./load-grammar-reference.js";
+import { loadCourses } from "./load-courses.js";
 import { loadVerbTables } from "./load-verb-tables.js";
 
 /**
@@ -32,6 +33,15 @@ if (result.ok) {
   } else {
     exitCode = 1;
     text += `\nVerb tables have ${String(verbs.issues.length)} problem(s):\n${verbs.issues
+      .map((issue) => `  ${issue.location}: ${issue.message}`)
+      .join("\n")}`;
+  }
+  const courses = await loadCourses(contentRoot, result.catalog);
+  if (courses.ok) {
+    text += `\nCourses are valid: ${String(courses.courses.length)} courses.`;
+  } else {
+    exitCode = 1;
+    text += `\nCourses have ${String(courses.issues.length)} problem(s):\n${courses.issues
       .map((issue) => `  ${issue.location}: ${issue.message}`)
       .join("\n")}`;
   }

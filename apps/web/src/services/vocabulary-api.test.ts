@@ -56,7 +56,7 @@ describe("fetchVocabulary", () => {
 
     expect(result.items[0]?.id).toBe("pl-dom");
     const { url, init } = lastCall();
-    expect(url).toBe("/vocabulary?language=pl&instruction=pl");
+    expect(url).toBe("/vocabulary?language=pl&instruction=es");
     expect(init.credentials).toBe("include");
     expect(init.headers).toMatchObject({ Accept: "application/json" });
   });
@@ -96,7 +96,7 @@ describe("fetchUserVocabulary", () => {
 
     await fetchUserVocabulary("pl");
 
-    expect(lastCall().url).toBe("/user-vocabulary?language=pl&instruction=pl");
+    expect(lastCall().url).toBe("/user-vocabulary?language=pl&instruction=es");
   });
 });
 
@@ -118,7 +118,7 @@ describe("fetchVocabularyCategories", () => {
     const result = await fetchVocabularyCategories("pl");
 
     expect(result.categories[0]?.id).toBe("food");
-    expect(lastCall().url).toBe("/vocabulary/categories?language=pl&instruction=pl");
+    expect(lastCall().url).toBe("/vocabulary/categories?language=pl&instruction=es");
   });
 });
 

@@ -6,7 +6,7 @@ import {
   fetchLanguageLevels,
   fetchLanguages,
 } from "../services/catalog-api.js";
-import { instructionFor } from "../services/course-choice.js";
+import { instructionFor } from "../course/courses.js";
 
 /**
  * Query-key root for the public language/content catalog. Unlike every other

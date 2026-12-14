@@ -1,7 +1,6 @@
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import type { CourseLanding } from "../../i18n/course-landings.js";
 import { POLISH_FOR_SPANISH_SPEAKERS } from "../../i18n/course-landings.js";
-import { chooseCourse } from "../../services/course-choice.js";
 import { Card, CheckList, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
 
 /**
@@ -11,19 +10,15 @@ import { Card, CheckList, PageHero, PrimaryLink, SecondaryLink, Section } from "
  */
 export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
   useDocumentMeta(landing.metaTitle, landing.metaDescription);
-  const choose = () => chooseCourse(landing.language, landing.instruction);
 
   return (
     <div lang={landing.instruction} className="pb-10">
       <PageHero eyebrow={landing.eyebrow} title={landing.title} lead={landing.lead}>
-        <span onClickCapture={choose}>
-          <PrimaryLink to="/register">{landing.primaryCta}</PrimaryLink>
-        </span>
-        <span onClickCapture={choose}>
-          <SecondaryLink to={`/learn/${encodeURIComponent(landing.language)}`}>
-            {landing.secondaryCta}
-          </SecondaryLink>
-        </span>
+        {/* The page's /es/ prefix already made this the visitor's course (course/courses.ts). */}
+        <PrimaryLink to="/register">{landing.primaryCta}</PrimaryLink>
+        <SecondaryLink to={`/learn/${encodeURIComponent(landing.language)}`}>
+          {landing.secondaryCta}
+        </SecondaryLink>
       </PageHero>
       <p className="-mt-6 mb-4 text-sm font-bold text-primary/70 dark:text-surface/70">
         {landing.trust}
@@ -76,9 +71,7 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
       </Section>
 
       <Section id="landing-final" title={landing.finalTitle} lead={landing.finalLead}>
-        <span onClickCapture={choose}>
-          <PrimaryLink to="/register">{landing.primaryCta}</PrimaryLink>
-        </span>
+        <PrimaryLink to="/register">{landing.primaryCta}</PrimaryLink>
       </Section>
     </div>
   );

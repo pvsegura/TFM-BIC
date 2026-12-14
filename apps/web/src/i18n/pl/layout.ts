@@ -35,6 +35,7 @@ export const layout = {
   profile: "Profil",
   logout: "Wyloguj się",
   themeToggleLabel: "Przełącz tryb ciemny",
+  coursesLabel: "Kursy / Cursos",
   themeDark: "Tryb ciemny",
   themeLight: "Tryb jasny",
   footerGroups: [

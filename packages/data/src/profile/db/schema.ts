@@ -35,6 +35,9 @@ export const studentProfiles = pgTable(
     lastName: text("last_name"),
     nickname: text("nickname"),
     avatarId: text("avatar_id"),
+    // The course the student last chose. Unconstrained text like avatar_id: the offered courses are
+    // content (content/courses.json), validated server-side, so adding a course needs no migration.
+    courseId: text("course_id"),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },

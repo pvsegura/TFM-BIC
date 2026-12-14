@@ -1,6 +1,6 @@
 import { skipToken, useQueries, useQuery } from "@tanstack/react-query";
 
-import { instructionFor } from "../services/course-choice.js";
+import { instructionFor } from "../course/courses.js";
 import { fetchVerb, fetchVerbTables } from "../services/verbs-api.js";
 
 /** Verb tables are public, read-only content that changes only with a deploy: cached a while. */

@@ -55,7 +55,7 @@ export class SqlPersonalDataReadModel implements PersonalDataReadModel {
           return null;
         }
         const [profile] = await rows(sql`
-          SELECT first_name, last_name, nickname, avatar_id, created_at, updated_at
+          SELECT first_name, last_name, nickname, avatar_id, course_id, created_at, updated_at
           FROM student_profiles WHERE user_id = ${id}`);
         const lessons = await rows(sql`
           SELECT lesson_id, status, started_at, completed_at, updated_at
@@ -102,6 +102,7 @@ export class SqlPersonalDataReadModel implements PersonalDataReadModel {
                   lastName: textOrNull(profile.last_name),
                   nickname: textOrNull(profile.nickname),
                   avatarId: textOrNull(profile.avatar_id),
+                  courseId: textOrNull(profile.course_id),
                   createdAt: date(profile.created_at),
                   updatedAt: date(profile.updated_at),
                 },

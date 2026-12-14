@@ -31,6 +31,7 @@ export class FakeProfileRepository implements ProfileRepository {
       lastName: patch.lastName === undefined ? (existing?.lastName ?? null) : patch.lastName,
       nickname: patch.nickname === undefined ? (existing?.nickname ?? null) : patch.nickname,
       avatarId: patch.avatarId ?? existing?.avatarId ?? null,
+      courseId: patch.courseId ?? existing?.courseId ?? null,
       createdAt: existing?.createdAt ?? now,
       updatedAt: now,
     };

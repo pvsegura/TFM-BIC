@@ -91,6 +91,15 @@ Cada fase se puede desplegar sola y deja la web funcionando.
 - `useCourse()` en la web, derivado de la URL; el idioma de interfaz pasa a depender del curso.
 - Campo `course` en el perfil del usuario (migración) y endpoint para guardarlo al elegir.
 
+**Hecho (2026-12-14).** `content/courses.json` (validado por `pnpm content:validate`: cada contenido pertenece a
+un curso, un único curso en la raíz); `Course` y `validateCourses` en el dominio; la web empaqueta el fichero y
+resuelve el curso con `course/courses.ts` (prefijo de URL → curso recordado en el navegador → curso raíz); el idioma
+de interfaz es el de las explicaciones del curso; las banderas de la cabecera pasan a ser el selector de curso
+(recarga la web en el otro curso); `student_profiles.course_id` (migración `0001_add_course_id`) se guarda con
+`PATCH /profile { courseId }`, y al entrar con sesión la página sigue al curso de la cuenta salvo que la URL lo
+fije. `/es` redirige a `/es/curso-de-polaco` hasta la fase 3. Las secciones de estudio abren por defecto el idioma
+del curso; sus selectores de idioma se quitan en la fase 4.
+
 ### Fase 3: portada y navegación
 
 - `/` = portada de elección con dos puertas (texto bilingüe, sin depender del idioma de interfaz). Si el usuario

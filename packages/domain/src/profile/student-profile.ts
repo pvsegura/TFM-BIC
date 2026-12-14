@@ -12,6 +12,8 @@ export interface StudentProfile {
   readonly lastName: string | null;
   readonly nickname: string | null;
   readonly avatarId: AvatarId | null;
+  /** The course the student last chose (an id from content/courses.json), or null before any choice. */
+  readonly courseId: string | null;
   readonly createdAt: Date;
   readonly updatedAt: Date;
 }

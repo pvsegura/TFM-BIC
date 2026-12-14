@@ -28,6 +28,7 @@ export interface PersonalDataRecords {
     readonly lastName: string | null;
     readonly nickname: string | null;
     readonly avatarId: string | null;
+    readonly courseId: string | null;
     readonly createdAt: Date;
     readonly updatedAt: Date;
   } | null;

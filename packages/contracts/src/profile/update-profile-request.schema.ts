@@ -7,6 +7,7 @@ import {
 } from "@verbysia/domain";
 import { z } from "zod";
 
+import { courseIdSchema } from "../content/course-file.schema.js";
 import { avatarIdSchema } from "./avatar-catalog.schema.js";
 
 const NAME_MESSAGE = `Enter 1–${MAX_PROFILE_NAME_LENGTH} characters, without line breaks or control characters.`;
@@ -50,6 +51,8 @@ export const updateProfileRequestSchema = z
     lastName: nameField,
     nickname: nicknameField,
     avatarId: avatarIdSchema.optional(),
+    /** The course the student is following (switching course saves it). */
+    courseId: courseIdSchema.optional(),
   })
   .strict();
 

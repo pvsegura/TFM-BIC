@@ -6,6 +6,7 @@ import type {
   PhoneticContentRepository,
   VocabularyRepository,
 } from "@verbysia/application";
+import type { Course } from "@verbysia/domain";
 
 import { CatalogContentRepository } from "./catalog-content-repository.js";
 import { CatalogExerciseRepository } from "./catalog-exercise-repository.js";
@@ -14,6 +15,7 @@ import { CatalogVocabularyRepository } from "./catalog-vocabulary-repository.js"
 import { ContentValidationError } from "./content-validation.error.js";
 import { DEFAULT_CONTENT_ROOT } from "./content-root.js";
 import { loadContentCatalog } from "./load-content-catalog.js";
+import { loadCourses } from "./load-courses.js";
 import { CatalogGrammarRepository, loadGrammarReference } from "./load-grammar-reference.js";
 import { CatalogVerbRepository, loadVerbTables } from "./load-verb-tables.js";
 
@@ -26,6 +28,8 @@ export interface ContentRepositories {
   grammarRepository: GrammarReferenceRepository;
   /** The verb tables, checked against the same catalog. */
   verbRepository: VerbTableRepository;
+  /** The courses offered (content/courses.json), checked against the same catalog. */
+  courses: readonly Course[];
 }
 
 /**
@@ -53,6 +57,10 @@ export async function loadContentRepositories(
   if (!verbs.ok) {
     throw new ContentValidationError(verbs.issues);
   }
+  const courses = await loadCourses(contentRoot, result.catalog);
+  if (!courses.ok) {
+    throw new ContentValidationError(courses.issues);
+  }
   return {
     contentRepository: new CatalogContentRepository(result.catalog),
     exerciseRepository: new CatalogExerciseRepository(result.catalog),
@@ -60,5 +68,6 @@ export async function loadContentRepositories(
     phoneticRepository: new CatalogPhoneticRepository(result.catalog),
     grammarRepository: new CatalogGrammarRepository(grammar.topics),
     verbRepository: new CatalogVerbRepository(verbs.tables),
+    courses: courses.courses,
   };
 }

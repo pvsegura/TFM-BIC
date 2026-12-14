@@ -1,6 +1,18 @@
 export { createLanguageId, isValidLanguageId, type LanguageId } from "./language/language-id.js";
 export { InvalidLanguageIdError } from "./language/invalid-language-id.error.js";
 
+// Courses (2026-12): a language taught through another; the context of the whole site.
+export {
+  courseForPath,
+  courseIdOf,
+  isValidCourseId,
+  validateCourses,
+  type Course,
+  type CourseId,
+} from "./course/course.js";
+export { createCourseId } from "./course/course-selection.js";
+export { InvalidCourseIdError } from "./course/errors/invalid-course-id.error.js";
+
 // Languages & Content (M5) — see docs/architecture/content-architecture.md.
 export {
   isValidLocaleForLanguage,

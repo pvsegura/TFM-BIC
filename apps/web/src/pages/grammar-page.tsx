@@ -7,6 +7,7 @@ import { LoadError } from "../components/catalog-notices.js";
 import { useLanguages } from "../hooks/use-catalog.js";
 import { useGrammarTopics } from "../hooks/use-grammar.js";
 import { m } from "../i18n/index.js";
+import { useCourse } from "../course/use-course.js";
 
 const t = m.study.grammar;
 
@@ -33,7 +34,10 @@ export function GrammarPage() {
   const [filter, setFilter] = useState("");
   const languagesQuery = useLanguages();
   const languages = languagesQuery.data?.languages ?? [];
-  const languageCode = searchParams.get("language") ?? languages[0]?.code;
+  const course = useCourse();
+  const languageCode =
+    searchParams.get("language") ??
+    (languages.some((l) => l.code === course.language) ? course.language : languages[0]?.code);
   const language = languages.find((l) => l.code === languageCode);
   const topicsQuery = useGrammarTopics(languageCode);
 

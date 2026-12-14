@@ -7,6 +7,7 @@ import { LoadError } from "../components/catalog-notices.js";
 import { useLanguages } from "../hooks/use-catalog.js";
 import { useVerb, useVerbTables, useVerbTablesOf } from "../hooks/use-verbs.js";
 import { m } from "../i18n/index.js";
+import { useCourse } from "../course/use-course.js";
 
 const t = m.study.verbs;
 
@@ -35,12 +36,14 @@ export function VerbsPage() {
   const [tableFilter, setTableFilter] = useState<string | null>(null);
   const languagesQuery = useLanguages();
   const languages = languagesQuery.data?.languages ?? [];
-  // Only languages that have verb tables are offered; the first of them opens by default.
+  // Only languages that have verb tables are offered; the course's own language opens by default.
+  const course = useCourse();
   const perLanguage = useVerbTablesOf(languages.map((l) => l.code));
   const withVerbs = languages.filter((_, i) => (perLanguage[i]?.data?.tables.length ?? 0) > 0);
   const settled = perLanguage.every((q) => !q.isPending);
   const languageCode =
     searchParams.get("language") ??
+    withVerbs.find((l) => l.code === course.language)?.code ??
     withVerbs[0]?.code ??
     (settled ? languages[0]?.code : undefined);
   const language = languages.find((l) => l.code === languageCode);

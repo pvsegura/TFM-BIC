@@ -14,6 +14,7 @@ const PROFILE = {
   lastName: null,
   nickname: null,
   avatarId: null,
+  courseId: null,
   email: "ana@example.com",
   role: "STUDENT",
 } as const;

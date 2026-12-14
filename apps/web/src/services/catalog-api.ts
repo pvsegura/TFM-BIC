@@ -10,7 +10,7 @@ import {
 } from "@verbysia/contracts";
 
 import { requestPublicJson } from "./api-request.js";
-import { instructionFor } from "./course-choice.js";
+import { instructionFor } from "../course/courses.js";
 
 /**
  * Language and content discovery is public and read-only, so — unlike the

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "courses": [
+    {
+      "id": "es-pl",
+      "language": "es",
+      "instruction": "pl",
+      "pathPrefix": "",
+      "name": "Hiszpański dla Polaków",
+      "description": "Kurs główny Verbysii — metoda PUENTE, wyjaśnienia po polsku, podręcznik i zeszyt ćwiczeń."
+    },
+    {
+      "id": "pl-es",
+      "language": "pl",
+      "instruction": "es",
+      "pathPrefix": "/es",
+      "name": "Polaco para hispanohablantes",
+      "description": "Método PUENTE, explicaciones en español, libro y cuaderno de ejercicios. En construcción: nuevas lecciones cada semana.",
+      "landing": { "path": "/es/curso-de-polaco", "label": "Más sobre el curso" }
+    }
+  ]
+}

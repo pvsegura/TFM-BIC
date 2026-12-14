@@ -16,7 +16,7 @@ import {
   updateVocabularyStatus,
   type VocabularyFilters,
 } from "../services/vocabulary-api.js";
-import { instructionFor } from "../services/course-choice.js";
+import { instructionFor } from "../course/courses.js";
 import { endSessionIfUnauthorized } from "./session-cache.js";
 import { useUserScopedQuery } from "./use-user-scoped-query.js";
 import { useSingleFlight } from "./use-single-flight.js";

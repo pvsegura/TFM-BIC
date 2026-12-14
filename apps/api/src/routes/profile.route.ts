@@ -22,7 +22,7 @@ const INVALID_BODY_MESSAGE = "Invalid request body.";
  * before it is parsed — Fastify's 1 MB default is far more than this needs. */
 const PATCH_BODY_LIMIT_BYTES = 4 * 1024;
 
-const FIELD_KEYS = ["firstName", "lastName", "nickname", "avatarId"] as const;
+const FIELD_KEYS = ["firstName", "lastName", "nickname", "avatarId", "courseId"] as const;
 type FieldKey = (typeof FIELD_KEYS)[number];
 
 function isFieldKey(key: unknown): key is FieldKey {
@@ -59,6 +59,7 @@ function toProfileResponse(user: User, profile: StudentProfile | null): ProfileR
     lastName: profile?.lastName ?? null,
     nickname: profile?.nickname ?? null,
     avatarId: profile?.avatarId ?? null,
+    courseId: profile?.courseId ?? null,
     email: user.email,
     role: user.role,
   });
@@ -118,13 +119,14 @@ export function registerProfileRoutes(
       try {
         // Fields are mapped one by one — nothing from the body is spread onto
         // the input, and `userId` can only be the session's.
-        const { firstName, lastName, nickname, avatarId } = parsed.data;
+        const { firstName, lastName, nickname, avatarId, courseId } = parsed.data;
         const profile = await useCases.updateCurrentProfile.execute({
           userId: user.id,
           firstName,
           lastName,
           nickname,
           avatarId,
+          courseId,
         });
         return toProfileResponse(user, profile);
       } catch (error) {

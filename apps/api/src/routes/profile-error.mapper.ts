@@ -1,5 +1,6 @@
 import {
   InvalidAvatarIdError,
+  InvalidCourseIdError,
   InvalidNicknameError,
   InvalidProfileNameError,
 } from "@verbysia/domain";
@@ -21,7 +22,8 @@ export function mapProfileError(error: unknown): MappedProfileError {
   if (
     error instanceof InvalidProfileNameError ||
     error instanceof InvalidNicknameError ||
-    error instanceof InvalidAvatarIdError
+    error instanceof InvalidAvatarIdError ||
+    error instanceof InvalidCourseIdError
   ) {
     return { statusCode: 400, body: { error: "Invalid profile data." } };
   }

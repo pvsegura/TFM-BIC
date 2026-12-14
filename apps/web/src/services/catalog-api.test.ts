@@ -90,7 +90,7 @@ describe("catalog API client", () => {
 
     expect(result.items).toHaveLength(1);
     expect(vi.mocked(fetch).mock.calls[0]?.[0]).toBe(
-      "/content?language=pl&level=a1&instruction=pl",
+      "/content?language=pl&level=a1&instruction=es",
     );
   });
 

@@ -119,6 +119,7 @@ describe("GET /profile", () => {
       lastName: null,
       nickname: null,
       avatarId: null,
+      courseId: null,
       email: "ana@example.com",
       role: "STUDENT",
     });
@@ -142,6 +143,7 @@ describe("GET /profile", () => {
       lastName: "Kowalski",
       nickname: "lukas",
       avatarId: "avatar-02",
+      courseId: null,
       email: "ana@example.com",
       role: "STUDENT",
     });
@@ -167,7 +169,16 @@ describe("GET /profile", () => {
     const response = await getProfile(built, cookie);
 
     expect(Object.keys(response.json<object>()).sort()).toEqual(
-      ["avatarId", "email", "firstName", "lastName", "nickname", "role", "userId"].sort(),
+      [
+        "avatarId",
+        "courseId",
+        "email",
+        "firstName",
+        "lastName",
+        "nickname",
+        "role",
+        "userId",
+      ].sort(),
     );
     expect(response.body).not.toMatch(/password|hash|token|createdAt|updatedAt/i);
   });
@@ -285,6 +296,7 @@ describe("PATCH /profile", () => {
         lastName: "García",
         nickname: "anita",
         avatarId: "avatar-04",
+        courseId: null,
         email: "ana@example.com",
         role: "STUDENT",
       });
@@ -659,9 +671,44 @@ describe("PATCH /profile", () => {
       const response = await patchProfile(built, cookie, { firstName: "Ana" });
 
       expect(Object.keys(response.json<object>()).sort()).toEqual(
-        ["avatarId", "email", "firstName", "lastName", "nickname", "role", "userId"].sort(),
+        [
+          "avatarId",
+          "courseId",
+          "email",
+          "firstName",
+          "lastName",
+          "nickname",
+          "role",
+          "userId",
+        ].sort(),
       );
       expect(response.body).not.toMatch(/password|hash|token|createdAt|updatedAt/i);
     });
+  });
+});
+
+describe("PATCH /profile: the chosen course", () => {
+  it("saves an offered course and returns it", async () => {
+    const built = build();
+    const { cookie } = await signIn(built, "ana@example.com");
+
+    const response = await patchProfile(built, cookie, { courseId: "yy-xx" });
+
+    expect(response.statusCode).toBe(200);
+    expect(response.json<ProfileResponse>().courseId).toBe("yy-xx");
+    expect((await getProfile(built, cookie)).json<ProfileResponse>().courseId).toBe("yy-xx");
+  });
+
+  it("refuses a course that is not offered, saving nothing", async () => {
+    const built = build();
+    const { cookie } = await signIn(built, "ana@example.com");
+
+    const unknown = await patchProfile(built, cookie, { courseId: "zz-xx" });
+    const malformed = await patchProfile(built, cookie, { courseId: "../etc" });
+
+    expect(unknown.statusCode).toBe(400);
+    expect(unknown.body).not.toContain("zz-xx");
+    expect(malformed.statusCode).toBe(400);
+    expect(built.profileRepository.upsertCalls).toBe(0);
   });
 });

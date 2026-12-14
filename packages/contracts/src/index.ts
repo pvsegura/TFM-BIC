@@ -38,6 +38,13 @@ export {
 } from "./content/language-file.schema.js";
 export { contentFileSchema, type ContentFile } from "./content/content-file.schema.js";
 export {
+  courseEntrySchema,
+  courseFileSchema,
+  courseIdSchema,
+  type CourseEntry,
+  type CourseFile,
+} from "./content/course-file.schema.js";
+export {
   catalogErrorResponseSchema,
   contentIdParamSchema,
   contentListQuerySchema,

@@ -44,6 +44,7 @@ export interface PersonalDataExport {
     lastName: string | null;
     nickname: string | null;
     avatarId: string | null;
+    courseId: string | null;
     createdAt: Iso;
     updatedAt: Iso;
   } | null;
@@ -126,6 +127,7 @@ function toExport(records: PersonalDataRecords, generatedAt: Date): PersonalData
             lastName: profile.lastName,
             nickname: profile.nickname,
             avatarId: profile.avatarId,
+            courseId: profile.courseId,
             createdAt: iso(profile.createdAt),
             updatedAt: iso(profile.updatedAt),
           },

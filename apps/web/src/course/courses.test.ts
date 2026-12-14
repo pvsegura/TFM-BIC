@@ -1,0 +1,87 @@
+import { afterEach, describe, expect, it } from "vitest";
+
+import {
+  ACTIVE_COURSE,
+  COURSES,
+  type Course,
+  courseHome,
+  coursePrefixing,
+  instructionFor,
+  rememberCourse,
+  rememberedCourse,
+  resolveCourse,
+} from "./courses.js";
+
+const ROOT: Course = {
+  id: "aa-bb",
+  language: "aa",
+  instruction: "bb",
+  pathPrefix: "",
+  name: "Aa",
+  description: "Aa course.",
+} as Course;
+const PREFIXED: Course = {
+  ...ROOT,
+  id: "bb-aa",
+  language: "bb",
+  instruction: "aa",
+  pathPrefix: "/aa",
+} as Course;
+const FICTIONAL = [ROOT, PREFIXED];
+
+afterEach(() => {
+  localStorage.clear();
+});
+
+describe("the shipped courses", () => {
+  it("are Spanish for Polish speakers at the root and Polish for Spanish speakers under /es", () => {
+    expect(COURSES.map(({ id, pathPrefix }) => [id, pathPrefix])).toEqual([
+      ["es-pl", ""],
+      ["pl-es", "/es"],
+    ]);
+  });
+
+  it("put a page at the root in the root course, with nothing remembered", () => {
+    expect(ACTIVE_COURSE.id).toBe("es-pl");
+  });
+
+  it("give content its course's learner language", () => {
+    expect(instructionFor("es")).toBe("pl");
+    expect(instructionFor("pl")).toBe("es");
+  });
+});
+
+describe("resolveCourse", () => {
+  it("takes the course from the URL prefix first, and remembers it", () => {
+    expect(resolveCourse(FICTIONAL, "/aa/lessons")).toEqual({ course: PREFIXED, source: "path" });
+    expect(rememberedCourse(FICTIONAL)).toBe(PREFIXED);
+  });
+
+  it("uses the remembered course on a page without a prefix", () => {
+    rememberCourse("bb-aa");
+    expect(resolveCourse(FICTIONAL, "/learn")).toEqual({ course: PREFIXED, source: "remembered" });
+  });
+
+  it("falls back to the root course", () => {
+    expect(resolveCourse(FICTIONAL, "/learn")).toEqual({ course: ROOT, source: "default" });
+  });
+
+  it("maps the interface language remembered before courses existed to the course taught in it", () => {
+    localStorage.setItem("verbysia-interface-language", "aa");
+    expect(rememberedCourse(FICTIONAL)).toBe(PREFIXED);
+  });
+
+  it("ignores a remembered course that is no longer offered", () => {
+    rememberCourse("zz-yy");
+    expect(resolveCourse(FICTIONAL, "/")).toEqual({ course: ROOT, source: "default" });
+  });
+});
+
+describe("coursePrefixing and courseHome", () => {
+  it("match whole path segments only", () => {
+    expect(coursePrefixing(FICTIONAL, "/aa")).toBe(PREFIXED);
+    expect(coursePrefixing(FICTIONAL, "/aardvark")).toBeUndefined();
+    expect(courseHome(ROOT)).toBe("/");
+    expect(courseHome(PREFIXED)).toBe("/aa");
+  });
+});

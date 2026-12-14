@@ -1,3 +1,4 @@
+import type { CourseId, LanguageId } from "@verbysia/domain";
 import {
   createDefaultAchievementRegistry,
   createDefaultExerciseTypeRegistry,
@@ -103,6 +104,21 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
     exerciseRepository,
     vocabularyRepository,
     phoneticRepository,
+    // Two fictional courses: the profile can save only these.
+    courses: [
+      {
+        id: "xx-yy" as CourseId,
+        language: "xx" as LanguageId,
+        instruction: "yy" as LanguageId,
+        pathPrefix: "",
+      },
+      {
+        id: "yy-xx" as CourseId,
+        language: "yy" as LanguageId,
+        instruction: "xx" as LanguageId,
+        pathPrefix: "/xx",
+      },
+    ],
   };
 
   const lessonProgressRepository = new FakeLessonProgressRepository();

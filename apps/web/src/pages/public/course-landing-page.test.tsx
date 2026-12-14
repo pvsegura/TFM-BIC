@@ -1,9 +1,8 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 
 import { POLISH_FOR_SPANISH_SPEAKERS as landing } from "../../i18n/course-landings.js";
-import { instructionFor } from "../../services/course-choice.js";
 import { SpainLandingPage } from "./course-landing-page.js";
 
 function renderPage() {
@@ -40,14 +39,12 @@ describe("SpainLandingPage (/es/curso-de-polaco)", () => {
     }
   });
 
-  it("leads to sign-up and to the Polish course syllabus, remembering the Spanish-taught course", () => {
+  it("leads to sign-up and to the Polish course syllabus", () => {
     renderPage();
     const signUp = screen.getAllByRole("link", { name: landing.primaryCta });
     const syllabus = screen.getByRole("link", { name: landing.secondaryCta });
 
     expect(signUp[0]).toHaveAttribute("href", "/register");
     expect(syllabus).toHaveAttribute("href", "/learn/pl");
-    fireEvent.click(syllabus);
-    expect(instructionFor("pl")).toBe("es");
   });
 });

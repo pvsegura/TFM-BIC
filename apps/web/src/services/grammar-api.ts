@@ -6,7 +6,7 @@ import {
 } from "@verbysia/contracts";
 
 import { requestJson } from "./api-request.js";
-import { instructionFor } from "./course-choice.js";
+import { instructionFor } from "../course/courses.js";
 
 const enc = encodeURIComponent;
 

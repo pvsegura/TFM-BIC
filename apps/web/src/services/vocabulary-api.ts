@@ -11,7 +11,7 @@ import {
 } from "@verbysia/contracts";
 
 import { requestJson } from "./api-request.js";
-import { instructionFor } from "./course-choice.js";
+import { instructionFor } from "../course/courses.js";
 
 /**
  * Vocabulary is per-student, so — like lessons and exercises — every request carries the session

@@ -14,6 +14,7 @@ import { useLanguages } from "../hooks/use-catalog.js";
 import { useCoachConversation, useCoachStatus } from "../hooks/use-coach.js";
 import type { CoachMode } from "../services/coach-api.js";
 import { m } from "../i18n/index.js";
+import { useCourse } from "../course/use-course.js";
 
 /**
  * The AI Coach (M23, ADR-034).
@@ -139,8 +140,10 @@ export function AiCoachPage() {
   const requestedLanguage = searchParams.get("language") ?? undefined;
   const context = useMemo(() => contextFrom(searchParams), [searchParams]);
 
-  // The language comes from the link, or the first language the catalog offers — never hard-coded.
-  const languageCode = requestedLanguage ?? languagesQuery.data?.languages[0]?.code ?? undefined;
+  // The language comes from the link, or the course the page belongs to — never hard-coded.
+  const course = useCourse();
+  const languageCode =
+    requestedLanguage ?? (languagesQuery.isSuccess ? course.language : undefined);
 
   const statusQuery = useCoachStatus(languageCode);
   const [mode, setMode] = useState<CoachMode>(() => modeFor(context));

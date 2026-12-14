@@ -8,6 +8,7 @@ const complete = {
   lastName: "Kowalski",
   nickname: "lukas",
   avatarId: "avatar-02",
+  courseId: "es-pl",
   email: "lukas@example.com",
   role: "STUDENT",
 };
@@ -24,6 +25,7 @@ describe("profileResponseSchema", () => {
       lastName: null,
       nickname: null,
       avatarId: null,
+      courseId: null,
     };
     expect(profileResponseSchema.parse(empty)).toEqual(empty);
   });

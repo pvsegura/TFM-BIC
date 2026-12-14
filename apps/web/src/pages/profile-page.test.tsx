@@ -18,6 +18,7 @@ const SAVED: ProfileResponse = {
   lastName: "García",
   nickname: "anita",
   avatarId: "avatar-02",
+  courseId: null,
   email: "ana@example.com",
   role: "STUDENT",
 };

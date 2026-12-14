@@ -1,14 +1,11 @@
 /**
  * Interface texts (Verbysia). Every user-facing string lives in a typed message catalog, never
- * inline in components. Polish is the default interface language; Spanish is
- * available from the flag switcher in the header. Each catalog has the same `Messages` shape
- * (the compiler lists every missing key).
- *
- * The chosen language is a per-browser convenience kept in localStorage and applied by reloading
- * the page, so every module reads one fixed catalog. Course content (the lessons for Polish
- * speakers) comes from the content files and is not affected by this choice.
+ * inline in components. Each catalog has the same `Messages` shape (the compiler lists every
+ * missing key). The catalog is the one of the page's course (its instruction language), fixed for
+ * the page load: switching course reloads the page.
  */
 
+import { ACTIVE_COURSE } from "../course/courses.js";
 import { LEGAL_DOCUMENTS, type LegalDocuments } from "./legal/index.js";
 import { es } from "./es/index.js";
 import { pl, type Messages } from "./pl/index.js";
@@ -22,7 +19,6 @@ export const INTERFACE_LANGUAGES = [
 export type InterfaceLanguage = (typeof INTERFACE_LANGUAGES)[number]["code"];
 
 const CATALOGS: Record<InterfaceLanguage, Messages> = { pl, es };
-const STORAGE_KEY = "verbysia-interface-language";
 const DEFAULT_LANGUAGE: InterfaceLanguage = "pl";
 
 function isInterfaceLanguage(value: unknown): value is InterfaceLanguage {
@@ -30,35 +26,12 @@ function isInterfaceLanguage(value: unknown): value is InterfaceLanguage {
 }
 
 /**
- * Pages written for one market live under that language's prefix (/es/…, the Spanish pages for
- * Spain) and always show the interface in it — that is how a search result in Spanish opens in
- * Spanish. The choice is remembered, so the rest of the visit stays in that language.
+ * The interface speaks the learner's language: the instruction language of the page's course
+ * (see course/courses.ts). There is no separate language switch — changing course changes it.
  */
-function pathLanguage(): InterfaceLanguage | undefined {
-  const path = globalThis.location?.pathname ?? "";
-  const prefix = path.split("/")[1];
-  return prefix !== "pl" && isInterfaceLanguage(prefix) ? prefix : undefined;
-}
-
-function storedLanguage(): InterfaceLanguage {
-  const fromPath = pathLanguage();
-  if (fromPath) {
-    try {
-      globalThis.localStorage?.setItem(STORAGE_KEY, fromPath);
-    } catch {
-      // Storage blocked: the page still shows in its language.
-    }
-    return fromPath;
-  }
-  try {
-    const value = globalThis.localStorage?.getItem(STORAGE_KEY);
-    return isInterfaceLanguage(value) ? value : DEFAULT_LANGUAGE;
-  } catch {
-    return DEFAULT_LANGUAGE;
-  }
-}
-
-export const LANGUAGE: InterfaceLanguage = storedLanguage();
+export const LANGUAGE: InterfaceLanguage = isInterfaceLanguage(ACTIVE_COURSE.instruction)
+  ? ACTIVE_COURSE.instruction
+  : DEFAULT_LANGUAGE;
 export const LOCALE: string =
   INTERFACE_LANGUAGES.find((language) => language.code === LANGUAGE)?.locale ?? "pl-PL";
 export const HTML_LANG: string = LANGUAGE;
@@ -71,18 +44,6 @@ export const legal: LegalDocuments = LEGAL_DOCUMENTS[LANGUAGE];
 
 if (typeof document !== "undefined") {
   document.documentElement.lang = HTML_LANG;
-}
-
-/** Saves the choice and reloads, so the whole interface switches at once. */
-export function setInterfaceLanguage(code: InterfaceLanguage): void {
-  if (code === LANGUAGE) return;
-  try {
-    globalThis.localStorage?.setItem(STORAGE_KEY, code);
-  } catch {
-    // Storage blocked (private mode): the switch cannot persist, so do nothing.
-    return;
-  }
-  window.location.reload();
 }
 
 /**

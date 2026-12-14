@@ -55,7 +55,7 @@ describe("fetchLessons", () => {
 
     expect(result.lessons[0]?.id).toBe("pl-greetings");
     const { url, init } = lastCall();
-    expect(url).toBe("/lessons?language=pl&level=a1&instruction=pl");
+    expect(url).toBe("/lessons?language=pl&level=a1&instruction=es");
     expect(init.credentials).toBe("include");
     expect(init.headers).toMatchObject({ Accept: "application/json" });
     expect(init.method).toBeUndefined();

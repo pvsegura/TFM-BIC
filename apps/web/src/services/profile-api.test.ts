@@ -9,6 +9,7 @@ const PROFILE = {
   lastName: "Kowalski",
   nickname: "lukas",
   avatarId: "avatar-02",
+  courseId: "es-pl",
   email: "lukas@example.com",
   role: "STUDENT",
 };

@@ -11,9 +11,16 @@ export interface ProfileUseCases {
 }
 
 /** Composition-root wiring only — see profile-dependencies.ts. */
-export function createProfileUseCases(deps: ProfileDependencies): ProfileUseCases {
+export function createProfileUseCases(
+  deps: ProfileDependencies,
+  /** The ids of the courses offered (content/courses.json); the only ones a profile can save. */
+  offeredCourses: ReadonlySet<string> = new Set(),
+): ProfileUseCases {
   return {
     getCurrentProfile: new GetCurrentStudentProfileUseCase(deps.profileRepository),
-    updateCurrentProfile: new UpdateCurrentStudentProfileUseCase(deps.profileRepository),
+    updateCurrentProfile: new UpdateCurrentStudentProfileUseCase(
+      deps.profileRepository,
+      offeredCourses,
+    ),
   };
 }

@@ -50,6 +50,7 @@ describe("SqlPersonalDataReadModel", () => {
       lastName: "Last-ana",
       nickname: "nick-ana",
       avatarId: null,
+      courseId: null,
     });
     expect(records!.lessonProgress).toEqual([
       {

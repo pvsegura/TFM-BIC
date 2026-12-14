@@ -81,6 +81,7 @@ export const es: Messages = {
     profile: "Perfil",
     logout: "Cerrar sesión",
     themeToggleLabel: "Cambiar modo oscuro",
+    coursesLabel: "Cursos / Kursy",
     themeDark: "Modo oscuro",
     themeLight: "Modo claro",
     footerGroups: [

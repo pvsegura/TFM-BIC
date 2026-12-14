@@ -7,6 +7,7 @@ import type {
   PhoneticContentRepository,
   VocabularyRepository,
 } from "@verbysia/application";
+import type { Course } from "@verbysia/domain";
 import path from "node:path";
 
 import {
@@ -38,6 +39,8 @@ export interface ContentDependencies {
   grammarRepository?: GrammarReferenceRepository;
   /** The verb tables. Optional for hand-built fixtures; absent means "no verbs". */
   verbRepository?: VerbTableRepository;
+  /** The courses offered (content/courses.json). Optional for hand-built fixtures (none offered). */
+  courses?: readonly Course[];
   /** Page numbers of the printed books (content/books). Optional for hand-built fixtures. */
   bookIndexRepository?: BookIndexRepository;
 }

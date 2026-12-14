@@ -6,6 +6,7 @@ import { LanguageLevelPicker } from "../components/language-level-picker.js";
 import { LessonList } from "../components/lesson-list.js";
 import { useLessons } from "../hooks/use-lessons.js";
 import { m } from "../i18n/index.js";
+import { useCourse } from "../course/use-course.js";
 
 const enc = encodeURIComponent;
 
@@ -54,8 +55,9 @@ function LessonsSection({ languageCode, levelId }: { languageCode: string; level
  */
 export function LessonsPage() {
   const [searchParams] = useSearchParams();
-  // Verbysia teaches one course today: open Spanish A1 when nothing is chosen.
-  const languageCode = searchParams.get("language") ?? "es";
+  // With nothing chosen, the course's own language opens at A1.
+  const course = useCourse();
+  const languageCode = searchParams.get("language") ?? course.language;
   const levelId = searchParams.get("level") ?? (searchParams.get("language") ? undefined : "a1");
 
   return (

@@ -14,10 +14,11 @@ export const PROFILE_QUERY_KEY = ["profile", "me"] as const;
  * and a background refetch while someone is mid-edit is wasted traffic for
  * data only they can change.
  */
-export function useCurrentProfile() {
+export function useCurrentProfile(enabled = true) {
   const queryClient = useQueryClient();
   return useQuery({
     queryKey: PROFILE_QUERY_KEY,
+    enabled,
     queryFn: async () => {
       try {
         return await fetchCurrentProfile();

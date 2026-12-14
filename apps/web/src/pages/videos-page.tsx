@@ -8,6 +8,7 @@ import { useLanguageLevels, useLanguages } from "../hooks/use-catalog.js";
 import { useMediaIndex } from "../hooks/use-media.js";
 import { m } from "../i18n/index.js";
 import { fetchContentList } from "../services/catalog-api.js";
+import { useCourse } from "../course/use-course.js";
 
 const enc = encodeURIComponent;
 const t = m.study.videos;
@@ -39,7 +40,10 @@ export function VideosPage() {
   const languagesQuery = useLanguages();
   // The catalog API lists active languages only.
   const languages = languagesQuery.data?.languages ?? [];
-  const languageCode = searchParams.get("language") ?? languages[0]?.code;
+  const course = useCourse();
+  const languageCode =
+    searchParams.get("language") ??
+    (languages.some((l) => l.code === course.language) ? course.language : languages[0]?.code);
   const language = languages.find((l) => l.code === languageCode);
 
   const levelsQuery = useLanguageLevels(languageCode);

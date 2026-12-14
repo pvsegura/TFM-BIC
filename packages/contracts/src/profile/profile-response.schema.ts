@@ -17,6 +17,7 @@ export const profileResponseSchema = z.object({
   lastName: z.string().nullable(),
   nickname: z.string().nullable(),
   avatarId: avatarIdSchema.nullable(),
+  courseId: z.string().nullable(),
   email: z.string(),
   role: z.enum(ROLES),
 });
