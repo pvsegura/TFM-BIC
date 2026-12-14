@@ -36,11 +36,11 @@ describe("RegisterPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "not-an-email");
-    await user.type(screen.getByLabelText("Password"), "a-good-password");
-    await user.click(screen.getByRole("button", { name: "Create account" }));
+    await user.type(screen.getByLabelText("E-mail"), "not-an-email");
+    await user.type(screen.getByLabelText("Hasło"), "a-good-password");
+    await user.click(screen.getByRole("button", { name: "Załóż konto" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/valid email/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/poprawny adres e-mail/i);
     expect(registerSpy).not.toHaveBeenCalled();
   });
 
@@ -48,11 +48,11 @@ describe("RegisterPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "user@example.com");
-    await user.type(screen.getByLabelText("Password"), "short");
-    await user.click(screen.getByRole("button", { name: "Create account" }));
+    await user.type(screen.getByLabelText("E-mail"), "user@example.com");
+    await user.type(screen.getByLabelText("Hasło"), "short");
+    await user.click(screen.getByRole("button", { name: "Załóż konto" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/8 characters/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/8 znaków/i);
   });
 
   it("shows the server's generic message after a successful submission", async () => {
@@ -62,9 +62,9 @@ describe("RegisterPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "user@example.com");
-    await user.type(screen.getByLabelText("Password"), "a-good-password");
-    await user.click(screen.getByRole("button", { name: "Create account" }));
+    await user.type(screen.getByLabelText("E-mail"), "user@example.com");
+    await user.type(screen.getByLabelText("Hasło"), "a-good-password");
+    await user.click(screen.getByRole("button", { name: "Załóż konto" }));
 
     expect(
       await screen.findByText(
@@ -74,20 +74,24 @@ describe("RegisterPage", () => {
   });
 
   it("shows the server's error message when registration fails", async () => {
-    vi.spyOn(authApi, "register").mockRejectedValue(new ApiError("Invalid request body.", 400));
+    vi.spyOn(authApi, "register").mockRejectedValue(
+      new ApiError("Sprawdź wprowadzone dane i spróbuj ponownie.", 400),
+    );
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "user@example.com");
-    await user.type(screen.getByLabelText("Password"), "a-good-password");
-    await user.click(screen.getByRole("button", { name: "Create account" }));
+    await user.type(screen.getByLabelText("E-mail"), "user@example.com");
+    await user.type(screen.getByLabelText("Hasło"), "a-good-password");
+    await user.click(screen.getByRole("button", { name: "Załóż konto" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("Invalid request body.");
+    expect(await screen.findByRole("alert")).toHaveTextContent(
+      "Sprawdź wprowadzone dane i spróbuj ponownie.",
+    );
   });
 
   it("links to the login page", () => {
     renderPage();
 
-    expect(screen.getByRole("link", { name: /log in/i })).toHaveAttribute("href", "/login");
+    expect(screen.getByRole("link", { name: /Zaloguj się/i })).toHaveAttribute("href", "/login");
   });
 });

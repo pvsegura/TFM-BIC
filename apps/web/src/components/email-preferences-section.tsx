@@ -8,9 +8,9 @@ import {
   useUnsubscribeFromNewsletter,
 } from "../hooks/use-email-preferences.js";
 import { errorMessage } from "../services/api-error.js";
-import { m } from "../i18n/index.js";
+import { LOCALE, m } from "../i18n/index.js";
 
-const DATE_FORMAT = new Intl.DateTimeFormat("en", { dateStyle: "long" });
+const DATE_FORMAT = new Intl.DateTimeFormat(LOCALE, { dateStyle: "long" });
 
 function formatSince(since: string | null): string {
   return since ? ` since ${DATE_FORMAT.format(new Date(since))}` : "";

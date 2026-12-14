@@ -8,7 +8,7 @@ describe("LanguageSwitcher", () => {
     render(<LanguageSwitcher />);
 
     expect(screen.getByRole("button", { name: "Polski" })).toHaveAttribute("aria-pressed", "true");
-    expect(screen.getByRole("button", { name: "English" })).toHaveAttribute(
+    expect(screen.getByRole("button", { name: "angielski" })).toHaveAttribute(
       "aria-pressed",
       "false",
     );

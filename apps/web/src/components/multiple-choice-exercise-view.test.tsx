@@ -84,7 +84,7 @@ describe("MultipleChoiceExerciseView", () => {
     await user.keyboard("{ArrowDown}");
     expect(screen.getByRole("radio", { name: "Cześć" })).toBeChecked();
     await user.tab();
-    expect(screen.getByRole("button", { name: "Check answer" })).toHaveFocus();
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toHaveFocus();
     await user.keyboard("{Enter}");
 
     expect(onSubmit).toHaveBeenCalledExactlyOnceWith("b");
@@ -94,7 +94,7 @@ describe("MultipleChoiceExerciseView", () => {
     const { user, onSubmit } = renderView();
 
     await user.click(screen.getByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(onSubmit).toHaveBeenCalledExactlyOnceWith("a");
   });
@@ -102,9 +102,9 @@ describe("MultipleChoiceExerciseView", () => {
   it("asks for an answer, accessibly, instead of submitting nothing", async () => {
     const { user, onSubmit } = renderView();
 
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    expect(screen.getByRole("alert")).toHaveTextContent("Choose an answer.");
+    expect(screen.getByRole("alert")).toHaveTextContent("Wybierz odpowiedź.");
     expect(onSubmit).not.toHaveBeenCalled();
     expect(screen.getByRole("group", { name: "Which greeting is polite?" })).toHaveAttribute(
       "aria-describedby",
@@ -113,7 +113,7 @@ describe("MultipleChoiceExerciseView", () => {
 
   it("clears that message as soon as an option is chosen", async () => {
     const { user } = renderView();
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await user.click(screen.getByRole("radio", { name: "Cześć" }));
 
@@ -126,8 +126,8 @@ describe("MultipleChoiceExerciseView", () => {
     for (const radio of screen.getAllByRole("radio")) {
       expect(radio).toBeDisabled();
     }
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toBeDisabled();
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
     expect(onSubmit).not.toHaveBeenCalled();
   });
 

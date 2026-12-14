@@ -69,7 +69,7 @@ describe("TextAnswerExerciseView", () => {
     const { user, onSubmit } = renderView();
 
     await user.type(input(), "Miło mi cię poznać.");
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(onSubmit).toHaveBeenCalledExactlyOnceWith("Miło mi cię poznać.");
   });
@@ -91,16 +91,16 @@ describe("TextAnswerExerciseView", () => {
     if (typed) {
       await user.type(input(), typed);
     }
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    expect(screen.getByRole("alert")).toHaveTextContent("Enter an answer.");
+    expect(screen.getByRole("alert")).toHaveTextContent("Wpisz odpowiedź.");
     expect(input()).toHaveAttribute("aria-invalid", "true");
     expect(onSubmit).not.toHaveBeenCalled();
   });
 
   it("takes the message away once the student types", async () => {
     const { user } = renderView();
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await user.type(input(), "D");
 
@@ -117,8 +117,8 @@ describe("TextAnswerExerciseView", () => {
     const { user, onSubmit } = renderView({ disabled: true });
 
     expect(input()).toBeDisabled();
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toBeDisabled();
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
     expect(onSubmit).not.toHaveBeenCalled();
   });
 

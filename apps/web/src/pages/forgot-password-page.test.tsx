@@ -27,8 +27,8 @@ describe("ForgotPasswordPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "user@example.com");
-    await user.click(screen.getByRole("button", { name: "Send reset link" }));
+    await user.type(screen.getByLabelText("E-mail"), "user@example.com");
+    await user.click(screen.getByRole("button", { name: "Wyślij link" }));
 
     expect(
       await screen.findByText(
@@ -42,8 +42,8 @@ describe("ForgotPasswordPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "not-an-email");
-    await user.click(screen.getByRole("button", { name: "Send reset link" }));
+    await user.type(screen.getByLabelText("E-mail"), "not-an-email");
+    await user.click(screen.getByRole("button", { name: "Wyślij link" }));
 
     expect(await screen.findByRole("alert")).toBeInTheDocument();
     expect(spy).not.toHaveBeenCalled();
@@ -52,6 +52,6 @@ describe("ForgotPasswordPage", () => {
   it("links back to login", () => {
     renderPage();
 
-    expect(screen.getByRole("link", { name: /log in/i })).toHaveAttribute("href", "/login");
+    expect(screen.getByRole("link", { name: /Zaloguj się/i })).toHaveAttribute("href", "/login");
   });
 });

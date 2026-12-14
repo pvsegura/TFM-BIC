@@ -91,7 +91,7 @@ describe("fetchLessons", () => {
     const error = await fetchLessons("pl", "a1").catch((caught: unknown) => caught);
 
     expect(error).toBeInstanceOf(ApiError);
-    expect((error as ApiError).message).toBe("Something went wrong. Please try again.");
+    expect((error as ApiError).message).toBe("Coś poszło nie tak. Spróbuj ponownie za chwilę.");
     expect((error as ApiError).status).toBe(500);
   });
 
@@ -107,7 +107,7 @@ describe("fetchLessons", () => {
 
     await expect(fetchLessons("pl", "a1")).rejects.toMatchObject({
       status: 502,
-      message: "Something went wrong. Please try again.",
+      message: "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
     });
   });
 

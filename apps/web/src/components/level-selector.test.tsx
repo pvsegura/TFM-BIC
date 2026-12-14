@@ -42,7 +42,7 @@ describe("LevelSelector", () => {
     expect(screen.queryByRole("link", { name: /A2/ })).not.toBeInTheDocument();
     const items = within(screen.getByRole("list")).getAllByRole("listitem");
     expect(items[1]).toHaveTextContent("A2");
-    expect(items[1]).toHaveTextContent("Coming soon");
+    expect(items[1]).toHaveTextContent("Wkrótce");
   });
 
   it("marks the selected level with aria-current and a visible check mark", () => {
@@ -73,7 +73,7 @@ describe("LevelSelector", () => {
       { id: "c2", label: "C2", status: "available" },
     ]);
 
-    const nav = screen.getByRole("navigation", { name: "Levels" });
+    const nav = screen.getByRole("navigation", { name: "Poziomy" });
     expect(
       within(nav)
         .getAllByRole("link")

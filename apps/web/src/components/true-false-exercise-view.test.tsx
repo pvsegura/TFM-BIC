@@ -39,35 +39,35 @@ describe("TrueFalseExerciseView", () => {
 
     expect(screen.getByRole("group", { name: "Cześć is informal." })).toBeInTheDocument();
     expect(screen.getAllByRole("radio").map((r) => r.parentElement?.textContent)).toEqual([
-      "True",
-      "False",
+      "Prawda",
+      "Fałsz",
     ]);
   });
 
   it("selects neither to begin with", () => {
     renderView();
 
-    expect(screen.getByRole("radio", { name: "True" })).not.toBeChecked();
-    expect(screen.getByRole("radio", { name: "False" })).not.toBeChecked();
+    expect(screen.getByRole("radio", { name: "Prawda" })).not.toBeChecked();
+    expect(screen.getByRole("radio", { name: "Fałsz" })).not.toBeChecked();
   });
 
   it("states the choice in words and marks it with a check, never by colour alone", async () => {
     const { user } = renderView();
 
-    await user.click(screen.getByRole("radio", { name: "False" }));
+    await user.click(screen.getByRole("radio", { name: "Fałsz" }));
 
-    expect(screen.getByRole("radio", { name: "False" })).toBeChecked();
+    expect(screen.getByRole("radio", { name: "Fałsz" })).toBeChecked();
     expect(screen.getAllByTestId("selected-indicator")).toHaveLength(1);
   });
 
   it.each([
-    ["True", true],
-    ["False", false],
+    ["Prawda", true],
+    ["Fałsz", false],
   ])("submits the boolean %s", async (name, expected) => {
     const { user, onSubmit } = renderView();
 
     await user.click(screen.getByRole("radio", { name }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(onSubmit).toHaveBeenCalledExactlyOnceWith(expected);
   });
@@ -75,8 +75,8 @@ describe("TrueFalseExerciseView", () => {
   it("does not treat False as 'no answer'", async () => {
     const { user, onSubmit } = renderView();
 
-    await user.click(screen.getByRole("radio", { name: "False" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("radio", { name: "Fałsz" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(screen.queryByRole("alert")).not.toBeInTheDocument();
     expect(onSubmit).toHaveBeenCalledWith(false);
@@ -85,9 +85,9 @@ describe("TrueFalseExerciseView", () => {
   it("asks for an answer instead of submitting nothing", async () => {
     const { user, onSubmit } = renderView();
 
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    expect(screen.getByRole("alert")).toHaveTextContent("Choose an answer.");
+    expect(screen.getByRole("alert")).toHaveTextContent("Wybierz odpowiedź.");
     expect(onSubmit).not.toHaveBeenCalled();
   });
 
@@ -105,7 +105,7 @@ describe("TrueFalseExerciseView", () => {
   it("cannot be operated while disabled", () => {
     renderView({ disabled: true });
 
-    expect(screen.getByRole("radio", { name: "True" })).toBeDisabled();
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
+    expect(screen.getByRole("radio", { name: "Prawda" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toBeDisabled();
   });
 });

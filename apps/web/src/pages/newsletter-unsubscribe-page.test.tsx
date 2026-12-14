@@ -25,7 +25,7 @@ describe("NewsletterUnsubscribePage", () => {
 
     renderPage("?token=k.sig");
 
-    expect(screen.getByRole("button", { name: "Unsubscribe" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Wypisz się" })).toBeInTheDocument();
     expect(screen.getByText(/essential account emails/i)).toBeInTheDocument();
     expect(unsubscribe).not.toHaveBeenCalled();
   });
@@ -35,9 +35,9 @@ describe("NewsletterUnsubscribePage", () => {
     const user = userEvent.setup();
     renderPage("?token=k.sig");
 
-    await user.click(screen.getByRole("button", { name: "Unsubscribe" }));
+    await user.click(screen.getByRole("button", { name: "Wypisz się" }));
 
-    expect(await screen.findByRole("status")).toHaveTextContent(/you have been unsubscribed/i);
+    expect(await screen.findByRole("status")).toHaveTextContent(/Wypisałeś się z newslettera/i);
     expect(vi.mocked(emailApi.unsubscribeWithToken).mock.calls[0]?.[0]).toBe("k.sig");
   });
 
@@ -48,15 +48,15 @@ describe("NewsletterUnsubscribePage", () => {
     const user = userEvent.setup();
     renderPage("?token=forged");
 
-    await user.click(screen.getByRole("button", { name: "Unsubscribe" }));
+    await user.click(screen.getByRole("button", { name: "Wypisz się" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/invalid/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/Sprawdź wprowadzone dane/i);
   });
 
   it("says the link is invalid when it has no token", () => {
     renderPage("");
 
-    expect(screen.getByRole("alert")).toHaveTextContent(/invalid/i);
+    expect(screen.getByRole("alert")).toHaveTextContent(/nieprawidłowy/i);
     expect(screen.queryByRole("button")).toBeNull();
   });
 });

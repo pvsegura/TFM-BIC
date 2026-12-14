@@ -24,8 +24,8 @@ describe("ResetPasswordPage", () => {
   it("shows an invalid-link message when there is no token in the URL", () => {
     renderPage("");
 
-    expect(screen.getByRole("alert")).toHaveTextContent(/invalid/i);
-    expect(screen.queryByLabelText(/new password/i)).not.toBeInTheDocument();
+    expect(screen.getByRole("alert")).toHaveTextContent(/nieprawidłowy/i);
+    expect(screen.queryByLabelText("Nowe hasło")).not.toBeInTheDocument();
   });
 
   it("submits the token from the URL with the entered password", async () => {
@@ -35,7 +35,7 @@ describe("ResetPasswordPage", () => {
     const user = userEvent.setup();
     renderPage("?token=raw-reset-token");
 
-    await user.type(screen.getByLabelText(/new password/i), "a-new-good-password");
+    await user.type(screen.getByLabelText("Nowe hasło"), "a-new-good-password");
     await user.click(screen.getByRole("button", { name: "Reset password" }));
 
     expect(vi.mocked(authApi.confirmPasswordReset).mock.calls[0]?.[0]).toEqual({
@@ -43,7 +43,7 @@ describe("ResetPasswordPage", () => {
       newPassword: "a-new-good-password",
     });
     expect(await screen.findByText("Password updated. Please log in again.")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /log in/i })).toHaveAttribute("href", "/login");
+    expect(screen.getByRole("link", { name: /Zaloguj się/i })).toHaveAttribute("href", "/login");
   });
 
   it("shows a validation error for a too-short password without calling the API", async () => {
@@ -51,10 +51,10 @@ describe("ResetPasswordPage", () => {
     const user = userEvent.setup();
     renderPage("?token=raw-reset-token");
 
-    await user.type(screen.getByLabelText(/new password/i), "short");
+    await user.type(screen.getByLabelText("Nowe hasło"), "short");
     await user.click(screen.getByRole("button", { name: "Reset password" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/8 characters/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/8 znaków/i);
     expect(spy).not.toHaveBeenCalled();
   });
 
@@ -65,7 +65,7 @@ describe("ResetPasswordPage", () => {
     const user = userEvent.setup();
     renderPage("?token=raw-reset-token");
 
-    await user.type(screen.getByLabelText(/new password/i), "a-new-good-password");
+    await user.type(screen.getByLabelText("Nowe hasło"), "a-new-good-password");
     await user.click(screen.getByRole("button", { name: "Reset password" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent("This link has already been used.");

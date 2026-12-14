@@ -11,7 +11,7 @@ function summary(id: string, overrides: Partial<ContentSummaryResponse> = {}) {
     id,
     languageId: "xx",
     levelId: "a1",
-    type: "lesson",
+    type: "lekcja",
     title: `Title ${id}`,
     description: `About ${id}`,
     order: 1,
@@ -51,9 +51,9 @@ describe("ContentList", () => {
   });
 
   it("labels the kind of each item in words", () => {
-    renderList([summary("xx-l", { type: "lesson" }), summary("xx-e", { type: "explanation" })]);
+    renderList([summary("xx-l", { type: "lekcja" }), summary("xx-e", { type: "explanation" })]);
 
-    expect(screen.getByText("Lesson")).toBeInTheDocument();
+    expect(screen.getByText("Lekcja")).toBeInTheDocument();
     expect(screen.getByText("Explanation")).toBeInTheDocument();
   });
 

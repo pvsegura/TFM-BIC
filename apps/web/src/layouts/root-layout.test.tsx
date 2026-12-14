@@ -35,7 +35,10 @@ describe("RootLayout", () => {
     vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
     renderRootLayout();
 
-    expect(await screen.findByRole("link", { name: "Log in" })).toHaveAttribute("href", "/login");
+    expect(await screen.findByRole("link", { name: "Zaloguj się" })).toHaveAttribute(
+      "href",
+      "/login",
+    );
     expect(screen.getByRole("link", { name: "Register" })).toHaveAttribute("href", "/register");
   });
 
@@ -61,8 +64,8 @@ describe("RootLayout", () => {
   it("links to the student's lessons only when signed in — it is not offered to visitors", async () => {
     const spy = vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
     const { unmount } = renderRootLayout();
-    await screen.findByRole("link", { name: "Log in" });
-    expect(screen.queryByRole("link", { name: "Lessons" })).not.toBeInTheDocument();
+    await screen.findByRole("link", { name: "Zaloguj się" });
+    expect(screen.queryByRole("link", { name: "Lekcje" })).not.toBeInTheDocument();
     unmount();
 
     spy.mockResolvedValue({
@@ -73,7 +76,7 @@ describe("RootLayout", () => {
     });
     renderRootLayout();
 
-    expect(await screen.findByRole("link", { name: "Lessons" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Lekcje" })).toHaveAttribute(
       "href",
       "/learn/lessons",
     );
@@ -82,8 +85,8 @@ describe("RootLayout", () => {
   it("links to the dashboard and the achievements only when signed in", async () => {
     const spy = vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
     const { unmount } = renderRootLayout();
-    await screen.findByRole("link", { name: "Log in" });
-    expect(screen.queryByRole("link", { name: "Achievements" })).not.toBeInTheDocument();
+    await screen.findByRole("link", { name: "Zaloguj się" });
+    expect(screen.queryByRole("link", { name: "Osiągnięcia" })).not.toBeInTheDocument();
     unmount();
 
     spy.mockResolvedValue({
@@ -94,7 +97,7 @@ describe("RootLayout", () => {
     });
     renderRootLayout();
 
-    expect(await screen.findByRole("link", { name: "Achievements" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Osiągnięcia" })).toHaveAttribute(
       "href",
       "/achievements",
     );
@@ -111,8 +114,8 @@ describe("RootLayout", () => {
     renderRootLayout();
 
     expect(await screen.findByText("user@example.com")).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Log out" })).toBeInTheDocument();
-    expect(screen.queryByRole("link", { name: "Log in" })).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Wyloguj się" })).toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: "Zaloguj się" })).not.toBeInTheDocument();
   });
 
   it("links to the profile page when authenticated", async () => {
@@ -124,10 +127,7 @@ describe("RootLayout", () => {
     });
     renderRootLayout();
 
-    expect(await screen.findByRole("link", { name: "Profile" })).toHaveAttribute(
-      "href",
-      "/profile",
-    );
+    expect(await screen.findByRole("link", { name: "Profil" })).toHaveAttribute("href", "/profile");
   });
 
   it("offers the teacher dashboard link to a teacher only (the API is still the real boundary)", async () => {
@@ -151,7 +151,7 @@ describe("RootLayout", () => {
       emailVerified: true,
     });
     renderRootLayout();
-    await screen.findByRole("link", { name: "Profile" });
+    await screen.findByRole("link", { name: "Profil" });
     expect(screen.queryByRole("link", { name: "Teaching" })).not.toBeInTheDocument();
   });
 
@@ -159,8 +159,8 @@ describe("RootLayout", () => {
     vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
     renderRootLayout();
 
-    await screen.findByRole("link", { name: "Log in" });
-    expect(screen.queryByRole("link", { name: "Profile" })).not.toBeInTheDocument();
+    await screen.findByRole("link", { name: "Zaloguj się" });
+    expect(screen.queryByRole("link", { name: "Profil" })).not.toBeInTheDocument();
   });
 
   it("renders the routed child content via Outlet", async () => {
@@ -177,10 +177,10 @@ describe("RootLayout", () => {
 
     expect(document.documentElement).not.toHaveClass("dark");
 
-    await user.click(screen.getByRole("button", { name: "Toggle dark mode" }));
+    await user.click(screen.getByRole("button", { name: "Przełącz tryb ciemny" }));
     expect(document.documentElement).toHaveClass("dark");
 
-    await user.click(screen.getByRole("button", { name: "Toggle dark mode" }));
+    await user.click(screen.getByRole("button", { name: "Przełącz tryb ciemny" }));
     expect(document.documentElement).not.toHaveClass("dark");
   });
 });
@@ -226,7 +226,7 @@ describe("RootLayout — M20A public homepage support", () => {
 
     expect(menuButton).toHaveAttribute("aria-expanded", "false");
     const controlled = document.getElementById(menuButton.getAttribute("aria-controls") ?? "");
-    expect(controlled).toContainElement(screen.getByRole("link", { name: "Log in" }));
+    expect(controlled).toContainElement(screen.getByRole("link", { name: "Zaloguj się" }));
 
     await user.click(menuButton);
     expect(menuButton).toHaveAttribute("aria-expanded", "true");
@@ -251,7 +251,7 @@ describe("RootLayout — M20A public homepage support", () => {
     renderWithProviders(<Stub initialEntries={["/"]} />);
 
     await user.click(await screen.findByRole("button", { name: "Menu" }));
-    await user.click(screen.getByRole("link", { name: "Log in" }));
+    await user.click(screen.getByRole("link", { name: "Zaloguj się" }));
 
     expect(await screen.findByText("Login page")).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Menu" })).toHaveAttribute("aria-expanded", "false");
@@ -259,7 +259,7 @@ describe("RootLayout — M20A public homepage support", () => {
 
   it("has a footer navigation with the public pages that exist, and the copyright holder", async () => {
     renderAt("/");
-    const footerNav = await screen.findByRole("navigation", { name: "Footer" });
+    const footerNav = await screen.findByRole("navigation", { name: "Stopka" });
 
     expect(within(footerNav).getByRole("link", { name: "Languages and levels" })).toHaveAttribute(
       "href",

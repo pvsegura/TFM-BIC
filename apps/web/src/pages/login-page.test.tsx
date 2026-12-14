@@ -33,24 +33,26 @@ describe("LoginPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "user@example.com");
-    await user.type(screen.getByLabelText("Password"), "correct-password");
-    await user.click(screen.getByRole("button", { name: "Log in" }));
+    await user.type(screen.getByLabelText("E-mail"), "user@example.com");
+    await user.type(screen.getByLabelText("Hasło"), "correct-password");
+    await user.click(screen.getByRole("button", { name: "Zaloguj się" }));
 
     expect(await screen.findByText("Dashboard page")).toBeInTheDocument();
   });
 
   it("shows a generic error message for invalid credentials without navigating", async () => {
-    vi.spyOn(authApi, "login").mockRejectedValue(new ApiError("Invalid email or password.", 401));
+    vi.spyOn(authApi, "login").mockRejectedValue(
+      new ApiError("Nieprawidłowy e-mail lub hasło.", 401),
+    );
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Email"), "user@example.com");
-    await user.type(screen.getByLabelText("Password"), "wrong-password");
-    await user.click(screen.getByRole("button", { name: "Log in" }));
+    await user.type(screen.getByLabelText("E-mail"), "user@example.com");
+    await user.type(screen.getByLabelText("Hasło"), "wrong-password");
+    await user.click(screen.getByRole("button", { name: "Zaloguj się" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("Invalid email or password.");
-    expect(screen.getByRole("button", { name: "Log in" })).toBeInTheDocument();
+    expect(await screen.findByRole("alert")).toHaveTextContent("Nieprawidłowy e-mail lub hasło.");
+    expect(screen.getByRole("button", { name: "Zaloguj się" })).toBeInTheDocument();
   });
 
   it("shows a validation error for an empty email without calling the API", async () => {
@@ -58,8 +60,8 @@ describe("LoginPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.type(screen.getByLabelText("Password"), "correct-password");
-    await user.click(screen.getByRole("button", { name: "Log in" }));
+    await user.type(screen.getByLabelText("Hasło"), "correct-password");
+    await user.click(screen.getByRole("button", { name: "Zaloguj się" }));
 
     expect(await screen.findByRole("alert")).toBeInTheDocument();
     expect(loginSpy).not.toHaveBeenCalled();

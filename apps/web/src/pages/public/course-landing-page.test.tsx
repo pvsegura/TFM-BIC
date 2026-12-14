@@ -4,12 +4,12 @@ import { afterEach, describe, expect, it } from "vitest";
 
 import { POLISH_FOR_SPANISH_SPEAKERS as landing } from "../../i18n/course-landings.js";
 import { instructionFor } from "../../services/course-choice.js";
-import { PolishCourseLandingPage } from "./course-landing-page.js";
+import { SpainLandingPage } from "./course-landing-page.js";
 
 function renderPage() {
   return render(
     <MemoryRouter>
-      <PolishCourseLandingPage />
+      <SpainLandingPage />
     </MemoryRouter>,
   );
 }
@@ -18,7 +18,7 @@ afterEach(() => {
   localStorage.clear();
 });
 
-describe("PolishCourseLandingPage (/es/curso-de-polaco)", () => {
+describe("SpainLandingPage (/es/curso-de-polaco)", () => {
   it("is written in Spanish, with one h1 and its own title and description", () => {
     const { container } = renderPage();
 

@@ -34,7 +34,7 @@ describe("RewardNotice", () => {
 
     const list = screen.getByRole("list", { name: "Achievements unlocked" });
     const item = within(list).getByRole("listitem");
-    expect(item).toHaveTextContent("Achievement unlocked: First exercise");
+    expect(item).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
     expect(item).toHaveTextContent("Answer an exercise correctly for the first time.");
     expect(item).toHaveTextContent("+50 points");
     expect(screen.getByText("+60 points")).toBeVisible();

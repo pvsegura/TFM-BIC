@@ -125,8 +125,8 @@ const MARKETING_ROUTES: RouteObject[] = [
   {
     path: "es/curso-de-polaco",
     lazy: () =>
-      import("./pages/public/course-landing-page.js").then(({ PolishCourseLandingPage }) => ({
-        Component: PolishCourseLandingPage,
+      import("./pages/public/course-landing-page.js").then(({ SpainLandingPage }) => ({
+        Component: SpainLandingPage,
       })),
   },
   {
@@ -300,10 +300,8 @@ export const routes: RouteObject[] = [
       <div aria-busy="true" className="min-h-screen bg-surface dark:bg-surface-dark" />
     ),
     children: [
-      // The public homepage (M20A): its own chunk (scenes, stylesheet), so no other page carries it;
-      // full-bleed, so the root layout drops its centred column for it.
-      // Verbysia: the Polish public homepage (the M20A scroll homepage in pages/home-page.tsx is no
-      // longer routed — it told the old Polish-for-English-speakers story; kept until removal is approved).
+      // The Polish public homepage, in its own chunk; full-bleed, so the root layout drops its
+      // centred column for it.
       {
         index: true,
         lazy: () =>

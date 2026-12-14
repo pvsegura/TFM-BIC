@@ -43,7 +43,7 @@ describe("DashboardPage", () => {
     expect(screen.getByRole("heading", { level: 1, name: "Dashboard" })).toBeVisible();
     expect(await screen.findByText("185")).toBeVisible();
     expect(screen.getByText("3 / 4")).toBeVisible();
-    expect(screen.getByText("Exercise completed")).toBeVisible();
+    expect(screen.getByText("Ukończone ćwiczenie")).toBeVisible();
   });
 
   it("makes exactly one request for the whole card, not one per achievement", async () => {
@@ -68,7 +68,7 @@ describe("DashboardPage", () => {
 
     renderPage();
 
-    expect(screen.getByRole("status")).toHaveTextContent("Loading your progress…");
+    expect(screen.getByRole("status")).toHaveTextContent("Wczytywanie postępów…");
   });
 
   it("shows a fixed, safe message and a way to try again when the summary cannot be loaded", async () => {
@@ -81,10 +81,10 @@ describe("DashboardPage", () => {
     renderPage();
 
     const alert = await screen.findByRole("alert");
-    expect(alert).toHaveTextContent("We couldn't load your progress. Please try again.");
+    expect(alert).toHaveTextContent("Nie udało się wczytać postępów. Spróbuj ponownie.");
     expect(document.body).not.toHaveTextContent("secret-host");
 
-    await user.click(screen.getByRole("button", { name: "Try again" }));
+    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByText("185")).toBeVisible();
     expect(spy).toHaveBeenCalledTimes(2);
@@ -100,11 +100,7 @@ describe("DashboardPage", () => {
 
     renderPage();
 
-    expect(
-      await screen.findByText(
-        "No points yet. Complete an exercise or a lesson to earn your first points.",
-      ),
-    ).toBeVisible();
+    expect(await screen.findByText("Brak punktów")).toBeVisible();
   });
 
   it("offers the way to the lessons", async () => {
@@ -112,7 +108,7 @@ describe("DashboardPage", () => {
 
     renderPage();
 
-    expect(await screen.findByRole("link", { name: "Go to lessons" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Przejdź do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons",
     );

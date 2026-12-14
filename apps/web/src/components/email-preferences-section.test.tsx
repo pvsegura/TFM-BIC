@@ -25,8 +25,8 @@ describe("EmailPreferencesSection", () => {
 
     renderWithProviders(<EmailPreferencesSection />);
 
-    expect(screen.getByRole("status")).toHaveTextContent(/loading/i);
-    expect(await screen.findByRole("heading", { name: "Email preferences" })).toBeInTheDocument();
+    expect(screen.getByRole("status")).toHaveTextContent(/Wczytywanie/i);
+    expect(await screen.findByRole("heading", { name: "Preferencje e-mail" })).toBeInTheDocument();
   });
 
   it("presents essential email as required, not as an option", async () => {
@@ -34,9 +34,9 @@ describe("EmailPreferencesSection", () => {
 
     renderWithProviders(<EmailPreferencesSection />);
 
-    const essential = await screen.findByRole("group", { name: "Essential emails" });
-    expect(essential).toHaveTextContent(/always on/i);
-    expect(essential).toHaveTextContent(/verification/i);
+    const essential = await screen.findByRole("group", { name: "Wiadomości niezbędne" });
+    expect(essential).toHaveTextContent(/Zawsze włączone/i);
+    expect(essential).toHaveTextContent(/potwierdzenie adresu/i);
     expect(essential.querySelector("input")).toBeNull();
   });
 
@@ -45,9 +45,9 @@ describe("EmailPreferencesSection", () => {
 
     renderWithProviders(<EmailPreferencesSection />);
 
-    const consent = await screen.findByRole("checkbox", { name: /receive the newsletter/i });
+    const consent = await screen.findByRole("checkbox", { name: /Chcę otrzymywać newsletter/i });
     expect(consent).not.toBeChecked();
-    expect(screen.getByText(/not subscribed/i)).toBeInTheDocument();
+    expect(screen.getByText(/Brak subskrypcji/i)).toBeInTheDocument();
     expect(screen.getByText(/unsubscribe at any time/i)).toBeInTheDocument();
   });
 
@@ -57,11 +57,11 @@ describe("EmailPreferencesSection", () => {
     const user = userEvent.setup();
     renderWithProviders(<EmailPreferencesSection />);
 
-    await user.click(await screen.findByRole("button", { name: "Subscribe" }));
+    await user.click(await screen.findByRole("button", { name: "Zapisz się" }));
 
-    expect(screen.getByRole("alert")).toHaveTextContent(/tick the box/i);
+    expect(screen.getByRole("alert")).toHaveTextContent(/Zaznacz pole/i);
     expect(subscribe).not.toHaveBeenCalled();
-    expect(screen.getByRole("checkbox", { name: /receive the newsletter/i })).toHaveAttribute(
+    expect(screen.getByRole("checkbox", { name: /Chcę otrzymywać newsletter/i })).toHaveAttribute(
       "aria-invalid",
       "true",
     );
@@ -70,16 +70,16 @@ describe("EmailPreferencesSection", () => {
   it("subscribes after consent and then asks the user to confirm by email", async () => {
     vi.spyOn(emailApi, "fetchEmailPreferences").mockResolvedValue(preferences("not_subscribed"));
     vi.spyOn(emailApi, "subscribeToNewsletter").mockResolvedValue({
-      newsletter: { status: "pending", since: "2026-09-26T10:00:00.000Z" },
+      newsletter: { status: "oczekuje", since: "2026-09-26T10:00:00.000Z" },
       confirmationEmailSent: true,
     });
     const user = userEvent.setup();
     renderWithProviders(<EmailPreferencesSection />);
 
-    await user.click(await screen.findByRole("checkbox", { name: /receive the newsletter/i }));
-    await user.click(screen.getByRole("button", { name: "Subscribe" }));
+    await user.click(await screen.findByRole("checkbox", { name: /Chcę otrzymywać newsletter/i }));
+    await user.click(screen.getByRole("button", { name: "Zapisz się" }));
 
-    expect(await screen.findByText(/waiting for your confirmation/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Czekamy na potwierdzenie/i)).toBeInTheDocument();
     expect(screen.getByRole("status")).toHaveTextContent(/confirmation link/i);
   });
 
@@ -91,15 +91,15 @@ describe("EmailPreferencesSection", () => {
     const user = userEvent.setup();
     renderWithProviders(<EmailPreferencesSection />);
 
-    await user.click(await screen.findByRole("checkbox", { name: /receive the newsletter/i }));
-    await user.click(screen.getByRole("button", { name: "Subscribe" }));
+    await user.click(await screen.findByRole("checkbox", { name: /Chcę otrzymywać newsletter/i }));
+    await user.click(screen.getByRole("button", { name: "Zapisz się" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent(/could not send/i);
   });
 
   it("lets a pending request be resent or cancelled", async () => {
     vi.spyOn(emailApi, "fetchEmailPreferences").mockResolvedValue(
-      preferences("pending", "2026-09-26T10:00:00.000Z"),
+      preferences("oczekuje", "2026-09-26T10:00:00.000Z"),
     );
     vi.spyOn(emailApi, "unsubscribeFromNewsletter").mockResolvedValue({
       status: "not_subscribed",
@@ -108,12 +108,10 @@ describe("EmailPreferencesSection", () => {
     const user = userEvent.setup();
     renderWithProviders(<EmailPreferencesSection />);
 
-    expect(
-      await screen.findByRole("button", { name: "Resend confirmation email" }),
-    ).toBeInTheDocument();
-    await user.click(screen.getByRole("button", { name: "Cancel request" }));
+    expect(await screen.findByRole("button", { name: "Wyślij link ponownie" })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Anuluj prośbę" }));
 
-    expect(await screen.findByText(/not subscribed/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Brak subskrypcji/i)).toBeInTheDocument();
   });
 
   it("shows a subscribed state with an unsubscribe action", async () => {
@@ -128,10 +126,10 @@ describe("EmailPreferencesSection", () => {
     renderWithProviders(<EmailPreferencesSection />);
 
     expect(await screen.findByText(/^Subscribed/)).toBeInTheDocument();
-    await user.click(screen.getByRole("button", { name: "Unsubscribe" }));
+    await user.click(screen.getByRole("button", { name: "Wypisz się" }));
 
     expect(await screen.findByRole("status")).toHaveTextContent(/unsubscribed/i);
-    expect(screen.getByRole("checkbox", { name: /receive the newsletter/i })).not.toBeChecked();
+    expect(screen.getByRole("checkbox", { name: /Chcę otrzymywać newsletter/i })).not.toBeChecked();
   });
 
   it("shows an error with a retry when preferences cannot be loaded", async () => {
@@ -142,10 +140,12 @@ describe("EmailPreferencesSection", () => {
     const user = userEvent.setup();
     renderWithProviders(<EmailPreferencesSection />);
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/couldn.t load/i);
-    await user.click(screen.getByRole("button", { name: "Try again" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent(/Nie udało się wczytać/i);
+    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
-    expect(await screen.findByRole("checkbox", { name: /receive the newsletter/i })).toBeVisible();
+    expect(
+      await screen.findByRole("checkbox", { name: /Chcę otrzymywać newsletter/i }),
+    ).toBeVisible();
     expect(fetchSpy).toHaveBeenCalledTimes(2);
   });
 });

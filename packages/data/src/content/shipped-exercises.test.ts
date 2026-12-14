@@ -6,10 +6,8 @@ import {
 } from "@verbysia/application";
 import { FakeExerciseAttemptRepository } from "@verbysia/application/testing";
 import {
-  CEFR_LEVELS,
   createDefaultExerciseTypeRegistry,
   createLanguageId,
-  createLevelId,
   isPublished,
   sortContentItems,
   validateContentCatalog,
@@ -33,7 +31,6 @@ import { loadContentCatalog } from "./load-content-catalog.js";
  * the real evaluator, is judged correct.
  */
 const PL = createLanguageId("pl");
-const A1 = createLevelId("a1");
 /** The language each course explains itself in: English for the (hidden) Polish course, Spanish for the (hidden) English course, Polish for the Spanish course. */
 const INSTRUCTION_LANGUAGES: Record<string, string[]> = {
   pl: ["en", "es"],
@@ -101,17 +98,11 @@ describe("the shipped exercises", () => {
     expect(validateContentCatalog(catalog)).toEqual([]);
   });
 
-  it("are a small representative set for every Polish level, not an exercise bank", () => {
-    for (const level of CEFR_LEVELS) {
-      const inLevel = catalog.exercises.filter(
-        // The original English-explained course stays a small sample; the Spanish-explained course is a full course.
-        (e) => e.languageId === PL && e.levelId === level.id && e.instructionLanguage === "en",
-      );
-
-      expect(inLevel.length, level.id).toBeGreaterThanOrEqual(6);
-      expect(inLevel.length, level.id).toBeLessThanOrEqual(30);
+  it("back every available Polish level with exercises", () => {
+    for (const level of ["a1", "a2", "b1"]) {
+      const inLevel = catalog.exercises.filter((e) => e.languageId === PL && e.levelId === level);
+      expect(inLevel.length, level).toBeGreaterThanOrEqual(6);
     }
-    expect(catalog.exercises.filter((e) => e.levelId === A1).length).toBeGreaterThanOrEqual(6);
   });
 
   it("show every exercise type the engine supports", () => {

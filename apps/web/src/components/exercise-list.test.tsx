@@ -45,9 +45,9 @@ function renderList(exercises = EXERCISES) {
 
 describe("ExerciseStatusBadge", () => {
   it.each([
-    ["unanswered", "Not answered"],
-    ["correct", "Correct"],
-    ["incorrect", "Not correct"],
+    ["unanswered", "Bez odpowiedzi"],
+    ["correct", "Dobrze"],
+    ["incorrect", "Źle"],
   ] as const)("says %s in words, so status is never conveyed by colour alone", (status, label) => {
     render(<ExerciseStatusBadge status={status} />);
 
@@ -72,7 +72,7 @@ describe("ExerciseStatusBadge", () => {
   it("exposes the status to tests and styling without relying on the label text", () => {
     render(<ExerciseStatusBadge status="incorrect" />);
 
-    expect(screen.getByText("Not correct").closest("[data-status]")).toHaveAttribute(
+    expect(screen.getByText("Źle").closest("[data-status]")).toHaveAttribute(
       "data-status",
       "incorrect",
     );
@@ -83,19 +83,19 @@ describe("ExerciseList", () => {
   it("is a named, ordered list, one item per exercise, numbered by position", () => {
     renderList();
 
-    const list = screen.getByRole("list", { name: "Exercises" });
+    const list = screen.getByRole("list", { name: "Ćwiczenia" });
     const items = within(list).getAllByRole("listitem");
     expect(items).toHaveLength(3);
-    expect(items[0]).toHaveTextContent("Exercise 1");
-    expect(items[2]).toHaveTextContent("Exercise 3");
+    expect(items[0]).toHaveTextContent("Ćwiczenie 1");
+    expect(items[2]).toHaveTextContent("Ćwiczenie 3");
   });
 
   it("shows what kind of exercise each is and its prompt", () => {
     renderList();
 
-    expect(screen.getByText("Multiple choice")).toBeInTheDocument();
-    expect(screen.getByText("Text answer")).toBeInTheDocument();
-    expect(screen.getByText("True or false")).toBeInTheDocument();
+    expect(screen.getByText("Wybór odpowiedzi")).toBeInTheDocument();
+    expect(screen.getByText("Odpowiedź pisemna")).toBeInTheDocument();
+    expect(screen.getByText("Prawda czy fałsz")).toBeInTheDocument();
     expect(screen.getByText("Which greeting is polite?")).toBeInTheDocument();
   });
 
@@ -109,23 +109,23 @@ describe("ExerciseList", () => {
     renderList();
 
     const items = screen.getAllByRole("listitem");
-    expect(within(items[0]!).getByText("Not answered")).toBeInTheDocument();
-    expect(within(items[1]!).getByText("Not correct")).toBeInTheDocument();
-    expect(within(items[2]!).getByText("Correct")).toBeInTheDocument();
+    expect(within(items[0]!).getByText("Bez odpowiedzi")).toBeInTheDocument();
+    expect(within(items[1]!).getByText("Źle")).toBeInTheDocument();
+    expect(within(items[2]!).getByText("Dobrze")).toBeInTheDocument();
   });
 
   it("offers one link per exercise, whose action matches its state and whose name says which exercise", () => {
     renderList();
 
-    expect(screen.getByRole("link", { name: "Start exercise 1" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Zacznij ćwiczenie 1" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-a",
     );
-    expect(screen.getByRole("link", { name: "Try again: exercise 2" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Spróbuj ponownie: ćwiczenie 2" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-b",
     );
-    expect(screen.getByRole("link", { name: "Practise again: exercise 3" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Ćwicz ponownie: ćwiczenie 3" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-c",
     );
@@ -134,10 +134,12 @@ describe("ExerciseList", () => {
   it("puts the visible words of an action inside the link's accessible name", () => {
     renderList();
 
-    expect(screen.getByRole("link", { name: /^Start/ })).toHaveTextContent("Start");
-    expect(screen.getByRole("link", { name: /^Try again/ })).toHaveTextContent("Try again");
-    expect(screen.getByRole("link", { name: /^Practise again/ })).toHaveTextContent(
-      "Practise again",
+    expect(screen.getByRole("link", { name: /^Zacznij/ })).toHaveTextContent("Zacznij");
+    expect(screen.getByRole("link", { name: /^Spróbuj ponownie/ })).toHaveTextContent(
+      "Spróbuj ponownie",
+    );
+    expect(screen.getByRole("link", { name: /^Ćwicz ponownie/ })).toHaveTextContent(
+      "Ćwicz ponownie",
     );
   });
 

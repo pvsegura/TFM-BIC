@@ -5,9 +5,9 @@ import { LessonStatusBadge } from "./lesson-status-badge.js";
 
 describe("LessonStatusBadge", () => {
   it.each([
-    ["not_started", "Not started"],
-    ["in_progress", "In progress"],
-    ["completed", "Completed"],
+    ["not_started", "Nierozpoczęta"],
+    ["in_progress", "W trakcie"],
+    ["completed", "Ukończona"],
   ] as const)("says %s in words, so status is never conveyed by colour alone", (status, label) => {
     render(<LessonStatusBadge status={status} />);
 
@@ -29,7 +29,7 @@ describe("LessonStatusBadge", () => {
   it("exposes the status to tests and styling without relying on the label text", () => {
     render(<LessonStatusBadge status="in_progress" />);
 
-    expect(screen.getByText("In progress").closest("[data-status]")).toHaveAttribute(
+    expect(screen.getByText("W trakcie").closest("[data-status]")).toHaveAttribute(
       "data-status",
       "in_progress",
     );

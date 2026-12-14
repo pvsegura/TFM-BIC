@@ -1,11 +1,18 @@
 import type { ExerciseAnswerResponse, ExerciseResponse } from "@verbysia/contracts";
-import { render, screen, waitFor } from "@testing-library/react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { render as rtlRender, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { useState } from "react";
+import { type ReactElement, useState } from "react";
 import { MemoryRouter } from "react-router";
 import { describe, expect, it, vi } from "vitest";
 
 import { ExercisePlayer, type ExercisePlayerProps } from "./exercise-player.js";
+
+/** The player reads its workbook page through TanStack Query. */
+function render(ui: ReactElement) {
+  const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+  return rtlRender(<QueryClientProvider client={client}>{ui}</QueryClientProvider>);
+}
 
 const UNANSWERED = { status: "unanswered", attemptCount: 0, lastAnsweredAt: null } as const;
 
@@ -109,13 +116,13 @@ describe("ExercisePlayer", () => {
     renderPlayer();
 
     expect(screen.getByRole("heading", { level: 1, name: "Exercise 2 of 3" })).toBeInTheDocument();
-    expect(screen.getByText("Multiple choice")).toBeInTheDocument();
+    expect(screen.getByText("Wybór odpowiedzi")).toBeInTheDocument();
   });
 
   it("says just 'Exercise' when its place is not known", () => {
     renderPlayer({ position: null, total: null });
 
-    expect(screen.getByRole("heading", { level: 1, name: "Exercise" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "Ćwiczenie" })).toBeInTheDocument();
   });
 
   it("shows the exercise through the renderer for its type", () => {
@@ -129,7 +136,7 @@ describe("ExercisePlayer", () => {
 
     expect(screen.getByRole("status")).toBeEmptyDOMElement();
     expect(screen.queryByText(/Correct answer/)).not.toBeInTheDocument();
-    expect(screen.queryByRole("button", { name: "Try again" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Spróbuj ponownie" })).not.toBeInTheDocument();
   });
 
   it("passes the student's answer up, once", async () => {
@@ -138,7 +145,7 @@ describe("ExercisePlayer", () => {
     const user = userEvent.setup();
 
     await user.click(screen.getByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(onSubmit).toHaveBeenCalledExactlyOnceWith("a");
   });
@@ -146,16 +153,16 @@ describe("ExercisePlayer", () => {
   it("locks the controls and says it is checking while an answer is in flight", () => {
     renderPlayer({ isSubmitting: true });
 
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toBeDisabled();
     expect(screen.getByRole("radio", { name: "Cześć" })).toBeDisabled();
-    expect(screen.getByRole("status")).toHaveTextContent("Checking your answer…");
+    expect(screen.getByRole("status")).toHaveTextContent("Sprawdzanie odpowiedzi…");
   });
 
   it("tells the student, accessibly, when the answer could not be checked, and lets them try again", () => {
     renderPlayer({ submitFailed: true });
 
-    expect(screen.getByRole("alert")).toHaveTextContent("couldn't check your answer");
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeEnabled();
+    expect(screen.getByRole("alert")).toHaveTextContent("Nie udało się sprawdzić odpowiedzi");
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toBeEnabled();
   });
 
   it("reminds a returning student how their last attempt went, before they answer", () => {
@@ -196,17 +203,17 @@ describe("ExercisePlayer", () => {
     it("shows the correct verdict, the correct answer as words and the feedback, and makes the exercise read-only", () => {
       renderPlayer({ evaluation: CORRECT });
 
-      expect(screen.getByRole("status")).toHaveTextContent("Correct");
+      expect(screen.getByRole("status")).toHaveTextContent("Dobrze");
       expect(screen.getByRole("status")).toHaveTextContent("Correct answer: Dzień dobry");
       expect(screen.getByRole("status")).toHaveTextContent("Dzień dobry is polite.");
-      expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
+      expect(screen.getByRole("button", { name: "Sprawdź" })).toBeDisabled();
       expect(screen.getByRole("radio", { name: "Dzień dobry" })).toBeDisabled();
     });
 
     it("shows an incorrect verdict as 'Not quite' with the correct answer", () => {
       renderPlayer({ evaluation: INCORRECT });
 
-      expect(screen.getByRole("status")).toHaveTextContent("Not quite");
+      expect(screen.getByRole("status")).toHaveTextContent("Nie całkiem");
       expect(screen.getByRole("status")).toHaveTextContent("Correct answer: Dzień dobry");
     });
 
@@ -215,7 +222,7 @@ describe("ExercisePlayer", () => {
       render(<Harness verdict={CORRECT} />);
 
       await user.click(screen.getByRole("radio", { name: "Dzień dobry" }));
-      await user.click(screen.getByRole("button", { name: "Check answer" }));
+      await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
       expect(screen.getByRole("status")).toHaveFocus();
     });
@@ -223,8 +230,8 @@ describe("ExercisePlayer", () => {
     it("offers to try again, and to go on to the next exercise", () => {
       renderPlayer({ evaluation: INCORRECT });
 
-      expect(screen.getByRole("button", { name: "Try again" })).toBeInTheDocument();
-      expect(screen.getByRole("link", { name: "Next exercise" })).toHaveAttribute(
+      expect(screen.getByRole("button", { name: "Spróbuj ponownie" })).toBeInTheDocument();
+      expect(screen.getByRole("link", { name: "Następne ćwiczenie" })).toHaveAttribute(
         "href",
         "/learn/exercises/pl-greetings-next",
       );
@@ -233,12 +240,12 @@ describe("ExercisePlayer", () => {
     it("offers a way back to the lesson, and says so when this was the last exercise", () => {
       renderPlayer({ evaluation: CORRECT, nextHref: null, lessonFinished: true });
 
-      expect(screen.queryByRole("link", { name: "Next exercise" })).not.toBeInTheDocument();
-      expect(screen.getByRole("link", { name: "Back to lesson" })).toHaveAttribute(
+      expect(screen.queryByRole("link", { name: "Następne ćwiczenie" })).not.toBeInTheDocument();
+      expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
         "href",
         "/learn/lessons/pl-greetings",
       );
-      expect(screen.getByText("You have answered every exercise in this lesson.")).toBeVisible();
+      expect(screen.getByText("Odpowiedziałeś na wszystkie ćwiczenia z tej lekcji.")).toBeVisible();
     });
 
     it("does not claim the lesson is finished when other exercises are still unanswered", () => {
@@ -251,9 +258,9 @@ describe("ExercisePlayer", () => {
       const user = userEvent.setup();
       render(<Harness verdict={INCORRECT} />);
       await user.click(screen.getByRole("radio", { name: "Cześć" }));
-      await user.click(screen.getByRole("button", { name: "Check answer" }));
+      await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-      await user.click(screen.getByRole("button", { name: "Try again" }));
+      await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
       expect(screen.getByRole("radio", { name: "Cześć" })).not.toBeChecked();
       expect(screen.getByRole("radio", { name: "Cześć" })).toBeEnabled();
@@ -265,9 +272,9 @@ describe("ExercisePlayer", () => {
       const user = userEvent.setup();
       render(<Harness verdict={INCORRECT} exercise={TYPED} clearsLater />);
       await user.type(screen.getByLabelText("Type the Polish for: Good night."), "wrong");
-      await user.click(screen.getByRole("button", { name: "Check answer" }));
+      await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-      await user.click(screen.getByRole("button", { name: "Try again" }));
+      await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
       await waitFor(() => {
         expect(screen.getByLabelText("Type the Polish for: Good night.")).toHaveFocus();
@@ -279,9 +286,9 @@ describe("ExercisePlayer", () => {
       const user = userEvent.setup();
       render(<Harness verdict={INCORRECT} clearsLater />);
       await user.click(screen.getByRole("radio", { name: "Cześć" }));
-      await user.click(screen.getByRole("button", { name: "Check answer" }));
+      await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-      await user.click(screen.getByRole("button", { name: "Try again" }));
+      await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
       await waitFor(() => {
         expect(screen.getByRole("radio", { name: "Dzień dobry" })).toHaveFocus();
@@ -292,9 +299,9 @@ describe("ExercisePlayer", () => {
       const user = userEvent.setup();
       render(<Harness verdict={INCORRECT} exercise={TYPED} />);
       await user.type(screen.getByLabelText("Type the Polish for: Good night."), "wrong");
-      await user.click(screen.getByRole("button", { name: "Check answer" }));
+      await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-      await user.click(screen.getByRole("button", { name: "Try again" }));
+      await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
       expect(screen.getByLabelText("Type the Polish for: Good night.")).toHaveValue("");
       expect(screen.getByLabelText("Type the Polish for: Good night.")).toHaveFocus();
@@ -304,7 +311,7 @@ describe("ExercisePlayer", () => {
   it("always offers a way back to the lesson", () => {
     renderPlayer();
 
-    expect(screen.getByRole("link", { name: "Back to lesson" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons/pl-greetings",
     );

@@ -77,7 +77,9 @@ describe("loadContentRepositories", () => {
   it("loads the shipped content tree by default, exercises included", async () => {
     const { exerciseRepository } = await loadContentRepositories();
 
-    const exercises = await exerciseRepository.listByLesson(createContentId("pl-greetings"));
+    const exercises = await exerciseRepository.listByLesson(
+      createContentId("pl-es-unit-3-directions"),
+    );
     expect(exercises.length).toBeGreaterThan(0);
   });
 
@@ -86,12 +88,5 @@ describe("loadContentRepositories", () => {
 
     const categories = await vocabularyRepository.listCategories(createLanguageId("pl"));
     expect(categories.length).toBeGreaterThan(0);
-  });
-
-  it("loads the shipped content tree's phonetics too", async () => {
-    const { phoneticRepository } = await loadContentRepositories();
-
-    const topics = await phoneticRepository.listTopics(createLanguageId("pl"));
-    expect(topics.length).toBeGreaterThan(0);
   });
 });

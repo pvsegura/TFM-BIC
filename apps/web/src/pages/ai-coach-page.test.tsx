@@ -24,13 +24,13 @@ const STATUS: CoachStatusResponse = {
     "explain",
     "practice",
     "conversation",
-    "vocabulary",
+    "słówka",
     "lesson-help",
     "video-help",
     "pronunciation",
   ],
   maxMessageLength: 1000,
-  learner: { languageId: "pl", languageName: "Polish", cefrLevel: "A2" },
+  learner: { languageId: "pl", languageName: "polski", cefrLevel: "A2" },
 };
 
 function answer(overrides: Partial<CoachMessageResponse> = {}): CoachMessageResponse {
@@ -55,7 +55,7 @@ function renderAt(path = "/learn/coach") {
 beforeEach(() => {
   vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
   vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue({
-    languages: [{ code: "pl", name: "Polish", locale: "pl-PL", direction: "ltr" }],
+    languages: [{ code: "pl", name: "polski", locale: "pl-PL", direction: "ltr" }],
   } as never);
 });
 
@@ -69,7 +69,7 @@ describe("AiCoachPage", () => {
 
     renderAt();
 
-    expect(await screen.findByText("Polish")).toBeInTheDocument();
+    expect(await screen.findByText("polski")).toBeInTheDocument();
     expect(screen.getByText("A2")).toBeInTheDocument();
     expect(screen.getByText(/comes from the lessons you have worked on/i)).toBeInTheDocument();
   });
@@ -77,22 +77,22 @@ describe("AiCoachPage", () => {
   it("says the level is not set rather than guessing one", async () => {
     vi.spyOn(coachApi, "fetchCoachStatus").mockResolvedValue({
       ...STATUS,
-      learner: { languageId: "pl", languageName: "Polish", cefrLevel: null },
+      learner: { languageId: "pl", languageName: "polski", cefrLevel: null },
     });
 
     renderAt();
 
-    expect(await screen.findByText("Not set yet")).toBeInTheDocument();
+    expect(await screen.findByText("Jeszcze nieustalony")).toBeInTheDocument();
   });
 
   it("answers a question and reports what it looked at, in the learner's words", async () => {
     vi.spyOn(coachApi, "fetchCoachStatus").mockResolvedValue(STATUS);
     const send = vi.spyOn(coachApi, "sendCoachMessage").mockResolvedValue(answer());
     renderAt();
-    const box = await screen.findByLabelText("Your message");
+    const box = await screen.findByLabelText("Twoja wiadomość");
 
     await userEvent.type(box, "Why was my answer wrong?");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     expect(await screen.findByText(/Dzień dobry.*daytime greeting/)).toBeInTheDocument();
     // Not the tool's name: the learner reads what was consulted, not an internal identifier.
@@ -107,13 +107,13 @@ describe("AiCoachPage", () => {
     vi.spyOn(coachApi, "fetchCoachStatus").mockResolvedValue(STATUS);
     const send = vi.spyOn(coachApi, "sendCoachMessage").mockResolvedValue(answer());
     renderAt();
-    const box = await screen.findByLabelText("Your message");
+    const box = await screen.findByLabelText("Twoja wiadomość");
 
     await userEvent.type(box, "First question");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
     await screen.findByText(/daytime greeting/);
     await userEvent.type(box, "Another example?");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     await waitFor(() => expect(send).toHaveBeenCalledTimes(2));
     expect(send.mock.calls[1]?.[0].history).toEqual([
@@ -127,8 +127,8 @@ describe("AiCoachPage", () => {
     const send = vi.spyOn(coachApi, "sendCoachMessage").mockResolvedValue(answer());
     renderAt();
 
-    await userEvent.type(await screen.findByLabelText("Your message"), "hello");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.type(await screen.findByLabelText("Twoja wiadomość"), "hello");
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     await waitFor(() => expect(send).toHaveBeenCalled());
     const sent = JSON.stringify(send.mock.calls[0]?.[0]);
@@ -143,13 +143,13 @@ describe("AiCoachPage", () => {
     renderAt("/learn/coach?vocabulary=pl-dom&language=pl");
 
     // The mode the entry point promised is pre-selected.
-    expect(await screen.findByLabelText("Your message")).toBeInTheDocument();
-    await userEvent.type(screen.getByLabelText("Your message"), "Help me remember this word");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    expect(await screen.findByLabelText("Twoja wiadomość")).toBeInTheDocument();
+    await userEvent.type(screen.getByLabelText("Twoja wiadomość"), "Help me remember this word");
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     await waitFor(() => expect(send).toHaveBeenCalled());
     expect(send.mock.calls[0]?.[0]).toMatchObject({
-      mode: "vocabulary",
+      mode: "słówka",
       context: { type: "vocabulary-item", vocabularyItemId: "pl-dom" },
     });
   });
@@ -159,8 +159,8 @@ describe("AiCoachPage", () => {
     const send = vi.spyOn(coachApi, "sendCoachMessage").mockResolvedValue(answer());
     renderAt("/learn/coach?lesson=NOT%20AN%20ID&language=pl");
 
-    await userEvent.type(await screen.findByLabelText("Your message"), "hello");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.type(await screen.findByLabelText("Twoja wiadomość"), "hello");
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     await waitFor(() => expect(send).toHaveBeenCalled());
     expect(send.mock.calls[0]?.[0].context).toBeUndefined();
@@ -188,12 +188,12 @@ describe("AiCoachPage", () => {
     );
     renderAt();
 
-    await userEvent.type(await screen.findByLabelText("Your message"), "practice");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.type(await screen.findByLabelText("Twoja wiadomość"), "practice");
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     expect(await screen.findByText("Greetings recall")).toBeInTheDocument();
     expect(screen.getByText(/Nothing here is saved or scored/i)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole("button", { name: "Check answer" }));
+    await userEvent.click(screen.getByRole("button", { name: "Sprawdź odpowiedź" }));
     // The verdict is in words, and the explanation comes with it.
     expect(screen.getByRole("status")).toHaveTextContent(/Dzień dobry/);
   });
@@ -203,7 +203,7 @@ describe("AiCoachPage", () => {
 
     renderAt();
 
-    expect(await screen.findByText(/not saved/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Niezapisane/i)).toBeInTheDocument();
   });
 
   it("stays usable when the coach is switched off, and points at the rest of the product", async () => {
@@ -213,7 +213,7 @@ describe("AiCoachPage", () => {
 
     expect(await screen.findByText(/not switched on here yet/i)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "lessons" })).toBeInTheDocument();
-    expect(screen.queryByLabelText("Your message")).not.toBeInTheDocument();
+    expect(screen.queryByLabelText("Twoja wiadomość")).not.toBeInTheDocument();
   });
 
   it("shows a failure with a retry, without blaming the learner", async () => {
@@ -224,11 +224,11 @@ describe("AiCoachPage", () => {
       .mockResolvedValueOnce(answer());
     renderAt();
 
-    await userEvent.type(await screen.findByLabelText("Your message"), "hello");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.type(await screen.findByLabelText("Twoja wiadomość"), "hello");
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/went wrong/i);
-    await userEvent.click(screen.getByRole("button", { name: "Try again" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent(/Coś poszło nie tak/i);
+    await userEvent.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     await waitFor(() => expect(send).toHaveBeenCalledTimes(2));
     expect(await screen.findByText(/daytime greeting/)).toBeInTheDocument();
@@ -244,11 +244,11 @@ describe("AiCoachPage", () => {
       .mockImplementation(() => new Promise((r) => (resolve = r)));
     renderAt();
 
-    await userEvent.type(await screen.findByLabelText("Your message"), "hello");
-    await userEvent.click(screen.getByRole("button", { name: "Send" }));
+    await userEvent.type(await screen.findByLabelText("Twoja wiadomość"), "hello");
+    await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
-    expect(screen.getByRole("status")).toHaveTextContent(/thinking/i);
-    expect(screen.getByRole("button", { name: "Sending…" })).toBeDisabled();
+    expect(screen.getByRole("status")).toHaveTextContent(/myśli/i);
+    expect(screen.getByRole("button", { name: "Wysyłanie…" })).toBeDisabled();
     resolve(answer());
     await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
   });

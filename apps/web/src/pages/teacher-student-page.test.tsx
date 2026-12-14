@@ -117,7 +117,7 @@ describe("TeacherStudentPage", () => {
     expect(await screen.findByRole("heading", { level: 1, name: "Ana Nowak" })).toBeVisible();
     expect(fetch).toHaveBeenCalledWith(ID);
     expect(screen.getByText("Active")).toBeVisible();
-    expect(screen.getByRole("link", { name: "Back to your students" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Wróć do listy uczniów" })).toHaveAttribute(
       "href",
       "/teacher",
     );
@@ -127,7 +127,7 @@ describe("TeacherStudentPage", () => {
     vi.spyOn(api, "fetchTeacherStudent").mockResolvedValue(DETAIL);
     renderPage();
 
-    const lessons = await screen.findByRole("region", { name: "Lessons" });
+    const lessons = await screen.findByRole("region", { name: "Lekcje" });
     expect(within(lessons).getByText("PL · A1")).toBeVisible();
     expect(
       within(lessons).getByText("2 of 4 published lessons completed · 1 in progress"),
@@ -139,16 +139,16 @@ describe("TeacherStudentPage", () => {
       within(lessons).getByText(/1 lesson record is for a lesson no longer in the catalog/),
     ).toBeVisible();
     expect(within(lessons).getByText("Greetings")).toBeVisible();
-    expect(within(lessons).getByText("Lesson no longer available")).toBeVisible();
-    expect(within(lessons).getByText("Completed")).toBeVisible();
-    expect(within(lessons).getByText("In progress")).toBeVisible();
+    expect(within(lessons).getByText("Lekcja nie jest już dostępna")).toBeVisible();
+    expect(within(lessons).getByText("Ukończona")).toBeVisible();
+    expect(within(lessons).getByText("W trakcie")).toBeVisible();
   });
 
   it("shows exercise performance with definitions and each verdict in words", async () => {
     vi.spyOn(api, "fetchTeacherStudent").mockResolvedValue(DETAIL);
     renderPage();
 
-    const exercises = await screen.findByRole("region", { name: "Exercises" });
+    const exercises = await screen.findByRole("region", { name: "Ćwiczenia" });
     expect(within(exercises).getByText("75%")).toBeVisible();
     expect(within(exercises).getByText("3 correct · 1 incorrect")).toBeVisible();
     expect(within(exercises).getByText("1 of 2")).toBeVisible();
@@ -159,7 +159,7 @@ describe("TeacherStudentPage", () => {
     vi.spyOn(api, "fetchTeacherStudent").mockResolvedValue(DETAIL);
     renderPage();
 
-    const points = await screen.findByRole("region", { name: "Points and achievements" });
+    const points = await screen.findByRole("region", { name: "Punkty i osiągnięcia" });
     expect(within(points).getByText("60")).toBeVisible();
     expect(within(points).getByText("1 of 5")).toBeVisible();
     expect(within(points).getByText("First exercise")).toBeVisible();
@@ -169,7 +169,7 @@ describe("TeacherStudentPage", () => {
     vi.spyOn(api, "fetchTeacherStudent").mockResolvedValue(DETAIL);
     renderPage();
 
-    const progress = await screen.findByRole("region", { name: "Progress over time" });
+    const progress = await screen.findByRole("region", { name: "Postępy w czasie" });
     expect(progress.querySelector("[data-chart]")).toHaveAttribute("aria-hidden", "true");
     const table = within(progress).getByRole("table", { name: /Weekly activity/ });
     const rows = within(table).getAllByRole("row");
@@ -182,22 +182,24 @@ describe("TeacherStudentPage", () => {
     vi.spyOn(api, "fetchTeacherStudent").mockRejectedValue(new ApiError("Student not found.", 404));
     renderPage();
 
-    expect(await screen.findByRole("heading", { name: "Student not found" })).toBeVisible();
+    expect(await screen.findByRole("heading", { name: "Nie znaleziono ucznia" })).toBeVisible();
     expect(
-      screen.getByText("This student is not in your list, or the link is out of date."),
+      screen.getByText("Tego ucznia nie ma na Twojej liście albo link jest nieaktualny."),
     ).toBeVisible();
   });
 
   it("shows a loading state and a retryable error", async () => {
     const fetch = vi
       .spyOn(api, "fetchTeacherStudent")
-      .mockRejectedValueOnce(new ApiError("Internal Server Error", 500))
+      .mockRejectedValueOnce(
+        new ApiError("Wystąpił błąd serwera. Spróbuj ponownie za chwilę.", 500),
+      )
       .mockResolvedValue(DETAIL);
     const user = userEvent.setup();
     renderPage();
 
-    expect(screen.getByText("Loading student…")).toBeVisible();
-    await user.click(await screen.findByRole("button", { name: "Try again" }));
+    expect(screen.getByText("Ładowanie ucznia…")).toBeVisible();
+    await user.click(await screen.findByRole("button", { name: "Spróbuj ponownie" }));
     expect(await screen.findByRole("heading", { level: 1, name: "Ana Nowak" })).toBeVisible();
     expect(fetch).toHaveBeenCalledTimes(2);
   });
@@ -209,10 +211,10 @@ describe("TeacherStudentPage", () => {
     await screen.findByRole("heading", { level: 1 });
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual([
-      "Lessons",
-      "Exercises",
-      "Points and achievements",
-      "Progress over time",
+      "Lekcje",
+      "Ćwiczenia",
+      "Punkty i osiągnięcia",
+      "Postępy w czasie",
     ]);
   });
 });

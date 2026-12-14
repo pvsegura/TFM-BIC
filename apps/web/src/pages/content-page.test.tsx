@@ -13,7 +13,7 @@ const ITEM = {
   id: "pl-greetings",
   languageId: "pl",
   levelId: "a1",
-  type: "lesson",
+  type: "lekcja",
   title: "Greetings and goodbyes",
   description: "Say hello.",
   order: 10,
@@ -30,7 +30,7 @@ const ITEM = {
 
 const LANGUAGES = {
   languages: [
-    { code: "pl", name: "Polish", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
+    { code: "pl", name: "polski", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
   ],
 } as unknown as LanguagesResponse;
 
@@ -99,7 +99,7 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     vi.spyOn(catalogApi, "fetchContent").mockReturnValue(new Promise(() => undefined));
     renderAt("/learn/pl/a1/pl-greetings");
 
-    expect(await screen.findByRole("status")).toHaveTextContent(/loading/i);
+    expect(await screen.findByRole("status")).toHaveTextContent(/Wczytywanie/i);
   });
 
   it.each([404, 400])("shows a safe not-found state when the API says %i", async (status) => {
@@ -108,10 +108,7 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     renderAt("/learn/pl/a1/pl-draft");
 
     expect(await screen.findByRole("heading", { name: /content not found/i })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /choose a language/i })).toHaveAttribute(
-      "href",
-      "/learn",
-    );
+    expect(screen.getByRole("link", { name: /Wybierz kurs/i })).toHaveAttribute("href", "/learn");
   });
 
   it("does not trust the URL: an item filed under a different language or level is not found", async () => {
@@ -132,7 +129,7 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     renderAt("/learn/pl/a1/pl-greetings");
 
     expect(await screen.findByRole("alert")).toHaveTextContent(/couldn.t load this content/i);
-    await user.click(screen.getByRole("button", { name: "Try again" }));
+    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByRole("heading", { level: 1 })).toBeInTheDocument();
     expect(fetchContent).toHaveBeenCalledTimes(2);

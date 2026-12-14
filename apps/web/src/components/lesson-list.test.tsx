@@ -35,7 +35,7 @@ describe("LessonList", () => {
   it("is a named ordered list, in the order given (the API already sorted it)", () => {
     renderList([lesson("xx-b"), lesson("xx-a")]);
 
-    const list = screen.getByRole("list", { name: "Lessons" });
+    const list = screen.getByRole("list", { name: "Lekcje" });
     expect(list.tagName).toBe("OL");
     const items = within(list).getAllByRole("listitem");
     expect(items[0]).toHaveTextContent("Title xx-b");
@@ -60,8 +60,8 @@ describe("LessonList", () => {
     renderList([lesson("xx-a", "completed"), lesson("xx-b", "in_progress"), lesson("xx-c")]);
 
     const items = screen.getAllByRole("listitem");
-    expect(items[0]).toHaveTextContent("Completed");
-    expect(items[1]).toHaveTextContent("In progress");
-    expect(items[2]).toHaveTextContent("Not started");
+    expect(items[0]).toHaveTextContent("Ukończona");
+    expect(items[1]).toHaveTextContent("W trakcie");
+    expect(items[2]).toHaveTextContent("Nierozpoczęta");
   });
 });

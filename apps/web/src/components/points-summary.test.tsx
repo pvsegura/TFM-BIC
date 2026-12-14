@@ -75,7 +75,7 @@ describe("PointsSummary", () => {
     renderSummary(SUMMARY);
 
     expect(screen.getByText("8 / 20")).toBeVisible();
-    expect(screen.getByRole("link", { name: "View all achievements" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Zobacz wszystkie osiągnięcia" })).toHaveAttribute(
       "href",
       "/achievements",
     );
@@ -84,18 +84,18 @@ describe("PointsSummary", () => {
   it("lists the recent rewards with what each was for", () => {
     renderSummary(SUMMARY);
 
-    const recent = screen.getByRole("list", { name: "Points history" });
+    const recent = screen.getByRole("list", { name: "Historia punktów" });
     const items = within(recent).getAllByRole("listitem");
     expect(items[0]).toHaveTextContent("+10");
-    expect(items[0]).toHaveTextContent("Exercise completed");
-    expect(items[1]).toHaveTextContent("Lesson completed");
-    expect(items[2]).toHaveTextContent("Achievement unlocked: First exercise");
+    expect(items[0]).toHaveTextContent("Ukończone ćwiczenie");
+    expect(items[1]).toHaveTextContent("Lekcja ukończona");
+    expect(items[2]).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
   });
 
   it("shows the achievements the student is closest to, with their progress", () => {
     renderSummary(SUMMARY);
 
-    expect(screen.getByRole("heading", { name: "Closest achievements" })).toBeVisible();
+    expect(screen.getByRole("heading", { name: "Najbliższe osiągnięcia" })).toBeVisible();
     expect(screen.getByRole("progressbar", { name: "Ten exercises progress" })).toHaveAttribute(
       "value",
       "3",
@@ -108,20 +108,18 @@ describe("PointsSummary", () => {
 
     expect(screen.getByText("0")).toBeVisible();
     expect(screen.getByText("0 / 4")).toBeVisible();
+    expect(screen.getByText("Brak punktów")).toBeVisible();
+    expect(screen.queryByRole("list", { name: "Historia punktów" })).not.toBeInTheDocument();
     expect(
-      screen.getByText(
-        "No points yet. Complete an exercise or a lesson to earn your first points.",
-      ),
-    ).toBeVisible();
-    expect(screen.queryByRole("list", { name: "Points history" })).not.toBeInTheDocument();
-    expect(screen.queryByRole("heading", { name: "Closest achievements" })).not.toBeInTheDocument();
+      screen.queryByRole("heading", { name: "Najbliższe osiągnięcia" }),
+    ).not.toBeInTheDocument();
   });
 
   it("is a labelled region with a heading hierarchy a screen reader can navigate", () => {
     renderSummary(SUMMARY);
 
-    const region = screen.getByRole("region", { name: "Your points" });
-    expect(within(region).getByRole("heading", { level: 2, name: "Your points" })).toBeVisible();
+    const region = screen.getByRole("region", { name: "Twoje punkty" });
+    expect(within(region).getByRole("heading", { level: 2, name: "Twoje punkty" })).toBeVisible();
     expect(within(region).getAllByRole("heading", { level: 3 }).length).toBeGreaterThan(0);
   });
 });

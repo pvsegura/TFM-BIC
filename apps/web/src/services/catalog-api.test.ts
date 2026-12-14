@@ -10,7 +10,7 @@ import {
 
 const LANGUAGE = {
   code: "pl",
-  name: "Polish",
+  name: "polski",
   nativeName: "polski",
   locale: "pl-PL",
   direction: "ltr",
@@ -20,7 +20,7 @@ const SUMMARY = {
   id: "pl-greetings",
   languageId: "pl",
   levelId: "a1",
-  type: "lesson",
+  type: "lekcja",
   title: "Greetings",
   description: "Say hello.",
   order: 10,
@@ -133,7 +133,7 @@ describe("catalog API client", () => {
 
     stub(500, "<html>Bad gateway</html>");
     const generic = (await fetchLanguages().catch((e: unknown) => e)) as ApiError;
-    expect(generic.message).toBe("Something went wrong. Please try again.");
+    expect(generic.message).toBe("Coś poszło nie tak. Spróbuj ponownie za chwilę.");
     expect(generic.message).not.toContain("html");
   });
 
@@ -162,6 +162,6 @@ describe("catalog API client", () => {
     const error = (await fetchLanguages().catch((e: unknown) => e)) as ApiError;
 
     expect(error.status).toBe(502);
-    expect(error.message).toBe("Something went wrong. Please try again.");
+    expect(error.message).toBe("Coś poszło nie tak. Spróbuj ponownie za chwilę.");
   });
 });

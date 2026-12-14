@@ -33,9 +33,12 @@ describe("RouteErrorFallback (M18 error boundary)", () => {
   it("shows a safe message instead of the error, with a way to recover", () => {
     renderBroken();
 
-    expect(screen.getByRole("heading", { name: "Something went wrong" })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Reload the page" })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Go to the home page" })).toHaveAttribute("href", "/");
+    expect(screen.getByRole("heading", { name: "Coś poszło nie tak" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Odśwież stronę" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Przejdź na stronę główną" })).toHaveAttribute(
+      "href",
+      "/",
+    );
     expect(document.body.textContent).not.toContain("secret detail");
     expect(document.body.textContent).not.toContain("TypeError");
   });

@@ -72,11 +72,11 @@ describe("AchievementsPage", () => {
 
     renderPage();
 
-    expect(screen.getByRole("heading", { level: 1, name: "Achievements" })).toBeVisible();
+    expect(screen.getByRole("heading", { level: 1, name: "Osiągnięcia" })).toBeVisible();
     expect(await screen.findByText("1 of 2 unlocked")).toBeVisible();
     expect(screen.getByRole("heading", { name: "First exercise" })).toBeVisible();
     expect(screen.getByRole("heading", { name: "Ten exercises" })).toBeVisible();
-    expect(screen.getByText("Locked")).toBeVisible();
+    expect(screen.getByText("Do zdobycia")).toBeVisible();
     expect(screen.getByText("Unlocked Jan 15, 2026")).toBeVisible();
     expect(screen.getByText("3 / 10")).toBeVisible();
   });
@@ -95,9 +95,9 @@ describe("AchievementsPage", () => {
 
     renderPage();
 
-    const history = await screen.findByRole("list", { name: "Points history" });
+    const history = await screen.findByRole("list", { name: "Historia punktów" });
     expect(within(history).getAllByRole("listitem")).toHaveLength(2);
-    expect(screen.getByRole("heading", { level: 2, name: "Points history" })).toBeVisible();
+    expect(screen.getByRole("heading", { level: 2, name: "Historia punktów" })).toBeVisible();
   });
 
   it("loads more history on request, following the cursor the server gave, and stops at the end", async () => {
@@ -108,23 +108,23 @@ describe("AchievementsPage", () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.click(await screen.findByRole("button", { name: "Show more" }));
+    await user.click(await screen.findByRole("button", { name: "Pokaż więcej" }));
 
-    const history = screen.getByRole("list", { name: "Points history" });
+    const history = screen.getByRole("list", { name: "Historia punktów" });
     await waitFor(() => {
       expect(within(history).getAllByRole("listitem")).toHaveLength(3);
     });
     expect(api.history).toHaveBeenNthCalledWith(2, 2);
-    expect(screen.queryByRole("button", { name: "Show more" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Pokaż więcej" })).not.toBeInTheDocument();
   });
 
   it("does not offer more history when there is no next page", async () => {
     mockApi();
 
     renderPage();
-    await screen.findByRole("list", { name: "Points history" });
+    await screen.findByRole("list", { name: "Historia punktów" });
 
-    expect(screen.queryByRole("button", { name: "Show more" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Pokaż więcej" })).not.toBeInTheDocument();
   });
 
   it("says there is no history yet, rather than showing an empty list", async () => {
@@ -133,12 +133,8 @@ describe("AchievementsPage", () => {
 
     renderPage();
 
-    expect(
-      await screen.findByText(
-        "No points yet. Complete an exercise or a lesson to earn your first points.",
-      ),
-    ).toBeVisible();
-    expect(screen.queryByRole("list", { name: "Points history" })).not.toBeInTheDocument();
+    expect(await screen.findByText("Brak punktów")).toBeVisible();
+    expect(screen.queryByRole("list", { name: "Historia punktów" })).not.toBeInTheDocument();
   });
 
   it("says it is loading while it waits", () => {
@@ -148,7 +144,7 @@ describe("AchievementsPage", () => {
     renderPage();
 
     expect(screen.getAllByRole("status").map((s) => s.textContent)).toEqual(
-      expect.arrayContaining(["Loading achievements…", "Loading points history…"]),
+      expect.arrayContaining(["Wczytywanie osiągnięć…", "Wczytywanie historii punktów…"]),
     );
   });
 
@@ -161,10 +157,10 @@ describe("AchievementsPage", () => {
 
     renderPage();
 
-    const alert = await screen.findByText("We couldn't load your achievements. Please try again.");
+    const alert = await screen.findByText("Nie udało się wczytać osiągnięć. Spróbuj ponownie.");
     expect(alert).toBeVisible();
     expect(document.body).not.toHaveTextContent("secret-host");
-    await user.click(screen.getAllByRole("button", { name: "Try again" })[0]!);
+    await user.click(screen.getAllByRole("button", { name: "Spróbuj ponownie" })[0]!);
     expect(await screen.findByText("1 of 2 unlocked")).toBeVisible();
   });
 
@@ -176,7 +172,7 @@ describe("AchievementsPage", () => {
 
     expect(await screen.findByText("1 of 2 unlocked")).toBeVisible();
     expect(
-      await screen.findByText("We couldn't load your points history. Please try again."),
+      await screen.findByText("Nie udało się wczytać historii punktów. Spróbuj ponownie."),
     ).toBeVisible();
   });
 });

@@ -49,7 +49,7 @@ describe("LessonExercises", () => {
       .mockResolvedValue(list(0, ["unanswered"]));
     renderSection();
 
-    await screen.findByRole("list", { name: "Exercises" });
+    await screen.findByRole("list", { name: "Ćwiczenia" });
 
     expect(fetchList).toHaveBeenCalledExactlyOnceWith("pl-greetings");
   });
@@ -60,7 +60,7 @@ describe("LessonExercises", () => {
     );
     renderSection();
 
-    expect(await screen.findByRole("heading", { level: 2, name: "Practice" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 2, name: "Ćwiczenia" })).toBeInTheDocument();
     expect(screen.getByText("1 of 3 exercises answered")).toBeInTheDocument();
     expect(screen.getAllByRole("listitem")).toHaveLength(3);
   });
@@ -69,7 +69,7 @@ describe("LessonExercises", () => {
     vi.spyOn(exercisesApi, "fetchLessonExercises").mockResolvedValue(list(0, ["unanswered"]));
     renderSection();
 
-    expect(await screen.findByRole("link", { name: "Start exercise 1" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Zacznij ćwiczenie 1" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-greetings-0",
     );
@@ -81,7 +81,7 @@ describe("LessonExercises", () => {
     );
     renderSection();
 
-    expect(await screen.findByText("You have answered every exercise.")).toBeInTheDocument();
+    expect(await screen.findByText("Odpowiedziałeś na wszystkie ćwiczenia.")).toBeInTheDocument();
   });
 
   it("shows nothing at all for a lesson with no exercises: no empty heading", async () => {
@@ -99,21 +99,21 @@ describe("LessonExercises", () => {
     vi.spyOn(exercisesApi, "fetchLessonExercises").mockReturnValue(new Promise(() => undefined));
     renderSection();
 
-    expect(screen.getByRole("status")).toHaveTextContent("Loading exercises…");
+    expect(screen.getByRole("status")).toHaveTextContent("Wczytywanie ćwiczeń…");
   });
 
   it("reports a failure to load, without hiding the lesson, and can try again", async () => {
     const fetchList = vi
       .spyOn(exercisesApi, "fetchLessonExercises")
-      .mockRejectedValueOnce(new ApiError("Something went wrong. Please try again.", 500))
+      .mockRejectedValueOnce(new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500))
       .mockResolvedValueOnce(list(0, ["unanswered"]));
     renderSection();
     const user = userEvent.setup();
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("couldn't load the exercises");
-    await user.click(screen.getByRole("button", { name: "Try again" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent("Nie udało się wczytać ćwiczeń");
+    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
-    expect(await screen.findByRole("list", { name: "Exercises" })).toBeInTheDocument();
+    expect(await screen.findByRole("list", { name: "Ćwiczenia" })).toBeInTheDocument();
     expect(fetchList).toHaveBeenCalledTimes(2);
   });
 });

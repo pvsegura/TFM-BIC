@@ -26,7 +26,7 @@ describe("LessonCompletion", () => {
       const user = userEvent.setup();
       const { onComplete } = setup({ status });
 
-      await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+      await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
       expect(onComplete).toHaveBeenCalledTimes(1);
     },
@@ -37,7 +37,7 @@ describe("LessonCompletion", () => {
     const { onComplete } = setup();
 
     await user.tab();
-    expect(screen.getByRole("button", { name: "Complete lesson" })).toHaveFocus();
+    expect(screen.getByRole("button", { name: "Ukończ lekcję" })).toHaveFocus();
     await user.keyboard("{Enter}");
 
     expect(onComplete).toHaveBeenCalledTimes(1);
@@ -53,7 +53,7 @@ describe("LessonCompletion", () => {
     const user = userEvent.setup();
     const { onComplete } = setup({ isSubmitting: true });
 
-    const button = screen.getByRole("button", { name: "Completing…" });
+    const button = screen.getByRole("button", { name: "Zapisywanie…" });
     await user.click(button);
 
     expect(button).toBeDisabled();
@@ -63,8 +63,8 @@ describe("LessonCompletion", () => {
   it("confirms a completed lesson in a status region and offers no button", () => {
     setup({ status: "completed" });
 
-    expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
-    expect(screen.queryByRole("button", { name: /complete lesson/i })).not.toBeInTheDocument();
+    expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
+    expect(screen.queryByRole("button", { name: /Ukończ lekcję/i })).not.toBeInTheDocument();
   });
 
   it("keeps the status region in the page before completion, so the confirmation is announced when it appears", () => {
@@ -89,13 +89,13 @@ describe("LessonCompletion", () => {
     );
 
     expect(screen.getByRole("status")).toBe(region);
-    expect(region).toHaveTextContent("Lesson completed");
+    expect(region).toHaveTextContent("Lekcja ukończona");
   });
 
   it("does not use colour alone to say completed: the words and a check are there", () => {
     setup({ status: "completed" });
 
-    expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
+    expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     expect(screen.getByTestId("completion-check")).toHaveAttribute("aria-hidden", "true");
   });
 
@@ -104,9 +104,9 @@ describe("LessonCompletion", () => {
     const { onComplete } = setup({ hasError: true });
 
     expect(screen.getByRole("alert")).toHaveTextContent(
-      "We couldn't save your progress. Please try again.",
+      "Nie udało się zapisać postępu. Spróbuj ponownie.",
     );
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
@@ -136,7 +136,7 @@ describe("LessonCompletion — rewards", () => {
     setup({ status: "completed", rewards: EARNED });
 
     const status = screen.getByRole("status");
-    expect(status).toHaveTextContent("Lesson completed");
+    expect(status).toHaveTextContent("Lekcja ukończona");
     expect(status).toHaveTextContent("+75 points");
     expect(status).toHaveTextContent("First lesson");
   });

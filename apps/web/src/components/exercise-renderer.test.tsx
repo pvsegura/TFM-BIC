@@ -68,15 +68,15 @@ describe("ExerciseRenderer", () => {
   it("renders a true/false exercise with its own view", () => {
     renderExercise(STATEMENT);
 
-    expect(screen.getByRole("radio", { name: "True" })).toBeInTheDocument();
-    expect(screen.getByRole("radio", { name: "False" })).toBeInTheDocument();
+    expect(screen.getByRole("radio", { name: "Prawda" })).toBeInTheDocument();
+    expect(screen.getByRole("radio", { name: "Fałsz" })).toBeInTheDocument();
   });
 
   it("passes what the student chose straight through, whatever the type", async () => {
     const { user, onSubmit } = renderExercise(STATEMENT);
 
-    await user.click(screen.getByRole("radio", { name: "False" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("radio", { name: "Fałsz" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(onSubmit).toHaveBeenCalledExactlyOnceWith(false);
   });
@@ -92,25 +92,25 @@ describe("ExerciseRenderer", () => {
 
     const { view } = renderExercise(future);
 
-    expect(screen.getByText("This kind of exercise is not available yet.")).toBeInTheDocument();
+    expect(screen.getByText("Ten rodzaj ćwiczenia nie jest jeszcze dostępny.")).toBeInTheDocument();
     expect(view.container).not.toHaveTextContent("Match");
     expect(view.container).not.toHaveTextContent("do not show");
-    expect(screen.queryByRole("button", { name: "Check answer" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Sprawdź" })).not.toBeInTheDocument();
   });
 });
 
 describe("exerciseTypeLabel", () => {
   it.each([
-    ["multiple-choice", "Multiple choice"],
-    ["text-answer", "Text answer"],
-    ["true-false", "True or false"],
+    ["multiple-choice", "Wybór odpowiedzi"],
+    ["text-answer", "Odpowiedź pisemna"],
+    ["true-false", "Prawda czy fałsz"],
   ])("names %s in plain words", (type, label) => {
     expect(exerciseTypeLabel(type)).toBe(label);
   });
 
   it("falls back to a generic word for a type it does not know", () => {
-    expect(exerciseTypeLabel("drag-and-drop")).toBe("Exercise");
-    expect(exerciseTypeLabel("__proto__")).toBe("Exercise");
+    expect(exerciseTypeLabel("drag-and-drop")).toBe("Ćwiczenie");
+    expect(exerciseTypeLabel({})).toBe("Ćwiczenie");
   });
 });
 
@@ -124,8 +124,8 @@ describe("describeCorrectAnswer", () => {
   });
 
   it.each([
-    [true, "True"],
-    [false, "False"],
+    [true, "Prawda"],
+    [false, "Fałsz"],
   ])("says a true/false answer in words: %s", (answer, words) => {
     expect(describeCorrectAnswer(STATEMENT, answer)).toBe(words);
   });

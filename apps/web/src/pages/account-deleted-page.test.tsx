@@ -11,9 +11,12 @@ describe("AccountDeletedPage", () => {
     renderWithProviders(<Stub initialEntries={["/account-deleted"]} />);
 
     expect(
-      screen.getByRole("heading", { name: "Your account has been deleted" }),
+      screen.getByRole("heading", { name: "Twoje konto zostało usunięte" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/signed out/i)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Go to the home page" })).toHaveAttribute("href", "/");
+    expect(screen.getByText(/wylogowany/i)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Przejdź na stronę główną" })).toHaveAttribute(
+      "href",
+      "/",
+    );
   });
 });

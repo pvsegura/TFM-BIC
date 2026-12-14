@@ -14,7 +14,6 @@ const SPANISH_NOTE =
 /** The legal texts per interface language. The reference-language versions are binding. */
 export const LEGAL_DOCUMENTS = {
   pl: { terms: TERMS_OF_SALE_PL, privacy: PRIVACY_NOTICE_PL },
-  en: { terms: TERMS_OF_SALE_EN, privacy: PRIVACY_NOTICE },
   es: {
     terms: { ...TERMS_OF_SALE_EN, reviewNote: SPANISH_NOTE },
     privacy: { ...PRIVACY_NOTICE, reviewNote: SPANISH_NOTE },

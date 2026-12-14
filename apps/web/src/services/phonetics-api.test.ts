@@ -154,7 +154,7 @@ describe("write actions", () => {
 
     expect(failure).toMatchObject({
       status: 500,
-      message: "Something went wrong. Please try again.",
+      message: "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
     });
   });
 });

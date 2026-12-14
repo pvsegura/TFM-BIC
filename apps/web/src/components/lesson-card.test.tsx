@@ -52,9 +52,9 @@ describe("LessonCard", () => {
   });
 
   it.each([
-    ["not_started", "Start lesson", "Not started"],
-    ["in_progress", "Continue lesson", "In progress"],
-    ["completed", "Review lesson", "Completed"],
+    ["not_started", "Zacznij lekcję", "Nierozpoczęta"],
+    ["in_progress", "Kontynuuj lekcję", "W trakcie"],
+    ["completed", "Powtórz lekcję", "Ukończona"],
   ] as const)(
     "for a %s lesson offers %j and states the status in words",
     (status, action, statusLabel) => {

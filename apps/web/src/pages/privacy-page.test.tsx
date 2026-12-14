@@ -22,7 +22,7 @@ describe("PrivacyPage", () => {
   it("says plainly that it is a draft pending legal review", () => {
     renderPage();
 
-    expect(screen.getByRole("note")).toHaveTextContent(/draft/i);
+    expect(screen.getByRole("note")).toHaveTextContent(/projektem/i);
     expect(screen.getByRole("note")).toHaveTextContent(/legal review/i);
   });
 
@@ -50,7 +50,7 @@ describe("PrivacyPage", () => {
   it("links to the controls on the profile page", () => {
     renderPage();
 
-    expect(screen.getAllByRole("link", { name: /profile page/i })[0]).toHaveAttribute(
+    expect(screen.getAllByRole("link", { name: /stronie profilu/i })[0]).toHaveAttribute(
       "href",
       "/profile",
     );

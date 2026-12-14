@@ -64,11 +64,11 @@ describe("requestJson", () => {
     const notJson = await requestJson("/x").catch((e: unknown) => e);
 
     expect(shape).toMatchObject({
-      message: "Something went wrong. Please try again.",
+      message: "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
       status: 500,
     });
     expect(notJson).toMatchObject({
-      message: "Something went wrong. Please try again.",
+      message: "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
       status: 502,
     });
   });
@@ -121,10 +121,10 @@ describe("field errors", () => {
 
 describe("errorMessage", () => {
   it("is the API's own message for an ApiError and the generic one for anything else", () => {
-    expect(errorMessage(new ApiError("Invalid email or password.", 401))).toBe(
-      "Invalid email or password.",
+    expect(errorMessage(new ApiError("Nieprawidłowy e-mail lub hasło.", 401))).toBe(
+      "Nieprawidłowy e-mail lub hasło.",
     );
     expect(errorMessage(new TypeError("Failed to fetch"))).toBe(GENERIC_ERROR_MESSAGE);
-    expect(GENERIC_ERROR_MESSAGE).toBe("Something went wrong. Please try again.");
+    expect(GENERIC_ERROR_MESSAGE).toBe("Coś poszło nie tak. Spróbuj ponownie za chwilę.");
   });
 });

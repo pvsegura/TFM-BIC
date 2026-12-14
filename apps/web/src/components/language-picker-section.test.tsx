@@ -13,7 +13,7 @@ const LANGUAGES = {
   languages: [
     {
       code: "pl",
-      name: "Polish",
+      name: "polski",
       nativeName: "polski",
       locale: "pl-PL",
       direction: "ltr",
@@ -44,11 +44,11 @@ describe("LanguagePickerSection", () => {
 
     renderSection();
 
-    expect(screen.getByRole("heading", { name: "Language" })).toHaveAttribute(
+    expect(screen.getByRole("heading", { name: "Język" })).toHaveAttribute(
       "id",
       "test-language-heading",
     );
-    expect(await screen.findByRole("link", { name: /Polish/ })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: /polski/ })).toHaveAttribute(
       "href",
       "/learn/vocabulary?language=pl",
     );
@@ -59,19 +59,19 @@ describe("LanguagePickerSection", () => {
 
     renderSection();
 
-    expect(await screen.findByText("No languages are available yet.")).toBeInTheDocument();
+    expect(await screen.findByText("Nie ma jeszcze dostępnych kursów.")).toBeInTheDocument();
   });
 
   it("offers a retry when the languages could not be loaded", async () => {
     const fetchLanguages = vi
       .spyOn(catalogApi, "fetchLanguages")
-      .mockRejectedValueOnce(new ApiError("Something went wrong. Please try again.", 500))
+      .mockRejectedValueOnce(new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500))
       .mockResolvedValueOnce(LANGUAGES);
 
     renderSection();
-    await userEvent.click(await screen.findByRole("button", { name: "Try again" }));
+    await userEvent.click(await screen.findByRole("button", { name: "Spróbuj ponownie" }));
 
-    expect(await screen.findByRole("link", { name: /Polish/ })).toBeInTheDocument();
+    expect(await screen.findByRole("link", { name: /polski/ })).toBeInTheDocument();
     expect(fetchLanguages).toHaveBeenCalledTimes(2);
   });
 });

@@ -89,7 +89,7 @@ describe("fetchCurrentProfile", () => {
     const error = await fetchCurrentProfile().catch((e: unknown) => e);
 
     expect(error).toBeInstanceOf(ApiError);
-    expect((error as ApiError).message).toMatch(/something went wrong/i);
+    expect((error as ApiError).message).toMatch(/Coś poszło nie tak/i);
   });
 
   it("lets a network failure propagate", async () => {
@@ -129,7 +129,7 @@ describe("updateProfile", () => {
     vi.stubGlobal(
       "fetch",
       mockFetch(400, {
-        error: "Invalid request body.",
+        error: "Sprawdź wprowadzone dane i spróbuj ponownie.",
         fields: { nickname: "Enter 2–30 characters." },
       }),
     );
@@ -139,7 +139,7 @@ describe("updateProfile", () => {
     expect(error).toBeInstanceOf(ApiError);
     expect(error).toMatchObject({
       status: 400,
-      message: "Invalid request body.",
+      message: "Sprawdź wprowadzone dane i spróbuj ponownie.",
       fieldErrors: { nickname: "Enter 2–30 characters." },
     });
   });
@@ -148,7 +148,7 @@ describe("updateProfile", () => {
     vi.stubGlobal(
       "fetch",
       mockFetch(400, {
-        error: "Invalid request body.",
+        error: "Sprawdź wprowadzone dane i spróbuj ponownie.",
         fields: { nickname: "Enter 2–30 characters.", role: "leaked" },
       }),
     );

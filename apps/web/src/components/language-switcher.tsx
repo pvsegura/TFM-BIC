@@ -8,8 +8,8 @@ import {
 } from "../i18n/index.js";
 
 /**
- * Inline SVG flags (emoji flags don't render on Windows). Simplified designs: Poland, the United
- * Kingdom for English, Spain without the coat of arms.
+ * Inline SVG flags (emoji flags don't render on Windows). Simplified designs: Poland, Spain without
+ * the coat of arms.
  */
 const FLAG_SIZE = {
   width: 24,
@@ -33,15 +33,6 @@ const FLAGS: Record<InterfaceLanguage, () => ReactElement> = {
       <rect y="4" width="24" height="8" fill="#ffc400" />
     </svg>
   ),
-  en: () => (
-    <svg {...FLAG_SIZE}>
-      <rect width="24" height="16" fill="#012169" />
-      <path d="M0 0L24 16M24 0L0 16" stroke="#ffffff" strokeWidth="3.2" />
-      <path d="M0 0L24 16M24 0L0 16" stroke="#c8102e" strokeWidth="1.2" />
-      <path d="M12 0V16M0 8H24" stroke="#ffffff" strokeWidth="5" />
-      <path d="M12 0V16M0 8H24" stroke="#c8102e" strokeWidth="3" />
-    </svg>
-  ),
 };
 
 function Flag({ code }: { code: InterfaceLanguage }) {
@@ -52,7 +43,7 @@ function Flag({ code }: { code: InterfaceLanguage }) {
 /** Interface language flags in the header. Each label is written in its own language. */
 export function LanguageSwitcher() {
   return (
-    <ul className="flex items-center gap-1" aria-label="Język / Language / Idioma">
+    <ul className="flex items-center gap-1" aria-label="Język / Idioma">
       {INTERFACE_LANGUAGES.map((language) => {
         const current = language.code === LANGUAGE;
         return (

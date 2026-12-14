@@ -3,8 +3,8 @@ import { describe, expect, it } from "vitest";
 import { isValidRole, ROLES } from "./role.js";
 
 describe("ROLES", () => {
-  it("includes exactly the M0/M3 roles, STUDENT and TEACHER", () => {
-    expect(ROLES).toEqual(["STUDENT", "TEACHER"]);
+  it("includes exactly STUDENT, TEACHER and ADMIN (Verbysia admin panel)", () => {
+    expect(ROLES).toEqual(["STUDENT", "TEACHER", "ADMIN"]);
   });
 });
 
@@ -13,8 +13,8 @@ describe("isValidRole", () => {
     expect(isValidRole(role)).toBe(true);
   });
 
-  it("rejects a role reserved for a future milestone (ADMIN)", () => {
-    expect(isValidRole("ADMIN")).toBe(false);
+  it("rejects an unknown uppercase role", () => {
+    expect(isValidRole("OWNER")).toBe(false);
   });
 
   it("rejects an arbitrary string", () => {

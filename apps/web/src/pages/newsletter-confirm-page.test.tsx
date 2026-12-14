@@ -25,7 +25,9 @@ describe("NewsletterConfirmPage", () => {
 
     renderPage("?token=tok");
 
-    expect(await screen.findByRole("button", { name: "Confirm subscription" })).toBeInTheDocument();
+    expect(
+      await screen.findByRole("button", { name: "Potwierdź subskrypcję" }),
+    ).toBeInTheDocument();
     expect(confirm).not.toHaveBeenCalled();
   });
 
@@ -37,11 +39,13 @@ describe("NewsletterConfirmPage", () => {
     const user = userEvent.setup();
     renderPage("?token=tok");
 
-    await user.click(screen.getByRole("button", { name: "Confirm subscription" }));
+    await user.click(screen.getByRole("button", { name: "Potwierdź subskrypcję" }));
 
-    expect(await screen.findByRole("status")).toHaveTextContent(/subscription is confirmed/i);
+    expect(await screen.findByRole("status")).toHaveTextContent(
+      /subskrypcja newslettera została potwierdzona/i,
+    );
     expect(vi.mocked(emailApi.confirmNewsletterSubscription).mock.calls[0]?.[0]).toBe("tok");
-    expect(screen.queryByRole("button", { name: "Confirm subscription" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Potwierdź subskrypcję" })).toBeNull();
   });
 
   it("shows the server's message for an expired or used link", async () => {
@@ -51,15 +55,15 @@ describe("NewsletterConfirmPage", () => {
     const user = userEvent.setup();
     renderPage("?token=old");
 
-    await user.click(screen.getByRole("button", { name: "Confirm subscription" }));
+    await user.click(screen.getByRole("button", { name: "Potwierdź subskrypcję" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/expired/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/wygasła/i);
   });
 
   it("says the link is invalid when it has no token", () => {
     renderPage("");
 
-    expect(screen.getByRole("alert")).toHaveTextContent(/invalid/i);
+    expect(screen.getByRole("alert")).toHaveTextContent(/nieprawidłowy/i);
     expect(screen.queryByRole("button")).toBeNull();
   });
 });

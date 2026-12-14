@@ -109,7 +109,7 @@ describe("ContentBlocks", () => {
     renderBlocks([unknown as unknown as Block, { type: "explanation", text: "Still shown." }]);
 
     expect(
-      screen.getByText("This part can't be displayed in this version of the app."),
+      screen.getByText("Tej części nie można wyświetlić w tej wersji aplikacji."),
     ).toBeInTheDocument();
     expect(screen.getByText("Still shown.")).toBeInTheDocument();
     expect(document.querySelector("video")).toBeNull();

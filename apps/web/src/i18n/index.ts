@@ -1,6 +1,6 @@
 /**
  * Interface texts (Verbysia). Every user-facing string lives in a typed message catalog, never
- * inline in components. Polish is the default interface language; English and Spanish are
+ * inline in components. Polish is the default interface language; Spanish is
  * available from the flag switcher in the header. Each catalog has the same `Messages` shape
  * (the compiler lists every missing key).
  *
@@ -8,7 +8,7 @@
  * the page, so every module reads one fixed catalog. Course content (the lessons for Polish
  * speakers) comes from the content files and is not affected by this choice.
  */
-import { en } from "./en/index.js";
+
 import { LEGAL_DOCUMENTS, type LegalDocuments } from "./legal/index.js";
 import { es } from "./es/index.js";
 import { pl, type Messages } from "./pl/index.js";
@@ -17,12 +17,11 @@ export type { Messages };
 
 export const INTERFACE_LANGUAGES = [
   { code: "pl", label: "Polski", locale: "pl-PL" },
-  { code: "en", label: "English", locale: "en-GB" },
   { code: "es", label: "Español", locale: "es-ES" },
 ] as const;
 export type InterfaceLanguage = (typeof INTERFACE_LANGUAGES)[number]["code"];
 
-const CATALOGS: Record<InterfaceLanguage, Messages> = { pl, en, es };
+const CATALOGS: Record<InterfaceLanguage, Messages> = { pl, es };
 const STORAGE_KEY = "verbysia-interface-language";
 const DEFAULT_LANGUAGE: InterfaceLanguage = "pl";
 

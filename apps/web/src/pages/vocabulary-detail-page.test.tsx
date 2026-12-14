@@ -38,7 +38,7 @@ function item(userState: VocabularyUserStateResponse = NEW_STATE): VocabularyIte
     translation: "house; home",
     instructionLanguage: "en",
     levelId: "a1",
-    partOfSpeech: "noun",
+    partOfSpeech: "rzeczownik",
     gender: "masculine",
     plural: "domy",
     note: "Also a building where people live.",
@@ -67,12 +67,12 @@ describe("VocabularyDetailPage", () => {
     vi.spyOn(vocabularyApi, "fetchVocabularyItem").mockResolvedValue(item());
     renderAt("/learn/vocabulary/pl-dom");
 
-    expect(screen.getByRole("status")).toHaveTextContent("Loading word…");
+    expect(screen.getByRole("status")).toHaveTextContent("Wczytywanie słowa…");
     expect(await screen.findByRole("heading", { level: 1, name: "dom" })).toBeInTheDocument();
     expect(screen.getByText("house; home")).toBeInTheDocument();
     expect(screen.getByText("Everyday life")).toBeInTheDocument();
     expect(screen.getByText("A1")).toBeInTheDocument();
-    expect(screen.getByText("noun")).toBeInTheDocument();
+    expect(screen.getByText("rzeczownik")).toBeInTheDocument();
     expect(screen.getByText("masculine")).toBeInTheDocument();
     expect(screen.getByText("domy")).toBeInTheDocument();
     expect(screen.getByText("Also a building where people live.")).toBeInTheDocument();
@@ -94,9 +94,9 @@ describe("VocabularyDetailPage", () => {
 
     await screen.findByRole("heading", { level: 1, name: "x" });
 
-    expect(screen.queryByText(/Level/)).not.toBeInTheDocument();
-    expect(screen.queryByText(/Gender/)).not.toBeInTheDocument();
-    expect(screen.queryByText(/Plural/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Poziom/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Rodzaj/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Liczba mnoga/)).not.toBeInTheDocument();
   });
 
   it("shows a not-found notice for a missing or hidden entry, never the requested id", async () => {
@@ -118,7 +118,7 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
 
     await screen.findByRole("alert");
-    await userEvent.click(screen.getByRole("button", { name: "Try again" }));
+    await userEvent.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByRole("heading", { level: 1, name: "dom" })).toBeInTheDocument();
     expect(fetchItem).toHaveBeenCalledTimes(2);
@@ -130,13 +130,13 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    await userEvent.click(screen.getByRole("button", { name: "Save word" }));
+    await userEvent.click(screen.getByRole("button", { name: "Zapisz słowo" }));
 
     expect(save).toHaveBeenCalledWith("pl-dom");
     await waitFor(() => {
-      expect(screen.getByText("Saved")).toBeInTheDocument();
+      expect(screen.getByText("Zapisane")).toBeInTheDocument();
     });
-    expect(screen.getByRole("button", { name: "Remove from list" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Usuń z listy" })).toBeInTheDocument();
   });
 
   it("marks a saved word as learned", async () => {
@@ -147,11 +147,11 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    await userEvent.click(screen.getByRole("button", { name: "Mark as learned" }));
+    await userEvent.click(screen.getByRole("button", { name: "Oznacz jako opanowane" }));
 
     expect(markLearned).toHaveBeenCalledWith("pl-dom");
     await waitFor(() => {
-      expect(screen.getByText("Learned")).toBeInTheDocument();
+      expect(screen.getByText("Opanowane")).toBeInTheDocument();
     });
   });
 
@@ -160,7 +160,7 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    expect(screen.queryByRole("button", { name: "Mark as learned" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Oznacz jako opanowane" })).not.toBeInTheDocument();
   });
 
   it("removes a saved word from the list", async () => {
@@ -169,11 +169,11 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    await userEvent.click(screen.getByRole("button", { name: "Remove from list" }));
+    await userEvent.click(screen.getByRole("button", { name: "Usuń z listy" }));
 
     expect(unsave).toHaveBeenCalledWith("pl-dom");
     await waitFor(() => {
-      expect(screen.getByRole("button", { name: "Save word" })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Zapisz słowo" })).toBeInTheDocument();
     });
   });
 
@@ -183,10 +183,10 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    await userEvent.click(screen.getByRole("button", { name: "Save word" }));
+    await userEvent.click(screen.getByRole("button", { name: "Zapisz słowo" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent(
-      "Something went wrong. Please try again.",
+      "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
     );
   });
 
@@ -204,9 +204,9 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    expect(screen.getByRole("group", { name: "Listen" })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Listen to the word" })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Listen to the example" })).toBeInTheDocument();
+    expect(screen.getByRole("group", { name: "Posłuchaj" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Posłuchaj słowa" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Posłuchaj przykładu" })).toBeInTheDocument();
   });
 
   it("offers only the word when the entry has no example", async () => {
@@ -217,7 +217,7 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    expect(screen.getByRole("button", { name: "Listen to the word" })).toBeInTheDocument();
-    expect(screen.queryByRole("button", { name: "Listen to the example" })).toBeNull();
+    expect(screen.getByRole("button", { name: "Posłuchaj słowa" })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Posłuchaj przykładu" })).toBeNull();
   });
 });

@@ -62,7 +62,7 @@ describe("LessonViewer", () => {
     const positions = [
       "Use Dzień dobry with people you do not know.",
       "Practice here",
-      "Finished this lesson?",
+      "Skończyłeś tę lekcję?",
     ].map((part) => text.indexOf(part));
     expect(positions.every((position) => position >= 0)).toBe(true);
     expect(positions).toEqual([...positions].sort((a, b) => a - b));
@@ -72,7 +72,7 @@ describe("LessonViewer", () => {
     renderViewer(lesson());
 
     expect(screen.queryByLabelText("Practice slot")).not.toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Complete lesson" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Ukończ lekcję" })).toBeInTheDocument();
   });
 
   it("has one level-one heading, the lesson title, followed by its description and status", () => {
@@ -83,7 +83,7 @@ describe("LessonViewer", () => {
       screen.getByRole("heading", { level: 1, name: "Greetings and goodbyes" }),
     ).toBeInTheDocument();
     expect(screen.getByText("Say hello.")).toBeInTheDocument();
-    expect(screen.getByText("In progress")).toBeVisible();
+    expect(screen.getByText("W trakcie")).toBeVisible();
   });
 
   it("renders every block in the order the lesson gives them", () => {
@@ -111,7 +111,7 @@ describe("LessonViewer", () => {
   it("places the completion action after the content, not before it", () => {
     renderViewer(lesson());
 
-    const button = screen.getByRole("button", { name: "Complete lesson" });
+    const button = screen.getByRole("button", { name: "Ukończ lekcję" });
     const lastBlock = screen.getByText("Use Dzień dobry with people you do not know.");
     expect(
       lastBlock.compareDocumentPosition(button) & Node.DOCUMENT_POSITION_FOLLOWING,
@@ -123,7 +123,7 @@ describe("LessonViewer", () => {
     const { onComplete } = renderViewer(lesson());
     expect(onComplete).not.toHaveBeenCalled();
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
@@ -140,15 +140,15 @@ describe("LessonViewer", () => {
     );
 
     expect(screen.getByText("Polish has formal and informal greetings.")).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
-    expect(screen.queryByRole("button", { name: "Complete lesson" })).not.toBeInTheDocument();
-    expect(screen.getAllByText("Completed").length).toBeGreaterThan(0);
+    expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
+    expect(screen.queryByRole("button", { name: "Ukończ lekcję" })).not.toBeInTheDocument();
+    expect(screen.getAllByText("Ukończona").length).toBeGreaterThan(0);
   });
 
   it("links back to the lesson list the student came from", () => {
     renderViewer(lesson());
 
-    expect(screen.getByRole("link", { name: "Back to lessons" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons?language=pl&level=a1",
     );
@@ -165,7 +165,7 @@ describe("LessonViewer", () => {
     );
 
     expect(screen.getByText("Known text.")).toBeInTheDocument();
-    expect(screen.getByText(/can't be displayed in this version/)).toBeInTheDocument();
+    expect(screen.getByText(/nie można wyświetlić w tej wersji/)).toBeInTheDocument();
     expect(screen.queryByText("SECRET PROMPT")).not.toBeInTheDocument();
   });
 

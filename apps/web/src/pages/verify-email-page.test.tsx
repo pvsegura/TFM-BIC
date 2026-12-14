@@ -27,11 +27,13 @@ describe("VerifyEmailPage", () => {
   });
 
   it("shows the server's error message when the token is invalid or expired", async () => {
-    vi.spyOn(authApi, "verifyEmail").mockRejectedValue(new ApiError("This link has expired.", 400));
+    vi.spyOn(authApi, "verifyEmail").mockRejectedValue(
+      new ApiError("Link wygasł lub został już użyty.", 400),
+    );
 
     renderPage("?token=expired-token");
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("This link has expired.");
+    expect(await screen.findByRole("alert")).toHaveTextContent("Link wygasł lub został już użyty.");
   });
 
   it("shows an invalid-link message when there is no token in the URL", () => {
@@ -39,7 +41,7 @@ describe("VerifyEmailPage", () => {
 
     renderPage("");
 
-    expect(screen.getByRole("alert")).toHaveTextContent(/invalid/i);
+    expect(screen.getByRole("alert")).toHaveTextContent(/nieprawidłowy/i);
     expect(verifySpy).not.toHaveBeenCalled();
   });
 });

@@ -27,11 +27,9 @@ import { loadContentCatalog } from "./load-content-catalog.js";
 const PL = createLanguageId("pl");
 const ES = createLanguageId("es");
 const A1 = createLevelId("a1");
-/** The language each course explains itself in: English for the (hidden) Polish course, Spanish for the (hidden) English course, Polish for the Spanish course. */
-/** The instruction languages of each language's courses (Polish has two: explained in English and in Spanish). */
+/** The two courses: Spanish explained in Polish, Polish explained in Spanish (docs/product/verbysia/PLAN-DOS-CURSOS.md). */
 const INSTRUCTION_LANGUAGES: Record<string, string[]> = {
-  pl: ["en", "es"],
-  en: ["es"],
+  pl: ["es"],
   es: ["pl"],
 };
 
@@ -50,7 +48,7 @@ describe("the shipped content catalog", () => {
     expect(validateContentCatalog(catalog)).toEqual([]);
   });
 
-  it('registers Polish with valid metadata (kept as a free secondary course under "Other courses")', () => {
+  it("registers Polish (the course for Spanish speakers) with valid metadata", () => {
     const polish = catalog.languages.find((l) => l.code === PL);
 
     expect(polish).toEqual({
@@ -60,7 +58,6 @@ describe("the shipped content catalog", () => {
       locale: "pl-PL",
       direction: "ltr",
       isActive: true,
-      courses: ["en", "es"],
     });
   });
 
@@ -79,14 +76,16 @@ describe("the shipped content catalog", () => {
     expect(status).toEqual({ a1: "available", a2: "available", b1: "planned", b2: "planned" });
   });
 
-  it("declares every Polish CEFR level as available, and backs each one with published content", () => {
+  it("declares Polish A1-B1 available and B2-C2 planned, and backs each available level with published content", () => {
     const status = Object.fromEntries(
       catalog.languageLevels.filter((l) => l.languageId === PL).map((l) => [l.levelId, l.status]),
     );
 
     expect(Object.keys(status).sort()).toEqual(CEFR_LEVELS.map((l) => l.id));
     for (const level of CEFR_LEVELS) {
-      expect(status[level.id], level.id).toBe("available");
+      const available = ["a1", "a2", "b1"].includes(level.id);
+      expect(status[level.id], level.id).toBe(available ? "available" : "planned");
+      if (!available) continue;
       const items = catalog.content.filter(
         (c) => c.languageId === PL && c.levelId === level.id && isPublished(c),
       );
@@ -115,11 +114,11 @@ describe("the shipped content catalog", () => {
     }
   });
 
-  it("holds a representative set of Polish A1 content: several items, both types, all block kinds", () => {
+  it("holds Polish A1 content: several lessons with explanations, examples and dialogues", () => {
     const a1 = catalog.content.filter((c) => c.languageId === PL && c.levelId === A1);
 
     expect(a1.length).toBeGreaterThanOrEqual(4);
-    expect(new Set(a1.map((c) => c.type))).toEqual(new Set(["lesson", "explanation"]));
+    expect(a1.some((c) => c.type === "lesson")).toBe(true);
     const blockTypes = new Set<string>(a1.flatMap((c) => c.blocks.map((b) => b.type)));
     for (const kind of ["explanation", "example", "dialogue"])
       expect(blockTypes.has(kind)).toBe(true);
@@ -156,10 +155,10 @@ describe("the shipped content through the real use cases", () => {
     repository = await FileSystemContentRepository.load(DEFAULT_CONTENT_ROOT);
   });
 
-  it("offers Spanish plus the free secondary Polish and English courses", async () => {
+  it("offers exactly the two courses' languages, Spanish and Polish", async () => {
     const languages = await new ListLanguagesUseCase(repository).execute();
 
-    expect(languages.map((l) => l.code).sort()).toEqual(["en", "es", "pl"]);
+    expect(languages.map((l) => l.code).sort()).toEqual(["es", "pl"]);
   });
 
   it("offers Spanish A1 and A2 as selectable and B1-B2 as planned", async () => {

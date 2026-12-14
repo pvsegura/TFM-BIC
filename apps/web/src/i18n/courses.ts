@@ -31,16 +31,4 @@ export const COURSES: readonly CourseLabel[] = [
       "Método PUENTE, explicaciones en español, libro y cuaderno de ejercicios. En construcción: nuevas lecciones cada semana.",
     landing: { path: "/es/curso-de-polaco", label: "Más sobre el curso" },
   },
-  {
-    language: "pl",
-    instruction: "en",
-    name: "Polish for English speakers",
-    description: "Explanations in English, levels A1–C2.",
-  },
-  {
-    language: "en",
-    instruction: "es",
-    name: "Inglés para hispanohablantes",
-    description: "Explicaciones en español.",
-  },
 ];

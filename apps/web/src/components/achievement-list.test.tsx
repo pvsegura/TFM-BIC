@@ -43,7 +43,7 @@ describe("AchievementList", () => {
   it("is a list of achievements, each with a title and a description", () => {
     render(<AchievementList achievements={[UNLOCKED, LOCKED]} />);
 
-    const list = screen.getByRole("list", { name: "Achievements" });
+    const list = screen.getByRole("list", { name: "Osiągnięcia" });
     expect(within(list).getAllByRole("listitem")).toHaveLength(2);
     expect(card("First exercise").getByText(UNLOCKED.description)).toBeVisible();
     expect(card("Ten exercises").getByText(LOCKED.description)).toBeVisible();
@@ -54,7 +54,7 @@ describe("AchievementList", () => {
 
     const item = card("First exercise");
     expect(item.getByText(/^Unlocked /)).toHaveTextContent("Unlocked Jan 15, 2026");
-    expect(item.queryByText("Locked")).not.toBeInTheDocument();
+    expect(item.queryByText("Do zdobycia")).not.toBeInTheDocument();
     expect(item.getByText("+50 points reward")).toBeVisible();
   });
 
@@ -62,7 +62,7 @@ describe("AchievementList", () => {
     render(<AchievementList achievements={[LOCKED]} />);
 
     const item = card("Ten exercises");
-    expect(item.getByText("Locked")).toBeVisible();
+    expect(item.getByText("Do zdobycia")).toBeVisible();
     expect(item.queryByText(/^Unlocked /)).not.toBeInTheDocument();
     const progress = item.getByRole("progressbar", { name: "Ten exercises progress" });
     expect(progress).toHaveAttribute("value", "3");
@@ -88,14 +88,14 @@ describe("AchievementList", () => {
     render(<AchievementList achievements={[UNLOCKED, LOCKED]} />);
 
     expect(card("First exercise").getByText(/^Unlocked /)).toBeVisible();
-    expect(card("Ten exercises").getByText("Locked")).toBeVisible();
+    expect(card("Ten exercises").getByText("Do zdobycia")).toBeVisible();
     expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(2);
   });
 
   it("renders an empty catalog as an empty list without failing", () => {
     render(<AchievementList achievements={[]} />);
 
-    expect(screen.getByRole("list", { name: "Achievements" })).toBeEmptyDOMElement();
+    expect(screen.getByRole("list", { name: "Osiągnięcia" })).toBeEmptyDOMElement();
   });
 
   it("renders the server's words as text, never as markup", () => {

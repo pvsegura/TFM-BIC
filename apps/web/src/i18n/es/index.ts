@@ -134,6 +134,7 @@ export const es: Messages = {
       403: "No tienes acceso a este contenido.",
       404: "No se ha encontrado este contenido.",
       409: "Esta acción no se puede realizar ahora.",
+      410: "Este enlace ha caducado o ya se ha usado.",
       413: "Los datos enviados son demasiado grandes.",
       429: "Demasiados intentos. Espera un momento e inténtalo de nuevo.",
       500: "Se ha producido un error en el servidor. Inténtalo de nuevo en un momento.",

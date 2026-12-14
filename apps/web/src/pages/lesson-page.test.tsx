@@ -59,7 +59,7 @@ function lesson(progress: LessonProgressResponse = NOT_STARTED) {
 
 const LANGUAGES = {
   languages: [
-    { code: "pl", name: "Polish", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
+    { code: "pl", name: "polski", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
   ],
 } as unknown as LanguagesResponse;
 
@@ -181,7 +181,7 @@ describe("LessonPage: showing the lesson (/learn/lessons/:lessonId)", () => {
     mockApi(IN_PROGRESS);
     renderAt("/learn/lessons/pl-greetings");
 
-    expect(await screen.findByRole("link", { name: "Back to lessons" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons?language=pl&level=a1",
     );
@@ -192,7 +192,7 @@ describe("LessonPage: showing the lesson (/learn/lessons/:lessonId)", () => {
     vi.spyOn(lessonsApi, "fetchLesson").mockReturnValue(new Promise(() => undefined));
     renderAt("/learn/lessons/pl-greetings");
 
-    expect(screen.getByRole("status")).toHaveTextContent("Loading lesson…");
+    expect(screen.getByRole("status")).toHaveTextContent("Wczytywanie lekcji…");
     expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
     expect(screen.queryByText(/not found/i)).not.toBeInTheDocument();
   });
@@ -224,7 +224,7 @@ describe("LessonPage: opening starts the lesson", () => {
     mockApi(NOT_STARTED);
     renderAt("/learn/lessons/pl-greetings");
 
-    expect(await screen.findByText("In progress")).toBeVisible();
+    expect(await screen.findByText("W trakcie")).toBeVisible();
   });
 
   it.each([
@@ -248,7 +248,9 @@ describe("LessonPage: opening starts the lesson", () => {
 
   it("keeps the lesson readable, with no error, when recording the start fails", async () => {
     const api = mockApi(NOT_STARTED);
-    api.start.mockRejectedValue(new ApiError("Something went wrong. Please try again.", 500));
+    api.start.mockRejectedValue(
+      new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
+    );
     renderAt("/learn/lessons/pl-greetings");
 
     expect(await screen.findByText("Polish has formal and informal greetings.")).toBeVisible();
@@ -267,15 +269,15 @@ describe("LessonPage: completing", () => {
     await screen.findByRole("heading", { level: 1, name: "Greetings and goodbyes" });
     expect(api.complete).not.toHaveBeenCalled();
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     expect(api.complete).toHaveBeenCalledWith("pl-greetings");
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
+      expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     });
-    expect(screen.queryByRole("button", { name: "Complete lesson" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Ukończ lekcję" })).not.toBeInTheDocument();
     expect(screen.getByText("Polish has formal and informal greetings.")).toBeVisible();
-    expect(screen.getAllByText("Completed").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("Ukończona").length).toBeGreaterThan(0);
   });
 
   it("shows what completing earned, as the server reported it, in the completion message", async () => {
@@ -299,10 +301,10 @@ describe("LessonPage: completing", () => {
     renderAt("/learn/lessons/pl-greetings");
     await screen.findByRole("heading", { level: 1, name: "Greetings and goodbyes" });
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
+      expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     });
     expect(screen.getByRole("status")).toHaveTextContent("+75 points");
     expect(screen.getByRole("status")).toHaveTextContent("Achievement unlocked: First lesson");
@@ -324,8 +326,8 @@ describe("LessonPage: completing", () => {
     renderAt("/learn/lessons/pl-greetings");
     await screen.findByRole("heading", { level: 1, name: "Greetings and goodbyes" });
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
-    const saving = await screen.findByRole("button", { name: "Completing…" });
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
+    const saving = await screen.findByRole("button", { name: "Zapisywanie…" });
     await user.click(saving);
     await user.dblClick(saving);
 
@@ -333,7 +335,7 @@ describe("LessonPage: completing", () => {
     expect(api.complete).toHaveBeenCalledTimes(1);
     pending.resolve(COMPLETION);
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
+      expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     });
   });
 
@@ -341,22 +343,22 @@ describe("LessonPage: completing", () => {
     const user = userEvent.setup();
     const api = mockApi(IN_PROGRESS);
     api.complete.mockRejectedValueOnce(
-      new ApiError("Something went wrong. Please try again.", 500),
+      new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
     );
     renderAt("/learn/lessons/pl-greetings");
     await screen.findByRole("heading", { level: 1, name: "Greetings and goodbyes" });
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent(
-      "We couldn't save your progress. Please try again.",
+      "Nie udało się zapisać postępu. Spróbuj ponownie.",
     );
-    expect(screen.queryByText(/Lesson completed/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Lekcja ukończona/)).not.toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
+      expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     });
     expect(screen.queryByRole("alert")).not.toBeInTheDocument();
   });
@@ -368,7 +370,7 @@ describe("LessonPage: completing", () => {
     renderAt("/learn/lessons/pl-greetings");
     await screen.findByRole("heading", { level: 1, name: "Greetings and goodbyes" });
 
-    await user.click(screen.getByRole("button", { name: "Complete lesson" }));
+    await user.click(screen.getByRole("button", { name: "Ukończ lekcję" }));
 
     expect(await screen.findByRole("alert")).not.toHaveTextContent("Lesson not found.");
   });
@@ -378,9 +380,9 @@ describe("LessonPage: completing", () => {
     renderAt("/learn/lessons/pl-greetings");
 
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Lesson completed");
+      expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     });
-    expect(screen.queryByRole("button", { name: "Complete lesson" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Ukończ lekcję" })).not.toBeInTheDocument();
   });
 });
 
@@ -395,9 +397,9 @@ describe("LessonPage: not found and errors", () => {
     );
     renderAt("/learn/lessons/whatever");
 
-    expect(await screen.findByText("Lesson not found")).toBeInTheDocument();
+    expect(await screen.findByText("Nie znaleziono lekcji")).toBeInTheDocument();
     expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Back to lessons" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons",
     );
@@ -408,7 +410,7 @@ describe("LessonPage: not found and errors", () => {
     vi.spyOn(lessonsApi, "fetchLesson").mockRejectedValue(new ApiError("Lesson not found.", 404));
     renderAt("/learn/lessons/secret-draft-lesson");
 
-    await screen.findByText("Lesson not found");
+    await screen.findByText("Nie znaleziono lekcji");
 
     expect(screen.queryByText(/secret-draft-lesson/)).not.toBeInTheDocument();
   });
@@ -417,7 +419,7 @@ describe("LessonPage: not found and errors", () => {
     const api = mockApi();
     api.lesson.mockRejectedValue(new ApiError("Lesson not found.", 404));
     renderAt("/learn/lessons/pl-greetings");
-    await screen.findByText("Lesson not found");
+    await screen.findByText("Nie znaleziono lekcji");
 
     expect(api.start).not.toHaveBeenCalled();
     expect(api.complete).not.toHaveBeenCalled();
@@ -426,11 +428,13 @@ describe("LessonPage: not found and errors", () => {
   it("shows an error with a retry for a failure that is worth retrying", async () => {
     const user = userEvent.setup();
     const api = mockApi(IN_PROGRESS);
-    api.lesson.mockRejectedValueOnce(new ApiError("Something went wrong. Please try again.", 500));
+    api.lesson.mockRejectedValueOnce(
+      new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
+    );
     renderAt("/learn/lessons/pl-greetings");
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("We couldn't load this lesson");
-    await user.click(screen.getByRole("button", { name: "Try again" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent("Nie udało się wczytać lekcji");
+    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(
       await screen.findByRole("heading", { level: 1, name: "Greetings and goodbyes" }),
@@ -445,7 +449,7 @@ describe("LessonPage: practice (M7)", () => {
     vi.mocked(exercisesApi.fetchLessonExercises).mockResolvedValue(TWO_EXERCISES);
     renderAt("/learn/lessons/pl-greetings");
 
-    expect(await screen.findByRole("heading", { level: 2, name: "Practice" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 2, name: "Ćwiczenia" })).toBeInTheDocument();
     expect(screen.getByText("1 of 2 exercises answered")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Practise again: exercise 1" })).toHaveAttribute(
       "href",
@@ -472,19 +476,19 @@ describe("LessonPage: practice (M7)", () => {
     await waitFor(() => {
       expect(exercisesApi.fetchLessonExercises).toHaveBeenCalled();
     });
-    expect(screen.queryByRole("heading", { name: "Practice" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Ćwiczenia" })).not.toBeInTheDocument();
   });
 
   it("keeps the lesson readable and completable when its exercises cannot be loaded", async () => {
     mockApi(IN_PROGRESS);
     vi.mocked(exercisesApi.fetchLessonExercises).mockRejectedValue(
-      new ApiError("Something went wrong. Please try again.", 500),
+      new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
     );
     renderAt("/learn/lessons/pl-greetings");
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("couldn't load the exercises");
+    expect(await screen.findByRole("alert")).toHaveTextContent("Nie udało się wczytać ćwiczeń");
     expect(screen.getByRole("heading", { level: 1, name: "Greetings and goodbyes" })).toBeVisible();
-    expect(screen.getByRole("button", { name: "Complete lesson" })).toBeEnabled();
+    expect(screen.getByRole("button", { name: "Ukończ lekcję" })).toBeEnabled();
   });
 
   it("does not complete the lesson when exercises are answered or listed: completion stays its own action", async () => {
@@ -494,9 +498,9 @@ describe("LessonPage: practice (M7)", () => {
       progress: { total: 2, answered: 2 },
     });
     renderAt("/learn/lessons/pl-greetings");
-    await screen.findByText("You have answered every exercise.");
+    await screen.findByText("Odpowiedziałeś na wszystkie ćwiczenia.");
 
     expect(api.complete).not.toHaveBeenCalled();
-    expect(screen.getByRole("button", { name: "Complete lesson" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Ukończ lekcję" })).toBeInTheDocument();
   });
 });

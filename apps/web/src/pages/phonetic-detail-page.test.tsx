@@ -80,7 +80,7 @@ describe("PhoneticDetailPage", () => {
     vi.spyOn(phoneticsApi, "recordPhoneticView").mockResolvedValue(VIEWED);
     renderAt("/learn/phonetics/pl-ipa-ts");
 
-    expect(screen.getByRole("status")).toHaveTextContent("Loading sound…");
+    expect(screen.getByRole("status")).toHaveTextContent("Ładowanie dźwięku…");
     expect(await screen.findByText("t͡ʂ")).toBeInTheDocument();
     expect(screen.getByText("Voiceless retroflex affricate, spelled cz.")).toBeInTheDocument();
     expect(screen.getByText("Consonants")).toBeInTheDocument();
@@ -104,7 +104,7 @@ describe("PhoneticDetailPage", () => {
 
     await screen.findByText("a");
 
-    expect(screen.queryByText(/Level/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Poziom/)).not.toBeInTheDocument();
     expect(screen.queryByText("Consonants")).not.toBeInTheDocument();
   });
 
@@ -114,8 +114,8 @@ describe("PhoneticDetailPage", () => {
     );
     renderAt("/learn/phonetics/pl-ipa-nope");
 
-    expect(await screen.findByText("Phonetic representation not found")).toBeInTheDocument();
-    expect(screen.getByText("That sound is not available.")).toBeInTheDocument();
+    expect(await screen.findByText("Nie znaleziono dźwięku")).toBeInTheDocument();
+    expect(screen.getByText("Ten dźwięk jest niedostępny.")).toBeInTheDocument();
     expect(screen.queryByText("pl-ipa-nope")).not.toBeInTheDocument();
   });
 
@@ -128,7 +128,7 @@ describe("PhoneticDetailPage", () => {
     renderAt("/learn/phonetics/pl-ipa-ts");
 
     await screen.findByRole("alert");
-    await userEvent.click(screen.getByRole("button", { name: "Try again" }));
+    await userEvent.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByText("t͡ʂ")).toBeInTheDocument();
     expect(fetchOne).toHaveBeenCalledTimes(2);
@@ -153,11 +153,11 @@ describe("PhoneticDetailPage", () => {
     renderAt("/learn/phonetics/pl-ipa-ts");
     await screen.findByText("t͡ʂ");
 
-    await userEvent.click(screen.getByRole("button", { name: "Practice" }));
+    await userEvent.click(screen.getByRole("button", { name: "Ćwicz" }));
 
     expect(practice).toHaveBeenCalledWith("pl-ipa-ts");
     await waitFor(() => {
-      expect(screen.getByText("Practiced")).toBeInTheDocument();
+      expect(screen.getByText("Przećwiczone")).toBeInTheDocument();
     });
   });
 
@@ -179,15 +179,15 @@ describe("PhoneticDetailPage", () => {
 
     // The view request is still pending when the student practices — and its slow response
     // arrives only after practice has already resolved and rendered.
-    await userEvent.click(screen.getByRole("button", { name: "Practice" }));
+    await userEvent.click(screen.getByRole("button", { name: "Ćwicz" }));
     await waitFor(() => {
-      expect(screen.getByText("Practiced")).toBeInTheDocument();
+      expect(screen.getByText("Przećwiczone")).toBeInTheDocument();
     });
     resolveView(VIEWED);
 
     await new Promise((resolve) => setTimeout(resolve, 0));
-    expect(screen.getByText("Practiced")).toBeInTheDocument();
-    expect(screen.queryByText("Viewed")).not.toBeInTheDocument();
+    expect(screen.getByText("Przećwiczone")).toBeInTheDocument();
+    expect(screen.queryByText("Obejrzane")).not.toBeInTheDocument();
   });
 
   it("completes a practiced sound", async () => {
@@ -197,11 +197,11 @@ describe("PhoneticDetailPage", () => {
     renderAt("/learn/phonetics/pl-ipa-ts");
     await screen.findByText("t͡ʂ");
 
-    await userEvent.click(screen.getByRole("button", { name: "Mark as completed" }));
+    await userEvent.click(screen.getByRole("button", { name: "Oznacz jako ukończone" }));
 
     expect(complete).toHaveBeenCalledWith("pl-ipa-ts");
     await waitFor(() => {
-      expect(screen.getByText("Completed")).toBeInTheDocument();
+      expect(screen.getByText("Ukończona")).toBeInTheDocument();
     });
   });
 
@@ -211,8 +211,8 @@ describe("PhoneticDetailPage", () => {
     renderAt("/learn/phonetics/pl-ipa-ts");
     await screen.findByText("t͡ʂ");
 
-    expect(screen.queryByRole("button", { name: "Practice" })).not.toBeInTheDocument();
-    expect(screen.queryByRole("button", { name: "Mark as completed" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Ćwicz" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Oznacz jako ukończone" })).not.toBeInTheDocument();
   });
 
   it("shows an alert, not a silent failure, when practicing fails", async () => {
@@ -222,10 +222,10 @@ describe("PhoneticDetailPage", () => {
     renderAt("/learn/phonetics/pl-ipa-ts");
     await screen.findByText("t͡ʂ");
 
-    await userEvent.click(screen.getByRole("button", { name: "Practice" }));
+    await userEvent.click(screen.getByRole("button", { name: "Ćwicz" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent(
-      "Something went wrong. Please try again.",
+      "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
     );
   });
 });

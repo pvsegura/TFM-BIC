@@ -25,7 +25,7 @@ afterEach(() => {
 });
 
 async function openDeletion(user: ReturnType<typeof userEvent.setup>) {
-  await user.click(screen.getByRole("button", { name: "Delete my account…" }));
+  await user.click(screen.getByRole("button", { name: "Usuń moje konto…" }));
 }
 
 describe("DataManagementSection — export", () => {
@@ -38,10 +38,10 @@ describe("DataManagementSection — export", () => {
     const user = userEvent.setup();
     renderSection();
 
-    await user.click(screen.getByRole("button", { name: "Download my data" }));
+    await user.click(screen.getByRole("button", { name: "Pobierz moje dane" }));
 
     expect(await screen.findByRole("status")).toHaveTextContent(
-      /downloaded as verbysia-personal-data-2026-09-26\.json/i,
+      /zostały pobrane jako verbysia-personal-data-2026-09-26\.json/i,
     );
     expect(save).toHaveBeenCalledWith(
       "verbysia-personal-data-2026-09-26.json",
@@ -53,8 +53,8 @@ describe("DataManagementSection — export", () => {
   it("explains what the export contains and what it leaves out", () => {
     renderSection();
 
-    expect(screen.getByRole("heading", { name: "Your data" })).toBeInTheDocument();
-    expect(screen.getByText(/machine-readable JSON file/i)).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Twoje dane" })).toBeInTheDocument();
+    expect(screen.getByText(/kopię informacji zapisanych na Twoim koncie/i)).toBeInTheDocument();
     expect(screen.getByText(/never includes your password/i)).toBeInTheDocument();
   });
 
@@ -69,14 +69,14 @@ describe("DataManagementSection — export", () => {
     const user = userEvent.setup();
     renderSection();
 
-    await user.click(screen.getByRole("button", { name: "Download my data" }));
+    await user.click(screen.getByRole("button", { name: "Pobierz moje dane" }));
 
-    const busy = screen.getByRole("button", { name: "Preparing your download…" });
+    const busy = screen.getByRole("button", { name: "Przygotowywanie pliku…" });
     expect(busy).toBeDisabled();
     await user.click(busy);
     expect(fetchExport).toHaveBeenCalledTimes(1);
     resolve({ fileName: "f.json", content: "{}" });
-    expect(await screen.findByRole("button", { name: "Download my data" })).toBeEnabled();
+    expect(await screen.findByRole("button", { name: "Pobierz moje dane" })).toBeEnabled();
   });
 
   it("shows the API's message when the export fails", async () => {
@@ -86,9 +86,9 @@ describe("DataManagementSection — export", () => {
     const user = userEvent.setup();
     renderSection();
 
-    await user.click(screen.getByRole("button", { name: "Download my data" }));
+    await user.click(screen.getByRole("button", { name: "Pobierz moje dane" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/rate limit exceeded/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/Zbyt wiele prób/i);
   });
 });
 
@@ -96,15 +96,15 @@ describe("DataManagementSection — account deletion", () => {
   it("starts closed; opening explains the consequences and moves focus to the dialog heading", async () => {
     const user = userEvent.setup();
     renderSection();
-    expect(screen.queryByLabelText("Current password")).not.toBeInTheDocument();
+    expect(screen.queryByLabelText("Obecne hasło")).not.toBeInTheDocument();
 
     await openDeletion(user);
 
-    const heading = screen.getByRole("heading", { name: "Delete your account?" });
+    const heading = screen.getByRole("heading", { name: "Usunąć konto?" });
     expect(heading).toHaveFocus();
-    expect(screen.getByText(/cannot be undone/i)).toBeInTheDocument();
+    expect(screen.getByText(/Tego nie można cofnąć/i)).toBeInTheDocument();
     expect(screen.getByText(/only want to stop the newsletter/i)).toBeInTheDocument();
-    expect(screen.getByLabelText("Current password")).toHaveAttribute("type", "password");
+    expect(screen.getByLabelText("Obecne hasło")).toHaveAttribute("type", "password");
     expect(screen.getByRole("checkbox", { name: /permanently deleted/i })).not.toBeChecked();
   });
 
@@ -114,27 +114,25 @@ describe("DataManagementSection — account deletion", () => {
     renderSection();
     await openDeletion(user);
 
-    await user.click(screen.getByRole("button", { name: "Delete my account permanently" }));
+    await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
-    expect(screen.getByText(/enter your current password/i)).toBeInTheDocument();
+    expect(screen.getByText(/Podaj obecne hasło/i)).toBeInTheDocument();
     expect(screen.getByText(/tick the box to confirm/i)).toBeInTheDocument();
     expect(remove).not.toHaveBeenCalled();
   });
 
   it("shows the API's message for a wrong password and keeps the dialog open", async () => {
-    vi.spyOn(dataApi, "deleteAccount").mockRejectedValue(
-      new ApiError("The password is incorrect.", 403),
-    );
+    vi.spyOn(dataApi, "deleteAccount").mockRejectedValue(new ApiError("Nieprawidłowe hasło.", 403));
     const user = userEvent.setup();
     renderSection();
     await openDeletion(user);
 
-    await user.type(screen.getByLabelText("Current password"), "wrong");
+    await user.type(screen.getByLabelText("Obecne hasło"), "wrong");
     await user.click(screen.getByRole("checkbox", { name: /permanently deleted/i }));
-    await user.click(screen.getByRole("button", { name: "Delete my account permanently" }));
+    await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("The password is incorrect.");
-    expect(screen.getByRole("heading", { name: "Delete your account?" })).toBeInTheDocument();
+    expect(await screen.findByRole("alert")).toHaveTextContent("Nieprawidłowe hasło.");
+    expect(screen.getByRole("heading", { name: "Usunąć konto?" })).toBeInTheDocument();
   });
 
   it("deletes with the password and loads the confirmation page afresh", async () => {
@@ -144,9 +142,9 @@ describe("DataManagementSection — account deletion", () => {
     renderSection();
     await openDeletion(user);
 
-    await user.type(screen.getByLabelText("Current password"), "right-password");
+    await user.type(screen.getByLabelText("Obecne hasło"), "right-password");
     await user.click(screen.getByRole("checkbox", { name: /permanently deleted/i }));
-    await user.click(screen.getByRole("button", { name: "Delete my account permanently" }));
+    await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
     await waitFor(() => {
       expect(leave).toHaveBeenCalledWith("/account-deleted");
@@ -173,11 +171,11 @@ describe("DataManagementSection — account deletion", () => {
     ]);
     const user = userEvent.setup();
     renderWithProviders(<Stub initialEntries={["/profile"]} />);
-    await user.click(await screen.findByRole("button", { name: "Delete my account…" }));
+    await user.click(await screen.findByRole("button", { name: "Usuń moje konto…" }));
 
-    await user.type(screen.getByLabelText("Current password"), "right-password");
+    await user.type(screen.getByLabelText("Obecne hasło"), "right-password");
     await user.click(screen.getByRole("checkbox", { name: /permanently deleted/i }));
-    await user.click(screen.getByRole("button", { name: "Delete my account permanently" }));
+    await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
     await waitFor(() => {
       expect(leave).toHaveBeenCalledWith("/account-deleted");
@@ -188,16 +186,16 @@ describe("DataManagementSection — account deletion", () => {
     const user = userEvent.setup();
     renderSection();
     await openDeletion(user);
-    await user.type(screen.getByLabelText("Current password"), "typed");
+    await user.type(screen.getByLabelText("Obecne hasło"), "typed");
 
-    await user.click(screen.getByRole("button", { name: "Cancel" }));
+    await user.click(screen.getByRole("button", { name: "Anuluj" }));
 
-    expect(screen.queryByLabelText("Current password")).not.toBeInTheDocument();
-    const opener = screen.getByRole("button", { name: "Delete my account…" });
+    expect(screen.queryByLabelText("Obecne hasło")).not.toBeInTheDocument();
+    const opener = screen.getByRole("button", { name: "Usuń moje konto…" });
     await waitFor(() => {
       expect(opener).toHaveFocus();
     });
     await openDeletion(user);
-    expect(screen.getByLabelText("Current password")).toHaveValue("");
+    expect(screen.getByLabelText("Obecne hasło")).toHaveValue("");
   });
 });

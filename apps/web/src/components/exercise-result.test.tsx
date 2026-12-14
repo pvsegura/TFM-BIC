@@ -58,7 +58,7 @@ describe("ExerciseResult", () => {
   it("says correct in words, with a check, and the correct answer", () => {
     renderResult();
 
-    expect(status()).toHaveTextContent("Correct");
+    expect(status()).toHaveTextContent("Dobrze");
     expect(status()).toHaveTextContent("Correct answer: Dzień dobry");
     expect(screen.getByTestId("result-indicator")).toHaveAttribute("aria-hidden", "true");
     expect(screen.getByTestId("result-indicator")).toHaveTextContent("✓");
@@ -67,7 +67,7 @@ describe("ExerciseResult", () => {
   it("says incorrect in words, with a cross that is not the only signal, and shows the correct answer", () => {
     renderResult({ evaluation: INCORRECT });
 
-    expect(status()).toHaveTextContent("Not quite");
+    expect(status()).toHaveTextContent("Nie całkiem");
     expect(status()).toHaveTextContent("Correct answer: Dzień dobry");
     expect(screen.getByTestId("result-indicator")).toHaveTextContent("✗");
   });
@@ -106,14 +106,14 @@ describe("ExerciseResult", () => {
   it("says it is checking while the answer is in flight", () => {
     renderResult({ evaluation: undefined, isChecking: true });
 
-    expect(status()).toHaveTextContent("Checking your answer…");
+    expect(status()).toHaveTextContent("Sprawdzanie odpowiedzi…");
   });
 
   it("says the answer could not be checked, as an alert, and invites another try", () => {
     renderResult({ evaluation: undefined, failed: true });
 
     expect(screen.getByRole("alert")).toHaveTextContent(
-      "We couldn't check your answer. Please try again.",
+      "Nie udało się sprawdzić odpowiedzi. Spróbuj ponownie.",
     );
   });
 

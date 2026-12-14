@@ -6,6 +6,7 @@ export const errors = {
     403: "Nie masz dostępu do tej treści.",
     404: "Nie znaleziono tej treści.",
     409: "Tej operacji nie można teraz wykonać.",
+    410: "Ten link wygasł lub został już użyty.",
     413: "Przesłane dane są za duże.",
     429: "Zbyt wiele prób. Odczekaj chwilę i spróbuj ponownie.",
     500: "Wystąpił błąd serwera. Spróbuj ponownie za chwilę.",

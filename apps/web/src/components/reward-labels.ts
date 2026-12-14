@@ -1,5 +1,5 @@
 import type { PointTransactionResponse } from "@verbysia/contracts";
-import { m } from "../i18n/index.js";
+import { LOCALE, m } from "../i18n/index.js";
 
 /**
  * What a student reads for each reason points can be earned. The reasons themselves are stable,
@@ -17,7 +17,7 @@ export function rewardReasonLabel(reason: PointTransactionResponse["reason"]): s
   return REASON_LABELS[reason];
 }
 
-const numberFormat = new Intl.NumberFormat("en");
+const numberFormat = new Intl.NumberFormat(LOCALE);
 
 /** A whole number with digit grouping (`1,250`). */
 export function formatNumber(value: number): string {
@@ -31,5 +31,5 @@ export function formatPointsEarned(amount: number): string {
 
 /** A calendar date in the student's own time zone, for display next to a `<time>` element. */
 export function formatDate(iso: string): string {
-  return new Date(iso).toLocaleDateString("en", { dateStyle: "medium" });
+  return new Date(iso).toLocaleDateString(LOCALE, { dateStyle: "medium" });
 }

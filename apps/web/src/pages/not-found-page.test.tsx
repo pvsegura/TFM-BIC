@@ -12,9 +12,14 @@ describe("NotFoundPage", () => {
       </MemoryRouter>,
     );
 
-    expect(screen.getByRole("heading", { level: 1, name: "Page not found" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Nie znaleziono strony" }),
+    ).toBeInTheDocument();
     expect(screen.queryByText(/script/)).not.toBeInTheDocument();
     expect(screen.queryByText(/placeholder|Milestone/i)).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Go to the homepage" })).toHaveAttribute("href", "/");
+    expect(screen.getByRole("link", { name: "Przejdź na stronę główną" })).toHaveAttribute(
+      "href",
+      "/",
+    );
   });
 });

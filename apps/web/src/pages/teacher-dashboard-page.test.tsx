@@ -111,11 +111,11 @@ describe("TeacherDashboardPage — overview", () => {
     renderPage();
 
     expect(
-      await screen.findByRole("heading", { level: 1, name: "Teacher dashboard" }),
+      await screen.findByRole("heading", { level: 1, name: "Panel nauczyciela" }),
     ).toBeVisible();
-    const overview = await screen.findByRole("region", { name: "Overview" });
+    const overview = await screen.findByRole("region", { name: "Podsumowanie" });
     expect(within(overview).getByText("2")).toBeVisible();
-    expect(within(overview).getByText("Students")).toBeVisible();
+    expect(within(overview).getByText("Uczniowie")).toBeVisible();
     expect(within(overview).getByText("1,250")).toBeVisible();
     expect(within(overview).getByText("75%")).toBeVisible();
     expect(
@@ -128,8 +128,8 @@ describe("TeacherDashboardPage — overview", () => {
     vi.spyOn(api, "fetchTeacherOverview").mockResolvedValue({ ...OVERVIEW, accuracyPercent: null });
     renderPage();
 
-    const overview = await screen.findByRole("region", { name: "Overview" });
-    expect(await within(overview).findByText("No attempts yet")).toBeVisible();
+    const overview = await screen.findByRole("region", { name: "Podsumowanie" });
+    expect(await within(overview).findByText("Brak odpowiedzi")).toBeVisible();
   });
 });
 
@@ -138,15 +138,15 @@ describe("TeacherDashboardPage — student list", () => {
     mockApi();
     renderPage();
 
-    const table = await screen.findByRole("table", { name: "Your students" });
+    const table = await screen.findByRole("table", { name: "Twoi uczniowie" });
     expect(within(table).getByRole("link", { name: "Ana Nowak" })).toHaveAttribute(
       "href",
       `/teacher/students/${ANA.studentId}`,
     );
-    expect(within(table).getByRole("link", { name: "Unnamed student" })).toBeVisible();
+    expect(within(table).getByRole("link", { name: "Uczeń bez imienia" })).toBeVisible();
     expect(within(table).getByText("Active")).toBeVisible();
-    expect(within(table).getByText("Inactive")).toBeVisible();
-    expect(within(table).getByText("No activity yet")).toBeVisible();
+    expect(within(table).getByText("Nieaktywny")).toBeVisible();
+    expect(within(table).getByText("Brak aktywności")).toBeVisible();
     expect(within(table).getByText("—")).toBeVisible();
   });
 
@@ -154,24 +154,24 @@ describe("TeacherDashboardPage — student list", () => {
     mockApi();
     renderPage();
 
-    const table = await screen.findByRole("table", { name: "Your students" });
+    const table = await screen.findByRole("table", { name: "Twoi uczniowie" });
     // Lower-priority columns collapse on small screens; a compact summary line replaces them.
     expect(within(table).getByText("3 lessons · 1,000 points · 75% accuracy")).toHaveClass(
       "md:hidden",
     );
-    expect(within(table).getByRole("columnheader", { name: "Points" })).toHaveClass("hidden");
+    expect(within(table).getByRole("columnheader", { name: "Punkty" })).toHaveClass("hidden");
   });
 
   it("puts search, filter and sort in the URL and asks the API with them", async () => {
     const { students } = mockApi();
     const user = userEvent.setup();
     renderPage();
-    await screen.findByRole("table", { name: "Your students" });
+    await screen.findByRole("table", { name: "Twoi uczniowie" });
 
-    await user.type(screen.getByRole("searchbox", { name: "Search students" }), "ana");
-    await user.click(screen.getByRole("button", { name: "Search" }));
-    await user.selectOptions(screen.getByRole("combobox", { name: "Activity" }), "active");
-    await user.selectOptions(screen.getByRole("combobox", { name: "Sort by" }), "points");
+    await user.type(screen.getByRole("searchbox", { name: "Szukaj uczniów" }), "ana");
+    await user.click(screen.getByRole("button", { name: "Szukaj" }));
+    await user.selectOptions(screen.getByRole("combobox", { name: "Aktywność" }), "active");
+    await user.selectOptions(screen.getByRole("combobox", { name: "Sortuj według" }), "points");
 
     await waitFor(() =>
       expect(students).toHaveBeenLastCalledWith({ q: "ana", activity: "active", sort: "points" }),
@@ -187,8 +187,8 @@ describe("TeacherDashboardPage — student list", () => {
     renderPage();
 
     expect(await screen.findByText("Page 1 of 3 · 45 students")).toBeVisible();
-    expect(screen.getByRole("button", { name: "Previous page" })).toBeDisabled();
-    await user.click(screen.getByRole("button", { name: "Next page" }));
+    expect(screen.getByRole("button", { name: "Poprzednia strona" })).toBeDisabled();
+    await user.click(screen.getByRole("button", { name: "Następna strona" }));
 
     await waitFor(() => expect(students).toHaveBeenLastCalledWith({ page: 2 }));
   });
@@ -205,24 +205,26 @@ describe("TeacherDashboardPage — student list", () => {
     mockApi([]);
     renderPage("/teacher?q=zzz");
 
-    expect(await screen.findByText("No students match these filters.")).toBeVisible();
+    expect(await screen.findByText("Żaden uczeń nie pasuje do tych filtrów.")).toBeVisible();
   });
 
   it("shows a loading state, then a safe error with a retry that works", async () => {
     mockApi();
     const students = vi
       .spyOn(api, "fetchTeacherStudents")
-      .mockRejectedValueOnce(new ApiError("Internal Server Error", 500))
+      .mockRejectedValueOnce(
+        new ApiError("Wystąpił błąd serwera. Spróbuj ponownie za chwilę.", 500),
+      )
       .mockResolvedValue(page([ANA]));
     const user = userEvent.setup();
     renderPage();
 
-    expect(await screen.findByText("Loading students…")).toBeVisible();
+    expect(await screen.findByText("Ładowanie uczniów…")).toBeVisible();
     expect(
-      await screen.findByText("We couldn't load your students. Please try again."),
+      await screen.findByText("Nie udało się załadować uczniów. Spróbuj ponownie."),
     ).toBeVisible();
-    expect(screen.queryByText("Internal Server Error")).toBeNull();
-    await user.click(screen.getAllByRole("button", { name: "Try again" })[0]!);
+    expect(screen.queryByText("Wystąpił błąd serwera. Spróbuj ponownie za chwilę.")).toBeNull();
+    await user.click(screen.getAllByRole("button", { name: "Spróbuj ponownie" })[0]!);
 
     expect(await screen.findByRole("link", { name: "Ana Nowak" })).toBeVisible();
     expect(students).toHaveBeenCalledTimes(2);
@@ -235,7 +237,7 @@ describe("TeacherRoute — the UX guard (the API is the real boundary)", () => {
     const overview = vi.spyOn(api, "fetchTeacherOverview");
     renderPage();
 
-    expect(await screen.findByRole("heading", { name: "Teachers only" })).toBeVisible();
+    expect(await screen.findByRole("heading", { name: "Tylko dla nauczycieli" })).toBeVisible();
     expect(overview).not.toHaveBeenCalled();
   });
 
@@ -246,8 +248,7 @@ describe("TeacherRoute — the UX guard (the API is the real boundary)", () => {
     renderPage();
 
     expect(
-      (await screen.findAllByText("Your account does not have access to the teacher dashboard."))
-        .length,
+      (await screen.findAllByText("Twoje konto nie ma dostępu do panelu nauczyciela.")).length,
     ).toBeGreaterThan(0);
   });
 });

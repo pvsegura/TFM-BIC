@@ -69,7 +69,7 @@ function listOf(answered: number, statuses: [string, string] = ["unanswered", "u
 
 const LANGUAGES = {
   languages: [
-    { code: "pl", name: "Polish", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
+    { code: "pl", name: "polski", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
   ],
 } as unknown as LanguagesResponse;
 
@@ -129,8 +129,8 @@ describe("ExercisePage: loading and errors (/learn/exercises/:exerciseId)", () =
     vi.spyOn(exercisesApi, "fetchExercise").mockReturnValue(new Promise(() => undefined));
     renderAt("/learn/exercises/pl-greetings-polite-hello");
 
-    expect(screen.getByRole("heading", { level: 1, name: "Exercise" })).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("Loading exercise…");
+    expect(screen.getByRole("heading", { level: 1, name: "Ćwiczenie" })).toBeInTheDocument();
+    expect(screen.getByRole("status")).toHaveTextContent("Wczytywanie ćwiczenia…");
   });
 
   it("shows a safe not-found, never echoing the id, when the exercise is not available", async () => {
@@ -140,10 +140,12 @@ describe("ExercisePage: loading and errors (/learn/exercises/:exerciseId)", () =
     );
     renderAt("/learn/exercises/pl-draft-secret-exercise");
 
-    expect(await screen.findByRole("heading", { name: "Exercise not found" })).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { name: "Nie znaleziono ćwiczenia" }),
+    ).toBeInTheDocument();
     expect(screen.getByText("That exercise is not available.")).toBeInTheDocument();
     expect(screen.queryByText(/pl-draft-secret-exercise/)).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Back to lessons" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons",
     );
@@ -156,21 +158,23 @@ describe("ExercisePage: loading and errors (/learn/exercises/:exerciseId)", () =
     );
     renderAt("/learn/exercises/..%2F..%2Fetc");
 
-    expect(await screen.findByRole("heading", { name: "Exercise not found" })).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { name: "Nie znaleziono ćwiczenia" }),
+    ).toBeInTheDocument();
   });
 
   it("offers a retry when the exercise could not be loaded for another reason", async () => {
     vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
     const load = vi
       .spyOn(exercisesApi, "fetchExercise")
-      .mockRejectedValueOnce(new ApiError("Something went wrong. Please try again.", 500))
+      .mockRejectedValueOnce(new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500))
       .mockResolvedValueOnce(CHOICE);
     vi.spyOn(exercisesApi, "fetchLessonExercises").mockResolvedValue(listOf(0));
     renderAt("/learn/exercises/pl-greetings-polite-hello");
     const user = userEvent.setup();
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("couldn't load this exercise");
-    await user.click(screen.getByRole("button", { name: "Try again" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent("Nie udało się wczytać ćwiczenia");
+    await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByRole("group", { name: "Which greeting is polite?" })).toBeVisible();
     expect(load).toHaveBeenCalledTimes(2);
@@ -210,12 +214,12 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(api.submit).toHaveBeenCalledExactlyOnceWith("pl-greetings-polite-hello", "a");
     const status = await screen.findByText("Correct answer:", { exact: false });
     expect(status).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("Correct");
+    expect(screen.getByRole("status")).toHaveTextContent("Dobrze");
     expect(screen.getByRole("status")).toHaveTextContent("Dzień dobry is polite.");
   });
 
@@ -240,12 +244,12 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await waitFor(() => {
       expect(screen.getByRole("status")).toHaveTextContent("+60 points");
     });
-    expect(screen.getByRole("status")).toHaveTextContent("Achievement unlocked: First exercise");
+    expect(screen.getByRole("status")).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
   });
 
   it("shows no reward for an answer that earned nothing", async () => {
@@ -254,7 +258,7 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await screen.findByText("Correct answer:", { exact: false });
     expect(screen.queryByTestId("reward-notice")).not.toBeInTheDocument();
@@ -267,10 +271,10 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Cześć" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Not quite");
+      expect(screen.getByRole("status")).toHaveTextContent("Nie całkiem");
     });
     expect(screen.getByRole("status")).toHaveTextContent("Correct answer: Dzień dobry");
   });
@@ -281,7 +285,7 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
 
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await waitFor(() => {
       expect(api.list).toHaveBeenCalledTimes(2);
@@ -295,13 +299,13 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Cześć" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
-    await user.click(await screen.findByRole("button", { name: "Try again" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
+    await user.click(await screen.findByRole("button", { name: "Spróbuj ponownie" }));
     await user.click(screen.getByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("Correct");
+      expect(screen.getByRole("status")).toHaveTextContent("Dobrze");
     });
     expect(api.submit).toHaveBeenNthCalledWith(1, "pl-greetings-polite-hello", "b");
     expect(api.submit).toHaveBeenNthCalledWith(2, "pl-greetings-polite-hello", "a");
@@ -313,7 +317,7 @@ describe("ExercisePage: answering", () => {
     const user = userEvent.setup();
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
 
-    await user.dblClick(screen.getByRole("button", { name: "Check answer" }));
+    await user.dblClick(screen.getByRole("button", { name: "Sprawdź" }));
 
     await screen.findByText("Correct answer:", { exact: false });
     expect(api.submit).toHaveBeenCalledTimes(1);
@@ -321,15 +325,19 @@ describe("ExercisePage: answering", () => {
 
   it("says so, and keeps the exercise usable, when the answer could not be checked", async () => {
     const api = mockApi();
-    api.submit.mockRejectedValueOnce(new ApiError("Something went wrong. Please try again.", 500));
+    api.submit.mockRejectedValueOnce(
+      new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
+    );
     renderAt("/learn/exercises/pl-greetings-polite-hello");
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("couldn't check your answer");
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeEnabled();
+    expect(await screen.findByRole("alert")).toHaveTextContent(
+      "Nie udało się sprawdzić odpowiedzi",
+    );
+    expect(screen.getByRole("button", { name: "Sprawdź" })).toBeEnabled();
     expect(screen.getByRole("radio", { name: "Dzień dobry" })).toBeChecked();
   });
 
@@ -352,9 +360,9 @@ describe("ExercisePage: moving on", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    expect(await screen.findByRole("link", { name: "Next exercise" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Następne ćwiczenie" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-greetings-good-night",
     );
@@ -371,13 +379,13 @@ describe("ExercisePage: moving on", () => {
     const user = userEvent.setup();
 
     await user.type(await screen.findByLabelText("Type the Polish for: Good night."), "Dobranoc");
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(
-      await screen.findByText("You have answered every exercise in this lesson."),
+      await screen.findByText("Odpowiedziałeś na wszystkie ćwiczenia z tej lekcji."),
     ).toBeVisible();
-    expect(screen.queryByRole("link", { name: "Next exercise" })).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Back to lesson" })).toHaveAttribute(
+    expect(screen.queryByRole("link", { name: "Następne ćwiczenie" })).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons/pl-greetings",
     );
@@ -389,9 +397,9 @@ describe("ExercisePage: moving on", () => {
     const user = userEvent.setup();
 
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    await screen.findByRole("link", { name: "Next exercise" });
+    await screen.findByRole("link", { name: "Następne ćwiczenie" });
     expect(screen.queryByText(/answered every exercise/)).not.toBeInTheDocument();
   });
 
@@ -406,9 +414,9 @@ describe("ExercisePage: moving on", () => {
     renderWithProviders(<Stub initialEntries={["/learn/exercises/pl-greetings-polite-hello"]} />);
     const user = userEvent.setup();
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
-    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    await user.click(await screen.findByRole("link", { name: "Next exercise" }));
+    await user.click(await screen.findByRole("link", { name: "Następne ćwiczenie" }));
 
     expect(await screen.findByLabelText("Type the Polish for: Good night.")).toBeEnabled();
     expect(screen.getByRole("status")).toBeEmptyDOMElement();
@@ -418,7 +426,7 @@ describe("ExercisePage: moving on", () => {
     mockApi();
     renderAt("/learn/exercises/pl-greetings-polite-hello");
 
-    expect(await screen.findByRole("link", { name: "Back to lesson" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
       "/learn/lessons/pl-greetings",
     );
@@ -428,12 +436,12 @@ describe("ExercisePage: moving on", () => {
     vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
     vi.spyOn(exercisesApi, "fetchExercise").mockResolvedValue(CHOICE);
     vi.spyOn(exercisesApi, "fetchLessonExercises").mockRejectedValue(
-      new ApiError("Something went wrong. Please try again.", 500),
+      new ApiError("Coś poszło nie tak. Spróbuj ponownie za chwilę.", 500),
     );
     renderAt("/learn/exercises/pl-greetings-polite-hello");
 
     expect(await screen.findByRole("group", { name: "Which greeting is polite?" })).toBeVisible();
-    expect(screen.getByRole("heading", { level: 1, name: "Exercise" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "Ćwiczenie" })).toBeInTheDocument();
     expect(screen.queryByRole("alert")).not.toBeInTheDocument();
   });
 });

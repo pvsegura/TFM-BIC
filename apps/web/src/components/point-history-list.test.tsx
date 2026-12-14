@@ -33,16 +33,16 @@ describe("PointHistoryList", () => {
   it("says how the points were earned: the amount and the reason, in the order given", () => {
     render(<PointHistoryList transactions={[ACHIEVEMENT, LESSON, EXERCISE]} />);
 
-    const items = within(screen.getByRole("list", { name: "Points history" })).getAllByRole(
+    const items = within(screen.getByRole("list", { name: "Historia punktów" })).getAllByRole(
       "listitem",
     );
     expect(items).toHaveLength(3);
     expect(items[0]).toHaveTextContent("+50");
-    expect(items[0]).toHaveTextContent("Achievement unlocked: First exercise");
+    expect(items[0]).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
     expect(items[1]).toHaveTextContent("+25");
-    expect(items[1]).toHaveTextContent("Lesson completed");
+    expect(items[1]).toHaveTextContent("Lekcja ukończona");
     expect(items[2]).toHaveTextContent("+10");
-    expect(items[2]).toHaveTextContent("Exercise completed");
+    expect(items[2]).toHaveTextContent("Ukończone ćwiczenie");
   });
 
   it("shows when each reward happened, as a machine-readable date too", () => {
@@ -68,7 +68,7 @@ describe("PointHistoryList", () => {
   it("falls back to the plain reason for an achievement without a title", () => {
     render(<PointHistoryList transactions={[{ ...ACHIEVEMENT, title: null }]} />);
 
-    expect(screen.getByRole("listitem")).toHaveTextContent("Achievement unlocked");
+    expect(screen.getByRole("listitem")).toHaveTextContent("Zdobyte osiągnięcie");
   });
 
   it("renders the server's words as text, never as markup", () => {

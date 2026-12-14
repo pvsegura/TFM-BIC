@@ -85,6 +85,6 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
 }
 
 /** /es/curso-de-polaco — Polish for Spanish speakers (the Spain market). */
-export function PolishCourseLandingPage() {
+export function SpainLandingPage() {
   return <CourseLandingPage landing={POLISH_FOR_SPANISH_SPEAKERS} />;
 }
