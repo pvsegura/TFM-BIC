@@ -76,7 +76,7 @@ export function ExerciseResult({
             </h2>
             {correctAnswerText === null ? null : (
               <p className="mt-2">
-                Correct answer:{" "}
+                {m.learn.exercises.correctAnswer}{" "}
                 <span
                   lang={learningLanguage?.locale}
                   dir={learningLanguage?.direction ?? "auto"}
@@ -92,7 +92,7 @@ export function ExerciseResult({
               </p>
             )}
             <p className="mt-2 text-sm text-primary/70 dark:text-surface/70">
-              Attempt {evaluation.result.attemptCount}
+              {m.learn.exercises.attempt(String(evaluation.result.attemptCount))}
             </p>
             <RewardNotice rewards={evaluation.rewards} />
           </div>

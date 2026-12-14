@@ -67,8 +67,8 @@ describe("PointsSummary", () => {
   it("shows the total points, with digit grouping", () => {
     renderSummary(SUMMARY);
 
-    expect(screen.getByText("1,250")).toBeVisible();
-    expect(screen.getByText("Total points")).toBeVisible();
+    expect(screen.getByText("1250")).toBeVisible();
+    expect(screen.getByText("Suma punktów")).toBeVisible();
   });
 
   it("shows how many achievements are unlocked out of how many exist, and links to them", () => {
@@ -88,7 +88,7 @@ describe("PointsSummary", () => {
     const items = within(recent).getAllByRole("listitem");
     expect(items[0]).toHaveTextContent("+10");
     expect(items[0]).toHaveTextContent("Ukończone ćwiczenie");
-    expect(items[1]).toHaveTextContent("Lekcja ukończona");
+    expect(items[1]).toHaveTextContent("Ukończona lekcja");
     expect(items[2]).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
   });
 
@@ -108,7 +108,11 @@ describe("PointsSummary", () => {
 
     expect(screen.getByText("0")).toBeVisible();
     expect(screen.getByText("0 / 4")).toBeVisible();
-    expect(screen.getByText("Brak punktów")).toBeVisible();
+    expect(
+      screen.getByText(
+        "Nie masz jeszcze punktów. Ukończ ćwiczenie albo lekcję, aby zdobyć pierwsze.",
+      ),
+    ).toBeVisible();
     expect(screen.queryByRole("list", { name: "Historia punktów" })).not.toBeInTheDocument();
     expect(
       screen.queryByRole("heading", { name: "Najbliższe osiągnięcia" }),

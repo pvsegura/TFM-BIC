@@ -40,7 +40,7 @@ describe("PointHistoryList", () => {
     expect(items[0]).toHaveTextContent("+50");
     expect(items[0]).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
     expect(items[1]).toHaveTextContent("+25");
-    expect(items[1]).toHaveTextContent("Lekcja ukończona");
+    expect(items[1]).toHaveTextContent("Ukończona lekcja");
     expect(items[2]).toHaveTextContent("+10");
     expect(items[2]).toHaveTextContent("Ukończone ćwiczenie");
   });
@@ -48,7 +48,7 @@ describe("PointHistoryList", () => {
   it("shows when each reward happened, as a machine-readable date too", () => {
     render(<PointHistoryList transactions={[EXERCISE]} />);
 
-    const time = screen.getByText("Jan 15, 2026");
+    const time = screen.getByText("15 sty 2026");
     expect(time.tagName).toBe("TIME");
     expect(time).toHaveAttribute("datetime", "2026-01-15T12:00:00.000Z");
   });
@@ -56,7 +56,7 @@ describe("PointHistoryList", () => {
   it("reads the amount as points for a screen reader, not just a signed number", () => {
     render(<PointHistoryList transactions={[EXERCISE]} />);
 
-    expect(screen.getByRole("listitem")).toHaveTextContent("+10 points");
+    expect(screen.getByRole("listitem")).toHaveTextContent("+10 punktów");
   });
 
   it("never shows an internal id such as an exercise id or a student id", () => {

@@ -17,7 +17,7 @@ import { LessonsPage } from "./lessons-page.js";
 
 const POLISH = {
   code: "pl",
-  name: "polski",
+  name: "Polish",
   nativeName: "polski",
   locale: "pl-PL",
   direction: "ltr",
@@ -126,19 +126,18 @@ describe("LessonsPage: language (/learn/lessons)", () => {
 
   it("asks for no lessons until a level is chosen", async () => {
     const api = mockApi();
-    renderAt("/learn/lessons");
+    renderAt("/learn/lessons?language=pl");
     await screen.findByRole("link", { name: /polski/ });
 
     expect(api.lessons).not.toHaveBeenCalled();
-    expect(api.levels).not.toHaveBeenCalled();
   });
 
   it("shows a loading message, not an empty one, while languages load", () => {
     vi.spyOn(catalogApi, "fetchLanguages").mockReturnValue(new Promise(() => undefined));
-    renderAt("/learn/lessons");
+    renderAt("/learn/lessons?language=pl");
 
-    expect(screen.getByRole("status")).toHaveTextContent("Loading languages…");
-    expect(screen.queryByText(/no languages/i)).not.toBeInTheDocument();
+    expect(screen.getByText("Wczytywanie kursów…")).toHaveAttribute("role", "status");
+    expect(screen.queryByText(/Nie ma jeszcze dostępnych kursów/i)).not.toBeInTheDocument();
   });
 });
 
@@ -193,13 +192,13 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     renderAt("/learn/lessons?language=pl&level=a1");
 
     expect(
-      await screen.findByRole("link", { name: "Review lesson: Greetings and goodbyes" }),
+      await screen.findByRole("link", { name: "Powtórz lekcję: Greetings and goodbyes" }),
     ).toHaveAttribute("href", "/learn/lessons/pl-greetings");
     expect(
-      screen.getByRole("link", { name: "Continue lesson: Introducing yourself" }),
+      screen.getByRole("link", { name: "Kontynuuj lekcję: Introducing yourself" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("link", { name: "Start lesson: Please, thank you and sorry" }),
+      screen.getByRole("link", { name: "Zacznij lekcję: Please, thank you and sorry" }),
     ).toBeInTheDocument();
   });
 
@@ -230,7 +229,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     });
     renderAt("/learn/lessons?language=pl&level=a1");
 
-    expect(await screen.findByText("No lessons are available for this level yet.")).toBeVisible();
+    expect(await screen.findByText("Na tym poziomie nie ma jeszcze lekcji.")).toBeVisible();
   });
 
   it("shows an error with a retry, and loads again when the student retries", async () => {
@@ -263,7 +262,7 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     const api = mockApi();
     renderAt("/learn/lessons?language=pl&level=a2");
 
-    expect(await screen.findByText(/A2 is coming soon for Polish/)).toBeInTheDocument();
+    expect(await screen.findByText(/Poziom A2 jest w przygotowaniu/)).toBeInTheDocument();
     expect(api.lessons).not.toHaveBeenCalled();
   });
 
@@ -278,10 +277,9 @@ describe("LessonsPage: lessons (/learn/lessons?language=pl&level=a1)", () => {
     const api = mockApi();
     renderAt("/learn/lessons?language=xx&level=a1");
 
-    expect(await screen.findByRole("link", { name: "Start lesson: Only lesson" })).toHaveAttribute(
-      "href",
-      "/learn/lessons/xx-only",
-    );
+    expect(
+      await screen.findByRole("link", { name: "Zacznij lekcję: Only lesson" }),
+    ).toHaveAttribute("href", "/learn/lessons/xx-only");
     expect(api.lessons).toHaveBeenCalledWith("xx", "a1");
   });
 

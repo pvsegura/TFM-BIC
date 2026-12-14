@@ -55,7 +55,7 @@ describe("DataManagementSection — export", () => {
 
     expect(screen.getByRole("heading", { name: "Twoje dane" })).toBeInTheDocument();
     expect(screen.getByText(/kopię informacji zapisanych na Twoim koncie/i)).toBeInTheDocument();
-    expect(screen.getByText(/never includes your password/i)).toBeInTheDocument();
+    expect(screen.getByText(/nigdy nie zawiera hasła/i)).toBeInTheDocument();
   });
 
   it("keeps one request in flight and shows progress", async () => {
@@ -103,7 +103,7 @@ describe("DataManagementSection — account deletion", () => {
     const heading = screen.getByRole("heading", { name: "Usunąć konto?" });
     expect(heading).toHaveFocus();
     expect(screen.getByText(/Tego nie można cofnąć/i)).toBeInTheDocument();
-    expect(screen.getByText(/only want to stop the newsletter/i)).toBeInTheDocument();
+    expect(screen.getByText(/tylko zrezygnować z newslettera/i)).toBeInTheDocument();
     expect(screen.getByLabelText("Obecne hasło")).toHaveAttribute("type", "password");
     expect(screen.getByRole("checkbox", { name: /permanently deleted/i })).not.toBeChecked();
   });
@@ -117,11 +117,11 @@ describe("DataManagementSection — account deletion", () => {
     await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
     expect(screen.getByText(/Podaj obecne hasło/i)).toBeInTheDocument();
-    expect(screen.getByText(/tick the box to confirm/i)).toBeInTheDocument();
+    expect(screen.getByText(/Zaznacz pole, aby potwierdzić/i)).toBeInTheDocument();
     expect(remove).not.toHaveBeenCalled();
   });
 
-  it("shows the API's message for a wrong password and keeps the dialog open", async () => {
+  it("says the password is wrong (403) and keeps the dialog open", async () => {
     vi.spyOn(dataApi, "deleteAccount").mockRejectedValue(new ApiError("Nieprawidłowe hasło.", 403));
     const user = userEvent.setup();
     renderSection();

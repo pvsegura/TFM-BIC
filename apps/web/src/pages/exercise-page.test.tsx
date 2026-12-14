@@ -69,7 +69,7 @@ function listOf(answered: number, statuses: [string, string] = ["unanswered", "u
 
 const LANGUAGES = {
   languages: [
-    { code: "pl", name: "polski", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
+    { code: "pl", name: "Polish", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
   ],
 } as unknown as LanguagesResponse;
 
@@ -143,7 +143,7 @@ describe("ExercisePage: loading and errors (/learn/exercises/:exerciseId)", () =
     expect(
       await screen.findByRole("heading", { name: "Nie znaleziono ćwiczenia" }),
     ).toBeInTheDocument();
-    expect(screen.getByText("That exercise is not available.")).toBeInTheDocument();
+    expect(screen.getByText("To ćwiczenie nie jest dostępne.")).toBeInTheDocument();
     expect(screen.queryByText(/pl-draft-secret-exercise/)).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Wróć do lekcji" })).toHaveAttribute(
       "href",
@@ -217,7 +217,7 @@ describe("ExercisePage: answering", () => {
     await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     expect(api.submit).toHaveBeenCalledExactlyOnceWith("pl-greetings-polite-hello", "a");
-    const status = await screen.findByText("Correct answer:", { exact: false });
+    const status = await screen.findByText("Poprawna odpowiedź:", { exact: false });
     expect(status).toBeInTheDocument();
     expect(screen.getByRole("status")).toHaveTextContent("Dobrze");
     expect(screen.getByRole("status")).toHaveTextContent("Dzień dobry is polite.");
@@ -247,7 +247,7 @@ describe("ExercisePage: answering", () => {
     await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
     await waitFor(() => {
-      expect(screen.getByRole("status")).toHaveTextContent("+60 points");
+      expect(screen.getByRole("status")).toHaveTextContent("+60 punktów");
     });
     expect(screen.getByRole("status")).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
   });
@@ -260,7 +260,7 @@ describe("ExercisePage: answering", () => {
     await user.click(await screen.findByRole("radio", { name: "Dzień dobry" }));
     await user.click(screen.getByRole("button", { name: "Sprawdź" }));
 
-    await screen.findByText("Correct answer:", { exact: false });
+    await screen.findByText("Poprawna odpowiedź:", { exact: false });
     expect(screen.queryByTestId("reward-notice")).not.toBeInTheDocument();
   });
 
@@ -276,7 +276,7 @@ describe("ExercisePage: answering", () => {
     await waitFor(() => {
       expect(screen.getByRole("status")).toHaveTextContent("Nie całkiem");
     });
-    expect(screen.getByRole("status")).toHaveTextContent("Correct answer: Dzień dobry");
+    expect(screen.getByRole("status")).toHaveTextContent("Poprawna odpowiedź: Dzień dobry");
   });
 
   it("refreshes the lesson's list after an answer, so the next look shows what was persisted", async () => {
@@ -319,7 +319,7 @@ describe("ExercisePage: answering", () => {
 
     await user.dblClick(screen.getByRole("button", { name: "Sprawdź" }));
 
-    await screen.findByText("Correct answer:", { exact: false });
+    await screen.findByText("Poprawna odpowiedź:", { exact: false });
     expect(api.submit).toHaveBeenCalledTimes(1);
   });
 

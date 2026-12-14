@@ -77,7 +77,7 @@ describe("AchievementsPage", () => {
     expect(screen.getByRole("heading", { name: "First exercise" })).toBeVisible();
     expect(screen.getByRole("heading", { name: "Ten exercises" })).toBeVisible();
     expect(screen.getByText("Do zdobycia")).toBeVisible();
-    expect(screen.getByText("Unlocked Jan 15, 2026")).toBeVisible();
+    expect(screen.getByText("Zdobyte 15 sty 2026")).toBeVisible();
     expect(screen.getByText("3 / 10")).toBeVisible();
   });
 
@@ -133,7 +133,11 @@ describe("AchievementsPage", () => {
 
     renderPage();
 
-    expect(await screen.findByText("Brak punktów")).toBeVisible();
+    expect(
+      await screen.findByText(
+        "Nie masz jeszcze punktów. Ukończ ćwiczenie albo lekcję, aby zdobyć pierwsze.",
+      ),
+    ).toBeVisible();
     expect(screen.queryByRole("list", { name: "Historia punktów" })).not.toBeInTheDocument();
   });
 

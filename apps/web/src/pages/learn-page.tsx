@@ -5,6 +5,7 @@ import { LoadError } from "../components/catalog-notices.js";
 import { ContentList } from "../components/content-list.js";
 import { LanguageLevelPicker } from "../components/language-level-picker.js";
 import { useContentList } from "../hooks/use-catalog.js";
+import { m } from "../i18n/index.js";
 
 const languageHref = (code: string) => `/learn/${encodeURIComponent(code)}`;
 const levelHref = (code: string, id: string) => `${languageHref(code)}/${encodeURIComponent(id)}`;
@@ -14,16 +15,16 @@ function ContentSection({ languageCode, levelId }: { languageCode: string; level
 
   let body: ReactNode;
   if (contentQuery.isPending) {
-    body = <p role="status">Loading content…</p>;
+    body = <p role="status">{m.learn.catalog.loadingContent}</p>;
   } else if (contentQuery.isError) {
     body = (
       <LoadError
-        message="We couldn't load the content. Please try again."
+        message={m.learn.catalog.contentError}
         onRetry={() => void contentQuery.refetch()}
       />
     );
   } else if (contentQuery.data.items.length === 0) {
-    body = <p>No content is available for this level yet.</p>;
+    body = <p>{m.learn.catalog.noContent}</p>;
   } else {
     body = (
       <ContentList
@@ -38,7 +39,7 @@ function ContentSection({ languageCode, levelId }: { languageCode: string; level
   return (
     <section aria-labelledby="content-heading" className="mt-6">
       <h2 id="content-heading" className="mb-3 text-lg font-semibold">
-        Content
+        {m.learn.catalog.contentLabel}
       </h2>
       {body}
     </section>

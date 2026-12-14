@@ -201,7 +201,7 @@ describe("PhoneticDetailPage", () => {
 
     expect(complete).toHaveBeenCalledWith("pl-ipa-ts");
     await waitFor(() => {
-      expect(screen.getByText("Ukończona")).toBeInTheDocument();
+      expect(screen.getByText("Ukończone")).toBeInTheDocument();
     });
   });
 

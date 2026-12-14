@@ -120,11 +120,14 @@ describe("field errors", () => {
 });
 
 describe("errorMessage", () => {
-  it("is the API's own message for an ApiError and the generic one for anything else", () => {
-    expect(errorMessage(new ApiError("Nieprawidłowy e-mail lub hasło.", 401))).toBe(
-      "Nieprawidłowy e-mail lub hasło.",
+  it("chooses the message by status for an ApiError, never the server text, and the network one for anything else", () => {
+    expect(errorMessage(new ApiError("Invalid email or password.", 401))).toBe(
+      "Sesja wygasła. Zaloguj się ponownie.",
     );
-    expect(errorMessage(new TypeError("Failed to fetch"))).toBe(GENERIC_ERROR_MESSAGE);
+    expect(errorMessage(new ApiError("Teapot.", 418))).toBe(GENERIC_ERROR_MESSAGE);
+    expect(errorMessage(new TypeError("Failed to fetch"))).toBe(
+      "Brak połączenia z serwerem. Sprawdź internet i spróbuj ponownie.",
+    );
     expect(GENERIC_ERROR_MESSAGE).toBe("Coś poszło nie tak. Spróbuj ponownie za chwilę.");
   });
 });

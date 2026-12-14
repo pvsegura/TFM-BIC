@@ -2,7 +2,7 @@ import { Button, TextField } from "@verbysia/ui";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 
 import { useDeleteAccount, useExportPersonalData } from "../hooks/use-data-management.js";
-import { errorMessage } from "../services/api-error.js";
+import { ApiError, errorMessage } from "../services/api-error.js";
 import { m } from "../i18n/index.js";
 
 /**
@@ -187,7 +187,10 @@ function DeleteAccountConfirmation({ onCancel }: { onCancel: () => void }) {
         ) : null}
         {deletion.isError ? (
           <p role="alert" className="text-sm text-red-600 dark:text-red-400">
-            {errorMessage(deletion.error)}
+            {/* The API answers a wrong password with 403. */}
+            {deletion.error instanceof ApiError && deletion.error.status === 403
+              ? m.account.data.wrongPassword
+              : errorMessage(deletion.error)}
           </p>
         ) : null}
         <div className="flex flex-wrap gap-3">

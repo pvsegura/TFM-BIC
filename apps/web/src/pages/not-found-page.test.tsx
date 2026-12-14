@@ -17,7 +17,7 @@ describe("NotFoundPage", () => {
     ).toBeInTheDocument();
     expect(screen.queryByText(/script/)).not.toBeInTheDocument();
     expect(screen.queryByText(/placeholder|Milestone/i)).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Przejdź na stronę główną" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Wróć na stronę główną" })).toHaveAttribute(
       "href",
       "/",
     );

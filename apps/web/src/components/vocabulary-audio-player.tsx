@@ -14,7 +14,10 @@ export interface VocabularyAudioPlayerProps {
 type Part = VocabularyAudioRequest["part"];
 type Voice = VocabularyAudioRequest["voice"];
 
-const PART_LABELS: Record<Part, string> = { lemma: "the word", example: "the example" };
+const PART_LABELS: Record<Part, string> = {
+  lemma: m.vocabulary.listenWord,
+  example: m.vocabulary.listenExample,
+};
 const VOICE_OPTIONS: { value: Voice; label: string; description: string }[] = [
   {
     value: "standard",
@@ -61,7 +64,7 @@ export function VocabularyAudioPlayer({ vocabularyId, hasExample }: VocabularyAu
       onSuccess: (blob) => {
         setClip({
           url: URL.createObjectURL(blob),
-          label: `Audio: ${PART_LABELS[part]} (${description})`,
+          label: `${PART_LABELS[part]} (${description})`,
         });
       },
     });

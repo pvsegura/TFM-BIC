@@ -3,7 +3,7 @@ import { screen } from "@testing-library/react";
 import { createRoutesStub } from "react-router";
 import { describe, expect, it } from "vitest";
 
-import { PRIVACY_NOTICE } from "../legal/privacy-notice.js";
+import { legal } from "../i18n/index.js";
 import { PrivacyPage } from "./privacy-page.js";
 
 function renderPage() {
@@ -15,21 +15,23 @@ describe("PrivacyPage", () => {
   it("shows the notice with its version identifier and date", () => {
     renderPage();
 
-    expect(screen.getByRole("heading", { level: 1, name: "Privacy notice" })).toBeInTheDocument();
-    expect(screen.getByText("Version privacy-policy-v1 · 26 September 2026")).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Polityka prywatności" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/^Wersja privacy-policy-v2 · /)).toBeInTheDocument();
   });
 
   it("says plainly that it is a draft pending legal review", () => {
     renderPage();
 
     expect(screen.getByRole("note")).toHaveTextContent(/projektem/i);
-    expect(screen.getByRole("note")).toHaveTextContent(/legal review/i);
+    expect(screen.getByRole("note")).toHaveTextContent(/weryfikację prawną/i);
   });
 
   it("renders every section of the notice as a heading", () => {
     renderPage();
 
-    for (const section of PRIVACY_NOTICE.sections) {
+    for (const section of legal.privacy.sections) {
       expect(screen.getByRole("heading", { level: 2, name: section.heading })).toBeInTheDocument();
     }
   });
@@ -43,7 +45,7 @@ describe("PrivacyPage", () => {
   it("marks the controller's identity and contact as pending, without inventing an address", () => {
     const { container } = renderPage();
 
-    expect(container.textContent).toMatch(/controller[^.]*pending/i);
+    expect(container.textContent).toMatch(/administratora[^.]*czekają na weryfikację prawną/i);
     expect(container.textContent).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+/);
   });
 

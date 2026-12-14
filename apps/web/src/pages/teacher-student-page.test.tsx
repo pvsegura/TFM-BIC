@@ -116,7 +116,7 @@ describe("TeacherStudentPage", () => {
 
     expect(await screen.findByRole("heading", { level: 1, name: "Ana Nowak" })).toBeVisible();
     expect(fetch).toHaveBeenCalledWith(ID);
-    expect(screen.getByText("Active")).toBeVisible();
+    expect(screen.getByText("Aktywny")).toBeVisible();
     expect(screen.getByRole("link", { name: "Wróć do listy uczniów" })).toHaveAttribute(
       "href",
       "/teacher",
@@ -130,14 +130,12 @@ describe("TeacherStudentPage", () => {
     const lessons = await screen.findByRole("region", { name: "Lekcje" });
     expect(within(lessons).getByText("PL · A1")).toBeVisible();
     expect(
-      within(lessons).getByText("2 of 4 published lessons completed · 1 in progress"),
+      within(lessons).getByText("Ukończono 2 z 4 opublikowanych lekcji · w trakcie: 1"),
     ).toBeVisible();
     expect(
-      within(lessons).getByRole("progressbar", { name: "PL · A1 lessons completed" }),
+      within(lessons).getByRole("progressbar", { name: "PL · A1: ukończone lekcje" }),
     ).toHaveAttribute("value", "2");
-    expect(
-      within(lessons).getByText(/1 lesson record is for a lesson no longer in the catalog/),
-    ).toBeVisible();
+    expect(within(lessons).getByText(/Wpisy lekcji spoza katalogu: 1/)).toBeVisible();
     expect(within(lessons).getByText("Greetings")).toBeVisible();
     expect(within(lessons).getByText("Lekcja nie jest już dostępna")).toBeVisible();
     expect(within(lessons).getByText("Ukończona")).toBeVisible();
@@ -150,9 +148,9 @@ describe("TeacherStudentPage", () => {
 
     const exercises = await screen.findByRole("region", { name: "Ćwiczenia" });
     expect(within(exercises).getByText("75%")).toBeVisible();
-    expect(within(exercises).getByText("3 correct · 1 incorrect")).toBeVisible();
-    expect(within(exercises).getByText("1 of 2")).toBeVisible();
-    expect(within(exercises).getByText("Incorrect")).toBeVisible();
+    expect(within(exercises).getByText("poprawne: 3 · błędne: 1")).toBeVisible();
+    expect(within(exercises).getByText("1 z 2")).toBeVisible();
+    expect(within(exercises).getByText("Błędna")).toBeVisible();
   });
 
   it("shows points and achievements from the ledger", async () => {
@@ -161,7 +159,7 @@ describe("TeacherStudentPage", () => {
 
     const points = await screen.findByRole("region", { name: "Punkty i osiągnięcia" });
     expect(within(points).getByText("60")).toBeVisible();
-    expect(within(points).getByText("1 of 5")).toBeVisible();
+    expect(within(points).getByText("1 z 5")).toBeVisible();
     expect(within(points).getByText("First exercise")).toBeVisible();
   });
 
@@ -171,7 +169,7 @@ describe("TeacherStudentPage", () => {
 
     const progress = await screen.findByRole("region", { name: "Postępy w czasie" });
     expect(progress.querySelector("[data-chart]")).toHaveAttribute("aria-hidden", "true");
-    const table = within(progress).getByRole("table", { name: /Weekly activity/ });
+    const table = within(progress).getByRole("table", { name: /Aktywność tygodniowa/ });
     const rows = within(table).getAllByRole("row");
     expect(rows).toHaveLength(3);
     expect(within(rows[2]!).getByText("75%")).toBeVisible();

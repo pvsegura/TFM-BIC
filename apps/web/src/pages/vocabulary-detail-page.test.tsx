@@ -39,7 +39,7 @@ function item(userState: VocabularyUserStateResponse = NEW_STATE): VocabularyIte
     instructionLanguage: "en",
     levelId: "a1",
     partOfSpeech: "rzeczownik",
-    gender: "masculine",
+    gender: "rodzaj męski",
     plural: "domy",
     note: "Also a building where people live.",
     example: { text: "Mój dom jest mały.", translation: "My house is small." },
@@ -73,7 +73,7 @@ describe("VocabularyDetailPage", () => {
     expect(screen.getByText("Everyday life")).toBeInTheDocument();
     expect(screen.getByText("A1")).toBeInTheDocument();
     expect(screen.getByText("rzeczownik")).toBeInTheDocument();
-    expect(screen.getByText("masculine")).toBeInTheDocument();
+    expect(screen.getByText("rodzaj męski")).toBeInTheDocument();
     expect(screen.getByText("domy")).toBeInTheDocument();
     expect(screen.getByText("Also a building where people live.")).toBeInTheDocument();
     expect(screen.getByText("Mój dom jest mały.")).toBeInTheDocument();
@@ -105,8 +105,8 @@ describe("VocabularyDetailPage", () => {
     );
     renderAt("/learn/vocabulary/pl-nope");
 
-    expect(await screen.findByText("Vocabulary item not found")).toBeInTheDocument();
-    expect(screen.getByText("That word is not available.")).toBeInTheDocument();
+    expect(await screen.findByText("Nie znaleziono słowa")).toBeInTheDocument();
+    expect(screen.getByText("To słowo nie jest dostępne.")).toBeInTheDocument();
     expect(screen.queryByText("pl-nope")).not.toBeInTheDocument();
   });
 
@@ -195,7 +195,7 @@ describe("VocabularyDetailPage", () => {
     renderAt("/learn/vocabulary/pl-dom");
     await screen.findByRole("heading", { level: 1, name: "dom" });
 
-    const link = screen.getByRole("link", { name: "View pronunciation guide" });
+    const link = screen.getByRole("link", { name: "Zobacz przewodnik wymowy" });
     expect(link).toHaveAttribute("href", "/learn/phonetics?language=pl");
   });
 

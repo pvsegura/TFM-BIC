@@ -24,13 +24,13 @@ const STATUS: CoachStatusResponse = {
     "explain",
     "practice",
     "conversation",
-    "słówka",
+    "vocabulary",
     "lesson-help",
     "video-help",
     "pronunciation",
   ],
   maxMessageLength: 1000,
-  learner: { languageId: "pl", languageName: "polski", cefrLevel: "A2" },
+  learner: { languageId: "pl", languageName: "Polish", cefrLevel: "A2" },
 };
 
 function answer(overrides: Partial<CoachMessageResponse> = {}): CoachMessageResponse {
@@ -55,7 +55,7 @@ function renderAt(path = "/learn/coach") {
 beforeEach(() => {
   vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
   vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue({
-    languages: [{ code: "pl", name: "polski", locale: "pl-PL", direction: "ltr" }],
+    languages: [{ code: "pl", name: "Polish", locale: "pl-PL", direction: "ltr" }],
   } as never);
 });
 
@@ -69,15 +69,15 @@ describe("AiCoachPage", () => {
 
     renderAt();
 
-    expect(await screen.findByText("polski")).toBeInTheDocument();
+    expect(await screen.findByText("Polish")).toBeInTheDocument();
     expect(screen.getByText("A2")).toBeInTheDocument();
-    expect(screen.getByText(/comes from the lessons you have worked on/i)).toBeInTheDocument();
+    expect(screen.getByText(/wynika z lekcji, nad którymi pracujesz/i)).toBeInTheDocument();
   });
 
   it("says the level is not set rather than guessing one", async () => {
     vi.spyOn(coachApi, "fetchCoachStatus").mockResolvedValue({
       ...STATUS,
-      learner: { languageId: "pl", languageName: "polski", cefrLevel: null },
+      learner: { languageId: "pl", languageName: "Polish", cefrLevel: null },
     });
 
     renderAt();
@@ -96,7 +96,7 @@ describe("AiCoachPage", () => {
 
     expect(await screen.findByText(/Dzień dobry.*daytime greeting/)).toBeInTheDocument();
     // Not the tool's name: the learner reads what was consulted, not an internal identifier.
-    expect(screen.getByText(/Looked at: your answer to that exercise/)).toBeInTheDocument();
+    expect(screen.getByText(/Sprawdzono: Twoją odpowiedź w tym ćwiczeniu/)).toBeInTheDocument();
     expect(screen.queryByText(/get_exercise_context/)).not.toBeInTheDocument();
     expect(send).toHaveBeenCalledWith(
       expect.objectContaining({ message: "Why was my answer wrong?", languageCode: "pl" }),
@@ -149,7 +149,7 @@ describe("AiCoachPage", () => {
 
     await waitFor(() => expect(send).toHaveBeenCalled());
     expect(send.mock.calls[0]?.[0]).toMatchObject({
-      mode: "słówka",
+      mode: "vocabulary",
       context: { type: "vocabulary-item", vocabularyItemId: "pl-dom" },
     });
   });
@@ -192,7 +192,7 @@ describe("AiCoachPage", () => {
     await userEvent.click(screen.getByRole("button", { name: "Wyślij" }));
 
     expect(await screen.findByText("Greetings recall")).toBeInTheDocument();
-    expect(screen.getByText(/Nothing here is saved or scored/i)).toBeInTheDocument();
+    expect(screen.getByText(/Nic tu nie jest zapisywane ani oceniane/i)).toBeInTheDocument();
     await userEvent.click(screen.getByRole("button", { name: "Sprawdź odpowiedź" }));
     // The verdict is in words, and the explanation comes with it.
     expect(screen.getByRole("status")).toHaveTextContent(/Dzień dobry/);
@@ -203,7 +203,7 @@ describe("AiCoachPage", () => {
 
     renderAt();
 
-    expect(await screen.findByText(/Niezapisane/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Ta rozmowa nie jest zapisywana/i)).toBeInTheDocument();
   });
 
   it("stays usable when the coach is switched off, and points at the rest of the product", async () => {
@@ -211,8 +211,8 @@ describe("AiCoachPage", () => {
 
     renderAt();
 
-    expect(await screen.findByText(/not switched on here yet/i)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "lessons" })).toBeInTheDocument();
+    expect(await screen.findByText(/nie jest tu jeszcze włączony/i)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "lekcje" })).toBeInTheDocument();
     expect(screen.queryByLabelText("Twoja wiadomość")).not.toBeInTheDocument();
   });
 

@@ -16,13 +16,13 @@ describe("RewardNotice", () => {
   it("says how many points were earned", () => {
     render(<RewardNotice rewards={{ pointsAwarded: 10, achievementsUnlocked: [] }} />);
 
-    expect(screen.getByText("+10 points")).toBeVisible();
+    expect(screen.getByText("+10 punktów")).toBeVisible();
   });
 
   it("uses the singular for one point", () => {
     render(<RewardNotice rewards={{ pointsAwarded: 1, achievementsUnlocked: [] }} />);
 
-    expect(screen.getByText("+1 point")).toBeVisible();
+    expect(screen.getByText("+1 punkt")).toBeVisible();
   });
 
   it("names each achievement that was unlocked, with its description and its reward", () => {
@@ -32,12 +32,12 @@ describe("RewardNotice", () => {
     };
     render(<RewardNotice rewards={rewards} />);
 
-    const list = screen.getByRole("list", { name: "Achievements unlocked" });
+    const list = screen.getByRole("list", { name: "Zdobyte osiągnięcia" });
     const item = within(list).getByRole("listitem");
     expect(item).toHaveTextContent("Zdobyte osiągnięcie: First exercise");
     expect(item).toHaveTextContent("Answer an exercise correctly for the first time.");
-    expect(item).toHaveTextContent("+50 points");
-    expect(screen.getByText("+60 points")).toBeVisible();
+    expect(item).toHaveTextContent("+50 punktów");
+    expect(screen.getByText("+60 punktów")).toBeVisible();
   });
 
   it("lists several unlocked achievements in the order given", () => {

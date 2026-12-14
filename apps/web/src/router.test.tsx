@@ -150,15 +150,11 @@ describe("public homepage (M20A)", () => {
     expect(isBehindLogin("/")).toBe(false);
   });
 
-  it("asks the root layout for a full-bleed page", () => {
-    expect(home()?.handle).toEqual({ fullBleed: true });
-  });
-
   it("loads the homepage in its own chunk, so the rest of the app does not carry it", async () => {
     const lazy = home()?.lazy;
     expect(typeof lazy).toBe("function");
     const loaded = typeof lazy === "function" ? await lazy() : undefined;
-    expect(loaded?.Component?.name).toBe("HomePage");
+    expect(loaded?.Component?.name).toBe("VerbysiaHomePage");
   });
 });
 

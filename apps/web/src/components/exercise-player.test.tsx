@@ -204,7 +204,7 @@ describe("ExercisePlayer", () => {
       renderPlayer({ evaluation: CORRECT });
 
       expect(screen.getByRole("status")).toHaveTextContent("Dobrze");
-      expect(screen.getByRole("status")).toHaveTextContent("Correct answer: Dzień dobry");
+      expect(screen.getByRole("status")).toHaveTextContent("Poprawna odpowiedź: Dzień dobry");
       expect(screen.getByRole("status")).toHaveTextContent("Dzień dobry is polite.");
       expect(screen.getByRole("button", { name: "Sprawdź" })).toBeDisabled();
       expect(screen.getByRole("radio", { name: "Dzień dobry" })).toBeDisabled();
@@ -214,7 +214,7 @@ describe("ExercisePlayer", () => {
       renderPlayer({ evaluation: INCORRECT });
 
       expect(screen.getByRole("status")).toHaveTextContent("Nie całkiem");
-      expect(screen.getByRole("status")).toHaveTextContent("Correct answer: Dzień dobry");
+      expect(screen.getByRole("status")).toHaveTextContent("Poprawna odpowiedź: Dzień dobry");
     });
 
     it("moves focus to the result, so a keyboard user is not left on a disabled button", async () => {

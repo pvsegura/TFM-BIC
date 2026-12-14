@@ -57,7 +57,7 @@ describe("NewsletterConfirmPage", () => {
 
     await user.click(screen.getByRole("button", { name: "Potwierdź subskrypcję" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/wygasła/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/wygasł/i);
   });
 
   it("says the link is invalid when it has no token", () => {

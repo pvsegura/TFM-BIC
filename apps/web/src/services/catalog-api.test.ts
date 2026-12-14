@@ -10,7 +10,7 @@ import {
 
 const LANGUAGE = {
   code: "pl",
-  name: "polski",
+  name: "Polish",
   nativeName: "polski",
   locale: "pl-PL",
   direction: "ltr",
@@ -20,7 +20,7 @@ const SUMMARY = {
   id: "pl-greetings",
   languageId: "pl",
   levelId: "a1",
-  type: "lekcja",
+  type: "lesson",
   title: "Greetings",
   description: "Say hello.",
   order: 10,

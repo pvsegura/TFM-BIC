@@ -24,9 +24,9 @@ export function formatNumber(value: number): string {
   return numberFormat.format(value);
 }
 
-/** `+1 point` / `+10 points` — always with the word, so it reads the same to a screen reader. */
+/** `+1 punkt` / `+10 punktów` — always with the word, so it reads the same to a screen reader. */
 export function formatPointsEarned(amount: number): string {
-  return `+${formatNumber(amount)} ${amount === 1 ? "point" : "points"}`;
+  return m.learn.rewards.pointsEarned(amount, formatNumber(amount));
 }
 
 /** A calendar date in the student's own time zone, for display next to a `<time>` element. */

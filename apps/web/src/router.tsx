@@ -300,8 +300,7 @@ export const routes: RouteObject[] = [
       <div aria-busy="true" className="min-h-screen bg-surface dark:bg-surface-dark" />
     ),
     children: [
-      // The Polish public homepage, in its own chunk; full-bleed, so the root layout drops its
-      // centred column for it.
+      // The Polish public homepage, in its own chunk.
       {
         index: true,
         lazy: () =>

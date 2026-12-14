@@ -914,6 +914,9 @@ export const es: Messages = {
     catalog: {
       loadingLanguages: "Cargando cursos…",
       languagesError: "No hemos podido cargar los cursos. Inténtalo de nuevo.",
+      loadingContent: "Cargando contenido…",
+      contentError: "No hemos podido cargar el contenido. Inténtalo de nuevo.",
+      noContent: "Todavía no hay contenido en este nivel.",
       noLanguages: "Todavía no hay cursos disponibles.",
       languageHeading: "Curso",
       languagesNav: "Cursos",
@@ -1017,6 +1020,8 @@ export const es: Messages = {
       askWhyRight: "Pregunta por qué es correcto",
       explainMine: "Explícame mi respuesta",
       checkError: "No hemos podido comprobar tu respuesta. Inténtalo de nuevo.",
+      correctAnswer: "Respuesta correcta:",
+      attempt: (n: string) => `Intento ${n}`,
       statuses: { unanswered: "Sin responder", correct: "Correcto", incorrect: "Incorrecto" },
       types: {
         "multiple-choice": "Opción múltiple",
@@ -1057,6 +1062,10 @@ export const es: Messages = {
         "achievement-unlocked": "Logro conseguido",
       },
       unlockedLabel: "Logros conseguidos",
+      pointsEarned: (amount: number, formatted: string) =>
+        `+${formatted} ${amount === 1 ? "punto" : "puntos"}`,
+      achievementUnlocked: "Logro conseguido:",
+      rewardOf: (points: string) => `Recompensa: ${points}`,
       historyLabel: "Historial de puntos",
     },
     achievements: {

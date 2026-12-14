@@ -137,7 +137,7 @@ describe("LessonCompletion — rewards", () => {
 
     const status = screen.getByRole("status");
     expect(status).toHaveTextContent("Lekcja ukończona");
-    expect(status).toHaveTextContent("+75 points");
+    expect(status).toHaveTextContent("+75 punktów");
     expect(status).toHaveTextContent("First lesson");
   });
 

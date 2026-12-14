@@ -59,7 +59,7 @@ function lesson(progress: LessonProgressResponse = NOT_STARTED) {
 
 const LANGUAGES = {
   languages: [
-    { code: "pl", name: "polski", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
+    { code: "pl", name: "Polish", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
   ],
 } as unknown as LanguagesResponse;
 
@@ -306,8 +306,8 @@ describe("LessonPage: completing", () => {
     await waitFor(() => {
       expect(screen.getByRole("status")).toHaveTextContent("Lekcja ukończona");
     });
-    expect(screen.getByRole("status")).toHaveTextContent("+75 points");
-    expect(screen.getByRole("status")).toHaveTextContent("Achievement unlocked: First lesson");
+    expect(screen.getByRole("status")).toHaveTextContent("+75 punktów");
+    expect(screen.getByRole("status")).toHaveTextContent("Zdobyte osiągnięcie: First lesson");
   });
 
   it("shows no reward for a lesson that was already completed", async () => {
@@ -451,11 +451,11 @@ describe("LessonPage: practice (M7)", () => {
 
     expect(await screen.findByRole("heading", { level: 2, name: "Ćwiczenia" })).toBeInTheDocument();
     expect(screen.getByText("1 of 2 exercises answered")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Practise again: exercise 1" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "Ćwicz ponownie: ćwiczenie 1" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-greetings-polite-hello",
     );
-    expect(screen.getByRole("link", { name: "Start exercise 2" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Zacznij ćwiczenie 2" })).toBeInTheDocument();
   });
 
   it("asks for the exercises of the lesson being read", async () => {

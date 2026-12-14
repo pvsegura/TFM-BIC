@@ -53,9 +53,9 @@ describe("AchievementList", () => {
     render(<AchievementList achievements={[UNLOCKED]} />);
 
     const item = card("First exercise");
-    expect(item.getByText(/^Unlocked /)).toHaveTextContent("Unlocked Jan 15, 2026");
+    expect(item.getByText(/Zdobyte /)).toHaveTextContent("Zdobyte 15 sty 2026");
     expect(item.queryByText("Do zdobycia")).not.toBeInTheDocument();
-    expect(item.getByText("+50 points reward")).toBeVisible();
+    expect(item.getByText("Nagroda: +50 punktów")).toBeVisible();
   });
 
   it("shows a locked achievement as locked, in words, with its progress", () => {
@@ -87,7 +87,7 @@ describe("AchievementList", () => {
     document.documentElement.classList.add("dark");
     render(<AchievementList achievements={[UNLOCKED, LOCKED]} />);
 
-    expect(card("First exercise").getByText(/^Unlocked /)).toBeVisible();
+    expect(card("First exercise").getByText(/Zdobyte /)).toBeVisible();
     expect(card("Ten exercises").getByText("Do zdobycia")).toBeVisible();
     expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(2);
   });

@@ -29,7 +29,7 @@ export function RewardNotice({ rewards }: { rewards: RewardsResponse }) {
             <li key={achievement.key} className="flex items-start gap-3">
               <AchievementIcon iconId={achievement.iconId} />
               <p>
-                Achievement unlocked: <strong>{achievement.title}</strong>
+                {m.learn.rewards.achievementUnlocked} <strong>{achievement.title}</strong>
                 <span className="block text-sm text-primary/80 dark:text-surface/80">
                   {achievement.description}
                 </span>

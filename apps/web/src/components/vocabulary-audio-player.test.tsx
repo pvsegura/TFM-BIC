@@ -64,10 +64,10 @@ describe("VocabularyAudioPlayer", () => {
 
     expect(screen.getByRole("status")).toHaveTextContent("Generowanie nagrania…");
     expect(screen.getByRole("button", { name: "Posłuchaj słowa" })).toBeDisabled();
-    expect(spy).toHaveBeenCalledWith({ vocabularyItemId: "pl-dom", part: "lemma", voice: "wolno" });
+    expect(spy).toHaveBeenCalledWith({ vocabularyItemId: "pl-dom", part: "lemma", voice: "slow" });
 
     resolve(AUDIO);
-    const audio = await screen.findByLabelText("Audio: the word (slow)");
+    const audio = await screen.findByLabelText("Posłuchaj słowa (wolno)");
     expect(audio.tagName).toBe("AUDIO");
     expect(audio).toHaveAttribute("controls");
     expect(audio).toHaveAttribute("src", "blob:clip-1");
@@ -80,9 +80,9 @@ describe("VocabularyAudioPlayer", () => {
     const { unmount } = renderPlayer();
 
     await userEvent.click(screen.getByRole("button", { name: "Posłuchaj słowa" }));
-    await screen.findByLabelText("Audio: the word (normal speed)");
+    await screen.findByLabelText("Posłuchaj słowa (normalne tempo)");
     await userEvent.click(screen.getByRole("button", { name: "Posłuchaj przykładu" }));
-    await screen.findByLabelText("Audio: the example (normal speed)");
+    await screen.findByLabelText("Posłuchaj przykładu (normalne tempo)");
 
     expect(revokeObjectURL).toHaveBeenCalledWith("blob:clip-1");
     unmount();
@@ -104,7 +104,7 @@ describe("VocabularyAudioPlayer", () => {
     expect(document.querySelector("audio")).toBeNull();
 
     await userEvent.click(screen.getByRole("button", { name: "Posłuchaj słowa" }));
-    expect(await screen.findByLabelText("Audio: the word (normal speed)")).toBeInTheDocument();
+    expect(await screen.findByLabelText("Posłuchaj słowa (normalne tempo)")).toBeInTheDocument();
     expect(screen.queryByRole("alert")).toBeNull();
     expect(spy).toHaveBeenCalledTimes(2);
   });
@@ -132,6 +132,6 @@ describe("VocabularyAudioPlayer", () => {
     expect(screen.getByRole("button", { name: "Posłuchaj słowa" })).toHaveFocus();
     await userEvent.keyboard("{Enter}");
 
-    expect(await screen.findByLabelText("Audio: the word (slow)")).toBeInTheDocument();
+    expect(await screen.findByLabelText("Posłuchaj słowa (wolno)")).toBeInTheDocument();
   });
 });

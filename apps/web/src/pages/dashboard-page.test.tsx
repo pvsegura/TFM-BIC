@@ -40,7 +40,7 @@ describe("DashboardPage", () => {
 
     renderPage();
 
-    expect(screen.getByRole("heading", { level: 1, name: "Dashboard" })).toBeVisible();
+    expect(screen.getByRole("heading", { level: 1, name: "Mój panel" })).toBeVisible();
     expect(await screen.findByText("185")).toBeVisible();
     expect(screen.getByText("3 / 4")).toBeVisible();
     expect(screen.getByText("Ukończone ćwiczenie")).toBeVisible();
@@ -100,7 +100,11 @@ describe("DashboardPage", () => {
 
     renderPage();
 
-    expect(await screen.findByText("Brak punktów")).toBeVisible();
+    expect(
+      await screen.findByText(
+        "Nie masz jeszcze punktów. Ukończ ćwiczenie albo lekcję, aby zdobyć pierwsze.",
+      ),
+    ).toBeVisible();
   });
 
   it("offers the way to the lessons", async () => {

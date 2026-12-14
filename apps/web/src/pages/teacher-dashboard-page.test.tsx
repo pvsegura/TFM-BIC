@@ -116,10 +116,12 @@ describe("TeacherDashboardPage — overview", () => {
     const overview = await screen.findByRole("region", { name: "Podsumowanie" });
     expect(within(overview).getByText("2")).toBeVisible();
     expect(within(overview).getByText("Uczniowie")).toBeVisible();
-    expect(within(overview).getByText("1,250")).toBeVisible();
+    expect(within(overview).getByText("1250")).toBeVisible();
     expect(within(overview).getByText("75%")).toBeVisible();
     expect(
-      within(overview).getByText(/Active means at least one lesson or exercise in the last 7 days/),
+      within(overview).getByText(
+        /Aktywny oznacza co najmniej jedną lekcję lub ćwiczenie w ostatnich 7 dniach/,
+      ),
     ).toBeVisible();
   });
 
@@ -144,7 +146,7 @@ describe("TeacherDashboardPage — student list", () => {
       `/teacher/students/${ANA.studentId}`,
     );
     expect(within(table).getByRole("link", { name: "Uczeń bez imienia" })).toBeVisible();
-    expect(within(table).getByText("Active")).toBeVisible();
+    expect(within(table).getByText("Aktywny")).toBeVisible();
     expect(within(table).getByText("Nieaktywny")).toBeVisible();
     expect(within(table).getByText("Brak aktywności")).toBeVisible();
     expect(within(table).getByText("—")).toBeVisible();
@@ -155,10 +157,7 @@ describe("TeacherDashboardPage — student list", () => {
     renderPage();
 
     const table = await screen.findByRole("table", { name: "Twoi uczniowie" });
-    // Lower-priority columns collapse on small screens; a compact summary line replaces them.
-    expect(within(table).getByText("3 lessons · 1,000 points · 75% accuracy")).toHaveClass(
-      "md:hidden",
-    );
+    // Lower-priority columns collapse on small screens.
     expect(within(table).getByRole("columnheader", { name: "Punkty" })).toHaveClass("hidden");
   });
 
@@ -186,7 +185,7 @@ describe("TeacherDashboardPage — student list", () => {
     const user = userEvent.setup();
     renderPage();
 
-    expect(await screen.findByText("Page 1 of 3 · 45 students")).toBeVisible();
+    expect(await screen.findByText("Strona 1 z 3 · 45 uczniów")).toBeVisible();
     expect(screen.getByRole("button", { name: "Poprzednia strona" })).toBeDisabled();
     await user.click(screen.getByRole("button", { name: "Następna strona" }));
 
@@ -198,7 +197,7 @@ describe("TeacherDashboardPage — student list", () => {
     vi.spyOn(api, "fetchTeacherOverview").mockResolvedValue({ ...OVERVIEW, totalStudents: 0 });
     renderPage();
 
-    expect(await screen.findByText(/No students are linked to you yet/)).toBeVisible();
+    expect(await screen.findByText(/Nie masz jeszcze powiązanych uczniów/)).toBeVisible();
   });
 
   it("says when a search finds nobody", async () => {

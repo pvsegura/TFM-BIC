@@ -61,7 +61,7 @@ function AchievementCard({ achievement }: { achievement: AchievementResponse }) 
             </>
           )}
           <p className="mt-1 text-sm text-primary/70 dark:text-surface/70">
-            {formatPointsEarned(achievement.rewardPoints)} reward
+            {m.learn.rewards.rewardOf(formatPointsEarned(achievement.rewardPoints))}
           </p>
         </div>
       </div>

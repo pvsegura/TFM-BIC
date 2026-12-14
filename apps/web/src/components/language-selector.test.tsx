@@ -38,7 +38,7 @@ describe("LanguageSelector", () => {
   it("renders one link per language in the catalog, named by name and native name", () => {
     renderSelector([language("aa"), language("bb")]);
 
-    const nav = screen.getByRole("navigation", { name: "Languages" });
+    const nav = screen.getByRole("navigation", { name: "Kursy" });
     const links = within(nav).getAllByRole("link");
     expect(links).toHaveLength(2);
     expect(links[0]).toHaveAccessibleName(/Name of aa/);

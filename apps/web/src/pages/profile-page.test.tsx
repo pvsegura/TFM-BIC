@@ -78,7 +78,7 @@ describe("ProfilePage — loading and load failure", () => {
 
     // (ProtectedRoute shows its own "Loading…" status while the user is
     // restored, so target this page's own message.)
-    expect(await screen.findByText(/loading your profile/i)).toHaveAttribute("role", "status");
+    expect(await screen.findByText(/Wczytywanie profilu/i)).toHaveAttribute("role", "status");
     expect(screen.getByRole("heading", { level: 1, name: "Twój profil" })).toBeInTheDocument();
     expect(screen.queryByLabelText("Imię")).not.toBeInTheDocument();
   });
@@ -153,7 +153,7 @@ describe("ProfilePage — viewing", () => {
   it("offers every avatar in the shared catalog", async () => {
     await renderLoaded();
 
-    const group = screen.getByRole("group", { name: "Choose your avatar" });
+    const group = screen.getByRole("group", { name: "Wybierz awatar" });
     expect(within(group).getAllByRole("radio")).toHaveLength(AVATAR_CATALOG.length);
     for (const avatar of AVATAR_CATALOG) {
       expect(within(group).getByRole("radio", { name: avatar.label })).toBeInTheDocument();
@@ -502,7 +502,7 @@ describe("ProfilePage — accessibility", () => {
     expect(screen.getByLabelText("Imię")).toBeInTheDocument();
     expect(screen.getByLabelText("Nazwisko")).toBeInTheDocument();
     expect(screen.getByLabelText("Pseudonim")).toBeInTheDocument();
-    expect(screen.getByRole("group", { name: "Choose your avatar" })).toBeInTheDocument();
+    expect(screen.getByRole("group", { name: "Wybierz awatar" })).toBeInTheDocument();
   });
 
   it("can be completed with the keyboard alone", async () => {

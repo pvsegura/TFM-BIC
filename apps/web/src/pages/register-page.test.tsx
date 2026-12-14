@@ -24,7 +24,7 @@ describe("RegisterPage", () => {
   it("points to the privacy notice as information, without a consent box (M15)", () => {
     renderPage();
 
-    expect(screen.getByRole("link", { name: "privacy notice" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "polityce prywatności" })).toHaveAttribute(
       "href",
       "/privacy",
     );
@@ -57,7 +57,8 @@ describe("RegisterPage", () => {
 
   it("shows the server's generic message after a successful submission", async () => {
     vi.spyOn(authApi, "register").mockResolvedValue({
-      message: "If this email address can be registered, we've sent a verification link to it.",
+      message:
+        "Jeśli podany adres jest poprawny, wysłaliśmy na niego link potwierdzający. Kliknij go, aby aktywować konto.",
     });
     const user = userEvent.setup();
     renderPage();
@@ -68,7 +69,7 @@ describe("RegisterPage", () => {
 
     expect(
       await screen.findByText(
-        "If this email address can be registered, we've sent a verification link to it.",
+        "Jeśli podany adres jest poprawny, wysłaliśmy na niego link potwierdzający. Kliknij go, aby aktywować konto.",
       ),
     ).toBeInTheDocument();
   });

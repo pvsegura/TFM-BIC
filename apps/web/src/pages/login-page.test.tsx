@@ -70,8 +70,11 @@ describe("LoginPage", () => {
   it("links to registration and password reset", () => {
     renderPage();
 
-    expect(screen.getByRole("link", { name: /register/i })).toHaveAttribute("href", "/register");
-    expect(screen.getByRole("link", { name: /forgot.*password/i })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: /Zarejestruj się/i })).toHaveAttribute(
+      "href",
+      "/register",
+    );
+    expect(screen.getByRole("link", { name: "Nie pamiętasz hasła?" })).toHaveAttribute(
       "href",
       "/forgot-password",
     );

@@ -18,7 +18,7 @@ import { LearnPage } from "./learn-page.js";
 
 const POLISH = {
   code: "pl",
-  name: "polski",
+  name: "Polish",
   nativeName: "polski",
   locale: "pl-PL",
   direction: "ltr",
@@ -48,7 +48,7 @@ const POLISH_A1 = {
       id: "pl-greetings",
       languageId: "pl",
       levelId: "a1",
-      type: "lekcja",
+      type: "lesson",
       title: "Greetings and goodbyes",
       description: "Say hello.",
       order: 10,
@@ -100,7 +100,7 @@ function mockApi() {
                   id: "xx-only",
                   languageId: "xx",
                   levelId: "a1",
-                  type: "lekcja",
+                  type: "lesson",
                   title: "Only item",
                   description: "Fictional.",
                   order: 1,
@@ -262,7 +262,7 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
     const api = mockApi();
     renderAt("/learn/pl/a1");
 
-    const list = await screen.findByRole("list", { name: "Content" });
+    const list = await screen.findByRole("list", { name: "Materiały" });
     const items = within(list).getAllByRole("listitem");
     expect(items[0]).toHaveTextContent("Greetings and goodbyes");
     expect(items[1]).toHaveTextContent("Polish has no articles");
@@ -291,10 +291,10 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
     const api = mockApi();
     renderAt("/learn/pl/a2");
 
-    const notice = await screen.findByText(/A2 is coming soon for Polish/i);
+    const notice = await screen.findByText(/Poziom A2 jest w przygotowaniu/i);
     expect(notice).toHaveAttribute("role", "status");
     expect(api.content).not.toHaveBeenCalled();
-    expect(screen.queryByRole("list", { name: "Content" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("list", { name: "Materiały" })).not.toBeInTheDocument();
   });
 
   it("shows not-found for a level the language does not offer", async () => {
@@ -316,7 +316,7 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
       .mockResolvedValue(POLISH_A1);
     renderAt("/learn/pl/a1");
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/couldn.t load the content/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/Nie udało się wczytać treści/i);
     await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByRole("link", { name: "Greetings and goodbyes" })).toBeInTheDocument();
@@ -328,9 +328,7 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
     vi.spyOn(catalogApi, "fetchContentList").mockResolvedValue({ items: [] });
     renderAt("/learn/pl/a1");
 
-    expect(
-      await screen.findByText(/no content is available for this level yet/i),
-    ).toBeInTheDocument();
+    expect(await screen.findByText(/Na tym poziomie nie ma jeszcze treści/i)).toBeInTheDocument();
   });
 
   it("serves a second, fictional language and level through exactly the same page", async () => {
@@ -346,13 +344,13 @@ describe("LearnPage: content discovery (/learn/:languageCode/:levelId)", () => {
   it("shows the level and content headings once, in a sensible outline", async () => {
     mockApi();
     renderAt("/learn/pl/a1");
-    await screen.findByRole("list", { name: "Content" });
+    await screen.findByRole("list", { name: "Materiały" });
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual([
-      "Język",
-      "Level for Polish",
-      "Content",
+      "Kurs",
+      "Poziom — polski",
+      "Materiały",
     ]);
   });
 });

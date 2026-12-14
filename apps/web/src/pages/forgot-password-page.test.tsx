@@ -22,7 +22,7 @@ afterEach(() => {
 describe("ForgotPasswordPage", () => {
   it("shows the server's generic message after submitting, regardless of account existence", async () => {
     vi.spyOn(authApi, "requestPasswordReset").mockResolvedValue({
-      message: "If this email address has an account, we've sent a password reset link to it.",
+      message: "Sprawdź skrzynkę e-mail",
     });
     const user = userEvent.setup();
     renderPage();
@@ -30,11 +30,7 @@ describe("ForgotPasswordPage", () => {
     await user.type(screen.getByLabelText("E-mail"), "user@example.com");
     await user.click(screen.getByRole("button", { name: "Wyślij link" }));
 
-    expect(
-      await screen.findByText(
-        "If this email address has an account, we've sent a password reset link to it.",
-      ),
-    ).toBeInTheDocument();
+    expect(await screen.findByText("Sprawdź skrzynkę e-mail")).toBeInTheDocument();
   });
 
   it("shows a validation error for an invalid email without calling the API", async () => {
@@ -52,6 +48,9 @@ describe("ForgotPasswordPage", () => {
   it("links back to login", () => {
     renderPage();
 
-    expect(screen.getByRole("link", { name: /Zaloguj się/i })).toHaveAttribute("href", "/login");
+    expect(screen.getByRole("link", { name: "Wróć do logowania" })).toHaveAttribute(
+      "href",
+      "/login",
+    );
   });
 });

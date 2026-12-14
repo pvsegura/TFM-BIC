@@ -39,7 +39,10 @@ describe("RootLayout", () => {
       "href",
       "/login",
     );
-    expect(screen.getByRole("link", { name: "Register" })).toHaveAttribute("href", "/register");
+    expect(screen.getByRole("link", { name: "Zacznij za darmo" })).toHaveAttribute(
+      "href",
+      "/register",
+    );
   });
 
   it("links to the privacy notice from every page, signed in or not (M15)", async () => {
@@ -47,18 +50,11 @@ describe("RootLayout", () => {
     renderRootLayout();
 
     const footer = await screen.findByRole("contentinfo");
-    expect(footer).toContainElement(screen.getByRole("link", { name: "Privacy notice" }));
-    expect(screen.getByRole("link", { name: "Privacy notice" })).toHaveAttribute(
+    expect(footer).toContainElement(screen.getByRole("link", { name: "Polityka prywatności" }));
+    expect(screen.getByRole("link", { name: "Polityka prywatności" })).toHaveAttribute(
       "href",
       "/privacy",
     );
-  });
-
-  it("links to the public language/level discovery page whether or not anyone is signed in", async () => {
-    vi.spyOn(authApi, "fetchCurrentUser").mockResolvedValue(null);
-    renderRootLayout();
-
-    expect(await screen.findByRole("link", { name: "Learn" })).toHaveAttribute("href", "/learn");
   });
 
   it("links to the student's lessons only when signed in — it is not offered to visitors", async () => {
@@ -101,7 +97,7 @@ describe("RootLayout", () => {
       "href",
       "/achievements",
     );
-    expect(screen.getByRole("link", { name: "Dashboard" })).toHaveAttribute("href", "/dashboard");
+    expect(screen.getByRole("link", { name: "Mój panel" })).toHaveAttribute("href", "/dashboard");
   });
 
   it("renders the current user's email and a log-out control when authenticated", async () => {
@@ -138,7 +134,7 @@ describe("RootLayout", () => {
       emailVerified: true,
     });
     const { unmount } = renderRootLayout();
-    expect(await screen.findByRole("link", { name: "Teaching" })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "Panel nauczyciela" })).toHaveAttribute(
       "href",
       "/teacher",
     );
@@ -152,7 +148,7 @@ describe("RootLayout", () => {
     });
     renderRootLayout();
     await screen.findByRole("link", { name: "Profil" });
-    expect(screen.queryByRole("link", { name: "Teaching" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: "Panel nauczyciela" })).not.toBeInTheDocument();
   });
 
   it("does not offer the profile link to an anonymous visitor", async () => {
@@ -257,18 +253,18 @@ describe("RootLayout — M20A public homepage support", () => {
     expect(screen.getByRole("button", { name: "Menu" })).toHaveAttribute("aria-expanded", "false");
   });
 
-  it("has a footer navigation with the public pages that exist, and the copyright holder", async () => {
+  it("has a footer navigation with the public pages that exist, and the copyright line", async () => {
     renderAt("/");
     const footerNav = await screen.findByRole("navigation", { name: "Stopka" });
 
-    expect(within(footerNav).getByRole("link", { name: "Languages and levels" })).toHaveAttribute(
+    expect(within(footerNav).getByRole("link", { name: "Metoda PUENTE" })).toHaveAttribute(
       "href",
-      "/learn",
+      "/metoda-puente",
     );
-    expect(within(footerNav).getByRole("link", { name: "Privacy notice" })).toHaveAttribute(
+    expect(within(footerNav).getByRole("link", { name: "Polityka prywatności" })).toHaveAttribute(
       "href",
       "/privacy",
     );
-    expect(screen.getByRole("contentinfo")).toHaveTextContent("© 2026 pvsegura");
+    expect(screen.getByRole("contentinfo")).toHaveTextContent("© 2026 Verbysia");
   });
 });

@@ -13,7 +13,7 @@ const ITEM = {
   id: "pl-greetings",
   languageId: "pl",
   levelId: "a1",
-  type: "lekcja",
+  type: "lesson",
   title: "Greetings and goodbyes",
   description: "Say hello.",
   order: 10,
@@ -30,7 +30,7 @@ const ITEM = {
 
 const LANGUAGES = {
   languages: [
-    { code: "pl", name: "polski", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
+    { code: "pl", name: "Polish", nativeName: "polski", locale: "pl-PL", direction: "ltr" },
   ],
 } as unknown as LanguagesResponse;
 

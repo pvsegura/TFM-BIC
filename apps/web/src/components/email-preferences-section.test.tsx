@@ -48,7 +48,7 @@ describe("EmailPreferencesSection", () => {
     const consent = await screen.findByRole("checkbox", { name: /Chcę otrzymywać newsletter/i });
     expect(consent).not.toBeChecked();
     expect(screen.getByText(/Brak subskrypcji/i)).toBeInTheDocument();
-    expect(screen.getByText(/unsubscribe at any time/i)).toBeInTheDocument();
+    expect(screen.getByText(/wypisać w dowolnej chwili/i)).toBeInTheDocument();
   });
 
   it("refuses to subscribe until the consent box is ticked", async () => {
@@ -70,7 +70,7 @@ describe("EmailPreferencesSection", () => {
   it("subscribes after consent and then asks the user to confirm by email", async () => {
     vi.spyOn(emailApi, "fetchEmailPreferences").mockResolvedValue(preferences("not_subscribed"));
     vi.spyOn(emailApi, "subscribeToNewsletter").mockResolvedValue({
-      newsletter: { status: "oczekuje", since: "2026-09-26T10:00:00.000Z" },
+      newsletter: { status: "pending", since: "2026-09-26T10:00:00.000Z" },
       confirmationEmailSent: true,
     });
     const user = userEvent.setup();
@@ -80,7 +80,7 @@ describe("EmailPreferencesSection", () => {
     await user.click(screen.getByRole("button", { name: "Zapisz się" }));
 
     expect(await screen.findByText(/Czekamy na potwierdzenie/i)).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent(/confirmation link/i);
+    expect(screen.getByRole("status")).toHaveTextContent(/link potwierdzający/i);
   });
 
   it("shows the server's message when the confirmation email cannot be sent", async () => {
@@ -94,12 +94,12 @@ describe("EmailPreferencesSection", () => {
     await user.click(await screen.findByRole("checkbox", { name: /Chcę otrzymywać newsletter/i }));
     await user.click(screen.getByRole("button", { name: "Zapisz się" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/could not send/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/chwilowo niedostępny/i);
   });
 
   it("lets a pending request be resent or cancelled", async () => {
     vi.spyOn(emailApi, "fetchEmailPreferences").mockResolvedValue(
-      preferences("oczekuje", "2026-09-26T10:00:00.000Z"),
+      preferences("pending", "2026-09-26T10:00:00.000Z"),
     );
     vi.spyOn(emailApi, "unsubscribeFromNewsletter").mockResolvedValue({
       status: "not_subscribed",

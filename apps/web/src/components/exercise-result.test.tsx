@@ -59,7 +59,7 @@ describe("ExerciseResult", () => {
     renderResult();
 
     expect(status()).toHaveTextContent("Dobrze");
-    expect(status()).toHaveTextContent("Correct answer: Dzień dobry");
+    expect(status()).toHaveTextContent("Poprawna odpowiedź: Dzień dobry");
     expect(screen.getByTestId("result-indicator")).toHaveAttribute("aria-hidden", "true");
     expect(screen.getByTestId("result-indicator")).toHaveTextContent("✓");
   });
@@ -68,7 +68,7 @@ describe("ExerciseResult", () => {
     renderResult({ evaluation: INCORRECT });
 
     expect(status()).toHaveTextContent("Nie całkiem");
-    expect(status()).toHaveTextContent("Correct answer: Dzień dobry");
+    expect(status()).toHaveTextContent("Poprawna odpowiedź: Dzień dobry");
     expect(screen.getByTestId("result-indicator")).toHaveTextContent("✗");
   });
 
@@ -94,13 +94,13 @@ describe("ExerciseResult", () => {
   it("does not claim a correct answer it cannot describe", () => {
     renderResult({ correctAnswerText: null });
 
-    expect(status()).not.toHaveTextContent("Correct answer:");
+    expect(status()).not.toHaveTextContent("Poprawna odpowiedź:");
   });
 
   it("counts the attempt", () => {
     renderResult({ evaluation: INCORRECT });
 
-    expect(status()).toHaveTextContent("Attempt 2");
+    expect(status()).toHaveTextContent("Próba 2");
   });
 
   it("says it is checking while the answer is in flight", () => {
@@ -154,7 +154,7 @@ describe("ExerciseResult — rewards", () => {
     renderResult({ evaluation: EARNED });
 
     const status = screen.getByRole("status");
-    expect(within(status).getByText("+60 points")).toBeVisible();
+    expect(within(status).getByText("+60 punktów")).toBeVisible();
     expect(within(status).getByText("First exercise")).toBeVisible();
   });
 

@@ -7,6 +7,7 @@ import { ContentBlocks, type LearningLanguage } from "../components/content-bloc
 import { EducationalVideo } from "../components/educational-video.js";
 import { useLessonMedia } from "../hooks/use-media.js";
 import { useContentItem, useLanguages } from "../hooks/use-catalog.js";
+import { m } from "../i18n/index.js";
 import { isNotFoundError } from "../services/api-error.js";
 
 const NOT_FOUND = (
@@ -32,7 +33,7 @@ export function ContentPage() {
   if (contentQuery.isPending || languagesQuery.isPending) {
     body = (
       <p role="status" className="mt-6">
-        Loading content…
+        {m.learn.catalog.loadingContent}
       </p>
     );
   } else if (contentQuery.isError) {

@@ -110,7 +110,7 @@ describe("exerciseTypeLabel", () => {
 
   it("falls back to a generic word for a type it does not know", () => {
     expect(exerciseTypeLabel("drag-and-drop")).toBe("Ćwiczenie");
-    expect(exerciseTypeLabel({})).toBe("Ćwiczenie");
+    expect(exerciseTypeLabel("__proto__")).toBe("Ćwiczenie");
   });
 });
 

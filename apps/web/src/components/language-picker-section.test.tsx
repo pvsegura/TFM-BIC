@@ -13,7 +13,7 @@ const LANGUAGES = {
   languages: [
     {
       code: "pl",
-      name: "polski",
+      name: "Polish",
       nativeName: "polski",
       locale: "pl-PL",
       direction: "ltr",
@@ -44,7 +44,7 @@ describe("LanguagePickerSection", () => {
 
     renderSection();
 
-    expect(screen.getByRole("heading", { name: "Język" })).toHaveAttribute(
+    expect(screen.getByRole("heading", { name: "Kurs" })).toHaveAttribute(
       "id",
       "test-language-heading",
     );

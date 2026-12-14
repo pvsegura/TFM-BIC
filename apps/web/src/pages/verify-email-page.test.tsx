@@ -18,11 +18,15 @@ afterEach(() => {
 
 describe("VerifyEmailPage", () => {
   it("shows a success message once verification completes", async () => {
-    vi.spyOn(authApi, "verifyEmail").mockResolvedValue({ message: "Email verified." });
+    vi.spyOn(authApi, "verifyEmail").mockResolvedValue({
+      message: "Adres e-mail został potwierdzony. Witamy w Verbysii!",
+    });
 
     renderPage("?token=raw-token");
 
-    expect(await screen.findByText("Email verified.")).toBeInTheDocument();
+    expect(
+      await screen.findByText("Adres e-mail został potwierdzony. Witamy w Verbysii!"),
+    ).toBeInTheDocument();
     expect(vi.mocked(authApi.verifyEmail).mock.calls[0]?.[0]).toEqual({ token: "raw-token" });
   });
 

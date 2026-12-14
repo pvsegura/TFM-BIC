@@ -65,6 +65,9 @@ export const learn = {
   catalog: {
     loadingLanguages: "Wczytywanie kursów…",
     languagesError: "Nie udało się wczytać kursów. Spróbuj ponownie.",
+    loadingContent: "Wczytywanie treści…",
+    contentError: "Nie udało się wczytać treści. Spróbuj ponownie.",
+    noContent: "Na tym poziomie nie ma jeszcze treści.",
     noLanguages: "Nie ma jeszcze dostępnych kursów.",
     languageHeading: "Kurs",
     languagesNav: "Kursy",
@@ -168,6 +171,8 @@ export const learn = {
     askWhyRight: "Zapytaj, dlaczego to dobrze",
     explainMine: "Wyjaśnij moją odpowiedź",
     checkError: "Nie udało się sprawdzić odpowiedzi. Spróbuj ponownie.",
+    correctAnswer: "Poprawna odpowiedź:",
+    attempt: (n: string) => `Próba ${n}`,
     statuses: { unanswered: "Bez odpowiedzi", correct: "Dobrze", incorrect: "Źle" },
     types: {
       "multiple-choice": "Wybór odpowiedzi",
@@ -208,6 +213,20 @@ export const learn = {
       "achievement-unlocked": "Zdobyte osiągnięcie",
     } as Record<string, string>,
     unlockedLabel: "Zdobyte osiągnięcia",
+    /** "+1 punkt", "+3 punkty", "+5 punktów" (Polish plural forms). */
+    pointsEarned: (amount: number, formatted: string) => {
+      const lastTwo = amount % 100;
+      const last = amount % 10;
+      const word =
+        amount === 1
+          ? "punkt"
+          : last >= 2 && last <= 4 && !(lastTwo >= 12 && lastTwo <= 14)
+            ? "punkty"
+            : "punktów";
+      return `+${formatted} ${word}`;
+    },
+    achievementUnlocked: "Zdobyte osiągnięcie:",
+    rewardOf: (points: string) => `Nagroda: ${points}`,
     historyLabel: "Historia punktów",
   },
   achievements: {

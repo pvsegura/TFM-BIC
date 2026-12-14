@@ -26,7 +26,7 @@ describe("NewsletterUnsubscribePage", () => {
     renderPage("?token=k.sig");
 
     expect(screen.getByRole("button", { name: "Wypisz się" })).toBeInTheDocument();
-    expect(screen.getByText(/essential account emails/i)).toBeInTheDocument();
+    expect(screen.getByText(/niezbędne wiadomości o koncie/i)).toBeInTheDocument();
     expect(unsubscribe).not.toHaveBeenCalled();
   });
 
