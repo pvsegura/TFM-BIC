@@ -9,6 +9,7 @@ const ENTRY = {
   pathPrefix: "",
   home: "/aa",
   studyBase: "/study",
+  pricing: "/prices",
   name: "Aa for Bb speakers",
   description: "A course.",
   cta: "Open",

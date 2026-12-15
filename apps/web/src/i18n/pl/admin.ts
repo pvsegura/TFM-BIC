@@ -48,6 +48,7 @@ export const admin = {
   revoke: "Odbierz",
   revokeConfirm: "Na pewno odebrać tę licencję? Użytkownik natychmiast straci dostęp.",
   grantTitle: "Przyznaj licencję",
+  grantCourse: "Kurs",
   grantKind: "Rodzaj licencji",
   grantDays: "Liczba dni (puste = bezterminowo)",
   grantNote: "Notatka (np. powód)",

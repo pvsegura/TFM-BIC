@@ -53,9 +53,15 @@ async function signIn(built: Built, email = "learner@example.com") {
   return { userId: user.id, cookies: { [SESSION_COOKIE_NAME]: cookie } };
 }
 
-function grant(built: Built, userId: string, kind: "COURSE_A1" | "PREMIUM_MONTHLY") {
+function grant(
+  built: Built,
+  userId: string,
+  kind: "COURSE_A1" | "PREMIUM_MONTHLY",
+  courseId = "pl-en",
+) {
   return built.commerce.licences.grant({
     userId,
+    courseId,
     kind,
     startsAt: new Date("2025-01-01T00:00:00.000Z"),
     endsAt: null,
@@ -144,6 +150,18 @@ describe("memory trainer routes", () => {
       await built.app.inject({ method: "GET", url: "/memory/session?language=pl", cookies })
     ).json<MemorySessionResponse>();
     expect(session.cards.map((c) => c.vocabularyItemId)).toContain("pl-chleb");
+  });
+
+  it("opens nothing with another course's licences, Premium included", async () => {
+    const built = build();
+    const { userId, cookies } = await signIn(built);
+    await grant(built, userId, "COURSE_A1", "xx-yy");
+    await grant(built, userId, "PREMIUM_MONTHLY", "xx-yy");
+
+    const session = (
+      await built.app.inject({ method: "GET", url: "/memory/session?language=pl", cookies })
+    ).json<MemorySessionResponse>();
+    expect(session.cards).toEqual([]);
   });
 
   it("refuses a review from another origin and a malformed body", async () => {

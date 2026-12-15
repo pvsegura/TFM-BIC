@@ -16,6 +16,7 @@ import {
   updateProduct,
 } from "../services/admin-api.js";
 import { syncProductsWithProvider } from "../services/commerce-api.js";
+import { ACTIVE_COURSE, COURSES } from "../course/courses.js";
 
 const t = m.admin;
 type Tab = keyof typeof t.tabs;
@@ -210,12 +211,15 @@ function UserDetail({ userId }: { userId: string }) {
 }
 
 function GrantForm({ userId, onGranted }: { userId: string; onGranted: () => void }) {
+  // Every licence opens one course: the administrator picks which (the page's course by default).
+  const [courseId, setCourseId] = useState(ACTIVE_COURSE.id);
   const [kind, setKind] = useState<(typeof LICENCE_KINDS)[number]>("COURSE_A1");
   const [days, setDays] = useState("");
   const [note, setNote] = useState("");
   const grant = useMutation({
     mutationFn: () =>
       grantLicence(userId, {
+        courseId,
         kind,
         days: days.trim() === "" ? null : Number(days),
         note: note.trim() === "" ? null : note.trim(),
@@ -236,6 +240,23 @@ function GrantForm({ userId, onGranted }: { userId: string; onGranted: () => voi
       }}
     >
       <h3 className="font-bold sm:col-span-4">{t.grantTitle}</h3>
+      <label className="flex flex-col text-sm">
+        {t.grantCourse}
+        <select
+          value={courseId}
+          onChange={(e) => {
+            const chosen = COURSES.find((course) => course.id === e.target.value);
+            if (chosen) setCourseId(chosen.id);
+          }}
+          className="mt-1 rounded-lg border border-primary/30 bg-transparent px-2 py-2 dark:border-surface/30"
+        >
+          {COURSES.map((course) => (
+            <option key={course.id} value={course.id}>
+              {course.name}
+            </option>
+          ))}
+        </select>
+      </label>
       <label className="flex flex-col text-sm">
         {t.grantKind}
         <select

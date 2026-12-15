@@ -22,18 +22,23 @@ beforeEach(async () => {
 });
 
 describe("commerce repositories", () => {
-  it("ships the launch catalogue: A1 and Premium active, A2-B2 draft, nothing purchasable yet", async () => {
+  it("ships each course's launch catalogue: A1 and Premium active, later levels draft, nothing purchasable yet", async () => {
     const products = await repos.products.list();
 
-    expect(products.map((p) => [p.id, p.status])).toEqual([
-      ["premium-monthly", "active"],
-      ["premium-yearly", "active"],
-      ["course-a1", "active"],
-      ["course-a2", "draft"],
-      ["course-b1", "draft"],
-      ["course-b2", "draft"],
+    expect(products.map((p) => [p.courseId, p.id, p.status, p.currency])).toEqual([
+      ["es-pl", "premium-monthly", "active", "PLN"],
+      ["es-pl", "premium-yearly", "active", "PLN"],
+      ["es-pl", "course-a1", "active", "PLN"],
+      ["es-pl", "course-a2", "draft", "PLN"],
+      ["es-pl", "course-b1", "draft", "PLN"],
+      ["es-pl", "course-b2", "draft", "PLN"],
+      ["pl-es", "pl-es-premium-monthly", "active", "EUR"],
+      ["pl-es", "pl-es-premium-yearly", "active", "EUR"],
+      ["pl-es", "pl-es-course-a1", "active", "EUR"],
+      ["pl-es", "pl-es-course-a2", "draft", "EUR"],
+      ["pl-es", "pl-es-course-b1", "draft", "EUR"],
     ]);
-    expect(products.every((p) => p.providerPriceId === null && p.currency === "PLN")).toBe(true);
+    expect(products.every((p) => p.providerPriceId === null)).toBe(true);
   });
 
   it("updates a product's price and status", async () => {
@@ -46,6 +51,7 @@ describe("commerce repositories", () => {
   it("grants and revokes licences, keeping the first revocation time", async () => {
     const licence = await repos.licences.grant({
       userId,
+      courseId: "es-pl",
       kind: "COURSE_A1",
       startsAt: now,
       endsAt: null,

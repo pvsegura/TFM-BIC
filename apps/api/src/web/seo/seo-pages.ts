@@ -173,11 +173,42 @@ export const SEO_PAGES: readonly SeoPage[] = [
   {
     path: "/es/curso-de-polaco",
     language: "es",
-    title: "Curso de polaco online gratis desde cero | Verbysia",
+    title: "Curso de polaco online desde cero, empieza gratis | Verbysia",
     description:
-      "Aprende polaco con explicaciones en español: reto gratis de 7 días, curso A1 completo (12 unidades, más de 1000 ejercicios, audio y examen) y nivel A2 en marcha.",
+      "Aprende polaco con explicaciones en español: empieza gratis con el reto de 7 días; curso A1 completo con 12 unidades, más de 1000 ejercicios, audio y examen.",
     schema: "course-pl-for-es",
     sitemap: { priority: 0.9, changefreq: "weekly" },
+  },
+  // Keep in step with the Spanish catalog (apps/web/src/i18n/es/index.ts, marketing.pricing/faq/contact).
+  {
+    path: "/es/precios",
+    language: "es",
+    title: "Precios del curso de polaco — Verbysia",
+    description:
+      "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y el curso A1 con pago único. Precios en euros, IVA incluido.",
+    breadcrumb: "Precios",
+    schema: "none",
+    sitemap: { priority: 0.7, changefreq: "monthly" },
+  },
+  {
+    path: "/es/preguntas-frecuentes",
+    language: "es",
+    title: "Preguntas frecuentes sobre el curso de polaco — Verbysia",
+    description:
+      "Respuestas sobre cómo aprender polaco con Verbysia: para quién es el curso, cuánto tiempo requiere, cuánto cuesta y cómo funciona el entrenador de memoria.",
+    breadcrumb: "Preguntas frecuentes",
+    schema: "none",
+    sitemap: { priority: 0.6, changefreq: "monthly" },
+  },
+  {
+    path: "/es/contacto",
+    language: "es",
+    title: "Contacto — Verbysia",
+    description:
+      "Escríbenos por WhatsApp o por email: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
+    breadcrumb: "Contacto",
+    schema: "none",
+    sitemap: { priority: 0.4, changefreq: "yearly" },
   },
 ];
 

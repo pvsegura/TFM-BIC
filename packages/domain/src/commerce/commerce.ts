@@ -20,6 +20,8 @@ export type LicenceSource = (typeof LICENCE_SOURCES)[number];
 
 export interface Product {
   id: string;
+  /** The course the product sells (courses.json id); its licences open only that course. */
+  courseId: string;
   licenceKind: LicenceKind;
   billing: ProductBilling;
   status: ProductStatus;

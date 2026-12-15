@@ -7,6 +7,7 @@ const past = new Date("2026-01-01T00:00:00.000Z");
 const future = new Date("2027-01-01T00:00:00.000Z");
 const licence = (kind: Licence["kind"], overrides: Partial<Licence> = {}): Licence => ({
   kind,
+  courseId: "aa-bb",
   startsAt: past,
   endsAt: null,
   revokedAt: null,
@@ -21,20 +22,36 @@ describe("canAccess", () => {
 
   it("opens only the purchased course level", () => {
     const owned = [licence("COURSE_A1")];
-    expect(canAccess(owned, { tier: "course", levelId: "a1" }, now)).toBe(true);
-    expect(canAccess(owned, { tier: "course", levelId: "a2" }, now)).toBe(false);
-    expect(hasPremium(owned, now)).toBe(false);
+    expect(canAccess(owned, { tier: "course", levelId: "a1", courseId: "aa-bb" }, now)).toBe(true);
+    expect(canAccess(owned, { tier: "course", levelId: "a2", courseId: "aa-bb" }, now)).toBe(false);
+    expect(hasPremium(owned, now, "aa-bb")).toBe(false);
   });
 
-  it("opens every course while Premium is active, and nothing after it ends", () => {
+  it("opens every level of its course while Premium is active, and nothing after it ends", () => {
     const active = [licence("PREMIUM_MONTHLY", { endsAt: future })];
-    expect(canAccess(active, { tier: "course", levelId: "b2" }, now)).toBe(true);
+    expect(canAccess(active, { tier: "course", levelId: "b2", courseId: "aa-bb" }, now)).toBe(true);
     const ended = [licence("PREMIUM_MONTHLY", { endsAt: now })];
-    expect(canAccess(ended, { tier: "course", levelId: "a1" }, now)).toBe(false);
+    expect(canAccess(ended, { tier: "course", levelId: "a1", courseId: "aa-bb" }, now)).toBe(false);
   });
 
   it("grants nothing for a revoked licence", () => {
     const refunded = [licence("COURSE_A1", { revokedAt: past })];
-    expect(canAccess(refunded, { tier: "course", levelId: "a1" }, now)).toBe(false);
+    expect(canAccess(refunded, { tier: "course", levelId: "a1", courseId: "aa-bb" }, now)).toBe(
+      false,
+    );
+  });
+
+  it("opens nothing in another course: a licence is for one course, Premium included", () => {
+    const owned = [licence("COURSE_A1"), licence("PREMIUM_YEARLY", { endsAt: future })];
+    expect(canAccess(owned, { tier: "course", levelId: "a1", courseId: "bb-aa" }, now)).toBe(false);
+    expect(hasPremium(owned, now, "bb-aa")).toBe(false);
+    expect(hasPremium(owned, now, "aa-bb")).toBe(true);
+  });
+
+  it("opens nothing for paid content of no declared course", () => {
+    const owned = [licence("PREMIUM_YEARLY", { endsAt: future })];
+    expect(canAccess(owned, { tier: "course", levelId: "a1", courseId: undefined }, now)).toBe(
+      false,
+    );
   });
 });

@@ -89,6 +89,8 @@ export const marketing = {
     homeCta: "Rozwiąż test słuchu",
   },
   contact: {
+    /** This course's contact page. */
+    path: "/kontakt",
     title: "Kontakt",
     metaDescription:
       "Napisz do nas przez WhatsApp lub e-mail. Odpowiadamy na pytania o kurs, ceny i dostęp.",

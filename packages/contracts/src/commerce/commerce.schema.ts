@@ -10,12 +10,15 @@ import {
 import { z } from "zod";
 
 import { boundedIntText } from "../common/whole-number-text.js";
+import { courseIdSchema } from "../content/course-file.schema.js";
 
 const isoTimestamp = z.iso.datetime();
 const minor = z.number().int().min(0);
 
 export const publicProductSchema = z.object({
   id: z.string(),
+  /** The course it sells: its licences open only that course. */
+  courseId: courseIdSchema,
   licenceKind: z.enum(LICENCE_KINDS),
   billing: z.enum(PRODUCT_BILLING),
   status: z.enum(["active", "coming_soon"]),
@@ -33,6 +36,7 @@ export const myAccessResponseSchema = z.object({
   licences: z.array(
     z.object({
       id: z.uuid(),
+      courseId: courseIdSchema,
       kind: z.enum(LICENCE_KINDS),
       startsAt: isoTimestamp,
       endsAt: isoTimestamp.nullable(),
@@ -53,6 +57,7 @@ export const adminUserSchema = z.object({
 
 export const adminProductSchema = z.object({
   id: z.string(),
+  courseId: courseIdSchema,
   licenceKind: z.enum(LICENCE_KINDS),
   billing: z.enum(PRODUCT_BILLING),
   status: z.enum(PRODUCT_STATUSES),
@@ -69,6 +74,7 @@ export const adminProductSchema = z.object({
 export const adminLicenceSchema = z.object({
   id: z.uuid(),
   userId: z.uuid(),
+  courseId: courseIdSchema,
   kind: z.enum(LICENCE_KINDS),
   startsAt: isoTimestamp,
   endsAt: isoTimestamp.nullable(),
@@ -140,6 +146,8 @@ export const adminUpdateProductRequestSchema = z
   .refine((body) => Object.keys(body).length > 0, { message: "Nothing to change." });
 
 export const adminGrantLicenceRequestSchema = z.strictObject({
+  /** The one course the licence opens. */
+  courseId: courseIdSchema,
   kind: z.enum(LICENCE_KINDS),
   days: z.number().int().min(1).max(3660).nullable(),
   note: z.string().trim().max(500).nullable(),
@@ -169,7 +177,7 @@ export type AdminUpdateProductRequest = z.infer<typeof adminUpdateProductRequest
 export type AdminGrantLicenceRequest = z.infer<typeof adminGrantLicenceRequestSchema>;
 
 /** The terms of sale the checkout consent refers to; bump with every published wording. */
-export const CURRENT_TERMS_VERSION = "regulamin-v1";
+export const CURRENT_TERMS_VERSION = "regulamin-v2";
 
 /**
  * POST /checkout — the product to buy; the user is always the session's. Both consents must be

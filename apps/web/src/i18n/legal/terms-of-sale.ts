@@ -15,8 +15,8 @@ const CONTACT_PL = "[ADRES E-MAIL DO UZUPEŁNIENIA]";
 const CONTACT_EN = "[CONTACT EMAIL TO BE ADDED]";
 
 export const TERMS_OF_SALE_PL: LegalDocument = {
-  version: "regulamin-v1",
-  date: "2026-11-24",
+  version: "regulamin-v2",
+  date: "2026-12-15",
   status: "draft-pending-legal-review",
   title: "Regulamin serwisu Verbysia",
   reviewNote:
@@ -41,13 +41,14 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       id: "services",
       heading: "§2. Co oferujemy",
       paragraphs: [
-        "Verbysia to platforma do samodzielnej nauki języka hiszpańskiego dla osób mówiących po polsku. Serwis nie prowadzi lekcji na żywo i nie gwarantuje osiągnięcia określonego poziomu ani płynności — efekty zależą od regularnej nauki.",
+        "Verbysia to platforma do samodzielnej nauki języków. Prowadzi dwa kursy: „Hiszpański dla Polaków” (wyjaśnienia po polsku) i „Polaco para hispanohablantes” — polski dla osób mówiących po hiszpańsku (wyjaśnienia po hiszpańsku). Serwis nie prowadzi lekcji na żywo i nie gwarantuje osiągnięcia określonego poziomu ani płynności — efekty zależą od regularnej nauki.",
+        "Każda Licencja dotyczy jednego kursu: zakup w jednym kursie, także subskrypcja Premium, nie daje dostępu do drugiego. Na jednym Koncie można korzystać z obu kursów.",
       ],
       items: [
-        "Bezpłatnie: Konto, wyzwanie „7 dni, żeby zacząć mówić po hiszpańsku”, jednostka 1 kursu A1, test słuchu, przykładowa lekcja i fragment książki.",
-        "Kurs A1 — jednorazowa opłata, dostęp do wszystkich jednostek A1 przez czas wskazany przy produkcie (domyślnie bezterminowo, dopóki Serwis działa).",
-        "Premium — subskrypcja miesięczna lub roczna, dająca dostęp do wszystkich dostępnych poziomów.",
-        "Ceny są podane w złotych polskich i są cenami końcowymi. [STATUS VAT DO UZUPEŁNIENIA]",
+        "Bezpłatnie: Konto oraz w każdym kursie część materiałów oznaczonych jako bezpłatne (m.in. wyzwanie 7 dni i pierwsze lekcje A1), a w kursie hiszpańskiego także test słuchu, przykładowa lekcja i fragment książki.",
+        "Kurs A1 danego kursu — jednorazowa opłata, dostęp do wszystkich jednostek A1 tego kursu przez czas wskazany przy produkcie (domyślnie bezterminowo, dopóki Serwis działa).",
+        "Premium danego kursu — subskrypcja miesięczna lub roczna, dająca dostęp do wszystkich dostępnych poziomów tego kursu.",
+        "Ceny kursu hiszpańskiego są podane w złotych polskich, a ceny kursu polskiego w euro; są to ceny końcowe. [STATUS VAT DO UZUPEŁNIENIA]",
       ],
     },
     {
@@ -146,8 +147,8 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
 };
 
 export const TERMS_OF_SALE_EN: LegalDocument = {
-  version: "regulamin-v1",
-  date: "2026-11-24",
+  version: "regulamin-v2",
+  date: "2026-12-15",
   status: "draft-pending-legal-review",
   title: "Verbysia terms of sale",
   reviewNote:
@@ -165,13 +166,14 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       id: "services",
       heading: "2. What we offer",
       paragraphs: [
-        "Verbysia is a self-study platform for Polish speakers learning Spanish. There are no live classes, and no particular level or fluency is guaranteed — results depend on regular study.",
+        "Verbysia is a self-study language platform with two courses: Spanish for Polish speakers (explanations in Polish) and Polish for Spanish speakers (explanations in Spanish). There are no live classes, and no particular level or fluency is guaranteed — results depend on regular study.",
+        "Every licence is for one course: a purchase in one course, a Premium subscription included, gives no access to the other. One account can follow both courses.",
       ],
       items: [
-        "Free: the account, the 7-day challenge, unit 1 of the A1 course, the listening test, a demo lesson and a sample of the book.",
-        "A1 course — a one-off payment for all A1 units, for the period shown with the product (by default with no end date, while the Service runs).",
-        "Premium — a monthly or yearly subscription giving access to every available level.",
-        "Prices are in Polish złoty and are final prices. [VAT STATUS TO BE ADDED]",
+        "Free: the account and, in each course, the material marked as free (including the 7-day challenge and the first A1 lessons); in the Spanish course also the listening test, a demo lesson and a sample of the book.",
+        "A course's A1 — a one-off payment for all A1 units of that course, for the period shown with the product (by default with no end date, while the Service runs).",
+        "A course's Premium — a monthly or yearly subscription giving access to every available level of that course.",
+        "Spanish-course prices are in Polish złoty and Polish-course prices in euro; they are final prices. [VAT STATUS TO BE ADDED]",
       ],
     },
     {

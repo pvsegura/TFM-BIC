@@ -22,6 +22,8 @@ export function isLicenceKind(value: string): value is LicenceKind {
 
 export interface Licence {
   kind: LicenceKind;
+  /** The course it opens (courses.json id, e.g. `es-pl`): every licence, Premium included, is for one course. */
+  courseId: string;
   /** Inclusive start. */
   startsAt: Date;
   /** Exclusive end; `null` = indefinite (one-off course purchase). */
@@ -32,7 +34,10 @@ export interface Licence {
 
 /** The access a piece of content requires. `free` items are open to every signed-in learner. */
 export type ContentAccess =
-  { tier: "free" } | { tier: "challenge" } | { tier: "course"; levelId: LevelId };
+  | { tier: "free" }
+  | { tier: "challenge" }
+  /** `courseId` undefined: content that belongs to no declared course — no licence opens it. */
+  | { tier: "course"; levelId: LevelId; courseId: string | undefined };
 
 const COURSE_LICENCE: Partial<Record<LevelId, LicenceKind>> = {
   a1: "COURSE_A1",
@@ -49,20 +54,31 @@ export function isLicenceActive(licence: Licence, now: Date): boolean {
   return licence.endsAt === null || now < licence.endsAt;
 }
 
-/** Whether these licences open content with this access requirement at `now`. */
+/** Whether these licences open content with this access requirement at `now`: only licences of the content's own course count. */
 export function canAccess(licences: readonly Licence[], access: ContentAccess, now: Date): boolean {
   if (access.tier === "free" || access.tier === "challenge") return true;
 
-  const active = licences.filter((licence) => isLicenceActive(licence, now));
+  const { courseId } = access;
+  if (courseId === undefined) return false;
+  const active = licences.filter(
+    (licence) => licence.courseId === courseId && isLicenceActive(licence, now),
+  );
   if (active.some((licence) => PREMIUM.includes(licence.kind))) return true;
 
   const required = COURSE_LICENCE[access.levelId];
   return required !== undefined && active.some((licence) => licence.kind === required);
 }
 
-/** Whether any active licence is a Premium subscription (memory trainer in full, AI coach quota). */
-export function hasPremium(licences: readonly Licence[], now: Date): boolean {
+/** Whether an active Premium subscription covers this course (memory trainer in full, AI coach quota). */
+export function hasPremium(
+  licences: readonly Licence[],
+  now: Date,
+  courseId: string | undefined,
+): boolean {
   return licences.some(
-    (licence) => PREMIUM.includes(licence.kind) && isLicenceActive(licence, now),
+    (licence) =>
+      licence.courseId === courseId &&
+      PREMIUM.includes(licence.kind) &&
+      isLicenceActive(licence, now),
   );
 }

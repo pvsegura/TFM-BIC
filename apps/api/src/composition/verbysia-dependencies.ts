@@ -1,5 +1,6 @@
 import {
   AccessPolicy,
+  type CourseOfLanguage,
   AdminCommerceUseCases,
   GetMemorySessionUseCase,
   GetMemoryStatsUseCase,
@@ -78,6 +79,15 @@ export function createCommerceDependencies(env: AppEnv, databaseUrl: string): Co
   );
 }
 
+/**
+ * Which course teaches a language (courses.json): every licence opens one course, and content that
+ * knows only its language (vocabulary, memory cards) finds its course here.
+ */
+export function courseOfLanguage(content: Pick<ContentDependencies, "courses">): CourseOfLanguage {
+  const byLanguage = new Map((content.courses ?? []).map((course) => [course.language, course.id]));
+  return (languageId) => byLanguage.get(languageId);
+}
+
 export function createCommerceUseCases(
   content: ContentDependencies,
   deps: CommerceDependencies,
@@ -85,7 +95,7 @@ export function createCommerceUseCases(
   notifier?: PaymentNotifier,
 ) {
   const { repositories: repos, memoryCards, clock } = deps;
-  const accessPolicy = new AccessPolicy(repos.licences, clock);
+  const accessPolicy = new AccessPolicy(repos.licences, clock, courseOfLanguage(content));
   const memoryArgs = [
     content.contentRepository,
     content.vocabularyRepository,

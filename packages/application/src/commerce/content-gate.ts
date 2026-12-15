@@ -1,5 +1,6 @@
 import {
   contentAccessFor,
+  courseIdOf,
   createContentId,
   createExerciseId,
   isValidContentId,
@@ -29,7 +30,11 @@ export class ContentGate {
     if (!isValidContentId(contentId)) return "unknown";
     const item = await this.content.findContent(createContentId(contentId));
     if (!item) return "unknown";
-    const access = contentAccessFor(item.access, item.levelId);
+    const access = contentAccessFor(
+      item.access,
+      item.levelId,
+      courseIdOf(item.languageId, item.instructionLanguage),
+    );
     if (access.tier !== "course") return "open";
     if (userId === null) return "locked";
     return (await this.accessPolicy.canOpen(userId, access)) ? "open" : "locked";

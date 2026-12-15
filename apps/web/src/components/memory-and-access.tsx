@@ -3,7 +3,7 @@ import { m } from "../i18n/index.js";
 import { fetchMyAccess } from "../services/commerce-api.js";
 import { fetchMemoryStats } from "../services/memory-api.js";
 import { Link } from "./app-link.js";
-import { learnPath } from "../course/courses.js";
+import { ACTIVE_COURSE, learnPath } from "../course/courses.js";
 
 const t = m.learn.dashboard;
 
@@ -11,8 +11,13 @@ const t = m.learn.dashboard;
 export function MemoryAndAccess() {
   const stats = useUserScopedQuery(["memory", "stats"], fetchMemoryStats);
   const access = useUserScopedQuery(["me", "access"], fetchMyAccess);
-  const courses = (access.data?.licences ?? [])
-    .filter((l) => l.active && l.kind.startsWith("COURSE_"))
+  // Only this course's licences: each licence, Premium included, opens one course.
+  const own = (access.data?.licences ?? []).filter(
+    (l) => l.active && l.courseId === ACTIVE_COURSE.id,
+  );
+  const premium = own.some((l) => l.kind === "PREMIUM_MONTHLY" || l.kind === "PREMIUM_YEARLY");
+  const courses = own
+    .filter((l) => l.kind.startsWith("COURSE_"))
     .map((l) => l.kind.replace("COURSE_", ""));
 
   return (
@@ -56,15 +61,18 @@ export function MemoryAndAccess() {
         </h2>
         {access.data ? (
           <p className="mt-2 text-sm">
-            {access.data.premium
+            {premium
               ? t.accessPremium
               : courses.length > 0
                 ? t.accessCourses(courses.join(", "))
                 : t.accessFree}
           </p>
         ) : null}
-        {access.data && !access.data.premium ? (
-          <Link to="/cennik" className="mt-3 inline-block text-sm underline underline-offset-2">
+        {access.data && !premium ? (
+          <Link
+            to={ACTIVE_COURSE.pricing}
+            className="mt-3 inline-block text-sm underline underline-offset-2"
+          >
             {t.seePricing}
           </Link>
         ) : null}

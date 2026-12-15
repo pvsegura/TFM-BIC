@@ -129,6 +129,26 @@ const MARKETING_ROUTES: RouteObject[] = [
   // they show the Spanish interface (course/courses.ts). Search metadata: apps/api/src/web/seo/seo-pages.ts.
   // Until the course has its own home page (plan phase 3), /es opens its landing page.
   { path: "es", element: <Navigate to="/es/curso-de-polaco" replace /> },
+  // The Polish course's own pages, in Spanish: the same pages as the Spanish course's, its texts and products.
+  {
+    path: "es/precios",
+    lazy: () =>
+      import("./pages/public/pricing-page.js").then(({ PricingPage }) => ({
+        Component: PricingPage,
+      })),
+  },
+  {
+    path: "es/preguntas-frecuentes",
+    lazy: () =>
+      import("./pages/public/faq-page.js").then(({ FaqPage }) => ({ Component: FaqPage })),
+  },
+  {
+    path: "es/contacto",
+    lazy: () =>
+      import("./pages/public/contact-page.js").then(({ ContactPage }) => ({
+        Component: ContactPage,
+      })),
+  },
   {
     path: "es/curso-de-polaco",
     lazy: () =>

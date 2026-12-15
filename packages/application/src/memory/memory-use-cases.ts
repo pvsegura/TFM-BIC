@@ -79,8 +79,10 @@ async function studyableItems(
 function canStudy(access: UserAccess, category: VocabularyCategory, item: VocabularyItem): boolean {
   if (category.access === "free") return true;
   // An entry without a level cannot be matched to a course licence: Premium only.
-  if (item.levelId === undefined) return access.premium;
-  return access.canOpen(contentAccessFor(category.access, item.levelId));
+  if (item.levelId === undefined) return access.premiumIn(item.languageId);
+  return access.canOpen(
+    contentAccessFor(category.access, item.levelId, access.courseOf(item.languageId)),
+  );
 }
 
 function toView(entry: StudyableItem, card: MemoryCard | undefined): MemoryCardView {

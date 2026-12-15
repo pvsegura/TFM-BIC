@@ -39,6 +39,7 @@ const at = new Date("2026-01-01T00:00:00.000Z");
 export function fakeProduct(overrides: Partial<Product> = {}): Product {
   return {
     id: "course-a1",
+    courseId: "es-pl",
     licenceKind: "COURSE_A1",
     billing: "one_off",
     status: "active",

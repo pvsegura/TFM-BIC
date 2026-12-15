@@ -1,5 +1,6 @@
 import {
   isLicenceActive,
+  isValidCourseId,
   isPurchasable,
   type LicenceKind,
   type LicenceRecord,
@@ -36,6 +37,7 @@ export class InvalidCommerceInputError extends Error {
 
 export interface PublicProductView {
   id: string;
+  courseId: string;
   licenceKind: LicenceKind;
   billing: Product["billing"];
   status: "active" | "coming_soon";
@@ -62,6 +64,7 @@ export class ListPublicProductsUseCase {
       .filter((product) => product.status !== "archived")
       .map((product) => ({
         id: product.id,
+        courseId: product.courseId,
         licenceKind: product.licenceKind,
         billing: product.billing,
         status: product.status === "active" ? "active" : "coming_soon",
@@ -76,9 +79,11 @@ export class ListPublicProductsUseCase {
 }
 
 export interface MyAccessView {
+  /** Premium in any course; each licence says which course it opens. */
   premium: boolean;
   licences: {
     id: string;
+    courseId: string;
     kind: LicenceKind;
     startsAt: Date;
     endsAt: Date | null;
@@ -100,6 +105,7 @@ export class GetMyAccessUseCase {
       .filter((licence) => licence.revokedAt === null)
       .map((licence) => ({
         id: licence.id,
+        courseId: licence.courseId,
         kind: licence.kind,
         startsAt: licence.startsAt,
         endsAt: licence.endsAt,
@@ -196,7 +202,13 @@ export class AdminCommerceUseCases {
   /** A manual licence (support, gift, testing). `days` null = indefinite. */
   async grantLicence(
     actorUserId: string,
-    input: { userId: string; kind: LicenceKind; days: number | null; note: string | null },
+    input: {
+      userId: string;
+      courseId: string;
+      kind: LicenceKind;
+      days: number | null;
+      note: string | null;
+    },
   ): Promise<LicenceRecord> {
     if (
       input.days !== null &&
@@ -207,12 +219,14 @@ export class AdminCommerceUseCases {
     if (input.note !== null && input.note.length > MAX_NOTE_LENGTH) {
       throw new InvalidCommerceInputError("Note is too long.");
     }
+    if (!isValidCourseId(input.courseId)) throw new InvalidCommerceInputError("Unknown course.");
     const user = await this.deps.users.findById(input.userId);
     if (!user) throw new CommerceNotFoundError("User");
 
     const now = this.deps.clock.now();
     const licence = await this.deps.licences.grant({
       userId: input.userId,
+      courseId: input.courseId,
       kind: input.kind,
       startsAt: now,
       endsAt: input.days === null ? null : new Date(now.getTime() + input.days * 86_400_000),
@@ -226,7 +240,12 @@ export class AdminCommerceUseCases {
       action: "licence.granted",
       targetType: "user",
       targetId: input.userId,
-      details: { licenceId: licence.id, kind: input.kind, days: input.days },
+      details: {
+        licenceId: licence.id,
+        courseId: input.courseId,
+        kind: input.kind,
+        days: input.days,
+      },
       createdAt: now,
     });
     return licence;

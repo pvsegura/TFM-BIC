@@ -62,8 +62,9 @@ export class StartCheckoutUseCase {
     if (!product || !isPurchasable(product)) throw new CommerceNotFoundError("Product");
 
     const now = this.deps.clock.now();
-    const owned = (await this.deps.licences.listByUser(input.userId)).filter((l) =>
-      isLicenceActive(l, now),
+    // Only the product's own course counts: each course has its own licences, Premium included.
+    const owned = (await this.deps.licences.listByUser(input.userId)).filter(
+      (l) => l.courseId === product.courseId && isLicenceActive(l, now),
     );
     const premium = owned.some((l) => l.kind === "PREMIUM_MONTHLY" || l.kind === "PREMIUM_YEARLY");
     if (
@@ -218,6 +219,7 @@ export class HandlePaymentEventUseCase {
       } else {
         await licences.grant({
           userId: event.userId,
+          courseId: product.courseId,
           kind: product.licenceKind,
           startsAt: now,
           endsAt,
@@ -246,6 +248,7 @@ export class HandlePaymentEventUseCase {
     if (!(await ledger.findLicenceBySource("purchase", purchase.id))) {
       await licences.grant({
         userId: event.userId,
+        courseId: product.courseId,
         kind: product.licenceKind,
         startsAt: now,
         endsAt:

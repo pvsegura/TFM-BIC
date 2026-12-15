@@ -35,6 +35,8 @@ export const products = pgTable(
   "products",
   {
     id: text("id").primaryKey(),
+    /** The course it sells (courses.json id, e.g. `es-pl`); its licences open only that course. */
+    courseId: text("course_id").notNull(),
     licenceKind: text("licence_kind", { enum: LICENCE_KINDS }).notNull(),
     billing: text("billing", { enum: PRODUCT_BILLING }).notNull(),
     status: text("status", { enum: PRODUCT_STATUSES }).notNull(),
@@ -51,6 +53,7 @@ export const products = pgTable(
   },
   (t) => [
     check("products_id_valid", sql`${t.id} ~ '^[a-z][a-z0-9]*(-[a-z0-9]+)*$'`),
+    check("products_course_id_valid", sql`${t.courseId} ~ '^[a-z]{2,3}-[a-z]{2,3}$'`),
     check("products_licence_kind_valid", sql`${t.licenceKind} IN (${inList(LICENCE_KINDS)})`),
     check("products_billing_valid", sql`${t.billing} IN (${inList(PRODUCT_BILLING)})`),
     check("products_status_valid", sql`${t.status} IN (${inList(PRODUCT_STATUSES)})`),
@@ -129,6 +132,8 @@ export const licences = pgTable(
     userId: uuid("user_id")
       .notNull()
       .references(() => users.id, { onDelete: "cascade" }),
+    /** The one course it opens (courses.json id): every licence, Premium included, is per course. */
+    courseId: text("course_id").notNull(),
     kind: text("kind", { enum: LICENCE_KINDS }).notNull(),
     startsAt: timestamp("starts_at", { withTimezone: true }).notNull(),
     endsAt: timestamp("ends_at", { withTimezone: true }),
@@ -140,6 +145,7 @@ export const licences = pgTable(
   },
   (t) => [
     index("licences_user_idx").on(t.userId),
+    check("licences_course_id_valid", sql`${t.courseId} ~ '^[a-z]{2,3}-[a-z]{2,3}$'`),
     check("licences_kind_valid", sql`${t.kind} IN (${inList(LICENCE_KINDS)})`),
     check("licences_source_valid", sql`${t.source} IN (${inList(LICENCE_SOURCES)})`),
     check("licences_period_valid", sql`${t.endsAt} IS NULL OR ${t.endsAt} > ${t.startsAt}`),

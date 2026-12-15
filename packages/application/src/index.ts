@@ -614,7 +614,7 @@ export type {
   PurchaseRepository,
   SubscriptionRepository,
 } from "./commerce/ports.js";
-export { AccessPolicy, UserAccess } from "./commerce/access-policy.js";
+export { AccessPolicy, UserAccess, type CourseOfLanguage } from "./commerce/access-policy.js";
 export {
   AdminCommerceUseCases,
   CommerceNotFoundError,

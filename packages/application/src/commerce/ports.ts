@@ -12,6 +12,7 @@ import type {
 
 export interface GrantLicenceInput {
   userId: string;
+  courseId: string;
   kind: LicenceKind;
   startsAt: Date;
   endsAt: Date | null;

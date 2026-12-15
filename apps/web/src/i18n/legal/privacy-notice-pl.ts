@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_PL: LegalDocument = {
-  version: "privacy-policy-v2",
-  date: "2026-11-24",
+  version: "privacy-policy-v3",
+  date: "2026-12-15",
   status: "draft-pending-legal-review",
   title: "Polityka prywatności",
   reviewNote:
@@ -27,9 +27,9 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       ],
       items: [
         "Konto: adres e-mail, hasło (wyłącznie jako jednokierunkowy skrót, którego nie da się odczytać), rola (uczeń, nauczyciel lub administrator), informacja, czy adres e-mail jest potwierdzony, oraz daty utworzenia i ostatniej zmiany konta.",
-        "Profil, jeśli go uzupełnisz: imię, nazwisko, pseudonim i wybrany awatar.",
+        "Profil, jeśli go uzupełnisz: imię, nazwisko, pseudonim i wybrany awatar; a także, zapisywany automatycznie, kurs, z którego ostatnio korzystałeś(-aś).",
         "Aktywność w nauce: rozpoczęte i ukończone lekcje, każda przesłana odpowiedź w ćwiczeniach i to, czy była poprawna, punkty i osiągnięcia, zapisane słówka i ich status, postępy w fonetyce oraz zlecenia wygenerowania filmów.",
-        "Zakupy: kupiony produkt, kwota, waluta i data, identyfikatory płatności, klienta i subskrypcji u operatora płatności, status i data odnowienia subskrypcji oraz dostęp (licencje), który dają. Dane kart nigdy do nas nie trafiają — obsługuje je operator płatności.",
+        "Zakupy: kupiony produkt, kwota, waluta i data, identyfikatory płatności, klienta i subskrypcji u operatora płatności, status i data odnowienia subskrypcji oraz dostęp (licencje), który dają — każda licencja dotyczy jednego kursu. Dane kart nigdy do nas nie trafiają — obsługuje je operator płatności.",
         "Trener pamięci: powtarzane słówka, ocena, jak dobrze je pamiętasz, i termin kolejnej powtórki.",
         "Ustawienia e-maili: czy zapisałeś(-aś) się do newslettera, którą wersję treści zgody zaakceptowałeś(-aś) oraz kiedy się zapisałeś(-aś), potwierdziłeś(-aś) lub wypisałeś(-aś).",
         "Bezpieczeństwo: sesje logowania oraz jednorazowe linki do potwierdzenia adresu e-mail i zmiany hasła, przechowywane wyłącznie jako skróty.",
@@ -41,7 +41,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       id: "browser",
       heading: "Pliki cookie i pamięć przeglądarki",
       paragraphs: [
-        "Plik cookie sesji, który utrzymuje Cię zalogowanym(-ą) (wygasa po 7 dniach lub po wylogowaniu), oraz w pamięci lokalnej przeglądarki: wybór trybu jasnego lub ciemnego, język interfejsu i — tylko jeśli korzystasz z darmowej wersji demo bez konta — postęp w demo, który zostaje na Twoim urządzeniu. Aplikacja nie używa narzędzi analitycznych, reklamowych ani śledzących i nie ładuje skryptów stron trzecich. Dlatego nie wyświetlamy banera zgody na cookies.",
+        "Plik cookie sesji, który utrzymuje Cię zalogowanym(-ą) (wygasa po 7 dniach lub po wylogowaniu), oraz w pamięci lokalnej przeglądarki: wybór trybu jasnego lub ciemnego, wybrany kurs (od którego zależy język interfejsu) i — tylko jeśli korzystasz z darmowej wersji demo bez konta — postęp w demo, który zostaje na Twoim urządzeniu. Aplikacja nie używa narzędzi analitycznych, reklamowych ani śledzących i nie ładuje skryptów stron trzecich. Dlatego nie wyświetlamy banera zgody na cookies.",
       ],
     },
     {
@@ -114,7 +114,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       id: "changes",
       heading: "Zmiany polityki",
       paragraphs: [
-        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v2.",
+        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v3.",
       ],
     },
   ],

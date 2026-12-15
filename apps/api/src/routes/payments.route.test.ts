@@ -125,7 +125,7 @@ describe("checkout", () => {
       payload: { productId: "course-a1", acceptTerms: true, startDeliveryNow: true },
     });
 
-    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v1");
+    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v2");
   });
 
   it("refuses anonymous callers, other origins and products already owned", async () => {
@@ -133,6 +133,7 @@ describe("checkout", () => {
     const { userId, cookies } = await signIn(built);
     await built.commerce.licences.grant({
       userId,
+      courseId: "es-pl",
       kind: "COURSE_A1",
       startsAt: NOW,
       endsAt: null,

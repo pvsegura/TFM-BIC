@@ -79,6 +79,7 @@ describe("server-side licence gate on paid lessons", () => {
     const { userId, cookies } = await signIn(built);
     await built.commerce.licences.grant({
       userId,
+      courseId: "pl-en",
       kind: "COURSE_A1",
       startsAt: new Date("2025-01-01T00:00:00.000Z"),
       endsAt: null,
@@ -93,6 +94,26 @@ describe("server-side licence gate on paid lessons", () => {
 
     expect(lesson.statusCode).toBe(200);
     expect(freeAnonymous.statusCode).toBe(200);
+  });
+
+  it("stays locked with a licence of another course", async () => {
+    const built = build();
+    const { userId, cookies } = await signIn(built);
+    await built.commerce.licences.grant({
+      userId,
+      courseId: "xx-yy",
+      kind: "PREMIUM_YEARLY",
+      startsAt: new Date("2025-01-01T00:00:00.000Z"),
+      endsAt: null,
+      source: "admin",
+      sourceId: null,
+      note: null,
+      createdAt: NOW,
+    });
+
+    const lesson = await built.app.inject({ method: "GET", url: `/lessons/${PAID}`, cookies });
+
+    expect(lesson.statusCode).toBe(403);
   });
 
   it("still answers 404 (not 403) for an id that names nothing", async () => {

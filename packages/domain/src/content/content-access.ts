@@ -8,10 +8,11 @@ import type { LevelId } from "../language/level-id.js";
 export const CONTENT_ACCESS_LEVELS = ["free", "course"] as const;
 export type ContentAccessLevel = (typeof CONTENT_ACCESS_LEVELS)[number];
 
-/** The licence requirement of an item placed at `levelId` that declares `access`. */
+/** The licence requirement of an item of course `courseId`, placed at `levelId`, that declares `access`. */
 export function contentAccessFor(
   access: ContentAccessLevel | undefined,
   levelId: LevelId,
+  courseId: string | undefined,
 ): ContentAccess {
-  return access === "free" ? { tier: "free" } : { tier: "course", levelId };
+  return access === "free" ? { tier: "free" } : { tier: "course", levelId, courseId };
 }

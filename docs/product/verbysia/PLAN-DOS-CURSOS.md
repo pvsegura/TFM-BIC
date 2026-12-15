@@ -138,6 +138,14 @@ Pendiente: logros y estadísticas de puntos siguen siendo de toda la cuenta (no 
   `/es/contacto`; precios, reto y libro solo si se decide venderlo (6.3).
 - Añadirlas a `seo-pages.ts` y al sitemap.
 
+**Hecho (2026-12-15).** Licencias y productos por curso: columna `course_id` en `products` y `licences`
+(migración commerce `0003_courses`: lo existente pasa a `es-pl`; productos del curso de polaco en euros: A1 34,90 €,
+Premium 11,90 €/mes y 84,90 €/año, A2 y B1 en borrador). Una licencia, Premium incluido, abre solo su curso; el
+curso del contenido sale de su idioma (`courses.json`). Páginas `/es/precios`, `/es/preguntas-frecuentes` y
+`/es/contacto` con textos propios del curso de polaco; condiciones de venta `regulamin-v2` (dos cursos, licencias
+por curso, precios en PLN y EUR) y política de privacidad v3, ambas traducidas al español. Pendiente: crear los
+precios en Stripe y poner sus ids en el panel; el administrador elige el curso al conceder una licencia.
+
 ### Fase 6: verbos polacos
 
 - Generador en `infrastructure/verbs` para polaco: pares de aspecto (robić / zrobić), presente, pasado por

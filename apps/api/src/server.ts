@@ -45,7 +45,7 @@ import { registerVocabularyRoutes } from "./routes/vocabulary.route.js";
 import { registerCommerceRoutes } from "./routes/commerce.route.js";
 import { registerMemoryRoutes } from "./routes/memory.route.js";
 import { registerPaymentRoutes } from "./routes/payments.route.js";
-import { createCommerceUseCases } from "./composition/verbysia-dependencies.js";
+import { courseOfLanguage, createCommerceUseCases } from "./composition/verbysia-dependencies.js";
 import {
   AccessPolicy,
   ContentGate,
@@ -221,7 +221,11 @@ export function buildServer(
     const contentGate = new ContentGate(
       contentDeps.contentRepository,
       contentDeps.exerciseRepository,
-      new AccessPolicy(commerceDeps.repositories.licences, commerceDeps.clock),
+      new AccessPolicy(
+        commerceDeps.repositories.licences,
+        commerceDeps.clock,
+        courseOfLanguage(contentDeps),
+      ),
     );
     registerContentRoutes(app, {
       useCases: contentUseCases,

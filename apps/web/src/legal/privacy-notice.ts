@@ -34,11 +34,17 @@ export const PRIVACY_NOTICE_VERSIONS: readonly PrivacyNoticeVersion[] = [
     summary:
       "Adds purchases, licences and subscriptions (Stripe), the memory trainer, purchase emails and the hosting providers; reference-language version added.",
   },
+  {
+    version: "privacy-policy-v3",
+    date: "2026-12-15",
+    summary:
+      "Two courses: the account remembers the course you follow, licences belong to one course, and the browser remembers your course instead of an interface language; a translation for the second course added.",
+  },
 ];
 
 export const PRIVACY_NOTICE = {
-  version: "privacy-policy-v2",
-  date: "2026-11-24",
+  version: "privacy-policy-v3",
+  date: "2026-12-15",
   status: "draft-pending-legal-review",
   title: "Privacy notice",
   reviewNote:
@@ -57,9 +63,9 @@ export const PRIVACY_NOTICE = {
       paragraphs: ["The application stores only what it needs to run your account and lessons:"],
       items: [
         "Account: your email address, your password (only as a one-way hash that cannot be read back), your role (student or teacher), whether your email address is verified, and when the account was created and last changed.",
-        "Profile, if you fill it in: first name, last name, nickname and the avatar you picked.",
+        "Profile, if you fill it in: first name, last name, nickname and the avatar you picked; and, saved automatically, the course you last followed.",
         "Learning activity: the lessons you started or completed, every exercise answer you submit and whether it was correct, your points and achievements, the vocabulary you saved and its status, your phonetics progress, and your video generation requests.",
-        "Purchases: which product you bought, the amount, currency and date, the payment provider's references for the payment, customer and subscription, your subscription's status and renewal date, and the access (licences) they give you. Card details never reach us — they are handled by the payment provider.",
+        "Purchases: which product you bought, the amount, currency and date, the payment provider's references for the payment, customer and subscription, your subscription's status and renewal date, and the access (licences) they give you, each for one course. Card details never reach us — they are handled by the payment provider.",
         "Memory trainer: the words you review, how well you remembered them and when each is due again.",
         "Email preferences: whether you subscribed to the newsletter, which version of the consent text you agreed to, and when you subscribed, confirmed or unsubscribed.",
         "Security: your sign-in sessions and the one-time links for email verification and password reset, stored only as hashes.",
@@ -71,7 +77,7 @@ export const PRIVACY_NOTICE = {
       id: "browser",
       heading: "What is stored in your browser",
       paragraphs: [
-        "A session cookie that keeps you signed in (it expires after 7 days or when you log out), and, in local storage, your light or dark mode choice, your interface language and — only if you try the free demo without an account — your demo progress, which stays on your device. The application uses no analytics, advertising or tracking technologies and loads no third-party scripts.",
+        "A session cookie that keeps you signed in (it expires after 7 days or when you log out), and, in local storage, your light or dark mode choice, the course you are following (which sets the interface language) and — only if you try the free demo without an account — your demo progress, which stays on your device. The application uses no analytics, advertising or tracking technologies and loads no third-party scripts.",
       ],
     },
     {
@@ -144,7 +150,7 @@ export const PRIVACY_NOTICE = {
       id: "changes",
       heading: "Changes to this notice",
       paragraphs: [
-        "Each version of this notice has its own identifier, and earlier versions stay identifiable. This is version privacy-policy-v2.",
+        "Each version of this notice has its own identifier, and earlier versions stay identifiable. This is version privacy-policy-v3.",
       ],
     },
   ],

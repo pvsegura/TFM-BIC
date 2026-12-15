@@ -2,6 +2,7 @@ import type { PublicProduct } from "@verbysia/contracts";
 import { useQuery } from "@tanstack/react-query";
 
 import { BuyButton } from "../../components/buy-button.js";
+import { ACTIVE_COURSE } from "../../course/courses.js";
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { formatPrice, m } from "../../i18n/index.js";
 import { errorMessage } from "../../services/api-error.js";
@@ -32,7 +33,8 @@ function yearlySaving(products: readonly PublicProduct[]): string | null {
 export function PricingPage() {
   useDocumentMeta(t.metaTitle, t.metaDescription);
   const products = useQuery({ queryKey: ["products"], queryFn: fetchProducts });
-  const list = products.data ?? [];
+  // Only this course's products: each course has its own plans and prices.
+  const list = (products.data ?? []).filter((product) => product.courseId === ACTIVE_COURSE.id);
   const saving = yearlySaving(list);
 
   return (

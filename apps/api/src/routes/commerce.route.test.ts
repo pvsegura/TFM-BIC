@@ -74,7 +74,7 @@ describe("commerce routes", () => {
       url: `/admin/users/${student.userId}/licences`,
       headers: { origin: APP_BASE_URL },
       cookies: student.cookies,
-      payload: { kind: "PREMIUM_YEARLY", days: null, note: null },
+      payload: { courseId: "es-pl", kind: "PREMIUM_YEARLY", days: null, note: null },
     });
 
     expect(anonymous.statusCode).toBe(401);
@@ -93,11 +93,16 @@ describe("commerce routes", () => {
       url: `/admin/users/${learner.userId}/licences`,
       headers: { origin: APP_BASE_URL },
       cookies: admin.cookies,
-      payload: { kind: "COURSE_A1", days: 30, note: "Wsparcie" },
+      payload: { courseId: "es-pl", kind: "COURSE_A1", days: 30, note: "Wsparcie" },
     });
     expect(granted.statusCode).toBe(201);
     const licence = granted.json<AdminLicence>();
-    expect(licence).toMatchObject({ kind: "COURSE_A1", active: true, source: "admin" });
+    expect(licence).toMatchObject({
+      courseId: "es-pl",
+      kind: "COURSE_A1",
+      active: true,
+      source: "admin",
+    });
 
     const access = (
       await built.app.inject({ method: "GET", url: "/me/access", cookies: learner.cookies })

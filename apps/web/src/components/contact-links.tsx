@@ -73,7 +73,7 @@ function ChannelButton({
     );
   }
   return (
-    <Link to="/kontakt" className={`${base} ${className}`}>
+    <Link to={m.marketing.contact.path} className={`${base} ${className}`}>
       {icon}
       {label}
     </Link>
@@ -135,7 +135,7 @@ export function FloatingWhatsApp() {
       {icon}
     </a>
   ) : (
-    <Link to="/kontakt" aria-label={label} title={label} className={className}>
+    <Link to={m.marketing.contact.path} aria-label={label} title={label} className={className}>
       {icon}
     </Link>
   );

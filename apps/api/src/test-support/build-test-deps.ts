@@ -104,8 +104,15 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
     exerciseRepository,
     vocabularyRepository,
     phoneticRepository,
-    // Two fictional courses: the profile can save only these.
+    // Fictional courses: the profile can save only these. `pl-en` is the sample catalog's own course
+    // (Polish taught in English), so licences can open its paid items.
     courses: [
+      {
+        id: "pl-en" as CourseId,
+        language: "pl" as LanguageId,
+        instruction: "en" as LanguageId,
+        pathPrefix: "/pl",
+      },
       {
         id: "xx-yy" as CourseId,
         language: "xx" as LanguageId,

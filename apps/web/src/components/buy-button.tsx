@@ -7,6 +7,7 @@ import { Link } from "./app-link.js";
 import { useCurrentUser } from "../hooks/use-current-user.js";
 import { m } from "../i18n/index.js";
 import { ApiError, errorMessage } from "../services/api-error.js";
+import { ACTIVE_COURSE } from "../course/courses.js";
 import { startCheckout } from "../services/commerce-api.js";
 
 const t = m.marketing.payments;
@@ -114,7 +115,7 @@ export function BuyButton({
         className={className}
         onClick={() => {
           if (!user) {
-            void navigate("/register", { state: { from: { pathname: "/cennik" } } });
+            void navigate("/register", { state: { from: { pathname: ACTIVE_COURSE.pricing } } });
             return;
           }
           setConfirming(true);

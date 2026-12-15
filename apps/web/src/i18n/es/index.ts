@@ -53,7 +53,9 @@ export const es: Messages = {
     publicLinks: [
       { to: "/es/curso-de-polaco", label: "Inicio" },
       { to: "/es/aprender/pl", label: "Temario" },
-      { to: "/kontakt", label: "Contacto" },
+      { to: "/es/precios", label: "Precios" },
+      { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
+      { to: "/es/contacto", label: "Contacto" },
     ],
     login: "Iniciar sesión",
     register: "Empieza gratis",
@@ -82,6 +84,8 @@ export const es: Messages = {
         links: [
           { to: "/es/curso-de-polaco", label: "Curso de polaco para hispanohablantes" },
           { to: "/es/aprender/pl", label: "Temario A1–B1" },
+          { to: "/es/precios", label: "Precios" },
+          { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
           { to: "/register", label: "Crear una cuenta gratis" },
         ],
       },
@@ -100,7 +104,7 @@ export const es: Messages = {
       {
         title: "Contacto",
         links: [
-          { to: "/kontakt", label: "Contacto" },
+          { to: "/es/contacto", label: "Contacto" },
           { to: "/privacy#privacy-who", label: "Responsable de los datos" },
           { to: "/?choose", label: "Todos los cursos · Wszystkie kursy" },
         ],
@@ -226,10 +230,11 @@ export const es: Messages = {
       homeCta: "Hacer el test de comprensión",
     },
     contact: {
+      path: "/es/contacto",
       title: "Contacto",
       metaDescription:
-        "Escríbenos por WhatsApp o por email. Respondemos dudas sobre el curso, los precios y el acceso.",
-      lead: "¿Dudas sobre el curso, tu nivel o el acceso? Escríbenos por WhatsApp o por email.",
+        "Escríbenos por WhatsApp o por email: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
+      lead: "¿Dudas sobre el curso de polaco, tu nivel o el acceso? Escríbenos por WhatsApp o por email.",
       whatsapp: "WhatsApp",
       email: "Email",
       pending: "Publicaremos los datos de contacto muy pronto.",
@@ -544,19 +549,19 @@ export const es: Messages = {
       cta: "Empieza con el reto de 7 días",
     },
     pricing: {
-      metaTitle: "Precios — Verbysia",
+      metaTitle: "Precios del curso de polaco — Verbysia",
       metaDescription:
-        "Plan gratuito, Verbysia Premium mensual y anual, y el curso A1 con pago único. Condiciones claras de renovación y cancelación.",
-      title: "Precios",
+        "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y el curso A1 con pago único. Precios en euros, IVA incluido.",
+      title: "Precios del curso de polaco",
       lead: "Empieza gratis. Cuando estés listo, elige un plan: sin costes ocultos ni «ofertas» inventadas.",
       paymentsNotice:
-        "Los pagos online se activarán pronto. Hasta entonces no es posible comprar: puedes usar el plan gratuito y el reto de 7 días.",
+        "Los pagos online se activarán pronto. Hasta entonces no es posible comprar: puedes usar la parte gratuita del curso.",
       freeName: "Verbysia Free",
-      freePrice: "0 zł",
+      freePrice: "0 €",
       freeFeatures: [
-        "el reto gratuito de 7 días",
-        "el entrenador de memoria con el vocabulario del reto",
-        "ejercicios explicados en polaco",
+        "el reto de 7 días y las primeras lecciones del A1",
+        "el entrenador de memoria con el vocabulario gratuito",
+        "ejercicios corregidos y explicados en español",
         "una muestra del método PUENTE",
       ],
       freeCta: "Crea una cuenta gratuita",
@@ -574,33 +579,34 @@ export const es: Messages = {
       comingSoon: "Próximamente",
       comingSoonBody: "En preparación: todavía no se puede comprar.",
       premiumFeatures: [
-        "todos los cursos disponibles (hoy A1; los siguientes niveles cuando se publiquen)",
+        "todo el curso de polaco disponible (hoy A1; A2 y B1 cuando se publiquen)",
         "el entrenador de memoria completo",
         "todos los ejercicios y grabaciones",
         "estadísticas y plan de repasos",
       ],
-      vatNote: "Precios finales en złotys (IVA incluido).",
+      vatNote:
+        "Precios finales en euros (IVA incluido). Cada plan es para el curso de polaco; el curso de español para polacos tiene sus propios planes.",
       legalNote:
         "Publicaremos las condiciones de venta, las reglas de desistimiento para contenido digital y los datos del vendedor antes de activar los pagos.",
       tableTitle: "Comparativa de planes",
     },
     faq: {
-      metaTitle: "Preguntas frecuentes — Verbysia",
+      metaTitle: "Preguntas frecuentes sobre el curso de polaco — Verbysia",
       metaDescription:
-        "Respuestas sobre cómo aprender español con Verbysia: para quién es el curso, cuánto tiempo requiere, cuánto cuesta y cómo funciona el entrenador de memoria.",
+        "Respuestas sobre cómo aprender polaco con Verbysia: para quién es el curso, cuánto tiempo requiere, cuánto cuesta y cómo funciona el entrenador de memoria.",
       title: "Preguntas frecuentes",
       items: [
         {
-          q: "¿Para quién es Verbysia?",
-          a: "Para adultos polacos que quieren aprender español desde cero: para viajar, trabajar, vivir en España o por curiosidad. También para quien ya estudió pero no consigue hablar.",
+          q: "¿Para quién es este curso?",
+          a: "Para adultos hispanohablantes que quieren aprender polaco desde cero: para viajar, trabajar o vivir en Polonia, por la familia o por curiosidad. También para quien ya empezó y se atascó con los casos.",
         },
         {
-          q: "¿Necesito saber algo de español?",
-          a: "No. El reto de 7 días y el curso A1 empiezan desde cero, y todas las explicaciones están en polaco.",
+          q: "¿Necesito saber algo de polaco?",
+          a: "No. El reto de 7 días y el curso A1 empiezan desde cero, y todas las explicaciones están en español.",
         },
         {
-          q: "¿Hablaré con fluidez en 7 días?",
-          a: "No. Al cabo de una semana mantendrás una conversación sencilla y guiada, y tendrás las bases para seguir. La fluidez requiere meses de práctica regular.",
+          q: "¿No es el polaco demasiado difícil?",
+          a: "Tiene fama de difícil por los casos y la pronunciación, pero se aprende paso a paso. El método PUENTE parte de lo que ya sabes en español y te presenta cada caso cuando lo necesitas, con ejemplos de situaciones reales.",
         },
         {
           q: "¿Cuánto tiempo necesito al día?",
@@ -620,7 +626,11 @@ export const es: Messages = {
         },
         {
           q: "¿Cuánto cuesta?",
-          a: "El reto de 7 días y el plan gratuito no cuestan nada. Los precios del curso A1 y de Premium están en la página de precios. Los pagos online se activarán pronto.",
+          a: "La parte gratuita no cuesta nada. Los precios del curso A1 y de Premium, en euros, están en la página de precios. Los pagos online se activarán pronto.",
+        },
+        {
+          q: "¿Puedo seguir también el curso de español para polacos?",
+          a: "Sí, con la misma cuenta. Cada curso guarda su propio progreso y tiene sus propios planes: una compra en un curso no abre el otro.",
         },
         {
           q: "¿Qué pasa con mis datos?",
@@ -658,7 +668,7 @@ export const es: Messages = {
       "Todavía no tienes palabras para aprender. Empieza con el reto gratuito de 7 días.",
     cardNew: "Palabra nueva",
     cardDifficult: "Palabra difícil",
-    prompt: "¿Cómo se dice en español?",
+    prompt: "¿Cómo se dice en polaco?",
     hint: "Ver pista",
     hintLabel: "Pista",
     reveal: "Ver la respuesta",
@@ -730,6 +740,7 @@ export const es: Messages = {
     revoke: "Retirar",
     revokeConfirm: "¿Retirar esta licencia? El usuario perderá el acceso inmediatamente.",
     grantTitle: "Conceder licencia",
+    grantCourse: "Curso",
     grantKind: "Tipo de licencia",
     grantDays: "Número de días (vacío = indefinida)",
     grantNote: "Nota (p. ej., motivo)",
