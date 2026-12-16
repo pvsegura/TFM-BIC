@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-reported",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Babcia powiedziała: „Es el desayuno de los estudiantes”. Jak to opowiadasz?",
+  "explanation": "Me contó que + imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mi abuela me contó que era el desayuno de los estudiantes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mi abuela me contó que sea el desayuno de los estudiantes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mi abuela me contó si era el desayuno de los estudiantes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

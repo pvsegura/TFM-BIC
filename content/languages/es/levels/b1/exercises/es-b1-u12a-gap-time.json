@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-gap-time",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: desde hace, sigue, vuelvo.",
+  "explanation": "Jednostka 10.",
+  "configuration": {
+    "text": "Vivo en Madrid ___ dos años, pero Cracovia ___ siendo mi casa. Este fin de semana ___ a Cracovia.",
+    "gaps": [
+      {
+        "accepted": ["desde hace"]
+      },
+      {
+        "accepted": ["sigue"]
+      },
+      {
+        "accepted": ["vuelvo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

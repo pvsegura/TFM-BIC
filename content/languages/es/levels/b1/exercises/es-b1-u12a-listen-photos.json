@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-listen-photos",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd Ola weźmie zdjęcia?",
+  "explanation": "Las hago yo misma.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zrobi je sama w Krakowie w weekend."
+      },
+      {
+        "id": "opt-b",
+        "text": "Znajdzie je w internecie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dostanie je od babci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

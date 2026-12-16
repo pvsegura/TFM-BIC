@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r1012-percent",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 49,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „70 procent mieszkańców woli park.” Co wybierasz?",
+  "explanation": "Procent z rodzajnikiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 70 % de los vecinos prefiere un parque."
+      },
+      {
+        "id": "opt-b",
+        "text": "70 % de vecinos prefiere un parque."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los 70 % vecinos prefieren un parque."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

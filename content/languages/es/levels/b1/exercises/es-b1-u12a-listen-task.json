@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-listen-task",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce pani Moreno?",
+  "explanation": "Que no sea una guía aburrida.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Reportażu o Krakowie, który zachęci do wyjazdu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nudnego przewodnika z listą zabytków."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tłumaczenia strony na polski."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

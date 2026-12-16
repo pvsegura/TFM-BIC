@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-gap-subj",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij subjuntivo (vosotros): probar, cruzar, perder.",
+  "explanation": "Rady i zakazy w reportażu.",
+  "configuration": {
+    "text": "Os recomiendo que ___ una zapiekanka y que ___ el río. No os ___ el mercado de Navidad.",
+    "gaps": [
+      {
+        "accepted": ["probéis"]
+      },
+      {
+        "accepted": ["crucéis"]
+      },
+      {
+        "accepted": ["perdáis"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

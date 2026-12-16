@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-superlative",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Jeden z największych placów w Europie.” Co wybierasz?",
+  "explanation": "Una de las + más + przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una de las plazas más grandes de Europa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una de las más plazas grandes de Europa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una plaza la más grande en Europa de las."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

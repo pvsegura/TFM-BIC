@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-lo-que",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„To, co najbardziej mi się podoba, to atmosfera.” Co wybierasz?",
+  "explanation": "Lo que más me gusta es…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo que más me gusta es el ambiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que más me gusta es el ambiente."
+      },
+      {
+        "id": "opt-c",
+        "text": "El que más me gusta son el ambiente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

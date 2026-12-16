@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-to-passive",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zamień na stronę bierną: Los habitantes reconstruyeron la iglesia en 1950.",
+  "explanation": "La iglesia fue… por…",
+  "configuration": {
+    "acceptedAnswers": [
+      "La iglesia fue reconstruida por los habitantes en 1950.",
+      "La iglesia fue reconstruida en 1950 por los habitantes."
+    ],
+    "caseSensitive": false
+  }
+}

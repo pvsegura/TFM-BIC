@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r1012-recommend",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 51,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Polecam ci, żebyś przyjechał w maju.” Co wybierasz?",
+  "explanation": "Recomendar que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te recomiendo que vengas en mayo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Te recomiendo que vienes en mayo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te recomiendo que vendrás en mayo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

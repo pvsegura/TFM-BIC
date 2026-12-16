@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-connector",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "„W grudniu jest zimno, ___ jarmark świąteczny jest wart zachodu.” Co pasuje?",
+  "explanation": "Kontrast.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pero"
+      },
+      {
+        "id": "opt-b",
+        "text": "por eso"
+      },
+      {
+        "id": "opt-c",
+        "text": "además"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

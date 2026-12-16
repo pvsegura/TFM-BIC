@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-listen-start",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od czego Ola zaczęłaby reportaż?",
+  "explanation": "Por la plaza del Mercado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od Rynku Głównego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od Wawelu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od Kazimierza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

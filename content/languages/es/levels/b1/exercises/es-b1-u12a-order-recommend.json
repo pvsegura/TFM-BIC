@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-order-recommend",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 23,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Polecam wam, żebyście usiedli w kawiarni.",
+  "explanation": "Os recomiendo que + subjuntivo.",
+  "configuration": {
+    "items": ["Os recomiendo", "que os sentéis", "en un", "café."],
+    "joiner": " "
+  }
+}

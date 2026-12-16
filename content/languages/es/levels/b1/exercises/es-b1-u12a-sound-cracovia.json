@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-sound-cracovia",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi Cracovia?",
+  "explanation": "V jak b, akcent na przedostatniej sylabie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[kra-KO-bia]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[kra-ko-WI-a]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[KRA-ko-via]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

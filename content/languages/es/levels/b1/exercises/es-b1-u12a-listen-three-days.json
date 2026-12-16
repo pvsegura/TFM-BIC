@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-listen-three-days",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola poleca komuś, kto jedzie na trzy dni?",
+  "explanation": "Le recomiendo que suba…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rano Wawel, po południu Kazimierz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cały dzień w muzeach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wycieczkę w Tatry."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

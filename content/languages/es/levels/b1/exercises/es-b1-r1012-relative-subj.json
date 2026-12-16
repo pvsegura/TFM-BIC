@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r1012-relative-subj",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. „Szukam przewodnika, który mówi po polsku” (nie wiem, czy taki istnieje). Co wybierasz?",
+  "explanation": "Szukane: subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Busco un guía que hable polaco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Busco un guía que habla polaco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Busco un guía quien hable polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

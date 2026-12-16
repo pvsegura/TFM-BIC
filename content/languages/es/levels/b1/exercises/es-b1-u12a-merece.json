@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-merece",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Merece la pena subir a la torre?",
+  "explanation": "Merecer la pena.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Warto wejść na wieżę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szkoda wchodzić na wieżę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na wieżę nie wolno wchodzić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

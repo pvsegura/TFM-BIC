@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-recommend",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Polecam wam, żebyście pojechali we wrześniu.” Co wybierasz?",
+  "explanation": "Recomendar que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Os recomiendo que vayáis en septiembre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Os recomiendo que vais en septiembre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Os recomiendo que iréis en septiembre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

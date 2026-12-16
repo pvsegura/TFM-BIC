@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r1012-periphrases",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 41,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij przyimkiem albo gerundio: dejar, volver, seguir (vivir).",
+  "explanation": "De / a / gerundio.",
+  "configuration": {
+    "text": "Dejé ___ fumar. He vuelto ___ tocar la guitarra. Sigo ___ en el mismo piso.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["viviendo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

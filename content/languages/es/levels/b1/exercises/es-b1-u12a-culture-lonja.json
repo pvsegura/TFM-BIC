@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-culture-lonja",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co sprzedaje się dziś na parterze Sukiennic?",
+  "explanation": "En la planta baja se venden…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pamiątki, bursztyn i ceramikę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ryby i mięso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilety na tramwaj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

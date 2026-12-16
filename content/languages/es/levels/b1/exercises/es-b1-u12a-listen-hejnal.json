@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-listen-hejnal",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego hejnał urywa się w połowie?",
+  "explanation": "Cuenta la leyenda que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Według legendy trębacza trafiła strzała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo trębacz jest zmęczony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo tak zdecydował ratusz w XX wieku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

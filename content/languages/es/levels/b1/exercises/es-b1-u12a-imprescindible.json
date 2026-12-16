@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-imprescindible",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Obowiązkowy punkt programu.” Co wybierasz?",
+  "explanation": "Coś, czego nie wolno pominąć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "una visita imprescindible"
+      },
+      {
+        "id": "opt-b",
+        "text": "una visita prescindible"
+      },
+      {
+        "id": "opt-c",
+        "text": "una visita impresionista"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

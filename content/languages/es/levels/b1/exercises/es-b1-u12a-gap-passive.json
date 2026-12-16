@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-gap-passive",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij stronę bierną z ser w indefinido: reconstruir (la lonja), construir (los puentes).",
+  "explanation": "Imiesłów zgadza się z podmiotem.",
+  "configuration": {
+    "text": "La lonja ___ ___ en el siglo XVI. Los puentes ___ ___ en el siglo XIX.",
+    "gaps": [
+      {
+        "accepted": ["fue"]
+      },
+      {
+        "accepted": ["reconstruida"]
+      },
+      {
+        "accepted": ["fueron"]
+      },
+      {
+        "accepted": ["construidos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

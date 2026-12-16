@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-sound-varsovia",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Na którą sylabę pada akcent w Varsovia?",
+  "explanation": "-ia to jedna sylaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "bar-SO-bia"
+      },
+      {
+        "id": "opt-b",
+        "text": "BAR-so-bia"
+      },
+      {
+        "id": "opt-c",
+        "text": "bar-so-BI-a"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

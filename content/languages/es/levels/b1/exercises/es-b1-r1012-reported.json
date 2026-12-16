@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r1012-reported",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 52,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Wczoraj Marta powiedziała: „Volveré mañana”. Jak to opowiadasz dziś?",
+  "explanation": "Futuro → condicional; mañana → al día siguiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me dijo que volvería al día siguiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me dijo que volverá mañana ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me dijo que vuelva al día siguiente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

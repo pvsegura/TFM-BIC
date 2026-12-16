@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u12a-donde",
+  "lessonId": "es-b1-unit-12-report",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Dzielnica, w której się urodziłam.” Co wybierasz?",
+  "explanation": "Miejsce: donde.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El barrio donde nací."
+      },
+      {
+        "id": "opt-b",
+        "text": "El barrio quien nací."
+      },
+      {
+        "id": "opt-c",
+        "text": "El barrio lo que nací."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
