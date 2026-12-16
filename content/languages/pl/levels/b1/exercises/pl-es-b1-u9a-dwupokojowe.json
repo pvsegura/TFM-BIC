@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-dwupokojowe",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Mieszkanie dwupokojowe: ¿qué tiene?",
+  "explanation": "En Polonia se cuenta también el salón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Salón y un dormitorio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos dormitorios y salón."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos baños."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

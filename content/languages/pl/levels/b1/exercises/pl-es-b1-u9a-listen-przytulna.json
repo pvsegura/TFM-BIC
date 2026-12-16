@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-listen-przytulna",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: según Kasia, ¿qué significa przytulna en el anuncio?",
+  "explanation": "Przytulna znaczy, że ma dwadzieścia metrów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que el piso es muy pequeño."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que tiene calefacción."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que el dueño es simpático."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

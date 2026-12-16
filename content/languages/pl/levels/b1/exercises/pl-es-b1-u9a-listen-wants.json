@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-listen-wants",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué piso busca Lucía?",
+  "explanation": "Szukam mieszkania, które ma balkon, jest blisko tramwaju i kosztuje najwyżej trzy tysiące.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con balcón, cerca del tranvía, hasta 3000 zł."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con jardín, en el centro, hasta 2000 zł."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con garaje y ascensor, sin límite de precio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

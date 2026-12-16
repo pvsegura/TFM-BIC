@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-gap-szukac",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa en genitivo: Szukam ___ (mieszkanie), ___ (pokój) i ___ (współlokatorka).",
+  "explanation": "Szukać + genitivo.",
+  "configuration": {
+    "text": "Szukam ___, ___ i ___.",
+    "gaps": [
+      {
+        "accepted": ["mieszkania"]
+      },
+      {
+        "accepted": ["pokoju"]
+      },
+      {
+        "accepted": ["współlokatorki"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

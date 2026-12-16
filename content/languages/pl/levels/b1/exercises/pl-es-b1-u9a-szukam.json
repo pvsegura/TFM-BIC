@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-szukam",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Busco un piso que tenga balcón.» ¿Qué eliges?",
+  "explanation": "Szukać + genitivo; który concuerda con mieszkanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szukam mieszkania, które ma balkon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szukam mieszkanie, które ma balkon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szukam mieszkania, który ma balkon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

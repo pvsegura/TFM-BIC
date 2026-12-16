@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-culture-czynsz",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Además del alquiler, ¿qué se suele pagar aparte en un piso alquilado en Polonia?",
+  "explanation": "Czynsz administracyjny + media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La comunidad y los suministros."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un impuesto turístico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada más."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

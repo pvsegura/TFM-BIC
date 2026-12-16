@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-kamienica",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es una kamienica?",
+  "explanation": "Techos altos, de antes de la guerra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un edificio de pisos antiguo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un chalé de piedra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un bloque de pisos de los años 70."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

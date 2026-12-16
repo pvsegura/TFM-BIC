@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-listen-work",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿para qué quiere Lucía una segunda habitación?",
+  "explanation": "Pokój, w którym mogłabym pracować.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para trabajar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Para un gato."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para subalquilarla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1090,
+  "unit": 9,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 9A. Mieszkanie, które… — alquilar un piso",
+  "description": "Describes el piso que buscas y el que has encontrado con który en todos los casos: mieszkanie, które ma balkon; pokój, w którym; dziewczyna, z którą mieszkam; sąsiad, którego znasz. Szukam + genitivo, el vocabulario de los anuncios y sus eufemismos.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "El piso perfecto" },
+    {
+      "type": "explanation",
+      "text": "Lucía quiere vivir sola y mira anuncios con Kasia. Sabe exactamente lo que busca, pero los anuncios no siempre dicen lo que significan. Primera escucha: ¿qué piso busca Lucía? Segunda: anota las frases con który, która, które. Tercera: ¿por qué cambia la forma: które, w którym, z którą?"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasia",
+          "text": "No to czego dokładnie szukasz?",
+          "translation": "A ver, ¿qué buscas exactamente?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Szukam mieszkania, które ma balkon, jest blisko tramwaju i kosztuje najwyżej trzy tysiące.",
+          "translation": "Busco un piso que tenga balcón, que esté cerca del tranvía y que cueste como mucho tres mil."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "W Krakowie… No dobrze, szukajmy. To: „Przytulna kawalerka w centrum, 2200 zł”.",
+          "translation": "En Cracovia… Bueno, busquemos. Este: «Acogedor estudio en el centro, 2200 zł»."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Przytulna? Jak ładnie.",
+          "translation": "¿Acogedor? Qué bonito."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Przytulna znaczy, że ma dwadzieścia metrów. Popatrz: łóżko stoi w kuchni.",
+          "translation": "Acogedor significa que mide veinte metros. Mira: la cama está en la cocina."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Następne. Chcę mieszkanie z pokojem, w którym mogłabym pracować.",
+          "translation": "Siguiente. Quiero un piso con una habitación en la que pueda trabajar."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Tu jest jedno, które ma dwa pokoje i balkon, za 2800. „Mieszkanie z potencjałem”.",
+          "translation": "Aquí hay uno que tiene dos habitaciones y balcón, por 2800. «Piso con potencial»."
+        },
+        { "speaker": "Lucía", "text": "Z potencjałem?", "translation": "¿Con potencial?" },
+        {
+          "speaker": "Kasia",
+          "text": "Czyli do remontu. Nie ma kuchni, a łazienka jest z czasów PRL-u.",
+          "translation": "O sea, a reformar. No tiene cocina y el baño es de los tiempos de la Polonia comunista."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dobra, nie ma idealnych mieszkań. A coś jasnego, z windą, w kamienicy, o której zawsze marzyłam?",
+          "translation": "Vale, no hay pisos perfectos. ¿Y algo luminoso, con ascensor, en un edificio antiguo con el que siempre he soñado?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Popatrz na to: mieszkanie, które jest obok piekarni na mojej ulicy. Dwa pokoje, winda, 2900.",
+          "translation": "Mira este: el piso que está al lado de la panadería de mi calle. Dos habitaciones, ascensor, 2900."
+        },
+        { "speaker": "Lucía", "text": "A balkon?", "translation": "¿Y el balcón?" },
+        {
+          "speaker": "Kasia",
+          "text": "Nie ma balkonu. Ale ma sąsiadkę, która ma duży balkon i zaprasza cię na kolację w piątki.",
+          "translation": "No tiene balcón. Pero tiene una vecina que tiene un balcón grande y que te invita a cenar los viernes."
+        },
+        { "speaker": "Lucía", "text": "Jaką sąsiadkę?", "translation": "¿Qué vecina?" },
+        {
+          "speaker": "Kasia",
+          "text": "Mnie. Mieszkam dokładnie naprzeciwko. Dzwoń do właściciela, zanim ktoś inny je wynajmie.",
+          "translation": "Yo. Vivo justo enfrente. Llama al dueño antes de que lo alquile otra persona."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Anuncios de pisos" },
+    {
+      "type": "table",
+      "caption": "El piso",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["kawalerka", "estudio"],
+        ["mieszkanie dwupokojowe", "piso de dos piezas (salón + un dormitorio)"],
+        ["umeblowane / nieumeblowane", "amueblado / sin amueblar"],
+        ["blok / kamienica", "bloque de pisos / edificio antiguo de pisos"],
+        ["czynsz / opłaty / media", "alquiler / gastos / suministros"],
+        ["kaucja zwrotna", "fianza"],
+        ["bez prowizji", "sin comisión de agencia"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Lo que dice el anuncio y lo que significa",
+      "columns": ["Anuncio", "Suele significar", "Español"],
+      "rows": [
+        ["przytulne", "muy pequeño", "acogedor"],
+        ["z potencjałem", "a reformar", "con potencial"],
+        ["do odświeżenia", "hay que pintar y algo más", "para refrescar"],
+        ["w spokojnej okolicy", "lejos de todo", "en una zona tranquila"],
+        ["blisko centrum", "a media hora del centro", "cerca del centro"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Relaciona y recuerda — En Polonia se cuentan los POKOJE, todas las habitaciones menos la cocina y el baño. Mieszkanie dwupokojowe tiene salón y un dormitorio: en un anuncio español sería «piso de una habitación». KAMIENICA es el edificio de pisos antiguo, de antes de la guerra, con techos altos. BLOK es el bloque de la época comunista o posterior. Y CZYNSZ puede ser el alquiler o la cuota de la comunidad (czynsz administracyjny)."
+    },
+    { "type": "section", "phase": "structure", "title": "Który, która, które" },
+    {
+      "type": "explanation",
+      "text": "El «que» relativo del español no cambia nunca. El polaco który sí: toma el género y el número de la palabra a la que se refiere y el caso de su función dentro de la frase relativa. Mieszkanie, KTÓRE ma balkon (neutro, sujeto → nominativo). Pokój, W KTÓRYM pracuję (masculino, w + locativo). Dziewczyna, Z KTÓRĄ mieszkam (femenino, z + instrumental). Antes de który siempre va coma."
+    },
+    {
+      "type": "table",
+      "caption": "Który en los casos más usados",
+      "columns": ["Caso", "Masculino", "Femenino", "Neutro", "Ejemplo"],
+      "rows": [
+        ["nominativo", "który", "która", "które", "Pokój, który jest jasny."],
+        ["genitivo", "którego", "której", "którego", "Mieszkanie, którego szukam."],
+        ["acusativo", "którego / który", "którą", "które", "Sąsiad, którego znasz."],
+        ["instrumental", "którym", "którą", "którym", "Dziewczyna, z którą mieszkam."],
+        ["locativo", "którym", "której", "którym", "Dom, w którym mieszkam."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Para elegir la forma, haz dos preguntas. Primera: ¿a qué palabra se refiere? Eso da el género y el número: pokój → masculino, kamienica → femenino. Segunda: ¿qué hace dentro de su frase? Eso da el caso: «marzę o kamienicy» → kamienica, o której marzę; «szukam mieszkania» → mieszkanie, którego szukam. En plural: które para cosas y mujeres, którzy para grupos de hombres: Sąsiedzi, którzy mieszkają obok."
+    },
+    {
+      "type": "comparison",
+      "source": "El piso que busco. / La chica con la que vivo. / La casa en la que vivo.",
+      "target": "Mieszkanie, którego szukam. / Dziewczyna, z którą mieszkam. / Dom, w którym mieszkam.",
+      "note": "En español solo cambia la preposición y el artículo. En polaco który concuerda con el sustantivo y además se declina según el verbo o la preposición de la frase relativa: szukać + genitivo → którego."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Mieszkanie, który ma balkon. / Dziewczyna, która mieszkam z nią.",
+      "right": "Mieszkanie, które ma balkon. / Dziewczyna, z którą mieszkam.",
+      "explanation": "Który concuerda en género con mieszkanie (neutro → które). Y no se repite el pronombre: la preposición va delante de który y no se añade z nią al final."
+    },
+    {
+      "type": "explanation",
+      "text": "¿Y el subjuntivo español de «busco un piso que tenga»? El polaco no lo necesita: Szukam mieszkania, które ma balkon. Si quieres subrayar que es solo un deseo, puedes usar el condicional: Szukam mieszkania, które miałoby balkon. Con la negación pasa lo mismo: Nie ma mieszkania, które byłoby idealne. Y recuerda que szukać rige genitivo: szukam mieszkania, pokoju, współlokatorki."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Szukam mieszkanie, które ma balkon.",
+      "right": "Szukam mieszkania, które ma balkon.",
+      "explanation": "Szukać va con genitivo, como en la unidad 8B żądać. Mieszkanie → mieszkania, pokój → pokoju, współlokatorka → współlokatorki."
+    },
+    { "type": "section", "phase": "sound", "title": "Który, które, którego" },
+    {
+      "type": "explanation",
+      "text": "Al buscar piso repites który todo el tiempo, así que vale la pena pronunciarlo bien. Ó suena exactamente como u: który [KTU-ry]. El grupo kt se pronuncia junto, sin vocal en medio. La y final es la vocal polaca intermedia, no una i. En las formas largas el acento se mueve a la penúltima: którego [ktu-RE-go], których [KTU-rych]."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Polaco", "Suena más o menos"],
+      "rows": [
+        ["mieszkanie, które ma balkon", "[mie-SHKA-ñe KTU-re ma BAL-kon]"],
+        ["pokój, w którym pracuję", "[PO-kuj fktu-rym pra-TSU-ye]"],
+        ["sąsiad, którego znasz", "[SOM-shad ktu-RE-go znash]"],
+        ["dziewczyna, z którą mieszkam", "[dzhef-CHY-na SKTU-rom MIESH-kam]"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Alquilar en Polonia" },
+    {
+      "type": "reading",
+      "title": "Szukamy współlokatorki",
+      "paragraphs": [
+        "Jesteśmy dwiema dziewczynami, które pracują w centrum Krakowa, i szukamy współlokatorki, która jest spokojna, nie pali i czasem chętnie zje z nami kolację. Nie szukamy osoby, która cały dzień siedzi w domu, ani takiej, która co weekend robi imprezy.",
+        "Mieszkanie jest w starej kamienicy na Kazimierzu, w której są wysokie sufity i drewniane podłogi. Ma trzy pokoje, dużą kuchnię i balkon, na którym w niedziele pijemy kawę.",
+        "Wolny pokój to ten, którego okna wychodzą na podwórko, więc jest bardzo cichy. Jest umeblowany i ma biurko, przy którym można pracować. Czynsz to 1500 złotych razem z opłatami, a kaucja wynosi jeden miesiąc.",
+        "Znasz kogoś, kto by do nas pasował? Napisz i opowiedz nam o sobie. Najważniejsze: musisz lubić koty, bo mieszka z nami Filemon, prawdziwy właściciel mieszkania."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Qué conviene saber",
+      "paragraphs": [
+        "En Polonia, al alquilar un piso se suele pagar una kaucja de uno o dos meses de alquiler. Además del alquiler, muchas veces hay que pagar aparte el czynsz administracyjny (la comunidad) y los suministros: luz, gas, internet.",
+        "Muchos propietarios firman una umowa najmu okazjonalnego, un tipo de contrato en el que el inquilino declara ante notario que, si no paga, abandonará el piso. Es habitual y conviene saber que existe.",
+        "Si alquilas a través de una agencia, en Polonia es frecuente que el inquilino pague una comisión (prowizja). Por eso muchos anuncios destacan bez prowizji, «sin comisión».",
+        "La kamienica de antes de la guerra está muy valorada por sus techos altos y su encanto, pero a menudo no tiene ascensor. Los bloki son más prácticos y suelen estar en barrios con buenos transportes."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: escribe un anuncio" },
+    {
+      "type": "mission",
+      "title": "Szukam…",
+      "steps": [
+        "Elige: buscas piso o buscas compañero / compañera de piso.",
+        "Describe lo que buscas con al menos cuatro frases con który: Szukam mieszkania, które…; współlokatorki, która…",
+        "Describe lo que ya tienes: Mam mieszkanie, które…; pokój, w którym…",
+        "Usa al menos tres casos distintos de który: z którym, w którym, którego…",
+        "Termina con Nie szukam osoby, która… y léelo en voz alta cuidando el sonido de który."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Szukam mieszkania, które ma balkon.",
+          "translation": "Busco un piso que tenga balcón."
+        },
+        {
+          "text": "Pokój, w którym mogłabym pracować.",
+          "translation": "Una habitación en la que pueda trabajar."
+        },
+        {
+          "text": "Dziewczyna, z którą mieszkam, jest z Walencji.",
+          "translation": "La chica con la que vivo es de Valencia."
+        },
+        {
+          "text": "Sąsiad, którego znasz, jest bardzo miły.",
+          "translation": "El vecino que conoces es muy amable."
+        },
+        { "text": "Nie ma idealnych mieszkań.", "translation": "No hay pisos perfectos." },
+        { "text": "Czy mieszkanie jest umeblowane?", "translation": "¿El piso está amueblado?" },
+        { "text": "Ile wynosi kaucja?", "translation": "¿De cuánto es la fianza?" },
+        {
+          "text": "Czy opłaty są wliczone w czynsz?",
+          "translation": "¿Los gastos están incluidos en el alquiler?"
+        }
+      ],
+      "canDo": [
+        "describir el piso que busco y el que tengo",
+        "usar który en nominativo, genitivo, acusativo, instrumental y locativo",
+        "elegir género y caso de który con dos preguntas",
+        "usar szukać + genitivo",
+        "entender los anuncios de pisos y sus eufemismos",
+        "pronunciar który, które y którego"
+      ]
+    }
+  ]
+}

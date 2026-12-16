@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-listen-balcony",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: el último piso no tiene balcón. ¿Qué tiene a cambio?",
+  "explanation": "Ma sąsiadkę, która ma duży balkon i zaprasza cię na kolację.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una vecina con balcón que invita a cenar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una terraza en el tejado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un jardín."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

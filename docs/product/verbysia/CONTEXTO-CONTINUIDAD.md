@@ -457,7 +457,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     verbal, fechas en genitivo, ą = om / on; 14 días para responder o la reclamación se da por aceptada, verificado con
     UOKiK 2026-12-16; rzecznik konsumentów; sin pasiva), 36 / 36.
     Foto `b1-u8-sofa.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
-  - Siguiente: unidad 9A «Busco un piso que tenga…» (relativas con indicativo / subjuntivo; pl który en todos los casos).
+  - Unidad 9A escrita en los dos (la protagonista busca piso con una amiga; los eufemismos de los anuncios; el piso
+    ideal está enfrente de la amiga): `es-b1-unit-9-flat` (order 90, draft; busco un piso que tenga / he visto uno que
+    tiene, no hay ninguno que, ¿hay alguno que…?, respuesta en indicativo, que / donde / en el que / con quien sin
+    repetir pronombre; habitación = dormitorio, exterior / interior; r / rr; fianza de un mes y honorarios de agencia a
+    cargo del propietario desde la Ley de vivienda 2023) y `pl-es-b1-unit-9-flat` (order 1090; który concuerda en
+    género y número con el sustantivo y toma el caso de su función: które, którego, którym, którą, której, którzy;
+    coma obligatoria; szukać + genitivo; sin subjuntivo, condicional opcional (miałoby); pokoje cuentan el salón;
+    kamienica / blok; kaucja, czynsz administracyjny, najem okazjonalny, prowizja), 36 / 36.
+    SIN bloque de imagen hasta que llegue `b1-u9-flat.png` (prompt en b1-unit-9a.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 9B «Papeles y trámites» (se pasivo e impersonal; pl formas impersonales) y repaso 7–9.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

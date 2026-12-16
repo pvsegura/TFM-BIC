@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-culture-okazjonalny",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué tiene de especial la umowa najmu okazjonalnego?",
+  "explanation": "Declaración ante notario.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El inquilino declara ante notario que dejará el piso si no paga."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo dura un fin de semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "No hay que pagar fianza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

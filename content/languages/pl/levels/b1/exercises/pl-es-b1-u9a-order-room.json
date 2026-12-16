@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-order-room",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "published",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 21,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Quiero una habitación en la que pueda trabajar.",
+  "explanation": "W którym + condicional.",
+  "configuration": {
+    "items": ["Chcę pokój,", "w którym", "mogłabym", "pracować."],
+    "joiner": " "
+  }
+}

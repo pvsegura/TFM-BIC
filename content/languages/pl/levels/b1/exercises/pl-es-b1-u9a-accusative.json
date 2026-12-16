@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-accusative",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«El vecino que conoces.» (sąsiad, masculino de persona) ¿Qué eliges?",
+  "explanation": "Znać + acusativo; masculino animado: którego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sąsiad, którego znasz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sąsiad, który znasz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sąsiad, którym znasz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

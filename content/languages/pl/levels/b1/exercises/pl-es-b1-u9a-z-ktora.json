@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-z-ktora",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«La chica con la que vivo.» ¿Qué eliges?",
+  "explanation": "Z + instrumental femenino; sin repetir z nią.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziewczyna, z którą mieszkam."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziewczyna, która mieszkam z nią."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dziewczyna, z która mieszkam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

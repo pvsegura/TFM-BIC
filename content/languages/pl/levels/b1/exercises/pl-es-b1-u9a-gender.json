@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9a-gender",
+  "lessonId": "pl-es-b1-unit-9-flat",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Un piso que tiene balcón.» ¿Qué eliges?",
+  "explanation": "Mieszkanie es neutro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mieszkanie, które ma balkon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mieszkanie, który ma balkon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszkanie, która ma balkon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
