@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-culture-telediario",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "O której zaczynają się główne wydania Telediario?",
+  "explanation": "Pora obiadu i kolacji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O 15:00 i o 21:00."
+      },
+      {
+        "id": "opt-b",
+        "text": "O 8:00 i o 19:30."
+      },
+      {
+        "id": "opt-c",
+        "text": "O 12:00 i o 18:00."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

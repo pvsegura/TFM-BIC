@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-estar",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Sklep jest zamknięty w niedziele” (stan). Co wybierasz?",
+  "explanation": "Stan: estar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La tienda está cerrada los domingos."
+      },
+      {
+        "id": "opt-b",
+        "text": "La tienda es cerrada los domingos."
+      },
+      {
+        "id": "opt-c",
+        "text": "La tienda fue cerrada los domingos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

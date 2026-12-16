@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-listen-jury",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto wybrał pierogi Kasi?",
+  "explanation": "Por un jurado…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jury złożone z pięciu szefów kuchni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czytelnicy gazety."
+      },
+      {
+        "id": "opt-c",
+        "text": "Burmistrz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

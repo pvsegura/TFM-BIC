@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-culture-present",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Nagłówek: El Gobierno aprueba la ley. Kiedy przyjęto ustawę?",
+  "explanation": "Styl telegraficzny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Już ją przyjęto; nagłówki używają czasu teraźniejszego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dopiero ją przyjmą za rok."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyjmują ją co roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

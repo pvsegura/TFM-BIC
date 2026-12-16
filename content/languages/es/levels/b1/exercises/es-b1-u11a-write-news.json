@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-write-news",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz krótką wiadomość do lokalnej gazety o wydarzeniu w twojej dzielnicy (prawdziwym albo wymyślonym).",
+  "explanation": "Sprawdź: nagłówek bez ser, ser + imiesłów zgodny z podmiotem w kilku czasach, por, jeden nieregularny imiesłów.",
+  "configuration": {
+    "modelAnswer": "REABIERTO EL MERCADO DEL BARRIO. El mercado de la plaza Mayor fue reabierto ayer después de seis meses de obras. El edificio ha sido reformado por el ayuntamiento y ahora tiene ascensor y una cafetería. La inauguración fue celebrada con música y degustaciones. Según los vendedores, el mercado es visitado por cientos de vecinos cada día. El próximo mes será instalado un aparcamiento para bicicletas.",
+    "checklist": ["nagłówek bez ser", "fue / ha sido / será + imiesłów", "por", "zgoda imiesłowu"],
+    "minWords": 50,
+    "maxWords": 120
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-translate-will",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku w stronie biernej: Przepis zostanie opublikowany jutro.",
+  "explanation": "Será + imiesłów.",
+  "configuration": {
+    "acceptedAnswers": ["La receta será publicada mañana.", "Mañana la receta será publicada."],
+    "caseSensitive": false
+  }
+}

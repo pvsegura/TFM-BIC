@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-listen-joke",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola śmieje się z ostatniego zdania Javiera?",
+  "explanation": "Nadie habla así en casa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo w domu nikt nie używa strony biernej z ser."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo Javier nie umie gotować."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo pomylił się w imiesłowie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

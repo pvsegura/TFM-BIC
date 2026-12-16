@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-sound-colloquial",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Co usłyszysz w Hiszpanii w luźnej rozmowie zamiast cansado?",
+  "explanation": "-ado traci d.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[kan-SA-o]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[kan-SA-to]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[KAN-sa]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

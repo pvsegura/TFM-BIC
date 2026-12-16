@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-listen-kasia",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim jest kucharka ze zdjęcia?",
+  "explanation": "¡Pero si es Kasia!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyjaciółką Oli z Gdańska."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siostrą Javiera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sąsiadką z Madrytu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

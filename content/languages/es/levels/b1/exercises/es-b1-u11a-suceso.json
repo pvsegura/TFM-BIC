@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-suceso",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co jest w dziale sucesos hiszpańskiej gazety?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wiadomości kryminalne i wypadki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sukcesy sportowców."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ogłoszenia o pracę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-por",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Został zatrzymany przez policję.” Co wybierasz?",
+  "explanation": "Wykonawca: por.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Fue detenido por la policía."
+      },
+      {
+        "id": "opt-b",
+        "text": "Fue detenido para la policía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fue detenido de la policía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

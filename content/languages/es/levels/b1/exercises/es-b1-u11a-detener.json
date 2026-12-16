@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-detener",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy La policía detuvo al ladrón?",
+  "explanation": "Detener.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Policja zatrzymała złodzieja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Policja przestała szukać złodzieja."
+      },
+      {
+        "id": "opt-c",
+        "text": "Policja zgubiła złodzieja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

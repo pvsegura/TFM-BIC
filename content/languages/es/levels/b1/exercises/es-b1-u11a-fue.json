@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-fue",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "„Muzeum zostało otwarte w 1900 roku.” Co wybierasz?",
+  "explanation": "Ser w indefinido + abierto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El museo fue abierto en 1900."
+      },
+      {
+        "id": "opt-b",
+        "text": "El museo fue abrido en 1900."
+      },
+      {
+        "id": "opt-c",
+        "text": "El museo estuvo abierta en 1900."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

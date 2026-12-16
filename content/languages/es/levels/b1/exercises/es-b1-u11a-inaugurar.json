@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-inaugurar",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy inaugurar un hospital?",
+  "explanation": "Inauguración.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uroczyście otworzyć szpital."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zamknąć szpital."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wyremontować szpital."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

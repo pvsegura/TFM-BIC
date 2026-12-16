@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-sera",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Biblioteka zostanie otwarta w maju.” Co wybierasz?",
+  "explanation": "Ser w futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La biblioteca será inaugurada en mayo."
+      },
+      {
+        "id": "opt-b",
+        "text": "La biblioteca será inaugurado en mayo."
+      },
+      {
+        "id": "opt-c",
+        "text": "La biblioteca estará inaugurando en mayo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

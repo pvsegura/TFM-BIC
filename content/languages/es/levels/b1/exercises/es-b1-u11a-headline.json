@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-headline",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Który nagłówek jest w typowym stylu prasowym?",
+  "explanation": "Bez ser, imiesłów na początku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Detenido un hombre en Sevilla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un hombre ha estado detenido Sevilla."
+      },
+      {
+        "id": "opt-c",
+        "text": "Detener hombre Sevilla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-listen-painting",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie znaleziono skradziony obraz?",
+  "explanation": "Ha sido encontrado esta mañana…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W taksówce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na przystanku autobusowym."
+      },
+      {
+        "id": "opt-c",
+        "text": "W muzeum."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-to-passive",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 29,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zamień na stronę bierną: La policía detuvo al sospechoso.",
+  "explanation": "El sospechoso fue… por…",
+  "configuration": {
+    "acceptedAnswers": ["El sospechoso fue detenido por la policía."],
+    "caseSensitive": false
+  }
+}

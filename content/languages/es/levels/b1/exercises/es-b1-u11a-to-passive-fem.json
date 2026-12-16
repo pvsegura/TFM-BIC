@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11a-to-passive-fem",
+  "lessonId": "es-b1-unit-11-news",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zamień na stronę bierną: La alcaldesa inauguró la biblioteca.",
+  "explanation": "La biblioteca fue… por…",
+  "configuration": {
+    "acceptedAnswers": ["La biblioteca fue inaugurada por la alcaldesa."],
+    "caseSensitive": false
+  }
+}
