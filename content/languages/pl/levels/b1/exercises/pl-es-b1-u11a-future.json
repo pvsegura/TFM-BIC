@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-future",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«La biblioteca será inaugurada en mayo.» ¿Qué eliges?",
+  "explanation": "Zostanie + participio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Biblioteka zostanie otwarta w maju."
+      },
+      {
+        "id": "opt-b",
+        "text": "Biblioteka zostanie otwarty w maju."
+      },
+      {
+        "id": "opt-c",
+        "text": "Biblioteka będzie zostać otwarta w maju."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

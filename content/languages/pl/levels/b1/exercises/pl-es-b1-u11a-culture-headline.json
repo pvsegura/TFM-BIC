@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-culture-headline",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Un titular dice: Otwarto most. ¿Qué ha pasado?",
+  "explanation": "-no / -to.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Han inaugurado un puente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Van a cerrar un puente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un puente se ha caído."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

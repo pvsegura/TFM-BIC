@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-listen-joke",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué se ríe Lucía de la última frase de Tomek?",
+  "explanation": "Nikt tak nie mówi w domu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque en casa nadie usa la pasiva con zostać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque Tomek no sabe cocinar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque se ha equivocado de participio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

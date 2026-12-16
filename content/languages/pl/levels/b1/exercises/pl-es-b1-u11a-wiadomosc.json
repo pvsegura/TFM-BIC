@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-wiadomosc",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Wyślij mi wiadomość?",
+  "explanation": "Wiadomość: también un mensaje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mándame un mensaje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ponme las noticias."
+      },
+      {
+        "id": "opt-c",
+        "text": "Léeme el periódico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-listen-carmen",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién es la cocinera de la foto?",
+  "explanation": "Przecież to Carmen!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una amiga de Lucía de Valencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "La hermana de Tomek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una vecina de Cracovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

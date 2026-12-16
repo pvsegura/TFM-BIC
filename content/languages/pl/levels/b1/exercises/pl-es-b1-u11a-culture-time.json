@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-culture-time",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿A qué hora suelen empezar los informativos principales en Polonia?",
+  "explanation": "Hora de la cena polaca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hacia las siete de la tarde."
+      },
+      {
+        "id": "opt-b",
+        "text": "A las nueve de la noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "A las tres de la tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

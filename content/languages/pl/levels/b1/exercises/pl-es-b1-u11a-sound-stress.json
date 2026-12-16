@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-sound-stress",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en zatrzymano?",
+  "explanation": "Penúltima sílaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "za-trzy-MA-no"
+      },
+      {
+        "id": "opt-b",
+        "text": "ZA-trzy-ma-no"
+      },
+      {
+        "id": "opt-c",
+        "text": "za-TRZY-ma-no"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

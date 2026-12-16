@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-zatrzymac",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Policja zatrzymała złodzieja?",
+  "explanation": "Zatrzymać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La policía detuvo al ladrón."
+      },
+      {
+        "id": "opt-b",
+        "text": "La policía dejó de buscar al ladrón."
+      },
+      {
+        "id": "opt-c",
+        "text": "La policía perdió al ladrón."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

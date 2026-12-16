@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-listen-thief",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde detuvieron al sospechoso?",
+  "explanation": "Podejrzanego zatrzymano…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En una parada de tranvía."
+      },
+      {
+        "id": "opt-b",
+        "text": "En un taxi."
+      },
+      {
+        "id": "opt-c",
+        "text": "En su casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

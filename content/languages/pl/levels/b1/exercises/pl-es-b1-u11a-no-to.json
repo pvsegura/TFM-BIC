@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-no-to",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Detuvieron al sospechoso» en estilo de noticia. ¿Qué eliges?",
+  "explanation": "-no / -to + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zatrzymano podejrzanego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zatrzymano podejrzany."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zatrzymana podejrzanego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

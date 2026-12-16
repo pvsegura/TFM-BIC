@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-personal",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Los ladrones fueron detenidos.» ¿Qué eliges?",
+  "explanation": "Personas masculinas en plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Złodzieje zostali zatrzymani."
+      },
+      {
+        "id": "opt-b",
+        "text": "Złodzieje zostały zatrzymane."
+      },
+      {
+        "id": "opt-c",
+        "text": "Złodzieje został zatrzymany."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

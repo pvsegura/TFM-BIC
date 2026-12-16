@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-krasc",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Cuál es el verbo de kradzież?",
+  "explanation": "Robar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "kraść / ukraść"
+      },
+      {
+        "id": "opt-b",
+        "text": "kradzić / skradzić"
+      },
+      {
+        "id": "opt-c",
+        "text": "krzyczeć / krzyknąć"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

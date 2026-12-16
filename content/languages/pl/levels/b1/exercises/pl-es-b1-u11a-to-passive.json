@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-to-passive",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 240,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Pásalo a pasiva con zostać: Policja zatrzymała podejrzanego.",
+  "explanation": "Podejrzany został… przez…",
+  "configuration": {
+    "acceptedAnswers": ["Podejrzany został zatrzymany przez policję."],
+    "caseSensitive": false
+  }
+}

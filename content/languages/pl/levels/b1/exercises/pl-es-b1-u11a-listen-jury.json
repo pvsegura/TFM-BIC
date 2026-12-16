@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-listen-jury",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién eligió la paella de Carmen?",
+  "explanation": "Przez jury…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un jurado de cinco chefs."
+      },
+      {
+        "id": "opt-b",
+        "text": "Los lectores del periódico."
+      },
+      {
+        "id": "opt-c",
+        "text": "El alcalde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

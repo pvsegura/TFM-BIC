@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11a-state",
+  "lessonId": "pl-es-b1-unit-11-news",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«La tienda está cerrada los domingos» (estado). ¿Qué eliges?",
+  "explanation": "Estado: być.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sklep jest zamknięty w niedziele."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sklep został zamknięty w niedziele."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sklep zamknięto w niedziele zawsze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
