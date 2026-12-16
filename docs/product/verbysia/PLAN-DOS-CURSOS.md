@@ -154,6 +154,16 @@ precios en Stripe y poner sus ids en el panel; el administrador elige el curso a
 - 100 irregulares + 300 regulares en `content/languages/pl/verbs/`, traducidos al español.
 - Los verbos españoles se quedan, solo en el curso de español para polacos.
 
+**Hecho (2026-12-16).** Motor en `infrastructure/verbs/conjugate-pl.mts` (presente, pasado por género, futuro
+compuesto y simple, condicional, imperativo, participios), transcripción en `pronounce-pl.mts` (sonorización,
+nasales, acento en la penúltima y en la antepenúltima con -libyśmy, -liśmy), autocomprobación de formas y transcripciones conocidas en
+`check-engine-pl.mts` y lista de parejas en `verbs-pl.source.mts`; se regenera con
+`packages/data/node_modules/.bin/tsx infrastructure/verbs/generate-verbs-pl.mts` (`--list` para revisar las formas
+principales sin escribir). Salida: `pl-verbs-irregular.json` (100 parejas) y `pl-verbs-regular.json` (300). Cada
+verbo es una pareja imperfectivo / perfectivo con su tabla de cada aspecto y cuatro construcciones (chcę, muszę y mogę
+con el perfectivo; zaczynam con el imperfectivo). La página de verbos del curso polaco (`/es/aprender/verbs`) tiene
+enlace en el menú y textos propios.
+
 ### Fase 7: limpieza y verificación
 
 - Suite completa en verde sin `--no-verify`.

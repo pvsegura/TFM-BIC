@@ -67,11 +67,11 @@ export const study: Messages["study"] = {
     title: "Verbos",
     languageNav: "Idioma",
     intro: (language) =>
-      `Verbos irregulares y regulares${language ? ` — ${language}` : ""}: despliega un verbo para ver su conjugación completa en todos los tiempos, las perífrasis (estoy aprendiendo, voy corriendo) y la pronunciación.`,
+      `Verbos irregulares y regulares${language ? ` — ${language}` : ""}, en parejas de aspecto (imperfectivo / perfectivo): despliega un verbo para ver su conjugación completa, las construcciones con infinitivo (chcę, muszę, mogę, zaczynam) y la pronunciación.`,
     pronunciationNote:
-      "Pronunciación en transcripción fonética, variante de España (c, z = θ). La marca ˈ va delante de la sílaba tónica.",
+      "Pronunciación en transcripción fonética del polaco estándar. La marca ˈ va delante de la sílaba tónica. En el pasado y el condicional, las formas masculina, femenina y neutra van separadas por «/».",
     search: "Buscar verbo",
-    searchPlaceholder: "p. ej. hacer, robić, ir",
+    searchPlaceholder: "p. ej. robić, hacer, iść",
     all: "Todos",
     shown: (shown, total) => `Mostrando ${shown} de ${total}`,
     loading: "Cargando verbos…",
@@ -84,10 +84,10 @@ export const study: Messages["study"] = {
     person: "Persona",
     form: "Forma",
     pronunciation: "Pronunciación",
-    constructions: "Perífrasis verbales",
+    constructions: "Construcciones con infinitivo",
     constructionsNote:
-      "Ejemplos en primera persona (yo): el verbo auxiliar se conjuga como siempre.",
-    pattern: "Perífrasis",
+      "Ejemplos en primera persona (ja): el primer verbo se conjuga como siempre. Con chcę, muszę y mogę va el perfectivo; con zaczynam, el imperfectivo.",
+    pattern: "Construcción",
     example: "Ejemplo",
     meaning: "Significado",
   },

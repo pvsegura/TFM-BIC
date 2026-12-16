@@ -68,7 +68,7 @@ export function VideosPage() {
     <div className="mx-auto max-w-5xl py-8">
       <h1 className="font-display text-3xl font-bold tracking-tight">{t.title}</h1>
       <p className="mt-2 max-w-2xl text-primary/75 dark:text-surface/75">
-        {t.intro(language?.name ?? null)}
+        {t.intro(m.learn.languageNames[languageCode] ?? language?.name ?? null)}
       </p>
       {media.isSuccess && !loading ? (
         <p className="mt-1 text-sm text-primary/65 dark:text-surface/65">

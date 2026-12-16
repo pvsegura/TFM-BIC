@@ -86,7 +86,7 @@ describe("loadVerbTables", () => {
 });
 
 describe("the shipped verb tables", () => {
-  it("are valid: 100 irregular and 300 regular verbs, every form with its pronunciation", async () => {
+  it("are valid: 100 irregular and 300 regular verbs per course, every form with its pronunciation", async () => {
     const catalog = await loadContentCatalog(DEFAULT_CONTENT_ROOT);
     if (!catalog.ok) throw new Error("shipped catalog is invalid");
     const result = await loadVerbTables(DEFAULT_CONTENT_ROOT, catalog.catalog);
@@ -94,7 +94,12 @@ describe("the shipped verb tables", () => {
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     const counts = Object.fromEntries(result.tables.map((t) => [t.id, t.verbs.length]));
-    expect(counts).toEqual({ "es-verbs-irregular": 100, "es-verbs-regular": 300 });
+    expect(counts).toEqual({
+      "es-verbs-irregular": 100,
+      "es-verbs-regular": 300,
+      "pl-verbs-irregular": 100,
+      "pl-verbs-regular": 300,
+    });
     const pronunciations = result.tables.flatMap((table) =>
       table.verbs.flatMap((verb) =>
         Object.values(verb.tenses).flatMap((row) => row.flatMap((form) => (form ? [form[1]] : []))),

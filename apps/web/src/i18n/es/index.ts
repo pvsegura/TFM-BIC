@@ -65,6 +65,7 @@ export const es: Messages = {
       { to: "/es/aprender/memory", label: "Entrenador de memoria" },
       { to: "/es/aprender/vocabulary", label: "Vocabulario" },
       { to: "/es/aprender/grammar", label: "Gramática" },
+      { to: "/es/aprender/verbs", label: "Verbos" },
       { to: "/es/aprender/coach", label: "Asistente IA" },
       { to: "/achievements", label: "Logros" },
     ],
