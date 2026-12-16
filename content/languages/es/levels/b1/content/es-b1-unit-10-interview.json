@@ -11,10 +11,19 @@
   "title": "Jednostka 10A. ¿Cuánto tiempo hace que…? — rozmowa o pracę",
   "description": "Przechodzisz rozmowę o pracę i mówisz, od jak dawna coś robisz: Hace dos años que vivo en Madrid, Vivo aquí desde hace dos años, Llevo tres años trabajando en turismo, Acabo de terminar un curso. Odróżniasz hace dos años (temu) od desde hace dos años (od).",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La entrevista" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La entrevista"
+    },
     {
       "type": "explanation",
       "text": "Ola ma rozmowę o pracę w biurze podróży, które szuka kogoś do obsługi klientów z Polski. Rozmowę prowadzi pani Moreno. Za pierwszym razem posłuchaj, jakie doświadczenie ma Ola. Za drugim zapisz wszystkie zdania o czasie: hace… que, desde hace, llevo… Za trzecim: co znaczy acabo de?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u10-interview.png",
+      "alt": "Rozmowa o pracę w jasnym biurze podróży: młoda kobieta w granatowej marynarce uśmiecha się do rekruterki w okularach, która trzyma jej CV; na ścianie plakaty z hiszpańskimi plażami."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Trabajo y experiencia" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Trabajo y experiencia"
+    },
     {
       "type": "table",
       "caption": "Rozmowa o pracę",
@@ -127,7 +140,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PUESTO to stanowisko: el puesto de recepcionista. VACANTE to wolne miejsce pracy. SUELDO i SALARIO to pensja, a hiszpańskie ogłoszenia często podają ją rocznie i brutto: 24.000 € brutto anuales. CONTRATO INDEFINIDO to marzenie wielu Hiszpanów: umowa na czas nieokreślony. I uwaga: „konkurs” na stanowisko w urzędzie to oposición."
     },
-    { "type": "section", "phase": "structure", "title": "Hace… que, desde hace, llevar" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Hace… que, desde hace, llevar"
+    },
     {
       "type": "explanation",
       "text": "Gdy coś zaczęło się w przeszłości i trwa do dziś, po hiszpańsku, tak jak po polsku, używasz czasu teraźniejszego. Masz trzy sposoby, żeby powiedzieć „od dwóch lat mieszkam w Madrycie”: Hace dos años que vivo en Madrid. Vivo en Madrid desde hace dos años. Llevo dos años viviendo en Madrid (llevar + czas + gerundio). Pytasz: ¿Cuánto tiempo hace que…? albo ¿Cuánto tiempo llevas…?"
@@ -180,7 +197,11 @@
       "right": "Acabo de terminar el curso.",
       "explanation": "Acabar de wymaga przyimka de. To najprostszy i najbardziej naturalny sposób, żeby powiedzieć „właśnie coś zrobiłem”."
     },
-    { "type": "section", "phase": "sound", "title": "Llevo_un año: sinalefa" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Llevo_un año: sinalefa"
+    },
     {
       "type": "explanation",
       "text": "W zdaniach o czasie słowa się zlewają. Gdy jedno słowo kończy się samogłoską, a następne zaczyna samogłoską, Hiszpanie łączą je w jedną sylabę. To sinalefa: llevo_un año [lle-VOU-NA-ño], acabo_de_entrar [a-KA-bo-DEN-trar], hace_un año [a-THEU-NA-ño, th jak angielskie th]. Nie rób pauzy między słowami: brzmi to bardziej naturalnie i płynnie."
@@ -196,7 +217,11 @@
         ["Trabajo en equipo.", "[tra-ba-choe-ne-KI-po]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Buscar trabajo en España" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Buscar trabajo en España"
+    },
     {
       "type": "reading",
       "title": "Diez años en diez minutos",
@@ -217,7 +242,11 @@
         "Ogłoszenia o pracę mają skróty: jornada completa (pełny etat), media jornada (pół etatu), incorporación inmediata (praca od zaraz)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: przygotuj się do rozmowy" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: przygotuj się do rozmowy"
+    },
     {
       "type": "mission",
       "title": "¿Cuánto tiempo lleva…?",
@@ -236,7 +265,10 @@
           "text": "Hace dos años que vivo en Madrid.",
           "translation": "Od dwóch lat mieszkam w Madrycie."
         },
-        { "text": "Trabajo aquí desde hace un año.", "translation": "Pracuję tu od roku." },
+        {
+          "text": "Trabajo aquí desde hace un año.",
+          "translation": "Pracuję tu od roku."
+        },
         {
           "text": "Llevo tres años trabajando en turismo.",
           "translation": "Od trzech lat pracuję w turystyce."
@@ -249,12 +281,18 @@
           "text": "Llegué a España hace dos años.",
           "translation": "Przyjechałam do Hiszpanii dwa lata temu."
         },
-        { "text": "Acabo de terminar un curso.", "translation": "Właśnie skończyłam kurs." },
+        {
+          "text": "Acabo de terminar un curso.",
+          "translation": "Właśnie skończyłam kurs."
+        },
         {
           "text": "¿Cuánto tiempo lleva usted en el puesto?",
           "translation": "Od jak dawna pracuje pan na tym stanowisku?"
         },
-        { "text": "¿Cuándo puede empezar?", "translation": "Kiedy może pan / pani zacząć?" }
+        {
+          "text": "¿Cuándo puede empezar?",
+          "translation": "Kiedy może pan / pani zacząć?"
+        }
       ],
       "canDo": [
         "mówić, od jak dawna coś robię: hace… que, desde hace, llevar + gerundio",

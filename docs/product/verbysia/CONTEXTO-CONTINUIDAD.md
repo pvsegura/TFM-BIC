@@ -482,7 +482,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     y `pl-es-b1-unit-10-interview` (order 1100; od + genitivo con presente, temu detrás, przez + periodo cerrado;
     aspecto proceso / resultado con prefijos na-, prze-, z-; właśnie + perfectivo; etat, umowa o pracę / zlecenie,
     sueldo mensual, na rękę; rz ensordecida tras consonante), 37 / 37.
-    SIN bloque de imagen hasta que llegue `b1-u10-interview.png` (prompt en b1-unit-10a.mjs), compartida por los dos cursos.
+    Foto `b1-u10-interview.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
   - Siguiente: unidad 10B (perífrasis dejar de, volver a, seguir + gerundio, empezar a, ponerse a; pl przestać,
     zacząć, dalej / nadal, znowu, participios en -ąc).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
