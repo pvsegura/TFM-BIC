@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-gap-past-future",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Lucía cuenta: „Byłem w Walencji.” „Zadzwonię.” „Pojadę tam latem.”",
+  "explanation": "Pasado sigue pasado; futuro sigue futuro.",
+  "configuration": {
+    "text": "Powiedział, że ___ w Walencji, że ___ i że ___ tam latem.",
+    "gaps": [
+      {
+        "accepted": ["był"]
+      },
+      {
+        "accepted": ["zadzwoni"]
+      },
+      {
+        "accepted": ["pojedzie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

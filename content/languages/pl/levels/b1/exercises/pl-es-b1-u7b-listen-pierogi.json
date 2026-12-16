@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-listen-pierogi",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué preguntó Bartek primero?",
+  "explanation": "Zapytał mnie, czy lubię pierogi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si a Lucía le gustaban los pierogi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dónde trabajaba Lucía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si Lucía tenía novio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-listen-job",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué contó Bartek de su trabajo?",
+  "explanation": "Powiedział, że pracuje w banku, ale ma dość i chce otworzyć piekarnię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que trabaja en un banco, pero quiere abrir una panadería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que es panadero en Valencia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que busca trabajo en un banco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

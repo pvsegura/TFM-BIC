@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-culture-flowers",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Vas a una primera cita en Polonia con flores. ¿Qué ramo es más seguro?",
+  "explanation": "Número impar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres rosas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuatro rosas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Seis rosas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

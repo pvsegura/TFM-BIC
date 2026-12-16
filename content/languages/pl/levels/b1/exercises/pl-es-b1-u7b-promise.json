@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-promise",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«Prometió que me llamaría al día siguiente.» ¿Qué eliges?",
+  "explanation": "Zadzwoni (futuro) + następnego dnia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Obiecał, że zadzwoni następnego dnia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Obiecał, że zadzwoniłby następnego dnia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Obiecał, że zadzwoni jutro wczoraj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

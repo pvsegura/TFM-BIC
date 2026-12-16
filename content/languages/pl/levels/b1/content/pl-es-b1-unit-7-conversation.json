@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "lesson",
+  "status": "published",
+  "order": 1075,
+  "unit": 7,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 7B. Zapytał, czy… — contar una conversación",
+  "description": "Cuentas lo que alguien dijo y preguntó en el pasado: powiedział, że pracuje w banku; zapytał, czy lubię pierogi; obiecał, że zadzwoni. En polaco el tiempo no cambia. Cambias hoy, mañana y aquí por tamtego dnia, następnego dnia y tam.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "¿Qué tal la cita?" },
+    {
+      "type": "explanation",
+      "text": "Lucía, una chica de Valencia que vive en Cracovia, tuvo ayer su primera cita con Bartek. Hoy sus amigos Kasia y Tomek quieren saberlo todo. Primera escucha: ¿qué sabemos de Bartek? Segunda: anota las frases con powiedział, że y zapytał, czy. Tercera: compara. Bartek dijo «pracuję w banku» y Lucía cuenta «powiedział, że pracuje w banku». ¿Ha cambiado el tiempo verbal? En español diríamos «trabajaba»."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Kasia",
+          "text": "No i jak było na randce z Bartkiem? Opowiadaj wszystko!",
+          "translation": "¿Y qué tal la cita con Bartek? ¡Cuéntalo todo!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Bardzo fajnie. Najpierw zapytał mnie, czy lubię pierogi, a ja powiedziałam, że je uwielbiam.",
+          "translation": "Muy bien. Primero me preguntó si me gustaban los pierogi y yo le dije que me encantaban."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Dobry początek. A co ci o sobie opowiedział?",
+          "translation": "Buen comienzo. ¿Y qué te contó de él?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Powiedział, że pracuje w banku, ale ma dość i chce otworzyć piekarnię.",
+          "translation": "Me dijo que trabajaba en un banco, pero que estaba harto y que quería abrir una panadería."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "No jasne, dlatego pytał o pierogi.",
+          "translation": "Claro, por eso te preguntó por los pierogi."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Potem zapytał, kiedy przyjechałam do Polski. Powiedziałam, że dwa lata temu i że na początku nie rozumiałam ani słowa.",
+          "translation": "Luego me preguntó cuándo había llegado a Polonia. Le dije que hacía dos años y que al principio no entendía ni una palabra."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "A on był kiedyś w Hiszpanii?",
+          "translation": "¿Y él ha estado alguna vez en España?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Powiedział, że był raz w Walencji i że bardzo mu się podobało. I że latem tam pojedzie jeszcze raz.",
+          "translation": "Me dijo que había estado una vez en Valencia y que le había encantado. Y que en verano iba a volver."
+        },
+        { "speaker": "Tomek", "text": "Z tobą?", "translation": "¿Contigo?" },
+        {
+          "speaker": "Lucía",
+          "text": "Tego nie powiedział! No… powiedział, że może.",
+          "translation": "¡No dijo eso! Bueno… dijo que a lo mejor."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "A jak skończył się wieczór?",
+          "translation": "¿Y cómo terminó la noche?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Obiecał, że zadzwoni następnego dnia. Czyli dziś. I nie zadzwonił.",
+          "translation": "Me prometió que me llamaría al día siguiente. Es decir, hoy. Y no ha llamado."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Chwileczkę… Bartek? Wysoki, w okularach, pracuje w banku na rogu?",
+          "translation": "Un momento… ¿Bartek? ¿Alto, con gafas, que trabaja en el banco de la esquina?"
+        },
+        { "speaker": "Lucía", "text": "Tak… Znasz go?", "translation": "Sí… ¿Lo conoces?" },
+        {
+          "speaker": "Tomek",
+          "text": "To mój kuzyn. Dzwonił do mnie dziś rano. Powiedział, że poprzedniego dnia poznał wspaniałą Hiszpankę.",
+          "translation": "Es mi primo. Me ha llamado esta mañana. Me dijo que el día anterior había conocido a una española maravillosa."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Serio? I co jeszcze ci powiedział?",
+          "translation": "¿En serio? ¿Y qué más te dijo?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Zapytał, czy lepiej zadzwonić dziś, czy poczekać jeden dzień. A ja mu powiedziałem, żeby dzwonił od razu.",
+          "translation": "Me preguntó si era mejor llamar hoy o esperar un día. Y yo le dije que llamara ya."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dzwoni! To on! Co mam robić?",
+          "translation": "¡Me está llamando! ¡Es él! ¿Qué hago?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "No odbierz. A potem opowiesz nam wszystko jeszcze raz.",
+          "translation": "Pues contesta. Y luego nos lo cuentas todo otra vez."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Citas y conversaciones" },
+    {
+      "type": "table",
+      "caption": "Verbos para contar una conversación",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["powiedział / powiedziała, że…", "dijo que…"],
+        ["zapytał mnie, czy… / kiedy… / co…", "me preguntó si… / cuándo… / qué…"],
+        ["opowiedział mi, że… / o + locativo", "me contó que… / me habló de…"],
+        ["odpowiedziałam, że…", "le contesté que…"],
+        ["wyjaśnił, że…", "me explicó que…"],
+        ["obiecał, że…", "me prometió que…"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Citas y relaciones",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["randka / umówić się na randkę", "cita / quedar para una cita"],
+        ["poznać kogoś", "conocer a alguien (por primera vez)"],
+        ["chodzić z kimś", "salir con alguien (ser pareja)"],
+        ["mieć dość + genitivo", "estar harto de…"],
+        ["płacić na pół", "pagar a medias"],
+        ["kuzyn / kuzynka", "primo / prima"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Relaciona y recuerda — POZNAĆ es conocer a alguien por primera vez: Poznałam go wczoraj. ZNAĆ es conocer a alguien que ya conoces: Znasz go? CHODZIĆ Z KIMŚ, literalmente «andar con alguien», significa salir con alguien, ser pareja: Lucía chodzi z Bartkiem. Y RANDKA es solo la cita romántica. Para el médico se dice wizyta."
+    },
+    { "type": "section", "phase": "structure", "title": "Powiedział, że pracuje…" },
+    {
+      "type": "explanation",
+      "text": "Una buena noticia: en polaco, al contar una conversación pasada, el tiempo verbal NO cambia. Se queda el que usó la persona. «Pracuję w banku» → Powiedział, że pracuje w banku. «Byłem w Walencji» → Powiedział, że był w Walencji. «Zadzwonię» → Obiecał, że zadzwoni. Solo cambian, como en la unidad 7A, las personas, los pronombres y los posesivos. Y cambia la forma del verbo introductor: powiedział (él), powiedziała (ella)."
+    },
+    {
+      "type": "table",
+      "caption": "Lo que dijo y cómo lo cuentas",
+      "columns": ["Bartek dice", "Lucía cuenta", "Español"],
+      "rows": [
+        [
+          "„Pracuję w banku.”",
+          "Powiedział, że pracuje w banku.",
+          "Dijo que trabajaba en un banco."
+        ],
+        [
+          "„Byłem w Walencji.”",
+          "Powiedział, że był w Walencji.",
+          "Dijo que había estado en Valencia."
+        ],
+        [
+          "„Zadzwonię jutro.”",
+          "Obiecał, że zadzwoni następnego dnia.",
+          "Prometió que llamaría al día siguiente."
+        ],
+        [
+          "„Lubisz pierogi?”",
+          "Zapytał, czy lubię pierogi.",
+          "Me preguntó si me gustaban los pierogi."
+        ],
+        [
+          "„Kiedy przyjechałaś?”",
+          "Zapytał, kiedy przyjechałam.",
+          "Me preguntó cuándo había llegado."
+        ]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Me dijo que trabajaba en un banco. / Me dijo que me llamaría.",
+      "target": "Powiedział, że pracuje w banku. / Powiedział, że zadzwoni.",
+      "note": "El español mueve el tiempo hacia atrás (trabajaba, llamaría). El polaco conserva el del original (pracuje, zadzwoni). Traduce lo que la persona dijo, no lo que diría un español."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Powiedział, że pracował w banku. (queriendo decir «que trabajaba», hoy)",
+      "right": "Powiedział, że pracuje w banku.",
+      "explanation": "Si cambias el tiempo como en español, cambias el mensaje: pracował w banku significa que trabajó allí antes y ya no. Lo mismo con zadzwoniłby: suena a «llamaría si pudiera», no a una promesa."
+    },
+    {
+      "type": "explanation",
+      "text": "Las preguntas funcionan como en la 7A: czy para las de sí o no y la palabra interrogativa para las demás. Zapytał, czy lubię pierogi. Zapytał, gdzie mieszkam. Ojo: pytać / zapytać lleva a la persona en acusativo y el tema con o + acusativo: Zapytał MNIE O pracę, me preguntó por el trabajo. Las peticiones pasadas son fáciles: żeby + pasado, igual que en presente. Powiedziałem mu, żeby dzwonił od razu."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Zapytał mi, czy lubię pierogi. / Zapytał się o mnie, czy…",
+      "right": "Zapytał mnie, czy lubię pierogi.",
+      "explanation": "Pytać se construye con acusativo: pytać kogo? → mnie, cię, go, ją. No con dativo, como «me» en español. Zapytał o mnie significa «preguntó por mí» (por cómo estoy)."
+    },
+    {
+      "type": "explanation",
+      "text": "Lo que sí cambia, como en español, son las palabras de tiempo y lugar, porque miras desde otro día: dziś → tamtego dnia, jutro → następnego dnia, wczoraj → poprzedniego dnia, tutaj → tam, ten → tamten. «Zadzwonię jutro» → Obiecał, że zadzwoni następnego dnia. Si lo cuentas el mismo día, puedes dejarlas: Powiedział rano, że zadzwoni dziś."
+    },
+    {
+      "type": "table",
+      "caption": "Palabras de tiempo y lugar",
+      "columns": ["En la conversación", "Al contarla", "Español"],
+      "rows": [
+        ["dziś", "tamtego dnia", "aquel día"],
+        ["jutro", "następnego dnia", "al día siguiente"],
+        ["wczoraj", "poprzedniego dnia", "el día anterior"],
+        ["tutaj", "tam", "allí"],
+        ["w ten weekend", "w tamten weekend", "aquel fin de semana"]
+      ]
+    },
+    { "type": "section", "phase": "sound", "title": "Powiedział, powiedziała" },
+    {
+      "type": "explanation",
+      "text": "Al contar conversaciones repites mucho powiedział y zapytał. La Ł suena como la w inglesa de «water»: powiedział [po-VIE-dzhaw]. En femenino se añade una sílaba y el acento se mueve: powiedziała [po-vie-DZHA-wa], zapytała [za-py-TA-wa]. En plural con -liśmy / -łyśmy, la norma pone el acento en la antepenúltima: powiedzieliśmy [po-vie-DZHE-li-shmy], aunque muchos polacos lo dicen en la penúltima."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Polaco", "Suena más o menos"],
+      "rows": [
+        ["powiedział", "[po-VIE-dzhaw]"],
+        ["powiedziała", "[po-vie-DZHA-wa]"],
+        ["zapytał", "[za-PY-taw]"],
+        ["zapytała", "[za-py-TA-wa]"],
+        ["obiecał, że zadzwoni", "[o-BIE-tsaw zhe za-DZVO-ñi]"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Una cita en Polonia" },
+    {
+      "type": "reading",
+      "title": "Pierwsza randka moich dziadków",
+      "paragraphs": [
+        "Moja babcia często opowiada, jak poznała dziadka. Było to w 1970 roku, w pociągu z Krakowa do Zakopanego. Ona miała dziewiętnaście lat, a on dwadzieścia dwa.",
+        "Dziadek wszedł do przedziału i zapytał, czy to miejsce jest wolne. Babcia odpowiedziała, że tak. Potem zapytał, dokąd jedzie. Powiedziała, że jedzie do cioci na tydzień. On powiedział, że on też jedzie w góry, ale sam, bo jego koledzy nie mieli czasu.",
+        "Rozmawiali przez całą drogę. W Zakopanem dziadek zapytał, czy może do niej napisać. Babcia dała mu adres i pomyślała, że na pewno nie napisze.",
+        "Ale już następnego dnia u cioci był list. Dziadek napisał, że nie może przestać o niej myśleć, i zapytał, czy pójdzie z nim w niedzielę na Gubałówkę. Poszła. Są małżeństwem od pięćdziesięciu czterech lat, a babcia do dziś ma wszystkie jego listy."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Qué conviene saber",
+      "paragraphs": [
+        "Para quedar con amigos se dice umówić się: Umówimy się w piątek? La palabra randka es solo para citas románticas.",
+        "En Polonia se suelen regalar flores en número impar: tres o cinco rosas. Para mucha gente, sobre todo mayor, los números pares se asocian a los funerales.",
+        "Sobre quién paga no hay una regla fija. Tradicionalmente invitaba el hombre en la primera cita, pero hoy muchas parejas pagan a medias (na pół) o se turnan. Lo más sencillo es hablarlo.",
+        "Al saludarse, los amigos polacos se dan uno o tres besos en la mejilla, según la región y la familia, o simplemente se abrazan. Los hombres suelen darse la mano."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: cuenta la conversación" },
+    {
+      "type": "mission",
+      "title": "I wtedy powiedział…",
+      "steps": [
+        "Piensa en una conversación interesante: con alguien nuevo, con tu jefe, con un vecino, con alguien en el tren.",
+        "Escribe cinco frases tal como se dijeron: dos afirmaciones, dos preguntas y una promesa.",
+        "Cuenta la conversación: powiedział(a), że…, zapytał(a), czy…, zapytał(a), gdzie / kiedy…, obiecał(a), że…",
+        "Comprueba que NO has cambiado el tiempo verbal y que has cambiado personas y posesivos.",
+        "Cambia las palabras de tiempo: jutro → następnego dnia, wczoraj → poprzedniego dnia. Grábate cuidando la ł de powiedział."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Powiedział, że pracuje w banku.",
+          "translation": "Me dijo que trabajaba en un banco."
+        },
+        {
+          "text": "Zapytał mnie, czy lubię pierogi.",
+          "translation": "Me preguntó si me gustaban los pierogi."
+        },
+        {
+          "text": "Powiedział, że był w Walencji.",
+          "translation": "Dijo que había estado en Valencia."
+        },
+        {
+          "text": "Obiecał, że zadzwoni następnego dnia.",
+          "translation": "Prometió que llamaría al día siguiente."
+        },
+        {
+          "text": "Zapytał, kiedy przyjechałam.",
+          "translation": "Me preguntó cuándo había llegado."
+        },
+        {
+          "text": "Powiedziałem mu, żeby dzwonił od razu.",
+          "translation": "Le dije que llamara ya."
+        },
+        { "text": "Umówimy się w piątek?", "translation": "¿Quedamos el viernes?" },
+        { "text": "Zapłacimy na pół.", "translation": "Pagamos a medias." }
+      ],
+      "canDo": [
+        "contar una conversación pasada: powiedział, że…, zapytał, czy…",
+        "mantener el tiempo verbal del original, al revés que en español",
+        "construir pytać con acusativo: zapytał mnie o…",
+        "cambiar las palabras de tiempo y lugar: jutro → następnego dnia",
+        "pronunciar powiedział / powiedziała con la ł",
+        "quedar, hablar de citas y de quién paga"
+      ]
+    }
+  ]
+}

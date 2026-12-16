@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-culture-umowic",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Quieres quedar con un amigo, sin romanticismo. ¿Qué dices?",
+  "explanation": "Umówić się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Umówimy się w piątek?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Randka w piątek?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Chodzimy w piątek?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

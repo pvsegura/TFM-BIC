@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-gap-questions",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Lucía cuenta las preguntas de Bartek: „Lubisz pierogi?” „Gdzie mieszkasz?” „Kiedy przyjechałaś?”",
+  "explanation": "Czy o la palabra interrogativa; la persona cambia a «yo».",
+  "configuration": {
+    "text": "Zapytał, ___ lubię pierogi, ___ mieszkam i ___ przyjechałam.",
+    "gaps": [
+      {
+        "accepted": ["czy"]
+      },
+      {
+        "accepted": ["gdzie"]
+      },
+      {
+        "accepted": ["kiedy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

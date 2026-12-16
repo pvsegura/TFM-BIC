@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-listen-advice",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le aconsejó Tomek a Bartek?",
+  "explanation": "Powiedziałem mu, żeby dzwonił od razu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que llamara enseguida."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que esperara un día."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que le mandara un SMS."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

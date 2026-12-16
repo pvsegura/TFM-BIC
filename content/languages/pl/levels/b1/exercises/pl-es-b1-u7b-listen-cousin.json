@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-listen-cousin",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién es Bartek para Tomek?",
+  "explanation": "To mój kuzyn.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Su primo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Su jefe."
+      },
+      {
+        "id": "opt-c",
+        "text": "Su vecino."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-no-shift",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Me dijo que trabajaba en un banco» (y sigue trabajando allí). ¿Qué eliges?",
+  "explanation": "En polaco el tiempo del original se queda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powiedział, że pracuje w banku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiedział, że pracował w banku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powiedział, że pracowałby w banku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-poznac",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "«La conocí ayer en una fiesta.» ¿Qué verbo usas?",
+  "explanation": "Primera vez: poznać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poznałem ją wczoraj na imprezie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Znałem ją wczoraj na imprezie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Spotykałem ją wczoraj na imprezie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

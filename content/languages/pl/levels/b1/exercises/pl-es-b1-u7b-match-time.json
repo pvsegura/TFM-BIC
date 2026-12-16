@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-match-time",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Une las palabras de la conversación con su forma al contarla.",
+  "explanation": "Miras desde otro día.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "dziś",
+        "right": "tamtego dnia"
+      },
+      {
+        "left": "jutro",
+        "right": "następnego dnia"
+      },
+      {
+        "left": "wczoraj",
+        "right": "poprzedniego dnia"
+      },
+      {
+        "left": "tutaj",
+        "right": "tam"
+      }
+    ]
+  }
+}

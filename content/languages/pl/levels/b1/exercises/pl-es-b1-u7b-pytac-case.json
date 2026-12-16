@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-pytac-case",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Me preguntó por el trabajo.» ¿Qué eliges?",
+  "explanation": "Pytać kogo (acusativo) o co (acusativo).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zapytał mnie o pracę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zapytał mi o pracę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zapytał mnie o pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

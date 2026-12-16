@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-sound-powiedziala",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde cae el acento en powiedziała?",
+  "explanation": "Penúltima sílaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "po-wie-DZIA-ła"
+      },
+      {
+        "id": "opt-b",
+        "text": "po-WIE-dzia-ła"
+      },
+      {
+        "id": "opt-c",
+        "text": "po-wie-dzia-ŁA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

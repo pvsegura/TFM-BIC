@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-gap-present",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Lucía cuenta lo que dijo Bartek: „Pracuję w banku.” „Mam dość.” „Chcę otworzyć piekarnię.”",
+  "explanation": "El tiempo no cambia; solo la persona.",
+  "configuration": {
+    "text": "Powiedział, że ___ w banku, że ___ dość i że ___ otworzyć piekarnię.",
+    "gaps": [
+      {
+        "accepted": ["pracuje"]
+      },
+      {
+        "accepted": ["ma"]
+      },
+      {
+        "accepted": ["chce"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

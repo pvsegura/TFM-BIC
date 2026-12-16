@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-request",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Le dije que llamara ya.» ¿Qué eliges?",
+  "explanation": "Petición: żeby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powiedziałem mu, żeby dzwonił od razu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiedziałem mu, że dzwoni od razu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powiedziałem mu, żeby dzwoni od razu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

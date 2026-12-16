@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-listen-promise",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué prometió Bartek al final de la noche?",
+  "explanation": "Obiecał, że zadzwoni następnego dnia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llamar al día siguiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir a buscarla por la mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Escribirle por la noche."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -430,7 +430,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-b1-unit-7-messages` (order 1070; mówi, że; pyta, czy / co; prosi, żebyś + pasado; kazać + inf.; przekazać,
     pozdrawiać / przekażę; wyjść za kogoś vs wyjść z psem; że, żeby, czy; głuchy telefon, pani en el colegio), 36 / 36.
     SIN bloque de imagen hasta que llegue `b1-u7-messages.png` (prompt en b1-unit-7a.mjs), compartida por los dos cursos.
-  - Siguiente: unidad 7B «Me preguntó si…» (estilo indirecto en pasado; pl el tiempo no cambia: powiedział, że jest).
+  - Unidad 7B escrita en los dos (al día siguiente de una primera cita, la protagonista cuenta la conversación; giro:
+    el chico es primo de un amigo y llama en ese momento): `es-b1-unit-7-conversation` (order 75, draft; me dijo que +
+    imperfecto, perfecto/indefinido → pluscuamperfecto, futuro → condicional, va a → iba a, me preguntó si / cuándo,
+    hoy → aquel día, mañana → al día siguiente; las peticiones en pasado se citan en directo porque que + imperfecto de
+    subjuntivo es B2; llamará / llamaría / llamaba; quedar, cita, invitar, dos besos; lectura de los abuelos) y
+    `pl-es-b1-unit-7-conversation` (order 1075; el tiempo NO cambia: powiedział, że pracuje; pracował cambia el sentido;
+    zapytał mnie o + acus.; żeby + pasado; jutro → następnego dnia; poznać / znać, chodzić z kimś, randka / wizyta;
+    ł y acento de powiedziała, -liśmy; flores en número impar, verificado con matiz «para mucha gente»), 36 / 36.
+    SIN bloque de imagen hasta que llegue `b1-u7-date.png` (prompt en b1-unit-7b.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 8A «Estimada señora:» (correos formales; para que + subjuntivo; pl registro oficial, sustantivos en -anie / -enie, w związku z).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

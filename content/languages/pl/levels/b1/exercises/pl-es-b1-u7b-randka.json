@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-randka",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "«Tengo cita con el médico.» ¿Qué dices?",
+  "explanation": "Randka es solo la cita romántica.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam wizytę u lekarza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mam randkę z lekarzem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam spotkanie na lekarza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

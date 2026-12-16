@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u7b-report-time",
+  "lessonId": "pl-es-b1-unit-7-conversation",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "published",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Cuenta, empezando por Powiedział, że: „Jutro jadę do Gdańska.”",
+  "explanation": "Jutro → następnego dnia.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Powiedział, że następnego dnia jedzie do Gdańska.",
+      "Powiedział, że jedzie do Gdańska następnego dnia."
+    ],
+    "caseSensitive": false
+  }
+}
