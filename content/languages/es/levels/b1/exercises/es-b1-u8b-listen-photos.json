@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-listen-photos",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Ola dołącza zdjęcia?",
+  "explanation": "Adjunta las fotos para que comprueben el daño.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby sklep sprawdził uszkodzenie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby pokazać nowe mieszkanie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby sprzedać kanapę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

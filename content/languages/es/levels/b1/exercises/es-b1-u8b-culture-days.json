@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-culture-days",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Ile dni masz zwykle w UE na odstąpienie od zakupu przez internet bez podawania powodu?",
+  "explanation": "Derecho de desistimiento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "14 dni od otrzymania towaru."
+      },
+      {
+        "id": "opt-b",
+        "text": "3 dni od zamówienia."
+      },
+      {
+        "id": "opt-c",
+        "text": "30 dni od zapłaty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

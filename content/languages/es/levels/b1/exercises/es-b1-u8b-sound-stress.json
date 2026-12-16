@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-sound-stress",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w habitaciones?",
+  "explanation": "Na tej samej sylabie co w habitación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ha-bi-ta-CIO-nes"
+      },
+      {
+        "id": "opt-b",
+        "text": "HA-bi-ta-cio-nes"
+      },
+      {
+        "id": "opt-c",
+        "text": "ha-bi-ta-cio-NES"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

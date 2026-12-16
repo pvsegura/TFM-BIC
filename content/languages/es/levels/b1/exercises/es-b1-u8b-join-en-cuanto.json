@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-join-en-cuanto",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 640,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 64,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Połącz zdania przez en cuanto: Recibo el dinero. Les escribo (w przyszłości).",
+  "explanation": "Recibo → reciba.",
+  "configuration": {
+    "acceptedAnswers": [
+      "En cuanto reciba el dinero, les escribo.",
+      "En cuanto reciba el dinero, les escribiré."
+    ],
+    "caseSensitive": false
+  }
+}

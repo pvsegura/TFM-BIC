@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-listen-armchair",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: pod jakim warunkiem Javier pożyczy Oli fotel?",
+  "explanation": "Con una condición: sin que comas nada encima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie będzie na nim nic jeść."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że odda go w piątek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że zapłaci za transport."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-listen-omic",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zrobić, jeśli sklep nie odpowie?",
+  "explanation": "Entonces vas a la OMIC, la oficina del consumidor del ayuntamiento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pójść do biura konsumenta w urzędzie miasta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Napisać na forum."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zatrzymać kanapę za darmo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

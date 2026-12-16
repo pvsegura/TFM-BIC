@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-listen-wants",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce Ola?",
+  "explanation": "Solicito que me cambien el sofá sin coste adicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nowej kanapy bez dodatkowych kosztów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zwrotu pieniędzy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rabatu na następne zakupy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

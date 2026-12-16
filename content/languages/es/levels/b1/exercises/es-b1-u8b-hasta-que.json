@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-hasta-que",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Nie zapłacę, dopóki nie wymienią mi kanapy.” Co wybierasz?",
+  "explanation": "Hasta que + subjuntivo, bez futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No pagaré hasta que me cambien el sofá."
+      },
+      {
+        "id": "opt-b",
+        "text": "No pagaré hasta que me cambiarán el sofá."
+      },
+      {
+        "id": "opt-c",
+        "text": "No pagaré hasta que me cambian el sofá."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

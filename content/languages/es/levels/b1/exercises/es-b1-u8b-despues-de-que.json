@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-despues-de-que",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "„Zapłacę po tym, jak przyniosą nową kanapę.” Co wybierasz?",
+  "explanation": "Después de que + subjuntivo przy przyszłości.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pagaré después de que traigan el sofá nuevo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pagaré después de que traerán el sofá nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pagaré después que traen el sofá nuevo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

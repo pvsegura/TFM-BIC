@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-translate-sheet",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Poproś w restauracji o formularz reklamacyjny, zaczynając od ¿Me da.",
+  "explanation": "Hoja de reclamaciones.",
+  "configuration": {
+    "acceptedAnswers": [
+      "¿Me da una hoja de reclamaciones?",
+      "¿Me da la hoja de reclamaciones?",
+      "¿Me da una hoja de reclamaciones, por favor?"
+    ],
+    "caseSensitive": false
+  }
+}

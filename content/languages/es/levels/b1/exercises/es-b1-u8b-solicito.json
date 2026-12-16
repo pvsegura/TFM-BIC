@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-solicito",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Wnoszę o zwrot pieniędzy.” Co wybierasz?",
+  "explanation": "Solicito que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solicito que me devuelvan el dinero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solicito que me devuelven el dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solicito que me devolverán el dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

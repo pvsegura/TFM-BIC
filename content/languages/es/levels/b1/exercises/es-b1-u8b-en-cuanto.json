@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-en-cuanto",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Jak tylko otrzymam odpowiedź, napiszę.” Co wybierasz?",
+  "explanation": "En cuanto + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En cuanto reciba la respuesta, les escribiré."
+      },
+      {
+        "id": "opt-b",
+        "text": "En cuanto recibiré la respuesta, les escribiré."
+      },
+      {
+        "id": "opt-c",
+        "text": "En cuanto recibo la respuesta, les escribiré."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

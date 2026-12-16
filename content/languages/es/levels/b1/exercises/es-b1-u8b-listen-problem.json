@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-listen-problem",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jest nie tak z kanapą?",
+  "explanation": "Llegó una semana tarde, y además tiene una mancha enorme.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyszła za późno i z plamą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest za mała."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ma zły kolor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

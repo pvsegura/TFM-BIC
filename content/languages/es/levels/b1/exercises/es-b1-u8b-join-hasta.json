@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-join-hasta",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 63,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Połącz zdania przez hasta que: No uso el sofá. Ustedes lo cambian (w przyszłości).",
+  "explanation": "Cambian → cambien.",
+  "configuration": {
+    "acceptedAnswers": [
+      "No uso el sofá hasta que lo cambien.",
+      "No voy a usar el sofá hasta que lo cambien.",
+      "No usaré el sofá hasta que lo cambien."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-recibo",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy el recibo?",
+  "explanation": "Nie „odbiór”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Paragon, pokwitowanie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Recepta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Recepcja w hotelu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

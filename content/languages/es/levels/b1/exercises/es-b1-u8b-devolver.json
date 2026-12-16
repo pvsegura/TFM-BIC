@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-devolver",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "„Chcę, żeby zwrócili mi pieniądze.” Jaki czasownik wybierasz?",
+  "explanation": "Devolver el dinero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quiero que me devuelvan el dinero."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero que me vuelvan el dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiero que me reclamen el dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-facts-tense",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Opisujesz fakty w reklamacji. Który czas jest najlepszy?",
+  "explanation": "Fakty z datami: pretérito indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 2 de diciembre compré el sofá y llegó el 16."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 2 de diciembre compraba el sofá y llegaba el 16."
+      },
+      {
+        "id": "opt-c",
+        "text": "El 2 de diciembre compraré el sofá y llegará el 16."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

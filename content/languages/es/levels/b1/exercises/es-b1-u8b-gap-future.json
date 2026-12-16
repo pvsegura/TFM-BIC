@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8b-gap-future",
+  "lessonId": "es-b1-unit-8-complaint",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikami llegar, cambiar, recibir (mówisz o przyszłości).",
+  "explanation": "Hasta que / en cuanto / cuando + subjuntivo.",
+  "configuration": {
+    "text": "En cuanto ___ el sofá, te aviso. No pago hasta que me lo ___. Cuando ___ la respuesta, te llamo.",
+    "gaps": [
+      {
+        "accepted": ["llegue"]
+      },
+      {
+        "accepted": ["cambien"]
+      },
+      {
+        "accepted": ["reciba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
