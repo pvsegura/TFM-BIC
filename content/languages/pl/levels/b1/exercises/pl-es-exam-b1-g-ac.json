@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-ac",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 93,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «Volviendo a casa, vi a Marek» (hombre). ¿Qué eliges?",
+  "explanation": "-ąc: el mismo sujeto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wracając do domu, zobaczyłem Marka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wracając do domu, Marek mnie zobaczył."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wracać do domu, zobaczyłem Marka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

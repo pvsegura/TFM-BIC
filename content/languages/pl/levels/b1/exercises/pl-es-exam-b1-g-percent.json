@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-percent",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 97,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «El 60 % de los vecinos votó a favor del proyecto.» ¿Qué eliges?",
+  "explanation": "Procent + genitivo, verbo en neutro singular.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sześćdziesiąt procent mieszkańców głosowało za projektem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sześćdziesiąt procent mieszkańcy głosowali za projektem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sześćdziesiąt procentów mieszkańców głosowała za projektem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

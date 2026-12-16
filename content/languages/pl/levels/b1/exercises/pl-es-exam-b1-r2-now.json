@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-r2-now",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 69,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 1 (lectura). Texto 2: ¿qué ha cambiado en la vida de Andrzej?",
+  "explanation": "Przestał brać tabletki na sen.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gana menos, pero ha dejado de tomar pastillas para dormir."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gana más que en el banco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha vuelto al banco a media jornada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

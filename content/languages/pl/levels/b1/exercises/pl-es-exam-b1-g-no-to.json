@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-no-to",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 95,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «Abrieron una nueva biblioteca.» (sin decir quién) ¿Qué eliges?",
+  "explanation": "-no / -to + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Otwarto nową bibliotekę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Otwarto nowa biblioteka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Otwarte nową bibliotekę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

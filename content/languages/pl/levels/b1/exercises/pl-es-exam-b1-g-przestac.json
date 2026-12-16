@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-przestac",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «He dejado de fumar» (hombre). ¿Qué eliges?",
+  "explanation": "Przestać + infinitivo imperfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przestałem palić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przestałem zapalić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przestaję zapalić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

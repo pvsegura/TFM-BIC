@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-to-co",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 14350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 96,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). Completa con la forma de co: co, czego, o czym.",
+  "explanation": "El caso que pide el verbo.",
+  "configuration": {
+    "text": "To, ___ mnie martwi, to cena. To, ___ się boję, to samotność. To, ___ myślę, to wakacje.",
+    "gaps": [
+      {
+        "accepted": ["co"]
+      },
+      {
+        "accepted": ["czego"]
+      },
+      {
+        "accepted": ["o czym"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-pewnie",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «¿Dónde estará Piotr? Estará en el trabajo.» ¿Qué eliges?",
+  "explanation": "Suposición: pewnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdzie jest Piotr? Pewnie w pracy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdzie będzie Piotr? Będzie w pracy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdzie byłby Piotr? Byłby w pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

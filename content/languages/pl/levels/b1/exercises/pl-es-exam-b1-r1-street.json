@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-r1-street",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 64,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 1 (lectura). Texto 1: ¿qué ha cambiado en la calle de Halina?",
+  "explanation": "Nie ma już ani jednej piekarni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ya no hay panaderías, solo tiendas de recuerdos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Han cerrado la calle a los coches."
+      },
+      {
+        "id": "opt-c",
+        "text": "Han abierto un hotel nuevo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

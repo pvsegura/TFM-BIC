@@ -518,7 +518,15 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Se quitó del diálogo es una autocorrección con «recomendaría que subiera» (imperfecto de subjuntivo = B2).
     Aviso: el modelo de un ejercicio write debe cumplir sus propios minWords / maxWords (content:validate).
     Fotos `b1-u12-krakow.png` (es) y `b1-u12-valencia.png` (pl) aportadas por el propietario (2026-12-16), bloques de imagen en su sitio.
-  - Siguiente: unidad 12B «Examen B1» en los dos (modelo propio inspirado en DELE / certyfikat, como el 12B de A2).
+  - Unidad 12B (examen final B1, modelo propio, no oficial) escrita en los dos: `es-b1-unit-12-exam` (order 125, draft;
+    `b1-exam.mjs`, 38 ejercicios `es-exam-b1-*`, start 2000) y `pl-es-b1-unit-12-exam` (order 1125; `pl-es-b1-exam.mjs`,
+    38 `pl-es-exam-b1-*`, start 14000). Mismo formato que el 12B de A2: 3 textos (carta al director sobre pisos
+    turísticos, cambio de vida a los cincuenta, anuncio de habitación) / 12 preguntas, 3 audios (mensaje de voz en
+    estilo indirecto, noticia local en pasiva, entrevista de trabajo) / 8, 16 de gramática B1, 2 redacciones y misión
+    oral; 60 puntos, aprobado con 36 y la mitad en cada parte. Sin imperfecto de subjuntivo en el es (se quitó un
+    «si alguien me hubiera dicho»). Sin foto: el examen no lleva imagen, como en A2.
+  - B1 COMPLETO en los dos cursos (unidades 1–12). Fotos todavía pendientes: `b1-u5-debate.png` (5A),
+    `b1-u7-messages.png` (7A), `b1-u7-date.png` (7B).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

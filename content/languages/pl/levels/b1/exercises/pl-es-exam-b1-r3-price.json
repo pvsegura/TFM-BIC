@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-r3-price",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14090,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 70,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 1 (lectura). Texto 3: ¿qué está incluido en los 1600 zł?",
+  "explanation": "Wliczone w cenę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El agua e internet."
+      },
+      {
+        "id": "opt-b",
+        "text": "La luz y el gas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todos los gastos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

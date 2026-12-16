@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-r2-before",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 1 (lectura). Texto 2: ¿a qué se dedicaba Andrzej hace tres años?",
+  "explanation": "Dyrektor oddziału banku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Era director de una sucursal bancaria."
+      },
+      {
+        "id": "opt-b",
+        "text": "Era carpintero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Era profesor en Gdansk."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

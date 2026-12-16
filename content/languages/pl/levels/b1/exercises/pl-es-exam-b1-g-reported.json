@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-reported",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). Ayer Ola dijo: «Jestem zmęczona». ¿Cómo lo cuentas?",
+  "explanation": "El tiempo no cambia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ola powiedziała, że jest zmęczona."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ola powiedziała, że była zmęczona wczoraj jutro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ola powiedziała, czy jest zmęczona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

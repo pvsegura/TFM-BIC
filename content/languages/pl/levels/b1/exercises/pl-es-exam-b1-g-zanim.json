@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-zanim",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «Llámame antes de salir.» ¿Qué eliges?",
+  "explanation": "Zanim + perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zadzwoń do mnie, zanim wyjdziesz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zadzwoń do mnie, przed wyjdziesz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zadzwoń do mnie, zanim wychodzić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

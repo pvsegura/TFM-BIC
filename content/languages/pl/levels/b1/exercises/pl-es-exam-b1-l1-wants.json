@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-l1-wants",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 2 (comprensión auditiva). Grabación 1: ¿qué quiere Ewa de Marta?",
+  "explanation": "Chcę, żebyś mi powiedziała…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que le diga qué día prefiere."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que reserve el restaurante."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que llame a Paweł."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

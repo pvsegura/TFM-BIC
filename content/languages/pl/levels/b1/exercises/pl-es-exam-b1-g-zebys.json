@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-g-zebys",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 3 (gramática). «Quiero que vengas mañana» (a un hombre). ¿Qué eliges?",
+  "explanation": "Chcę, żebyś + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chcę, żebyś przyszedł jutro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chcę, że przyjdziesz jutro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chcę, żebyś przyjdziesz jutro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

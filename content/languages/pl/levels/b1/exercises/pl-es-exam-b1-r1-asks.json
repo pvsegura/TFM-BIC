@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b1-r1-asks",
+  "lessonId": "pl-es-b1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Examen B1 · Parte 1 (lectura). Texto 1: ¿qué pide Halina a las autoridades de la ciudad?",
+  "explanation": "Proszę władze miasta, żeby…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que limiten los nuevos apartamentos y ayuden a las tiendas de siempre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que cierren el barrio a los turistas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que bajen los alquileres a la mitad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
