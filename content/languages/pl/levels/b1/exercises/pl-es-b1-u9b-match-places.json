@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-match-places",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Une cada trámite con el lugar donde se hace.",
+  "explanation": "Dos oficinas distintas.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "rejestracja pobytu obywatela UE",
+        "right": "urząd wojewódzki"
+      },
+      {
+        "left": "zameldowanie",
+        "right": "urząd miasta albo gminy"
+      },
+      {
+        "left": "przelew opłaty",
+        "right": "bank"
+      },
+      {
+        "left": "wizyta przez internet",
+        "right": "strona urzędu"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-noun",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Le ruego que me confirme la reserva» en estilo oficial. ¿Qué eliges?",
+  "explanation": "Proszę o + sustantivo verbal + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uprzejmie proszę o potwierdzenie rezerwacji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uprzejmie proszę o potwierdzić rezerwację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uprzejmie proszę potwierdzenie rezerwacja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

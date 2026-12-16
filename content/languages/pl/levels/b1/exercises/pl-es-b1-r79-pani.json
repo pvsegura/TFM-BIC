@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-pani",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con la forma de usted (a una mujer): móc, przesłać.",
+  "explanation": "Mogłaby Pani + infinitivo.",
+  "configuration": {
+    "text": "Czy ___ Pani ___ mi fakturę?",
+    "gaps": [
+      {
+        "accepted": ["mogłaby"]
+      },
+      {
+        "accepted": ["przesłać"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

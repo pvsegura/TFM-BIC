@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-singular",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Aquí se venden billetes.» ¿Qué eliges?",
+  "explanation": "Się impersonal: verbo en singular, objeto en acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tu się sprzedaje bilety."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tu się sprzedają bilety."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tu sprzedaje się biletów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

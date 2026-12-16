@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-sie",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con la forma impersonal: płacić, wypełniać.",
+  "explanation": "Się + verbo en singular, objeto en acusativo.",
+  "configuration": {
+    "text": "Gdzie się ___ opłatę? Tu ___ się dwa formularze.",
+    "gaps": [
+      {
+        "accepted": ["płaci"]
+      },
+      {
+        "accepted": ["wypełnia"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

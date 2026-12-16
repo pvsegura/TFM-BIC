@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-szukam",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Busco una compañera de piso.» ¿Qué eliges?",
+  "explanation": "Szukać + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szukam współlokatorki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szukam współlokatorkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szukam współlokatorka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

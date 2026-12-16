@@ -466,7 +466,18 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     coma obligatoria; szukać + genitivo; sin subjuntivo, condicional opcional (miałoby); pokoje cuentan el salón;
     kamienica / blok; kaucja, czynsz administracyjny, najem okazjonalny, prowizja), 36 / 36.
     Foto `b1-u9-flat.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
-  - Siguiente: unidad 9B «Papeles y trámites» (se pasivo e impersonal; pl formas impersonales) y repaso 7–9.
+  - Unidad 9B escrita en los dos (la protagonista registra su residencia de ciudadana de la UE con un amigo; la
+    funcionaria y los tópicos de los papeles): `es-b1-unit-9-papers` (order 95, draft; se impersonal y pasivo, se
+    necesita / se necesitan, se alquilan, sin sustantivo en singular, se busca a + personas, letreros, 3.ª plural sin
+    sujeto: dicen que, me han llamado; x, j y g ante e / i; certificado de registro con cita previa, EX-18 y tasa
+    790-012, padrón aparte, verificado en sede.policia.gob.es 2026-12-16) y `pl-es-b1-unit-9-papers` (order 1095;
+    się impersonal con verbo SIEMPRE en singular y acusativo, wypełnia się dwa formularze; potrzebny / potrzeba +
+    genitivo; mówią, dzwonili; ensordecimiento urząd, podpis, wojewódzki; registro ante el wojewoda en persona,
+    zaświadczenie para el PESEL, zameldowanie aparte, Profil Zaufany, verificado en gov.pl 2026-12-16), 36 / 36.
+    Repaso 7–9 (24 + 24): `b1-review-7-9.mjs` (`es-b1-r79-*`) y `pl-es-b1-review-7-9.mjs` (`pl-es-b1-r79-*`).
+    SIN bloque de imagen hasta que llegue `b1-u9-office.png` (prompt en b1-unit-9b.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 10A «La entrevista de trabajo» (perífrasis acabar de, dejar de, volver a, seguir + gerundio;
+    hace… que / desde hace; pl prefijos y aspecto: przestać, zacząć, skończyć).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

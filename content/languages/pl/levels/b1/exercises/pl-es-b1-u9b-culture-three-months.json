@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-culture-three-months",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "¿Cuándo tiene que registrar su residencia un ciudadano de la UE en Polonia?",
+  "explanation": "Ante el wojewoda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si se queda más de tres meses."
+      },
+      {
+        "id": "opt-b",
+        "text": "El primer día."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nunca, no hay obligación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

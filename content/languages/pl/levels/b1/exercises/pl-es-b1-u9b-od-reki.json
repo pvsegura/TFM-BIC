@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-od-reki",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Zaświadczenie wydaje się od ręki?",
+  "explanation": "Od ręki = en el momento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El certificado se entrega en el momento."
+      },
+      {
+        "id": "opt-b",
+        "text": "El certificado se firma a mano."
+      },
+      {
+        "id": "opt-c",
+        "text": "El certificado se manda por correo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

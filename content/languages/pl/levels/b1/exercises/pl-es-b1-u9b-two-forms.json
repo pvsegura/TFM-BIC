@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-two-forms",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Se rellenan dos formularios.» ¿Qué eliges?",
+  "explanation": "Wypełnia się + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wypełnia się dwa formularze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wypełniają się dwa formularze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wypełnia się dwóch formularzy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

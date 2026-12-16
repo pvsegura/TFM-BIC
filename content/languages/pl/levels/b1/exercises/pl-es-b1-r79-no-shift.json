@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-no-shift",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Ayer Marta dijo: „Mieszkam w Sewilli”. ¿Cómo lo cuentas hoy?",
+  "explanation": "En polaco el tiempo no cambia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powiedziała, że mieszka w Sewilli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiedziała, że mieszkała w Sewilli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powiedziała, że mieszkałaby w Sewilli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

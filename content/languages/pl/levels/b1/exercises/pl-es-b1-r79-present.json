@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-present",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9910,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Transmite las palabras de Piotr: „Jestem zmęczony.” „Przyjdziesz?” „Zadzwoń do mnie.”",
+  "explanation": "Mówi, że…; pyta, czy…; prosi, żebyś + pasado.",
+  "configuration": {
+    "text": "Mówi, że ___ zmęczony. Pyta, ___ przyjdziesz. Prosi, żebyś do niego ___.",
+    "gaps": [
+      {
+        "accepted": ["jest"]
+      },
+      {
+        "accepted": ["czy"]
+      },
+      {
+        "accepted": ["zadzwoniła", "zadzwonił"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

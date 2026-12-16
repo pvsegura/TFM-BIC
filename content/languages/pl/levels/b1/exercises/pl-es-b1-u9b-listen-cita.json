@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-listen-cita",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se pide la cita?",
+  "explanation": "Przez internet, na stronie urzędu wojewódzkiego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por internet, en la web de la delegación."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por teléfono, en el ayuntamiento."
+      },
+      {
+        "id": "opt-c",
+        "text": "En persona, en el banco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

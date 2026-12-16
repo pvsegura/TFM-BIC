@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-dopoki",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «No pagaré hasta que me devuelvan el dinero.» ¿Qué eliges?",
+  "explanation": "Dopóki nie + futuro; tras la negación, genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie zapłacę, dopóki nie zwrócą mi pieniędzy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie zapłacę, dopóki zwrócą mi pieniądze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie zapłacę, dopóki nie zwróciliby mi pieniędzy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

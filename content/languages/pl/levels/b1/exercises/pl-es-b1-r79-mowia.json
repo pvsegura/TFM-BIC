@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-mowia",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. «Dicen que este barrio es muy tranquilo.» ¿Qué eliges?",
+  "explanation": "3.ª persona del plural sin oni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mówią, że ta dzielnica jest bardzo spokojna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oni mówią, że ta dzielnica jest bardzo spokojna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mówi się, że ta dzielnica są bardzo spokojne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r79-past-forms",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9930,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Cuenta: „Spóźniłem się na pociąg.” „Zadzwonię.” „Gdzie jesteś?”",
+  "explanation": "El tiempo del original se queda; cambia la persona.",
+  "configuration": {
+    "text": "Powiedział, że ___ się na pociąg, że ___ i zapytał, gdzie ___.",
+    "gaps": [
+      {
+        "accepted": ["spóźnił"]
+      },
+      {
+        "accepted": ["zadzwoni"]
+      },
+      {
+        "accepted": ["jestem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

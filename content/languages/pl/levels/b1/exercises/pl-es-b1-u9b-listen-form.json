@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-listen-form",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se rellena la solicitud?",
+  "explanation": "Wniosek wypełnia się po polsku, drukowanymi literami.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En polaco y en mayúsculas."
+      },
+      {
+        "id": "opt-b",
+        "text": "En inglés y a ordenador."
+      },
+      {
+        "id": "opt-c",
+        "text": "En español y a lápiz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

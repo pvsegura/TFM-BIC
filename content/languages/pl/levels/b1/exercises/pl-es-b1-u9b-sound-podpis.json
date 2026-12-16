@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-sound-podpis",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena podpis?",
+  "explanation": "D delante de p sorda: t.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[POT-pis]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[POD-pis]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[po-PIS]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

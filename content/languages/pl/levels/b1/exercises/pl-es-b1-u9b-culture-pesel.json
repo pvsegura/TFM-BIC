@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-culture-pesel",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Para qué sirve el PESEL?",
+  "explanation": "Número de identificación personal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se pide para casi todo: médico, banco, trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo para votar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo para conducir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

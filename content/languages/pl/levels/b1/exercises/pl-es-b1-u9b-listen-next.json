@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-listen-next",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tiene que hacer Lucía después?",
+  "explanation": "Teraz z tym zaświadczeniem idzie się do urzędu miasta po PESEL.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ir al ayuntamiento a por el PESEL."
+      },
+      {
+        "id": "opt-b",
+        "text": "Volver dentro de un mes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mandarlo por correo a Madrid."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-dzwonili",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«Te han llamado del banco.» ¿Qué eliges?",
+  "explanation": "Dzwonili + z banku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzwonili do ciebie z banku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dzwoniło się do ciebie z banku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Oni dzwonił do ciebie z banku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

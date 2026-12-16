@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u9b-zalatwic",
+  "lessonId": "pl-es-b1-unit-9-papers",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "«Tengo que hacer un trámite en el ayuntamiento.» ¿Qué eliges?",
+  "explanation": "Załatwić sprawę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Muszę załatwić sprawę w urzędzie miasta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Muszę zrobić rzecz w urzędzie miasta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Muszę kupić sprawę w urzędzie miasta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
