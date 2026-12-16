@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-listen-guitar",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co z gitarą?",
+  "explanation": "Sigo sin tocarla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nadal na niej nie gra."
+      },
+      {
+        "id": "opt-b",
+        "text": "Znowu zaczął grać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sprzedał ją."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

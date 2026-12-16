@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-cambiar-de",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "„Zmieniłam mieszkanie.” Co wybierasz?",
+  "explanation": "Cambiar de + rzeczownik bez rodzajnika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cambié de piso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cambié el piso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me cambié piso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

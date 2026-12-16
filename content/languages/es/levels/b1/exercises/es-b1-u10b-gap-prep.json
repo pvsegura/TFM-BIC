@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-gap-prep",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimkiem albo zostaw formę: dejar ___, volver ___, empezar ___.",
+  "explanation": "Każda peryfraza ma swój przyimek.",
+  "configuration": {
+    "text": "Dejé ___ fumar. He vuelto ___ estudiar. Empecé ___ pintar.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

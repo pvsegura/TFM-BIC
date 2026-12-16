@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-listen-smoke",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: z jakim nałogiem skończył Antonio?",
+  "explanation": "Dejé de…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z paleniem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z kawą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ze słodyczami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

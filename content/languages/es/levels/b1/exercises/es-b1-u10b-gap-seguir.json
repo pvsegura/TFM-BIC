@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-gap-seguir",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą seguir i gerundio: (yo) trabajar, (ellos) vivir.",
+  "explanation": "Seguir odmienia się jak pedir.",
+  "configuration": {
+    "text": "___ ___ en la farmacia. Mis padres ___ ___ en Cuenca.",
+    "gaps": [
+      {
+        "accepted": ["Sigo"]
+      },
+      {
+        "accepted": ["trabajando"]
+      },
+      {
+        "accepted": ["siguen"]
+      },
+      {
+        "accepted": ["viviendo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

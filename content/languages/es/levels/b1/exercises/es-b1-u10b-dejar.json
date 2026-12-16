@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-dejar",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Przestałam jeść mięso.” Co wybierasz?",
+  "explanation": "Dejar de + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dejé de comer carne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dejé comer carne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dejé a comer carne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

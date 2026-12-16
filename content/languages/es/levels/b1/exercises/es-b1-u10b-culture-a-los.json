@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-culture-a-los",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Co znaczy Se jubiló a los sesenta y cinco?",
+  "explanation": "A + wiek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przeszedł na emeryturę w wieku 65 lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przeszedł na emeryturę 65 lat temu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracował 65 lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

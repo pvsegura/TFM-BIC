@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-listen-university",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego Antonio uczy się na uniwersytecie?",
+  "explanation": "En la universidad de mayores.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Historii sztuki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Angielskiego."
+      },
+      {
+        "id": "opt-c",
+        "text": "Informatyki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

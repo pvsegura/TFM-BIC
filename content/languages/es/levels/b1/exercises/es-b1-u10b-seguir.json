@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-seguir",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Nadal mieszkam z rodzicami.” Co wybierasz?",
+  "explanation": "Seguir + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sigo viviendo con mis padres."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sigo vivir con mis padres."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sigo a vivir con mis padres."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

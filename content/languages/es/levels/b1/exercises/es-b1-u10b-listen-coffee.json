@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-listen-coffee",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Antonio robi dalej każdego ranka?",
+  "explanation": "Sigo yendo todas las mañanas…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chodzi na kawę z kolegami z pracy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chodzi na basen."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracuje w aptece."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

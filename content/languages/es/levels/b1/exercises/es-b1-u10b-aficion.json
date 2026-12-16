@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10b-aficion",
+  "lessonId": "es-b1-unit-10-changes",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Mi afición es la fotografía?",
+  "explanation": "Afición = hobby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Moje hobby to fotografia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Boję się fotografii."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracuję jako fotograf."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
