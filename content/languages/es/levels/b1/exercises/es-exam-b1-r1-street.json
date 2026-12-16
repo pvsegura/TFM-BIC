@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-r1-street",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 64,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 1 (czytanie). Tekst 1: co zmieniło się na ulicy Rosy?",
+  "explanation": "Ya no quede ni una panadería.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie ma już piekarni, są sklepy z pamiątkami."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zamknięto ulicę dla samochodów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Otworzono nowy hotel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-relative",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Szukam mieszkania, które ma taras.” (nie wiesz, czy istnieje) Co wybierasz?",
+  "explanation": "Relativa + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Busco un piso que tenga terraza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Busco un piso que tiene terraza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Busco un piso quien tenga terraza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

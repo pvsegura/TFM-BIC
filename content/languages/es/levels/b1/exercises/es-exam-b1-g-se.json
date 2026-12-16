@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-se",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 93,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Tutaj nie wolno palić.” Co wybierasz?",
+  "explanation": "Se impersonal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aquí no se puede fumar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aquí no puede fumar se."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aquí no se pueden fumar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

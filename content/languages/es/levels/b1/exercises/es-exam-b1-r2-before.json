@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-r2-before",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 1 (czytanie). Tekst 2: czym zajmował się Javier trzy lata temu?",
+  "explanation": "Director de una sucursal bancaria.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Był dyrektorem oddziału banku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Był stolarzem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Był nauczycielem w Bilbao."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

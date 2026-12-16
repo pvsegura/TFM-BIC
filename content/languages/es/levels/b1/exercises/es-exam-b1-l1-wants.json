@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-l1-wants",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 2 (słuchanie). Nagranie 1: czego Elena chce od Marty?",
+  "explanation": "Quiero que me digas…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby powiedziała, który dzień woli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby zarezerwowała restaurację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby zadzwoniła do Luisa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-reported",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). Luis powiedział wczoraj: „Estoy cansado”. Jak to przekazujesz?",
+  "explanation": "Mowa zależna w przeszłości.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Luis dijo que estaba cansado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Luis dijo que esté cansado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Luis dijo si estaba cansado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

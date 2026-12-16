@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-asked",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). Ana zapytała: „¿Vienes mañana?”. Jak to przekazujesz?",
+  "explanation": "Pytanie tak / nie: si.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ana me preguntó si venía al día siguiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ana me preguntó que vaya mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ana me preguntó qué venía mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

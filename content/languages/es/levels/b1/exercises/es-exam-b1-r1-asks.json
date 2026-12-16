@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-r1-asks",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 1 (czytanie). Tekst 1: o co Rosa prosi ratusz?",
+  "explanation": "Pido al ayuntamiento que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby ograniczył nowe mieszkania turystyczne i pomógł tradycyjnym sklepom."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby zamknął stare miasto dla turystów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby obniżył czynsze o połowę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-r3-minimum",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 1 (czytanie). Tekst 3: jaki jest minimalny okres najmu?",
+  "explanation": "La estancia mínima…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sześć miesięcy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeden miesiąc."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rok."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

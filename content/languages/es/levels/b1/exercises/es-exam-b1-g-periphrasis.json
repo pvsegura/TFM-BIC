@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-periphrasis",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 94,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). Uzupełnij (yo): dejar de w indefinido, volver a i seguir w presente.",
+  "explanation": "Peryfrazy z jednostki 10.",
+  "configuration": {
+    "text": "Hace un año ___ de fumar, pero ahora ___ a fumar. ___ viviendo en Gdańsk.",
+    "gaps": [
+      {
+        "accepted": ["dejé"]
+      },
+      {
+        "accepted": ["vuelvo"]
+      },
+      {
+        "accepted": ["Sigo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-creo",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). Wybierz: Creo que ___ razón.",
+  "explanation": "Twierdzenie: indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "tienes"
+      },
+      {
+        "id": "opt-b",
+        "text": "tengas"
+      },
+      {
+        "id": "opt-c",
+        "text": "tener"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-l1-luis",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 2 (słuchanie). Nagranie 1: dlaczego Luis nie przyjdzie na kolację w sobotę?",
+  "explanation": "Me dijo que no podía venir…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo musi pracować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jest chory."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo wyjeżdża."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

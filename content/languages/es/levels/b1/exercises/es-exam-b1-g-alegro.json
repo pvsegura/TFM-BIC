@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-alegro",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). Wybierz: Me alegro de que ___ aquí.",
+  "explanation": "Emocja + que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "estés"
+      },
+      {
+        "id": "opt-b",
+        "text": "estás"
+      },
+      {
+        "id": "opt-c",
+        "text": "estar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

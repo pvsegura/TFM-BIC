@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-passive",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 96,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Most został zbudowany w 1920 roku.” Co wybierasz?",
+  "explanation": "Ser + participio, zgodność.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El puente fue construido en 1920."
+      },
+      {
+        "id": "opt-b",
+        "text": "El puente fue construida en 1920."
+      },
+      {
+        "id": "opt-c",
+        "text": "El puente estuvo construido en 1920."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

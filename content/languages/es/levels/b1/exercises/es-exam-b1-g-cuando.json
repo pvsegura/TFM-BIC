@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-cuando",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Zadzwonię, jak tylko przyjadę.” Co wybierasz?",
+  "explanation": "Przyszłość: en cuanto + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te llamaré en cuanto llegue."
+      },
+      {
+        "id": "opt-b",
+        "text": "Te llamaré en cuanto llego."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te llamaré en cuanto llegaré."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

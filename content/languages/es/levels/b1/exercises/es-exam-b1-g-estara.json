@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-estara",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Gdzie może być Pedro? Pewnie w pracy.” Co wybierasz?",
+  "explanation": "Futuro de probabilidad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Dónde estará Pedro? Estará en el trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Dónde está Pedro? Estuvo en el trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Dónde estaría Pedro? Esté en el trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

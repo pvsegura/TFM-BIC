@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-pidio",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Poprosiła mnie, żebym jej pomógł.” (prośba aktualna) Co wybierasz?",
+  "explanation": "Me pide / me ha pedido que + presente de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me ha pedido que la ayude."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me ha pedido que la ayudo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me ha pedido ayudarla que."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

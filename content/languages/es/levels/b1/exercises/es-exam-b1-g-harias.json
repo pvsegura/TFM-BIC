@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-harias",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Co byś zrobił na moim miejscu?” Co wybierasz?",
+  "explanation": "Condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué harías tú en mi lugar?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué hacías tú en mi lugar?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué hagas tú en mi lugar?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-l2-bridge",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 2 (słuchanie). Nagranie 2: co stanie się ze starym mostem od poniedziałku?",
+  "explanation": "Será cerrado al tráfico.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zostanie zamknięty dla ruchu na około trzy miesiące."
+      },
+      {
+        "id": "opt-b",
+        "text": "Będzie otwarty tylko dla autobusów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zostanie zburzony."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

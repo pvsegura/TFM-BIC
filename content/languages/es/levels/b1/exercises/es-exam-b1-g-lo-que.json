@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-lo-que",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 97,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „To, co mnie martwi, to cena.” Co wybierasz?",
+  "explanation": "Lo que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo que me preocupa es el precio."
+      },
+      {
+        "id": "opt-b",
+        "text": "El que me preocupa es el precio."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que me preocupa es el precio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

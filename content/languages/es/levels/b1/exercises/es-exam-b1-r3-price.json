@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-r3-price",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 70,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 1 (czytanie). Tekst 3: co jest wliczone w 480 euro?",
+  "explanation": "Gastos de agua e internet incluidos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Woda i internet."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prąd i gaz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszystkie opłaty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

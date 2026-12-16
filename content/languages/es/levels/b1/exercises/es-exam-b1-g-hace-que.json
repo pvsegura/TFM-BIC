@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-g-hace-que",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 95,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 3 (gramatyka). „Mieszkam w Hiszpanii od trzech lat.” Co wybierasz?",
+  "explanation": "Hace + czas + que + presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hace tres años que vivo en España."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hace tres años vivo que en España."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desde tres años vivo en España."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

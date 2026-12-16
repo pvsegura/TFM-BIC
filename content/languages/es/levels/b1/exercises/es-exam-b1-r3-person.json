@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b1-r3-person",
+  "lessonId": "es-b1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 71,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B1 · Część 1 (czytanie). Tekst 3: kogo szukają współlokatorzy?",
+  "explanation": "Alguien que trabaje o estudie, que sea ordenado…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Osoby, która pracuje lub studiuje, jest porządna i nie pali w domu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Studenta muzyki z doświadczeniem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Osoby, która mówi po katalońsku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
