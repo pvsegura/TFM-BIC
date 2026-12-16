@@ -12,10 +12,19 @@
   "title": "Unidad 9B. Jak się to załatwia? — papeles y trámites",
   "description": "Haces trámites y preguntas cómo se hace algo: Jak się umawia wizytę?, Gdzie się składa wniosek?, Potrzebne są dwa zdjęcia, Mówią, że długo się czeka. Formas impersonales con się (sin concordancia, con acusativo), la 3.ª persona del plural sin sujeto y potrzeba + genitivo.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Un día en el Urząd Wojewódzki" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Un día en el Urząd Wojewódzki"
+    },
     {
       "type": "explanation",
       "text": "Lucía lleva más de tres meses en Polonia y tiene que registrar su residencia como ciudadana de la UE. Tomek la acompaña a la delegación del gobierno, el urząd wojewódzki. Primera escucha: ¿qué necesita Lucía? Segunda: anota las frases con się: umawia się, płaci się, składa się. Tercera: ¿cambia el verbo cuando el objeto está en plural?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u9-office.png",
+      "alt": "Una joven entrega un montón de documentos a una funcionaria sonriente en la ventanilla, con su amigo satisfecho al lado; al fondo, la sala de espera con sillas y la pantalla de turnos."
     },
     {
       "type": "dialogue",
@@ -75,7 +84,11 @@
           "text": "A u nas mówią, że jeszcze nikt nie wygrał z pieczątką. Proszę, zaświadczenie.",
           "translation": "Y aquí decimos que nadie ha ganado nunca a un sello. Aquí tiene el certificado."
         },
-        { "speaker": "Lucía", "text": "Już? Od ręki?", "translation": "¿Ya? ¿En el momento?" },
+        {
+          "speaker": "Lucía",
+          "text": "Już? Od ręki?",
+          "translation": "¿Ya? ¿En el momento?"
+        },
         {
           "speaker": "Urzędniczka",
           "text": "Od ręki. Teraz z tym zaświadczeniem idzie się do urzędu miasta po PESEL. Zameldowanie załatwia się tam osobno.",
@@ -88,7 +101,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Papeles" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Papeles"
+    },
     {
       "type": "table",
       "caption": "En la oficina",
@@ -122,7 +139,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — WNIOSEK es la solicitud que presentas (złożyć wniosek o + acusativo). ZAŚWIADCZENIE es el certificado que te dan. ZAŁATWIĆ SPRAWĘ, «arreglar un asunto», es el verbo de los trámites: Muszę załatwić sprawę w urzędzie. OD RĘKI, literalmente «desde la mano», significa «en el momento». Y PIECZĄTKA, el sello, sigue siendo sagrada en muchas oficinas."
     },
-    { "type": "section", "phase": "structure", "title": "Jak się to robi?" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Jak się to robi?"
+    },
     {
       "type": "explanation",
       "text": "Cuando no importa quién hace algo, el polaco usa się + verbo en 3.ª persona del singular: Jak się umawia wizytę? Tu się płaci. Gdzie się składa wniosek? Es como el se impersonal español. Pero ojo con la gran diferencia: en polaco el verbo se queda siempre en singular y el objeto va en acusativo. Tu się sprzedaje bilety (se venden billetes). Wypełnia się dwa formularze (se rellenan dos formularios)."
@@ -171,7 +192,11 @@
       "target": "Jak się to wypełnia? / Potrzebne są dwa zdjęcia. / Mówią, że długo się czeka.",
       "note": "Se y się funcionan parecido. Pero el se español concuerda con el sustantivo (se necesitan fotos) y el się polaco no: el verbo queda en singular y el objeto va en acusativo (wypełnia się formularze)."
     },
-    { "type": "section", "phase": "sound", "title": "Urząd, podpis, wojewódzki" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Urząd, podpis, wojewódzki"
+    },
     {
       "type": "explanation",
       "text": "Las palabras de oficina tienen muchas consonantes sonoras al final o delante de una sorda, y ahí se ensordecen. La d final suena t: urząd [U-zhont]. La d delante de una sorda suena t: podpis [POT-pis]. En wojewódzki, dz delante de k suena ts: [vo-ye-VUTS-ki]. Recuerda además que ó suena u y que ą delante de d suena «on»."
@@ -188,7 +213,11 @@
         ["od ręki", "[ot REN-ki]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Papeles en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Papeles en Polonia"
+    },
     {
       "type": "reading",
       "title": "Jak się rejestruje pobyt obywatela UE w Polsce",
@@ -209,7 +238,11 @@
         "Las normas y los formularios cambian, así que antes de ir a cualquier oficina consulta siempre la información actual en la web oficial del urząd."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: explica cómo se hace" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: explica cómo se hace"
+    },
     {
       "type": "mission",
       "title": "Jak się to załatwia?",
@@ -224,14 +257,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Jak się umawia wizytę?", "translation": "¿Cómo se pide cita?" },
-        { "text": "Co jest potrzebne?", "translation": "¿Qué se necesita?" },
-        { "text": "Potrzebne są dwa zdjęcia.", "translation": "Se necesitan dos fotos." },
-        { "text": "Wypełnia się dwa formularze.", "translation": "Se rellenan dos formularios." },
-        { "text": "Tu nie wolno jeść.", "translation": "Aquí no se puede comer." },
-        { "text": "Mówią, że długo się czeka.", "translation": "Dicen que se tarda mucho." },
-        { "text": "Chciałabym złożyć wniosek.", "translation": "Querría presentar una solicitud." },
-        { "text": "Gdzie mam podpisać?", "translation": "¿Dónde tengo que firmar?" }
+        {
+          "text": "Jak się umawia wizytę?",
+          "translation": "¿Cómo se pide cita?"
+        },
+        {
+          "text": "Co jest potrzebne?",
+          "translation": "¿Qué se necesita?"
+        },
+        {
+          "text": "Potrzebne są dwa zdjęcia.",
+          "translation": "Se necesitan dos fotos."
+        },
+        {
+          "text": "Wypełnia się dwa formularze.",
+          "translation": "Se rellenan dos formularios."
+        },
+        {
+          "text": "Tu nie wolno jeść.",
+          "translation": "Aquí no se puede comer."
+        },
+        {
+          "text": "Mówią, że długo się czeka.",
+          "translation": "Dicen que se tarda mucho."
+        },
+        {
+          "text": "Chciałabym złożyć wniosek.",
+          "translation": "Querría presentar una solicitud."
+        },
+        {
+          "text": "Gdzie mam podpisać?",
+          "translation": "¿Dónde tengo que firmar?"
+        }
       ],
       "canDo": [
         "preguntar cómo se hace un trámite: jak się…?, co jest potrzebne?",

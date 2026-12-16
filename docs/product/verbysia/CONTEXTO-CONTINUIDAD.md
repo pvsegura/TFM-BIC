@@ -475,7 +475,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     genitivo; mówią, dzwonili; ensordecimiento urząd, podpis, wojewódzki; registro ante el wojewoda en persona,
     zaświadczenie para el PESEL, zameldowanie aparte, Profil Zaufany, verificado en gov.pl 2026-12-16), 36 / 36.
     Repaso 7–9 (24 + 24): `b1-review-7-9.mjs` (`es-b1-r79-*`) y `pl-es-b1-review-7-9.mjs` (`pl-es-b1-r79-*`).
-    SIN bloque de imagen hasta que llegue `b1-u9-office.png` (prompt en b1-unit-9b.mjs), compartida por los dos cursos.
+    Foto `b1-u9-office.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos (en la lección es el funcionario pasó a ser Funcionaria, como en la foto).
   - Siguiente: unidad 10A «La entrevista de trabajo» (perífrasis acabar de, dejar de, volver a, seguir + gerundio;
     hace… que / desde hace; pl prefijos y aspecto: przestać, zacząć, skończyć).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
