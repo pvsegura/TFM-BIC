@@ -11,10 +11,19 @@
   "title": "Jednostka 9A. Busco un piso que tenga… — wynajmujemy mieszkanie",
   "description": "Opisujesz mieszkanie, którego szukasz, i to, które znalazłeś: busco un piso que tenga terraza / he visto un piso que tiene terraza. No hay ninguno que…, ¿Hay alguno que…? Zdania względne z que, donde, en el que, con quien, a do tego słownictwo ogłoszeń i ich eufemizmy.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "El piso perfecto" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El piso perfecto"
+    },
     {
       "type": "explanation",
       "text": "Ola chce zamieszkać sama i z Martą przegląda ogłoszenia. Wie dokładnie, czego szuka, ale ogłoszenia mówią czasem coś innego, niż znaczą. Za pierwszym razem posłuchaj, jakiego mieszkania szuka Ola. Za drugim porównaj zdania „busco un piso que tenga…” i „he visto un piso que tiene…”. Za trzecim: co naprawdę znaczą słowa acogedor i a reformar?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u9-flat.png",
+      "alt": "Dwie młode kobiety na kanapie oglądają ogłoszenia mieszkań na laptopie; jedna śmieje się i pokazuje zdjęcie, druga patrzy sceptycznie. Na stoliku herbata i zeszyt z planem mieszkania."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Anuncios de pisos" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Anuncios de pisos"
+    },
     {
       "type": "table",
       "caption": "Mieszkanie",
@@ -127,7 +140,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — HABITACIÓN to w ogłoszeniu sypialnia: piso de dos habitaciones ma dwie sypialnie, a do tego salon i kuchnię. Polskie „dwupokojowe” to więc często piso de una habitación. EL ALQUILER to i „wynajem”, i miesięczna opłata. LA FIANZA to kaucja. A EXTERIOR w Hiszpanii to ważna cecha: okna wychodzą na ulicę, nie na ciemne podwórko (patio de luces)."
     },
-    { "type": "section", "phase": "structure", "title": "Un piso que tenga / que tiene" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Un piso que tenga / que tiene"
+    },
     {
       "type": "explanation",
       "text": "W zdaniach względnych tryb zależy od tego, czy rzecz, o której mówisz, na pewno istnieje i ją znasz. Gdy opisujesz coś konkretnego, co już widziałeś: indicativo. He visto un piso que tiene terraza (to mieszkanie istnieje). Gdy opisujesz coś, czego szukasz, a nie wiesz, czy istnieje: subjuntivo. Busco un piso que tenga terraza (jakiekolwiek, byle miało taras)."
@@ -172,7 +189,11 @@
       "right": "La chica con quien vivo. / El barrio en el que vivo.",
       "explanation": "Hiszpański nie powtarza zaimka (con ella) i nie gubi przyimka. Przyimek idzie przed que: en el que, con la que, de la que."
     },
-    { "type": "section", "phase": "sound", "title": "Caro, carro; pero, perro" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Caro, carro; pero, perro"
+    },
     {
       "type": "explanation",
       "text": "W ogłoszeniach ciągle wracają słowa z r: caro, terraza, barrio, alquiler. Pojedyncze r między samogłoskami to jedno szybkie uderzenie języka: CA-ro (drogi), PE-ro (ale). Podwójne rr i r na początku słowa to mocne, długie drganie: CA-rro (wózek, w Ameryce auto), PE-rro (pies), te-RRA-za, BA-rrio, ren-ta. Polskie r jest gdzieś pomiędzy, więc przy rr dodaj siły."
@@ -188,7 +209,11 @@
         ["alquiler", "terraza, barrio, reformar"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Alquilar en España" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Alquilar en España"
+    },
     {
       "type": "reading",
       "title": "Se busca compañera de piso",
@@ -209,7 +234,11 @@
         "Piso interior wychodzi na patio de luces, wąskie podwórko w środku budynku. Jest zwykle tańsze i cichsze, ale ciemniejsze. Exterior wychodzi na ulicę i jest bardziej poszukiwane."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: napisz ogłoszenie" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: napisz ogłoszenie"
+    },
     {
       "type": "mission",
       "title": "Se busca…",
@@ -248,8 +277,14 @@
           "text": "La chica con quien vivo es de Valencia.",
           "translation": "Dziewczyna, z którą mieszkam, jest z Walencji."
         },
-        { "text": "¿Está amueblado?", "translation": "Czy jest umeblowane?" },
-        { "text": "¿Los gastos están incluidos?", "translation": "Czy opłaty są wliczone?" }
+        {
+          "text": "¿Está amueblado?",
+          "translation": "Czy jest umeblowane?"
+        },
+        {
+          "text": "¿Los gastos están incluidos?",
+          "translation": "Czy opłaty są wliczone?"
+        }
       ],
       "canDo": [
         "opisać mieszkanie, którego szukam: que + subjuntivo",

@@ -465,7 +465,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     género y número con el sustantivo y toma el caso de su función: które, którego, którym, którą, której, którzy;
     coma obligatoria; szukać + genitivo; sin subjuntivo, condicional opcional (miałoby); pokoje cuentan el salón;
     kamienica / blok; kaucja, czynsz administracyjny, najem okazjonalny, prowizja), 36 / 36.
-    SIN bloque de imagen hasta que llegue `b1-u9-flat.png` (prompt en b1-unit-9a.mjs), compartida por los dos cursos.
+    Foto `b1-u9-flat.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
   - Siguiente: unidad 9B «Papeles y trámites» (se pasivo e impersonal; pl formas impersonales) y repaso 7–9.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
