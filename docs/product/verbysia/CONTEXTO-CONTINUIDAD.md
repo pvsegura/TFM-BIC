@@ -498,7 +498,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     masculino personal, przez + acusativo, -no / -to con acusativo, titulares; dzi / zi / ni), 36 / 37.
     Noticias inventadas (lo dice el propio texto). Un fallo aislado de load-content-catalog (orden de ficheros)
     pasó al repetir: parece carga de la máquina, no contenido.
-    SIN bloque de imagen hasta que llegue `b1-u11-news.png` (prompt en b1-unit-11a.mjs), compartida por los dos cursos.
+    Foto `b1-u11-news.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
   - Siguiente: unidad 11B «Lo que me preocupa» (actualidad y medio ambiente; lo que, donde, quien; porcentajes;
     pl porcentajes y números, repaso de -no / -to).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx

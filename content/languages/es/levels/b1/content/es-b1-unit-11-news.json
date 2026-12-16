@@ -11,10 +11,19 @@
   "title": "Jednostka 11A. ¿Has visto las noticias? — wiadomości",
   "description": "Czytasz i komentujesz wiadomości: El cuadro fue robado, El ladrón ha sido detenido, La línea será inaugurada en mayo, Detenido un hombre en Sevilla. Strona bierna z ser + imiesłów (zgoda z podmiotem, por), nieregularne imiesłowy, nagłówki bez czasownika i różnica między pasywą z ser a se.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "El desayuno con noticias" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El desayuno con noticias"
+    },
     {
       "type": "explanation",
       "text": "Niedzielny poranek. Javier czyta wiadomości na tablecie, a Ola robi kawę. Za pierwszym razem posłuchaj, o czym są trzy wiadomości. Za drugim zapisz zdania z ser + imiesłów: fue robado, ha sido encontrado, será inaugurada. Za trzecim zwróć uwagę: dlaczego robado, a inaugurada?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u11-news.png",
+      "alt": "Niedzielne śniadanie w małej kuchni: zaskoczony chłopak czyta wiadomości na tablecie, a rozbawiona dziewczyna pokazuje coś na ekranie; na stole kawa i grzanki z pomidorem."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Noticias" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Noticias"
+    },
     {
       "type": "table",
       "caption": "Wiadomości",
@@ -110,7 +123,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — NOTICIA to jedna wiadomość, a las noticias to też program informacyjny: ¿Has visto las noticias? TITULAR to nagłówek. DETENER to zatrzymać (przez policję), a nie tylko „zatrzymać się” (pararse). I uwaga na fałszywego przyjaciela: suceso to wydarzenie kryminalne albo wypadek (la sección de sucesos), a nie „sukces” (éxito)."
     },
-    { "type": "section", "phase": "structure", "title": "Fue robado, ha sido encontrado" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Fue robado, ha sido encontrado"
+    },
     {
       "type": "explanation",
       "text": "Strona bierna z SER + imiesłów mówi, co stało się z czymś, a nie kto to zrobił. Ser odmieniasz w dowolnym czasie, a imiesłów zgadza się z podmiotem w rodzaju i liczbie, jak przymiotnik: El cuadro fue robado. La línea será inaugurada. Los ladrones fueron detenidos. Las fotos han sido publicadas. Wykonawcę dodajesz przez POR: fue detenido por la policía."
@@ -168,7 +185,11 @@
       "right": "El museo está cerrado los lunes.",
       "explanation": "Estar + imiesłów opisuje stan, rezultat: está cerrado, está roto. Ser + imiesłów opisuje czynność wykonaną przez kogoś: fue cerrado por el ayuntamiento."
     },
-    { "type": "section", "phase": "sound", "title": "Robado, detenido: la d entre vocales" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Robado, detenido: la d entre vocales"
+    },
     {
       "type": "explanation",
       "text": "W imiesłowach -ado, -ido d między samogłoskami jest bardzo miękkie, prawie jak angielskie th w „the”: robado [rro-BA-ðo]. W luźnej mowie w Hiszpanii końcówka -ado często traci d: [rro-BA-o], cansado [kan-SA-o]. W wiadomościach i w piśmie zawsze -ado. Ty wymawiaj miękkie d, ale rozpoznawaj formę bez d."
@@ -184,7 +205,11 @@
         ["la ciudad", "[la thiu-ÐAÐ]", "[la thiu-ÐA]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Las noticias en España" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Las noticias en España"
+    },
     {
       "type": "reading",
       "title": "Sucesos de la semana",
@@ -204,7 +229,11 @@
         "W nagłówkach zobaczysz styl telegraficzny: bez rodzajników, bez ser, z czasem teraźniejszym zamiast przeszłego: El Gobierno aprueba la ley (rząd przyjął ustawę)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: tu telediario" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: tu telediario"
+    },
     {
       "type": "mission",
       "title": "Últimas noticias",
@@ -219,7 +248,10 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¿Has visto las noticias?", "translation": "Widziałeś wiadomości?" },
+        {
+          "text": "¿Has visto las noticias?",
+          "translation": "Widziałeś wiadomości?"
+        },
         {
           "text": "El cuadro fue robado el jueves.",
           "translation": "Obraz został skradziony w czwartek."
@@ -232,7 +264,10 @@
           "text": "La línea será inaugurada en mayo.",
           "translation": "Linia zostanie otwarta w maju."
         },
-        { "text": "Fue elegido por un jurado.", "translation": "Został wybrany przez jury." },
+        {
+          "text": "Fue elegido por un jurado.",
+          "translation": "Został wybrany przez jury."
+        },
         {
           "text": "Detenido un hombre en Sevilla.",
           "translation": "W Sewilli zatrzymano mężczyznę."
