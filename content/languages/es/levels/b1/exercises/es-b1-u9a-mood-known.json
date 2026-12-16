@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-mood-known",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Mam współlokatorkę, która mówi po polsku.” Co wybierasz?",
+  "explanation": "Znana osoba: indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo una compañera de piso que habla polaco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo una compañera de piso que hable polaco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo una compañera de piso quien habla polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

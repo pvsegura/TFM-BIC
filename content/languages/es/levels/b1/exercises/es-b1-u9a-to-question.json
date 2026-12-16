@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-to-question",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zamień na pytanie, zaczynając od ¿Conoces a alguien que: Conozco a alguien que habla polaco.",
+  "explanation": "Habla → hable.",
+  "configuration": {
+    "acceptedAnswers": ["¿Conoces a alguien que hable polaco?"],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-to-negative",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zaprzecz, zaczynając od No hay ningún piso que: Hay un piso que cuesta 500 euros.",
+  "explanation": "Cuesta → cueste.",
+  "configuration": {
+    "acceptedAnswers": ["No hay ningún piso que cueste 500 euros."],
+    "caseSensitive": false
+  }
+}

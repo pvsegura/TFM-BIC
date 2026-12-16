@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-answer",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Hay algún piso que tenga ascensor? — Tak, jest jedno. Co odpowiadasz?",
+  "explanation": "Odpowiedź twierdząca: indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sí, hay uno que tiene ascensor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sí, hay uno que tenga ascensor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sí, hay uno que tendrá ascensor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

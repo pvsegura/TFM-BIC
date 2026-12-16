@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-habitaciones",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Piso de dos habitaciones: ile ma sypialni?",
+  "explanation": "Habitación = sypialnia; salon się nie liczy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwie sypialnie, a do tego salon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwa pokoje razem z salonem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeden pokój i kuchnię."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

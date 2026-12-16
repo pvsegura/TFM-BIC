@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-gap-relatives",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: donde / con quien / en el que.",
+  "explanation": "Miejsce: donde albo en el que; osoba po przyimku: con quien.",
+  "configuration": {
+    "text": "Es la terraza ___ desayunamos. Es la chica con ___ vivo. Es el barrio en el ___ nací.",
+    "gaps": [
+      {
+        "accepted": ["donde", "en la que"]
+      },
+      {
+        "accepted": ["quien", "la que"]
+      },
+      {
+        "accepted": ["que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

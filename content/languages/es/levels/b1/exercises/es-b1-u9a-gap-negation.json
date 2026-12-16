@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-gap-negation",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikami ser, vivir.",
+  "explanation": "No hay ningún… / no conozco a nadie que + subjuntivo.",
+  "configuration": {
+    "text": "No hay ningún piso que ___ barato en el centro. No conozco a nadie que ___ en ese barrio.",
+    "gaps": [
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["viva"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

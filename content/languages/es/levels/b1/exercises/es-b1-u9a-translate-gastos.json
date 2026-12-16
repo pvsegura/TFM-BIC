@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-translate-gastos",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zapytaj po hiszpańsku: Czy opłaty są wliczone?",
+  "explanation": "Los gastos…",
+  "configuration": {
+    "acceptedAnswers": ["¿Los gastos están incluidos?", "¿Están incluidos los gastos?"],
+    "caseSensitive": false
+  }
+}

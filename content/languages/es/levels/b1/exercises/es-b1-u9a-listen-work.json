@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-listen-work",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Oli drugi pokój?",
+  "explanation": "Quiero una habitación donde pueda trabajar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby w nim pracować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dla kota."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby go podnajmować."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

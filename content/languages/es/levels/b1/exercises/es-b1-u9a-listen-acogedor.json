@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-listen-acogedor",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co według Marty znaczy acogedor w ogłoszeniu?",
+  "explanation": "Acogedor significa que mide veinte metros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że mieszkanie jest bardzo małe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że jest bardzo ciepłe."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że właściciel jest miły."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

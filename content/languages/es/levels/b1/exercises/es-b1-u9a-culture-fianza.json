@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-culture-fianza",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Ile wynosi zwykle ustawowa kaucja (fianza) przy wynajmie mieszkania w Hiszpanii?",
+  "explanation": "Tak stanowi hiszpańska ustawa o najmie (LAU).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeden miesięczny czynsz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pół roku czynszu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie ma kaucji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

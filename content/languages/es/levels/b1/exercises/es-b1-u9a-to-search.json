@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-to-search",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 29,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zamień na poszukiwanie, zaczynając od Busco un piso que: Tengo un piso que tiene ascensor.",
+  "explanation": "Tiene → tenga.",
+  "configuration": {
+    "acceptedAnswers": ["Busco un piso que tenga ascensor."],
+    "caseSensitive": false
+  }
+}

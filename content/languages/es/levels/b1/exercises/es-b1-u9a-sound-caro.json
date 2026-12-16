@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-sound-caro",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Które słowo znaczy „drogi” (pojedyncze r, jedno uderzenie)?",
+  "explanation": "Caro / carro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "caro"
+      },
+      {
+        "id": "opt-b",
+        "text": "carro"
+      },
+      {
+        "id": "opt-c",
+        "text": "corro"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

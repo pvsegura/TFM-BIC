@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-mood-search",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Szukam współlokatorki, która nie pali.” Co wybierasz?",
+  "explanation": "Szukana, nieznana osoba: subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Busco una compañera de piso que no fume."
+      },
+      {
+        "id": "opt-b",
+        "text": "Busco una compañera de piso que no fuma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Busco una compañera de piso que no fumará."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

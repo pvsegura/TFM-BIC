@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-listen-terrace",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ostatnie mieszkanie nie ma tarasu. Co ma w zamian?",
+  "explanation": "Tiene una vecina que tiene terraza y que te invita a cenar los viernes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sąsiadkę z tarasem, która zaprasza na kolację."
+      },
+      {
+        "id": "opt-b",
+        "text": "Duży balkon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ogród na dachu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

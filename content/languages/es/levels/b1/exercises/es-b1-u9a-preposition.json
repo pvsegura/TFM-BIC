@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9a-preposition",
+  "lessonId": "es-b1-unit-9-flat",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "„Dziewczyna, z którą mieszkam.” Co wybierasz?",
+  "explanation": "Przyimek przed zaimkiem, bez powtórzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La chica con quien vivo."
+      },
+      {
+        "id": "opt-b",
+        "text": "La chica que vivo con ella."
+      },
+      {
+        "id": "opt-c",
+        "text": "La chica que vivo con."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
