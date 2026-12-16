@@ -456,7 +456,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     się + genitivo, dopóki NIE + futuro perfectivo y genitivo de negación, jak tylko, po + locativo de sustantivo
     verbal, fechas en genitivo, ą = om / on; 14 días para responder o la reclamación se da por aceptada, verificado con
     UOKiK 2026-12-16; rzecznik konsumentów; sin pasiva), 36 / 36.
-    SIN bloque de imagen hasta que llegue `b1-u8-sofa.png` (prompt en b1-unit-8b.mjs), compartida por los dos cursos.
+    Foto `b1-u8-sofa.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
   - Siguiente: unidad 9A «Busco un piso que tenga…» (relativas con indicativo / subjuntivo; pl który en todos los casos).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).

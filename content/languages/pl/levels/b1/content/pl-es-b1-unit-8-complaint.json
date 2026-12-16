@@ -12,10 +12,19 @@
   "title": "Unidad 8B. Składam reklamację — una reclamación por escrito",
   "description": "Presentas una reclamación: cuentas los hechos con fechas (drugiego grudnia), exiges una solución con żądam + genitivo (żądam wymiany, zwrotu pieniędzy) y usas dopóki nie, jak tylko y po + sustantivo verbal. Conoces tus derechos: 14 días y el rzecznik konsumentów.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La kanapa con mancha" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La kanapa con mancha"
+    },
     {
       "type": "explanation",
       "text": "Lucía ha comprado un sofá por internet. Llegó una semana tarde y con una mancha grande. La tienda no contesta al teléfono, así que Lucía y Tomek escriben una reclamación. Primera escucha: ¿qué ha pasado? Segunda: anota qué exige Lucía. Tercera: fíjate en dopóki nie y jak tylko. ¿Lleva no la frase polaca donde el español no lo lleva?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u8-sofa.png",
+      "alt": "Una joven sentada en el suelo escribe en el portátil junto a un sofá gris nuevo con una gran mancha, mientras su amigo fotografía la mancha con el móvil; en el suelo hay cartones y plástico."
     },
     {
       "type": "dialogue",
@@ -97,7 +106,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Reclamar" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Reclamar"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la reclamación",
@@ -128,7 +141,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — REKLAMA es publicidad y REKLAMACJA, reclamación: un falso amigo peligroso. ŻĄDAĆ (exigir) y DOMAGAĆ SIĘ (reclamar, exigir) van con genitivo: żądam zwrotu pieniędzy, domagam się wymiany. NINIEJSZYM, «por la presente», es puro lenguaje de oficina: solo en cartas y documentos."
     },
-    { "type": "section", "phase": "structure", "title": "Dopóki nie, jak tylko, po + sustantivo" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Dopóki nie, jak tylko, po + sustantivo"
+    },
     {
       "type": "explanation",
       "text": "DOPÓKI NIE equivale a «hasta que» y, en polaco, lleva siempre la negación nie. Con el futuro va un verbo perfectivo: Nie zapłacę, dopóki nie wymienią kanapy (no pagaré hasta que me cambien el sofá). JAK TYLKO o GDY TYLKO equivale a «en cuanto», con futuro perfectivo: Jak tylko otrzymam odpowiedź, napiszę. Donde el español pide subjuntivo, el polaco usa el futuro normal."
@@ -181,7 +198,11 @@
       "type": "explanation",
       "text": "Las fechas de los hechos se leen con el ordinal en genitivo: 2 grudnia = drugiego grudnia, 16 grudnia = szesnastego grudnia. «El día 9» = dziewiątego. En un texto oficial puedes escribir dnia 2 grudnia 2026 r. (r. = roku). Los hechos se cuentan en pasado, normalmente perfectivo: kupiłam, przyszła, zadzwoniłam."
     },
-    { "type": "section", "phase": "sound", "title": "Odstąpić, reklamacja" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Odstąpić, reklamacja"
+    },
     {
       "type": "explanation",
       "text": "La ą delante de p o b no suena nasal como en francés: se convierte en «om». Odstąpić [ot-STOM-pich], zastąpić [za-STOM-pich], ząb [zomp]. Delante de t, d, c, cz suena «on»: mądry [MON-dry], kąt [kont], żądać [ZHON-dach]. Y en reklamacja la terminación -cja suena [tsja], con el acento en la penúltima sílaba: re-kla-MA-cja."
@@ -197,7 +218,11 @@
         ["drugiego grudnia", "[dru-GIE-go GRUD-ña]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Tus derechos como consumidor" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Tus derechos como consumidor"
+    },
     {
       "type": "reading",
       "title": "Reklamacja: zamówienie 48213",
@@ -218,7 +243,11 @@
         "Las reclamaciones polacas suelen ser formales y precisas: número de pedido, fechas, precio, lo que exiges y el plazo. Expresiones como w związku z powyższym (por todo lo anterior) dan un tono muy profesional."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: escribe una reclamación" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: escribe una reclamación"
+    },
     {
       "type": "mission",
       "title": "Żądam…",
@@ -245,7 +274,10 @@
           "text": "W załączniku przesyłam zdjęcia uszkodzenia.",
           "translation": "Les adjunto fotos del daño."
         },
-        { "text": "Żądam zwrotu pieniędzy.", "translation": "Exijo la devolución del dinero." },
+        {
+          "text": "Żądam zwrotu pieniędzy.",
+          "translation": "Exijo la devolución del dinero."
+        },
         {
           "text": "Nie zapłacę, dopóki nie wymienią kanapy.",
           "translation": "No pagaré hasta que me cambien el sofá."
