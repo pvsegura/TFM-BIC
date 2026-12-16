@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-ktorego",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «El piso que busco tiene balcón.» ¿Qué eliges?",
+  "explanation": "Szukać + genitivo → którego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mieszkanie, którego szukam, ma balkon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mieszkanie, które szukam, ma balkon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszkanie, który szukam, ma balkon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

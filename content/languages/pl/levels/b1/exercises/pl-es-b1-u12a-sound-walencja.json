@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-sound-walencja",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena w Walencji?",
+  "explanation": "W + W: una w larga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[v va-LEN-tsyi]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[ba-LEN-thia]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[va-len-TSI-i]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

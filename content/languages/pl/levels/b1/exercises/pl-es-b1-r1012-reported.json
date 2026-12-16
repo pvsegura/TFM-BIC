@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-reported",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 52,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Ayer Marta dijo: «Wrócę jutro». ¿Cómo lo cuentas hoy?",
+  "explanation": "Mismo tiempo; jutro → dziś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powiedziała, że wróci dziś."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiedziała, że wróciłaby wczoraj."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powiedziała, że wraca jutro wczoraj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

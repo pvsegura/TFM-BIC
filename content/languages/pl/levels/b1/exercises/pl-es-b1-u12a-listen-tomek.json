@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-listen-tomek",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué recuerda Tomek de Valencia?",
+  "explanation": "Jechałem tym parkiem rowerem…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que fue en bici por el parque casi hasta el mar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que se perdió en las Fallas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que comió paella de marisco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

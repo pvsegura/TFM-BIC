@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-no-to",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«En el antiguo cauce hicieron un parque» en estilo de reportaje. ¿Qué eliges?",
+  "explanation": "-no / -to + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W starym korycie zrobiono park."
+      },
+      {
+        "id": "opt-b",
+        "text": "W starym korycie zrobiono parku."
+      },
+      {
+        "id": "opt-c",
+        "text": "W starym korycie zrobiony park."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

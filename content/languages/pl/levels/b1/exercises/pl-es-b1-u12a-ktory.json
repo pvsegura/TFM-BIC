@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-ktory",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«La ciudad en la que nací.» ¿Qué eliges?",
+  "explanation": "W + locativo de który.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Miasto, w którym się urodziłam."
+      },
+      {
+        "id": "opt-b",
+        "text": "Miasto, w który się urodziłam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Miasto, które się urodziłam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

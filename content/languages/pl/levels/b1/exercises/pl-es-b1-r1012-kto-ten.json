@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-kto-ten",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 50,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «Quien llega primero, elige sitio.» ¿Qué eliges?",
+  "explanation": "Kto…, ten…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kto pierwszy przyjdzie, ten wybiera miejsce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Który pierwszy przyjdzie, wybiera miejsce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co pierwszy przyjdzie, ten wybiera miejsce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-polecam",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Os recomiendo que vengáis en marzo.» ¿Qué eliges?",
+  "explanation": "Polecam, żebyście + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Polecam, żebyście przyjechali w marcu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Polecam, że przyjedziecie w marcu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Polecam, żebyście przyjeżdżacie w marcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

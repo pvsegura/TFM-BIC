@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-state",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 45,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «El museo está cerrado los lunes.» ¿Qué eliges?",
+  "explanation": "Estado: być.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Muzeum jest zamknięte w poniedziałki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Muzeum zostało zamknięte w poniedziałki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Muzeum zamknięto w poniedziałki zawsze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

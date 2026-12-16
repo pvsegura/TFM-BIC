@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-sound-sewilla",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se pronuncia la doble l de Sewilla?",
+  "explanation": "No es la ll española.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como una l larga: [se-VIL-la]."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como la ll española: [se-VI-ya]."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como ł: [se-VI-wa]."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

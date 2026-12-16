@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-culture-turia",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿por qué hay un parque en el antiguo cauce del Turia?",
+  "explanation": "Po wielkiej powodzi…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque tras la riada de 1957 el río fue desviado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque el río se secó por el calor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque el río nunca pasó por la ciudad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

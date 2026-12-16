@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-percent",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 49,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «El 70 % de los vecinos prefiere un parque.» ¿Qué eliges?",
+  "explanation": "Verbo en singular.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Siedemdziesiąt procent mieszkańców woli park."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siedemdziesiąt procent mieszkańców wolą park."
+      },
+      {
+        "id": "opt-c",
+        "text": "Siedemdziesiąt procentów mieszkańcy wolą park."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

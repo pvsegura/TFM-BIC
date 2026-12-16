@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-culture-tribunal",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cómo funciona el Tribunal de las Aguas?",
+  "explanation": "Wszystko odbywa się ustnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todo es oral, sin documentos escritos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por correo electrónico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con abogados y jueces profesionales."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

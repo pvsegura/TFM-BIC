@@ -507,8 +507,18 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     porcentajes y números ≥ 5 con genitivo y verbo en singular (-ło), procent invariable, większość / połowa;
     martwi mnie, że + indicativo; cinco fracciones de basura, smog, rada osiedla, budżet obywatelski), 36 / 36.
     Foto `b1-u11-meeting.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
-  - Siguiente: unidad 12A «Tarea final: organizar una estancia en España» (integración; examen B1 en 12B) y
-    repaso 10–12.
+  - Unidad 12A (tarea final «un reportaje sobre tu ciudad») escrita en los dos: `es-b1-unit-12-report` (order 120,
+    draft; Ola escribe sobre Cracovia para la web de la agencia: plaza del Mercado, Lonja de los Paños reconstruida
+    en el s. XVI, hejnał, Wawel, Kazimierz, obwarzanek IGP 2010; mapa de herramientas B1 por unidad, os recomiendo
+    que + subjuntivo, estructura titular / entradilla / párrafos, exónimos Cracovia, Varsovia, Vístula) y
+    `pl-es-b1-unit-12-report` (order 1120; Lucía escribe sobre Valencia: Turia desviado tras la riada de 1957 y parque
+    de unos 9 km, Lonja de la Seda, Tribunal de las Aguas los jueves, paella de pollo y conejo, Fallas UNESCO 2016;
+    polecam, żebyście + pasado, warto, estilo indirecto sin cambio de tiempo, w Walencji / na Majorce), 37 / 37.
+    Repaso 10–12 (24 + 24): `b1-review-10-12.mjs` (`es-b1-r1012-*`) y `pl-es-b1-review-10-12.mjs` (`pl-es-b1-r1012-*`).
+    Se quitó del diálogo es una autocorrección con «recomendaría que subiera» (imperfecto de subjuntivo = B2).
+    Aviso: el modelo de un ejercicio write debe cumplir sus propios minWords / maxWords (content:validate).
+    SIN bloque de imagen hasta que lleguen `b1-u12-krakow.png` (es) y `b1-u12-valencia.png` (pl).
+  - Siguiente: unidad 12B «Examen B1» en los dos (modelo propio inspirado en DELE / certyfikat, como el 12B de A2).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

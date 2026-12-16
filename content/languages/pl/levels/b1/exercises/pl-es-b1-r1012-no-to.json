@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-no-to",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 46,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «Detuvieron al sospechoso.» ¿Qué eliges?",
+  "explanation": "-no / -to + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zatrzymano podejrzanego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zatrzymano podejrzany."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zatrzymane podejrzanego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-listen-task",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué quiere la señora Nowicka?",
+  "explanation": "Żeby to nie był nudny przewodnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un reportaje que dé ganas de ir a Valencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una guía con la lista de monumentos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una traducción del blog al español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

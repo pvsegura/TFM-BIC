@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-reported",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "La abuela dice: «Paella jest z królikiem». ¿Cómo lo cuentas?",
+  "explanation": "El tiempo no cambia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Babcia mówi, że paella jest z królikiem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Babcia mówi, że paella była z królikiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Babcia mówi, czy paella jest z królikiem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

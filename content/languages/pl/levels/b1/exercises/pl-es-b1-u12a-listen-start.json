@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-listen-start",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por dónde empezaría Lucía el reportaje?",
+  "explanation": "Od rzeki, której nie ma.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por el antiguo cauce del río, hoy un parque."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por la catedral."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

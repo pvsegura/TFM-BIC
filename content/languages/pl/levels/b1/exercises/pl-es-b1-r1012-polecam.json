@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-r1012-polecam",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 51,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. «Te recomiendo que vengas en mayo.» ¿Qué eliges?",
+  "explanation": "Polecam, żebyś + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Polecam, żebyś przyjechał w maju."
+      },
+      {
+        "id": "opt-b",
+        "text": "Polecam, że przyjedziesz w maju."
+      },
+      {
+        "id": "opt-c",
+        "text": "Polecam, żebyś przyjedziesz w maju."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

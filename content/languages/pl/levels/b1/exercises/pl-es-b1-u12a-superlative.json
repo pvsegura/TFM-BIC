@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-superlative",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«Una de las ciudades más bonitas de España.» ¿Qué eliges?",
+  "explanation": "Jedno z + genitivo plural.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jedno z najpiękniejszych miast Hiszpanii."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jedno najpiękniejsze miasto z Hiszpanii."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jedno z najpiękniejsze miasta Hiszpanii."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

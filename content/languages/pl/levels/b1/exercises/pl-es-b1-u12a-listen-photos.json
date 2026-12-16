@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-listen-photos",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo hará Lucía las fotos?",
+  "explanation": "W marcu lecę do Walencji…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En marzo, en las Fallas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Este fin de semana, en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nunca: las busca en internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

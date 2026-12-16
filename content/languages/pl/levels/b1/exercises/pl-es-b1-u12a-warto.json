@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-warto",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Warto wejść na wieżę?",
+  "explanation": "Warto + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Merece la pena subir a la torre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es peligroso subir a la torre."
+      },
+      {
+        "id": "opt-c",
+        "text": "No se puede subir a la torre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

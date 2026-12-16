@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u12a-gap-passive",
+  "lessonId": "pl-es-b1-unit-12-report",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Completa la pasiva con zostać en pasado: zbudować (giełda), przenieść (rzeka → przeniesiona).",
+  "explanation": "Zostać y participio concuerdan.",
+  "configuration": {
+    "text": "Giełda ___ ___ w XV wieku. Rzeka ___ przeniesiona poza miasto.",
+    "gaps": [
+      {
+        "accepted": ["została"]
+      },
+      {
+        "accepted": ["zbudowana"]
+      },
+      {
+        "accepted": ["została"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
