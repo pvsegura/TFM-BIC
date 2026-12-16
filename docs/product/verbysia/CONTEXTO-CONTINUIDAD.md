@@ -499,8 +499,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Noticias inventadas (lo dice el propio texto). Un fallo aislado de load-content-catalog (orden de ficheros)
     pasó al repetir: parece carga de la máquina, no contenido.
     Foto `b1-u11-news.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
-  - Siguiente: unidad 11B «Lo que me preocupa» (actualidad y medio ambiente; lo que, donde, quien; porcentajes;
-    pl porcentajes y números, repaso de -no / -to).
+  - Unidad 11B escrita en los dos (reunión de vecinos: parque o aparcamiento en la plaza vacía; el calor, los
+    mayores, los niños; gana el parque): `es-b1-unit-11-worries` (order 115, draft; lo que… es…, donde, quien tras
+    preposición y «quien = el que», porcentajes con artículo, la mitad / un tercio / la mayoría con concordancia
+    doble, me preocupa que + subjuntivo presente; contenedores de colores; refugios climáticos y toldos; c / s y
+    seseo) y `pl-es-b1-unit-11-worries` (order 1115; to, co con co declinado: czego, o czym; gdzie; kto…, ten…;
+    porcentajes y números ≥ 5 con genitivo y verbo en singular (-ło), procent invariable, większość / połowa;
+    martwi mnie, że + indicativo; cinco fracciones de basura, smog, rada osiedla, budżet obywatelski), 36 / 36.
+    SIN bloque de imagen hasta que llegue `b1-u11-meeting.png` (prompt en b1-unit-11b.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 12A «Tarea final: organizar una estancia en España» (integración; examen B1 en 12B) y
+    repaso 10–12.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

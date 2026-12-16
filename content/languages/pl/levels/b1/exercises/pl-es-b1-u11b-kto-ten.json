@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-kto-ten",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Quien separa la basura ayuda a todos.» ¿Qué eliges?",
+  "explanation": "Kto…, ten…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kto segreguje śmieci, ten pomaga wszystkim."
+      },
+      {
+        "id": "opt-b",
+        "text": "Który segreguje śmieci, pomaga wszystkim."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co segreguje śmieci, ten pomaga wszystkim."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-czego",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«No entiendo lo que dices.» ¿Qué eliges?",
+  "explanation": "Rozumieć con negación: genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie rozumiem tego, co mówisz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie rozumiem to, co mówisz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie rozumiem, czego mówisz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

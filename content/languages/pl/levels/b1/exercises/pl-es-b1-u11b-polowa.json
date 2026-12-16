@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-polowa",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«La mitad de los coches no son del barrio.» ¿Qué eliges?",
+  "explanation": "Połowa + genitivo + singular.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Połowa samochodów nie jest z dzielnicy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Połowa samochody nie są z dzielnicy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Połowa samochodów nie są z dzielnicy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

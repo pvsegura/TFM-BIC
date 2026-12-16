@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-listen-krystyna",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿con qué sueña pani Krystyna?",
+  "explanation": "To, o czym marzę…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con un banco a la sombra."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con un aparcamiento debajo del parque."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con una piscina para niños."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

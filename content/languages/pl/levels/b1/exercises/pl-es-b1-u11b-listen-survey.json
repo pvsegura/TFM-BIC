@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-listen-survey",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: según la encuesta, ¿cuántos vecinos prefieren un parque?",
+  "explanation": "Sześćdziesiąt procent…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 60 %."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 40 %."
+      },
+      {
+        "id": "opt-c",
+        "text": "La mitad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-srodowisko",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa środowisko pracy?",
+  "explanation": "Środowisko = también entorno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El entorno de trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "La protección del medio ambiente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las vacaciones del trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

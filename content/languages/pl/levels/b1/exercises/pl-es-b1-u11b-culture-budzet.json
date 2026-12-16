@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-culture-budzet",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué es el budżet obywatelski?",
+  "explanation": "Presupuesto participativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un presupuesto en el que los vecinos proponen y votan proyectos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un impuesto para el barrio."
+      },
+      {
+        "id": "opt-c",
+        "text": "La pensión de los jubilados."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

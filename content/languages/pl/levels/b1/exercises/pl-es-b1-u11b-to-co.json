@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-to-co",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Lo que me preocupa es el ruido.» ¿Qué eliges?",
+  "explanation": "Martwić: co en nominativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To, co mnie martwi, to hałas."
+      },
+      {
+        "id": "opt-b",
+        "text": "To, czego mnie martwi, to hałas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Co mnie martwi, jest hałas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

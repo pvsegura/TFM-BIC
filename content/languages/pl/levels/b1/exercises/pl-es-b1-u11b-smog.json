@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u11b-smog",
+  "lessonId": "pl-es-b1-unit-11-worries",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Cuándo es más típico el smog en las ciudades polacas?",
+  "explanation": "Calefacciones.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En invierno."
+      },
+      {
+        "id": "opt-b",
+        "text": "En verano."
+      },
+      {
+        "id": "opt-c",
+        "text": "En primavera, por el polen."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
