@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-sound-zadam",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ą en żądam?",
+  "explanation": "Ą delante de d: «on».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[on]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[om]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[a]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

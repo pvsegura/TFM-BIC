@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-sound-astap",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ą en odstąpić?",
+  "explanation": "Ą delante de p: «om».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[om]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[an]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[a]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

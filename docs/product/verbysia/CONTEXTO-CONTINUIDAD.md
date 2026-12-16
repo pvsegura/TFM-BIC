@@ -448,7 +448,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     w sprawie, w związku z, uprzejmie proszę o, sustantivos -anie / -enie + genitivo, aby, zanim / przed + instr.,
     dysponować + instr.; prz; títulos en vocativo, obiadokolacja; sin pasiva, que es la unidad 11), 36 / 36.
     Foto `b1-u8-email.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
-  - Siguiente: unidad 8B «Una reclamación por escrito» (es reclamar, sin que / para que; pl reklamacja, odstąpić od umowy).
+  - Unidad 8B escrita en los dos (un sofá comprado por internet llega tarde y manchado; la protagonista escribe la
+    reclamación con ayuda de un amigo): `es-b1-unit-8-complaint` (order 85, draft; estructura de la reclamación, me pongo
+    en contacto con ustedes, les adjunto… para que, solicito que + subj., hasta que / en cuanto / después de que + subj.
+    en futuro e indicativo en pasado, sin no tras hasta que; -ción / -ciones; hojas de reclamaciones, 14 días de
+    desistimiento, OMIC) y `pl-es-b1-unit-8-complaint` (order 1085; reklama ≠ reklamacja, niniejszym, żądać / domagać
+    się + genitivo, dopóki NIE + futuro perfectivo y genitivo de negación, jak tylko, po + locativo de sustantivo
+    verbal, fechas en genitivo, ą = om / on; 14 días para responder o la reclamación se da por aceptada, verificado con
+    UOKiK 2026-12-16; rzecznik konsumentów; sin pasiva), 36 / 36.
+    SIN bloque de imagen hasta que llegue `b1-u8-sofa.png` (prompt en b1-unit-8b.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 9A «Busco un piso que tenga…» (relativas con indicativo / subjuntivo; pl który en todos los casos).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

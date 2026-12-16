@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-facts-tense",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Cuentas los hechos de la reclamación. ¿Qué frase es la mejor?",
+  "explanation": "Pasado perfectivo con fechas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Drugiego grudnia kupiłam kanapę, a przyszła szesnastego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Drugiego grudnia kupuję kanapę, a przychodzi szesnastego."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dwa grudzień kupiłam kanapę, a przyszła szesnaście."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

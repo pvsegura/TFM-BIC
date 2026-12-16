@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-culture-online",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Compras por internet en la UE. ¿Cuánto tiempo tienes normalmente para desistir sin explicaciones?",
+  "explanation": "Odstąpienie od umowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "14 días desde que recibes el producto."
+      },
+      {
+        "id": "opt-b",
+        "text": "3 días desde el pedido."
+      },
+      {
+        "id": "opt-c",
+        "text": "30 días desde el pago."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

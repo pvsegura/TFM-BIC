@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-rzecznik",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Quién es el miejski rzecznik konsumentów?",
+  "explanation": "Rzecznik = defensor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El defensor municipal del consumidor."
+      },
+      {
+        "id": "opt-b",
+        "text": "El dueño de la tienda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un abogado de pago."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

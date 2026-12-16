@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-listen-wants",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué exige Lucía?",
+  "explanation": "Żądam wymiany kanapy na nową bez dodatkowych kosztów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un sofá nuevo sin coste adicional."
+      },
+      {
+        "id": "opt-b",
+        "text": "La devolución del dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un descuento para la próxima compra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-listen-problem",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasa al sofá?",
+  "explanation": "Przyszła tydzień za późno, a do tego ma tu ogromną plamę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llegó tarde y con una mancha."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es demasiado pequeño."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es de otro color."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

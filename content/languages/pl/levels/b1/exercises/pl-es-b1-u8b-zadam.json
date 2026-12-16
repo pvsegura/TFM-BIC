@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-zadam",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Exijo la devolución del dinero.» ¿Qué eliges?",
+  "explanation": "Żądam + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żądam zwrotu pieniędzy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żądam zwrot pieniędzy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żądam zwrotem pieniędzy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

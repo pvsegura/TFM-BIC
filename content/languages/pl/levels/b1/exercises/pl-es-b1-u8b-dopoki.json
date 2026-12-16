@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-dopoki",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«No pagaré hasta que me cambien el sofá.» ¿Qué eliges?",
+  "explanation": "Dopóki nie + futuro perfectivo; tras la negación, genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie zapłacę, dopóki nie wymienią kanapy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie zapłacę, dopóki wymienią kanapę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie zapłacę, dopóki nie wymieniliby kanapy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-culture-14",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "En Polonia, ¿qué pasa si el vendedor no responde a tu reclamación en 14 días?",
+  "explanation": "Silencio = aceptación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se considera aceptada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se considera rechazada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tienes que volver a enviarla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

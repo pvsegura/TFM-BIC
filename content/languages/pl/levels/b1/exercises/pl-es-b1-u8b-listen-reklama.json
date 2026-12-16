@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-listen-reklama",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué confunde siempre Lucía?",
+  "explanation": "Reklamację? Nie reklamę?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Reklama y reklamacja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kanapa y fotel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sklep y zamówienie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

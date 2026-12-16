@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-order-structure",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "published",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 42,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena las partes de la reclamación.",
+  "explanation": "Motivo, hechos, exigencia, plazo.",
+  "configuration": {
+    "items": [
+      "Niniejszym składam reklamację…",
+      "Drugiego grudnia kupiłam…",
+      "Żądam wymiany…",
+      "W przeciwnym razie…"
+    ],
+    "joiner": " "
+  }
+}

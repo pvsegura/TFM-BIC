@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-gap-genitive",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Completa en genitivo: zwrot pieniędzy, wymiana kanapy, naprawa telefonu.",
+  "explanation": "Żądać / domagać się + genitivo.",
+  "configuration": {
+    "text": "Żądam ___ pieniędzy. Domagam się ___ kanapy. Żądam ___ telefonu.",
+    "gaps": [
+      {
+        "accepted": ["zwrotu"]
+      },
+      {
+        "accepted": ["wymiany"]
+      },
+      {
+        "accepted": ["naprawy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

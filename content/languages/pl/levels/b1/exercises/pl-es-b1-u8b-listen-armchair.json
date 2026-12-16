@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-listen-armchair",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿con qué condición le deja Tomek el sillón?",
+  "explanation": "Żebyś nic na nim nie jadła.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no coma nada encima."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que se lo devuelva el viernes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que pague el transporte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

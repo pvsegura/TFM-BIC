@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8b-aby",
+  "lessonId": "pl-es-b1-unit-8-complaint",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 620,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "«Pido que la tienda recoja el sofá.» (formal) ¿Qué eliges?",
+  "explanation": "Proszę, aby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Proszę, aby sklep odebrał kanapę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Proszę, że sklep odbierze kanapę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę, aby sklep odbierze kanapę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
