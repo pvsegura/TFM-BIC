@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-temu",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Llegué a Polonia hace dos años.» ¿Qué eliges?",
+  "explanation": "Temu va detrás.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyjechałam do Polski dwa lata temu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyjechałam do Polski temu dwa lata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyjeżdżam do Polski od dwóch lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

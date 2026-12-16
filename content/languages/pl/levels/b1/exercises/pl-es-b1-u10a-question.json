@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-question",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo preguntas: «¿Desde cuándo trabajas aquí?»",
+  "explanation": "Od kiedy…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od kiedy tu pracujesz?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy temu tu pracujesz?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przez kiedy tu pracujesz?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

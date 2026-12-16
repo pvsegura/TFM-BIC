@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-od-present",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Llevo tres años viviendo en Polonia.» ¿Qué eliges?",
+  "explanation": "Od + genitivo + presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od trzech lat mieszkam w Polsce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przez trzy lata mieszkam w Polsce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzy lata temu mieszkam w Polsce."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-gap-aspect",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa: pracowałam / skończyłam, czytałem / przeczytałem.",
+  "explanation": "Proceso o resultado.",
+  "configuration": {
+    "text": "Przez trzy lata ___ w hotelu, a w zeszłym tygodniu ___ kurs. Wczoraj cały wieczór ___ książkę, ale jej nie ___.",
+    "gaps": [
+      {
+        "accepted": ["pracowałam"]
+      },
+      {
+        "accepted": ["skończyłam"]
+      },
+      {
+        "accepted": ["czytałem"]
+      },
+      {
+        "accepted": ["przeczytałem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

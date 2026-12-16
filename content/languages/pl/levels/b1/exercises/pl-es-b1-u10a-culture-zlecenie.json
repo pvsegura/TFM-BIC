@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-culture-zlecenie",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué es una umowa zlecenie?",
+  "explanation": "No es el contrato laboral clásico.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un contrato civil por encargo, con menos derechos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un contrato indefinido de funcionario."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un contrato de alquiler."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

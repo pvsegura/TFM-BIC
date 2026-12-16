@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-listen-start",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo empezó Lucía a estudiar polaco?",
+  "explanation": "Zaczęłam pięć lat temu na Erasmusie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hace cinco años, de Erasmus."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hace dos años, en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "El año pasado, en un call center."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

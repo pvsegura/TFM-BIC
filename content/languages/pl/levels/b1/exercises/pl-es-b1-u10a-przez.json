@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-przez",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Trabajé cinco años en un banco (ya no).» ¿Qué eliges?",
+  "explanation": "Periodo cerrado: przez + acusativo, pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przez pięć lat pracowałem w banku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od pięciu lat pracuję w banku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pięć lat temu pracuję w banku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

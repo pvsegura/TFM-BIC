@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-listen-madrid",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pasó hace una semana en la empresa?",
+  "explanation": "Tydzień temu dzwonił do nas klient z Madrytu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llamó un cliente de Madrid y nadie le entendió."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se fue la única empleada española."
+      },
+      {
+        "id": "opt-c",
+        "text": "Abrieron una oficina en Madrid."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

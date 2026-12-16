@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-na-reke",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Una oferta dice: 5000 zł na rękę. ¿Qué es?",
+  "explanation": "Lo que te llega a la mano.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "5000 złotych netos al mes."
+      },
+      {
+        "id": "opt-b",
+        "text": "5000 złotych brutos al año."
+      },
+      {
+        "id": "opt-c",
+        "text": "5000 złotych en efectivo una vez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

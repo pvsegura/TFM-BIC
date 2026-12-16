@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-listen-hotel",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto tiempo trabajó Lucía en el hotel de Valencia?",
+  "explanation": "Przez trzy lata pracowałam w hotelu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tres años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un año."
+      },
+      {
+        "id": "opt-c",
+        "text": "Veinte años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

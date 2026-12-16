@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-culture-salary",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Cómo se suele indicar el sueldo en las ofertas polacas?",
+  "explanation": "Brutto / netto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al mes, en bruto o en neto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al año, siempre en bruto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por semana, en efectivo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

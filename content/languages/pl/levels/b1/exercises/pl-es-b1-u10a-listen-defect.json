@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-listen-defect",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué defecto de verdad cuenta Lucía?",
+  "explanation": "O czwartej, jak w Hiszpanii.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Come muy tarde y creen que está a dieta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es perfeccionista."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llega siempre tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-etat",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa praca na pół etatu?",
+  "explanation": "Etat: puesto con horario.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trabajo a media jornada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trabajo con medio sueldo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabajo de seis meses."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-wlasnie",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Acabo de terminar el curso.» ¿Qué eliges?",
+  "explanation": "Właśnie + perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Właśnie skończyłam kurs."
+      },
+      {
+        "id": "opt-b",
+        "text": "Właśnie kończyłam kurs."
+      },
+      {
+        "id": "opt-c",
+        "text": "Właśnie skończę kurs."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

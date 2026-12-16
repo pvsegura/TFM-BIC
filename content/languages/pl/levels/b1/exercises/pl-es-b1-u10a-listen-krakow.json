@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10a-listen-krakow",
+  "lessonId": "pl-es-b1-unit-10-interview",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿desde cuándo vive Lucía en Cracovia?",
+  "explanation": "Od dwóch lat mieszkam w Krakowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Desde hace dos años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Desde hace cinco años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desde la semana pasada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
