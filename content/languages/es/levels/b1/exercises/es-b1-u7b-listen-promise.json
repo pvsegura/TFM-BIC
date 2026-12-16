@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-listen-promise",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Diego obiecał na koniec wieczoru?",
+  "explanation": "Me dijo que me llamaría al día siguiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że zadzwoni następnego dnia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że przyjdzie po nią rano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że napisze wieczorem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

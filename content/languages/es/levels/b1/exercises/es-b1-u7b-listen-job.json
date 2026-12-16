@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-listen-job",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Diego opowiedział o swojej pracy?",
+  "explanation": "Me contó que trabajaba en un banco, pero que estaba harto y que quería ser cocinero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że pracuje w banku, ale chce zostać kucharzem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że jest kucharzem w indyjskiej restauracji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że szuka pracy w banku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

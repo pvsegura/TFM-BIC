@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-gusto",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Diego pytał o gust w ogóle: „¿Te gusta la comida india?” Co wybierasz?",
+  "explanation": "Imperfecto: ogólny stan, nie jedna sytuacja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me preguntó si me gustaba la comida india."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me preguntó si me gustó la comida india."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me preguntó si me gustará la comida india."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

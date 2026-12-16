@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-write-chat",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 71,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Wczoraj poznałeś(-aś) kogoś ciekawego. Napisz do przyjaciółki, o co cię pytał(a), co ci opowiedział(a) i co obiecał(a).",
+  "explanation": "Sprawdź: me dijo que + imperfecto, me preguntó si / dónde, había + participio, condicional przy obietnicach.",
+  "configuration": {
+    "modelAnswer": "¡Ayer conocí a un chico en la clase de salsa! Se llama Andrés. Me preguntó de dónde era y le dije que era de Polonia. Me contó que había vivido un año en Varsovia y que le encantaban los pierogi. Luego me preguntó si quería tomar algo después de clase. Fuimos a un bar y me dijo que trabajaba de enfermero en un hospital. Al final me prometió que el sábado me enseñaría a bailar mejor.",
+    "checklist": [
+      "me dijo que + imperfecto",
+      "me preguntó si / de dónde",
+      "había + participio",
+      "condicional"
+    ],
+    "minWords": 50,
+    "maxWords": 120
+  }
+}

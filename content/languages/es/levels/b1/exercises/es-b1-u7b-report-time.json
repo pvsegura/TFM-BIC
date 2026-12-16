@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-report-time",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Opowiedz, zaczynając od Me dijo que: „Mañana voy a Sevilla.”",
+  "explanation": "Voy → iba; mañana → al día siguiente.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Me dijo que al día siguiente iba a Sevilla.",
+      "Me dijo que iba a Sevilla al día siguiente."
+    ],
+    "caseSensitive": false
+  }
+}

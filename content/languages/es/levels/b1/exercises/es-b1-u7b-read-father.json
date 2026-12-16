@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-read-father",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 740,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Tekst La primera cita de mis abuelos: co odpowiedział dziadek, gdy pradziadek zapytał, czego chce?",
+  "explanation": "«Bailar otra vez con su hija».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że chce znowu zatańczyć z jego córką."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że chce się z nią ożenić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że przyniósł ciastka dla całej rodziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

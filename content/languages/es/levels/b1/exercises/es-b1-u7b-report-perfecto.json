@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-report-perfecto",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 640,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 64,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Opowiedz, zaczynając od Me dijo que: „He perdido las llaves.”",
+  "explanation": "He perdido → había perdido.",
+  "configuration": {
+    "acceptedAnswers": ["Me dijo que había perdido las llaves."],
+    "caseSensitive": false
+  }
+}

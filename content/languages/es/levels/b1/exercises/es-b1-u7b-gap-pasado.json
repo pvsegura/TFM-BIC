@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-gap-pasado",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Ola opowiada: „He estado en Cracovia.” „Me encantó.” „Conocí a mucha gente.”",
+  "explanation": "Perfecto i indefinido → pluscuamperfecto: había + participio.",
+  "configuration": {
+    "text": "Dijo que ___ estado en Cracovia, que le ___ encantado y que ___ conocido a mucha gente.",
+    "gaps": [
+      {
+        "accepted": ["había"]
+      },
+      {
+        "accepted": ["había"]
+      },
+      {
+        "accepted": ["había"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

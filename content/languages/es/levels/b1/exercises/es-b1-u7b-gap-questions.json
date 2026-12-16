@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-gap-questions",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Opowiedz pytania Diega: „¿Dónde vives?” „¿Cuándo llegaste a España?” „¿Qué te gusta hacer?”",
+  "explanation": "Słowo pytające zostaje, czas się przesuwa.",
+  "configuration": {
+    "text": "Me preguntó dónde ___, cuándo ___ llegado a España y qué me ___ hacer.",
+    "gaps": [
+      {
+        "accepted": ["vivía"]
+      },
+      {
+        "accepted": ["había"]
+      },
+      {
+        "accepted": ["gustaba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

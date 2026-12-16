@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-report-yesno",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Opowiedz, zaczynając od Me preguntó: „¿Estás cansada?”",
+  "explanation": "Si + imperfecto.",
+  "configuration": {
+    "acceptedAnswers": ["Me preguntó si estaba cansada."],
+    "caseSensitive": false
+  }
+}

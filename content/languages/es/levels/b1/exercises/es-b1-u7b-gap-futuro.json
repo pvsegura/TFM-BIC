@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-gap-futuro",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Ola opowiada: „Te llamaré.” „Volveré en verano.” „Voy a aprender polaco.”",
+  "explanation": "Futuro → condicional; voy a → iba a.",
+  "configuration": {
+    "text": "Me dijo que me ___, que ___ en verano y que ___ a aprender polaco.",
+    "gaps": [
+      {
+        "accepted": ["llamaría"]
+      },
+      {
+        "accepted": ["volvería"]
+      },
+      {
+        "accepted": ["iba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

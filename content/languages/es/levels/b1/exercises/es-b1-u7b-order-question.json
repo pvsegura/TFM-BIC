@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-order-question",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 43,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Zapytał mnie, kiedy przyjechałam do Hiszpanii.",
+  "explanation": "Me preguntó + cuándo + pluscuamperfecto.",
+  "configuration": {
+    "items": ["Me preguntó", "cuándo", "había llegado", "a España."],
+    "joiner": " "
+  }
+}

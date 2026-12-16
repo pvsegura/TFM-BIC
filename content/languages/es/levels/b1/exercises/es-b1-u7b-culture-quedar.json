@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-culture-quedar",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Jak zwykle proponuje się spotkanie po hiszpańsku?",
+  "explanation": "Najczęstsze słowo to quedar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Quedamos el viernes?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Citamos el viernes?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Encontramos el viernes?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

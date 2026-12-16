@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-invito",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Kelner przynosi rachunek. Chcesz zapłacić za wszystkich. Co mówisz?",
+  "explanation": "Invitar w barze = stawiać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hoy invito yo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hoy pago a medias."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hoy me invitas tú."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

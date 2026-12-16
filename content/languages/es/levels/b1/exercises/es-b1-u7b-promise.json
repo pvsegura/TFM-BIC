@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-promise",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Wczoraj Diego powiedział „te llamaré mañana”. Jak to opowiadasz dziś?",
+  "explanation": "Futuro → condicional, mañana → al día siguiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me dijo que me llamaría al día siguiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me dijo que me llamará mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me dijo que me llamaba al día siguiente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

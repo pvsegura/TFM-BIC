@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-report-future",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Opowiedz, zaczynając od Me dijo que: „Llegaré tarde.”",
+  "explanation": "Llegaré → llegaría.",
+  "configuration": {
+    "acceptedAnswers": ["Me dijo que llegaría tarde."],
+    "caseSensitive": false
+  }
+}

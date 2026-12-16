@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-sound-which",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz lla-MA-ba. Co to za forma?",
+  "explanation": "Akcent w środku: imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "llamaba (dzwonił)"
+      },
+      {
+        "id": "opt-b",
+        "text": "llamará (zadzwoni)"
+      },
+      {
+        "id": "opt-c",
+        "text": "llamaría (zadzwoniłby)"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

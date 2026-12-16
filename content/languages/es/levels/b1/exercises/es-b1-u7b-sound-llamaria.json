@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-sound-llamaria",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w llamaría?",
+  "explanation": "i oraz a to dwie sylaby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "lla-ma-RÍ-a"
+      },
+      {
+        "id": "opt-b",
+        "text": "lla-MA-ria"
+      },
+      {
+        "id": "opt-c",
+        "text": "lla-ma-RIA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

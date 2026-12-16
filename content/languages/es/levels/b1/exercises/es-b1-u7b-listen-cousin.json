@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-listen-cousin",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim jest Diego dla Javiera?",
+  "explanation": "Es mi primo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jego kuzynem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jego szefem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jego sąsiadem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

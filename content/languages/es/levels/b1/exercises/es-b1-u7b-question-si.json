@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-question-si",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„¿Tienes hermanos?” Jak opowiadasz to pytanie?",
+  "explanation": "Pytanie tak/nie: si + imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me preguntó si tenía hermanos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me preguntó que tenía hermanos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me preguntó si tengo hermanos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

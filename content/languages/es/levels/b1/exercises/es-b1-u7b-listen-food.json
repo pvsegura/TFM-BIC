@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-listen-food",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co najpierw zapytał Diego?",
+  "explanation": "Me preguntó si me gustaba la comida india.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy Ola lubi kuchnię indyjską."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdzie Ola pracuje."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy Ola ma chłopaka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-match-time",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Połącz słowa z rozmowy z ich wersją w opowiadaniu.",
+  "explanation": "Patrzysz z innego dnia.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "hoy",
+        "right": "aquel día"
+      },
+      {
+        "left": "mañana",
+        "right": "al día siguiente"
+      },
+      {
+        "left": "ayer",
+        "right": "el día anterior"
+      },
+      {
+        "left": "aquí",
+        "right": "allí"
+      }
+    ]
+  }
+}

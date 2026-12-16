@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u7b-listen-advice",
+  "lessonId": "es-b1-unit-7-conversation",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Javier poradził Diegowi?",
+  "explanation": "Le dije: «¡Llámala ya, hombre!».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby zadzwonił od razu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby poczekał jeden dzień."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby napisał SMS-a."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
