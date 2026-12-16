@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-listen-defect",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką prawdziwą wadę podaje w końcu Ola?",
+  "explanation": "Cuando estoy nerviosa…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mówi za dużo, kiedy się denerwuje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest perfekcjonistką."
+      },
+      {
+        "id": "opt-c",
+        "text": "Często się spóźnia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

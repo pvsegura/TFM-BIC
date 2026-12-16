@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-sound-join",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 25,
+    "phase": "sound"
+  },
+  "prompt": "Jak płynnie przeczytasz acabo de entrar?",
+  "explanation": "De + entrar łączą się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[a-ka-bo-den-TRAR]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[a-ka-bo / de / en-trar]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[a-KA-bo-de-en-trar] z pauzą"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

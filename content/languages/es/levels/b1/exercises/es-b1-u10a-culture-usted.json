@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-culture-usted",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Jak najbezpieczniej zacząć rozmowę o pracę w Hiszpanii?",
+  "explanation": "Rozmówca może zaproponować tú.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od usted i poczekać, aż rozmówca zaproponuje tú."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od razu na tú, bo to Hiszpania."
+      },
+      {
+        "id": "opt-c",
+        "text": "W ogóle nie zwracać się do rozmówcy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

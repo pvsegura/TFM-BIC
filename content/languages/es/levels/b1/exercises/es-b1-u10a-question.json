@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-question",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Jak zapytasz: „Od jak dawna tu pracujesz?”",
+  "explanation": "¿Cuánto tiempo hace que…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cuánto tiempo hace que trabajas aquí?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cuánto tiempo trabajaste aquí desde?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Desde cuánto hace trabajas aquí?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

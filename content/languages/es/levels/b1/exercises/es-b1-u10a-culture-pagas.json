@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-culture-pagas",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Co znaczy w hiszpańskiej umowie „14 pagas”?",
+  "explanation": "Dwie dodatkowe wypłaty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pensja dzielona na 14 wypłat w roku."
+      },
+      {
+        "id": "opt-b",
+        "text": "14 dni urlopu."
+      },
+      {
+        "id": "opt-c",
+        "text": "14 miesięcy okresu próbnego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

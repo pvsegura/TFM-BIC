@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-gap-three",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Powiedz trzy razy „od roku pracuję tutaj”.",
+  "explanation": "Hace… que / desde hace / llevar + gerundio.",
+  "configuration": {
+    "text": "___ un año que trabajo aquí. Trabajo aquí desde ___ un año. ___ un año trabajando aquí.",
+    "gaps": [
+      {
+        "accepted": ["Hace"]
+      },
+      {
+        "accepted": ["hace"]
+      },
+      {
+        "accepted": ["Llevo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

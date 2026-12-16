@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-translate-start",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zapytaj kandydata (usted) po hiszpańsku: Kiedy może pan zacząć?",
+  "explanation": "¿Cuándo puede…?",
+  "configuration": {
+    "acceptedAnswers": ["¿Cuándo puede empezar?", "¿Cuándo puede usted empezar?"],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-listen-madrid",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od kiedy Ola mieszka w Madrycie?",
+  "explanation": "Hace dos años que vivo en Madrid.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od dwóch lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od dwóch miesięcy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od liceum."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

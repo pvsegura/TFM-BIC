@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-listen-course",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola właśnie skończyła?",
+  "explanation": "Acabo de terminar…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kurs hiszpańskiego dla turystyki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Studia w Krakowie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracę w hotelu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

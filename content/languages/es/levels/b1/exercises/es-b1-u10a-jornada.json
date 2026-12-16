@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-jornada",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Ogłoszenie: „Media jornada, incorporación inmediata”. Co oferują?",
+  "explanation": "Media = pół; inmediata = od razu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pół etatu, praca od zaraz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pełny etat od przyszłego miesiąca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracę w porze obiadowej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

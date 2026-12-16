@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-order-hace",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Od trzech lat mieszkam w Madrycie.",
+  "explanation": "Hace + czas + que + presente.",
+  "configuration": {
+    "items": ["Hace", "tres años", "que vivo", "en Madrid."],
+    "joiner": " "
+  }
+}

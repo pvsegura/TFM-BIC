@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-acabar",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "„Właśnie przyjechaliśmy.” Co wybierasz?",
+  "explanation": "Acabar de + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Acabamos de llegar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Acabamos llegar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Acabamos de llegado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

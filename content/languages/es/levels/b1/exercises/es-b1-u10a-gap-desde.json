@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-gap-desde",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: desde, desde hace albo hace.",
+  "explanation": "Data / okres trwający / temu.",
+  "configuration": {
+    "text": "Trabajo en la agencia ___ marzo. Conozco a Javier ___ cinco años. Terminé la carrera ___ un año.",
+    "gaps": [
+      {
+        "accepted": ["desde"]
+      },
+      {
+        "accepted": ["desde hace"]
+      },
+      {
+        "accepted": ["hace"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

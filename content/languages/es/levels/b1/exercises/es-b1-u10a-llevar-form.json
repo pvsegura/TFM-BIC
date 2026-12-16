@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u10a-llevar-form",
+  "lessonId": "es-b1-unit-10-interview",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Od godziny czekamy.” Co wybierasz?",
+  "explanation": "Llevar w osobie podmiotu + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevamos una hora esperando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevamos una hora esperar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lleva una hora esperamos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
