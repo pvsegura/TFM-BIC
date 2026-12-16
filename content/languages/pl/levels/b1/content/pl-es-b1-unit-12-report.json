@@ -12,10 +12,19 @@
   "title": "Unidad 12A. Tarea final: reportaż o twoim mieście",
   "description": "Tarea final de B1: escribes en polaco un reportaje sobre tu ciudad para lectores polacos. Cuentas la historia (została zbudowana), citas a otros (babcia mówi, że…), das consejos (polecam, żebyście…) y destacas (to, co lubię najbardziej…). Integras todo lo de B1.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Walencja dla Polaków" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Walencja dla Polaków"
+    },
     {
       "type": "explanation",
       "text": "La empresa de Cracovia donde trabaja Lucía tiene un blog de viajes y le pide un reportaje sobre Valencia, su ciudad. Lucía habla con la señora Nowicka y con Tomek, que estuvo en Valencia una sola vez. Primera escucha: ¿qué debe tener el reportaje? Segunda: anota qué herramientas de B1 usan: pasiva, estilo indirecto, żeby en los consejos, to, co."
+    },
+    {
+      "type": "image",
+      "asset": "b1-u12-valencia.png",
+      "alt": "Una joven fotografía el parque del antiguo cauce del Turia en Valencia al atardecer, con un puente de piedra, palmeras, ciclistas y, al fondo, un edificio de la Ciudad de las Artes y las Ciencias; a su lado, un chico sostiene dos vasos de horchata."
     },
     {
       "type": "dialogue",
@@ -87,7 +96,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Escribir un reportaje" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Escribir un reportaje"
+    },
     {
       "type": "table",
       "caption": "Vocabulario del reportaje",
@@ -106,7 +119,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — WARTO es la palabra estrella de los reportajes polacos: Warto wejść na wieżę (merece la pena subir a la torre). Es invariable y va con infinitivo. NIE WARTO es lo contrario. ZABYTEK es cualquier monumento histórico, y LEAD (se pronuncia [lid]) es la entradilla. ATMOSFERA es el ambiente: miasto z atmosferą."
     },
-    { "type": "section", "phase": "structure", "title": "Las herramientas de B1" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Las herramientas de B1"
+    },
     {
       "type": "explanation",
       "text": "Un buen reportaje de nivel B1 combina varias herramientas, y cada una tiene su función: la pasiva para la historia, el estilo indirecto para las voces de la gente, żeby para los consejos, to, co y który para destacar y describir, el aspecto y los adverbios para los cambios. La tabla es el mapa de todo B1 en un solo texto."
@@ -163,7 +180,11 @@
       "right": "Babcia powiedziała, że paella jest z królikiem.",
       "explanation": "En el estilo indirecto polaco el tiempo no se mueve: si la abuela dijo «jest», tú cuentas «że jest». El español diría «que era» o «que es»; el polaco, solo jest."
     },
-    { "type": "section", "phase": "sound", "title": "Walencja, Sewilla, na Majorce" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Walencja, Sewilla, na Majorce"
+    },
     {
       "type": "explanation",
       "text": "Las ciudades españolas tienen nombre polaco y se declinan: Walencja [va-LEN-tsya], w Walencji; Sewilla [se-VIL-la], w Sewilli, con doble l pronunciada larga; Saragossa, w Saragossie. Las islas van con NA, no con w: na Majorce, na Teneryfie, na Wyspach Kanaryjskich. Y la Valencia del reportaje es Walencja, pero la Comunidad Valenciana es Wspólnota Walencka."
@@ -180,7 +201,11 @@
         ["paella walencka", "[pa-EL-la va-LENTS-ka]", "paella valenciana"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El reportaje de Lucía" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El reportaje de Lucía"
+    },
     {
       "type": "reading",
       "title": "Walencja: miasto, w którym rzeka zamieniła się w park",
@@ -200,7 +225,11 @@
         "Para muchos polacos, España es sobre todo playa: Mallorca, Canarias, la Costa del Sol. Un reportaje sobre una ciudad y sus tradiciones les muestra otra cara del país."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Tarea final: tu reportaje" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Tarea final: tu reportaje"
+    },
     {
       "type": "mission",
       "title": "Reportaż o twoim mieście",
@@ -223,7 +252,10 @@
           "text": "Giełda została zbudowana w XV wieku.",
           "translation": "La Lonja fue construida en el siglo XV."
         },
-        { "text": "Babcia mówi, że…", "translation": "Mi abuela dice que…" },
+        {
+          "text": "Babcia mówi, że…",
+          "translation": "Mi abuela dice que…"
+        },
         {
           "text": "To, co lubię najbardziej, to atmosfera.",
           "translation": "Lo que más me gusta es el ambiente."
@@ -232,8 +264,14 @@
           "text": "Polecam, żebyście przyjechali w marcu.",
           "translation": "Os recomiendo que vengáis en marzo."
         },
-        { "text": "Warto wejść na wieżę.", "translation": "Merece la pena subir a la torre." },
-        { "text": "Nadal czuję, że to mój dom.", "translation": "Sigo sintiendo que es mi casa." },
+        {
+          "text": "Warto wejść na wieżę.",
+          "translation": "Merece la pena subir a la torre."
+        },
+        {
+          "text": "Nadal czuję, że to mój dom.",
+          "translation": "Sigo sintiendo que es mi casa."
+        },
         {
           "text": "Nie wyjeżdżajcie, zanim nie spróbujecie horchaty.",
           "translation": "No os vayáis sin probar la horchata."

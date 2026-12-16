@@ -517,7 +517,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     Repaso 10–12 (24 + 24): `b1-review-10-12.mjs` (`es-b1-r1012-*`) y `pl-es-b1-review-10-12.mjs` (`pl-es-b1-r1012-*`).
     Se quitó del diálogo es una autocorrección con «recomendaría que subiera» (imperfecto de subjuntivo = B2).
     Aviso: el modelo de un ejercicio write debe cumplir sus propios minWords / maxWords (content:validate).
-    SIN bloque de imagen hasta que lleguen `b1-u12-krakow.png` (es) y `b1-u12-valencia.png` (pl).
+    Fotos `b1-u12-krakow.png` (es) y `b1-u12-valencia.png` (pl) aportadas por el propietario (2026-12-16), bloques de imagen en su sitio.
   - Siguiente: unidad 12B «Examen B1» en los dos (modelo propio inspirado en DELE / certyfikat, como el 12B de A2).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
