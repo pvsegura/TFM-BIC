@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-comma",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué inicio es correcto en un correo polaco?",
+  "explanation": "Tras el saludo: coma.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szanowna Pani,"
+      },
+      {
+        "id": "opt-b",
+        "text": "Szanowna Pani:"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kochana Pani,"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

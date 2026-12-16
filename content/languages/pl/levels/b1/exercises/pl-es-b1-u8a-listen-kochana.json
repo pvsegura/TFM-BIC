@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-listen-kochana",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué opina Tomek de empezar con «Kochana Pani»?",
+  "explanation": "Broń Boże! „Szanowna Pani,” z przecinkiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que ni hablar: hay que escribir Szanowna Pani."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que es perfecto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que es mejor «Cześć»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

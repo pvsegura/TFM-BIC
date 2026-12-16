@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-listen-pay",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué quiere la jefa?",
+  "explanation": "Żeby zarezerwowali bez przedpłaty, zanim zatwierdzi budżet.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una reserva sin pago previo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pagarlo todo por adelantado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cancelar el viaje."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

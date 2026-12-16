@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-write-rewrite",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Reescribe de forma formal este correo a una agente inmobiliaria: «Cześć! Możesz mi wysłać zdjęcia mieszkania? Chcę je zobaczyć, zanim je wynajmiecie. Buziaki!».",
+  "explanation": "Comprueba: Szanowna Pani, mogłaby Pani, proszę o przesłanie…, zanim, fórmula final.",
+  "configuration": {
+    "modelAnswer": "Szanowna Pani, piszę w sprawie mieszkania przy ulicy Długiej, które jest na Państwa stronie internetowej. Czy mogłaby Pani przesłać mi więcej zdjęć kuchni i łazienki? Mieszkanie bardzo mnie interesuje i chciałbym je obejrzeć osobiście, zanim ktoś je wynajmie. Czy byłoby możliwe spotkanie w czwartek po południu? Z góry dziękuję za odpowiedź. Z poważaniem, Pablo García",
+    "checklist": ["Szanowna Pani,", "mogłaby Pani", "zanim", "Z poważaniem"],
+    "minWords": 45,
+    "maxWords": 110
+  }
+}

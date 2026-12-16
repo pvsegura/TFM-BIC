@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-w-sprawie",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "«Escribo por lo de la factura.» ¿Qué eliges?",
+  "explanation": "W sprawie + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Piszę w sprawie faktury."
+      },
+      {
+        "id": "opt-b",
+        "text": "Piszę w sprawie faktura."
+      },
+      {
+        "id": "opt-c",
+        "text": "Piszę o sprawie fakturę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

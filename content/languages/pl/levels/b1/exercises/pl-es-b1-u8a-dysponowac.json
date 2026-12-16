@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-dysponowac",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "«¿Disponen de sala de reuniones?» ¿Qué eliges?",
+  "explanation": "Dysponować + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy dysponują Państwo salą konferencyjną?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy dysponują Państwo salę konferencyjną?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy dysponujecie Państwo sali konferencyjnej?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

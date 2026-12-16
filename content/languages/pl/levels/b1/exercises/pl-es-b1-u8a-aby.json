@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-aby",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«Necesitamos una sala para que el equipo pueda trabajar.» (formal) ¿Qué eliges?",
+  "explanation": "Aby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Potrzebujemy sali, aby zespół mógł pracować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Potrzebujemy sali, aby zespół może pracować."
+      },
+      {
+        "id": "opt-c",
+        "text": "Potrzebujemy sali, że zespół mógł pracować."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

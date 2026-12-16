@@ -439,7 +439,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     zapytał mnie o + acus.; żeby + pasado; jutro → następnego dnia; poznać / znać, chodzić z kimś, randka / wizyta;
     ł y acento de powiedziała, -liśmy; flores en número impar, verificado con matiz «para mucha gente»), 36 / 36.
     SIN bloque de imagen hasta que llegue `b1-u7-date.png` (prompt en b1-unit-7b.mjs), compartida por los dos cursos.
-  - Siguiente: unidad 8A «Estimada señora:» (correos formales; para que + subjuntivo; pl registro oficial, sustantivos en -anie / -enie, w związku z).
+  - Unidad 8A escrita en los dos (la protagonista escribe a un alojamiento para un viaje de empresa y un compañero
+    corrige su borrador demasiado informal): `es-b1-unit-8-formal` (order 80, draft; Estimada señora: con dos puntos,
+    Le escribo para…, ¿Podría…?, ¿Sería posible…?, le ruego que + subj., quisiera como fórmula fija, usted / su / le,
+    para / antes de / sin + inf. frente a para que / antes de que / sin que + subj.; d final de usted; D. / Dña.;
+    se evitó le agradecería que y quisiéramos, que son imperfecto de subjuntivo de B2) y `pl-es-b1-unit-8-formal`
+    (order 1080; Szanowna Pani, con coma, Pan / Pani / Państwo + 3.ª persona y mayúscula, zwracam się z prośbą o,
+    w sprawie, w związku z, uprzejmie proszę o, sustantivos -anie / -enie + genitivo, aby, zanim / przed + instr.,
+    dysponować + instr.; prz; títulos en vocativo, obiadokolacja; sin pasiva, que es la unidad 11), 36 / 36.
+    SIN bloque de imagen hasta que llegue `b1-u8-email.png` (prompt en b1-unit-8a.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 8B «Una reclamación por escrito» (es reclamar, sin que / para que; pl reklamacja, odstąpić od umowy).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

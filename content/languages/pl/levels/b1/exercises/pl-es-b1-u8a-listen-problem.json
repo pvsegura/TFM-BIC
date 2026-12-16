@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-listen-problem",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué falla en el primer borrador de Lucía?",
+  "explanation": "„Cześć! Macie pokoje…?” Lucía, to nie jest twoja koleżanka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es demasiado informal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es demasiado largo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Está escrito en español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-gap-nouns",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Forma el sustantivo verbal: potwierdzić, przesłać, odwołać.",
+  "explanation": "-enie / -anie.",
+  "configuration": {
+    "text": "Proszę o ___ rezerwacji. Proszę o ___ cennika. W przypadku ___ rezerwacji…",
+    "gaps": [
+      {
+        "accepted": ["potwierdzenie"]
+      },
+      {
+        "accepted": ["przesłanie"]
+      },
+      {
+        "accepted": ["odwołania"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

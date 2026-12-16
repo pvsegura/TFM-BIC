@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-third-person",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«¿Tiene usted (señora) habitaciones libres?» ¿Qué eliges?",
+  "explanation": "Pani + verbo en 3.ª persona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy Pani ma wolne pokoje?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy Pani masz wolne pokoje?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy ty Pani ma wolne pokoje?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

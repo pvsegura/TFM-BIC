@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-culture-title",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Escribes a la directora de un colegio. ¿Qué saludo es el más adecuado en Polonia?",
+  "explanation": "Se usan los títulos en vocativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szanowna Pani Dyrektor,"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kochana Dyrektorko,"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cześć, Pani Dyrektor!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

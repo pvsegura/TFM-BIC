@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-listen-trip",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿para qué escribe Lucía a la pensión?",
+  "explanation": "W sprawie wyjazdu firmowego od 14 do 16 maja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por un viaje de empresa en mayo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por sus vacaciones de agosto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por la boda de una prima."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

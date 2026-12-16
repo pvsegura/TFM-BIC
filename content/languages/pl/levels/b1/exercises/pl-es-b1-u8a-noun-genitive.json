@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u8a-noun-genitive",
+  "lessonId": "pl-es-b1-unit-8-formal",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Le ruego que confirme la reserva» en estilo oficial. ¿Qué eliges?",
+  "explanation": "Proszę o + sustantivo; complemento en genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uprzejmie proszę o potwierdzenie rezerwacji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uprzejmie proszę o potwierdzenie rezerwację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uprzejmie proszę potwierdzenie rezerwacja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
