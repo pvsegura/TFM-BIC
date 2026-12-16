@@ -21,7 +21,8 @@ function deleteStatement(entry: UserDataRegisterEntry, userId: string) {
  * 1. `SELECT … FOR UPDATE` on the user's row — no concurrent request can add a row that
  *    references the user (its foreign-key check needs a lock this one conflicts with) until the
  *    transaction ends; an account that is already gone ends here with `false`.
- * 2. An explicit `DELETE` per registered store, in the register's order — the decision for each
+ * 2. An explicit `DELETE` per registered "delete" store, in the register's order (a "retain"
+ *    store is left as it is) — the decision for each
  *    table is visible in code rather than implied by `ON DELETE CASCADE`, which stays in the
  *    schema only as a safety net.
  * 3. `DELETE` of the account itself.
@@ -37,14 +38,17 @@ export class DrizzleAccountErasureStore implements AccountErasureStore {
     register: readonly UserDataRegisterEntry[] = USER_DATA_REGISTER,
   ) {
     validateUserDataRegister(register);
-    const undecided = register.filter((entry) => entry.erasure !== "delete");
+    const undecided = register.filter((entry) => entry.erasure === "anonymise");
     if (undecided.length > 0) {
-      // Retention/anonymisation needs its own implementation once a decision exists (ADR-026).
+      // Anonymisation needs its own implementation once a decision exists (ADR-026).
       throw new Error(
-        `Erasure is implemented for "delete" only; not for: ${undecided.map((e) => e.store).join(", ")}.`,
+        `Erasure is not implemented for "anonymise": ${undecided.map((e) => e.store).join(", ")}.`,
       );
     }
-    this.dependents = register.filter((entry) => entry.store !== "users");
+    // A "retain" store is kept by a documented decision: account deletion leaves it as it is.
+    this.dependents = register.filter(
+      (entry) => entry.store !== "users" && entry.erasure === "delete",
+    );
   }
 
   async eraseAccount(userId: string): Promise<boolean> {

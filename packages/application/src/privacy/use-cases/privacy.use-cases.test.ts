@@ -79,8 +79,8 @@ describe("ExportPersonalDataUseCase", () => {
     expect(result!.gamification.achievements).toEqual([
       { key: "first-lesson", unlockedAt: "2026-02-02T00:00:00.000Z" },
     ]);
-    // Version 2: video generation was retired, so there is no media section any more.
-    expect(result!.exportVersion).toBe("2");
+    // Version 2 retired the media section; version 3 added memory and purchases.
+    expect(result!.exportVersion).toBe("3");
     expect(result).not.toHaveProperty("media");
     expect(result!.communication.newsletter).toEqual({
       status: "unsubscribed",
@@ -89,6 +89,46 @@ describe("ExportPersonalDataUseCase", () => {
       requestedAt: "2026-03-01T00:00:00.000Z",
       confirmedAt: "2026-03-01T01:00:00.000Z",
       unsubscribedAt: "2026-03-02T00:00:00.000Z",
+    });
+    expect(result!.memory.cards).toEqual([
+      {
+        vocabularyItemId: "pl-vocab-dom",
+        repetitions: 2,
+        intervalDays: 6,
+        ease: 2.5,
+        dueAt: "2026-04-07T00:00:00.000Z",
+        lapses: 0,
+        lastReviewedAt: "2026-04-01T00:00:00.000Z",
+        createdAt: "2026-03-31T00:00:00.000Z",
+      },
+    ]);
+    expect(result!.memory.reviews).toHaveLength(1);
+    expect(result!.purchases).toEqual({
+      licences: [
+        {
+          courseId: "es-pl",
+          kind: "COURSE_A1",
+          source: "purchase",
+          startsAt: "2026-04-02T00:01:00.000Z",
+          endsAt: null,
+          revokedAt: null,
+          note: null,
+          createdAt: "2026-04-02T00:01:00.000Z",
+        },
+      ],
+      purchases: [
+        {
+          productId: "course-a1",
+          status: "paid",
+          amountMinor: 14900,
+          currency: "PLN",
+          provider: "stripe",
+          createdAt: "2026-04-02T00:00:00.000Z",
+          paidAt: "2026-04-02T00:01:00.000Z",
+          refundedAt: null,
+        },
+      ],
+      subscriptions: [],
     });
     expect(result!.teaching).toEqual({
       linkedTeachers: [{ linkedAt: "2026-01-05T00:00:00.000Z" }],

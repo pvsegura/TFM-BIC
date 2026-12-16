@@ -31,7 +31,8 @@ async function rowCounts(userId: string): Promise<Record<string, number>> {
   for (const entry of USER_DATA_REGISTER) {
     const columns = entry.store === "users" ? ["id"] : entry.userReferences;
     const where = sql.join(
-      columns.map((column) => sql`${sql.identifier(column)} = ${userId}::uuid`),
+      // ::text — the retained admin log keeps target ids as text.
+      columns.map((column) => sql`${sql.identifier(column)}::text = ${userId}`),
       sql` OR `,
     );
     const result = (await handle.rawExecute(
@@ -43,7 +44,7 @@ async function rowCounts(userId: string): Promise<Record<string, number>> {
 }
 
 describe("DrizzleAccountErasureStore", () => {
-  it("erases the account and its rows in every registered store", async () => {
+  it("erases the account and its rows in every store registered for deletion", async () => {
     const teacher = await handle.seedUser("teacher@example.com", "TEACHER");
     const student = await handle.seedUser("student@example.com");
     await seedEveryUserTable(handle, student, { teacherId: teacher });
@@ -54,7 +55,10 @@ describe("DrizzleAccountErasureStore", () => {
     await expect(store.eraseAccount(student)).resolves.toBe(true);
 
     const after = await rowCounts(student);
-    expect(Object.values(after).every((n) => n === 0)).toBe(true);
+    const { admin_audit_log: kept, ...erased } = after;
+    expect(Object.values(erased).every((n) => n === 0)).toBe(true);
+    // Kept by decision (the register's reason): the entry outlives the account it names.
+    expect(kept).toBe(before.admin_audit_log);
   });
 
   it("leaves every other user's rows untouched", async () => {
@@ -117,7 +121,7 @@ describe("DrizzleAccountErasureStore", () => {
     await expect(store.eraseAccount("not-a-uuid")).resolves.toBe(false);
   });
 
-  it("refuses to start with a register that retains or anonymises anything (not implemented until decided)", () => {
+  it("refuses to start with a register that anonymises anything (not implemented until decided)", () => {
     expect(
       () =>
         new DrizzleAccountErasureStore(handle.identityDb, [
@@ -127,8 +131,8 @@ describe("DrizzleAccountErasureStore", () => {
             context: "exercises",
             userReferences: ["user_id"],
             classification: "PERSONAL",
-            erasure: "retain",
-            reason: "hypothetical legal hold",
+            erasure: "anonymise",
+            reason: "hypothetical statistics",
           },
         ]),
     ).toThrow(/exercise_attempts/);

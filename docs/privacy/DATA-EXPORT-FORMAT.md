@@ -1,4 +1,4 @@
-# Personal-data export format (version 2)
+# Personal-data export format (version 3)
 
 Status: ACCEPTED (M15, [ADR-026](../adr/adr-026-privacy-data-management.md)). Not legal advice — see the
 [disclaimer](README.md).
@@ -13,10 +13,10 @@ All timestamps are ISO 8601 UTC strings. Arrays are ordered oldest first.
 
 ```jsonc
 {
-  "exportVersion": "2",
+  "exportVersion": "3",
   "generatedAt": "2026-09-26T10:00:00.000Z",
   "account": { "userId", "email", "role", "emailVerified", "createdAt", "updatedAt" },
-  "profile": { "firstName", "lastName", "nickname", "avatarId", "createdAt", "updatedAt" } | null,
+  "profile": { "firstName", "lastName", "nickname", "avatarId", "courseId", "createdAt", "updatedAt" } | null,
   "learning": {
     "lessons": [{ "lessonId", "status", "startedAt", "completedAt", "updatedAt" }],
     "exerciseAttempts": [{ "exerciseId", "submittedAnswer", "correct", "answeredAt" }]
@@ -32,6 +32,15 @@ All timestamps are ISO 8601 UTC strings. Arrays are ordered oldest first.
     "essentialEmails": "always-on",         // transactional email cannot be switched off (M14)
     "newsletter": { "status", "consentVersion", "consentSource", "requestedAt", "confirmedAt", "unsubscribedAt" } | null
   },
+  "memory": {
+    "cards": [{ "vocabularyItemId", "repetitions", "intervalDays", "ease", "dueAt", "lapses", "lastReviewedAt", "createdAt" }],
+    "reviews": [{ "vocabularyItemId", "grade", "usedHint", "previousIntervalDays", "intervalDays", "ease", "reviewedAt" }]
+  },
+  "purchases": {
+    "licences": [{ "courseId", "kind", "source", "startsAt", "endsAt", "revokedAt", "note", "createdAt" }],
+    "purchases": [{ "productId", "status", "amountMinor", "currency", "provider", "createdAt", "paidAt", "refundedAt" }],
+    "subscriptions": [{ "productId", "status", "currentPeriodEnd", "cancelAtPeriodEnd", "provider", "createdAt", "updatedAt" }]
+  },
   "teaching": {
     "linkedTeachers": [{ "linkedAt" }],     // as a student: when a teacher was linked (not who)
     "linkedStudentCount": 0                 // as a teacher: a count, never the students' data
@@ -46,18 +55,20 @@ All timestamps are ISO 8601 UTC strings. Arrays are ordered oldest first.
 | ------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | 1       | M15: the first format.                                                                                                       |
 | 2       | 2026-10-21: the `media` section (`videoGenerationJobs`) removed with M11's on-demand video generation; its table is dropped. |
+| 3       | 2026-12-16: `memory` (memory-trainer cards and answers) and `purchases` (licences, purchases, subscriptions) added.          |
 
-A client that only understands version 1 must refuse a version 2 document rather than guess.
+A client must refuse any version it does not understand rather than guess (the web client accepts version 3 only).
 
 ## Deliberately excluded (and listed in `notIncluded`)
 
-| Excluded                                                             | Why                                                                                                                                                                   |
-| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `password_hash`, session/verification/reset token hashes             | Security credentials (SECURITY_SENSITIVE)                                                                                                                             |
-| `unsubscribe_key`, `confirmation_token_hash`, `confirmation_sent_at` | Credentials / internal cooldown bookkeeping                                                                                                                           |
-| `normalized_email`                                                   | A derived copy of `email`, already exported                                                                                                                           |
-| Teacher identity on a link; linked students' data                    | Another person's personal data. **PENDING product decision:** whether a student should be told which teacher can see their data (tied to M13's open notice question). |
-| Server logs                                                          | Not in the database; hosting-dependent                                                                                                                                |
+| Excluded                                                                 | Why                                                                                                                                                                   |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `password_hash`, session/verification/reset token hashes                 | Security credentials (SECURITY_SENSITIVE)                                                                                                                             |
+| `unsubscribe_key`, `confirmation_token_hash`, `confirmation_sent_at`     | Credentials / internal cooldown bookkeeping                                                                                                                           |
+| `normalized_email`                                                       | A derived copy of `email`, already exported                                                                                                                           |
+| Teacher identity on a link; linked students' data                        | Another person's personal data. **PENDING product decision:** whether a student should be told which teacher can see their data (tied to M13's open notice question). |
+| Payment provider ids (`provider_ref`, `customer_ref`), `admin_audit_log` | Internal identifiers; the provider keeps its own payment records. The admin log is retained after deletion and holds account ids only (see the deletion matrix)       |
+| Server logs                                                              | Not in the database; hosting-dependent                                                                                                                                |
 
 ## Security
 

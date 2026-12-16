@@ -107,6 +107,64 @@ describe("SqlPersonalDataReadModel", () => {
       confirmedAt: at("2026-03-01T01:00:00Z"),
       unsubscribedAt: null,
     });
+    expect(records!.memoryCards).toEqual([
+      {
+        vocabularyItemId: "pl-vocab-dom",
+        repetitions: 2,
+        intervalDays: 6,
+        ease: 2.5,
+        dueAt: at("2026-04-07T00:00:00Z"),
+        lapses: 0,
+        lastReviewedAt: at("2026-04-01T00:00:00Z"),
+        createdAt: at("2026-03-31T00:00:00Z"),
+      },
+    ]);
+    expect(records!.memoryReviews).toEqual([
+      {
+        vocabularyItemId: "pl-vocab-dom",
+        grade: "good",
+        usedHint: false,
+        previousIntervalDays: 1,
+        intervalDays: 6,
+        ease: 2.5,
+        reviewedAt: at("2026-04-01T00:00:00Z"),
+      },
+    ]);
+    expect(records!.licences).toEqual([
+      {
+        courseId: "es-pl",
+        kind: "COURSE_A1",
+        source: "purchase",
+        startsAt: at("2026-04-02T00:01:00Z"),
+        endsAt: null,
+        revokedAt: null,
+        note: null,
+        createdAt: at("2026-04-02T00:01:00Z"),
+      },
+    ]);
+    expect(records!.purchases).toEqual([
+      {
+        productId: "test-course-a1",
+        status: "paid",
+        amountMinor: 14900,
+        currency: "PLN",
+        provider: "stripe",
+        createdAt: at("2026-04-02T00:00:00Z"),
+        paidAt: at("2026-04-02T00:01:00Z"),
+        refundedAt: null,
+      },
+    ]);
+    expect(records!.subscriptions).toEqual([
+      {
+        productId: "test-course-a1",
+        status: "active",
+        currentPeriodEnd: at("2026-05-02T00:00:00Z"),
+        cancelAtPeriodEnd: false,
+        provider: "stripe",
+        createdAt: at("2026-04-02T00:00:00Z"),
+        updatedAt: at("2026-04-02T00:00:00Z"),
+      },
+    ]);
     expect(records!.teacherLinks).toEqual([{ linkedAt: at("2026-01-05T00:00:00Z") }]);
     expect(records!.linkedStudentCount).toBe(0);
   });
@@ -182,6 +240,11 @@ describe("SqlPersonalDataReadModel", () => {
       phonetics: [],
       pointTransactions: [],
       achievements: [],
+      memoryCards: [],
+      memoryReviews: [],
+      licences: [],
+      purchases: [],
+      subscriptions: [],
       teacherLinks: [],
       linkedStudentCount: 0,
     });

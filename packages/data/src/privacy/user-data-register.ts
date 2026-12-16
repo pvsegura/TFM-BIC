@@ -7,9 +7,9 @@ import type { UserDataRegisterEntry } from "@verbysia/domain";
  *
  * `user-data-register.test.ts` compares this list against the live schema: a new table, or a new
  * foreign key to `users`, fails that test until it is added here with a deliberate disposition.
- * Every current store is deleted: no table holds data with a documented retention requirement
- * (there is no billing or financial data). A legal/product decision to retain or anonymise a
- * category would be recorded here, with its reason, and in the matrix — never assumed.
+ * Every store is deleted except `admin_audit_log`, kept by the owner's decision (2026-12-16) with
+ * the reason recorded on its entry. Any other decision to retain or anonymise a category is
+ * recorded here, with its reason, and in the matrix — never assumed.
  */
 export const USER_DATA_REGISTER: readonly UserDataRegisterEntry[] = [
   // Identity (M3) — credentials first, so a failure after this point cannot leave a live session.
@@ -100,6 +100,62 @@ export const USER_DATA_REGISTER: readonly UserDataRegisterEntry[] = [
     classification: "PERSONAL",
     erasure: "delete",
   },
+  // Memory trainer — the cards and the append-only answer log.
+  {
+    store: "memory_reviews",
+    context: "memory",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
+  {
+    store: "memory_cards",
+    context: "memory",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
+  // Commerce — the payment provider keeps its own records of every payment (privacy notice v3).
+  {
+    store: "licences",
+    context: "commerce",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
+  {
+    store: "subscriptions",
+    context: "commerce",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
+  {
+    store: "purchases",
+    context: "commerce",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
+  {
+    store: "payment_customers",
+    context: "commerce",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
+  // Administration — who changed what. Plain uuids, no foreign key (see its schema comment).
+  {
+    store: "admin_audit_log",
+    context: "administration",
+    userReferences: ["actor_user_id", "target_id"],
+    classification: "PERSONAL",
+    erasure: "retain",
+    reason:
+      "Accountability for administrative changes (licences granted or revoked, prices changed). " +
+      "Entries hold only account ids, which point to no one once the account is deleted. " +
+      "Decided by the owner on 2026-12-16; retention period PENDING legal review.",
+  },
   // The account itself — deleted last. Its "user reference" is its own primary key.
   {
     store: "users",
@@ -110,5 +166,10 @@ export const USER_DATA_REGISTER: readonly UserDataRegisterEntry[] = [
   },
 ];
 
-/** Tables that hold no data about a user. None today; listing one here is a deliberate claim. */
-export const NON_USER_STORES: readonly string[] = [];
+/** Tables that hold no data about a user; listing one here is a deliberate claim. */
+export const NON_USER_STORES: readonly string[] = [
+  // The catalogue of what is sold.
+  "products",
+  // Provider webhook ids already processed: event id, type and time — no user, no payload.
+  "payment_events",
+];

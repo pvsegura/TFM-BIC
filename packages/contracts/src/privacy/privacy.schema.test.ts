@@ -7,7 +7,7 @@ import {
 } from "./privacy.schema.js";
 
 const EXPORT = {
-  exportVersion: "2",
+  exportVersion: "3",
   generatedAt: "2026-09-26T10:00:00.000Z",
   account: {
     userId: "11111111-1111-4111-8111-111111111111",
@@ -41,12 +41,14 @@ const EXPORT = {
   phonetics: { items: [] },
   gamification: { totalPoints: 0, pointTransactions: [], achievements: [] },
   communication: { essentialEmails: "always-on", newsletter: null },
+  memory: { cards: [], reviews: [] },
+  purchases: { licences: [], purchases: [], subscriptions: [] },
   teaching: { linkedTeachers: [], linkedStudentCount: 0 },
   notIncluded: ["Your password hash."],
 };
 
 describe("personalDataExportSchema", () => {
-  it("accepts a version-1 export", () => {
+  it("accepts a version-3 export", () => {
     expect(personalDataExportSchema.safeParse(EXPORT).success).toBe(true);
   });
 
@@ -61,8 +63,8 @@ describe("personalDataExportSchema", () => {
     expect(parsed.account).not.toHaveProperty("normalizedEmail");
   });
 
-  it("rejects any other export version, including the retired version 1", () => {
-    expect(personalDataExportSchema.safeParse({ ...EXPORT, exportVersion: "1" }).success).toBe(
+  it("rejects any other export version, including the retired version 2", () => {
+    expect(personalDataExportSchema.safeParse({ ...EXPORT, exportVersion: "2" }).success).toBe(
       false,
     );
   });

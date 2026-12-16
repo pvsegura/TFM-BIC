@@ -76,6 +76,25 @@ describe("resolveCourse", () => {
     expect(resolveCourse(FICTIONAL, "/learn")).toEqual({ course: PREFIXED, source: "remembered" });
   });
 
+  it("sends an old study link with ?language= to the course of that language, and remembers it", () => {
+    expect(resolveCourse(FICTIONAL, "/study/lessons", "?language=bb&level=a1")).toEqual({
+      course: PREFIXED,
+      source: "path",
+    });
+    expect(rememberedCourse(FICTIONAL)).toBe(PREFIXED);
+  });
+
+  it("ignores ?language= outside the study sections, and a language no course teaches", () => {
+    expect(resolveCourse(FICTIONAL, "/start", "?language=bb")).toEqual({
+      course: ROOT,
+      source: "default",
+    });
+    expect(resolveCourse(FICTIONAL, "/study/lessons", "?language=zz")).toEqual({
+      course: ROOT,
+      source: "default",
+    });
+  });
+
   it("falls back to the root course", () => {
     expect(resolveCourse(FICTIONAL, "/learn")).toEqual({ course: ROOT, source: "default" });
   });

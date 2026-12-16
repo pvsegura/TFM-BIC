@@ -75,6 +75,55 @@ export interface PersonalDataRecords {
     readonly confirmedAt: Date | null;
     readonly unsubscribedAt: Date | null;
   } | null;
+  readonly memoryCards: readonly {
+    readonly vocabularyItemId: string;
+    readonly repetitions: number;
+    readonly intervalDays: number;
+    readonly ease: number;
+    readonly dueAt: Date;
+    readonly lapses: number;
+    readonly lastReviewedAt: Date | null;
+    readonly createdAt: Date;
+  }[];
+  readonly memoryReviews: readonly {
+    readonly vocabularyItemId: string;
+    readonly grade: string;
+    readonly usedHint: boolean;
+    readonly previousIntervalDays: number;
+    readonly intervalDays: number;
+    readonly ease: number;
+    readonly reviewedAt: Date;
+  }[];
+  readonly licences: readonly {
+    readonly courseId: string;
+    readonly kind: string;
+    readonly source: string;
+    readonly startsAt: Date;
+    readonly endsAt: Date | null;
+    readonly revokedAt: Date | null;
+    readonly note: string | null;
+    readonly createdAt: Date;
+  }[];
+  /** Provider reference ids are left out: internal identifiers, not data about the learner. */
+  readonly purchases: readonly {
+    readonly productId: string;
+    readonly status: string;
+    readonly amountMinor: number;
+    readonly currency: string;
+    readonly provider: string;
+    readonly createdAt: Date;
+    readonly paidAt: Date | null;
+    readonly refundedAt: Date | null;
+  }[];
+  readonly subscriptions: readonly {
+    readonly productId: string;
+    readonly status: string;
+    readonly currentPeriodEnd: Date;
+    readonly cancelAtPeriodEnd: boolean;
+    readonly provider: string;
+    readonly createdAt: Date;
+    readonly updatedAt: Date;
+  }[];
   /** Links where this user is the student. The teacher's identity is not included (ADR-026). */
   readonly teacherLinks: readonly { readonly linkedAt: Date }[];
   /** How many students are linked to this user as their teacher — a count, never their data. */

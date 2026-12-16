@@ -16,6 +16,8 @@ export const NOT_INCLUDED_IN_EXPORT = [
   "The newsletter unsubscribe key and confirmation token hash (security credentials).",
   "The identity of teachers linked to your account, and the data of students linked to it (other people's data).",
   "Server logs (kept by the hosting platform, not in the application database).",
+  "Payment provider reference ids, and the payment records the provider keeps itself (ask the provider for those).",
+  "The administrators' log of changes to your licences: it is kept after account deletion and names only account ids.",
 ] as const;
 
 export interface ExportPersonalDataInput {
@@ -98,6 +100,58 @@ export interface PersonalDataExport {
       confirmedAt: Iso | null;
       unsubscribedAt: Iso | null;
     } | null;
+  };
+  memory: {
+    cards: {
+      vocabularyItemId: string;
+      repetitions: number;
+      intervalDays: number;
+      ease: number;
+      dueAt: Iso;
+      lapses: number;
+      lastReviewedAt: Iso | null;
+      createdAt: Iso;
+    }[];
+    reviews: {
+      vocabularyItemId: string;
+      grade: string;
+      usedHint: boolean;
+      previousIntervalDays: number;
+      intervalDays: number;
+      ease: number;
+      reviewedAt: Iso;
+    }[];
+  };
+  purchases: {
+    licences: {
+      courseId: string;
+      kind: string;
+      source: string;
+      startsAt: Iso;
+      endsAt: Iso | null;
+      revokedAt: Iso | null;
+      note: string | null;
+      createdAt: Iso;
+    }[];
+    purchases: {
+      productId: string;
+      status: string;
+      amountMinor: number;
+      currency: string;
+      provider: string;
+      createdAt: Iso;
+      paidAt: Iso | null;
+      refundedAt: Iso | null;
+    }[];
+    subscriptions: {
+      productId: string;
+      status: string;
+      currentPeriodEnd: Iso;
+      cancelAtPeriodEnd: boolean;
+      provider: string;
+      createdAt: Iso;
+      updatedAt: Iso;
+    }[];
   };
   teaching: {
     linkedTeachers: { linkedAt: Iso }[];
@@ -192,6 +246,58 @@ function toExport(records: PersonalDataRecords, generatedAt: Date): PersonalData
               confirmedAt: isoOrNull(newsletter.confirmedAt),
               unsubscribedAt: isoOrNull(newsletter.unsubscribedAt),
             },
+    },
+    memory: {
+      cards: records.memoryCards.map((row) => ({
+        vocabularyItemId: row.vocabularyItemId,
+        repetitions: row.repetitions,
+        intervalDays: row.intervalDays,
+        ease: row.ease,
+        dueAt: iso(row.dueAt),
+        lapses: row.lapses,
+        lastReviewedAt: isoOrNull(row.lastReviewedAt),
+        createdAt: iso(row.createdAt),
+      })),
+      reviews: records.memoryReviews.map((row) => ({
+        vocabularyItemId: row.vocabularyItemId,
+        grade: row.grade,
+        usedHint: row.usedHint,
+        previousIntervalDays: row.previousIntervalDays,
+        intervalDays: row.intervalDays,
+        ease: row.ease,
+        reviewedAt: iso(row.reviewedAt),
+      })),
+    },
+    purchases: {
+      licences: records.licences.map((row) => ({
+        courseId: row.courseId,
+        kind: row.kind,
+        source: row.source,
+        startsAt: iso(row.startsAt),
+        endsAt: isoOrNull(row.endsAt),
+        revokedAt: isoOrNull(row.revokedAt),
+        note: row.note,
+        createdAt: iso(row.createdAt),
+      })),
+      purchases: records.purchases.map((row) => ({
+        productId: row.productId,
+        status: row.status,
+        amountMinor: row.amountMinor,
+        currency: row.currency,
+        provider: row.provider,
+        createdAt: iso(row.createdAt),
+        paidAt: isoOrNull(row.paidAt),
+        refundedAt: isoOrNull(row.refundedAt),
+      })),
+      subscriptions: records.subscriptions.map((row) => ({
+        productId: row.productId,
+        status: row.status,
+        currentPeriodEnd: iso(row.currentPeriodEnd),
+        cancelAtPeriodEnd: row.cancelAtPeriodEnd,
+        provider: row.provider,
+        createdAt: iso(row.createdAt),
+        updatedAt: iso(row.updatedAt),
+      })),
     },
     teaching: {
       linkedTeachers: records.teacherLinks.map((row) => ({ linkedAt: iso(row.linkedAt) })),

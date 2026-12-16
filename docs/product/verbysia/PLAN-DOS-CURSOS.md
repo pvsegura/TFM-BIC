@@ -170,6 +170,14 @@ enlace en el menú y textos propios.
 - Pruebas E2E: entrar por cada puerta y comprobar que ninguna página muestra contenido del otro curso.
 - Redirecciones de URLs antiguas (`/learn/...?language=pl` → `/es/aprender/...`).
 
+**Hecho (2026-12-16).** Las dos pruebas que fallaban (`user-data-register.test.ts`) eran un hueco real: las tablas de
+ventas y del entrenador de memoria no estaban en el registro de datos personales. Ahora se borran con la cuenta (como ya
+hacía la cascada) y salen en la descarga de datos (versión 3: `memory` y `purchases`); `admin_audit_log` se
+conserva por decisión del propietario, con su motivo y el plazo pendiente de revisión legal
+(`docs/privacy/DATA-DELETION-MATRIX.md`). Un enlace antiguo `/learn/…?language=pl` elige el curso de ese idioma y
+lleva a la misma página bajo su base, sin el parámetro (`courses.ts`, `study-base.tsx`). `tests/e2e/courses.spec.ts`
+entra por cada puerta, recorre las secciones de estudio y comprueba en la red que cada petición pide el idioma del curso.
+
 ## 5. Orden y tamaño orientativo
 
 | Fase                       | Tamaño             | Depende de                                       |

@@ -41,4 +41,18 @@ describe("StudyBase", () => {
       await screen.findByText(`at ${ACTIVE_COURSE.studyBase}/vocabulary/mine?status=learned`),
     ).toBeInTheDocument();
   });
+
+  it("drops an old link's ?language= once it has chosen the course, keeping the rest of the query", async () => {
+    renderAt(`/other/study/lessons?language=${ACTIVE_COURSE.language}&level=a1`);
+
+    expect(
+      await screen.findByText(`at ${ACTIVE_COURSE.studyBase}/lessons?level=a1`),
+    ).toBeInTheDocument();
+  });
+
+  it("cleans ?language= from an address already under the course's base", async () => {
+    renderAt(`${ACTIVE_COURSE.studyBase}/grammar?language=${ACTIVE_COURSE.language}`);
+
+    expect(await screen.findByText(`at ${ACTIVE_COURSE.studyBase}/grammar`)).toBeInTheDocument();
+  });
 });

@@ -100,6 +100,68 @@ export const personalDataExportSchema = z.object({
       })
       .nullable(),
   }),
+  memory: z.object({
+    cards: z.array(
+      z.object({
+        vocabularyItemId: z.string(),
+        repetitions: z.number().int().min(0),
+        intervalDays: z.number().int().min(0),
+        ease: z.number(),
+        dueAt: iso,
+        lapses: z.number().int().min(0),
+        lastReviewedAt: isoOrNull,
+        createdAt: iso,
+      }),
+    ),
+    reviews: z.array(
+      z.object({
+        vocabularyItemId: z.string(),
+        grade: z.string(),
+        usedHint: z.boolean(),
+        previousIntervalDays: z.number().int().min(0),
+        intervalDays: z.number().int().min(0),
+        ease: z.number(),
+        reviewedAt: iso,
+      }),
+    ),
+  }),
+  purchases: z.object({
+    licences: z.array(
+      z.object({
+        courseId: z.string(),
+        kind: z.string(),
+        source: z.string(),
+        startsAt: iso,
+        endsAt: isoOrNull,
+        revokedAt: isoOrNull,
+        note: z.string().nullable(),
+        createdAt: iso,
+      }),
+    ),
+    purchases: z.array(
+      z.object({
+        productId: z.string(),
+        status: z.string(),
+        amountMinor: z.number().int().min(0),
+        currency: z.string(),
+        provider: z.string(),
+        createdAt: iso,
+        paidAt: isoOrNull,
+        refundedAt: isoOrNull,
+      }),
+    ),
+    subscriptions: z.array(
+      z.object({
+        productId: z.string(),
+        status: z.string(),
+        currentPeriodEnd: iso,
+        cancelAtPeriodEnd: z.boolean(),
+        provider: z.string(),
+        createdAt: iso,
+        updatedAt: iso,
+      }),
+    ),
+  }),
   teaching: z.object({
     linkedTeachers: z.array(z.object({ linkedAt: iso })),
     linkedStudentCount: z.number().int().min(0),

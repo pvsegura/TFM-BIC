@@ -9,6 +9,8 @@ import coursesFile from "../../../../content/courses.json";
  * Which course a page belongs to:
  * 1. its URL: a course prefix (`/es/…` is the course whose `pathPrefix` is `/es`), or one of the
  *    pages a course declares as its own (`pages`, e.g. the root course's `/kurs-a1`);
+ *    A study address from before courses had their own bases (`/learn/…?language=pl`) names
+ *    its course by the `language` it asked for — an explicit choice, like a prefix;
  * 2. otherwise the course the visitor last chose in this browser (pages shared by every course,
  *    such as the study sections, until they get their own prefixes);
  * 3. otherwise the course served from the site root.
@@ -79,9 +81,27 @@ export function rememberedCourse(courses: readonly Course[] = COURSES): Course |
  */
 export type CourseSource = "path" | "page" | "remembered" | "default";
 
+/** The query parameter study pages took before each course had its own base (PLAN-DOS-CURSOS, fase 7). */
+export const LEGACY_LANGUAGE_PARAM = "language";
+
+/** The course an old study link asked for with `?language=`, if it names one. */
+export function courseOfLegacyStudyLink(
+  courses: readonly Course[],
+  pathname: string,
+  search: string,
+): Course | undefined {
+  const study = courses.some(
+    (course) => pathname === course.studyBase || pathname.startsWith(`${course.studyBase}/`),
+  );
+  if (!study) return undefined;
+  const language = new URLSearchParams(search).get(LEGACY_LANGUAGE_PARAM);
+  return language === null ? undefined : courses.find((course) => course.language === language);
+}
+
 export function resolveCourse(
   courses: readonly Course[],
   pathname: string,
+  search = "",
 ): { course: Course; source: CourseSource } {
   const prefixed = coursePrefixing(courses, pathname);
   if (prefixed) {
@@ -90,12 +110,21 @@ export function resolveCourse(
   }
   const owner = courseOwning(courses, pathname);
   if (owner) return { course: owner, source: "page" };
+  const asked = courseOfLegacyStudyLink(courses, pathname, search);
+  if (asked) {
+    rememberCourse(asked.id);
+    return { course: asked, source: "path" };
+  }
   const remembered = rememberedCourse(courses);
   if (remembered) return { course: remembered, source: "remembered" };
   return { course: rootCourse(courses), source: "default" };
 }
 
-const resolved = resolveCourse(COURSES, globalThis.location?.pathname ?? "/");
+const resolved = resolveCourse(
+  COURSES,
+  globalThis.location?.pathname ?? "/",
+  globalThis.location?.search ?? "",
+);
 
 /** The course of this page load. Switching course reloads, so it never changes in a session. */
 export const ACTIVE_COURSE: Course = resolved.course;

@@ -65,15 +65,31 @@ describe("USER_DATA_REGISTER", () => {
     const actual = foreignKeys
       .map((row) => `${String(row.table_name)}.${String(row.column_name)}`)
       .sort();
-    const registered = USER_DATA_REGISTER.filter((entry) => entry.store !== "users")
+    // Retained stores keep plain uuids on purpose (no foreign key, so no cascade).
+    const registered = USER_DATA_REGISTER.filter(
+      (entry) => entry.store !== "users" && entry.erasure !== "retain",
+    )
       .flatMap((entry) => entry.userReferences.map((column) => `${entry.store}.${column}`))
       .sort();
 
     expect(actual).toEqual(registered);
   });
 
-  it("deletes everything on account deletion: no current store has a documented retention reason", () => {
-    expect(USER_DATA_REGISTER.every((entry) => entry.erasure === "delete")).toBe(true);
+  it("deletes everything on account deletion except the admin log, which is kept by decision", () => {
+    const kept = USER_DATA_REGISTER.filter((entry) => entry.erasure !== "delete");
+
+    expect(kept.map((entry) => [entry.store, entry.erasure])).toEqual([
+      ["admin_audit_log", "retain"],
+    ]);
+  });
+
+  it("keeps the retained admin log free of foreign keys to users (nothing cascades into it)", async () => {
+    const foreignKeys = await rows(sql`
+      SELECT 1 FROM pg_constraint
+      WHERE contype = 'f' AND conrelid = 'public.admin_audit_log'::regclass
+    `);
+
+    expect(foreignKeys).toEqual([]);
   });
 
   it("classifies every credential store as security-sensitive", () => {
