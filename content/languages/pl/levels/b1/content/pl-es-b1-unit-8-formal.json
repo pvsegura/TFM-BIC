@@ -12,10 +12,19 @@
   "title": "Unidad 8A. Szanowna Pani, — correos formales",
   "description": "Escribes un correo formal: Szanowna Pani, Zwracam się z prośbą o…, Czy mogłaby Pani…?, Z poważaniem. Usas Pan / Pani con el verbo en 3.ª persona, sustantivos en -anie / -enie (potwierdzenie, zakwaterowanie), w związku z, aby y zanim.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Cześć, macie pokoje?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Cześć, macie pokoje?"
+    },
     {
       "type": "explanation",
       "text": "La jefa de Lucía le ha pedido que escriba a una pensión de Zakopane para organizar un viaje de empresa. Lucía enseña el primer borrador a su compañero Tomek. Primera escucha: ¿qué falla en el correo? Segunda: anota las fórmulas que propone Tomek. Tercera: fíjate en cómo se dirige a la dueña de la pensión: ¿ty o Pani?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u8-email.png",
+      "alt": "Una joven sonríe algo avergonzada ante el portátil en una oficina luminosa mientras su compañero señala la pantalla riéndose."
     },
     {
       "type": "dialogue",
@@ -102,7 +111,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Fórmulas para un correo formal" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Fórmulas para un correo formal"
+    },
     {
       "type": "table",
       "caption": "Inicio, cuerpo y despedida",
@@ -134,7 +147,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — SZANOWNY viene de szanować, respetar: es el «estimado» polaco. KOCHANY es solo para la familia y los amigos. ZALICZKA es la señal que pagas para reservar. Y W SPRAWIE + genitivo, «en el asunto de», es la forma más polaca de decir de qué va un correo: w sprawie rezerwacji, w sprawie faktury."
     },
-    { "type": "section", "phase": "structure", "title": "Pan, Pani, Państwo" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Pan, Pani, Państwo"
+    },
     {
       "type": "explanation",
       "text": "El «usted» polaco es Pan (a un hombre), Pani (a una mujer) y Państwo (a varias personas o a una empresa). El verbo va en tercera persona: Czy Pani ma… ?, ¿tiene usted…? Czy mogłaby Pani…?, ¿podría usted…? (femenino), Czy mógłby Pan…? (masculino), Czy mogliby Państwo…? (plural). En las cartas y correos se escriben con mayúscula por cortesía: Pani, Pana, Państwa."
@@ -187,7 +204,11 @@
       "target": "Aby zespół mógł pracować. / Zanim potwierdzimy rezerwację.",
       "note": "Para que + subjuntivo = aby / żeby + pasado. Pero tras zanim va el futuro normal (potwierdzimy), sin ningún modo especial. Lo que en español es «antes de que confirmemos», en polaco es «antes de que confirmaremos»."
     },
-    { "type": "section", "phase": "sound", "title": "Uprzejmie, przesłać, przedpłata" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Uprzejmie, przesłać, przedpłata"
+    },
     {
       "type": "explanation",
       "text": "El lenguaje formal está lleno de PRZ. Recuerda que rz suena como ż, pero tras p se vuelve sordo y suena como sz: prz [psh]. Uprzejmie [u-PSHEJ-mie], przesłać [PSHE-swach], przedpłata [pshet-PWA-ta]. Practica despacio y luego seguido: uprzejmie proszę o przesłanie."
@@ -203,7 +224,11 @@
         ["Szanowni Państwo", "[sha-NOV-ñi PAÑ-stfo]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Un correo bien escrito" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Un correo bien escrito"
+    },
     {
       "type": "reading",
       "title": "Zapytanie ofertowe",
@@ -224,7 +249,11 @@
         "Obiadokolacja es una comida típica de las pensiones polacas: una sola comida caliente a media tarde que sustituye a la comida y la cena. Sp. z o.o. es el equivalente a S. L."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: escribe un correo formal" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: escribe un correo formal"
+    },
     {
       "type": "mission",
       "title": "Uprzejmie proszę o informację",
@@ -239,7 +268,10 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Szanowna Pani,", "translation": "Estimada señora:" },
+        {
+          "text": "Szanowna Pani,",
+          "translation": "Estimada señora:"
+        },
         {
           "text": "Zwracam się z prośbą o informację w sprawie…",
           "translation": "Me dirijo a usted para pedir información sobre…"
@@ -264,7 +296,10 @@
           "text": "Zanim potwierdzimy rezerwację…",
           "translation": "Antes de que confirmemos la reserva…"
         },
-        { "text": "Z poważaniem,", "translation": "Atentamente," }
+        {
+          "text": "Z poważaniem,",
+          "translation": "Atentamente,"
+        }
       ],
       "canDo": [
         "empezar y terminar un correo formal",

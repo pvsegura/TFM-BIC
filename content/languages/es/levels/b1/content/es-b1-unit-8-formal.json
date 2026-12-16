@@ -11,10 +11,19 @@
   "title": "Jednostka 8A. Estimada señora: — formalne e-maile",
   "description": "Piszesz formalny e-mail: Estimada señora:, Le escribo para…, ¿Podría indicarme…?, Quedo a la espera de su respuesta, Atentamente. Wyrażasz cel i kolejność: para que, antes de que, sin que + subjuntivo, a gdy podmiot jest ten sam, para / antes de / sin + bezokolicznik.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Hola, guapa, ¿tenéis habitaciones?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Hola, guapa, ¿tenéis habitaciones?"
+    },
     {
       "type": "explanation",
       "text": "Szefowa poprosiła Olę, żeby napisała do hotelu w Granadzie w sprawie wyjazdu firmowego. Ola pokazuje pierwszą wersję koledze z pracy, Javierowi. Za pierwszym razem posłuchaj, co jest nie tak z e-mailem. Za drugim zapisz formalne zwroty, które proponuje Javier. Za trzecim zwróć uwagę na zdania z para que, antes de que i sin que. Jaka forma czasownika po nich występuje?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u8-email.png",
+      "alt": "Młoda kobieta przy laptopie w jasnym biurze uśmiecha się z zakłopotaniem, a kolega za nią pokazuje ekran i się śmieje."
     },
     {
       "type": "dialogue",
@@ -101,7 +110,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Fórmulas para un correo formal" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Fórmulas para un correo formal"
+    },
     {
       "type": "table",
       "caption": "Początek, środek i koniec",
@@ -133,7 +146,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PRESUPUESTO to i „budżet”, i „wycena”: Les pido un presupuesto, proszę o wycenę. ATENTAMENTE to nie „uważnie” w tym miejscu, tylko „z poważaniem”. A ESTIMADO pochodzi od estimar, „cenić”: to grzeczne „szanowny”. DISPONER DE to „dysponować, mieć”: ¿Disponen de sala de reuniones?, czy mają Państwo salę konferencyjną?"
     },
-    { "type": "section", "phase": "structure", "title": "Para que, antes de que, sin que" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Para que, antes de que, sin que"
+    },
     {
       "type": "explanation",
       "text": "Gdy w zdaniu są dwie różne osoby, po para que, antes de que i sin que zawsze stoi subjuntivo: Necesito una sala para que el equipo pueda trabajar. Quiero saber el precio antes de que lo decidamos. Gdy osoba jest ta sama, wystarczy bezokolicznik bez que: Le escribo para pedir información (ja piszę, ja proszę). Lo leo antes de enviarlo (ja czytam, ja wysyłam)."
@@ -183,7 +200,11 @@
         ["Besos.", "Atentamente,", "Z poważaniem,"]
       ]
     },
-    { "type": "section", "phase": "sound", "title": "Usted, Madrid, verdad" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Usted, Madrid, verdad"
+    },
     {
       "type": "explanation",
       "text": "W słowie usted, którego używasz w każdym formalnym zdaniu, końcowe d jest bardzo słabe: brzmi jak miękkie angielskie th w „this” albo prawie znika: us-TE(d). Tak samo w Madrid, verdad, ciudad. Nie wymawiaj go jak twardego polskiego d ani nie zamieniaj na t. Akcent pada na ostatnią sylabę: us-TED, ciu-DAD."
@@ -199,7 +220,11 @@
         ["la disponibilidad", "[dis-po-ni-bi-li-DA(d)]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Un correo bien escrito" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Un correo bien escrito"
+    },
     {
       "type": "reading",
       "title": "Solicitud de información",
@@ -220,7 +245,11 @@
         "Jeśli rozmówca zacznie mówić do ciebie na ty, możesz też przejść na ty. W Hiszpanii dzieje się to szybciej niż w Polsce, ale w pierwszym e-mailu do nieznajomego zawsze pisz per usted."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: napisz formalny e-mail" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: napisz formalny e-mail"
+    },
     {
       "type": "mission",
       "title": "Proszę o informacje",
@@ -235,7 +264,10 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Estimada señora:", "translation": "Szanowna Pani," },
+        {
+          "text": "Estimada señora:",
+          "translation": "Szanowna Pani,"
+        },
         {
           "text": "Le escribo para pedir información.",
           "translation": "Piszę, aby poprosić o informacje."
@@ -256,8 +288,14 @@
           "text": "¿Sería posible reservar sin pago previo?",
           "translation": "Czy byłaby możliwa rezerwacja bez przedpłaty?"
         },
-        { "text": "Quedo a la espera de su respuesta.", "translation": "Czekam na odpowiedź." },
-        { "text": "Atentamente,", "translation": "Z poważaniem," }
+        {
+          "text": "Quedo a la espera de su respuesta.",
+          "translation": "Czekam na odpowiedź."
+        },
+        {
+          "text": "Atentamente,",
+          "translation": "Z poważaniem,"
+        }
       ],
       "canDo": [
         "zacząć i zakończyć formalny e-mail",

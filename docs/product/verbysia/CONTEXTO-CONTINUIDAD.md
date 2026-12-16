@@ -447,7 +447,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     (order 1080; Szanowna Pani, con coma, Pan / Pani / Państwo + 3.ª persona y mayúscula, zwracam się z prośbą o,
     w sprawie, w związku z, uprzejmie proszę o, sustantivos -anie / -enie + genitivo, aby, zanim / przed + instr.,
     dysponować + instr.; prz; títulos en vocativo, obiadokolacja; sin pasiva, que es la unidad 11), 36 / 36.
-    SIN bloque de imagen hasta que llegue `b1-u8-email.png` (prompt en b1-unit-8a.mjs), compartida por los dos cursos.
+    Foto `b1-u8-email.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
   - Siguiente: unidad 8B «Una reclamación por escrito» (es reclamar, sin que / para que; pl reklamacja, odstąpić od umowy).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
