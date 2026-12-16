@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-greeting",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Który początek e-maila do nieznanej firmy jest poprawny?",
+  "explanation": "Dwukropek po powitaniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estimados señores:"
+      },
+      {
+        "id": "opt-b",
+        "text": "Querida empresa,"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Hola, señores!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

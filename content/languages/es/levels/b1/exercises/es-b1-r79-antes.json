@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-antes",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Zanim podpiszę, chcę przeczytać umowę.” Co wybierasz?",
+  "explanation": "Ta sama osoba: antes de + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes de firmar, quiero leer el contrato."
+      },
+      {
+        "id": "opt-b",
+        "text": "Antes de que firme, quiero leer el contrato."
+      },
+      {
+        "id": "opt-c",
+        "text": "Antes de que firmaré, quiero leer el contrato."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

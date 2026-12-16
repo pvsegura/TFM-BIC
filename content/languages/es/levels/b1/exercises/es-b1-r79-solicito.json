@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-solicito",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Wnoszę o wymianę towaru.” Co wybierasz?",
+  "explanation": "Solicito que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solicito que me cambien el producto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solicito que me cambian el producto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solicito que me cambiarán el producto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

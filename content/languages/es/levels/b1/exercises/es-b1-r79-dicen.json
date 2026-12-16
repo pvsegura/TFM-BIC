@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-dicen",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Mówią, że ta dzielnica jest bardzo spokojna.” Co wybierasz?",
+  "explanation": "3. osoba liczby mnogiej bez podmiotu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dicen que este barrio es muy tranquilo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ellos dicen que este barrio sea muy tranquilo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se dicen que este barrio es muy tranquilo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

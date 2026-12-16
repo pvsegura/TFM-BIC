@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-han-llamado",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Dzwonili do mnie z banku.” Co wybierasz?",
+  "explanation": "Me han llamado + del banco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me han llamado del banco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se me ha llamado del banco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ellos me ha llamado del banco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

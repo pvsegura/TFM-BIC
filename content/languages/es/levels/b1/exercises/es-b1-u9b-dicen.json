@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-dicen",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Mówią, że długo się czeka” (ludzie w ogóle). Co wybierasz?",
+  "explanation": "3. osoba liczby mnogiej bez podmiotu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dicen que se tarda mucho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ellos dicen que se tarda mucho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se dicen que tarda mucho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

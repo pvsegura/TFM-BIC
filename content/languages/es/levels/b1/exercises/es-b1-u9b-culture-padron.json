@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-culture-padron",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Do czego służy empadronamiento?",
+  "explanation": "Ayuntamiento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby gmina wiedziała, kto w niej mieszka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby dostać prawo jazdy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby płacić niższe podatki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-se",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij formą z se: necesitar, alquilar, poder.",
+  "explanation": "Zgoda z rzeczownikiem; bez rzeczownika: liczba pojedyncza.",
+  "configuration": {
+    "text": "Se ___ tres fotos. Se ___ habitaciones. Aquí no se ___ aparcar.",
+    "gaps": [
+      {
+        "accepted": ["necesitan"]
+      },
+      {
+        "accepted": ["alquilan"]
+      },
+      {
+        "accepted": ["puede"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

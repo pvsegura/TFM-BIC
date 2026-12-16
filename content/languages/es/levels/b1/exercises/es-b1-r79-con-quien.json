@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-con-quien",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Chłopak, z którym pracuję.” Co wybierasz?",
+  "explanation": "Przyimek przed zaimkiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El chico con quien trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El chico que trabajo con él."
+      },
+      {
+        "id": "opt-c",
+        "text": "El chico que con trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

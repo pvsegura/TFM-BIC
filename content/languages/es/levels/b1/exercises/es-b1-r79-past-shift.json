@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-past-shift",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Wczoraj Marta powiedziała: „Vivo en Sevilla”. Jak to opowiadasz dziś?",
+  "explanation": "Presente → imperfecto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me dijo que vivía en Sevilla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me dijo que vive en Sevilla mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me dijo que viviría en Sevilla ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

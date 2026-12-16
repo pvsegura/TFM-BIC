@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-listen-photocopies",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką „niepisaną zasadę” zna Javier?",
+  "explanation": "En España, los papeles se llevan con fotocopia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Papiery zawsze nosi się z kserokopią."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do urzędu przychodzi się godzinę wcześniej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Urzędnikowi mówi się na ty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

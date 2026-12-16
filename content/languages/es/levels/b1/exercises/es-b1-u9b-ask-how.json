@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-ask-how",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zapytaj po hiszpańsku, używając se: Jak się wypełnia ten formularz?",
+  "explanation": "¿Cómo se rellena…?",
+  "configuration": {
+    "acceptedAnswers": ["¿Cómo se rellena este formulario?", "¿Cómo se rellena el formulario?"],
+    "caseSensitive": false
+  }
+}

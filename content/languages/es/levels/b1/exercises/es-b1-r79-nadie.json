@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-nadie",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. „Nie znam nikogo, kto mówi po polsku.” Co wybierasz?",
+  "explanation": "No conozco a nadie que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No conozco a nadie que hable polaco."
+      },
+      {
+        "id": "opt-b",
+        "text": "No conozco a nadie que habla polaco."
+      },
+      {
+        "id": "opt-c",
+        "text": "No conozco a alguien que hable polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-gap-agreement",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikami necesitar, alquilar, vender.",
+  "explanation": "Czasownik zgadza się z rzeczownikiem.",
+  "configuration": {
+    "text": "Se ___ dos fotos. Se ___ piso en el centro. Se ___ bicicletas usadas.",
+    "gaps": [
+      {
+        "accepted": ["necesitan"]
+      },
+      {
+        "accepted": ["alquila"]
+      },
+      {
+        "accepted": ["venden"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

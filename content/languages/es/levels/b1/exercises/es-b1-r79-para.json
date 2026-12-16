@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-para",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: para + bezokolicznik czy para que + subjuntivo? (pedir, poder)",
+  "explanation": "Ta sama osoba / inna osoba.",
+  "configuration": {
+    "text": "Les escribo para ___ información. Les envío las fotos para que ___ comprobar el daño.",
+    "gaps": [
+      {
+        "accepted": ["pedir"]
+      },
+      {
+        "accepted": ["puedan"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

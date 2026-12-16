@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-como-se",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Jak się płaci opłatę?” Co wybierasz?",
+  "explanation": "¿Cómo se + 3. osoba?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cómo se paga la tasa?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cómo pagas tú la tasa?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cómo se pagan la tasa?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

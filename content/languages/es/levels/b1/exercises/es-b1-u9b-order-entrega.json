@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-order-entrega",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 43,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Dokumenty wydaje się w okienku numer trzy.",
+  "explanation": "Se entregan + rzeczownik w liczbie mnogiej.",
+  "configuration": {
+    "items": ["Los documentos", "se entregan", "en la ventanilla", "número tres."],
+    "joiner": " "
+  }
+}

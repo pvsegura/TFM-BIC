@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-empadronarse",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Gdzie się empadronas?",
+  "explanation": "Padrón prowadzi gmina.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W ayuntamiento, urzędzie miasta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na policji."
+      },
+      {
+        "id": "opt-c",
+        "text": "W banku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

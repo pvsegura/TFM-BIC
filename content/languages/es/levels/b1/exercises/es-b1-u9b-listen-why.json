@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-listen-why",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Ola idzie do Extranjería?",
+  "explanation": "Vengo a pedir el certificado de registro de ciudadana de la Unión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Po zaświadczenie o rejestracji jako obywatelka UE."
+      },
+      {
+        "id": "opt-b",
+        "text": "Po nowy paszport."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby zgłosić kradzież."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

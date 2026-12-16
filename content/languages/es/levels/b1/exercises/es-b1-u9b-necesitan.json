@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-necesitan",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Potrzebne są dwie kserokopie.” Co wybierasz?",
+  "explanation": "Liczba mnoga: se necesitan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se necesitan dos fotocopias."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se necesita dos fotocopias."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se necesitamos dos fotocopias."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

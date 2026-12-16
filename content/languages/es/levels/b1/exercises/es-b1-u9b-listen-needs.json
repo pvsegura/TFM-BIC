@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-listen-needs",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego NIE ma na liście Javiera?",
+  "explanation": "El formulario EX-18, el pasaporte o el DNI polaco, y el contrato de trabajo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Świadectwa szkolnego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Formularza EX-18."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umowy o pracę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

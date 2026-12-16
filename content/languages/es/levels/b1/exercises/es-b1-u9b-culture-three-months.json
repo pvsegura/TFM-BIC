@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-culture-three-months",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Kiedy obywatel UE musi się zarejestrować w Hiszpanii?",
+  "explanation": "Registro Central de Extranjeros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdy zostaje dłużej niż trzy miesiące."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pierwszego dnia pobytu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nigdy, nie ma takiego obowiązku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

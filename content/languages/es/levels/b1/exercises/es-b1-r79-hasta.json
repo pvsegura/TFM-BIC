@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-hasta",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij (przyszłość): devolver, recibir.",
+  "explanation": "Hasta que / en cuanto + subjuntivo.",
+  "configuration": {
+    "text": "No pago hasta que me ___ el dinero. En cuanto ___ su respuesta, les escribo.",
+    "gaps": [
+      {
+        "accepted": ["devuelvan"]
+      },
+      {
+        "accepted": ["reciba"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

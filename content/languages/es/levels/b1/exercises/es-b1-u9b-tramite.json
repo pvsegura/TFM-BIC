@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-tramite",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Tengo que hacer un trámite?",
+  "explanation": "Trámite: sprawa urzędowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Muszę załatwić sprawę w urzędzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Muszę zrobić ćwiczenie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Muszę przejść przez ulicę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-listen-end",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy Ola dostaje zaświadczenie?",
+  "explanation": "El certificado se entrega en el momento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od razu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Za miesiąc."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jutro pocztą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-r79-present",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Przekaż słowa Piotra: „Estoy cansado.” „¿Vienes?” „Llámame.”",
+  "explanation": "Dice que + indicativo; pregunta si; dice que + subjuntivo przy prośbie.",
+  "configuration": {
+    "text": "Dice que ___ cansado. Pregunta ___ vienes. Dice que lo ___.",
+    "gaps": [
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["si"]
+      },
+      {
+        "accepted": ["llames"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

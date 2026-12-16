@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u9b-gap-impersonal",
+  "lessonId": "es-b1-unit-9-papers",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikami poder, tardar, vivir (bez rzeczownika: liczba pojedyncza).",
+  "explanation": "Se + 3. osoba liczby pojedynczej.",
+  "configuration": {
+    "text": "Aquí no se ___ fumar. Se ___ una hora en llegar. En esta ciudad se ___ muy bien.",
+    "gaps": [
+      {
+        "accepted": ["puede"]
+      },
+      {
+        "accepted": ["tarda"]
+      },
+      {
+        "accepted": ["vive"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
