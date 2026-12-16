@@ -506,7 +506,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     seseo) y `pl-es-b1-unit-11-worries` (order 1115; to, co con co declinado: czego, o czym; gdzie; kto…, ten…;
     porcentajes y números ≥ 5 con genitivo y verbo en singular (-ło), procent invariable, większość / połowa;
     martwi mnie, że + indicativo; cinco fracciones de basura, smog, rada osiedla, budżet obywatelski), 36 / 36.
-    SIN bloque de imagen hasta que llegue `b1-u11-meeting.png` (prompt en b1-unit-11b.mjs), compartida por los dos cursos.
+    Foto `b1-u11-meeting.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
   - Siguiente: unidad 12A «Tarea final: organizar una estancia en España» (integración; examen B1 en 12B) y
     repaso 10–12.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx

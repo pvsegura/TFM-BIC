@@ -12,10 +12,19 @@
   "title": "Unidad 11B. To, co mnie martwi — actualidad y medio ambiente",
   "description": "Dices lo que te preocupa y das datos: To, co mnie martwi, to upał, ulica, gdzie mieszkam, Kto segreguje, ten pomaga, Sześćdziesiąt procent mieszkańców woli park, Większość głosowała za. To, co (declinado), gdzie, kto, porcentajes y fracciones con su concordancia.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La reunión de vecinos" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La reunión de vecinos"
+    },
     {
       "type": "explanation",
       "text": "En el barrio de Lucía y Tomek hay una reunión de vecinos. El ayuntamiento quiere convertir una plaza vacía en un aparcamiento o en un parque. Primera escucha: ¿quién quiere qué? Segunda: anota las frases con to, co, gdzie y kto. Tercera: anota los números, porcentajes y fracciones, y fíjate en la forma del verbo que va detrás."
+    },
+    {
+      "type": "image",
+      "asset": "b1-u11-meeting.png",
+      "alt": "Reunión de vecinos en una sala sencilla: la presidenta en una mesa con papeles, un señor mayor con gorra protesta, una señora con abanico y varios jóvenes levantan la mano para votar; por la ventana se ve una plaza vacía y soleada."
     },
     {
       "type": "dialogue",
@@ -92,7 +101,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Medio ambiente" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Medio ambiente"
+    },
     {
       "type": "table",
       "caption": "El medio ambiente",
@@ -123,7 +136,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — SMOG es una palabra muy polaca: en invierno, en muchas ciudades, el aire se llena de humo de las calefacciones, y las aplicaciones del móvil avisan de la calidad del aire. SEGREGOWAĆ ŚMIECI es separar la basura. Y ŚRODOWISKO, el medio ambiente, también es «entorno, ambiente»: środowisko pracy, el entorno de trabajo."
     },
-    { "type": "section", "phase": "structure", "title": "To, co; gdzie; kto" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "To, co; gdzie; kto"
+    },
     {
       "type": "explanation",
       "text": "«Lo que» se dice TO, CO, y lo bonito es que CO se declina según el verbo que viene detrás: To, co mnie martwi (martwić: nominativo). To, czego potrzebuję (potrzebować + genitivo). To, o czym marzę (marzyć o + locativo). To, czym się interesuję (interesować się + instrumental). Y la idea importante llega al final, tras otro to: To, co mnie martwi, to upał."
@@ -173,7 +190,11 @@
       "right": "Sześćdziesiąt procent mieszkańców woli park. / Pięćdziesiąt osób głosowało.",
       "explanation": "Desde cinco, el número funciona como un sujeto singular neutro: verbo en 3.ª persona del singular y, en pasado, terminación -ło."
     },
-    { "type": "section", "phase": "sound", "title": "Sześćdziesiąt, czterdzieści" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Sześćdziesiąt, czterdzieści"
+    },
     {
       "type": "explanation",
       "text": "Los números polacos son un buen ejercicio de sibilantes. En sześćdziesiąt hay sz, ść y dzi seguidos: [shesh-DZHE-shont]. En czterdzieści: [chter-DZHESH-chi]. Pronúncialos despacio por sílabas y luego aumenta la velocidad. Y ojo a ą delante de t: suena «on»: dziesiąt [DZHE-shont]."
@@ -190,7 +211,11 @@
         ["większość", "[VIENK-shoshch]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El aire y la ciudad" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El aire y la ciudad"
+    },
     {
       "type": "reading",
       "title": "Smog, upał i zieleń",
@@ -210,7 +235,11 @@
         "Las rady osiedla, consejos de barrio, son órganos de los vecinos que pueden proponer pequeñas obras: bancos, árboles o parques infantiles. Muchas ciudades tienen además presupuestos participativos (budżet obywatelski)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: lo que me preocupa" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: lo que me preocupa"
+    },
     {
       "type": "mission",
       "title": "Na zebraniu mieszkańców",
@@ -229,7 +258,10 @@
           "text": "To, co mnie martwi, to upał.",
           "translation": "Lo que me preocupa es el calor."
         },
-        { "text": "To, czego potrzebuję, to czas.", "translation": "Lo que necesito es tiempo." },
+        {
+          "text": "To, czego potrzebuję, to czas.",
+          "translation": "Lo que necesito es tiempo."
+        },
         {
           "text": "Na ulicy, gdzie mieszkam, nie ma drzew.",
           "translation": "En la calle donde vivo no hay árboles."
@@ -250,7 +282,10 @@
           "text": "Martwi mnie, że dzieci nie mają gdzie się bawić.",
           "translation": "Me preocupa que los niños no tengan dónde jugar."
         },
-        { "text": "Kto jest za?", "translation": "¿Quién está a favor?" }
+        {
+          "text": "Kto jest za?",
+          "translation": "¿Quién está a favor?"
+        }
       ],
       "canDo": [
         "destacar una idea con to, co… to…, declinando co",

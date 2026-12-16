@@ -11,10 +11,19 @@
   "title": "Jednostka 11B. Lo que me preocupa — sprawy bieżące i środowisko",
   "description": "Mówisz o tym, co cię martwi, i przedstawiasz dane: Lo que me preocupa es el calor, el barrio donde vivo, la vecina con quien hablé, El 60 % de los vecinos ha votado, La mayoría quiere un parque. Lo que, donde, quien, procenty i ułamki, me preocupa que + subjuntivo.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La reunión de vecinos" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La reunión de vecinos"
+    },
     {
       "type": "explanation",
       "text": "W dzielnicy Oli i Javiera jest zebranie mieszkańców. Ratusz chce zamienić pusty plac na parking albo na park. Za pierwszym razem posłuchaj, kto chce czego. Za drugim zapisz zdania z lo que, donde i quien. Za trzecim zapisz liczby: procenty i ułamki."
+    },
+    {
+      "type": "image",
+      "asset": "b1-u11-meeting.png",
+      "alt": "Zebranie mieszkańców w skromnej sali: przewodnicząca przy stole z dokumentami, starszy pan w kaszkiecie protestuje, starsza pani z wachlarzem, młodzi podnoszą ręce do głosowania; za oknem pusty, słoneczny plac."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Medio ambiente" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Medio ambiente"
+    },
     {
       "type": "table",
       "caption": "Środowisko",
@@ -122,7 +135,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — MEDIO AMBIENTE piszesz osobno (rzadziej medioambiente), a przymiotnik to medioambiental. ENCUESTA to ankieta albo sondaż. DATOS to dane, zawsze w liczbie mnogiej. I uwaga: polski „ekolog” to po hiszpańsku ecologista (aktywista), a ecólogo to naukowiec."
     },
-    { "type": "section", "phase": "structure", "title": "Lo que, donde, quien" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Lo que, donde, quien"
+    },
     {
       "type": "explanation",
       "text": "LO QUE znaczy „to, co”: mówi o rzeczy albo idei, której nie nazywasz. Lo que me preocupa es el calor (to, co mnie martwi, to upał). No entiendo lo que dices. Eso es lo que propuso el ayuntamiento. Często służy do podkreślenia: zaczynasz od lo que, a ważna informacja przychodzi na końcu, po es."
@@ -177,7 +194,11 @@
       "right": "El 60 % de los vecinos… / Me preocupa que los niños no tengan dónde jugar.",
       "explanation": "Przed procentem stawiasz el albo un. A uczucie + que + inna osoba wymaga subjuntivo."
     },
-    { "type": "section", "phase": "sound", "title": "Por ciento, cuarenta, sesenta: c y s" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Por ciento, cuarenta, sesenta: c y s"
+    },
     {
       "type": "explanation",
       "text": "W liczbach słychać różnicę między c i s w Hiszpanii. C przed e, i brzmi jak angielskie th: cien [THIEN], ciento [THIEN-to], cincuenta [thin-KUEN-ta]. S brzmi jak s: sesenta [se-SEN-ta], setenta [se-TEN-ta]. W Andaluzji, na Kanarach i w Ameryce Łacińskiej c brzmi jak s. Ty wybierz jeden wariant i trzymaj się go."
@@ -193,7 +214,11 @@
         ["un tercio", "[un TER-thio]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El calor y la ciudad" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El calor y la ciudad"
+    },
     {
       "type": "reading",
       "title": "Refugios contra el calor",
@@ -213,7 +238,11 @@
         "Toldos, czyli płócienne zadaszenia rozpięte nad ulicami, to tradycyjny sposób na upał w Andaluzji, na przykład w Sewilli i Kordobie."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: lo que me preocupa" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: lo que me preocupa"
+    },
     {
       "type": "mission",
       "title": "En la reunión de vecinos",
@@ -232,12 +261,18 @@
           "text": "Lo que me preocupa es el calor.",
           "translation": "Martwi mnie przede wszystkim upał."
         },
-        { "text": "No entiendo lo que dices.", "translation": "Nie rozumiem, co mówisz." },
+        {
+          "text": "No entiendo lo que dices.",
+          "translation": "Nie rozumiem, co mówisz."
+        },
         {
           "text": "La calle donde vivo no tiene árboles.",
           "translation": "Na ulicy, przy której mieszkam, nie ma drzew."
         },
-        { "text": "La vecina con quien hablé.", "translation": "Sąsiadka, z którą rozmawiałem." },
+        {
+          "text": "La vecina con quien hablé.",
+          "translation": "Sąsiadka, z którą rozmawiałem."
+        },
         {
           "text": "El 60 % de los vecinos prefiere un parque.",
           "translation": "60 % mieszkańców woli park."
@@ -250,7 +285,10 @@
           "text": "Me preocupa que los niños no tengan dónde jugar.",
           "translation": "Martwi mnie, że dzieci nie mają gdzie się bawić."
         },
-        { "text": "¿Quién está a favor?", "translation": "Kto jest za?" }
+        {
+          "text": "¿Quién está a favor?",
+          "translation": "Kto jest za?"
+        }
       ],
       "canDo": [
         "podkreślać myśl z lo que… es…",
