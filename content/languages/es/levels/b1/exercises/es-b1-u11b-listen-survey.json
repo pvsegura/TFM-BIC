@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-listen-survey",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ilu mieszkańców woli park według ankiety?",
+  "explanation": "El sesenta por ciento…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "60 %."
+      },
+      {
+        "id": "opt-b",
+        "text": "40 %."
+      },
+      {
+        "id": "opt-c",
+        "text": "Połowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

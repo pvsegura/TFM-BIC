@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-listen-ramon",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce don Ramón?",
+  "explanation": "Lo que necesita este barrio es…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Parkingu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Parku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ławek w cieniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

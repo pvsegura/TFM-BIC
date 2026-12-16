@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-donde",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Miasto, w którym mieszkam, jest bardzo gorące.” Co wybierasz?",
+  "explanation": "Miejsce: donde.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La ciudad donde vivo es muy calurosa."
+      },
+      {
+        "id": "opt-b",
+        "text": "La ciudad quien vivo es muy calurosa."
+      },
+      {
+        "id": "opt-c",
+        "text": "La ciudad lo que vivo es muy calurosa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-percent",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„30 procent Hiszpanów…” Co wybierasz?",
+  "explanation": "Procent z rodzajnikiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 30 % de los españoles…"
+      },
+      {
+        "id": "opt-b",
+        "text": "30 % de los españoles…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Los 30 % españoles…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

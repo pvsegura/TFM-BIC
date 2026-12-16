@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-quien-que",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Sąsiadka, która mieszka na górze.” Co wybierasz?",
+  "explanation": "Bez przyimka: que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La vecina que vive arriba."
+      },
+      {
+        "id": "opt-b",
+        "text": "La vecina quien vive arriba."
+      },
+      {
+        "id": "opt-c",
+        "text": "La vecina lo que vive arriba."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

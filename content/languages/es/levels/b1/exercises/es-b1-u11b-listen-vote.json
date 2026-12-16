@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-listen-vote",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak kończy się głosowanie?",
+  "explanation": "La mayoría.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Większość wybiera park."
+      },
+      {
+        "id": "opt-b",
+        "text": "Większość wybiera parking."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nikt nie głosuje."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

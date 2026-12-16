@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-preocupa-que",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Martwi mnie, że nie ma drzew.” Co wybierasz?",
+  "explanation": "Me preocupa que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me preocupa que no haya árboles."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me preocupa que no hay árboles."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me preocupa de que no hay árboles."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

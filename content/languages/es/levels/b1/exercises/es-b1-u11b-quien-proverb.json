@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-quien-proverb",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Kto segreguje śmieci, pomaga wszystkim.” Co wybierasz?",
+  "explanation": "Quien = ten, kto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quien recicla ayuda a todos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo que recicla ayuda a todos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Donde recicla ayuda a todos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

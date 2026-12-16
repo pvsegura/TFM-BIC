@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-lo-que",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„To, co mnie martwi, to hałas.” Co wybierasz?",
+  "explanation": "Lo que + czasownik + es…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo que me preocupa es el ruido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que me preocupa es el ruido."
+      },
+      {
+        "id": "opt-c",
+        "text": "El que me preocupa es el ruido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

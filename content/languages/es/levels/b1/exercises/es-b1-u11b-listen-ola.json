@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-listen-ola",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co martwi Olę najbardziej?",
+  "explanation": "Lo que me preocupa a mí…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Upał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hałas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ceny mieszkań."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

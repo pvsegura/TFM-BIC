@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-sound-ciento",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi ciento w centrum i na północy Hiszpanii?",
+  "explanation": "C przed e, i.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[THIEN-to], jak angielskie th"
+      },
+      {
+        "id": "opt-b",
+        "text": "[SIEN-to], jak polskie s"
+      },
+      {
+        "id": "opt-c",
+        "text": "[CHIEN-to], jak polskie cz"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

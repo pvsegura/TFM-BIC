@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-listen-pilar",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce doña Pilar?",
+  "explanation": "Lo que yo quiero es…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ławki w cieniu, żeby czytać gazetę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Parkingu pod parkiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Basenu dla dzieci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

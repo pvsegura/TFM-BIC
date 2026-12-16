@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-ecologista",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Jak powiesz „ekolog” w znaczeniu aktywisty?",
+  "explanation": "Ecólogo to naukowiec.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ecologista"
+      },
+      {
+        "id": "opt-b",
+        "text": "ecólogo"
+      },
+      {
+        "id": "opt-c",
+        "text": "ecológico"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

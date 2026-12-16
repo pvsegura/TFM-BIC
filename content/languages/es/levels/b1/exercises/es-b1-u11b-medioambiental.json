@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-medioambiental",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "„Problem ekologiczny, środowiskowy.” Co wybierasz?",
+  "explanation": "Przymiotnik od medio ambiente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "un problema medioambiental"
+      },
+      {
+        "id": "opt-b",
+        "text": "un problema medio ambiente"
+      },
+      {
+        "id": "opt-c",
+        "text": "un problema del medioambiental"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

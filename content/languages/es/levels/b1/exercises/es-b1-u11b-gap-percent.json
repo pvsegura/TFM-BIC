@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-gap-percent",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rodzajnikiem albo ułamkiem.",
+  "explanation": "Procent z rodzajnikiem; połowa, jedna trzecia.",
+  "configuration": {
+    "text": "___ 40 % de los vecinos tiene más de 65 años. La ___ de los coches no es del barrio. Un ___ de las familias no tiene coche.",
+    "gaps": [
+      {
+        "accepted": ["El", "Un"]
+      },
+      {
+        "accepted": ["mitad"]
+      },
+      {
+        "accepted": ["tercio"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

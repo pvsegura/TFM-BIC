@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u11b-gap-relatives",
+  "lessonId": "es-b1-unit-11-worries",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: lo que, donde, quien.",
+  "explanation": "Rzecz bez nazwy / miejsce / osoba po przyimku.",
+  "configuration": {
+    "text": "No entiendo ___ dices. Es el parque ___ jugaba de niño. Es la vecina con ___ hablé ayer.",
+    "gaps": [
+      {
+        "accepted": ["lo que"]
+      },
+      {
+        "accepted": ["donde"]
+      },
+      {
+        "accepted": ["quien"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
