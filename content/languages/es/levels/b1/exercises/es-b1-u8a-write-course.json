@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-write-course",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz formalny e-mail do szkoły gotowania w Walencji: chcesz zapisać się na kurs paelli z dwiema osobami i masz pytania.",
+  "explanation": "Sprawdź: Estimados señores:, Le escribo para…, ¿Podría…?, para que / antes de que + subjuntivo, Atentamente.",
+  "configuration": {
+    "modelAnswer": "Estimados señores: Les escribo para pedir información sobre el curso de paella del mes de junio. Somos tres personas y nos gustaría hacerlo juntos. ¿Podrían indicarme el precio por persona y el horario? Uno de nosotros es vegetariano: ¿sería posible preparar una paella de verduras para que él también pueda participar? Además, me gustaría saber hasta cuándo podemos cancelar antes de que tengamos que pagar. Quedo a la espera de su respuesta. Atentamente, Marek Kowalski",
+    "checklist": [
+      "Estimados señores:",
+      "¿Podrían…? / ¿Sería posible…?",
+      "para que / antes de que + subjuntivo",
+      "Atentamente"
+    ],
+    "minWords": 50,
+    "maxWords": 120
+  }
+}

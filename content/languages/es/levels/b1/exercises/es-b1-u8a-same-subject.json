@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-same-subject",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Piszę, żeby zapytać o cenę.” Co wybierasz?",
+  "explanation": "Ten sam podmiot: para + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le escribo para preguntar el precio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le escribo para que pregunto el precio."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le escribo para que pregunte el precio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-listen-ending",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak według Javiera powinien kończyć się e-mail?",
+  "explanation": "«Quedo a la espera de su respuesta. Atentamente,» y tu nombre completo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quedo a la espera de su respuesta. Atentamente,"
+      },
+      {
+        "id": "opt-b",
+        "text": "Besos, Ola"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Hasta luego, guapa!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

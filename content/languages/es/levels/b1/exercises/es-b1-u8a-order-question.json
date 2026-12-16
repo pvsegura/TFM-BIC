@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-order-question",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Czy mogłaby Pani podać cenę za osobę?",
+  "explanation": "¿Podría + indicarme + …?",
+  "configuration": {
+    "items": ["¿Podría", "indicarme", "el precio", "por persona?"],
+    "joiner": " "
+  }
+}

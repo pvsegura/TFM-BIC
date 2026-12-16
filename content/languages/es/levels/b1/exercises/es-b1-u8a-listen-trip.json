@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-listen-trip",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: w jakiej sprawie Ola pisze do hotelu?",
+  "explanation": "Le escribo para pedir información sobre un viaje de empresa del 14 al 16 de mayo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wyjazdu firmowego w maju."
+      },
+      {
+        "id": "opt-b",
+        "text": "Swoich wakacji w sierpniu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wesela kuzynki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

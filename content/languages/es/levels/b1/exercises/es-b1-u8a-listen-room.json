@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-listen-room",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: do czego zespół potrzebuje sali?",
+  "explanation": "Si tienen una sala para que el equipo pueda trabajar por las mañanas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby rano pracować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby wieczorem tańczyć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby jeść obiad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

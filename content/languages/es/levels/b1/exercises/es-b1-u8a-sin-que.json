@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-sin-que",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "„Rezerwują, a my nic nie płacimy z góry.” Jak powiedzieć to jednym zdaniem z sin que?",
+  "explanation": "Dwie różne osoby: sin que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Reservan sin que paguemos nada por adelantado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Reservan sin que pagamos nada por adelantado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Reservan sin pagamos nada por adelantado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

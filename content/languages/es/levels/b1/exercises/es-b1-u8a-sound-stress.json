@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-sound-stress",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w disponibilidad?",
+  "explanation": "Słowa na -d: akcent na końcu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dis-po-ni-bi-li-DAD"
+      },
+      {
+        "id": "opt-b",
+        "text": "dis-po-NI-bi-li-dad"
+      },
+      {
+        "id": "opt-c",
+        "text": "dis-po-ni-BI-li-dad"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-presupuesto",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Les pido un presupuesto?",
+  "explanation": "Presupuesto: budżet albo wycena.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Proszę o wycenę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Proszę o rabat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę o zwrot pieniędzy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

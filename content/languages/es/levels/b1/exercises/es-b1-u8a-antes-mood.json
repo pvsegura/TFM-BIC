@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-antes-mood",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Sprawdź to, zanim wyślę.” Co wybierasz?",
+  "explanation": "Antes de que + zawsze subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Revísalo antes de que lo envíe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Revísalo antes de que lo enviaré."
+      },
+      {
+        "id": "opt-c",
+        "text": "Revísalo antes de que lo envío."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

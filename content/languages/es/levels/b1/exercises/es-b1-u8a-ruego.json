@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-ruego",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Uprzejmie proszę o potwierdzenie rezerwacji.” Co wybierasz?",
+  "explanation": "Le ruego que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le ruego que me confirme la reserva."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le ruego que me confirma la reserva."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le ruego me confirmar la reserva."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

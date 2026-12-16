@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-match-register",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "matching",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Połącz zdanie nieformalne z formalnym.",
+  "explanation": "Tú → usted.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "¿Me mandas el precio?",
+        "right": "¿Podría enviarme el precio?"
+      },
+      {
+        "left": "¿Tenéis habitaciones?",
+        "right": "¿Disponen de habitaciones?"
+      },
+      {
+        "left": "Quiero reservar.",
+        "right": "Quisiera reservar."
+      },
+      {
+        "left": "Tu hotel es precioso.",
+        "right": "Su hotel es precioso."
+      }
+    ]
+  }
+}

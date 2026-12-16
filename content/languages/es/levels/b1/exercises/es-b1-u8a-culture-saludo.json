@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-culture-saludo",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Jak często kończy się mniej oficjalny e-mail służbowy w Hiszpanii?",
+  "explanation": "Krócej niż w Polsce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un saludo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le beso las manos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con el mayor respeto y consideración."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

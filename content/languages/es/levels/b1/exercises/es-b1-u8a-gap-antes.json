@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-gap-antes",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą czasownika enviar / decidir.",
+  "explanation": "Antes de + bezokolicznik / antes de que + subjuntivo.",
+  "configuration": {
+    "text": "Lo leo antes de ___. Quiero el precio antes de que lo ___ todo (nosotros).",
+    "gaps": [
+      {
+        "accepted": ["enviarlo"]
+      },
+      {
+        "accepted": ["decidamos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

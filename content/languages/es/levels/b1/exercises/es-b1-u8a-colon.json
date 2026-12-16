@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b1-u8a-colon",
+  "lessonId": "es-b1-unit-8-formal",
+  "languageId": "es",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Który początek jest poprawny w hiszpańskim e-mailu?",
+  "explanation": "Po powitaniu: dwukropek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estimada señora:"
+      },
+      {
+        "id": "opt-b",
+        "text": "Estimada señora,"
+      },
+      {
+        "id": "opt-c",
+        "text": "Estimada señora!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
