@@ -11,10 +11,19 @@
   "title": "Jednostka 10B. Empezar de nuevo — zmiany w życiu",
   "description": "Opowiadasz o zmianach w życiu: Dejé de fumar, Volví a estudiar, Sigo viviendo en el pueblo, Empecé a pintar, Ya no trabajo. Peryfrazy dejar de, volver a, seguir + gerundio, empezar a / ponerse a, seguir sin + bezokolicznik oraz ya no i todavía.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "El nuevo Antonio" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El nuevo Antonio"
+    },
     {
       "type": "explanation",
       "text": "Ola i Javier jadą na weekend do Cuenki, do ojca Javiera. Antonio rok temu przeszedł na emeryturę i bardzo się zmienił. Za pierwszym razem posłuchaj, co się zmieniło w jego życiu. Za drugim zapisz czasowniki: dejar de, volver a, seguir, empezar a. Za trzecim: co Antonio robi nadal, a czego już nie?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u10-painter.png",
+      "alt": "Uśmiechnięty emeryt maluje obraz na sztaludze na tarasie kamiennego domu w górskim miasteczku; syn i młoda kobieta przyjeżdżają z torbami, pod ścianą stoi gitara."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Cambios de vida" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Cambios de vida"
+    },
     {
       "type": "table",
       "caption": "Zmiany",
@@ -110,7 +123,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — JUBILARSE to przejść na emeryturę, a jubilado to emeryt. Nie myl z „jubileusz”. MUDARSE to przeprowadzić się (me mudé a Madrid), a cambiar de… to zmienić coś na coś innego: cambiar de trabajo, de casa, de idea. AFICIÓN to hobby, a aficionado to też kibic: aficionado al fútbol."
     },
-    { "type": "section", "phase": "structure", "title": "Dejar de, volver a, seguir" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Dejar de, volver a, seguir"
+    },
     {
       "type": "explanation",
       "text": "Peryfraza to czasownik pomocniczy + bezokolicznik albo gerundio. Pomocniczy odmieniasz, drugi czasownik się nie zmienia. DEJAR DE + bezokolicznik = przestać: Dejé de fumar. VOLVER A + bezokolicznik = znowu coś zrobić: He vuelto a estudiar. EMPEZAR A / PONERSE A + bezokolicznik = zacząć (ponerse a: nagle, od razu): Empecé a pintar. Se puso a llorar."
@@ -150,7 +167,11 @@
       "right": "He vuelto a estudiar.",
       "explanation": "Volver a + bezokolicznik już znaczy „znowu”, więc otra vez nie jest potrzebne. A volver a casa to dosłowny powrót do domu, nie peryfraza."
     },
-    { "type": "section", "phase": "sound", "title": "Sigo, siguen, seguimos: g y gu" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Sigo, siguen, seguimos: g y gu"
+    },
     {
       "type": "explanation",
       "text": "Seguir pokazuje, jak hiszpański zapisuje twarde g. Przed a, o, u piszesz g: sigo, siga. Przed e, i musisz dopisać u, żeby g zostało twarde: seguir, siguen, seguimos. To u jest nieme! Mówisz [se-GIR], nie [se-gu-IR]. Tak samo guerra, guitarra: [GE-rra], [gi-TA-rra]. Gdy u trzeba wymówić, ma dwie kropki: pingüino, vergüenza."
@@ -166,7 +187,11 @@
         ["la vergüenza", "[la ber-GUEN-tha]: ü wymawiasz"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Nunca es tarde" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Nunca es tarde"
+    },
     {
       "type": "reading",
       "title": "La universidad de los mayores",
@@ -186,7 +211,11 @@
         "Słowo jubilado brzmi pozytywnie: pochodzi od łacińskiego słowa oznaczającego radość. Wielu hiszpańskich emerytów rzeczywiście spędza czas aktywnie: w barze, w klubie seniora (hogar del jubilado) albo na spacerze, w którym jest dużo rozmowy."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twoje zmiany" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twoje zmiany"
+    },
     {
       "type": "mission",
       "title": "Empezar de nuevo",
@@ -201,13 +230,34 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Dejé de fumar.", "translation": "Rzuciłem palenie." },
-        { "text": "He vuelto a estudiar.", "translation": "Znowu się uczę." },
-        { "text": "Empecé a pintar en primavera.", "translation": "Zacząłem malować wiosną." },
-        { "text": "Se puso a cantar.", "translation": "Zaczął śpiewać." },
-        { "text": "Sigo viviendo en el pueblo.", "translation": "Nadal mieszkam na wsi." },
-        { "text": "Sigo sin entenderlo.", "translation": "Nadal tego nie rozumiem." },
-        { "text": "Ya no trabajo.", "translation": "Już nie pracuję." },
+        {
+          "text": "Dejé de fumar.",
+          "translation": "Rzuciłem palenie."
+        },
+        {
+          "text": "He vuelto a estudiar.",
+          "translation": "Znowu się uczę."
+        },
+        {
+          "text": "Empecé a pintar en primavera.",
+          "translation": "Zacząłem malować wiosną."
+        },
+        {
+          "text": "Se puso a cantar.",
+          "translation": "Zaczął śpiewać."
+        },
+        {
+          "text": "Sigo viviendo en el pueblo.",
+          "translation": "Nadal mieszkam na wsi."
+        },
+        {
+          "text": "Sigo sin entenderlo.",
+          "translation": "Nadal tego nie rozumiem."
+        },
+        {
+          "text": "Ya no trabajo.",
+          "translation": "Już nie pracuję."
+        },
         {
           "text": "Nunca es tarde para empezar de nuevo.",
           "translation": "Nigdy nie jest za późno, żeby zacząć od nowa."
