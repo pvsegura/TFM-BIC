@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-emerytura",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Jestem na emeryturze?",
+  "explanation": "Emerytura.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estoy jubilado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estoy de vacaciones."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy enfermo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

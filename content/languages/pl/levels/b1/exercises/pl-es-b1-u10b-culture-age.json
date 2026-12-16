@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-culture-age",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "¿Cuál es la edad general de jubilación en Polonia?",
+  "explanation": "Distinta para mujeres y hombres.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "60 años las mujeres y 65 los hombres."
+      },
+      {
+        "id": "opt-b",
+        "text": "67 años para todos."
+      },
+      {
+        "id": "opt-c",
+        "text": "55 años para todos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

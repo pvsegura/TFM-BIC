@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-listen-coffee",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué sigue haciendo por las mañanas?",
+  "explanation": "Dalej chodzę rano…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tomar café con los compañeros de la farmacia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nadar en la piscina."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabajar en la farmacia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

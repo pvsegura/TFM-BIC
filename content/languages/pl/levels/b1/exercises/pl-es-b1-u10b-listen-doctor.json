@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-listen-doctor",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se lo dijo el médico?",
+  "explanation": "Patrząc mi w oczy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una vez, tranquilo, mirándole a los ojos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gritando, muchas veces."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por carta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-participle-use",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "«Escuchando la radio, preparaba la cena.» ¿Qué eliges?",
+  "explanation": "Mismo sujeto, acciones a la vez.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Słuchając radia, robiłam kolację."
+      },
+      {
+        "id": "opt-b",
+        "text": "Słuchając radia, kolacja była gotowa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Słuchać radia, robiłam kolację."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

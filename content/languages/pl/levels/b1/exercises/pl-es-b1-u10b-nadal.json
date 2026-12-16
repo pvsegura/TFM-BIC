@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-nadal",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Sigo viviendo con mis padres.» ¿Qué eliges?",
+  "explanation": "Nadal + presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nadal mieszkam z rodzicami."
+      },
+      {
+        "id": "opt-b",
+        "text": "Idę mieszkając z rodzicami."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dalej mieszkałem z rodzicami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

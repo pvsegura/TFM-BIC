@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-utw",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es un Uniwersytet Trzeciego Wieku?",
+  "explanation": "Tercera edad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una universidad para mayores."
+      },
+      {
+        "id": "opt-b",
+        "text": "La tercera universidad más antigua."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una universidad de tres años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

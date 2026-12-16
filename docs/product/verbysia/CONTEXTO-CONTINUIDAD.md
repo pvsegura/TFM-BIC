@@ -483,8 +483,14 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     aspecto proceso / resultado con prefijos na-, prze-, z-; właśnie + perfectivo; etat, umowa o pracę / zlecenie,
     sueldo mensual, na rękę; rz ensordecida tras consonante), 37 / 37.
     Foto `b1-u10-interview.png` aportada por el propietario (2026-12-16), bloque de imagen en los dos cursos.
-  - Siguiente: unidad 10B (perífrasis dejar de, volver a, seguir + gerundio, empezar a, ponerse a; pl przestać,
-    zacząć, dalej / nadal, znowu, participios en -ąc).
+  - Unidad 10B escrita en los dos (el padre jubilado que pinta, deja de fumar y vuelve a estudiar):
+    `es-b1-unit-10-changes` (order 105, draft; dejar de, volver a, empezar a, ponerse a, seguir + gerundio, seguir
+    sin, ya no / todavía; jubilarse, mudarse, cambiar de; g / gu / ü; universidades de mayores) y
+    `pl-es-b1-unit-10-changes` (order 1105; przestać / zacząć + infinitivo IMPERFECTIVO, znowu, nadal / dalej /
+    wciąż, już nie; participio en -ąc con el mismo sujeto; ą ante c = on, ante ł = o; UTW, jubilación 60 / 65), 36 / 37.
+    Aviso de test: si una respuesta aceptada lleva ó/ą/ł…, la PRIMERA debe llevar diacrítico (shipped-exercises).
+    SIN bloque de imagen hasta que llegue `b1-u10-painter.png` (prompt en b1-unit-10b.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 11A «¿Has visto las noticias?» (pasiva con ser y con se; pl być / zostać + participio, -no / -to).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

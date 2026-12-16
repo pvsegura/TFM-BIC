@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-przestac",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Ha dejado de comer carne.» (ella) ¿Qué eliges?",
+  "explanation": "Przestać + infinitivo, sin preposición.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przestała jeść mięso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przestała zjeść mięso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przestała od jedzenia mięsa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

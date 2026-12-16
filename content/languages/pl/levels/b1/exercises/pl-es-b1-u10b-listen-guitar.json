@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b1-u10b-listen-guitar",
+  "lessonId": "pl-es-b1-unit-10-changes",
+  "languageId": "pl",
+  "levelId": "b1",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿y la guitarra?",
+  "explanation": "Nadal nie gram.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sigue sin tocarla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha vuelto a tocarla."
+      },
+      {
+        "id": "opt-c",
+        "text": "La ha vendido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
