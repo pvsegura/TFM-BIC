@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-listen-marek",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué no está Marek en la oficina?",
+  "explanation": "Jest na zwolnieniu…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está de baja porque se rompió la pierna en bici."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está de vacaciones en la montaña."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabaja desde casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

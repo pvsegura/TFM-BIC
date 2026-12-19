@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-event",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«La boda es en Sevilla» (se celebra allí). ¿Qué eliges?",
+  "explanation": "Odbywać się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wesele odbędzie się w Sewilli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wesele znajduje się w Sewilli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wesele okaże się w Sewilli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

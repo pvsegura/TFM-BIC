@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r46-a-przeciez",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Pasé frío, y eso que llevaba abrigo» (mujer). ¿Qué eliges?",
+  "explanation": "Y eso que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zmarzłam, a przecież miałam płaszcz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zmarzłam, i tak miałam płaszcz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zmarzłam, nawet gdybym miała płaszcz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

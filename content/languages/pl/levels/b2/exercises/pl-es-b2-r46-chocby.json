@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r46-chocby",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Por mucho que insistas (hombre), no cambiaré de opinión.» ¿Qué eliges?",
+  "explanation": "Choćby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Choćbyś nie wiem jak nalegał, nie zmienię zdania."
+      },
+      {
+        "id": "opt-b",
+        "text": "Choćby nie wiem jak nalegasz, nie zmienię zdania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Choćbyś nie wiem jak nalegał, nie zmienię nic zdania."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

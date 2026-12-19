@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-okazalo",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Resultó que el restaurante estaba cerrado.» ¿Qué eliges?",
+  "explanation": "Okazało się, że…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Okazało się, że restauracja była zamknięta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Okazała się, że restauracja była zamknięta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wydało się, że restauracja była zamknięta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

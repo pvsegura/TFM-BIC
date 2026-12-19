@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-listen-ewa",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hizo Ewa el primer día?",
+  "explanation": "Oprowadziła mnie…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le trajo un café a Kasia y le enseñó la oficina."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llegó tarde a la reunión."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le pidió a Kasia una traducción."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

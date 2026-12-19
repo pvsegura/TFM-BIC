@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r46-gap-concessions",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa: nawet gdyby (yo, mujer), mimo że, cokolwiek.",
+  "explanation": "Unidad 5.",
+  "configuration": {
+    "text": "___ była bogata, nie mieszkałabym w pałacu. ___ dużo się uczyłam, nie zdałam. ___ się stanie, zadzwoń.",
+    "gaps": [
+      {
+        "accepted": ["Nawet gdybym"]
+      },
+      {
+        "accepted": ["Mimo że", "Chociaż", "Choć"]
+      },
+      {
+        "accepted": ["Cokolwiek"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

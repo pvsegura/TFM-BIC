@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-place",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«El hotel está junto al Vístula.» ¿Qué eliges?",
+  "explanation": "Lugar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hotel znajduje się nad Wisłą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hotel odbywa się nad Wisłą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hotel wydaje się nad Wisłą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

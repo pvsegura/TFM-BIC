@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-wydawac",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Al principio parecía tímido.» ¿Qué eliges?",
+  "explanation": "Primera impresión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na początku wydawał się nieśmiały."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na początku okazał się nieśmiały."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na początku uchodził nieśmiały."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6b-culture-l4",
+  "lessonId": "pl-es-b2-unit-6-impressions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué pasa en Polonia si estás enfermo?",
+  "explanation": "Lekarz wystawia…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El médico te da la baja (L4) y te quedas en casa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tienes que ir a trabajar igualmente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Usas tus días de vacaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
