@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-sobremesa",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co to jest sobremesa?",
+  "explanation": "Sobre + mesa, po jedzeniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rozmowa przy stole po posiłku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Obrus."
+      },
+      {
+        "id": "opt-c",
+        "text": "Deser."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

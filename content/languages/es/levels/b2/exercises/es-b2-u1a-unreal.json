@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-unreal",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Gdybym miała więcej czasu, uczyłabym się japońskiego.” Co wybierasz?",
+  "explanation": "Si + imperfecto de subjuntivo → condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si tuviera más tiempo, estudiaría japonés."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si tendría más tiempo, estudiaría japonés."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si tengo más tiempo, estudiaría japonés."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

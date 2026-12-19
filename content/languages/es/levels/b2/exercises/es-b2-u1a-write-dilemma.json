@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-write-dilemma",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz wiadomość do przyjaciela o prawdziwym dylemacie (praca, przeprowadzka, studia). Oddziel to, co realne, od tego, co wyobrażone, i poproś o radę.",
+  "explanation": "Sprawdź: si + presente dla realnych warunków, si + imperfecto de subjuntivo dla wyobrażonych, ¿tú qué harías?",
+  "configuration": {
+    "modelAnswer": "¡Hola, Marta! Tengo que decidir algo importante. Me han ofrecido un puesto en Bilbao. Si me pagan bien, lo acepto, pero no estoy segura. Si me fuera, tendría que dejar el piso y empezar de cero, y os echaría muchísimo de menos. Por otro lado, si me quedara aquí, seguiría en un trabajo que no me gusta. ¿Tú qué harías en mi lugar? Un beso, Ola",
+    "checklist": [
+      "si + presente (realne)",
+      "si + subjuntivo (wyobrażone)",
+      "condicional",
+      "prośba o radę"
+    ],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

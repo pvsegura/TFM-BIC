@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-ser-ir",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Od jakich czasowników pochodzi forma fuera?",
+  "explanation": "Fueron = ellos fueron (ser) i ellos fueron (ir).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od ser i od ir."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko od ir."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od estar i od ir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

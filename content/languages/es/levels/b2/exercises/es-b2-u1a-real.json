@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-real",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Jeśli jutro zadzwonią, powiem, że tak.” Co wybierasz?",
+  "explanation": "Warunek realny: si + presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si me llaman mañana, les digo que sí."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si me llamarán mañana, les digo que sí."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si me llamarían mañana, les diría que sí."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

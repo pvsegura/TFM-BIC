@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-listen-mayor",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zmieniłaby Ola jako burmistrzyni Krakowa?",
+  "explanation": "Cerraría el centro… y pondría…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zamknęłaby centrum dla samochodów i postawiła więcej ławek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zbudowałaby nowe metro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Obniżyłaby ceny biletów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-sound-nosotros",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w tuviéramos?",
+  "explanation": "Nosotros: trzecia sylaba od końca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "tu-VIÉ-ra-mos"
+      },
+      {
+        "id": "opt-b",
+        "text": "tu-vie-RA-mos"
+      },
+      {
+        "id": "opt-c",
+        "text": "tu-vie-ra-MOS"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

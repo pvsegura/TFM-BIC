@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-listen-offer",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki prawdziwy dylemat ma Ola?",
+  "explanation": "La oferta de Valencia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dostała ofertę pracy w Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie wie, czy kupić mieszkanie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chce wrócić do Polski."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

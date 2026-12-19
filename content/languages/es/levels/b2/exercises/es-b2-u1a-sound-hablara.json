@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-sound-hablara",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Która forma znaczy „gdybym mówił”?",
+  "explanation": "Akcent na przedostatniej sylabie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "hablara [a-BLA-ra]"
+      },
+      {
+        "id": "opt-b",
+        "text": "hablará [a-bla-RA]"
+      },
+      {
+        "id": "opt-c",
+        "text": "hablaría [a-bla-RI-a]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

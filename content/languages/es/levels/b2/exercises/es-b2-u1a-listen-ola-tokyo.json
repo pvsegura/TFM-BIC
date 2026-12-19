@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-listen-ola-tokyo",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robiłaby Ola w Tokio?",
+  "explanation": "Me pasaría el día paseando.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cały dzień by spacerowała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pracowałaby w hotelu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uczyłaby się japońskiego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

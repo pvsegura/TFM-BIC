@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-mandar",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Si tú mandaras…?",
+  "explanation": "Mandar: nie tylko „wysyłać”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybyś ty rządziła…"
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdybyś ty wysłała…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdybyś ty zamówiła…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

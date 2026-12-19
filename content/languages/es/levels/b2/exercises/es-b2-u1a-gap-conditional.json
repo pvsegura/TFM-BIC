@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-gap-conditional",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij condicional: ir (yo), poder (tú), tener (ella).",
+  "explanation": "Druga część zdania.",
+  "configuration": {
+    "text": "Si viviera en Valencia, ___ a la playa cada día. Si no te gustara, siempre ___ volver. Si Ola aceptara, ___ que mudarse.",
+    "gaps": [
+      {
+        "accepted": ["iría"]
+      },
+      {
+        "accepted": ["podrías"]
+      },
+      {
+        "accepted": ["tendría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

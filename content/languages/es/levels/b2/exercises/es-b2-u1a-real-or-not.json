@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1a-real-or-not",
+  "lessonId": "es-b2-unit-1-hypotheses",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie mówi o sytuacji mało prawdopodobnej?",
+  "explanation": "Forma czasownika po si.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si me tocara la lotería, dejaría el trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si me toca la lotería, dejo el trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si mañana llueve, me quedo en casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
