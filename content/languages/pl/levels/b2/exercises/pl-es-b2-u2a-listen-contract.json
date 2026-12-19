@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-listen-contract",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le mandó y qué le pidió la directora?",
+  "explanation": "Kazała mi… i poprosiła, żebym…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Devolver el contrato firmado antes del miércoles y empezar el 1 de marzo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir mañana a Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bajar sus expectativas de sueldo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

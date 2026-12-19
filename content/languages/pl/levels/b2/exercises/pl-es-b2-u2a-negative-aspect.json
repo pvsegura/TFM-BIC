@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-negative-aspect",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«Nie podpisuj niczego!», me dijo. ¿Cómo lo transmites? (mujer)",
+  "explanation": "La prohibición sigue siendo imperfectiva.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powiedziała, żebym nic nie podpisywała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiedziała, żebym nic nie podpisała."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powiedziała, że nic nie podpisuję."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

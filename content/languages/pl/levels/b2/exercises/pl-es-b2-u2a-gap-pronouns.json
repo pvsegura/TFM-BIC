@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-gap-pronouns",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa con mi o mnie.",
+  "explanation": "Dativo o acusativo.",
+  "configuration": {
+    "text": "Szef kazał ___ czekać. Kolega poprosił ___ o pomoc. Lekarz radził ___ więcej spać.",
+    "gaps": [
+      {
+        "accepted": ["mi"]
+      },
+      {
+        "accepted": ["mnie"]
+      },
+      {
+        "accepted": ["mi"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

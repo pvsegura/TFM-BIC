@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-zalezy",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Me importa mucho que vengas» (a un hombre). ¿Qué eliges?",
+  "explanation": "Zależy mi na tym, żeby…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zależy mi na tym, żebyś przyszedł."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zależę na tym, żebyś przyszedł."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zależy mnie na tym, że przyjdziesz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

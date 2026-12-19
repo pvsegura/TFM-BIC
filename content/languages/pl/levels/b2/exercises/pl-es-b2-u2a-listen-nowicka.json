@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-listen-nowicka",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le importa a la señora Nowicka?",
+  "explanation": "Zależy jej na tym, żebym…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Lucía se quede hasta finales de febrero y forme a la persona nueva."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que Lucía se vaya enseguida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que Lucía trabaje desde Varsovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

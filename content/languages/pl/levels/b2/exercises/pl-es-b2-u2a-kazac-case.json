@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-kazac-case",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Me mandó enviar el contrato.» ¿Qué eliges?",
+  "explanation": "Kazać + dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kazała mi wysłać umowę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kazała mnie wysłać umowę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kazała mną wysłać umowę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-gratulacje",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Tu amiga ha aprobado el examen de conducir. ¿Qué le dices?",
+  "explanation": "Un logro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gratulacje!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Smacznego!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na zdrowie!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-gap-imperative",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Transmite las órdenes con żeby (yo, mujer): Zadzwoń!, Nie wyjeżdżaj!, Przyjdź wcześniej!",
+  "explanation": "Żebym + pasado; aspecto del imperativo.",
+  "configuration": {
+    "text": "Powiedziała, żebym ___. Mama prosiła, żebym nie ___. Szef kazał, żebym ___ wcześniej.",
+    "gaps": [
+      {
+        "accepted": ["zadzwoniła"]
+      },
+      {
+        "accepted": ["wyjeżdżała"]
+      },
+      {
+        "accepted": ["przyszła"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

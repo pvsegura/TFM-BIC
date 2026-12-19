@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-culture-notice",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "En Polonia, ¿cuánto preaviso tiene alguien que lleva dos años en la empresa con contrato indefinido?",
+  "explanation": "Entre seis meses y tres años.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un mes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos semanas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tres meses."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

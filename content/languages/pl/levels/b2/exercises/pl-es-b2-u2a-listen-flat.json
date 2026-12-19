@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-listen-flat",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le aconsejó sobre el piso?",
+  "explanation": "Radziła mi…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Buscar en Mokotów y no firmar nada antes de verlo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Vivir en un hotel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Alquilar por internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

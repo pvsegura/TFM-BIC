@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-fix-case",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Corrige el error: Lekarz radził mnie, żebym więcej spał.",
+  "explanation": "Radzić + dativo.",
+  "configuration": {
+    "acceptedAnswers": ["Lekarz radził mi, żebym więcej spał."],
+    "caseSensitive": false
+  }
+}

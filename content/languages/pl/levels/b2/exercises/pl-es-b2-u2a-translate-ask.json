@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-translate-ask",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Dilo en polaco: Kasia me pidió la bici.",
+  "explanation": "Prosić o + acusativo.",
+  "configuration": {
+    "acceptedAnswers": ["Kasia poprosiła mnie o rower.", "Kasia prosiła mnie o rower."],
+    "caseSensitive": false
+  }
+}

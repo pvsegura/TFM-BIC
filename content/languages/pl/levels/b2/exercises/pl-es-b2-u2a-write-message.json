@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-write-message",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe un mensaje a un compañero que no fue a la reunión: cuéntale qué dijo la jefa y qué le pidió a cada uno.",
+  "explanation": "Comprueba: powiedziała, że + indicativo para la información, poprosiła / kazała, żeby + pasado para las peticiones, casos de los pronombres.",
+  "configuration": {
+    "modelAnswer": "Cześć, Tomek! Krótko o zebraniu. Szefowa powiedziała, że klient z Gdańska jest bardzo zadowolony i projekt będzie kontynuowany. Ciebie poprosiła, żebyś przygotował budżet przed piątkiem. Magdzie kazała zadzwonić do hotelu i zmienić daty, a mnie poprosiła, żebym zorganizowała kolację z klientem. Aha, i powiedziała, żebyśmy w poniedziałek się nie spóźniali, bo przyjeżdża dyrektor. Do jutra!",
+    "checklist": [
+      "powiedziała, że",
+      "poprosiła, żebyś",
+      "kazała + infinitivo",
+      "nie + imperfectivo"
+    ],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

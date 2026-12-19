@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-info-or-order",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase transmite una orden?",
+  "explanation": "Żeby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powiedziała, żebym zadzwoniła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiedziała, że zadzwoni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powiedziała, że dzwoniłam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-prosic-case",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Me pidió que me quedara» (mujer). ¿Qué eliges?",
+  "explanation": "Prosić + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poprosiła mnie, żebym została."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poprosiła mi, żebym została."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poprosiła mnie, że zostanę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

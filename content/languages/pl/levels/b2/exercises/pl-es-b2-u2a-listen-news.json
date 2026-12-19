@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-listen-news",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué noticia tiene Lucía?",
+  "explanation": "Dostałam ją!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le han dado el trabajo en Varsovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "No le han dado el trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tiene una segunda entrevista."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

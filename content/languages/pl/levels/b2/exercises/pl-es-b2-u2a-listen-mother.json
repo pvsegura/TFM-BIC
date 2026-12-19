@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2a-listen-mother",
+  "lessonId": "pl-es-b2-unit-2-requests",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo reaccionó la madre de Lucía?",
+  "explanation": "Najpierw… Potem…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se sintió orgullosa, pero le pidió que no se fuera tan lejos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se enfadó y no quiso hablar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiso irse a vivir a Varsovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
