@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-ojala",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Gdybym tylko jej posłuchała!” (o przeszłości) Co wybierasz?",
+  "explanation": "Żal: ojalá + hubiera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Ojalá le hubiera hecho caso!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Ojalá le haga caso!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Ojalá le habría hecho caso!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-deberia",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Powinnam była zadzwonić do niego pierwszego dnia.” Co wybierasz?",
+  "explanation": "Debería haber + imiesłów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Debería haberlo llamado el primer día."
+      },
+      {
+        "id": "opt-b",
+        "text": "Debería llamarlo el primer día."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hubiera debido de llamar el primer día."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

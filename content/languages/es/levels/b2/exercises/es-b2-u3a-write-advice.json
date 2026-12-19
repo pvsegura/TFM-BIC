@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-write-advice",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz wiadomość do przyjaciela, który właśnie wynajmuje pierwsze mieszkanie w Hiszpanii: opowiedz o swoich błędach, żeby ich nie powtórzył.",
+  "explanation": "Sprawdź: si hubiera…, habría…; debería haber…; zakończ radą w teraźniejszości (te recomiendo que + presente de subjuntivo).",
+  "configuration": {
+    "modelAnswer": "¡Hola, Piotr! Ya que vas a alquilar tu primer piso, te cuento mis errores. Yo alquilé sin verlo y debajo había un bar. Si hubiera ido a verlo de noche, me habría dado cuenta enseguida. Además, debería haber leído el contrato con más calma: si lo hubiera hecho, habría sabido que podía irme después de seis meses. Te recomiendo que visites el piso dos veces y que preguntes por la fianza. ¡Suerte!",
+    "checklist": [
+      "si hubiera…, habría…",
+      "debería haber",
+      "te recomiendo que",
+      "słownictwo mieszkaniowe"
+    ],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

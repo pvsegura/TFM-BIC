@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-sound-h",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi początek hubiera?",
+  "explanation": "H jest nieme.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[u-], bez h"
+      },
+      {
+        "id": "opt-b",
+        "text": "[chu-], jak polskie ch"
+      },
+      {
+        "id": "opt-c",
+        "text": "[hu-], z lekkim h"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

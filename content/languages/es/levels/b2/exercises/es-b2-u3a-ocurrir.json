@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-ocurrir",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Nie przyszło mi to do głowy.” Co wybierasz?",
+  "explanation": "Ocurrírsele: jak gustar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No se me había ocurrido."
+      },
+      {
+        "id": "opt-b",
+        "text": "No me había ocurrido."
+      },
+      {
+        "id": "opt-c",
+        "text": "No había ocurrido a mí."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

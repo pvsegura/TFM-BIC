@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-translate-regret",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku z ojalá: Gdybym tylko przeczytała umowę!",
+  "explanation": "Ojalá + hubiera.",
+  "configuration": {
+    "acceptedAnswers": [
+      "¡Ojalá hubiera leído el contrato!",
+      "¡Ojalá hubiese leído el contrato!",
+      "Ojalá hubiera leído el contrato."
+    ],
+    "caseSensitive": false
+  }
+}

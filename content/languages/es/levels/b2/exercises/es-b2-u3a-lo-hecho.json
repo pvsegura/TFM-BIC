@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-lo-hecho",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Przyjaciel nie może przestać myśleć o błędzie, którego nie da się naprawić. Co mówisz?",
+  "explanation": "Co się stało, to się nie odstanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo hecho, hecho está."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más vale tarde que nunca."
+      },
+      {
+        "id": "opt-c",
+        "text": "A quien madruga, Dios le ayuda."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-to-past",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 29,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przenieś hipotezę do przeszłości: Si tuviera dinero, compraría el piso. → (wczoraj)",
+  "explanation": "Si hubiera tenido…, habría…",
+  "configuration": {
+    "acceptedAnswers": [
+      "Si hubiera tenido dinero, habría comprado el piso.",
+      "Si hubiese tenido dinero, habría comprado el piso.",
+      "Si hubiera tenido dinero, hubiera comprado el piso."
+    ],
+    "caseSensitive": false
+  }
+}

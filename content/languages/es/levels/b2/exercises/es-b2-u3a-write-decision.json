@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-write-decision",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Opowiedz o decyzji z przeszłości, której żałujesz: co by się stało, gdybyś postąpił inaczej, i jak to wpływa na teraźniejszość.",
+  "explanation": "Sprawdź: si + hubiera + imiesłów, habría + imiesłów; jedno zdanie przeszłość → teraz; ojalá hubiera; debería haber.",
+  "configuration": {
+    "modelAnswer": "Hace cinco años me ofrecieron un trabajo en Londres y dije que no. Si hubiera aceptado, habría aprendido inglés de verdad y habría conocido otra cultura. Quizás ahora tendría un trabajo mejor. A veces pienso: ojalá hubiera sido más valiente. Debería haberlo intentado al menos un año. Pero si me hubiera ido, no habría conocido a mi pareja, así que no me arrepiento del todo.",
+    "checklist": ["si + hubiera…, habría…", "przeszłość → teraz", "ojalá hubiera", "debería haber"],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

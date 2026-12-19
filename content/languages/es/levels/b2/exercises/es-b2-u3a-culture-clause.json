@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-culture-clause",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co Ola wiedziałaby, gdyby przeczytała klauzulę wyjścia?",
+  "explanation": "Si la hubiera leído…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że może się wyprowadzić po sześciu miesiącach z miesięcznym wypowiedzeniem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że czynsz wzrośnie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że nie może mieć zwierząt."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

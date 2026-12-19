@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-listen-contract",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola nie może się teraz po prostu wyprowadzić?",
+  "explanation": "Un contrato de un año.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo podpisała umowę na rok."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo nie ma pieniędzy na przeprowadzkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo lubi taras."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

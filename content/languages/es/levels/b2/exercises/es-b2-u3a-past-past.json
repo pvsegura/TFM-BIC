@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-past-past",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "„Gdybym zobaczyła ulicę, nie podpisałabym” (o przeszłości). Co wybierasz?",
+  "explanation": "Si + hubiera…, habría…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si hubiera visto la calle, no habría firmado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si viera la calle, no firmaría."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si habría visto la calle, no hubiera firmado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

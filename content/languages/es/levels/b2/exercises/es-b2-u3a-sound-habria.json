@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-sound-habria",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab ma habría?",
+  "explanation": "Í z akcentem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy: [a-BRI-a]"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwie: [A-bria]"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cztery: [a-bri-i-a]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

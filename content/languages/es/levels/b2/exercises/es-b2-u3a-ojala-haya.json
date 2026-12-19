@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-ojala-haya",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Twój brat leciał dziś do Madrytu i nie wiesz, czy dotarł. Co mówisz?",
+  "explanation": "Nadzieja, nie żal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ojalá haya llegado bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ojalá hubiera llegado bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojalá habría llegado bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

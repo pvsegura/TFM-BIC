@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-fix-error",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Popraw błąd: Si habrías venido, lo habrías visto.",
+  "explanation": "Po si: hubiera.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Si hubieras venido, lo habrías visto.",
+      "Si hubieses venido, lo habrías visto."
+    ],
+    "caseSensitive": false
+  }
+}

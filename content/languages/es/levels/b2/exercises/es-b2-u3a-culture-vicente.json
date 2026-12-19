@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-culture-vicente",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: jak skończyła się historia z barem?",
+  "explanation": "Juntos fuimos al ayuntamiento…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bar zamyka się teraz o wpół do drugiej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bar zamknięto na zawsze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ola się wyprowadziła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

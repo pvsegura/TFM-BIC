@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-listen-advice",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czyjej rady Ola nie posłuchała?",
+  "explanation": "Ojalá le hubiera hecho caso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dyrektorki, która mówiła, żeby nie podpisywać bez oglądania."
+      },
+      {
+        "id": "opt-b",
+        "text": "Marty, która chciała z nią jechać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mamy, która nie chciała przeprowadzki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

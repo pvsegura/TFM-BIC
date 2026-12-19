@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-gap-hubiera",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij pluscuamperfecto de subjuntivo: yo (leer), tú (venir), nosotros (saber).",
+  "explanation": "Hubiera + imiesłów.",
+  "configuration": {
+    "text": "Si ___ el contrato… Si ___ antes… Si lo ___…",
+    "gaps": [
+      {
+        "accepted": ["hubiera leído", "hubiese leído"]
+      },
+      {
+        "accepted": ["hubieras venido", "hubieses venido"]
+      },
+      {
+        "accepted": ["hubiéramos sabido", "hubiésemos sabido"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

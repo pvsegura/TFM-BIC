@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3a-listen-photos",
+  "lessonId": "es-b2-unit-3-regrets",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola nie zauważyła baru?",
+  "explanation": "Las fotos eran…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zdjęcia pokazywały tylko salon i taras."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bar otworzył się po jej przeprowadzce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Oglądała mieszkanie w dzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
