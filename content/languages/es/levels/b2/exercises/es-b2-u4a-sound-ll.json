@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-sound-ll",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak w większości Hiszpanii brzmi ll w llevo?",
+  "explanation": "Ll.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak polskie j: [YE-vo]."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak polskie l: [LE-vo]."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak polskie ł: [ŁE-vo]."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

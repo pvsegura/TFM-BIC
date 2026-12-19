@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-listen-interview",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co się stało na drugiej rozmowie?",
+  "explanation": "Acabamos hablando…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skończyło się na rozmowie o piłce przez pół godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaproponowano jej bezpłatny staż."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie przyszedł nikt z firmy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

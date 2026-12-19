@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-gap-llevar",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: vivir (gerundio), sin + ver, leer (participio, libros).",
+  "explanation": "Gerundio, sin + bezokolicznik, participio.",
+  "configuration": {
+    "text": "Llevo dos años ___ en Valencia. Llevo un mes sin ___ a mi familia. Este año llevo ___ veinte libros.",
+    "gaps": [
+      {
+        "accepted": ["viviendo"]
+      },
+      {
+        "accepted": ["ver"]
+      },
+      {
+        "accepted": ["leídos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-llevar-part",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Zrobiłam już trzy rozmowy kwalifikacyjne.” Co wybierasz?",
+  "explanation": "Llevar + participio z uzgodnieniem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevo hechas tres entrevistas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevo hecho tres entrevistas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llevo haciendo tres entrevistas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

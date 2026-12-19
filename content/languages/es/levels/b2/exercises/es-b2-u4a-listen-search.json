@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-listen-search",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: od kiedy Marta szuka pracy?",
+  "explanation": "Llevo cuatro meses…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od czterech miesięcy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od dwóch tygodni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

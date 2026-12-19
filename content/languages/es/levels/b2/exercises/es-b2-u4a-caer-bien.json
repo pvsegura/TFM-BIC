@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-caer-bien",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "„Spodobałam się szefowi (jako osoba).” Co wybierasz?",
+  "explanation": "Caer bien: jak gustar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le caí bien al jefe."
+      },
+      {
+        "id": "opt-b",
+        "text": "El jefe me cayó bien a mí."
+      },
+      {
+        "id": "opt-c",
+        "text": "Caí bien el jefe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

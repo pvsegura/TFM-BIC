@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-enchufe",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Consiguió el puesto por enchufe?",
+  "explanation": "Gniazdko.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dostał posadę po znajomości."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dostał posadę dzięki dobremu CV."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dostał posadę elektryka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

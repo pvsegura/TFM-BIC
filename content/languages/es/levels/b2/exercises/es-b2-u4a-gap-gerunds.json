@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-gap-gerunds",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij gerundio: mejorar, decir, ir.",
+  "explanation": "Uwaga na nieregularne gerundio.",
+  "configuration": {
+    "text": "Poco a poco voy ___. Mi madre lleva años ___ que me vuelva. Al final acabé ___ a la fiesta.",
+    "gaps": [
+      {
+        "accepted": ["mejorando"]
+      },
+      {
+        "accepted": ["diciendo"]
+      },
+      {
+        "accepted": ["yendo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

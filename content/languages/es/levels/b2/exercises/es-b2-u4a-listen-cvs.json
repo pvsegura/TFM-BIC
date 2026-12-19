@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-listen-cvs",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile CV wysłała Marta?",
+  "explanation": "Llevo enviados…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ponad pięćdziesiąt."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Około dwudziestu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

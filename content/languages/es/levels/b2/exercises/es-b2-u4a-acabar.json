@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-acabar",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Nie chciałem iść, ale skończyło się na tym, że poszedłem.” Co wybierasz?",
+  "explanation": "Acabar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No quería ir, pero acabé yendo."
+      },
+      {
+        "id": "opt-b",
+        "text": "No quería ir, pero acabé de ir."
+      },
+      {
+        "id": "opt-c",
+        "text": "No quería ir, pero acabé ir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

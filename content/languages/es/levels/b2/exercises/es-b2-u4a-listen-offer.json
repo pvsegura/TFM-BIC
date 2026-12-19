@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4a-listen-offer",
+  "lessonId": "es-b2-unit-4-processes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką wiadomość ma Ola dla Marty?",
+  "explanation": "Mi empresa lleva semanas…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jej firma od tygodni szuka tłumaczy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jej firma zamyka biuro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jej sąsiad wynajmuje mieszkanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
