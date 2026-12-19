@@ -12,10 +12,19 @@
   "title": "Unidad 7B. Zapytał, czy… — contar una conversación",
   "description": "Cuentas lo que alguien dijo y preguntó en el pasado: powiedział, że pracuje w banku; zapytał, czy lubię pierogi; obiecał, że zadzwoni. En polaco el tiempo no cambia. Cambias hoy, mañana y aquí por tamtego dnia, następnego dnia y tam.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "¿Qué tal la cita?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "¿Qué tal la cita?"
+    },
     {
       "type": "explanation",
       "text": "Lucía, una chica de Valencia que vive en Cracovia, tuvo ayer su primera cita con Bartek. Hoy sus amigos Kasia y Tomek quieren saberlo todo. Primera escucha: ¿qué sabemos de Bartek? Segunda: anota las frases con powiedział, że y zapytał, czy. Tercera: compara. Bartek dijo «pracuję w banku» y Lucía cuenta «powiedział, że pracuje w banku». ¿Ha cambiado el tiempo verbal? En español diríamos «trabajaba»."
+    },
+    {
+      "type": "image",
+      "asset": "b1-u7-date.png",
+      "alt": "Tres amigos desayunan pan con tomate en una cocina luminosa: la chica del centro cuenta una historia emocionada con el móvil sonando en la mano, y sus amigos la escuchan sonriendo."
     },
     {
       "type": "dialogue",
@@ -60,7 +69,11 @@
           "text": "Powiedział, że był raz w Walencji i że bardzo mu się podobało. I że latem tam pojedzie jeszcze raz.",
           "translation": "Me dijo que había estado una vez en Valencia y que le había encantado. Y que en verano iba a volver."
         },
-        { "speaker": "Tomek", "text": "Z tobą?", "translation": "¿Contigo?" },
+        {
+          "speaker": "Tomek",
+          "text": "Z tobą?",
+          "translation": "¿Contigo?"
+        },
         {
           "speaker": "Lucía",
           "text": "Tego nie powiedział! No… powiedział, że może.",
@@ -81,7 +94,11 @@
           "text": "Chwileczkę… Bartek? Wysoki, w okularach, pracuje w banku na rogu?",
           "translation": "Un momento… ¿Bartek? ¿Alto, con gafas, que trabaja en el banco de la esquina?"
         },
-        { "speaker": "Lucía", "text": "Tak… Znasz go?", "translation": "Sí… ¿Lo conoces?" },
+        {
+          "speaker": "Lucía",
+          "text": "Tak… Znasz go?",
+          "translation": "Sí… ¿Lo conoces?"
+        },
         {
           "speaker": "Tomek",
           "text": "To mój kuzyn. Dzwonił do mnie dziś rano. Powiedział, że poprzedniego dnia poznał wspaniałą Hiszpankę.",
@@ -109,7 +126,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Citas y conversaciones" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Citas y conversaciones"
+    },
     {
       "type": "table",
       "caption": "Verbos para contar una conversación",
@@ -140,7 +161,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — POZNAĆ es conocer a alguien por primera vez: Poznałam go wczoraj. ZNAĆ es conocer a alguien que ya conoces: Znasz go? CHODZIĆ Z KIMŚ, literalmente «andar con alguien», significa salir con alguien, ser pareja: Lucía chodzi z Bartkiem. Y RANDKA es solo la cita romántica. Para el médico se dice wizyta."
     },
-    { "type": "section", "phase": "structure", "title": "Powiedział, że pracuje…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Powiedział, że pracuje…"
+    },
     {
       "type": "explanation",
       "text": "Una buena noticia: en polaco, al contar una conversación pasada, el tiempo verbal NO cambia. Se queda el que usó la persona. «Pracuję w banku» → Powiedział, że pracuje w banku. «Byłem w Walencji» → Powiedział, że był w Walencji. «Zadzwonię» → Obiecał, że zadzwoni. Solo cambian, como en la unidad 7A, las personas, los pronombres y los posesivos. Y cambia la forma del verbo introductor: powiedział (él), powiedziała (ella)."
@@ -215,7 +240,11 @@
         ["w ten weekend", "w tamten weekend", "aquel fin de semana"]
       ]
     },
-    { "type": "section", "phase": "sound", "title": "Powiedział, powiedziała" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Powiedział, powiedziała"
+    },
     {
       "type": "explanation",
       "text": "Al contar conversaciones repites mucho powiedział y zapytał. La Ł suena como la w inglesa de «water»: powiedział [po-VIE-dzhaw]. En femenino se añade una sílaba y el acento se mueve: powiedziała [po-vie-DZHA-wa], zapytała [za-py-TA-wa]. En plural con -liśmy / -łyśmy, la norma pone el acento en la antepenúltima: powiedzieliśmy [po-vie-DZHE-li-shmy], aunque muchos polacos lo dicen en la penúltima."
@@ -232,7 +261,11 @@
         ["obiecał, że zadzwoni", "[o-BIE-tsaw zhe za-DZVO-ñi]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Una cita en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Una cita en Polonia"
+    },
     {
       "type": "reading",
       "title": "Pierwsza randka moich dziadków",
@@ -253,7 +286,11 @@
         "Al saludarse, los amigos polacos se dan uno o tres besos en la mejilla, según la región y la familia, o simplemente se abrazan. Los hombres suelen darse la mano."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: cuenta la conversación" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: cuenta la conversación"
+    },
     {
       "type": "mission",
       "title": "I wtedy powiedział…",
@@ -292,8 +329,14 @@
           "text": "Powiedziałem mu, żeby dzwonił od razu.",
           "translation": "Le dije que llamara ya."
         },
-        { "text": "Umówimy się w piątek?", "translation": "¿Quedamos el viernes?" },
-        { "text": "Zapłacimy na pół.", "translation": "Pagamos a medias." }
+        {
+          "text": "Umówimy się w piątek?",
+          "translation": "¿Quedamos el viernes?"
+        },
+        {
+          "text": "Zapłacimy na pół.",
+          "translation": "Pagamos a medias."
+        }
       ],
       "canDo": [
         "contar una conversación pasada: powiedział, że…, zapytał, czy…",

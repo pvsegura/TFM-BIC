@@ -12,10 +12,19 @@
   "title": "Unidad 5A. Nie sądzę, żeby to była prawda — dar tu opinión",
   "description": "Dices lo que piensas, estás de acuerdo o no: uważam, że…, nie sądzę, żeby…, to prawda, że…, ale…, masz rację, nie masz racji, to zależy. Y hablas de grupos de personas: Polacy są zmęczeni, Hiszpanie są mili.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "¿Qué hora es de verdad?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "¿Qué hora es de verdad?"
+    },
     {
       "type": "explanation",
       "text": "En un bar de Varsovia, la tele vuelve a hablar del cambio de hora: dos veces al año, los relojes se adelantan o se atrasan una hora. Kasia, Tomek, Javier y Magda empiezan a discutir enseguida. Primera escucha: ¿quién quiere quitar el cambio de hora y quién no? Segunda: anota los argumentos de cada uno. Tercera: compara myślę, że to dobry pomysł con nie sądzę, żeby to był dobry pomysł. ¿Qué cambia?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u5-debate.png",
+      "alt": "Cuatro amigos discuten animadamente en la mesa de un bar de tapas: una chica cuenta argumentos con los dedos, un chico señala su reloj, otra chica abre los brazos y otro chico se ríe."
     },
     {
       "type": "dialogue",
@@ -50,7 +59,11 @@
           "text": "Nie sądzę, żeby to była wina zegarka. Jesteśmy zmęczeni, bo oglądamy seriale do pierwszej.",
           "translation": "No creo que sea culpa del reloj. Estamos cansados porque vemos series hasta la una."
         },
-        { "speaker": "Javier", "text": "W tym masz rację.", "translation": "En eso tienes razón." },
+        {
+          "speaker": "Javier",
+          "text": "W tym masz rację.",
+          "translation": "En eso tienes razón."
+        },
         {
           "speaker": "Kasia",
           "text": "To prawda, że oglądamy dużo seriali, ale prawdą jest też, że po zmianie czasu wszyscy źle śpią.",
@@ -93,7 +106,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Opinión, acuerdo y desacuerdo" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Opinión, acuerdo y desacuerdo"
+    },
     {
       "type": "table",
       "caption": "Cómo decir lo que piensas",
@@ -127,7 +144,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — RACJA es «razón» en el sentido de tener razón, y en negativo pasa a genitivo: nie masz racji. ZDANIE es a la vez «frase» y «opinión»: moim zdaniem, zmienić zdanie (cambiar de opinión). SĄDZIĆ significa «opinar» y también «juzgar»: sąd es el tribunal. Y NARZEKAĆ (quejarse) es casi un deporte nacional polaco, según los propios polacos."
     },
-    { "type": "section", "phase": "structure", "title": "Uważam, że…; nie sądzę, żeby…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Uważam, że…; nie sądzę, żeby…"
+    },
     {
       "type": "explanation",
       "text": "Tras uważam, myślę, wydaje mi się y sądzę va że + indicativo, como en español: Myślę, że masz rację. La diferencia con el español aparece al negar. Con nie sądzę y nie wydaje mi się puedes elegir: że + indicativo, más neutro (Nie sądzę, że to prawda), o żeby + pasado, que subraya la duda (Nie sądzę, żeby to była prawda). Lo mismo con wątpię (dudo): Wątpię, żeby przyszedł."
@@ -212,7 +233,11 @@
         ["zmęczony", "zmęczeni [zmenczeńi]", "n → ń"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Debatir a la polaca" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Debatir a la polaca"
+    },
     {
       "type": "reading",
       "title": "Czy czas zmienić czas?",
@@ -233,7 +258,11 @@
         "Para cortar una discusión con humor se dice Zostańmy przy swoich zdaniach (quedémonos cada uno con su opinión)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: tu opinión" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: tu opinión"
+    },
     {
       "type": "mission",
       "title": "Participa en un debate",
@@ -249,20 +278,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Uważam, że masz rację.", "translation": "Creo que tienes razón." },
-        { "text": "Nie sądzę, żeby to była prawda.", "translation": "No creo que sea verdad." },
+        {
+          "text": "Uważam, że masz rację.",
+          "translation": "Creo que tienes razón."
+        },
+        {
+          "text": "Nie sądzę, żeby to była prawda.",
+          "translation": "No creo que sea verdad."
+        },
         {
           "text": "To nieprawda, że mało śpimy.",
           "translation": "No es verdad que durmamos poco."
         },
-        { "text": "Dziwne, że nic się nie zmienia.", "translation": "Es raro que no cambie nada." },
-        { "text": "To prawda, że…, ale…", "translation": "Es verdad que…, pero…" },
-        { "text": "Nie zgadzam się z tobą.", "translation": "No estoy de acuerdo contigo." },
+        {
+          "text": "Dziwne, że nic się nie zmienia.",
+          "translation": "Es raro que no cambie nada."
+        },
+        {
+          "text": "To prawda, że…, ale…",
+          "translation": "Es verdad que…, pero…"
+        },
+        {
+          "text": "Nie zgadzam się z tobą.",
+          "translation": "No estoy de acuerdo contigo."
+        },
         {
           "text": "Polacy są zimą zmęczeni.",
           "translation": "En invierno los polacos están cansados."
         },
-        { "text": "To zależy od pogody.", "translation": "Depende del tiempo." }
+        {
+          "text": "To zależy od pogody.",
+          "translation": "Depende del tiempo."
+        }
       ],
       "canDo": [
         "dar tu opinión: uważam, że…; wydaje mi się, że…; moim zdaniem…",

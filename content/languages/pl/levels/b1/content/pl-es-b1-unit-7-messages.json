@@ -12,10 +12,19 @@
   "title": "Unidad 7A. Mówi, że… — transmitir mensajes",
   "description": "Transmites lo que alguien dice, pregunta y pide: mówi, że się martwi; pyta, czy przyjdziesz; pyta, co chcesz; prosi, żebyś zadzwoniła; kazał ci… Cambias personas y pronombres, y das recuerdos: mama cię pozdrawia.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Todo el mundo te ha llamado" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Todo el mundo te ha llamado"
+    },
     {
       "type": "explanation",
       "text": "Magda vuelve de un fin de semana en Gdańsk. Se ha quedado otra vez sin batería, así que todos la han buscado a través de Kasia, su compañera de piso. Kasia tiene una lista entera de mensajes. Primera escucha: ¿quién ha llamado? Segunda: anota qué quiere cada persona. Tercera: compara lo que alguien dice, lo que pregunta y lo que pide. ¿Con qué palabra empieza cada mensaje?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u7-messages.png",
+      "alt": "El pasillo de un piso compartido por la tarde: una chica llega con una bolsa y el móvil en la mano y cara de culpable, y su compañera, divertida, le señala una larga lista de recados escrita en un papel."
     },
     {
       "type": "dialogue",
@@ -107,7 +116,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Dice, pregunta, pide" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Dice, pregunta, pide"
+    },
     {
       "type": "table",
       "caption": "Verbos para transmitir mensajes",
@@ -138,7 +151,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — WYJŚĆ ZA KOGOŚ (za mąż) es lo que dice una mujer al casarse: Wyszła za Tomka, se casó con Tomek. WYJŚĆ Z PSEM es sacar al perro. Una preposición lo cambia todo. PRZEKAZAĆ es «transmitir, pasar»: Przekaż mu, że…, dile que… Y KAZAĆ es «mandar, ordenar», sin żeby: Kazał mi cię zapytać, me ha mandado que te pregunte."
     },
-    { "type": "section", "phase": "structure", "title": "Mówi, że…; pyta, czy…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Mówi, że…; pyta, czy…"
+    },
     {
       "type": "explanation",
       "text": "Al transmitir un mensaje, el tiempo verbal no cambia: «Martwię się» → Mówi, że się martwi. «Jutro przyjdzie hydraulik» → Mówi, że jutro przyjdzie hydraulik. Cambian las personas, los pronombres y los posesivos, porque hablas desde otro punto de vista: «Zadzwonię do ciebie» (la madre a Magda) → Mówi, że do ciebie zadzwoni (Kasia a Magda). «Moja córka» → jej córka."
@@ -210,7 +227,11 @@
       "target": "Mama prosi, żebyś do niej zadzwoniła. / Kazał mi cię zapytać.",
       "note": "Que + subjuntivo corresponde a żeby + pasado. Pero con kazać (mandar) el polaco usa directamente el infinitivo: kazał mi zapytać."
     },
-    { "type": "section", "phase": "sound", "title": "Że, żeby, czy: palabras pequeñas" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Że, żeby, czy: palabras pequeñas"
+    },
     {
       "type": "explanation",
       "text": "Że, żeby y czy son pequeñas y se pegan a lo que sigue, pero hay que pronunciarlas bien porque cambian el sentido. Ż suena como la j francesa de «jour»: że [zhe]. En żebyś la s final es blanda, ś, un sonido entre s y sh: ŻE-byś. Cz es una ch fuerte y la y es la vocal polaca intermedia: czy [chy]. Delante de la coma se hace una pausa mínima: Pyta | czy przyjdziesz."
@@ -225,7 +246,11 @@
         ["Pyta, czy przyjdziesz.", "[PY-ta chy PSHYJ-dzhesh]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Głuchy telefon" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Głuchy telefon"
+    },
     {
       "type": "reading",
       "title": "Głuchy telefon",
@@ -246,7 +271,11 @@
         "Kazać suena muy directo: Szef kazał mi przyjść wcześniej, el jefe me ha mandado venir antes. Si quieres sonar más amable, usa prosić: Szef prosi, żebyś przyszedł wcześniej."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: transmite el mensaje" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: transmite el mensaje"
+    },
     {
       "type": "mission",
       "title": "Secretario por un día",
@@ -261,17 +290,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Mówi, że się martwi.", "translation": "Dice que está preocupada." },
-        { "text": "Prosi, żebyś zadzwoniła.", "translation": "Pide que la llames." },
+        {
+          "text": "Mówi, że się martwi.",
+          "translation": "Dice que está preocupada."
+        },
+        {
+          "text": "Prosi, żebyś zadzwoniła.",
+          "translation": "Pide que la llames."
+        },
         {
           "text": "Pyta, czy przyjdziesz w sobotę.",
           "translation": "Pregunta si vienes el sábado."
         },
-        { "text": "Pyta, co chcesz na kolację.", "translation": "Pregunta qué quieres cenar." },
-        { "text": "Kazał mi cię zapytać.", "translation": "Me ha mandado que te pregunte." },
-        { "text": "Mama cię pozdrawia.", "translation": "Tu madre te manda recuerdos." },
-        { "text": "Przekaż mu, że tak.", "translation": "Dile que sí." },
-        { "text": "Dziękuję, przekażę.", "translation": "Gracias, se lo diré." }
+        {
+          "text": "Pyta, co chcesz na kolację.",
+          "translation": "Pregunta qué quieres cenar."
+        },
+        {
+          "text": "Kazał mi cię zapytać.",
+          "translation": "Me ha mandado que te pregunte."
+        },
+        {
+          "text": "Mama cię pozdrawia.",
+          "translation": "Tu madre te manda recuerdos."
+        },
+        {
+          "text": "Przekaż mu, że tak.",
+          "translation": "Dile que sí."
+        },
+        {
+          "text": "Dziękuję, przekażę.",
+          "translation": "Gracias, se lo diré."
+        }
       ],
       "canDo": [
         "transmitir lo que alguien dice: mówi, że…",

@@ -11,10 +11,19 @@
   "title": "Jednostka 7B. Me preguntó si… — opowiadamy rozmowę",
   "description": "Opowiadasz, co ktoś powiedział i o co pytał w przeszłości: me dijo que trabajaba en un banco, me preguntó si me gustaba…, dijo que había estado en Cracovia, que me llamaría al día siguiente. Wiesz, jak zmieniają się czasy i słowa takie jak hoy, mañana, aquí.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Jak było na randce?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Jak było na randce?"
+    },
     {
       "type": "explanation",
       "text": "Wczoraj wieczorem Ola była na pierwszej randce z Diegiem. Dziś Marta i Javier chcą wiedzieć wszystko. Ola opowiada, o co Diego pytał i co mówił. Za pierwszym razem posłuchaj, czego się o nim dowiadujemy. Za drugim zapisz zdania z me dijo que i me preguntó si. Za trzecim porównaj: Diego powiedział „trabajo en un banco”, a Ola opowiada „me dijo que trabajaba en un banco”. Co się zmieniło?"
+    },
+    {
+      "type": "image",
+      "asset": "b1-u7-date.png",
+      "alt": "Troje przyjaciół je śniadanie w jasnej kuchni: dziewczyna w środku z przejęciem opowiada historię, trzymając telefon, który właśnie dzwoni, a koleżanka i kolega słuchają z uśmiechem."
     },
     {
       "type": "dialogue",
@@ -59,7 +68,11 @@
           "text": "Me dijo que había estado en Cracovia una vez y que le había encantado. Y que en verano iba a volver.",
           "translation": "Powiedział, że był raz w Krakowie i że bardzo mu się podobało. I że latem tam wróci."
         },
-        { "speaker": "Javier", "text": "¿Contigo?", "translation": "Z tobą?" },
+        {
+          "speaker": "Javier",
+          "text": "¿Contigo?",
+          "translation": "Z tobą?"
+        },
         {
           "speaker": "Ola",
           "text": "¡No dijo eso! Bueno… dijo que a lo mejor.",
@@ -112,7 +125,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Randka i rozmowa" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Randka i rozmowa"
+    },
     {
       "type": "table",
       "caption": "Czasowniki do opowiadania rozmowy",
@@ -143,7 +160,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — CITA to umówione spotkanie: u lekarza (cita con el médico) albo romantyczne (una cita con Diego). QUEDAR CON ALGUIEN to po prostu „umówić się”. CONTAR to i „liczyć”, i „opowiadać”: ¡Cuéntalo todo!, opowiedz wszystko. INVITAR w barze znaczy „stawiać”: Hoy invito yo, dziś ja stawiam. A ESTAR HARTO to „mieć dość”, z de: Estoy harto del banco."
     },
-    { "type": "section", "phase": "structure", "title": "Me dijo que trabajaba…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Me dijo que trabajaba…"
+    },
     {
       "type": "explanation",
       "text": "Kiedy opowiadasz rozmowę z przeszłości (dijo, preguntó, contó), czasy zwykle przesuwają się o krok w tył. Presente staje się imperfecto: „Trabajo en un banco” → Me dijo que trabajaba en un banco. Pretérito perfecto i indefinido stają się pluscuamperfecto: „He estado en Cracovia” → Me dijo que había estado en Cracovia. Futuro staje się condicional: „Te llamaré” → Me dijo que me llamaría. Ir a + bezokolicznik staje się iba a: „Voy a volver” → Dijo que iba a volver."
@@ -207,7 +228,11 @@
         ["este fin de semana", "ese / aquel fin de semana", "w tamten weekend"]
       ]
     },
-    { "type": "section", "phase": "sound", "title": "Llamará, llamaría, llamaba" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Llamará, llamaría, llamaba"
+    },
     {
       "type": "explanation",
       "text": "W opowiadaniu rozmowy trzy formy brzmią podobnie, a znaczą co innego. Różnicę słychać w akcencie. LLAMARÁ (zadzwoni) ma akcent na końcu: lla-ma-RÁ. LLAMARÍA (zadzwoniłby, zadzwoni w opowiadaniu) ma akcent na í, a i oraz a to dwie sylaby: lla-ma-RÍ-a. LLAMABA (dzwonił) ma akcent w środku: lla-MA-ba. Ten sam wzór masz w había (a-BÍ-a) i habría (a-BRÍ-a)."
@@ -223,7 +248,11 @@
         ["podrá", "podría", "podía"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Quedar en España" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Quedar en España"
+    },
     {
       "type": "reading",
       "title": "La primera cita de mis abuelos",
@@ -244,7 +273,11 @@
         "W wielu hiszpańskich miasteczkach latem odbywają się fiestas del pueblo, święta z muzyką i tańcami na placu. Dla wielu par, tak jak w tekście, to właśnie tam wszystko się zaczęło."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: opowiedz rozmowę" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: opowiedz rozmowę"
+    },
     {
       "type": "mission",
       "title": "I wtedy mi powiedział…",
@@ -275,13 +308,22 @@
           "text": "Me dijo que me llamaría al día siguiente.",
           "translation": "Powiedział, że zadzwoni do mnie następnego dnia."
         },
-        { "text": "Dijo que iba a volver.", "translation": "Powiedział, że wróci." },
+        {
+          "text": "Dijo que iba a volver.",
+          "translation": "Powiedział, że wróci."
+        },
         {
           "text": "Me preguntó cuándo había llegado.",
           "translation": "Zapytał, kiedy przyjechałam."
         },
-        { "text": "¿Quedamos el viernes?", "translation": "Umówimy się w piątek?" },
-        { "text": "Hoy invito yo.", "translation": "Dziś ja stawiam." }
+        {
+          "text": "¿Quedamos el viernes?",
+          "translation": "Umówimy się w piątek?"
+        },
+        {
+          "text": "Hoy invito yo.",
+          "translation": "Dziś ja stawiam."
+        }
       ],
       "canDo": [
         "opowiedzieć rozmowę z przeszłości: me dijo que…, me preguntó si…",

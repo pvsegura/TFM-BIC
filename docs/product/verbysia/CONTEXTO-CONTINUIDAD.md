@@ -392,7 +392,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     que…, pero…; tertulias, España con la hora de Europa central desde 1940, con el debate sobre el motivo) y
     `pl-es-b1-unit-5-opinions` (order 1050; uważam / myślę, że; nie sądzę, że / żeby; valoraciones con że; mieć rację / nie
     mieć racji; zgadzać się z / co do; plural masculino personal zmęczeni / mili / dobrzy / wysocy; Polacy, dobrzy; voto del
-    Parlamento Europeo de 2019), 36 / 36. SIN bloque de imagen hasta que llegue `b1-u5-debate.png` (prompt en b1-unit-5a.mjs).
+    Parlamento Europeo de 2019), 36 / 36. Foto `b1-u5-debate.png` aportada por el propietario (2026-12-19), bloque de imagen en los dos cursos.
   - Unidad 5B escrita en los dos (junta de vecinos de una casa antigua sin ascensor; el vecino del bajo no quiere pagar,
     gana el sí 7–3): `es-b1-unit-5-debate` (order 55, draft; por un lado / por otro, en primer lugar…, además, encima,
     pero / sin embargo / en cambio, aunque + ind., por eso / así que / por lo tanto, es decir, en resumen; lo bueno / lo
@@ -429,7 +429,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     escacharrado, audios, casero; lectura en presente para no adelantar el estilo indirecto en pasado de la 7B) y
     `pl-es-b1-unit-7-messages` (order 1070; mówi, że; pyta, czy / co; prosi, żebyś + pasado; kazać + inf.; przekazać,
     pozdrawiać / przekażę; wyjść za kogoś vs wyjść z psem; że, żeby, czy; głuchy telefon, pani en el colegio), 36 / 36.
-    SIN bloque de imagen hasta que llegue `b1-u7-messages.png` (prompt en b1-unit-7a.mjs), compartida por los dos cursos.
+    Foto `b1-u7-messages.png` aportada por el propietario (2026-12-19), bloque de imagen en los dos cursos.
   - Unidad 7B escrita en los dos (al día siguiente de una primera cita, la protagonista cuenta la conversación; giro:
     el chico es primo de un amigo y llama en ese momento): `es-b1-unit-7-conversation` (order 75, draft; me dijo que +
     imperfecto, perfecto/indefinido → pluscuamperfecto, futuro → condicional, va a → iba a, me preguntó si / cuándo,
@@ -438,7 +438,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     `pl-es-b1-unit-7-conversation` (order 1075; el tiempo NO cambia: powiedział, że pracuje; pracował cambia el sentido;
     zapytał mnie o + acus.; żeby + pasado; jutro → następnego dnia; poznać / znać, chodzić z kimś, randka / wizyta;
     ł y acento de powiedziała, -liśmy; flores en número impar, verificado con matiz «para mucha gente»), 36 / 36.
-    SIN bloque de imagen hasta que llegue `b1-u7-date.png` (prompt en b1-unit-7b.mjs), compartida por los dos cursos.
+    Foto `b1-u7-date.png` aportada por el propietario (2026-12-19), bloque de imagen en los dos cursos.
   - Unidad 8A escrita en los dos (la protagonista escribe a un alojamiento para un viaje de empresa y un compañero
     corrige su borrador demasiado informal): `es-b1-unit-8-formal` (order 80, draft; Estimada señora: con dos puntos,
     Le escribo para…, ¿Podría…?, ¿Sería posible…?, le ruego que + subj., quisiera como fórmula fija, usted / su / le,
@@ -525,8 +525,9 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     estilo indirecto, noticia local en pasiva, entrevista de trabajo) / 8, 16 de gramática B1, 2 redacciones y misión
     oral; 60 puntos, aprobado con 36 y la mitad en cada parte. Sin imperfecto de subjuntivo en el es (se quitó un
     «si alguien me hubiera dicho»). Sin foto: el examen no lleva imagen, como en A2.
-  - B1 COMPLETO en los dos cursos (unidades 1–12). Fotos todavía pendientes: `b1-u5-debate.png` (5A),
-    `b1-u7-messages.png` (7A), `b1-u7-date.png` (7B).
+  - B1 COMPLETO en los dos cursos (unidades 1–12), con todas sus fotos (las de 5A, 7A y 7B llegaron el 2026-12-19).
+  - Keep-alive de Render: el propietario creó un monitor externo gratuito que llama a https://www.verbysia.com/health
+    cada 5 minutos (2026-12-19); se borró el workflow de GitHub Actions `keep-alive.yml`, que apenas se ejecutaba.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en
