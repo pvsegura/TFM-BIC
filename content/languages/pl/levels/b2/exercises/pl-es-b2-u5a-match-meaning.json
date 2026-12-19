@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-match-meaning",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "matching",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Une cada frase con su sentido.",
+  "explanation": "Hecho, posibilidad, irreal.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Chociaż jest zmęczony, pracuje.",
+        "right": "Está cansado (lo sé), pero trabaja."
+      },
+      {
+        "left": "Nawet jeśli będzie zmęczony, będzie pracował.",
+        "right": "Quizá esté cansado; trabajará igual."
+      },
+      {
+        "left": "Nawet gdyby był zmęczony, nie powiedziałby.",
+        "right": "Aunque estuviera cansado, no lo diría."
+      },
+      {
+        "left": "Mimo zmęczenia pracuje.",
+        "right": "A pesar del cansancio, trabaja."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-majowka",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué días de mayo son festivos en Polonia?",
+  "explanation": "Majówka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El 1 y el 3."
+      },
+      {
+        "id": "opt-b",
+        "text": "El 1 y el 2."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo el 2."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

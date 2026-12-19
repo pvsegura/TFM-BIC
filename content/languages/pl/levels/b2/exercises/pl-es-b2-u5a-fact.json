@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-fact",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Sabes que hace frío. «Aunque hace frío, vamos a la playa.» ¿Qué eliges?",
+  "explanation": "Hecho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chociaż jest zimno, idziemy na plażę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nawet gdyby było zimno, idziemy na plażę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Choćby jest zimno, idziemy na plażę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

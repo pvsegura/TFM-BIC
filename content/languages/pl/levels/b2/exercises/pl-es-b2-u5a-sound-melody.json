@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-sound-melody",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo es la melodía de Choćby padało, jadę?",
+  "explanation": "Dos partes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La voz sube al final de la primera parte y baja al final de la segunda."
+      },
+      {
+        "id": "opt-b",
+        "text": "La voz baja en las dos partes."
+      },
+      {
+        "id": "opt-c",
+        "text": "La voz sube al final de la frase."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

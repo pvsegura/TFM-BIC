@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-chocby",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Aunque tenga que ir andando, iré» (mujer). ¿Qué eliges?",
+  "explanation": "Choćby + pasado con terminación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Choćbym miała iść pieszo, pójdę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Choćby mam iść pieszo, pójdę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Choćbym będę iść pieszo, pójdę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

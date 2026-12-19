@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-listen-car",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problema tiene Ewa?",
+  "explanation": "Problem w tym, że…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo tiene coche hasta el sábado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene que trabajar."
+      },
+      {
+        "id": "opt-c",
+        "text": "No le gusta Kazimierz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

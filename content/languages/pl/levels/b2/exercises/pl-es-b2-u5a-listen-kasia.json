@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-listen-kasia",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué decide Kasia?",
+  "explanation": "Choćby padało…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ir a Kazimierz aunque llueva todo el día."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quedarse en casa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aplazar la escapada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

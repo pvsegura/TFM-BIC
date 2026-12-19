@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-unreal",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Aunque tuviera tiempo, no iría» (mujer). ¿Qué eliges?",
+  "explanation": "Irreal: gdyby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nawet gdybym miała czas, nie poszłabym."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nawet jeśli mam czas, nie poszłabym."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nawet gdybym mam czas, nie poszłabym."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

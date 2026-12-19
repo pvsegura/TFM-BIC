@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-gap-conj",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa con chociaż, nawet jeśli o nawet gdybym.",
+  "explanation": "Hecho, posibilidad, irreal.",
+  "configuration": {
+    "text": "___ wieje, płyniemy łódką. ___ będzie drogo, kupię tę książkę. ___ była bogata, nie mieszkałabym w pałacu.",
+    "gaps": [
+      {
+        "accepted": ["Chociaż", "Choć"]
+      },
+      {
+        "accepted": ["Nawet jeśli", "Nawet jeżeli"]
+      },
+      {
+        "accepted": ["Nawet gdybym"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

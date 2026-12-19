@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-listen-forecast",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dice la previsión para el sábado?",
+  "explanation": "Prognoza…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lluvia por la mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sol todo el día."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nieve por la tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

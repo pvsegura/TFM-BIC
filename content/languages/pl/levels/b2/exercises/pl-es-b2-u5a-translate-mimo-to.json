@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-translate-mimo-to",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Dilo en polaco: El hotel era caro. Aun así, mereció la pena.",
+  "explanation": "Mimo to.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Hotel był drogi. Mimo to było warto.",
+      "Hotel był drogi, ale mimo to było warto.",
+      "Hotel był drogi. Mimo to warto było."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-mimo-gen",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«A pesar de la lluvia, fuimos a pasear.» ¿Qué eliges?",
+  "explanation": "Mimo + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mimo deszczu poszliśmy na spacer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mimo deszcz poszliśmy na spacer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mimo że deszczu poszliśmy na spacer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

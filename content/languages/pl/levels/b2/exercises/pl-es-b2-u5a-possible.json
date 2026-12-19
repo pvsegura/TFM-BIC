@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-possible",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "No sabes si lloverá mañana. «Aunque llueva, iremos.» ¿Qué eliges?",
+  "explanation": "Posibilidad: futuro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nawet jeśli będzie padać, pojedziemy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chociaż pada, pojedziemy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nawet gdyby będzie padać, pojedziemy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

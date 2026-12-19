@@ -548,7 +548,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     malagueña en Gdansk), 36 / 36, scripts `b2-unit-1b.mjs` y `pl-es-b2-unit-1b.mjs`.
   - FOTOS DE B2: el propietario decidió (2026-12-19) hacerlas todas al final de B2. Las lecciones van sin bloque de
     imagen y los prompts quedan en planImages de los scripts es (plan.json). Pendientes: `b2-u1-sobremesa.png` (1A),
-    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), `b2-u4-terrace.png` (4A), `b2-u4-cafe-news.png` (4B), compartidas por los dos cursos.
+    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), `b2-u4-terrace.png` (4A), `b2-u4-cafe-news.png` (4B), compartidas; `b2-u5-albufera.png` (5A es), `b2-u5-kazimierz.png` (5A pl) por los dos cursos.
   - Unidad 2A en los dos: `es-b2-unit-2-requests` (order 20, draft; Ola cuenta a Marta la llamada de Valencia: le dan
     el trabajo; correlación de tiempos pidió / quería / recomendó que + imp. subj., decir que + indicativo (información)
     frente a + subjuntivo (orden), te pido que + presente; preaviso, empadronarse, Ruzafa) y
@@ -593,7 +593,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     preposiciones, usos figurados (wpaść na pomysł, dojść do wniosku…), o mało nie / prawie, wybuchnąć śmiechem,
     mieć + participio; okres próbny), 36 / 36, scripts `b2-unit-4b.mjs` y `pl-es-b2-unit-4b.mjs`. Foto pendiente:
     `b2-u4-cafe-news.png`, compartida.
-  - Siguiente: unidad 5A «Aunque llueva — conceder» (aunque + indicativo / subjuntivo; pl: choć, mimo że).
+  - Unidad 5A en los dos: `es-b2-unit-5-concessions` (order 50, draft; Marta ya vive en Valencia y planea con Ola y
+    Nuria el puente de mayo en la Albufera; aunque + indicativo (hecho) / presente de subjuntivo (posibilidad o
+    «nos da igual») / imperfecto de subjuntivo (irreal), a pesar de (que), aun así vs aún; paella valenciana, garrofó,
+    El Palmar) y `pl-es-b2-unit-5-concessions` (order 1050, published; Kasia ya vive en Varsovia y planea la majówka
+    en Kazimierz Dolny con Lucía y Ewa; chociaż / mimo że, nawet jeśli + futuro, nawet gdyby / choćby + pasado con
+    terminación, mimo + genitivo, mimo to, co prawda… ale; kogut, wąwozy, 1 y 3 de mayo), 36 / 36, scripts
+    `b2-unit-5a.mjs` y `pl-es-b2-unit-5a.mjs`. Fotos pendientes: `b2-u5-albufera.png` (es) y `b2-u5-kazimierz.png`
+    (pl), ambos prompts en `b2-unit-5a.mjs`.
+  - Siguiente: unidad 5B «Por mucho que insistas — concesión intensiva» (por mucho que, por más que, por muy… que,
+    aun + gerundio, y eso que; pl: choćby nie wiem jak, ile by nie…, jakkolwiek, i tak).
     pl: verbos de movimiento con prefijo).
     con matiz za-, roz-, po-, prze-, wy-).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5a-czas",
+  "lessonId": "pl-es-b2-unit-5-concessions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Czas najwyższy, żebyś spróbowała?",
+  "explanation": "Czas najwyższy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ya va siendo hora de que lo pruebes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tienes poco tiempo para probarlo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es la hora más alta del día."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
