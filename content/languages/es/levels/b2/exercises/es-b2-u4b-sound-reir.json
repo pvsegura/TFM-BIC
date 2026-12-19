@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-sound-reir",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Ile sylab ma reír?",
+  "explanation": "Í z akcentem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwie: [re-IR]"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jedną: [REIR]"
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzy: [re-i-IR]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

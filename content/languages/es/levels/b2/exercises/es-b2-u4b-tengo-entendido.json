@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-tengo-entendido",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Tengo entendido que la tienda cierra a las ocho?",
+  "explanation": "Tengo entendido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z tego, co wiem, sklep zamykają o ósmej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Rozumiem, że sklep zamykają o ósmej, i się zgadzam."
+      },
+      {
+        "id": "opt-c",
+        "text": "Muszę zrozumieć, kiedy zamykają sklep."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

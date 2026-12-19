@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-culture-question",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: na jakie pytanie Marta nie miała przygotowanej odpowiedzi?",
+  "explanation": "La pregunta más sencilla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dlaczego tutaj?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jaka jest twoja największa wada?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ile chcesz zarabiać?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

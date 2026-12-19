@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-tener-part",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Mam napisane wszystkie maile.” Co wybierasz?",
+  "explanation": "Tener + participio z uzgodnieniem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo escritos todos los correos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo escrito todos los correos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo escribiendo todos los correos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

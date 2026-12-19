@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-a-punto",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„O mało nie zgubiłam paszportu.” Co wybierasz?",
+  "explanation": "Bez przeczenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estuve a punto de perder el pasaporte."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estuve a punto de no perder el pasaporte."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estuve a punto perder el pasaporte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-sound-digas",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie jest akcent w ¡No me digas!?",
+  "explanation": "Jedno mocne miejsce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[no-me-DI-gas]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[NO-me-di-gas]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[no-ME-di-gas]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

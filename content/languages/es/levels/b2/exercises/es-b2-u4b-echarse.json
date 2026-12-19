@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-echarse",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Wybuchnęła śmiechem.” Co wybierasz?",
+  "explanation": "Echarse a + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se echó a reír."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se echó de reír."
+      },
+      {
+        "id": "opt-c",
+        "text": "Echó a reírse."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

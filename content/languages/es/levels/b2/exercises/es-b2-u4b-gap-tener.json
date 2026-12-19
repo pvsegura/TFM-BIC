@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-gap-tener",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij participio z uzgodnieniem: preparar (las preguntas), hacer (la maleta), pensar (+ bezokolicznik).",
+  "explanation": "Tener + participio.",
+  "configuration": {
+    "text": "Tengo ___ las preguntas. Tengo ___ la maleta desde ayer. Tengo ___ ir a Sevilla en mayo.",
+    "gaps": [
+      {
+        "accepted": ["preparadas"]
+      },
+      {
+        "accepted": ["hecha"]
+      },
+      {
+        "accepted": ["pensado"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

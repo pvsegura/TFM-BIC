@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-ponerse-echarse",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Zabrałam się do nauki.” Co wybierasz?",
+  "explanation": "Zwykła czynność: ponerse a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me puse a estudiar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me eché a estudiar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rompí a estudiar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

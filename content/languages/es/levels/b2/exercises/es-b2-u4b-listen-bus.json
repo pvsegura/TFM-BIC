@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-listen-bus",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Marta o mało się nie spóźniła?",
+  "explanation": "El autobús…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Autobus zepsuł się w połowie alei."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaspała."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pomyliła adres."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

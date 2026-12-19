@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-listen-english",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co się stało na początku rozmowy?",
+  "explanation": "Me puse a hablar…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ze zdenerwowania zaczęła mówić po angielsku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zapomniała CV."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pomyliła imię dyrektorki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

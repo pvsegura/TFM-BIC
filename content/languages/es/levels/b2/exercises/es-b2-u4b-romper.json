@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u4b-romper",
+  "lessonId": "es-b2-unit-4-reactions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Dziecko wybuchnęło płaczem.” Co wybierasz?",
+  "explanation": "Romper a + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El niño rompió a llorar."
+      },
+      {
+        "id": "opt-b",
+        "text": "El niño rompió llorando."
+      },
+      {
+        "id": "opt-c",
+        "text": "El niño se rompió a llorar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
