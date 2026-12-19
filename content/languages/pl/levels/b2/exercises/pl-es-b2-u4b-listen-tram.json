@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4b-listen-tram",
+  "lessonId": "pl-es-b2-unit-4-reactions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Kasia estuvo a punto de llegar tarde?",
+  "explanation": "Tramwaj stanął…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El tranvía se paró en mitad de la calle."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se quedó dormida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se equivocó de dirección."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4b-reaction",
+  "lessonId": "pl-es-b2-unit-4-reactions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Tu amigo te cuenta algo increíble. ¿Qué dices?",
+  "explanation": "¡No me digas!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie mów!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie mówię!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mów ciszej!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

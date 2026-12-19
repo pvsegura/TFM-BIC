@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4b-culture-question",
+  "lessonId": "pl-es-b2-unit-4-reactions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿para qué pregunta no tenía Kasia respuesta preparada?",
+  "explanation": "Najprostsze pytanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Por qué aquí?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cuál es su mayor defecto?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cuánto quiere cobrar?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

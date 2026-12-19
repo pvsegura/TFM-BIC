@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4b-miec-part",
+  "lessonId": "pl-es-b2-unit-4-reactions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "«Tengo escritos todos los correos.» ¿Qué eliges?",
+  "explanation": "Mieć + participio, con concordancia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mam napisane wszystkie maile."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mam napisany wszystkie maile."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mam pisać wszystkie maile."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

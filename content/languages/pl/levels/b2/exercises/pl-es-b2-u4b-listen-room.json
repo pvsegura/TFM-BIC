@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4b-listen-room",
+  "lessonId": "pl-es-b2-unit-4-reactions",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasó al llegar?",
+  "explanation": "Weszłam do złej sali.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Entró en la sala equivocada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Olvidó el currículo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Confundió el nombre de la directora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
