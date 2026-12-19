@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-gap-purpose",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: entender (ellos), hablar (ella), ver (nadie).",
+  "explanation": "Para que / sin que + imperfecto de subjuntivo.",
+  "configuration": {
+    "text": "Hablaba despacio para que me ___. Llamaba a Marta para que ___ por mí. Salí sin que nadie me ___.",
+    "gaps": [
+      {
+        "accepted": ["entendieran"]
+      },
+      {
+        "accepted": ["hablara"]
+      },
+      {
+        "accepted": ["viera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

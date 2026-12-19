@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-era-hora",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Najwyższy czas, żebyś to zrobiła sama” (mówione o przeszłości). Co wybierasz?",
+  "explanation": "Era hora de que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ya era hora de que lo hicieras tú sola."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ya era hora de que lo hacías tú sola."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ya era hora de que lo harías tú sola."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-sound-hold",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Co robią Hiszpanie, żeby nie dać sobie przerwać?",
+  "explanation": "Utrzymać głos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przeciągają ostatnie słowo albo mówią „es que…”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mówią coraz ciszej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Robią długą pauzę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

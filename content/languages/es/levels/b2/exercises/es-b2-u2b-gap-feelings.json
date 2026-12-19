@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-gap-feelings",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto de subjuntivo: dar (ellos), llamar (ellos), ser (eso).",
+  "explanation": "Uczucia z przeszłości.",
+  "configuration": {
+    "text": "Me extrañaba que me ___ dos besos. Me daba pánico que me ___ del banco. Me encantaba que todo ___ tan nuevo.",
+    "gaps": [
+      {
+        "accepted": ["dieran"]
+      },
+      {
+        "accepted": ["llamaran"]
+      },
+      {
+        "accepted": ["fuera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-agobio",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Masz trzy egzaminy w jednym tygodniu. Co mówisz?",
+  "explanation": "Stres z nadmiaru.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Qué agobio!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué gracia!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Qué educación!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

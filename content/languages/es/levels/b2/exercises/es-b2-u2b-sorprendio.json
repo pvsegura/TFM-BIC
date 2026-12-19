@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-sorprendio",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Zdziwiło mnie, że nikt się nie złościł.” Co wybierasz?",
+  "explanation": "Me sorprendió que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me sorprendió que nadie se enfadara."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me sorprendió que nadie se enfadó."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me sorprendió que nadie se enfadaría."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

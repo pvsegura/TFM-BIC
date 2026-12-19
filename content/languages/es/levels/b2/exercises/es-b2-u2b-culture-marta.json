@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-culture-marta",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co pewnego dnia powiedziała Marta?",
+  "explanation": "Ya era hora de que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że najwyższy czas, żeby autorka dzwoniła sama."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że nie ma czasu na rozmowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że autorka powinna wrócić do Polski."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

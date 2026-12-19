@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-creia",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Creía que = twierdzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Creía que era fácil."
+      },
+      {
+        "id": "opt-b",
+        "text": "Creía que fuera fácil."
+      },
+      {
+        "id": "opt-c",
+        "text": "No creía que era fácil."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

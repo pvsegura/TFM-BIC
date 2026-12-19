@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2b-mala-educacion",
+  "lessonId": "es-b2-unit-2-frustrations",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Interrumpir no es de mala educación?",
+  "explanation": "Ser de mala educación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przerywanie nie jest niegrzeczne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przerywanie jest zabronione w szkole."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przerywanie to zła edukacja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
