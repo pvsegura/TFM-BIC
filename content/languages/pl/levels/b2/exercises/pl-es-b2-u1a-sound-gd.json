@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-sound-gd",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo empieza gdyby?",
+  "explanation": "Sin vocal entre g y d.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[GDY-by], gd de un golpe."
+      },
+      {
+        "id": "opt-b",
+        "text": "[ge-DY-by], con una e."
+      },
+      {
+        "id": "opt-c",
+        "text": "[DY-by], sin g."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

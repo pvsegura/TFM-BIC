@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-gdyby-nie",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Si no fuera por ti, no habría encontrado piso» (mujer). ¿Qué eliges?",
+  "explanation": "Gdyby nie + nominativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdyby nie ty, nie znalazłabym mieszkania."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdyby nie ciebie, nie znalazłabym mieszkania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdyby nie tobie, nie znalazłabym mieszkania."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

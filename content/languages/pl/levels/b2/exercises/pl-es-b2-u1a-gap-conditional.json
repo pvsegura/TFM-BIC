@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-gap-conditional",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el condicional: pojechać (yo, hombre), musieć (yo, mujer), móc (tú, mujer).",
+  "explanation": "Pasado + by + persona.",
+  "configuration": {
+    "text": "Gdybym znał japoński, ___ do Tokio. Gdybym przyjęła ofertę, ___ zostawić Kraków. Gdyby ci się nie spodobało, ___ wrócić.",
+    "gaps": [
+      {
+        "accepted": ["pojechałbym"]
+      },
+      {
+        "accepted": ["musiałabym"]
+      },
+      {
+        "accepted": ["mogłabyś"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

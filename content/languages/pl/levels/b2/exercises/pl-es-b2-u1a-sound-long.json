@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-sound-long",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en pojechalibyśmy?",
+  "explanation": "Donde estaba en el pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "po-je-CHA-li-by-śmy"
+      },
+      {
+        "id": "opt-b",
+        "text": "po-je-cha-li-BY-śmy"
+      },
+      {
+        "id": "opt-c",
+        "text": "PO-je-cha-li-by-śmy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

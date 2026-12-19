@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-fix-error",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Corrige el error: Gdybym wiedziałbym, powiedziałbym ci.",
+  "explanation": "La persona solo en gdyby.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Gdybym wiedział, powiedziałbym ci.",
+      "Gdybym wiedział, to bym ci powiedział."
+    ],
+    "caseSensitive": false
+  }
+}

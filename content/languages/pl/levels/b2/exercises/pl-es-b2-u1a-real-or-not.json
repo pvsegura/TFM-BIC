@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-real-or-not",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase habla de algo imaginado?",
+  "explanation": "Gdyby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybyś się przeprowadziła, odwiedzalibyśmy cię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak się przeprowadzisz, odwiedzimy cię."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli się przeprowadzisz, odwiedzimy cię."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

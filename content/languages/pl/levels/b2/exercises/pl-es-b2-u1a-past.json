@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-past",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Si entonces lo hubiera sabido, no habría ido» (hombre). ¿Qué eliges?",
+  "explanation": "La misma forma, con wtedy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybym wtedy wiedział, nie poszedłbym."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdybym wtedy wiedziałbym, nie poszedłem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli wtedy wiedziałem, nie poszedłbym."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-listen-kasia",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿con qué ayudó Kasia a Lucía?",
+  "explanation": "Gdyby nie ja…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A encontrar piso."
+      },
+      {
+        "id": "opt-b",
+        "text": "A encontrar trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "A aprender polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

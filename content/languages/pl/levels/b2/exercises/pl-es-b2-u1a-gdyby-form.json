@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-gdyby-form",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Si tuviera tiempo, te ayudaría» (mujer). ¿Qué eliges?",
+  "explanation": "Gdybym + pasado, condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybym miała czas, pomogłabym ci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdybym miałabym czas, pomogłabym ci."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdyby miałam czas, pomogłabym ci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

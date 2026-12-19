@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-grzyb",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "En el diálogo, ¿qué es grzyb na ścianie?",
+  "explanation": "Grzyb: seta y…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Moho en la pared."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un cuadro de setas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una grieta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

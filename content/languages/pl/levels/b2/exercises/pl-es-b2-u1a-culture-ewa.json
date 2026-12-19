@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-culture-ewa",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué haría Ewa con un año libre?",
+  "explanation": "Nauczyłabym się żeglować.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aprendería a navegar en Masuria."
+      },
+      {
+        "id": "opt-b",
+        "text": "Haría el Camino de Santiago."
+      },
+      {
+        "id": "opt-c",
+        "text": "Escribiría una novela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

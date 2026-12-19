@@ -528,6 +528,19 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - B1 COMPLETO en los dos cursos (unidades 1–12), con todas sus fotos (las de 5A, 7A y 7B llegaron el 2026-12-19).
   - Keep-alive de Render: el propietario creó un monitor externo gratuito que llama a https://www.verbysia.com/health
     cada 5 minutos (2026-12-19); se borró el workflow de GitHub Actions `keep-alive.yml`, que apenas se ejecutaba.
+  - B2 empezado (2026-12-19). Plan de 12 unidades por curso en CURRICULO.md (sección B2). Carpetas nuevas
+    `content/languages/{es,pl}/levels/b2`. Unidad 1A en los dos: `es-b2-unit-1-hypotheses` (order 10, draft; Ola, Marta y
+    Piotr juegan a «¿qué harías si…?» en la sobremesa y Ola duda con una oferta en Valencia; imperfecto de subjuntivo
+    -ra / -se, si + imp. subj. + condicional frente a si + presente, fuera = ser / ir, hablara / hablará) y
+    `pl-es-b2-unit-1-hypotheses` (order 1010; Kasia, Tomek y Lucía en Cracovia, oferta en Varsovia; gdyby para presente
+    y pasado irreal, gdyby nie + nominativo, jeśli / jak frente a gdyby), 36 / 36, scripts `b2-unit-1a.mjs` y
+    `pl-es-b2-unit-1a.mjs`. Libros nuevos es-b2 y pl-es-b2 (generados con --drafts).
+    OJO: la lección pl está en DRAFT porque shipped-content.test.ts exige al menos 4 contenidos publicados para
+    marcar pl b2 como available. Cuando haya 4 lecciones pl B2 (1A, 1B, 2A, 2B): pasar status a published en sus
+    scripts y lecciones, poner b2 "available" en content/languages/pl/language.json y actualizar ese test
+    (A1-B2 available, C1-C2 planned).
+    SIN bloque de imagen hasta que llegue `b2-u1-sobremesa.png` (prompt en b2-unit-1a.mjs), compartida por los dos cursos.
+  - Siguiente: unidad 1B «Ojalá pudiera — deseos imposibles» (pl: oby, żeby tylko, szkoda, że).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

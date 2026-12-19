@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-gap-gdyby-nie",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el nominativo: deszcz, korki, ona.",
+  "explanation": "Gdyby nie + nominativo.",
+  "configuration": {
+    "text": "Gdyby nie ___, poszlibyśmy na spacer. Gdyby nie ___, byłbym na czas. Gdyby nie ___, nie zdałbym egzaminu.",
+    "gaps": [
+      {
+        "accepted": ["deszcz"]
+      },
+      {
+        "accepted": ["korki"]
+      },
+      {
+        "accepted": ["ona"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

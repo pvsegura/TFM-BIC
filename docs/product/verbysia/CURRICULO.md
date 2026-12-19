@@ -122,8 +122,43 @@ y + 5 (B), en `content/languages/pl/levels/b1` (conviven con las 9 lecciones ant
 | 11  | Noticias; medio ambiente         | Pasiva con być / zostać, formas en -no / -to; porcentajes y números                |
 | 12  | Tarea final y examen B1          | Integración — repaso 10–12                                                         |
 
-## B2 — Intermedio alto (planificado)
+## B2 — Intermedio alto (en elaboración desde 2026-12-19)
 
-Subjuntivo imperfecto y oraciones condicionales, perífrasis verbales, conectores del discurso, registro formal e
-informal, matices de ser/estar con adjetivos, expresiones idiomáticas, debates, textos argumentativos, falsos
-amigos avanzados, tarea final.
+Ids `es-b2-unit-{n}-*` y `order` = 10·n (A) y 10·n + 5 (B), en `content/languages/es/levels/b2`, en borrador como B1.
+El imperfecto de subjuntivo entra en la unidad 1; el pluscuamperfecto de subjuntivo y el condicional compuesto, en la 3.
+Cada unidad lleva unos 36 ejercicios por lección y las unidades 3, 6, 9 y 12 un repaso de 24.
+
+| #   | Lección A                                  | Lección B                                   | Gramática en contexto                                                                                                 | Matriz PL→ES                         |
+| --- | ------------------------------------------ | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+| 1   | ¿Y si pudieras…? — hipótesis               | Ojalá pudiera — deseos imposibles           | Imperfecto de subjuntivo (-ra, se reconoce -se); si + imperfecto de subj. + condicional; ojalá / me gustaría que      | «Gdyby» + pasado vale para todo      |
+| 2   | Me pidió que fuera — transmitir peticiones | Quería que me entendieran — frustraciones   | Correlación de tiempos: pasado / condicional + que + imperfecto de subjuntivo                                         | «Żeby» no cambia con el tiempo       |
+| 3   | Si lo hubiera sabido… — arrepentimientos   | Como si nada — apariencias                  | Pluscuamperfecto de subjuntivo; condicional compuesto; como si; de + infinitivo — repaso 1–3                          | «Gdybym wiedział»: presente y pasado |
+| 4   | Llevo meses buscando — procesos            | Me eché a reír — reacciones                 | Perífrasis: llevar / andar / ir + gerundio; ponerse a, echarse a, estar a punto de, tener + participio                | Prefijos de aspecto: za-, roz-, po-  |
+| 5   | Aunque llueva — conceder                   | Por mucho que insistas — argumentar         | Aunque + indicativo / subjuntivo; a pesar de (que), por mucho que; así que, de modo que, por lo tanto                 | «Choć», «mimo że»                    |
+| 6   | Se ha vuelto muy serio — cambios           | Es listo, pero no está listo — matices      | Ponerse, volverse, hacerse, quedarse, convertirse en; ser / estar con cambio de significado — repaso 4–6              | «Stać się», «zrobić się»             |
+| 7   | ¿Qué pasa, tío? — lenguaje coloquial       | Por la presente… — escritos formales        | Registro: coloquialismos, muletillas, tú / usted; nominalización y conectores formales                                | «Pan / Pani» frente a usted          |
+| 8   | Me estás tomando el pelo — expresiones     | No hay mal que por bien no venga — refranes | Locuciones con el cuerpo, colores y animales; refranes y su equivalente polaco                                        | No se traducen palabra por palabra   |
+| 9   | Un equipo cuyo trabajo… — ciencia y salud  | Según parece… — informar con distancia      | Relativas con preposición (en el que, el cual, cuyo); se impersonal y pasiva refleja; según / al parecer — repaso 7–9 | «Którego», «czyj», «podobno»         |
+| 10  | Negociar un contrato                       | Quejarse con educación                      | Cortesía avanzada (quisiera, le agradecería que); futuro y condicional compuestos de probabilidad                     | Falsos amigos avanzados              |
+| 11  | No es que no quiera — matizar              | Los medios y la opinión — debatir           | No es que + subjuntivo; lo de; cuanto más… más; texto argumentativo                                                   | «Nie chodzi o to, że»                |
+| 12  | Tarea final: un artículo de opinión        | Examen B2                                   | Integración — repaso 10–12                                                                                            | Todas las de B2                      |
+
+### Polaco para hispanohablantes (pl-es) — B2
+
+Mismos temas y situaciones, con la progresión propia del polaco. Ids `pl-es-b2-unit-{n}-*`, `order` = 1000 + 10·n (A)
+y + 5 (B), en `content/languages/pl/levels/b2`, publicadas y gratuitas como B1. Gdyby ya se vio en B1 (unidad 6).
+
+| #   | Tema                                   | Gramática en contexto                                                                                                  |
+| --- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| 1   | Hipótesis; deseos imposibles           | Gdyby para el presente y el pasado irreales; gdyby nie + nominativo; jeśli frente a gdyby; oby, żeby tylko, szkoda, że |
+| 2   | Peticiones; frustraciones              | Żeby con otro sujeto (chciał, żebym…; kazał, żeby…); prosić, kazać, zależeć mi na tym, żeby                            |
+| 3   | Arrepentimientos; apariencias — repaso | Żałuję, że…; powinienem był + infinitivo; jakby, jak gdyby, niby                                                       |
+| 4   | Procesos; reacciones                   | Prefijos con matiz: za-, roz-, po-, prze-, wy-; verbos de movimiento con prefijo                                       |
+| 5   | Conceder; argumentar                   | Choć, chociaż, mimo że, mimo + genitivo, nawet jeśli; więc, zatem, dlatego                                             |
+| 6   | Cambios; matices — repaso 4–6          | Stać się, zostać + instrumental, robić się; zrobiło się zimno                                                          |
+| 7   | Coloquial; formal                      | Registro: ty / Pan, diminutivos y formas expresivas; sustantivos verbales y estilo oficial                             |
+| 8   | Modismos; refranes                     | Frazeologizmy con el cuerpo, colores y animales; refranes                                                              |
+| 9   | Ciencia y salud; distancia — repaso    | Participios adjetivales (-ący, -ny / -ty); czyj, który con preposición; podobno, rzekomo                               |
+| 10  | Negociar; quejarse                     | Participio anterior en -wszy; cortesía (byłbym wdzięczny, gdyby…); falsos amigos                                       |
+| 11  | Matizar; debatir                       | Nie chodzi o to, że…; im… tym…; numerales colectivos (dwoje, troje)                                                    |
+| 12  | Tarea final y examen B2                | Integración — repaso 10–12                                                                                             |

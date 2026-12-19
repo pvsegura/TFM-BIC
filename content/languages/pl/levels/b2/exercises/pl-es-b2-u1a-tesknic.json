@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-tesknic",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "«Te echaremos de menos.» ¿Qué eliges?",
+  "explanation": "Tęsknić za + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Będziemy za tobą tęsknić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Będziemy tobie tęsknić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Będziemy tęsknić ciebie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

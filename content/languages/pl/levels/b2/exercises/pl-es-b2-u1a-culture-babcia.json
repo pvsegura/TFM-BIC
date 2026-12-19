@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-culture-babcia",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "¿Para qué se usa Gdyby babcia miała wąsy, to byłaby dziadkiem?",
+  "explanation": "Equivale a «si mi abuela tuviera ruedas…».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para burlarse de una hipótesis inútil."
+      },
+      {
+        "id": "opt-b",
+        "text": "Para hablar de la familia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para felicitar a la abuela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

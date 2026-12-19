@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1a-listen-tomek",
+  "lessonId": "pl-es-b2-unit-1-hypotheses",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué haría Tomek si supiera japonés?",
+  "explanation": "Pojechałbym na rok do Tokio…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se iría un año a Tokio a trabajar en un restaurante."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sería traductor en Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Abriría un restaurante japonés."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
