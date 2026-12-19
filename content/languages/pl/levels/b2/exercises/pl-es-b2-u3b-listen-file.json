@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3b-listen-file",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hizo Marek el lunes?",
+  "explanation": "Jak gdyby nigdy nic.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Borró un archivo importante y siguió trabajando como si nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llegó tarde."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trajo café para todos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

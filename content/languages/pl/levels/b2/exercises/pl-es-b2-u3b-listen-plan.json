@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3b-listen-plan",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué decide Lucía al final?",
+  "explanation": "Od jutra mówię…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Saludar a todos con «dzień dobry, pani…»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hablar con el jefe sobre Marek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cambiar de oficina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

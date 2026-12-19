@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r13-kazac",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 9970,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «El jefe me mandó preparar el informe.» ¿Qué eliges?",
+  "explanation": "Kazać + dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szef kazał mi przygotować raport."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szef kazał mnie przygotować raport."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szef kazał mi, że przygotuję raport."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3b-listen-printer",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le molestó a Lucía ayer?",
+  "explanation": "Drukarka…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Marek le explicara la impresora como si nunca hubiera visto una."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que la impresora se rompiera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que nadie la ayudara."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

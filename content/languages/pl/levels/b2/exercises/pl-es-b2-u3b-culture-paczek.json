@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3b-culture-paczek",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué hizo hoy Agnieszka?",
+  "explanation": "Przyniosła mi…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le trajo a Lucía un pączek porque echa de menos los churros."
+      },
+      {
+        "id": "opt-b",
+        "text": "Discutió con Marek."
+      },
+      {
+        "id": "opt-c",
+        "text": "La invitó a cenar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

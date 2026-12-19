@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3b-sound-jakby",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena jakby?",
+  "explanation": "La k ante b.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[YAG-by], con acento en la primera sílaba"
+      },
+      {
+        "id": "opt-b",
+        "text": "[yak-BY], con acento al final"
+      },
+      {
+        "id": "opt-c",
+        "text": "[JAK-bi], con j española"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

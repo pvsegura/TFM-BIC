@@ -548,7 +548,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     malagueña en Gdansk), 36 / 36, scripts `b2-unit-1b.mjs` y `pl-es-b2-unit-1b.mjs`.
   - FOTOS DE B2: el propietario decidió (2026-12-19) hacerlas todas al final de B2. Las lecciones van sin bloque de
     imagen y los prompts quedan en planImages de los scripts es (plan.json). Pendientes: `b2-u1-sobremesa.png` (1A),
-    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), compartidas por los dos cursos.
+    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), compartidas por los dos cursos.
   - Unidad 2A en los dos: `es-b2-unit-2-requests` (order 20, draft; Ola cuenta a Marta la llamada de Valencia: le dan
     el trabajo; correlación de tiempos pidió / quería / recomendó que + imp. subj., decir que + indicativo (información)
     frente a + subjuntivo (orden), te pido que + presente; preaviso, empadronarse, Ruzafa) y
@@ -572,7 +572,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     był / powinnam była + infinitivo, trzeba było, mogłaś + infinitivo, gdybym para el pasado; umowa na czas
     określony, kaucja, cisza nocna), 36 / 36, scripts `b2-unit-3a.mjs` y `pl-es-b2-unit-3a.mjs`. Foto pendiente:
     `b2-u3-night-call.png`, compartida.
-  - Siguiente: unidad 3B «Como si nada — apariencias» (pl: jakby, jak gdyby, niby) y después el repaso 1–3.
+  - Unidad 3B en los dos: `es-b2-unit-3-appearances` (order 35, draft; Ola y Nuria en el esmorzaret de la oficina de
+    Valencia; como si + imperfecto / pluscuamperfecto de subjuntivo, como si nada, ¡como si fuera tan fácil!, parece que
+    / no parece que, da la impresión de que, se nota que, de haberlo sabido) y `pl-es-b2-unit-3-appearances` (order
+    1035, published; Lucía y Ewa en Varsovia; jakby / jak gdyby + pasado con terminaciones, jak gdyby nigdy nic,
+    wyglądać na + acusativo, sprawiać wrażenie, widać, że, niby; pan / pani, przejść na ty, tłusty czwartek), 36 / 36,
+    scripts `b2-unit-3b.mjs` y `pl-es-b2-unit-3b.mjs`. Foto pendiente: `b2-u3-esmorzaret.png`, compartida.
+  - Repaso B2 1–3 (24 + 24, fase review, con los ejercicios de la 3B): `b2-review-1-3.mjs` (start 1000) y
+    `pl-es-b2-review-1-3.mjs` (start 9900).
+  - Siguiente: unidad 4A «Llevo meses buscando — procesos» (perífrasis llevar / andar / ir + gerundio; pl: prefijos
+    con matiz za-, roz-, po-, prze-, wy-).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

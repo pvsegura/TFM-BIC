@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r13-trzeba",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Te regalan algo caro. ¿Qué dices?",
+  "explanation": "¡No hacía falta!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie trzeba było!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzeba było!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Powinienem był!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r13-feeling",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «Me molestaba que nadie sonriera.» ¿Qué eliges?",
+  "explanation": "Sentimiento: że.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Denerwowało mnie, że nikt się nie uśmiechał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Denerwowało mnie, żeby nikt się nie uśmiechał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Denerwowało mnie, że nikt by się nie uśmiechał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

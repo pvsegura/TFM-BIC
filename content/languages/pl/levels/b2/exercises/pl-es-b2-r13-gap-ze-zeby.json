@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r13-gap-ze-zeby",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con że, żeby o żebym.",
+  "explanation": "Hecho, orden o fin.",
+  "configuration": {
+    "text": "Powiedziała, ___ jest zmęczona. Powiedziała, ___ odpoczął. Zdziwiło mnie, ___ nikt nie dzwonił. Mówiłam wolno, ___ mnie zrozumieli.",
+    "gaps": [
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["żebym"]
+      },
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["żeby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

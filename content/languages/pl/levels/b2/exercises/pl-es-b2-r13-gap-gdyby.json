@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r13-gap-gdyby",
+  "lessonId": "pl-es-b2-unit-3-appearances",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 9920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa gdyby con la persona: yo, tú, nosotros.",
+  "explanation": "La terminación va en gdyby.",
+  "configuration": {
+    "text": "___ był tobą, nie robiłbym tego. ___ wiedziała, powiedziałabyś mi? ___ mieli samochód, pojechalibyśmy w góry.",
+    "gaps": [
+      {
+        "accepted": ["Gdybym"]
+      },
+      {
+        "accepted": ["Gdybyś"]
+      },
+      {
+        "accepted": ["Gdybyśmy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
