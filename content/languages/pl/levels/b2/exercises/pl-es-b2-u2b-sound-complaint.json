@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-sound-complaint",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Al contar una queja, ¿qué hace la voz?",
+  "explanation": "La palabra clave.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sube en la palabra clave y baja al final."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sube al final, como una pregunta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se queda plana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

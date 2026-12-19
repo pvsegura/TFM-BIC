@@ -4,8 +4,8 @@
 // Images are supplied by the owner (no paid API). The lesson has no image block until b2-u1-sobremesa.png (shared with the es course) arrives.
 import { kit, renumber } from "./ex-kit.mjs";
 
-// Draft until pl B2 has at least four lessons (shipped-content.test.ts); then publish them and mark pl b2 available.
-const PL = { language: "pl", instruction: "es", level: "b2", status: "draft" };
+// Published since pl B2 reached four lessons (unit 2B); pl b2 is "available" in language.json.
+const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };
 const b = kit(1, "pl-es-b2-unit-1-hypotheses", 0, PL);
 // PERCIBIR
 b.mc(

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-wish-zeby",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Quería que me hablarais en polaco» (mujer). ¿Qué eliges?",
+  "explanation": "Deseo sobre otros: żeby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chciałam, żebyście mówili do mnie po polsku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chciałam, że mówicie do mnie po polsku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chciałam, żebyście mówicie do mnie po polsku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

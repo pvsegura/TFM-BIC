@@ -76,14 +76,14 @@ describe("the shipped content catalog", () => {
     expect(status).toEqual({ a1: "available", a2: "available", b1: "planned", b2: "planned" });
   });
 
-  it("declares Polish A1-B1 available and B2-C2 planned, and backs each available level with published content", () => {
+  it("declares Polish A1-B2 available and C1-C2 planned, and backs each available level with published content", () => {
     const status = Object.fromEntries(
       catalog.languageLevels.filter((l) => l.languageId === PL).map((l) => [l.levelId, l.status]),
     );
 
     expect(Object.keys(status).sort()).toEqual(CEFR_LEVELS.map((l) => l.id));
     for (const level of CEFR_LEVELS) {
-      const available = ["a1", "a2", "b1"].includes(level.id);
+      const available = ["a1", "a2", "b1", "b2"].includes(level.id);
       expect(status[level.id], level.id).toBe(available ? "available" : "planned");
       if (!available) continue;
       const items = catalog.content.filter(

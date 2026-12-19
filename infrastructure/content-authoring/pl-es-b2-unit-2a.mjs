@@ -1,11 +1,11 @@
 // Polish for Spanish speakers — B2 unit 2A (Kazała mi…: reported requests; prosić kogoś / kazać, radzić komuś, zależy mi na tym,
 // żeby; imperative → żeby + past with aspect; powiedzieć, że / żeby) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-2a.mjs
-// Draft until pl B2 has at least four lessons (shipped-content.test.ts). No image block until b2-u2-phone.png
+// No image block until b2-u2-phone.png
 // (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "b2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };
 const b = kit(2, "pl-es-b2-unit-2-requests", 0, PL);
 // PERCIBIR
 b.mc("pl-es-b2-u2a-listen-news", "perceive", "Diálogo: ¿qué noticia tiene Lucía?", "Dostałam ją!", [

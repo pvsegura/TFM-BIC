@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-culture-mother",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué le pasa a la autora cuando va a Valencia?",
+  "explanation": "Za mało się uśmiecham.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Su madre cree que le pasa algo porque sonríe poco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ya no entiende el español."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se queja del calor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

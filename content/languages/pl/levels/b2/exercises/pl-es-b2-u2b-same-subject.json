@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-same-subject",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Lo hacíamos para ayudarte.» ¿Qué eliges?",
+  "explanation": "Mismo sujeto: żeby + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Robiliśmy to, żeby ci pomóc."
+      },
+      {
+        "id": "opt-b",
+        "text": "Robiliśmy to, żebyśmy ci pomogli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Robiliśmy to, że ci pomożemy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

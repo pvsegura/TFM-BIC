@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-case",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "«Me molesta el ruido.» ¿Qué eliges?",
+  "explanation": "La persona en acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Denerwuje mnie hałas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Denerwuje mi hałas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Denerwuję się hałas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

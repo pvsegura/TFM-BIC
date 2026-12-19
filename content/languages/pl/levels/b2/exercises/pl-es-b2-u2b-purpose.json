@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-purpose",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«Hablaba despacio para que me entendieran.» ¿Qué eliges?",
+  "explanation": "Fin con otro sujeto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mówiłam wolno, żeby mnie zrozumieli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mówiłam wolno, że mnie zrozumieli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mówiłam wolno, żeby mnie zrozumieją."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

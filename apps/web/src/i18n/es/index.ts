@@ -84,7 +84,7 @@ export const es: Messages = {
         title: "Aprender polaco",
         links: [
           { to: "/es/curso-de-polaco", label: "Curso de polaco para hispanohablantes" },
-          { to: "/es/aprender/pl", label: "Temario A1–B1" },
+          { to: "/es/aprender/pl", label: "Temario A1–B2" },
           { to: "/es/precios", label: "Precios" },
           { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
           { to: "/register", label: "Crear una cuenta gratis" },

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-stara-bieda",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Te preguntan Co słychać? y respondes Stara bieda. ¿Qué quieres decir?",
+  "explanation": "Una broma.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "«Lo de siempre», en broma."
+      },
+      {
+        "id": "opt-b",
+        "text": "«Soy muy pobre», en serio."
+      },
+      {
+        "id": "opt-c",
+        "text": "«Estoy enfermo»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

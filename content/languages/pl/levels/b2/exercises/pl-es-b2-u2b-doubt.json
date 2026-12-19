@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-doubt",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "«No creía que fuera tan difícil» (mujer). ¿Qué frase es correcta?",
+  "explanation": "Opinión negada + żeby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie sądziłam, żeby to było takie trudne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie sądziłam, żebym to było takie trudne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie sądziłam, żeby to jest takie trudne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

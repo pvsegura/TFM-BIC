@@ -1,11 +1,11 @@
 // Polish for Spanish speakers — B2 unit 1B (Gdyby tylko…: impossible wishes; oby for possible wishes, szkoda, że, gdyby tylko /
 // gdyby tak, chciałbym, żeby, marzy mi się + nominative) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-1b.mjs
-// Draft until pl B2 has at least four lessons (shipped-content.test.ts). No image block until b2-u1-monday.png
+// No image block until b2-u1-monday.png
 // (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "b2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };
 const b = kit(1, "pl-es-b2-unit-1-wishes", 400, PL);
 // PERCIBIR
 b.mc(

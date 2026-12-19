@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u2b-listen-warsaw",
+  "lessonId": "pl-es-b2-unit-2-frustrations",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Lucía no está segura de que no necesitará el cuaderno?",
+  "explanation": "Słyszałam, że…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque ha oído que en Varsovia hablan aún más rápido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque allí hablan otro idioma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque ha perdido el diccionario."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
