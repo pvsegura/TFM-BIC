@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-gap-ojala",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto de subjuntivo: estar (tú), tener (yo), vivir (nosotros).",
+  "explanation": "Ojalá + niemożliwe.",
+  "configuration": {
+    "text": "Ojalá ___ aquí conmigo. Ojalá ___ más vacaciones. Ojalá ___ junto al mar.",
+    "gaps": [
+      {
+        "accepted": ["estuvieras"]
+      },
+      {
+        "accepted": ["tuviera"]
+      },
+      {
+        "accepted": ["viviéramos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

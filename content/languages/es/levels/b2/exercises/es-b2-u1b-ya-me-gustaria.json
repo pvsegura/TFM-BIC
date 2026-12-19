@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-ya-me-gustaria",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Co wyraża Ya me gustaría a mí?",
+  "explanation": "Ironia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "„Sam bym chciał, ale nie ma szans”."
+      },
+      {
+        "id": "opt-b",
+        "text": "„Bardzo mi się podoba”."
+      },
+      {
+        "id": "opt-c",
+        "text": "„Już to lubię”."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

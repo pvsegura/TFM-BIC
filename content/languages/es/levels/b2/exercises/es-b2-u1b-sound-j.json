@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-sound-j",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi j w ojalá?",
+  "explanation": "Jak w jamón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak polskie ch."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak polskie j."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak polskie dż."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

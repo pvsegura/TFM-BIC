@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-impossible",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Jest poniedziałek. „Szkoda, że to nie piątek.” Co wybierasz?",
+  "explanation": "Niemożliwe teraz: imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ojalá fuera viernes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ojalá sea viernes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojalá es viernes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

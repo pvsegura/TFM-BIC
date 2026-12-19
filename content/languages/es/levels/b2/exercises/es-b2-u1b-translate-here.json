@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-translate-here",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Szkoda, że cię tu nie ma. (z ojalá)",
+  "explanation": "Ojalá + estar.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Ojalá estuvieras aquí.",
+      "Ojalá que estuvieras aquí.",
+      "Ojalá estuvieses aquí."
+    ],
+    "caseSensitive": false
+  }
+}

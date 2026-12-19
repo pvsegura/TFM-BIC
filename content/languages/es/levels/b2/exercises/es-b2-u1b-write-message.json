@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-write-message",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz wiadomość do przyjaciela, który mieszka daleko: powiedz, czego żałujesz, że go nie ma, czego byś chciał i co możliwego planujecie.",
+  "explanation": "Sprawdź: ojalá estuvieras…, me gustaría que…, sería genial que…, ojalá + presente dla realnego planu.",
+  "configuration": {
+    "modelAnswer": "¡Hola, Marta! Hoy he pasado por nuestro bar favorito y me he acordado de ti. Ojalá estuvieras aquí: me gustaría que tomáramos un café juntas como antes. Sería genial que vivieras en la misma ciudad que yo, pero bueno, eso es imposible. Lo bueno es que en abril tengo vacaciones. Ojalá encuentre un vuelo barato y pueda ir a verte. ¡Te echo de menos! Ola",
+    "checklist": ["ojalá estuvieras", "me gustaría que", "sería genial que", "ojalá + presente"],
+    "minWords": 50,
+    "maxWords": 100
+  }
+}

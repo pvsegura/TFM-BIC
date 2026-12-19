@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-listen-pierogi",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co obiecuje Ola Javierowi, gdyby wyjechała?",
+  "explanation": "Te enseñaría a hacerlos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nauczy go robić pierogi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że będzie przyjeżdżać co tydzień."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że zostawi mu swoje biurko."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-coger",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy ¿Te van a coger? w rozmowie o pracy w Hiszpanii?",
+  "explanation": "Coger: wziąć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyjmą cię?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Złapią cię?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Odwiozą cię?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

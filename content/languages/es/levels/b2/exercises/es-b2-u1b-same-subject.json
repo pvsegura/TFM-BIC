@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-same-subject",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Chciałbym mieszkać nad morzem.” Co wybierasz?",
+  "explanation": "Ten sam podmiot: bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me gustaría vivir junto al mar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me gustaría que viviera junto al mar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me gustaría que vivo junto al mar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

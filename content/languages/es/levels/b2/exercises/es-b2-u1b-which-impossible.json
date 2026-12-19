@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-which-impossible",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Które życzenie mówiący uważa za niemożliwe?",
+  "explanation": "Imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ojalá mis padres hablaran español."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ojalá apruebe el examen."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojalá haga sol el sábado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

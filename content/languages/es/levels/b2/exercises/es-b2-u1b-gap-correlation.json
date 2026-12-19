@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-gap-correlation",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto de subjuntivo: quedarse (tú), dar (ellos), llamar (ella).",
+  "explanation": "Condicional + que + imperfecto de subjuntivo.",
+  "configuration": {
+    "text": "Preferiría que te ___ en casa. Sería genial que nos ___ el viernes libre. Me gustaría que me ___ más a menudo.",
+    "gaps": [
+      {
+        "accepted": ["quedaras"]
+      },
+      {
+        "accepted": ["dieran"]
+      },
+      {
+        "accepted": ["llamara"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-culture-list",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co pisałaby Ewa, gdyby mieszkała w Poznaniu?",
+  "explanation": "La lista contraria.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Odwrotną listę: słońce w lutym, tapas, rozmowy na ulicy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tę samą listę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic, bo byłaby szczęśliwa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

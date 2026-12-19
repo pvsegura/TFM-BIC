@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-quien",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Przyjaciel mówi: «Me voy un mes a Tailandia». Jak westchniesz z zazdrością?",
+  "explanation": "¡Quién + imperfecto de subjuntivo!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Quién pudiera!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Quién puede!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Quién podría!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

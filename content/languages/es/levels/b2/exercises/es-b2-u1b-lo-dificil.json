@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-lo-dificil",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "„Najlepsze jest to, że…” Co wybierasz?",
+  "explanation": "Lo + przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo bueno es que…"
+      },
+      {
+        "id": "opt-b",
+        "text": "El bueno es que…"
+      },
+      {
+        "id": "opt-c",
+        "text": "La buena es que…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

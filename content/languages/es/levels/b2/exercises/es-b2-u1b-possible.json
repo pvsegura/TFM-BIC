@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u1b-possible",
+  "lessonId": "es-b2-unit-1-wishes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Oby zadzwonili w tym tygodniu.” (to możliwe) Co wybierasz?",
+  "explanation": "Możliwe: presente de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ojalá me llamen esta semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ojalá me llamarán esta semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojalá me llaman esta semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
