@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6a-zostac",
+  "lessonId": "pl-es-b2-unit-6-changes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Se hizo médica.» ¿Qué eliges?",
+  "explanation": "Zostać + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Została lekarką."
+      },
+      {
+        "id": "opt-b",
+        "text": "Została lekarka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zrobiła się lekarką."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

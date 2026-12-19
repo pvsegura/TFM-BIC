@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6a-gap-past",
+  "lessonId": "pl-es-b2-unit-6-changes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa en pasado: schudnąć (él), posiwieć (ella), zwariować (yo, mujer).",
+  "explanation": "Schudł, posiwiała…",
+  "configuration": {
+    "text": "Tomek ___ dziesięć kilo. Babcia ___ bardzo wcześnie. Prawie ___ z tym hałasem!",
+    "gaps": [
+      {
+        "accepted": ["schudł"]
+      },
+      {
+        "accepted": ["posiwiała"]
+      },
+      {
+        "accepted": ["zwariowałam"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

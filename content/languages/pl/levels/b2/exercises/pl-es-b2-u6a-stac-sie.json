@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6a-stac-sie",
+  "lessonId": "pl-es-b2-unit-6-changes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«El pequeño pueblo se convirtió en un destino turístico.» ¿Qué eliges?",
+  "explanation": "Stać się + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mała wioska stała się popularnym kurortem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mała wioska stała się popularny kurort."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mała wioska została się popularnym kurortem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

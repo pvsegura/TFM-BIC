@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6a-listen-boss",
+  "lessonId": "pl-es-b2-unit-6-changes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha sido del antiguo jefe de Lucía?",
+  "explanation": "Wyłysiał…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se quedó calvo, se hizo budista y da clases de yoga."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llegó a director de un banco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se hizo guía de montaña."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

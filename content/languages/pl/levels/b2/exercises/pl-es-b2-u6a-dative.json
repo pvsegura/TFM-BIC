@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u6a-dative",
+  "lessonId": "pl-es-b2-unit-6-changes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "«A él le entró frío.» ¿Qué eliges?",
+  "explanation": "Zrobiło się + dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zrobiło mu się zimno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zrobił się zimno."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zrobiło go się zimno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
