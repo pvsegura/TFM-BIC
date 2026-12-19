@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-info",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie przekazuje informację, a nie polecenie?",
+  "explanation": "Decir que + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me dijo que llegaba tarde."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me dijo que llegara pronto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me dijo que no llegara tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-conditional-main",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Wolałbym, żebyś została.” Co wybierasz?",
+  "explanation": "Condicional + que + imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Preferiría que te quedaras."
+      },
+      {
+        "id": "opt-b",
+        "text": "Preferiría que te quedes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Preferiría que te quedarías."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

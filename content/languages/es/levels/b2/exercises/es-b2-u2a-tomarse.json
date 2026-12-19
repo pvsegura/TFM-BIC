@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-tomarse",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy ¿Cómo se lo ha tomado?",
+  "explanation": "Tomarse algo bien / mal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak to przyjął?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co wypił?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ile to zajęło?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

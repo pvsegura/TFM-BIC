@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-culture-padron",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: po co Ola musi się zameldować (empadronarse)?",
+  "explanation": "Sin el padrón…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bez meldunku nie zapisze się do publicznego ośrodka zdrowia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bez meldunku nie podpisze umowy o pracę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bez meldunku nie kupi biletu na pociąg."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-write-message",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz wiadomość do kolegi, który nie był na zebraniu: przekaż, co powiedział szef i o co poprosił każdego z was.",
+  "explanation": "Sprawdź: dijo que + indicativo dla informacji, pidió / dijo que + imperfecto de subjuntivo dla próśb, zmiana zaimków.",
+  "configuration": {
+    "modelAnswer": "¡Hola, Javier! Te cuento lo de la reunión. El jefe dijo que el cliente de Sevilla estaba muy contento y que el proyecto continuaba. A ti te pidió que prepararas el presupuesto antes del viernes. A Carmen le dijo que llamara al hotel para cambiar las fechas, y a mí me pidió que organizara la cena con el cliente. Ah, y nos dijo que no llegáramos tarde el lunes, porque viene el director. ¡Hasta mañana!",
+    "checklist": [
+      "dijo que + indicativo",
+      "pidió que + subjuntivo",
+      "dijo que + subjuntivo",
+      "zaimki: a ti te, a mí me"
+    ],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

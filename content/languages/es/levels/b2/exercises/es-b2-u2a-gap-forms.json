@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-gap-forms",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto de subjuntivo: quedarse (yo), buscar (yo), no firmar (yo).",
+  "explanation": "Po pidió / recomendó / dijo + polecenie.",
+  "configuration": {
+    "text": "Me pidió que me ___ hasta febrero. Me recomendó que ___ piso cerca. Me dijo que no ___ nada sin verlo.",
+    "gaps": [
+      {
+        "accepted": ["quedara"]
+      },
+      {
+        "accepted": ["buscara"]
+      },
+      {
+        "accepted": ["firmara"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

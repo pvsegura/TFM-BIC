@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-enhorabuena",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Przyjaciółka zdała egzamin na prawo jazdy. Co mówisz?",
+  "explanation": "Sukces.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Enhorabuena!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Buen provecho!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Que aproveche!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

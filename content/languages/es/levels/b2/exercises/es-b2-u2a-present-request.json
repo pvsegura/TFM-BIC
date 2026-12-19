@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-present-request",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "„Proszę cię, żebyś mi pomógł.” Co wybierasz?",
+  "explanation": "Te pido + presente de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te pido que me ayudes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Te pido que me ayudaras."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te pido que me ayudas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

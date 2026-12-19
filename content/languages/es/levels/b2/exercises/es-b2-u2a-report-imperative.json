@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-report-imperative",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przekaż polecenie z wczoraj: „¡Llámame mañana!”, me dijo Marta. → Marta me dijo que…",
+  "explanation": "Dijo que + imperfecto de subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Marta me dijo que la llamara al día siguiente.",
+      "Marta me dijo que la llamase al día siguiente."
+    ],
+    "caseSensitive": false
+  }
+}

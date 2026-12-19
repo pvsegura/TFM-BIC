@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-sound-pidio",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Która forma ma akcent na ostatniej sylabie?",
+  "explanation": "Tylda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pidió"
+      },
+      {
+        "id": "opt-b",
+        "text": "pidiera"
+      },
+      {
+        "id": "opt-c",
+        "text": "pidieron"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

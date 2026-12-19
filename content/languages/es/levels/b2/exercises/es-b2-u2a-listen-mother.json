@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-listen-mother",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak zareagowała mama Oli?",
+  "explanation": "Primero… Luego…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Była dumna, ale poprosiła, żeby Ola nie wyjeżdżała tak daleko."
+      },
+      {
+        "id": "opt-b",
+        "text": "Była zła i nie chciała rozmawiać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od razu chciała przyjechać do Walencji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

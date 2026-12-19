@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-pidio",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "„Poprosiła, żebym zaczęła w marcu.” Co wybierasz?",
+  "explanation": "Pasado + que + imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me pidió que empezara en marzo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me pidió que empiezo en marzo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me pidió que empezaría en marzo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

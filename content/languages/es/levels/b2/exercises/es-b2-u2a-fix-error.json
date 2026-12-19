@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-fix-error",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Popraw błąd: Me recomendaron que alquilo un piso pequeño.",
+  "explanation": "Recomendar que + subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Me recomendaron que alquilara un piso pequeño.",
+      "Me recomendaron que alquilase un piso pequeño."
+    ],
+    "caseSensitive": false
+  }
+}

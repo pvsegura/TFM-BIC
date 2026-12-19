@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-order-recomendo",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 21,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Poradziła mi, żebym szukała mieszkania na Ruzafie.",
+  "explanation": "Me recomendó que…",
+  "configuration": {
+    "items": ["Me recomendó", "que buscara", "piso", "en Ruzafa."],
+    "joiner": " "
+  }
+}

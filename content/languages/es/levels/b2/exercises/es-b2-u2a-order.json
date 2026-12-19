@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-order",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Powiedziała mi, żebym był spokojny.” Co wybierasz?",
+  "explanation": "Polecenie: subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me dijo que estuviera tranquilo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me dijo que estaba tranquilo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me dijo que estaré tranquilo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

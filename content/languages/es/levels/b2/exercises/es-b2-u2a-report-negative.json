@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-report-negative",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przekaż: „No firmes nada sin ver el piso”, me dijo la directora. → La directora me dijo que…",
+  "explanation": "No + imperfecto de subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "La directora me dijo que no firmara nada sin ver el piso.",
+      "La directora me dijo que no firmase nada sin ver el piso."
+    ],
+    "caseSensitive": false
+  }
+}

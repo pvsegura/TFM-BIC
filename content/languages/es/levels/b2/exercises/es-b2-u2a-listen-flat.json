@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-listen-flat",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co poradziła dyrektorka w sprawie mieszkania?",
+  "explanation": "Me recomendó que buscara…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby szukała na Ruzafie i nic nie podpisywała bez obejrzenia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby zamieszkała w hotelu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby wynajęła mieszkanie przez internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

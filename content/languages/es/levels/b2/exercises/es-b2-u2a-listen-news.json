@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-listen-news",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką wiadomość ma Ola?",
+  "explanation": "¡Me lo han dado!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dostała pracę w Walencji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie dostała pracy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Musi iść na drugą rozmowę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

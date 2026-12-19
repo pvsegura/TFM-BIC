@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-listen-moreno",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co poprosiła pani Moreno?",
+  "explanation": "Hasta finales de febrero…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby Ola została do końca lutego i przyuczyła nową osobę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby Ola odeszła od razu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby Ola pracowała zdalnie z Walencji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

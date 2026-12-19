@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u2a-listen-contract",
+  "lessonId": "es-b2-unit-2-requests",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co poprosiła dyrektorka?",
+  "explanation": "Me pidió que le enviara…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby Ola wysłała podpisaną umowę przed środą i zaczęła 1 marca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby Ola przyjechała jutro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby Ola obniżyła wymagania finansowe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
