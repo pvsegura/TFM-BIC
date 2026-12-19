@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5b-bez-wzgledu",
+  "lessonId": "pl-es-b2-unit-5-insistence",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Cueste lo que cueste, lo compro.» ¿Qué eliges?",
+  "explanation": "Bez względu na to, ile…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bez względu na to, ile kosztuje, kupuję to."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bez względu, ile kosztuje, kupuję to."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bez względu na tego, ile kosztuje, kupuję to."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5b-zadac",
+  "lessonId": "pl-es-b2-unit-5-insistence",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "«Exige una comisión.» ¿Qué eliges?",
+  "explanation": "Żądać + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żąda prowizji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żąda prowizję."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żąda o prowizję."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

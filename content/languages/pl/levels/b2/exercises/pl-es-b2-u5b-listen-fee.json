@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5b-listen-fee",
+  "lessonId": "pl-es-b2-unit-5-insistence",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué comisión pide el agente?",
+  "explanation": "Prowizja…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El cien por cien del alquiler."
+      },
+      {
+        "id": "opt-b",
+        "text": "El cincuenta por ciento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tres meses de fianza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

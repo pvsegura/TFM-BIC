@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5b-listen-agent",
+  "lessonId": "pl-es-b2-unit-5-insistence",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué promete el agente al final?",
+  "explanation": "Cokolwiek powie…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hablar con su jefe y llamar al día siguiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bajar el alquiler."
+      },
+      {
+        "id": "opt-c",
+        "text": "Enseñar otro piso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

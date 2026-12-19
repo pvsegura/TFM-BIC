@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5b-culture-end",
+  "lessonId": "pl-es-b2-unit-5-insistence",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cómo termina la negociación?",
+  "explanation": "Szef zgodził się…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El jefe acepta el cincuenta por ciento."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kasia paga el cien por cien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kasia renuncia al piso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

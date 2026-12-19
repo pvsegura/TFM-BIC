@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u5b-chocby-jak",
+  "lessonId": "pl-es-b2-unit-5-insistence",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«Por mucho que insistas (hombre), no pagaré.» ¿Qué eliges?",
+  "explanation": "Choćby + nie wiem jak + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Choćbyś nie wiem jak nalegał, nie zapłacę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Choćby nie wiem jak nalegasz, nie zapłacę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Choćbyś nie wiem jak będziesz nalegał, nie zapłacę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
