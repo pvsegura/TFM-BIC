@@ -77,6 +77,13 @@ export interface Verb {
   tenses: Readonly<Record<string, readonly (SpokenForm | null)[]>>;
   /** The verb inside each construction, by construction id. */
   constructions?: Readonly<Record<string, SpokenForm>> | undefined;
+  /** The Polish equivalent of each form, slot by slot ("yo hago" → "ja robię"), when it has one. */
+  glosses?:
+    | {
+        tenses: Readonly<Record<string, readonly (string | null)[]>>;
+        forms: Readonly<Record<string, string>>;
+      }
+    | undefined;
 }
 
 export interface VerbTable {

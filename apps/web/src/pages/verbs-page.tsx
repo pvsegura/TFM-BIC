@@ -245,6 +245,11 @@ function Conjugation({
                     pronunciation={form.pronunciation}
                     languageCode={languageCode}
                   />
+                  {form.gloss === null ? null : (
+                    <span lang="pl" className="block text-xs text-primary/70 dark:text-surface/70">
+                      {form.gloss}
+                    </span>
+                  )}
                 </dd>
               </div>
             ))}
@@ -291,6 +296,14 @@ function Conjugation({
                         pronunciation={row.pronunciation ?? ""}
                         languageCode={languageCode}
                       />
+                    )}
+                    {row.gloss === null ? null : (
+                      <span
+                        lang="pl"
+                        className="block text-xs text-primary/70 dark:text-surface/70"
+                      >
+                        {row.gloss}
+                      </span>
                     )}
                   </td>
                 </tr>

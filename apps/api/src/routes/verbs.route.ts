@@ -72,6 +72,7 @@ export function registerVerbRoutes(
                 {
                   name: label.name,
                   translation: label.translation,
+                  gloss: verb.glosses?.forms[label.id] ?? null,
                   text: form[0],
                   pronunciation: form[1],
                 },
@@ -90,6 +91,7 @@ export function registerVerbRoutes(
                 person: table.persons[index] ?? "",
                 text: form?.[0] ?? null,
                 pronunciation: form?.[1] ?? null,
+                gloss: verb.glosses?.tenses[label.id]?.[index] ?? null,
               })),
             },
           ];

@@ -45,7 +45,13 @@ const HACER: VerbResponse = {
   pronunciation: "[aˈθeɾ]",
   tableId: "xx-irregular",
   forms: [
-    { name: "Gerundio", translation: "robiąc", text: "haciendo", pronunciation: "[aˈθjendo]" },
+    {
+      name: "Gerundio",
+      translation: "robiąc",
+      gloss: "robiąc",
+      text: "haciendo",
+      pronunciation: "[aˈθjendo]",
+    },
   ],
   tenses: [
     {
@@ -53,8 +59,8 @@ const HACER: VerbResponse = {
       name: "Presente",
       translation: "czas teraźniejszy",
       rows: [
-        { person: "yo", text: "hago", pronunciation: "[ˈago]" },
-        { person: "tú", text: "haces", pronunciation: "[ˈaθes]" },
+        { person: "yo", text: "hago", pronunciation: "[ˈago]", gloss: "ja robię" },
+        { person: "tú", text: "haces", pronunciation: "[ˈaθes]", gloss: "ty robisz" },
       ],
     },
   ],

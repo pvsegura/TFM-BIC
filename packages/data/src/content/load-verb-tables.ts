@@ -11,7 +11,7 @@ import { readDirectory, readParsedJson } from "./load-content-catalog.js";
  * Verb tables are generated (infrastructure/verbs) and hold every form of hundreds of verbs, so
  * they get a larger, still bounded, limit than hand-written content files.
  */
-export const MAX_VERB_TABLE_BYTES = 2 * 1024 * 1024;
+export const MAX_VERB_TABLE_BYTES = 4 * 1024 * 1024;
 
 export type LoadVerbTablesResult =
   { ok: true; tables: VerbTable[] } | { ok: false; issues: ContentIssue[] };

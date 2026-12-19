@@ -111,15 +111,21 @@ describe("GET /verbs/:verbId", () => {
       name: "Czas teraźniejszy",
       translation: "present",
       rows: [
-        { person: "ja", text: "robię", pronunciation: "[ˈrɔbjɛ]" },
-        { person: "ty", text: "robisz", pronunciation: "[ˈrɔbiʂ]" },
+        { person: "ja", text: "robię", pronunciation: "[ˈrɔbjɛ]", gloss: null },
+        { person: "ty", text: "robisz", pronunciation: "[ˈrɔbiʂ]", gloss: null },
       ],
     });
-    expect(body.tenses[1]?.rows[0]).toEqual({ person: "ja", text: null, pronunciation: null });
+    expect(body.tenses[1]?.rows[0]).toEqual({
+      person: "ja",
+      text: null,
+      pronunciation: null,
+      gloss: null,
+    });
     expect(body.forms).toEqual([
       {
         name: "Imiesłów",
         translation: "participle",
+        gloss: null,
         text: "robiący",
         pronunciation: "[rɔˈbjɔnt͡sɨ]",
       },

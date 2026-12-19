@@ -35,6 +35,15 @@ const constructionSchema = z.strictObject({
   meaning: plainText(200),
 });
 
+/**
+ * The Polish equivalent of each Spanish form, slot by slot ("yo hago" → "ja robię"). Only the
+ * written form: the Polish pronunciation is not shown per cell.
+ */
+const glossSchema = z.strictObject({
+  tenses: z.record(labelId, z.array(plainText(120).nullable()).min(1).max(10)),
+  forms: z.record(labelId, plainText(120)),
+});
+
 const verbSchema = z.strictObject({
   id: verbIdSchema,
   infinitive: plainText(60),
@@ -43,6 +52,7 @@ const verbSchema = z.strictObject({
   forms: z.record(labelId, spokenForm),
   tenses: z.record(labelId, z.array(spokenForm.nullable()).min(1).max(10)),
   constructions: z.record(labelId, spokenForm).optional(),
+  glosses: glossSchema.optional(),
 });
 
 /**
@@ -89,6 +99,14 @@ export const verbTableFileSchema = z
         if (!constructions.has(construction))
           at(`${verb.id}: construction "${construction}" is not declared.`);
       }
+      for (const [tense, row] of Object.entries(verb.glosses?.tenses ?? {})) {
+        if (!tenses.has(tense)) at(`${verb.id}: gloss of tense "${tense}" is not declared.`);
+        if (row.length !== file.persons.length)
+          at(`${verb.id}: gloss of tense "${tense}" needs one slot per person.`);
+      }
+      for (const form of Object.keys(verb.glosses?.forms ?? {})) {
+        if (!forms.has(form)) at(`${verb.id}: gloss of form "${form}" is not declared.`);
+      }
     }
   });
 export type VerbTableFile = z.infer<typeof verbTableFileSchema>;
@@ -129,7 +147,14 @@ const spokenResponse = { text: z.string(), pronunciation: z.string() };
 /** One verb in full: every tense row labelled with its person, ready to show. */
 export const verbResponseSchema = verbSummaryResponseSchema.extend({
   tableId: z.string(),
-  forms: z.array(z.object({ name: z.string(), translation: z.string(), ...spokenResponse })),
+  forms: z.array(
+    z.object({
+      name: z.string(),
+      translation: z.string(),
+      gloss: z.string().nullable(),
+      ...spokenResponse,
+    }),
+  ),
   tenses: z.array(
     z.object({
       id: z.string(),
@@ -140,6 +165,8 @@ export const verbResponseSchema = verbSummaryResponseSchema.extend({
           person: z.string(),
           text: z.string().nullable(),
           pronunciation: z.string().nullable(),
+          /** The Polish equivalent of this form ("ja robię"), when the verb has one. */
+          gloss: z.string().nullable(),
         }),
       ),
     }),

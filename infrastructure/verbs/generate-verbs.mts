@@ -12,6 +12,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { checkEngine } from "./check-engine.mts";
+import { glossForVerb } from "./gloss-pl.mts";
 import { conjugate, TENSES, type VerbSpec } from "./conjugate.mts";
 import { pronounce } from "./pronounce.mts";
 import {
@@ -51,8 +52,22 @@ function slug(inf: string): string {
   return `es-${inf.normalize("NFD").replace(/[̀-ͯ]/g, "")}`;
 }
 
+/** Polish equivalent of each Spanish form, when the verb has one (see gloss-pl.mts). */
+function glossOfEntry(spec: VerbSpec) {
+  const gloss = glossForVerb(spec.inf, spec.pl);
+  if (!gloss) return null;
+  const tenses: Record<string, (string | null)[]> = {};
+  for (const tense of TENSES) {
+    if (gloss.tenses[tense]) tenses[tense] = gloss.tenses[tense]!;
+  }
+  const forms: Record<string, string> = { gerundio: gloss.gerundio };
+  if (gloss.participio) forms.participio = gloss.participio;
+  return { tenses, forms };
+}
+
 function entry(spec: VerbSpec) {
   const c = conjugate(spec);
+  const glosses = glossOfEntry(spec);
   const tenses: Record<string, ([string, string] | null)[]> = {};
   for (const tense of TENSES) {
     const forms = c.tenses[tense];
@@ -78,6 +93,7 @@ function entry(spec: VerbSpec) {
     forms: { gerundio: pair(c.gerundio), participio: pair(c.participio) },
     tenses,
     ...(Object.keys(constructions).length > 0 ? { constructions } : {}),
+    ...(glosses ? { glosses } : {}),
   };
 }
 
