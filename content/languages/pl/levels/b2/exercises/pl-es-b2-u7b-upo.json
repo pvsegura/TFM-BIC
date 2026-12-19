@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-upo",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué es el UPO de ePUAP?",
+  "explanation": "Poświadczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El justificante oficial de recepción."
+      },
+      {
+        "id": "opt-b",
+        "text": "El número de tu documento de identidad."
+      },
+      {
+        "id": "opt-c",
+        "text": "La respuesta del ayuntamiento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-listen-request",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Lucía al final?",
+  "explanation": "Uprzejmie proszę o…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que se realice una inspección."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que cierren el pub para siempre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una indemnización."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

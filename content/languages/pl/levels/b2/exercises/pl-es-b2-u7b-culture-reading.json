@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-culture-reading",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué adjunta Lucía al escrito?",
+  "explanation": "Załączniki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una lista de firmas de los vecinos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Fotos del pub."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una grabación del ruido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

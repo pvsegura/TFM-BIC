@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-dotyczy",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Dotyczy: en un escrito?",
+  "explanation": "Encabezado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Asunto:"
+      },
+      {
+        "id": "opt-b",
+        "text": "Destinatario:"
+      },
+      {
+        "id": "opt-c",
+        "text": "Firma:"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

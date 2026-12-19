@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-w-celu",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "«Me dirigí al propietario a fin de solucionar el problema.» ¿Qué eliges?",
+  "explanation": "W celu + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwróciłam się do właściciela w celu rozwiązania problemu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zwróciłam się do właściciela w celu rozwiązać problem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zwróciłam się do właściciela w cel rozwiązanie problemu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

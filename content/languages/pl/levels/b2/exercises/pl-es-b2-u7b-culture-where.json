@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-culture-where",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "¿Cómo se puede presentar un escrito a la administración polaca?",
+  "explanation": "Kancelaria, ePUAP.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la oficina o por internet a través de ePUAP."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo en persona, haciendo cola."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo por teléfono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

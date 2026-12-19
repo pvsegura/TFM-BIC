@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7b-z-uwagi",
+  "lessonId": "pl-es-b2-unit-7-formal",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Formal: «Dado que la situación afecta a todo el edificio…»",
+  "explanation": "Causa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z uwagi na to, że sytuacja dotyczy całego budynku…"
+      },
+      {
+        "id": "opt-b",
+        "text": "Więc sytuacja dotyczy całego budynku…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ponadto sytuacja dotyczy całego budynku…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
