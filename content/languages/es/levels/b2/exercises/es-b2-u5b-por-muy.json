@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-por-muy",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Choćby był nie wiem jak drogi, kupię go.” Co wybierasz?",
+  "explanation": "Por muy + przymiotnik + que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por muy caro que sea, lo compraré."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por mucho caro que sea, lo compraré."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por muy que sea caro, lo compraré."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

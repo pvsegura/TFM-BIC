@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-listen-agent",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co w końcu proponuje agent?",
+  "explanation": "Déjame que hable…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porozmawiać z właścicielem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Obniżyć czynsz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pokazać inne mieszkanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

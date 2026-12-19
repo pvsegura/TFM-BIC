@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-y-eso-que",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Zdenerwowałam się, a przecież wszystko miałam przygotowane.” Co wybierasz?",
+  "explanation": "Y eso que + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me puse nerviosa, y eso que lo tenía todo preparado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me puse nerviosa, y eso que lo tuviera todo preparado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me puse nerviosa, eso y que lo tenía todo preparado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

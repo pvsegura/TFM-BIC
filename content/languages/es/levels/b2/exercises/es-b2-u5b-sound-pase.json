@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-sound-pase",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi pase lo que pase?",
+  "explanation": "Dwa szczyty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[PA-se-lo-ke-PA-se]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[pa-SE-lo-ke-pa-SE]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[pa-se-LO-ke-pa-se]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

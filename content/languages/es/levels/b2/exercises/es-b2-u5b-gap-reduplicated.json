@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-gap-reduplicated",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij podwójny subjuntivo: pasar, decir (ellos), costar.",
+  "explanation": "Ten sam czasownik dwa razy.",
+  "configuration": {
+    "text": "___ lo que pase, te llamo. Digan lo que ___, yo voy. Cueste lo que ___, lo conseguiré.",
+    "gaps": [
+      {
+        "accepted": ["Pase"]
+      },
+      {
+        "accepted": ["digan"]
+      },
+      {
+        "accepted": ["cueste"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

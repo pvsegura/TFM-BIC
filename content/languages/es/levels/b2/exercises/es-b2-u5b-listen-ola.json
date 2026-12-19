@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-listen-ola",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co odpowiada Ola?",
+  "explanation": "Por mucho que insista…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie zapłacą, choćby agent nie wiem jak nalegał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że zapłacą połowę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że poszukają innej agencji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

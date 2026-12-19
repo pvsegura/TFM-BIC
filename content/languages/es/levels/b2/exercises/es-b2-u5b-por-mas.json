@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-por-mas",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Choćbyś nie wiem jak szukał, nie znajdziesz go.” Co wybierasz?",
+  "explanation": "Por más que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por más que busques, no lo encontrarás."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por más que buscarás, no lo encontrarás."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por más busques, no lo encontrarás."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

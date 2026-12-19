@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-por-mucho",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Choćbyś nie wiem jak nalegał, nie pójdę.” Co wybierasz?",
+  "explanation": "Por mucho que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por mucho que insistas, no voy a ir."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por mucho que insistes, no voy a ir."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por muy que insistas, no voy a ir."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

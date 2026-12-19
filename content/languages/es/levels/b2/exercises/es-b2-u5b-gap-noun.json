@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-gap-noun",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formę mucho z uzgodnieniem: horas, dinero, vueltas.",
+  "explanation": "Mucho / mucha / muchos / muchas.",
+  "configuration": {
+    "text": "Por ___ horas que trabaje, no termina. Por ___ dinero que tenga, no es feliz. Por ___ vueltas que le des, es lo mismo.",
+    "gaps": [
+      {
+        "accepted": ["muchas"]
+      },
+      {
+        "accepted": ["mucho"]
+      },
+      {
+        "accepted": ["muchas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

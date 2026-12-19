@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-de-parte",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Jak powiesz „Prawo jest po twojej stronie”?",
+  "explanation": "Estar de parte de…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La ley está de tu parte."
+      },
+      {
+        "id": "opt-b",
+        "text": "La ley es a tu lado."
+      },
+      {
+        "id": "opt-c",
+        "text": "La ley está por tu parte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

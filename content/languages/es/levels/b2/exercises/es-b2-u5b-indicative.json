@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-indicative",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Szukasz teraz i nic nie znajdujesz. „Choć szukam i szukam, nic nie znajduję.” Co wybierasz?",
+  "explanation": "To, co już się dzieje: indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por más que busco, no encuentro nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por más que busque, no encuentro nada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por más que buscaré, no encuentro nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

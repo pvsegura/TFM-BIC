@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-listen-fee",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce agent od Marty?",
+  "explanation": "Los honorarios…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Opłaty dla agencji w wysokości jednego czynszu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzech miesięcy kaucji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Podpisu bez czytania umowy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

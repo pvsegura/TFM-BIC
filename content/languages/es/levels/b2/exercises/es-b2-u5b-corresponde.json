@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5b-corresponde",
+  "lessonId": "es-b2-unit-5-insistence",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Ese pago no nos corresponde?",
+  "explanation": "Corresponder.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta opłata to nie nasz obowiązek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta opłata nam się podoba."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tej opłaty nie rozumiemy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
