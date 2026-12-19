@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8a-write-reply",
+  "lessonId": "es-b2-unit-8-idioms",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Odpisz przyjaciółce na wiadomość o problemach w pracy: współczujesz i proponujesz pomoc, z trzema zwrotami.",
+  "explanation": "Sprawdź: estar hasta las narices, echar una mano, no pegar ojo, gato encerrado; rejestr potoczny.",
+  "configuration": {
+    "modelAnswer": "¡Qué fuerte! Entiendo que estés hasta las narices: con un jefe así cualquiera no pega ojo. Yo creo que hay gato encerrado, porque antes no se portaba así. Si quieres, el sábado quedamos y te echo una mano con el currículum. ¡Ánimo, que tú vales mucho!",
+    "checklist": ["reacción", "hasta las narices", "gato encerrado", "echar una mano"],
+    "minWords": 35,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8a-listen-bike",
+  "lessonId": "es-b2-unit-8-idioms",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co kupił szwagier Carlosa?",
+  "explanation": "Sábado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Drogi motor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nowy samochód."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rower dla dziecka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

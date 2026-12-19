@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8a-listen-gaffe",
+  "lessonId": "es-b2-unit-8-idioms",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką gafę popełnił Carlos?",
+  "explanation": "Delante de su madre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zapytał przy mamie, ile szwagier płaci miesięcznie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przewrócił motor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zapomniał o urodzinach mamy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
