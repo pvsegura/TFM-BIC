@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-urzad",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Dónde se registra en Polonia alguien que busca trabajo?",
+  "explanation": "Urząd…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En el urząd pracy."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el urząd skarbowy."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el urząd stanu cywilnego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

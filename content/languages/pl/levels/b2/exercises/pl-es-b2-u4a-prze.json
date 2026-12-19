@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-prze",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«Trabajé cinco años en esa empresa» (mujer). ¿Qué eliges?",
+  "explanation": "Prze- + periodo en acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przepracowałam w tej firmie pięć lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przepracowałam w tej firmie od pięciu lat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Popracowałam w tej firmie pięć lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

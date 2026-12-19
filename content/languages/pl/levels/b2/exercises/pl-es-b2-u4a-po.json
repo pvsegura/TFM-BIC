@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-po",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Voy a leer un rato antes de dormir.» ¿Qué eliges?",
+  "explanation": "Po-: un rato.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poczytam trochę przed snem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przeczytam trochę przed snem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Naczytam się trochę przed snem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

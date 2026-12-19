@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-listen-interview",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pasó en la segunda entrevista?",
+  "explanation": "Rozgadaliśmy się…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se pusieron a hablar de fútbol y pasaron media hora hablando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le ofrecieron prácticas sin sueldo."
+      },
+      {
+        "id": "opt-c",
+        "text": "No vino nadie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

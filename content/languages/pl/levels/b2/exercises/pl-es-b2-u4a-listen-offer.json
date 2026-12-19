@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-listen-offer",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué noticia tiene Lucía para Kasia?",
+  "explanation": "Moja firma od kilku tygodni…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Su empresa lleva semanas buscando traductores."
+      },
+      {
+        "id": "opt-b",
+        "text": "Su empresa cierra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un vecino alquila un piso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

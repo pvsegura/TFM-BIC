@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-sound-stress",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en przepracowałam?",
+  "explanation": "El prefijo no se acentúa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "prze-pra-co-WA-łam"
+      },
+      {
+        "id": "opt-b",
+        "text": "PRZE-pra-co-wa-łam"
+      },
+      {
+        "id": "opt-c",
+        "text": "prze-PRA-co-wa-łam"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

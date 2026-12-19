@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-listen-cvs",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuántas empresas la han llamado?",
+  "explanation": "Zadzwonili tylko…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo dos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más de cincuenta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ninguna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

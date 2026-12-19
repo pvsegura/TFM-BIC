@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-listen-search",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿desde cuándo busca trabajo Kasia?",
+  "explanation": "Od czterech miesięcy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Desde hace cuatro meses."
+      },
+      {
+        "id": "opt-b",
+        "text": "Desde hace dos semanas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desde hace un año."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-sound-roz",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena el principio de rozpłakać?",
+  "explanation": "Z antes de consonante sorda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[ros-], la z se ensordece"
+      },
+      {
+        "id": "opt-b",
+        "text": "[roz-], con z sonora"
+      },
+      {
+        "id": "opt-c",
+        "text": "[rosh-], como sh"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

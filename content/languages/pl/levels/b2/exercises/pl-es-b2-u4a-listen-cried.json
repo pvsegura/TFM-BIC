@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-listen-cried",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasó a Kasia ayer?",
+  "explanation": "Rozpłakałam się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se echó a llorar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se puso enferma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se enamoró."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

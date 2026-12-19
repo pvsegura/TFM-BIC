@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-od-nie",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Llevo un mes sin fumar.» ¿Qué eliges?",
+  "explanation": "Od… nie…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od miesiąca nie palę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od miesiąca bez palę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Miesiąc temu nie palę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

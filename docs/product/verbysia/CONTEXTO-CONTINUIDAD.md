@@ -548,7 +548,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     malagueña en Gdansk), 36 / 36, scripts `b2-unit-1b.mjs` y `pl-es-b2-unit-1b.mjs`.
   - FOTOS DE B2: el propietario decidió (2026-12-19) hacerlas todas al final de B2. Las lecciones van sin bloque de
     imagen y los prompts quedan en planImages de los scripts es (plan.json). Pendientes: `b2-u1-sobremesa.png` (1A),
-    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), compartidas por los dos cursos.
+    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), `b2-u4-terrace.png` (4A), compartidas por los dos cursos.
   - Unidad 2A en los dos: `es-b2-unit-2-requests` (order 20, draft; Ola cuenta a Marta la llamada de Valencia: le dan
     el trabajo; correlación de tiempos pidió / quería / recomendó que + imp. subj., decir que + indicativo (información)
     frente a + subjuntivo (orden), te pido que + presente; preaviso, empadronarse, Ruzafa) y
@@ -580,7 +580,14 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     scripts `b2-unit-3b.mjs` y `pl-es-b2-unit-3b.mjs`. Foto pendiente: `b2-u3-esmorzaret.png`, compartida.
   - Repaso B2 1–3 (24 + 24, fase review, con los ejercicios de la 3B): `b2-review-1-3.mjs` (start 1000) y
     `pl-es-b2-review-1-3.mjs` (start 9900).
-  - Siguiente: unidad 4A «Llevo meses buscando — procesos» (perífrasis llevar / andar / ir + gerundio; pl: prefijos
+  - Unidad 4A en los dos: `es-b2-unit-4-processes` (order 40, draft; Marta visita a Ola en Valencia y duerme en el
+    sofá; lleva cuatro meses buscando trabajo; llevar + gerundio, llevar sin + infinitivo, llevar + participio con
+    concordancia, ir / andar / acabar + gerundio, desde hace; currículo, prácticas, enchufe, paro / SEPE) y
+    `pl-es-b2-unit-4-processes` (order 1040, published; Kasia visita a Lucía en Varsovia; od + genitivo + presente,
+    prefijos po-, prze-, wy- się, na- się, roz- się, za-, do-; mieć plecy, urząd pracy, klauzula RODO), 36 / 36,
+    scripts `b2-unit-4a.mjs` y `pl-es-b2-unit-4a.mjs`. Foto pendiente: `b2-u4-terrace.png`, compartida.
+  - Siguiente: unidad 4B «Me eché a reír — reacciones» (ponerse a, echarse a, estar a punto de, tener + participio;
+    pl: verbos de movimiento con prefijo).
     con matiz za-, roz-, po-, prze-, wy-).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).

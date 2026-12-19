@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u4a-od",
+  "lessonId": "pl-es-b2-unit-4-processes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Llevo tres años aprendiendo español.» ¿Qué eliges?",
+  "explanation": "Od + genitivo + presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uczę się hiszpańskiego od trzech lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uczyłem się hiszpańskiego od trzech lat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uczę się hiszpańskiego przez trzy lata temu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
