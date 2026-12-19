@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-o-sea",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie używa o sea do wyjaśnienia?",
+  "explanation": "Czyli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No tengo coche, o sea, que voy en bus."
+      },
+      {
+        "id": "opt-b",
+        "text": "O sea, ¡hola!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Me gusta o sea el café."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

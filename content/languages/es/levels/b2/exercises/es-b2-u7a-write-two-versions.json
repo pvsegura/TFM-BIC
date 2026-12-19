@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-write-two-versions",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Opowiedz o tym samym problemie dwa razy: najpierw przyjacielowi (potocznie), potem szefowi (neutralnie).",
+  "explanation": "Sprawdź: w pierwszej wersji słowa potoczne i wypełniacze, w drugiej usted albo neutralne tú, pełne formy i brak potocznych słów.",
+  "configuration": {
+    "modelAnswer": "A un amigo: «Tío, es que estoy hecho polvo. El ordenador se ha roto otra vez y he currado hasta las diez. ¡Qué rollo!». Al jefe: «Buenos días, Andrés. Te escribo porque el ordenador ha vuelto a estropearse y ayer tuve que trabajar hasta las diez para terminar el informe. ¿Podríamos pedir uno nuevo? Gracias».",
+    "checklist": ["versión coloquial", "muletillas", "versión neutra", "sin coloquialismos"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}

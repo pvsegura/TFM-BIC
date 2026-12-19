@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-listen-report",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Andrés myślał o raporcie Daniego?",
+  "explanation": "Estaba flipando.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Był pod wielkim wrażeniem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Był zły."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeszcze go nie przeczytał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

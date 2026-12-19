@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-tutear",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Jak powiesz komuś, że może mówić do ciebie na ty?",
+  "explanation": "Tutear.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Puedes tutearme."
+      },
+      {
+        "id": "opt-b",
+        "text": "Puedes usted tú."
+      },
+      {
+        "id": "opt-c",
+        "text": "Háblame de usted."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

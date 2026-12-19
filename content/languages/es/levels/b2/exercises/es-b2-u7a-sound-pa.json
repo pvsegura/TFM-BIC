@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-sound-pa",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak w szybkiej mowie brzmi Voy para casa?",
+  "explanation": "Skrót.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[boi-pa-KA-sa]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[boi-pa-ra-KA-sa], zawsze pełne"
+      },
+      {
+        "id": "opt-c",
+        "text": "[boi-KA-sa], bez para"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

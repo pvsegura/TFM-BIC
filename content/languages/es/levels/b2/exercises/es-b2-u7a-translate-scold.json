@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-translate-scold",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku potocznie: Szef mnie zrugał.",
+  "explanation": "Echar la bronca.",
+  "configuration": {
+    "acceptedAnswers": [
+      "El jefe me echó la bronca.",
+      "El jefe me ha echado la bronca.",
+      "Mi jefe me echó la bronca.",
+      "Mi jefe me ha echado la bronca."
+    ],
+    "caseSensitive": false
+  }
+}

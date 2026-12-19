@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-listen-invite",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Dani stawia piwo?",
+  "explanation": "Hoy he cobrado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo dziś dostał wypłatę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo ma urodziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo skończył staż."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

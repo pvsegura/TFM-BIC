@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-hecho-polvo",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Estoy hecho polvo?",
+  "explanation": "Proch.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem padnięty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem brudny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem chory na alergię."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

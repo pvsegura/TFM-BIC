@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-es-que",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Spóźniłaś się i tłumaczysz się koledze. Co mówisz?",
+  "explanation": "Wymówka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Perdona, es que había mucho tráfico."
+      },
+      {
+        "id": "opt-b",
+        "text": "Perdona, o sea había mucho tráfico."
+      },
+      {
+        "id": "opt-c",
+        "text": "Perdona, pues había mucho tráfico, ¿no?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

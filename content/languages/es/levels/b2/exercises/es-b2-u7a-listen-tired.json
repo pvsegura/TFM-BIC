@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-listen-tired",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Marta chce wypić tylko jedno piwo?",
+  "explanation": "Estoy hecha polvo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo jest bardzo zmęczona po tygodniu pracy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jutro pracuje."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo nie lubi piwa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

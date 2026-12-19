@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-write-message",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz potoczną wiadomość do przyjaciela o swoim tygodniu i zaproponuj wyjście.",
+  "explanation": "Sprawdź: currar, estar hecho polvo, ser un rollo, flipar, molar, ¿quedamos?, me apunto, dwa wypełniacze (o sea, es que, ¿sabes?).",
+  "configuration": {
+    "modelAnswer": "¡Hola, tía! ¿Qué tal? Yo estoy hecha polvo. Esta semana he currado un montón, ¿sabes? La reunión del martes fue un rollo, pero el jefe me felicitó y flipé. O sea, que estoy contenta. ¿Quedamos el sábado? Hay un concierto en la playa y me mola un montón el grupo. Es gratis, así que no necesitas pasta. ¡Va a ser una pasada! Dime algo. Besos, Marta",
+    "checklist": [
+      "estar hecho polvo / currar",
+      "ser un rollo / flipar",
+      "molar / una pasada",
+      "o sea / es que / ¿sabes?"
+    ],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

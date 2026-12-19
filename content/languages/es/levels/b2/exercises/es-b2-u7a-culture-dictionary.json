@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-culture-dictionary",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co zrobił Dani dla Marty?",
+  "explanation": "Una servilleta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Napisał jej słowniczek na serwetce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kupił jej słownik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wysłał jej listę słów mailem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

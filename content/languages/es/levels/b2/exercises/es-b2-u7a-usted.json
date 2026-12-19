@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-usted",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Idziesz pierwszy raz do lekarza, starszego pana. Jak zaczynasz?",
+  "explanation": "Rejestr.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Buenos días, doctor. ¿Puedo hacerle una pregunta?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué pasa, tío? ¿Te puedo preguntar algo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Oye, doctor, mola tu consulta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

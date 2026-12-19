@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-gap-colloquial",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij słowem potocznym: currar, pasta, flipar (pretérito indefinido, yo).",
+  "explanation": "Słownictwo z jednostki.",
+  "configuration": {
+    "text": "Mañana no puedo salir, tengo que ___. No tengo ___ para el concierto. Cuando vi el precio, ___.",
+    "gaps": [
+      {
+        "accepted": ["currar"]
+      },
+      {
+        "accepted": ["pasta"]
+      },
+      {
+        "accepted": ["flipé"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

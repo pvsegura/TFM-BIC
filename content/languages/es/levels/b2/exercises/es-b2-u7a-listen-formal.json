@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7a-listen-formal",
+  "lessonId": "es-b2-unit-7-colloquial",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Dani mówi o hiszpańskim Marty?",
+  "explanation": "Muy formal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że mówi bardzo dobrze, ale zbyt formalnie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że ma silny akcent."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że mówi za szybko."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
