@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-listen-forecast",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest prognoza na sobotę?",
+  "explanation": "La previsión…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Deszcz rano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Słońce przez cały dzień."
+      },
+      {
+        "id": "opt-c",
+        "text": "Silny wiatr wieczorem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

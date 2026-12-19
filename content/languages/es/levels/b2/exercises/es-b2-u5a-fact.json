@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-fact",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Wiesz, że jest zimno, i to jest nowa informacja. „Chociaż jest zimno, idziemy na plażę.” Co wybierasz?",
+  "explanation": "Fakt: indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aunque hace frío, vamos a la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aunque haga frío, vamos a la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aunque hiciera frío, vamos a la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

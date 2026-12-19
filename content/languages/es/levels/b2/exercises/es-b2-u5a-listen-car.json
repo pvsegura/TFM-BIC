@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-listen-car",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki problem ma Nuria?",
+  "explanation": "Lo malo es que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ma samochód tylko do szóstej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie lubi paelli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Musi pracować w sobotę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

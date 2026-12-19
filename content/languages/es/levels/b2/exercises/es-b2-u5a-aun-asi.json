@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-aun-asi",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawnie zapisane?",
+  "explanation": "Mimo to.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es caro; aun así, lo compro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es caro; aún así, lo compro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es caro; aún asi, lo compro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-listen-paella",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co według Nurii jest w prawdziwej paelli?",
+  "explanation": "Pollo, conejo…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kurczak, królik i zielona fasolka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chorizo i krewetki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ryba i małże."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

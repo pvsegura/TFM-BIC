@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-possible",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Nie wiesz, czy jutro będzie padać. „Nawet jeśli będzie padać, pojedziemy.” Co wybierasz?",
+  "explanation": "Możliwość: presente de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aunque llueva, iremos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aunque lloverá, iremos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aunque llueve, iremos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

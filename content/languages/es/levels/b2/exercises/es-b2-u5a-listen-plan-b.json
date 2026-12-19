@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-listen-plan-b",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zrobią, jeśli będzie padać cały dzień?",
+  "explanation": "Nos quedamos…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zostaną w restauracji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wrócą do Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pójdą do muzeum."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

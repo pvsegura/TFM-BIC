@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-translate-unreal",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Nawet gdyby mi zapłacili, nie pracowałabym w niedzielę.",
+  "explanation": "Aunque + imperfecto de subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Aunque me pagaran, no trabajaría el domingo.",
+      "Aunque me pagaran, no trabajaría los domingos.",
+      "Aunque me pagasen, no trabajaría el domingo."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-a-pesar-de",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Mimo deszczu poszliśmy na spacer.” Co wybierasz?",
+  "explanation": "A pesar de + rzeczownik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A pesar de la lluvia, fuimos a pasear."
+      },
+      {
+        "id": "opt-b",
+        "text": "A pesar la lluvia, fuimos a pasear."
+      },
+      {
+        "id": "opt-c",
+        "text": "A pesar de que la lluvia, fuimos a pasear."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-puente",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Święto wypada w czwartek. Co znaczy Hacemos puente?",
+  "explanation": "Most.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bierzemy wolny piątek i mamy długi weekend."
+      },
+      {
+        "id": "opt-b",
+        "text": "Budujemy most."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracujemy w czwartek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-sound-melody",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi melodia w Aunque llueva, yo voy?",
+  "explanation": "Dwie części.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Głos wznosi się na końcu pierwszej części i opada na końcu drugiej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Głos opada w obu częściach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Głos wznosi się na końcu zdania."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

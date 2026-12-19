@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-ojo",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Ostrzegasz kolegę przed kieszonkowcami. Co mówisz?",
+  "explanation": "Oko.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Ojo con la cartera!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Menos mal la cartera!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Anda la cartera!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

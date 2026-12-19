@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-write-message",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz wiadomość do przyjaciółki, która nie chce iść na koncert z powodu pogody. Przekonaj ją.",
+  "explanation": "Sprawdź: aunque + subjuntivo (nawet jeśli), aunque + indicativo (fakt), a pesar de, aun así; ton nieformalny.",
+  "configuration": {
+    "modelAnswer": "¡Hola, Nuria! Ya sé que dicen que va a llover el viernes, pero aunque llueva, el concierto es en un pabellón cubierto. Aunque las entradas son caras, las tengo yo, así que tú no pagas nada. A pesar de que el pabellón está un poco lejos, hay metro hasta la puerta. Aun así, si no te apetece, dímelo. Pero aunque me ofrecieran un viaje a París, yo preferiría ir contigo. ¡Anímate! Ola",
+    "checklist": ["aunque + subjuntivo", "aunque + indicativo", "a pesar de que", "aun así"],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

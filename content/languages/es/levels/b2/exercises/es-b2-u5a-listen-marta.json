@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-listen-marta",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co postanawia Marta?",
+  "explanation": "Aunque llueva…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pojechać nad Albuferę nawet w deszczu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostać w domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przełożyć wycieczkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-a-pesar-inf",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Mimo że tu mieszkam (ja), nie znam tej ulicy.” Która forma jest poprawna?",
+  "explanation": "A pesar de + bezokolicznik (ten sam podmiot).",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A pesar de vivir aquí, no conozco esta calle."
+      },
+      {
+        "id": "opt-b",
+        "text": "A pesar de vivo aquí, no conozco esta calle."
+      },
+      {
+        "id": "opt-c",
+        "text": "A pesar que viva aquí, no conozco esta calle."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-match-meaning",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "matching",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Połącz zdanie z jego znaczeniem.",
+  "explanation": "Fakt, możliwość, nierealne.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Aunque está cansado, trabaja.",
+        "right": "Jest zmęczony (wiem to), ale pracuje."
+      },
+      {
+        "left": "Aunque esté cansado, trabajará.",
+        "right": "Może będzie zmęczony, i tak będzie pracował."
+      },
+      {
+        "left": "Aunque estuviera cansado, no lo diría.",
+        "right": "Nawet gdyby był zmęczony, nie powiedziałby."
+      },
+      {
+        "left": "A pesar del cansancio, trabaja.",
+        "right": "Mimo zmęczenia pracuje."
+      }
+    ]
+  }
+}

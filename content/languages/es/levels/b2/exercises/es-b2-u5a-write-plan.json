@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-write-plan",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Zaplanuj wycieczkę mimo przeszkód (pogoda, pieniądze, czas): co jest faktem, co może się stać i co zrobisz mimo wszystko.",
+  "explanation": "Sprawdź: aunque + indicativo (fakt), aunque + presente de subjuntivo (możliwość), aunque + imperfecto de subjuntivo (nierealne), a pesar de, aun así.",
+  "configuration": {
+    "modelAnswer": "Este puente queremos ir a Granada. Aunque los billetes de tren son caros, ya los hemos comprado. La previsión dice que hará frío, pero aunque llueva, pienso subir a la Alhambra. A pesar de que solo tenemos tres días, queremos ver también el Albaicín. Lo malo es que todos los hoteles están llenos; aun así, hemos encontrado un piso pequeño. Aunque fuera más caro, no cambiaría este viaje por nada.",
+    "checklist": [
+      "aunque + indicativo",
+      "aunque + presente de subjuntivo",
+      "aunque + imperfecto",
+      "a pesar de / aun así"
+    ],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

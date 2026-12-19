@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u5a-unreal",
+  "lessonId": "es-b2-unit-5-concessions",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Nawet gdybym miała czas, nie poszłabym tam.” Co wybierasz?",
+  "explanation": "Nierealne: imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aunque tuviera tiempo, no iría."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aunque tenga tiempo, no iría."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aunque tendría tiempo, no iría."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
