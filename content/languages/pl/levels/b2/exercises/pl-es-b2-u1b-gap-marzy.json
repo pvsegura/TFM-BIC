@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-gap-marzy",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la forma correcta: marzy, marzę, marzyła.",
+  "explanation": "Dos construcciones.",
+  "configuration": {
+    "text": "___ o domu nad morzem. ___ mi się dom w górach. Kiedyś ___ mi się podróż do Japonii.",
+    "gaps": [
+      {
+        "accepted": ["Marzę"]
+      },
+      {
+        "accepted": ["Marzy"]
+      },
+      {
+        "accepted": ["marzyła"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

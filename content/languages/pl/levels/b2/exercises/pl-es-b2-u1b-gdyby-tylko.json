@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-gdyby-tylko",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "«¡Ojalá no lloviera!» ¿Qué eliges?",
+  "explanation": "Gdyby tylko + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdyby tylko nie padało!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdyby tylko nie pada!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdyby tylko nie padałoby!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

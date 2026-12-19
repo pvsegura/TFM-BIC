@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-zeby",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "«Me gustaría que mis padres vivieran más cerca» (mujer). ¿Qué eliges?",
+  "explanation": "Chciałabym, żeby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chciałabym, żeby rodzice mieszkali bliżej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chciałabym, że rodzice mieszkają bliżej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chciałabym, żeby rodzice mieszkają bliżej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

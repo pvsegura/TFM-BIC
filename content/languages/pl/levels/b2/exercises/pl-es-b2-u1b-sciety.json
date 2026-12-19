@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-sciety",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa marzenie ściętej głowy?",
+  "explanation": "Un sueño que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un sueño imposible."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una pesadilla."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un sueño muy bonito."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

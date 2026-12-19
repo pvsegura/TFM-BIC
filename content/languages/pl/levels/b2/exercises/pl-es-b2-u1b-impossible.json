@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-impossible",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Es lunes. «Ojalá fuera viernes.» ¿Qué eliges?",
+  "explanation": "Imposible: szkoda, że.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szkoda, że to nie piątek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oby był piątek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szkoda, że to nie byłby piątek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

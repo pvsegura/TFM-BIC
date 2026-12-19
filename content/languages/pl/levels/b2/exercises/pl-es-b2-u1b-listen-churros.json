@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-listen-churros",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le promete Lucía a Tomek si se va?",
+  "explanation": "Nauczyłabym cię…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Enseñarle a hacer churros."
+      },
+      {
+        "id": "opt-b",
+        "text": "Volver cada semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dejarle su mesa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-culture-reverse",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué lista escribiría Carmen si viviera en Málaga?",
+  "explanation": "Odwrotną listę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La contraria: nieve en enero, pierogi en cada esquina."
+      },
+      {
+        "id": "opt-b",
+        "text": "La misma lista."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ninguna, sería feliz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

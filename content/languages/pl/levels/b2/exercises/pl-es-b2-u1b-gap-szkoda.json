@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-gap-szkoda",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el indicativo: być (ty, presente), mieć (yo, presente), mieszkać (nosotros, presente).",
+  "explanation": "Szkoda, że + indicativo.",
+  "configuration": {
+    "text": "Szkoda, że cię tu nie ___. Szkoda, że nie ___ więcej urlopu. Szkoda, że nie ___ nad morzem.",
+    "gaps": [
+      {
+        "accepted": ["ma"]
+      },
+      {
+        "accepted": ["mam"]
+      },
+      {
+        "accepted": ["mieszkamy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

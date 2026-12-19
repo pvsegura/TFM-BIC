@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-listen-parents",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué le gustaría a Lucía que sus padres hablaran polaco?",
+  "explanation": "Żeby mogli mnie sami odwiedzać…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para que pudieran visitarla solos sin perderse."
+      },
+      {
+        "id": "opt-b",
+        "text": "Para hablar con Tomek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para trabajar en Polonia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

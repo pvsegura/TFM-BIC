@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-possible",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Ojalá me llamen esta semana.» (es posible) ¿Qué eliges?",
+  "explanation": "Posible: oby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Oby zadzwonili w tym tygodniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oby zadzwonią w tym tygodniu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szkoda, że nie dzwonią w tym tygodniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

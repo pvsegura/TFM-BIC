@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-culture-sunday",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué le pasa a Carmen los domingos por la mañana?",
+  "explanation": "Gdyby tylko sklepy były otwarte…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se encuentra las tiendas cerradas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se pierde en Gdansk."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabaja en una tienda."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

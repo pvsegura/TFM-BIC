@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-listen-office",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿con qué sueña Tomek?",
+  "explanation": "Marzy mi się…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con una oficina en la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con trabajar desde casa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con mudarse a Valencia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

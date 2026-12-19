@@ -539,8 +539,17 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     marcar pl b2 como available. Cuando haya 4 lecciones pl B2 (1A, 1B, 2A, 2B): pasar status a published en sus
     scripts y lecciones, poner b2 "available" en content/languages/pl/language.json y actualizar ese test
     (A1-B2 available, C1-C2 planned).
-    SIN bloque de imagen hasta que llegue `b2-u1-sobremesa.png` (prompt en b2-unit-1a.mjs), compartida por los dos cursos.
-  - Siguiente: unidad 1B «Ojalá pudiera — deseos imposibles» (pl: oby, żeby tylko, szkoda, że).
+    Sin bloque de imagen: las fotos de B2 se hacen al final (ver abajo).
+  - Unidad 1B en los dos: `es-b2-unit-1-wishes` (order 15, draft; lunes de lluvia en la agencia, Ola espera la
+    respuesta de Valencia; ojalá + presente / imperfecto de subjuntivo, me gustaría / preferiría / sería genial que +
+    imp. subj. frente a infinitivo, ¡quién pudiera!, lo + adjetivo; lectura de Ewa, polaca en Sevilla) y
+    `pl-es-b2-unit-1-wishes` (order 1015, draft; Lucía y Tomek en la oficina de Cracovia; oby frente a szkoda, że y
+    gdyby tylko / gdyby tak, chciałbym, żeby, marzy mi się + nominativo, marzenie ściętej głowy; lectura de Carmen,
+    malagueña en Gdansk), 36 / 36, scripts `b2-unit-1b.mjs` y `pl-es-b2-unit-1b.mjs`.
+  - FOTOS DE B2: el propietario decidió (2026-12-19) hacerlas todas al final de B2. Las lecciones van sin bloque de
+    imagen y los prompts quedan en planImages de los scripts es (plan.json). Pendientes: `b2-u1-sobremesa.png` (1A),
+    `b2-u1-monday.png` (1B), ambas compartidas por los dos cursos.
+  - Siguiente: unidad 2A «Me pidió que fuera — transmitir peticiones» (pl: żeby con otro sujeto, kazać, prosić).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

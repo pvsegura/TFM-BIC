@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-listen-answer",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo tendrá Lucía noticias de Varsovia?",
+  "explanation": "Odezwą się…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Esta semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dentro de un mes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

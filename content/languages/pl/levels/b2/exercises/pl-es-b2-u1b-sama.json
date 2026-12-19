@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-sama",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué expresa Sama bym chciała?",
+  "explanation": "Ironía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "«Ya me gustaría a mí»."
+      },
+      {
+        "id": "opt-b",
+        "text": "«Lo quiero hacer sola»."
+      },
+      {
+        "id": "opt-c",
+        "text": "«No quiero nada»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

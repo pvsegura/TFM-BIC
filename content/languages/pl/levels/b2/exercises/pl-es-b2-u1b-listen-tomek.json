@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-listen-tomek",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué desea Tomek al principio?",
+  "explanation": "Co za poniedziałek!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que fuera viernes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que dejara de llover."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un aumento de sueldo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

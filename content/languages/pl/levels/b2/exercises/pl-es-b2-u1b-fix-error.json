@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u1b-fix-error",
+  "lessonId": "pl-es-b2-unit-1-wishes",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Corrige el error: Oby jutro będzie ładna pogoda.",
+  "explanation": "Oby + pasado.",
+  "configuration": {
+    "acceptedAnswers": ["Oby jutro była ładna pogoda."],
+    "caseSensitive": false
+  }
+}
