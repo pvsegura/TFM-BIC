@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-piedra",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Me quedé de piedra?",
+  "explanation": "Kamień.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zamurowało mnie, osłupiałem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostałem w domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zrobiłem się twardy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

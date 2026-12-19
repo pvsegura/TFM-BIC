@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-gap-perfect",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w pretérito perfecto: volverse (tú), convertirse (ella), quedarse (yo).",
+  "explanation": "Has / ha / he + participio.",
+  "configuration": {
+    "text": "Te has ___ muy valenciana. Se ha ___ en una estrella. Me he ___ de piedra.",
+    "gaps": [
+      {
+        "accepted": ["vuelto"]
+      },
+      {
+        "accepted": ["convertido"]
+      },
+      {
+        "accepted": ["quedado"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

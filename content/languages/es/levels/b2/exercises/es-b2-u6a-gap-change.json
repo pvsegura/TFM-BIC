@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-gap-change",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w pretérito indefinido (él / ella): ponerse, hacerse, quedarse.",
+  "explanation": "Puso, hizo, quedó.",
+  "configuration": {
+    "text": "Al oír la noticia, se ___ pálido. Estudió mucho y se ___ abogada. Cuando vio el precio, se ___ con la boca abierta.",
+    "gaps": [
+      {
+        "accepted": ["puso"]
+      },
+      {
+        "accepted": ["hizo"]
+      },
+      {
+        "accepted": ["quedó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

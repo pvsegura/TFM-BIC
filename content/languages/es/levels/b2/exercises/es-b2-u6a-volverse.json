@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-volverse",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "„Od kiedy jest szefem, zrobił się bardzo arogancki.” Co wybierasz?",
+  "explanation": "Charakter.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Desde que es jefe, se ha vuelto muy arrogante."
+      },
+      {
+        "id": "opt-b",
+        "text": "Desde que es jefe, se ha puesto muy arrogante."
+      },
+      {
+        "id": "opt-c",
+        "text": "Desde que es jefe, se ha quedado muy arrogante."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

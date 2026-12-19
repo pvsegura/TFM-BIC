@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-sound-hizo",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi hizo w Hiszpanii?",
+  "explanation": "H nieme.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[I-θo], z h niemym i z jak angielskie th"
+      },
+      {
+        "id": "opt-b",
+        "text": "[HI-zo], z polskim h"
+      },
+      {
+        "id": "opt-c",
+        "text": "[i-ZO], z akcentem na końcu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

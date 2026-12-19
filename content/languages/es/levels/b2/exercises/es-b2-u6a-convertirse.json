@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-convertirse",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Mała wioska stała się popularnym kurortem.” Co wybierasz?",
+  "explanation": "Convertirse + en + rzeczownik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El pequeño pueblo se convirtió en un destino turístico."
+      },
+      {
+        "id": "opt-b",
+        "text": "El pequeño pueblo se convirtió un destino turístico."
+      },
+      {
+        "id": "opt-c",
+        "text": "El pequeño pueblo se volvió en un destino turístico."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

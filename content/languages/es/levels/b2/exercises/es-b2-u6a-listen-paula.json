@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-listen-paula",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co stało się z Paulą?",
+  "explanation": "Se ha convertido en…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Stała się influencerką kulinarną."
+      },
+      {
+        "id": "opt-b",
+        "text": "Została kucharką w restauracji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wyjechała za granicę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

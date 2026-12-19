@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-llegar",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Zaczynał jako kelner, a w końcu został właścicielem restauracji.” Co wybierasz?",
+  "explanation": "Długa droga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Empezó de camarero y llegó a ser dueño del restaurante."
+      },
+      {
+        "id": "opt-b",
+        "text": "Empezó de camarero y se puso dueño del restaurante."
+      },
+      {
+        "id": "opt-c",
+        "text": "Empezó de camarero y se quedó dueño del restaurante."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

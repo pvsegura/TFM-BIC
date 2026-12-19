@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-quedarse",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Fabryka się zamknęła i mój wujek stracił pracę.” Co wybierasz?",
+  "explanation": "Skutek wydarzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cerraron la fábrica y mi tío se quedó sin trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cerraron la fábrica y mi tío se hizo sin trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cerraron la fábrica y mi tío se volvió sin trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

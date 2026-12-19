@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6a-que-fue",
+  "lessonId": "es-b2-unit-6-changes",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Spotykasz dawną koleżankę i pytasz o wspólnego znajomego, Pabla. Co mówisz?",
+  "explanation": "Co się z nim stało?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué fue de Pablo?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué era Pablo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué ha hecho Pablo de?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
