@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-posluchac",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "«No le hice caso a ella.» ¿Qué eliges?",
+  "explanation": "Posłuchać + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie posłuchałam jej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie posłuchałam ją."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie posłuchałam jej się."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

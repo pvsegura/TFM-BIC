@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-listen-photos",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Lucía no vio el pub?",
+  "explanation": "Zdjęcia były…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las fotos solo mostraban el salón y el balcón."
+      },
+      {
+        "id": "opt-b",
+        "text": "El pub abrió después."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vio el piso de día."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

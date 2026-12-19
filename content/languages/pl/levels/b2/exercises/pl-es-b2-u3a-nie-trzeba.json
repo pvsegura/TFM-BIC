@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-nie-trzeba",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Te regalan algo caro. «¡No hacía falta!» ¿Qué dices?",
+  "explanation": "Nie trzeba było.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie trzeba było!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie powinienem był!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żałuję!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

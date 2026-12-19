@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-zaluje",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Me arrepiento de no haber visto el piso» (mujer). ¿Qué eliges?",
+  "explanation": "Żałuję, że + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żałuję, że nie obejrzałam mieszkania."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żałuję, że nie obejrzałabym mieszkania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żałuję, żeby nie obejrzeć mieszkania."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-culture-end",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cómo terminó la historia del pub?",
+  "explanation": "Razem napisaliśmy…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Escribieron al administrador y ahora hay silencio después de las 22."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cerraron el pub."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ella se mudó."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

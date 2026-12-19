@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-powinnam-byla",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Debería haber llamado el primer día» (mujer). ¿Qué eliges?",
+  "explanation": "Pasado: con była.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powinnam była zadzwonić pierwszego dnia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powinnam zadzwonić pierwszego dnia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Powinnam była zadzwoniła pierwszego dnia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

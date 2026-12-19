@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-gap-moglas",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Completa el reproche con mógł: tú (mujer), vosotros (mixto), él.",
+  "explanation": "Podrías haber…",
+  "configuration": {
+    "text": "___ mi powiedzieć! ___ zadzwonić! ___ mnie uprzedzić!",
+    "gaps": [
+      {
+        "accepted": ["Mogłaś"]
+      },
+      {
+        "accepted": ["Mogliście"]
+      },
+      {
+        "accepted": ["Mógł"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

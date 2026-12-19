@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-write-advice",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe un mensaje a un amigo que va a alquilar su primer piso en Polonia: cuéntale tus errores para que no los repita.",
+  "explanation": "Comprueba: gdybym…, powinnam była / powinienem był…, trzeba było…; termina con un consejo: radzę ci, żebyś…",
+  "configuration": {
+    "modelAnswer": "Cześć, Pablo! Skoro wynajmujesz pierwsze mieszkanie, opowiem ci o moich błędach. Ja wynajęłam mieszkanie bez oglądania, a na dole był pub. Gdybym je obejrzała wieczorem, od razu bym to zauważyła. Powinnam była też dokładnie przeczytać umowę, bo umowę na rok trudno wypowiedzieć. Trzeba było zapytać o to właściciela. Radzę ci, żebyś obejrzał mieszkanie dwa razy i zapytał o kaucję. Powodzenia!",
+    "checklist": ["gdybym…", "powinnam była", "trzeba było", "radzę ci, żebyś"],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

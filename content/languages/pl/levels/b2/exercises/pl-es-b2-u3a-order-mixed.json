@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-order-mixed",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "ordering",
+  "status": "published",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Si no te hubiera llamado, seguiría aquí llorando (mujer).",
+  "explanation": "Pasado → ahora.",
+  "configuration": {
+    "items": ["Gdybym do ciebie", "nie zadzwoniła,", "dalej bym", "tu płakała."],
+    "joiner": " "
+  }
+}

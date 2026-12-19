@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-gap-powinien",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Completa: yo (hombre), tú (mujer), ellos.",
+  "explanation": "Powinien + był.",
+  "configuration": {
+    "text": "___ był to sprawdzić. ___ była mi powiedzieć. ___ byli przyjść wcześniej.",
+    "gaps": [
+      {
+        "accepted": ["Powinienem"]
+      },
+      {
+        "accepted": ["Powinnaś"]
+      },
+      {
+        "accepted": ["Powinni"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

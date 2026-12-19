@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-trzeba",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Tendrías que haber venido antes» (coloquial). ¿Qué eliges?",
+  "explanation": "Trzeba było + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzeba było przyjechać wcześniej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzeba przyjechać wcześniej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzeba było przyjechałaś wcześniej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -548,7 +548,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     malagueña en Gdansk), 36 / 36, scripts `b2-unit-1b.mjs` y `pl-es-b2-unit-1b.mjs`.
   - FOTOS DE B2: el propietario decidió (2026-12-19) hacerlas todas al final de B2. Las lecciones van sin bloque de
     imagen y los prompts quedan en planImages de los scripts es (plan.json). Pendientes: `b2-u1-sobremesa.png` (1A),
-    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), compartidas por los dos cursos.
+    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), compartidas por los dos cursos.
   - Unidad 2A en los dos: `es-b2-unit-2-requests` (order 20, draft; Ola cuenta a Marta la llamada de Valencia: le dan
     el trabajo; correlación de tiempos pidió / quería / recomendó que + imp. subj., decir que + indicativo (información)
     frente a + subjuntivo (orden), te pido que + presente; preaviso, empadronarse, Ruzafa) y
@@ -565,7 +565,14 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   - PL B2 PUBLICADO (2026-12-19): con 4 lecciones (1A, 1B, 2A, 2B) los cuatro scripts pl-es-b2 y sus lecciones pasan a
     "published"; `content/languages/pl/language.json` b2 = "available"; shipped-content.test.ts ahora espera A1-B2
     available y C1-C2 planned; pie de página es: «Temario A1–B2». Las lecciones pl B2 siguientes ya van "published".
-  - Siguiente: unidad 3A «Si lo hubiera sabido… — arrepentimientos» (pl: żałuję, że…, powinienem był + infinitivo).
+  - Unidad 3A en los dos: `es-b2-unit-3-regrets` (order 30, draft; primera semana de Ola en Valencia: alquiló sin ver
+    el piso y abajo hay un bar; pluscuamperfecto de subjuntivo y condicional compuesto, si hubiera…, habría… y
+    pasado → presente, ojalá hubiera frente a ojalá haya, debería haber; LAU: salida a los 6 meses con 30 días, fianza)
+    y `pl-es-b2-unit-3-regrets` (order 1030, published; Lucía en Varsovia con un pub abajo; żałuję, że…, powinienem
+    był / powinnam była + infinitivo, trzeba było, mogłaś + infinitivo, gdybym para el pasado; umowa na czas
+    określony, kaucja, cisza nocna), 36 / 36, scripts `b2-unit-3a.mjs` y `pl-es-b2-unit-3a.mjs`. Foto pendiente:
+    `b2-u3-night-call.png`, compartida.
+  - Siguiente: unidad 3B «Como si nada — apariencias» (pl: jakby, jak gdyby, niby) y después el repaso 1–3.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

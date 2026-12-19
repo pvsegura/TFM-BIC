@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-listen-advice",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué se arrepiente Lucía?",
+  "explanation": "Żałuję, że jej nie posłuchałam.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De no haberle hecho caso a la directora."
+      },
+      {
+        "id": "opt-b",
+        "text": "De haberse ido de Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "De haber comprado un balcón."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

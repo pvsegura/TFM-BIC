@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-listen-idea",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le aconseja Kasia?",
+  "explanation": "Regulamin budynku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llamar al propietario y mirar el reglamento: desde las 22 hay silencio nocturno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Comprar tapones."
+      },
+      {
+        "id": "opt-c",
+        "text": "Volver a Cracovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-odstanie",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Un amigo no deja de pensar en un error que ya no tiene arreglo. ¿Qué le dices?",
+  "explanation": "Lo hecho, hecho está.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co się stało, to się nie odstanie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lepiej późno niż wcale."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kto rano wstaje, temu Pan Bóg daje."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

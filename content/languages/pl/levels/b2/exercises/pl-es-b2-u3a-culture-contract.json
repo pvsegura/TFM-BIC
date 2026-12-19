@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-culture-contract",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué descubrió la autora sobre su contrato de un año?",
+  "explanation": "Umowa na czas określony…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que solo podía rescindirlo en los casos escritos en el contrato."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que podía irse cuando quisiera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que el alquiler subiría."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

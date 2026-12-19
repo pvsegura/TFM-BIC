@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-listen-problem",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasa al piso de Lucía?",
+  "explanation": "Na dole jest…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Abajo hay un pub con música hasta las tres."
+      },
+      {
+        "id": "opt-b",
+        "text": "No tiene calefacción."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es muy caro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

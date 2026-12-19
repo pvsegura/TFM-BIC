@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-write-decision",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Cuenta en polaco una decisión de la que te arrepientes: qué habría pasado si hubieras actuado de otra forma y cómo afecta a tu presente.",
+  "explanation": "Comprueba: gdybym… (pasado y presente), żałuję, że…, powinienem był / powinnam była…, trzeba było…",
+  "configuration": {
+    "modelAnswer": "Pięć lat temu zaproponowano mi pracę w Londynie, ale odmówiłam. Gdybym ją przyjęła, nauczyłabym się dobrze angielskiego i poznałabym inną kulturę. Może teraz miałabym lepszą pracę. Czasem żałuję, że nie byłam odważniejsza. Powinnam była spróbować chociaż przez rok. Ale gdybym wtedy wyjechała, nie poznałabym mojego partnera, więc nie żałuję wszystkiego.",
+    "checklist": ["gdybym…, …bym", "żałuję, że", "powinnam była", "pasado → presente"],
+    "minWords": 50,
+    "maxWords": 110
+  }
+}

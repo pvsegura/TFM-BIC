@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-listen-contract",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué no puede irse sin más?",
+  "explanation": "Umowa na rok.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque firmó un contrato de un año."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque no tiene dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque le gusta el balcón."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u3a-mixed",
+  "lessonId": "pl-es-b2-unit-3-regrets",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«Si no hubiera firmado el contrato, ahora podría irme» (mujer). ¿Qué eliges?",
+  "explanation": "Pasado → ahora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdybym nie podpisała umowy, teraz mogłabym się wyprowadzić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli nie podpisałam umowy, teraz mogę się wyprowadzić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdybym nie podpisała umowy, teraz mogę się wyprowadzić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
