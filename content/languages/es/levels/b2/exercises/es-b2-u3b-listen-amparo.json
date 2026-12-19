@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-listen-amparo",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Amparo wydaje się zła?",
+  "explanation": "Lo que pasa es que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo jest bardzo nieśmiała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo nie lubi Oli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo ma dużo pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

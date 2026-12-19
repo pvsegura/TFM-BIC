@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-buena-gente",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Buena gente się nie zmienia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Amparo es buena gente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Amparo es buena genta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Amparo es una buena gente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

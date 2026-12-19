@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-de-haber",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Która forma znaczy to samo co Si lo hubiera sabido, te lo habría dicho?",
+  "explanation": "De + haber + imiesłów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De haberlo sabido, te lo habría dicho."
+      },
+      {
+        "id": "opt-b",
+        "text": "De saberlo, te lo diría."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para haberlo sabido, te lo habría dicho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-listen-plan",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola postanawia na koniec?",
+  "explanation": "Me traigo el bocadillo…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od jutra przynosić kanapkę na almuerzo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porozmawiać z szefem o Carlosie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zmienić biuro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

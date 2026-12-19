@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-no-parece",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Nie wygląda na to, żeby był zmęczony.” Co wybierasz?",
+  "explanation": "No parece que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No parece que esté cansado."
+      },
+      {
+        "id": "opt-b",
+        "text": "No parece que está cansado."
+      },
+      {
+        "id": "opt-c",
+        "text": "No parece que estuviera cansado ahora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

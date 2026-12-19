@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-que-va",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "—¿Carlos es el jefe? Jak mocno i potocznie zaprzeczysz?",
+  "explanation": "Gdzie tam!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Qué va!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Qué bien!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Qué más da!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

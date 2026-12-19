@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-listen-carlos",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim naprawdę jest Carlos?",
+  "explanation": "Lleva aquí dos años más…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kolegą, który pracuje tu dwa lata dłużej niż Ola."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dyrektorem biura."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nowym praktykantem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

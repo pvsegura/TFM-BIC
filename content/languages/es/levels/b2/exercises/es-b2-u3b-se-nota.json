@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-se-nota",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Widać, że jesteś nowa.” Co wybierasz?",
+  "explanation": "Se nota que + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se nota que eres nueva."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se nota que seas nueva."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se nota como si fueras nueva."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

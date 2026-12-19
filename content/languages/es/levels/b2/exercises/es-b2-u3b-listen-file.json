@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-listen-file",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zrobił Carlos w poniedziałek?",
+  "explanation": "Como si nada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skasował ważny plik i pracował dalej, jak gdyby nigdy nic."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyszedł spóźniony."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyniósł wszystkim kawę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

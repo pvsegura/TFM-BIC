@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r13-hypothesis",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Gdybym miała więcej czasu, nauczyłabym się grać na gitarze.” Co wybierasz?",
+  "explanation": "Si + imperfecto de subjuntivo, condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si tuviera más tiempo, aprendería a tocar la guitarra."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si tendría más tiempo, aprendería a tocar la guitarra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si tengo más tiempo, aprendería a tocar la guitarra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

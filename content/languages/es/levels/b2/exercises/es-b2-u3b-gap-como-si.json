@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-gap-como-si",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imperfecto de subjuntivo: mandar (él), tener (ella), saber (yo).",
+  "explanation": "Como si + imperfecto de subjuntivo.",
+  "configuration": {
+    "text": "Da órdenes como si ___ él. Gasta como si ___ millones. Me lo explica como si no lo ___.",
+    "gaps": [
+      {
+        "accepted": ["mandara", "mandase"]
+      },
+      {
+        "accepted": ["tuviera", "tuviese"]
+      },
+      {
+        "accepted": ["supiera", "supiese"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

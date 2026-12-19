@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u3b-gap-como-si-past",
+  "lessonId": "es-b2-unit-3-appearances",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij pluscuamperfecto de subjuntivo: ver (yo), ocurrir (nada), dormir (ella).",
+  "explanation": "Como si + hubiera + imiesłów.",
+  "configuration": {
+    "text": "Me habló como si no me ___ nunca. Sonrió como si no ___ nada. Estaba cansada, como si no ___ en tres días.",
+    "gaps": [
+      {
+        "accepted": ["hubiera visto", "hubiese visto"]
+      },
+      {
+        "accepted": ["hubiera ocurrido", "hubiese ocurrido"]
+      },
+      {
+        "accepted": ["hubiera dormido", "hubiese dormido"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
