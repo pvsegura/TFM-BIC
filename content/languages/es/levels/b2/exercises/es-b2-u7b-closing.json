@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-closing",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Którą formułą kończysz pismo do urzędu?",
+  "explanation": "Formuła końcowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sin otro particular, le saluda atentamente."
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Un abrazo fuerte!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Venga, hasta luego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

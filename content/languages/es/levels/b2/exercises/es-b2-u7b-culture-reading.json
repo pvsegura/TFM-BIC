@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-culture-reading",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co zrobiła Marta, zanim napisała do urzędu?",
+  "explanation": "En dos ocasiones…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwa razy rozmawiała z właścicielem lokalu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zadzwoniła na policję."
+      },
+      {
+        "id": "opt-c",
+        "text": "Napisała opinię w internecie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-listen-request",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co Marta prosi w punkcie „solicita”?",
+  "explanation": "Una inspección.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O kontrolę godzin i poziomu hałasu."
+      },
+      {
+        "id": "opt-b",
+        "text": "O zamknięcie baru na zawsze."
+      },
+      {
+        "id": "opt-c",
+        "text": "O odszkodowanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

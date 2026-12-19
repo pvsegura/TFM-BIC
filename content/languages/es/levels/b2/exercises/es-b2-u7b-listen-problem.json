@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-listen-problem",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na co skarży się Marta?",
+  "explanation": "El bar de abajo…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na głośną muzykę z tarasu baru do drugiej w nocy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na zapach z kuchni restauracji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na sąsiadów z trzeciego piętra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

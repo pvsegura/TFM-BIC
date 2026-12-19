@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-asimismo",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Chcesz dodać informację. Który spójnik wybierasz?",
+  "explanation": "Ponadto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Asimismo"
+      },
+      {
+        "id": "opt-b",
+        "text": "No obstante"
+      },
+      {
+        "id": "opt-c",
+        "text": "Sin embargo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

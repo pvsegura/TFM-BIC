@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-sound-cion",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie jest akcent w inspección?",
+  "explanation": "-ción.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na ostatniej sylabie: [ins-pek-θION]"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pierwszej: [INS-pek-θion]"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na środkowej: [ins-PEK-θion]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

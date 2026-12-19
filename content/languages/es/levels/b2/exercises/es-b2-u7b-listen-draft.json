@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-listen-draft",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola myśli o pierwszej wersji Marty?",
+  "explanation": "Parece un wasap.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że wygląda jak wiadomość na WhatsAppie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że jest idealna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że jest za długa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

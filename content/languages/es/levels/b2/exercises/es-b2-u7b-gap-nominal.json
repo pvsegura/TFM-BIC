@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-gap-nominal",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij rzeczownikiem: abrir, molestar (l. mn.), cerrar.",
+  "explanation": "Nominalizacja.",
+  "configuration": {
+    "text": "Desde la ___ del local, hay ruido. Los vecinos han manifestado las mismas ___. Solicito que se compruebe el horario de ___.",
+    "gaps": [
+      {
+        "accepted": ["apertura"]
+      },
+      {
+        "accepted": ["molestias"]
+      },
+      {
+        "accepted": ["cierre"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

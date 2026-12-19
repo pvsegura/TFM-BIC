@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-gap-subj",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w presente de subjuntivo: realizar, revisar, informar (ustedes).",
+  "explanation": "Solicitar / rogar que + subjuntivo.",
+  "configuration": {
+    "text": "Solicito que se ___ una inspección. Pido que se ___ el horario de cierre. Ruego que me ___ de la decisión.",
+    "gaps": [
+      {
+        "accepted": ["realice"]
+      },
+      {
+        "accepted": ["revise"]
+      },
+      {
+        "accepted": ["informen"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

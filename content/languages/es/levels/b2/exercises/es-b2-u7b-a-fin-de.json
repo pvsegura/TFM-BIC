@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-a-fin-de",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Zwróciłam się do właściciela, aby rozwiązać problem.” Co wybierasz?",
+  "explanation": "A fin de + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me he dirigido al titular a fin de solucionar el problema."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me he dirigido al titular a fin solucionar el problema."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me he dirigido al titular a fin de que solucionar el problema."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

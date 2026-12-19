@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-dado-que",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Formalnie: „Ponieważ sytuacja dotyczy całego budynku…”",
+  "explanation": "Przyczyna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dado que la situación afecta a todo el edificio…"
+      },
+      {
+        "id": "opt-b",
+        "text": "Así que la situación afecta a todo el edificio…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Asimismo la situación afecta a todo el edificio…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

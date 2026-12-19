@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-culture-where",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Jak można złożyć pismo do hiszpańskiego urzędu?",
+  "explanation": "Registro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Osobiście w rejestrze albo przez sede electrónica."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko osobiście, w kolejce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko przez telefon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u7b-sound-apertura",
+  "lessonId": "es-b2-unit-7-formal",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie jest akcent w apertura?",
+  "explanation": "Słowo na samogłoskę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[a-per-TU-ra]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[A-per-tu-ra]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[a-per-tu-RA]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
