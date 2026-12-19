@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-sound-guapa",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie głos idzie wysoko w ¡Qué guapa estás!?",
+  "explanation": "Wykrzyknienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na QUÉ i na TÁS."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko na GUA."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na końcu, na S."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-gap-ser-estar",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij formą ser albo estar w czasie teraźniejszym.",
+  "explanation": "Cecha, stan, wydarzenie.",
+  "configuration": {
+    "text": "Mi hermano ___ muy atento: siempre me ayuda. Hoy no ___ atento en clase. La fiesta ___ en mi casa.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["es"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-gap-pairs",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą ser albo estar w czasie teraźniejszym.",
+  "explanation": "Cecha czy stan?",
+  "configuration": {
+    "text": "Mi abuelo ___ muy vivo: nadie lo engaña. Mi jefe ___ negro con el nuevo programa. Mis padres ___ muy orgullosos de mí.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["están"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

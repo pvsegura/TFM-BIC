@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-listen-dinner",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie jest kolacja firmowa?",
+  "explanation": "Es en…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na tarasie hotelu w porcie."
+      },
+      {
+        "id": "opt-b",
+        "text": "W biurze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na plaży Malvarrosa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

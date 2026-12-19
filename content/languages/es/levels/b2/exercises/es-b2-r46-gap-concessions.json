@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-gap-concessions",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij: aunque + ser (nierealne, yo), por mucho que + insistir (tú), y eso que + estudiar (yo, pretérito indefinido).",
+  "explanation": "Jednostka 5.",
+  "configuration": {
+    "text": "Aunque ___ millonaria, no viviría en un palacio. Por mucho que ___, no voy a cambiar de opinión. Suspendí, y eso que ___ mucho.",
+    "gaps": [
+      {
+        "accepted": ["fuera", "fuese"]
+      },
+      {
+        "accepted": ["insistas"]
+      },
+      {
+        "accepted": ["estudié"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-event",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Wesele jest w Sewilli.” Co wybierasz?",
+  "explanation": "Wydarzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La boda es en Sevilla."
+      },
+      {
+        "id": "opt-b",
+        "text": "La boda está en Sevilla."
+      },
+      {
+        "id": "opt-c",
+        "text": "La boda hay en Sevilla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-despierto",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„To bardzo bystra dziewczynka: wszystko rozumie od razu.” Co wybierasz?",
+  "explanation": "Cecha.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es una niña muy despierta: lo entiende todo enseguida."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está una niña muy despierta: lo entiende todo enseguida."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es una niña muy despertada: lo entiende todo enseguida."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

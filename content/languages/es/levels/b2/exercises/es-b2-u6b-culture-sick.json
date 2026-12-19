@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-culture-sick",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co robi się w Hiszpanii, gdy ktoś jest chory?",
+  "explanation": "Si estás mal…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Idzie się do lekarza i, jeśli trzeba, jest się na zwolnieniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "I tak idzie się do pracy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bierze się urlop wypoczynkowy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

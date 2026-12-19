@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-llevar",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Od trzech miesięcy szukam mieszkania.” Co wybierasz?",
+  "explanation": "Llevar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevo tres meses buscando piso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevo tres meses a buscar piso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy tres meses buscando piso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

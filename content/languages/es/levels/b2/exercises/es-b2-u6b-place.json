@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-place",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Hotel jest w porcie.” Co wybierasz?",
+  "explanation": "Budynek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El hotel está en el puerto."
+      },
+      {
+        "id": "opt-b",
+        "text": "El hotel es en el puerto."
+      },
+      {
+        "id": "opt-c",
+        "text": "El hotel hay en el puerto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

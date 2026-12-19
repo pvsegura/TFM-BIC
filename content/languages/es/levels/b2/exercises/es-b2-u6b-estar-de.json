@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-estar-de",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Twoja koleżanka jest teraz w Rzymie na urlopie. Co mówisz?",
+  "explanation": "Estar de + rzeczownik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está de vacaciones en Roma."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es de vacaciones en Roma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Está en vacaciones de Roma."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

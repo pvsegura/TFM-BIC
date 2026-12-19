@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-listen-becario",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki błąd popełnił stażysta?",
+  "explanation": "Sin adjunto…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wysłał maila do klienta bez załącznika."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pomylił datę spotkania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Usunął ważny plik."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

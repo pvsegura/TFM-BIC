@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-verde",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Te pomidory są jeszcze niedojrzałe.” Co wybierasz?",
+  "explanation": "Stan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estos tomates todavía están verdes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estos tomates todavía son verdes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estos tomates todavía se ponen verdes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

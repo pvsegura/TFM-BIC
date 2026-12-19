@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-atento",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Uważaj, bo wyjaśniam tylko raz.” Co wybierasz?",
+  "explanation": "Uwaga w tej chwili.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estad atentos, que solo lo explico una vez."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sed atentos, que solo lo explico una vez."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estad atentas de que solo lo explico una vez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

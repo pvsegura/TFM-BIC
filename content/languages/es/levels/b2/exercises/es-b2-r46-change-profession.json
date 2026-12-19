@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-change-profession",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Po latach nauki została prawniczką.” Co wybierasz?",
+  "explanation": "Zawód.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Después de años de estudio, se hizo abogada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de años de estudio, se quedó abogada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Después de años de estudio, se puso abogada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

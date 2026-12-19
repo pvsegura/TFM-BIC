@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-aunque-fact",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Wiesz, że restauracja jest droga, i to nowa informacja dla rozmówcy. „Chociaż jest droga, jest warta swojej ceny.” Co wybierasz?",
+  "explanation": "Fakt.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aunque es cara, merece la pena."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aunque fuera cara, merece la pena."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aunque será cara, merece la pena."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

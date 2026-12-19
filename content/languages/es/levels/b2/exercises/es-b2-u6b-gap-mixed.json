@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u6b-gap-mixed",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą ser albo estar (czas teraźniejszy albo przeszły, według sensu).",
+  "explanation": "Wydarzenie, sytuacja, wrażenie.",
+  "configuration": {
+    "text": "La reunión de ayer ___ en la sala 3. Carlos ___ de baja desde el lunes. ¡Esta paella ___ buenísima!",
+    "gaps": [
+      {
+        "accepted": ["fue"]
+      },
+      {
+        "accepted": ["está"]
+      },
+      {
+        "accepted": ["está"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

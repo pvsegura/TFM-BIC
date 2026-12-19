@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-gap-periphrases",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij: llevar sin (yo), tener + participio (las maletas, hacer), acabar + gerundio (él).",
+  "explanation": "Peryfrazy z jednostki 4.",
+  "configuration": {
+    "text": "___ sin dormir dos noches. Tengo ___ las maletas desde ayer. Al final ___ aceptando el trabajo.",
+    "gaps": [
+      {
+        "accepted": ["Llevo"]
+      },
+      {
+        "accepted": ["hechas"]
+      },
+      {
+        "accepted": ["acabó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

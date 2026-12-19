@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-aunque-possible",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Nie wiesz, czy jutro będzie zimno. „Nawet jeśli będzie zimno, pójdziemy na plażę.” Co wybierasz?",
+  "explanation": "Możliwość.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aunque haga frío, iremos a la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aunque hace frío, iremos a la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aunque hará frío, iremos a la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

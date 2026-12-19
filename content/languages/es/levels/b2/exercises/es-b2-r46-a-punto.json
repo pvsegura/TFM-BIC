@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r46-a-punto",
+  "lessonId": "es-b2-unit-6-ser-estar",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „O mało nie straciłam pociągu.” Co wybierasz?",
+  "explanation": "Bez przeczenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estuve a punto de perder el tren."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estuve a punto de no perder el tren."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estuve a punto perder el tren."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
