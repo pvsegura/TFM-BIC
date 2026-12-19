@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-listen-bike",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué se ha comprado el cuñado de Marek?",
+  "explanation": "Sobota.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una moto muy cara."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un coche nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una bicicleta para su hijo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

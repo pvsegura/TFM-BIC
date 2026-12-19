@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-gafa",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Ayer dijiste algo inoportuno. ¿Qué dices?",
+  "explanation": "Strzelić gafę, pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wczoraj strzeliłem gafę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wczoraj strzeliłem gafa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wczoraj strzelam gafę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

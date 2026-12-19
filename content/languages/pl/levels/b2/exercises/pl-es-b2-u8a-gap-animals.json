@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-gap-animals",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa: ryba, kot, mops.",
+  "explanation": "Zwierzęta.",
+  "configuration": {
+    "text": "Dziadek ma osiemdziesiąt lat i jest zdrowy jak ___. Nie kupuj ___ w worku. Na wykładzie nudziłem się jak ___.",
+    "gaps": [
+      {
+        "accepted": ["ryba"]
+      },
+      {
+        "accepted": ["kota"]
+      },
+      {
+        "accepted": ["mops"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

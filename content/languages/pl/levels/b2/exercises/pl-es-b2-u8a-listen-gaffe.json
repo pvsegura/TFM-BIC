@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-listen-gaffe",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué metedura de pata cometió Marek?",
+  "explanation": "Jego mama.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Preguntó delante de la madre cuánto pagaba al mes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se cayó con la moto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se olvidó del cumpleaños de la madre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

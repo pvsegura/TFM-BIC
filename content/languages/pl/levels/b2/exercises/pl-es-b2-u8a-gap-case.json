@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-gap-case",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el pronombre en el caso correcto: ja, ty, to.",
+  "explanation": "Acusativo, za + acc., genitivo.",
+  "configuration": {
+    "text": "Nie rób ___ w konia! Trzymam kciuki za ___. Mam ___ po dziurki w nosie.",
+    "gaps": [
+      {
+        "accepted": ["mnie"]
+      },
+      {
+        "accepted": ["ciebie"]
+      },
+      {
+        "accepted": ["tego"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

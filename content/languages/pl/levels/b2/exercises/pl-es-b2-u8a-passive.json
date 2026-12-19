@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-passive",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "«Me están tomando el pelo.» ¿Qué dices?",
+  "explanation": "3.ª persona del plural, acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Robią mnie w konia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Robię w konia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Robią mi w koniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

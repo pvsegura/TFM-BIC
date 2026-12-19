@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-sound-stress",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en «czerwony»?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "czer-WO-ny"
+      },
+      {
+        "id": "opt-b",
+        "text": "CZER-wo-ny"
+      },
+      {
+        "id": "opt-c",
+        "text": "czer-wo-NY"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

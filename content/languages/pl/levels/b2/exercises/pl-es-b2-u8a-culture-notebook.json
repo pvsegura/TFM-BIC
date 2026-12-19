@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8a-culture-notebook",
+  "lessonId": "pl-es-b2-unit-8-idioms",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué apunta Lucía en su cuaderno?",
+  "explanation": "Zeszyt.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Expresiones con un dibujo y una frase de la vida real."
+      },
+      {
+        "id": "opt-b",
+        "text": "Recetas de cocina."
+      },
+      {
+        "id": "opt-c",
+        "text": "Verbos nuevos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
