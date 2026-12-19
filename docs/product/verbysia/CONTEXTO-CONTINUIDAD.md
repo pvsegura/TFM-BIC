@@ -548,7 +548,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     malagueña en Gdansk), 36 / 36, scripts `b2-unit-1b.mjs` y `pl-es-b2-unit-1b.mjs`.
   - FOTOS DE B2: el propietario decidió (2026-12-19) hacerlas todas al final de B2. Las lecciones van sin bloque de
     imagen y los prompts quedan en planImages de los scripts es (plan.json). Pendientes: `b2-u1-sobremesa.png` (1A),
-    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), `b2-u4-terrace.png` (4A), `b2-u4-cafe-news.png` (4B), compartidas por los dos cursos; `b2-u5-albufera.png` (5A es), `b2-u5-kazimierz.png` (5A pl), `b2-u5-keys.png` (5B es), `b2-u5-warsaw-flat.png` (5B pl), `b2-u6-san-juan.png` (6A es), `b2-u6-wianki.png` (6A pl), `b2-u6-office.png` (6B es), `b2-u6-office-pl.png` (6B pl), una por curso.
+    `b2-u1-monday.png` (1B), `b2-u2-phone.png` (2A), `b2-u2-boxes.png` (2B), `b2-u3-night-call.png` (3A), `b2-u3-esmorzaret.png` (3B), `b2-u4-terrace.png` (4A), `b2-u4-cafe-news.png` (4B), compartidas por los dos cursos; `b2-u5-albufera.png` (5A es), `b2-u5-kazimierz.png` (5A pl), `b2-u5-keys.png` (5B es), `b2-u5-warsaw-flat.png` (5B pl), `b2-u6-san-juan.png` (6A es), `b2-u6-wianki.png` (6A pl), `b2-u6-office.png` (6B es), `b2-u6-office-pl.png` (6B pl), `b2-u7-canas.png` (7A es), `b2-u7-piwko.png` (7A pl), una por curso.
   - Unidad 2A en los dos: `es-b2-unit-2-requests` (order 20, draft; Ola cuenta a Marta la llamada de Valencia: le dan
     el trabajo; correlación de tiempos pidió / quería / recomendó que + imp. subj., decir que + indicativo (información)
     frente a + subjuntivo (orden), te pido que + presente; preaviso, empadronarse, Ruzafa) y
@@ -624,8 +624,16 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     odbywać się vs znajdować się; L4, impreza integracyjna, wczasy pod gruszą), 36 / 36, scripts `b2-unit-6b.mjs`
     y `pl-es-b2-unit-6b.mjs`. Repaso 4–6: `b2-review-4-6.mjs` (24, start 1000) y `pl-es-b2-review-4-6.mjs` (24,
     start 9900). Fotos pendientes: `b2-u6-office.png` (es) y `b2-u6-office-pl.png` (pl), prompts en `b2-unit-6b.mjs`.
-  - Siguiente: unidad 7A «Registro — formal e informal» (cartas formales, usted / vosotros, fórmulas de cortesía,
-    condicional de cortesía; pl: Szanowni Państwo, pan / pani + 3.ª persona, proszę + infinitivo, uprzejmie).
+  - Unidad 7A en los dos: `es-b2-unit-7-colloquial` (order 70, draft; cañas en Ruzafa con Dani, el becario;
+    currar, pasta, flipar, molar, ser un rollo, estar hecho polvo, echar la bronca, una pasada; muletillas o sea, en
+    plan, es que, ¿sabes?, bueno, pues; tú / usted; habla rápida pa', to', -ao) y `pl-es-b2-unit-7-colloquial`
+    (order 1070, published; piwko junto al Vístula con Kuba, el becario; spoko, kasa, padnięty, harować, masakra,
+    czad, ochrzan; muletillas no (= sí), wiesz, w sensie, generalnie, jakby, kurczę; diminutivos piwko, kawka,
+    momencik; ty / Pan; alcohol prohibido en la calle), 36 / 36, scripts `b2-unit-7a.mjs` y `pl-es-b2-unit-7a.mjs`.
+    Fotos pendientes: `b2-u7-canas.png` (es) y `b2-u7-piwko.png` (pl), prompts en `b2-unit-7a.mjs`.
+  - Siguiente: unidad 7B «Por la presente… — escritos formales» (nominalización, conectores formales: no obstante,
+    asimismo, en relación con, a efectos de; condicional de cortesía; pl: sustantivos verbales y estilo oficial,
+    niniejszym, w związku z powyższym, uprzejmie proszę).
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

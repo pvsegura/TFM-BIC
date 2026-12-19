@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-sound-no-yes",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué significa No! dicho corto y bajando?",
+  "explanation": "Entonación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Sí, claro!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Verdad?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bueno, no sé…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

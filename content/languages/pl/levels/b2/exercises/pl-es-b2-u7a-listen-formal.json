@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-listen-formal",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dice Kuba del polaco de Lucía?",
+  "explanation": "Strasznie oficjalnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que habla muy bien, pero demasiado formal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que tiene mucho acento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que habla demasiado rápido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

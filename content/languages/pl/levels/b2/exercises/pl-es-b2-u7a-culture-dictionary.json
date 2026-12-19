@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-culture-dictionary",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué hizo Kuba por Lucía?",
+  "explanation": "Na serwetce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le escribió un diccionario en una servilleta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le compró un diccionario."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le mandó una lista de palabras por correo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-sound-no-question",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué significa No? subiendo?",
+  "explanation": "Pregunta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Verdad?, ¿a que sí?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡No!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Pues claro!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

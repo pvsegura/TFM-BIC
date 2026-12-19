@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-translate-cool",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "published",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Dilo en polaco coloquial: ¡Este concierto va a ser una pasada!",
+  "explanation": "Czad.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Ten koncert będzie czad!",
+      "Ten koncert to będzie czad!",
+      "Ale będzie czad na tym koncercie!"
+    ],
+    "caseSensitive": false
+  }
+}

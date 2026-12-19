@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-listen-tired",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Kasia quiere tomar solo una cerveza?",
+  "explanation": "Jestem padnięta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque está muy cansada tras la semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque mañana trabaja."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque no le gusta la cerveza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

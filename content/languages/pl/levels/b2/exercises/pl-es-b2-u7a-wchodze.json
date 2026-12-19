@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-wchodze",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Un amigo propone salir el sábado y quieres ir. ¿Qué dices?",
+  "explanation": "Apuntarse.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spoko, wchodzę!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Spoko, wychodzę!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Spoko, schodzę!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

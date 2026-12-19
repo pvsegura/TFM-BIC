@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-pan",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Vas por primera vez a un médico mayor. ¿Cómo empiezas?",
+  "explanation": "Registro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzień dobry, panie doktorze. Czy mogę o coś zapytać?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Siema, doktor! Mogę o coś zapytać?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cześć, wiesz, mam pytanie, spoko?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

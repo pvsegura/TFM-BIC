@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-listen-invite",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué invita Kuba?",
+  "explanation": "Wpadła wypłata.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque hoy ha cobrado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque es su cumpleaños."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque ha terminado las prácticas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

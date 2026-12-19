@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-bo",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Llegas tarde y te disculpas. ¿Qué dices?",
+  "explanation": "Es que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sorry, bo były straszne korki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sorry, w sensie były straszne korki?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Sorry, no były straszne korki, wiesz?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

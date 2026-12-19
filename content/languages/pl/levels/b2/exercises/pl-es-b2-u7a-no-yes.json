@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-no-yes",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "— Idziesz z nami? — No pewnie! ¿Qué significa la respuesta?",
+  "explanation": "No ≠ nie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Pues claro que sí!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Claro que no."
+      },
+      {
+        "id": "opt-c",
+        "text": "No lo sé."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

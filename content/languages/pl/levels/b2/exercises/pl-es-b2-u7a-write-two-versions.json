@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-write-two-versions",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Cuenta en polaco el mismo problema dos veces: primero a un amigo (coloquial) y luego a tu jefe (neutro).",
+  "explanation": "Comprueba: en la primera versión, palabras coloquiales y muletillas; en la segunda, formas completas, sin coloquialismos y con Pan / Pani si hace falta.",
+  "configuration": {
+    "modelAnswer": "Do kumpla: „Kurczę, jestem padnięty. Komputer znowu padł i harowałem do dziesiątej. Masakra!”. Do szefa: „Dzień dobry, panie Andrzeju. Piszę, ponieważ komputer znowu się zepsuł i wczoraj musiałem pracować do dziesiątej, żeby skończyć raport. Czy moglibyśmy zamówić nowy? Dziękuję”.",
+    "checklist": ["versión coloquial", "muletillas", "versión neutra", "Pan / Pani"],
+    "minWords": 30,
+    "maxWords": 110
+  }
+}

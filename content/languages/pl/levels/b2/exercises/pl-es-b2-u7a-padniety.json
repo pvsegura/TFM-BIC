@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-padniety",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Jestem padnięty?",
+  "explanation": "Paść.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estoy hecho polvo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me he caído."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy enfermo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

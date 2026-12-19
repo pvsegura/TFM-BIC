@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-gap-diminutive",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el diminutivo: kawa, piwo, chwila.",
+  "explanation": "Kawka, piwko, chwileczka.",
+  "configuration": {
+    "text": "Wpadniesz na ___? Idziemy na ___ po pracy? Proszę poczekać ___.",
+    "gaps": [
+      {
+        "accepted": ["kawkę"]
+      },
+      {
+        "accepted": ["piwko"]
+      },
+      {
+        "accepted": ["chwileczkę"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

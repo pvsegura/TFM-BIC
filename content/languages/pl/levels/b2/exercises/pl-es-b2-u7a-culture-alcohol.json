@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u7a-culture-alcohol",
+  "lessonId": "pl-es-b2-unit-7-colloquial",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Dónde se puede tomar una cerveza en Polonia?",
+  "explanation": "Prohibido en la calle.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En bares y terrazas con licencia, o en lugares que señala el ayuntamiento."
+      },
+      {
+        "id": "opt-b",
+        "text": "En cualquier parque o playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo en casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
