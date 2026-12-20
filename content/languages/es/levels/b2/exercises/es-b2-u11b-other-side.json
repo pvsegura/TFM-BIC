@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11b-other-side",
+  "lessonId": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Który zwrot wprowadza drugą stronę?",
+  "explanation": "Kontrast.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por otro lado"
+      },
+      {
+        "id": "opt-b",
+        "text": "Por último"
+      },
+      {
+        "id": "opt-c",
+        "text": "En primer lugar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

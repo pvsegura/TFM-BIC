@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11b-gap-connectors",
+  "lessonId": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: primer, otro, definitiva.",
+  "explanation": "Porządek.",
+  "configuration": {
+    "text": "En ___ lugar, es gratis. Por ___ lado, no es fiable. En ___, hay que comprobar.",
+    "gaps": [
+      {
+        "accepted": ["primer"]
+      },
+      {
+        "accepted": ["otro"]
+      },
+      {
+        "accepted": ["definitiva"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

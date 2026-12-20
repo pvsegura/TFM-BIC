@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11b-pattern",
+  "lessonId": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Im bardziej się starasz, tym lepiej.” Co wybierasz?",
+  "explanation": "Bez tym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuanto más te esfuerzas, mejor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuanto más te esfuerzas, tanto que mejor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuanto te esfuerzas, el mejor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 115,
+  "unit": 11,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 11B. Cuanto más leo, menos me fío — debata",
+  "description": "Bierzesz udział w debacie o mediach: cuanto más… más / menos, en primer lugar, por otro lado, en definitiva. Piszesz krótki tekst argumentacyjny. W biurze spór o wiadomości z mediów społecznościowych.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Spór o wiadomości" },
+    {
+      "type": "explanation",
+      "text": "Kwiecień. Przy kawie Carlos i Amparo kłócą się, czy media społecznościowe nadają się na źródło wiadomości. Ola słucha i w końcu zabiera głos. Za pierwszym razem posłuchaj, kto jest za, a kto przeciw. Za drugim wypisz słowa, którymi porządkują argumenty i zdania z cuanto más."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Carlos",
+          "text": "Yo me informo en las redes. Es rápido y gratis.",
+          "translation": "Ja czerpię wiadomości z mediów społecznościowych. To szybkie i darmowe."
+        },
+        {
+          "speaker": "Amparo",
+          "text": "Sí, pero cuanto más rápido llega una noticia, menos se comprueba.",
+          "translation": "Tak, ale im szybciej dociera wiadomość, tym mniej się ją sprawdza."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Los periódicos también se equivocan.",
+          "translation": "Gazety też się mylą."
+        },
+        {
+          "speaker": "Amparo",
+          "text": "Claro, pero en primer lugar tienen redactores; en segundo, rectifican.",
+          "translation": "Pewnie, ale po pierwsze mają redaktorów, po drugie prostują błędy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "A mí me pasa una cosa: cuanto más leo en redes, menos me fío.",
+          "translation": "Mnie się zdarza tak: im więcej czytam w sieci, tym mniej ufam."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "¿Y qué haces? ¿Dejar de leer?",
+          "translation": "I co robisz? Przestajesz czytać?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "No. Comparo dos fuentes. Cuantas más versiones tenga, mejor.",
+          "translation": "Nie. Porównuję dwa źródła. Im więcej wersji mam, tym lepiej."
+        },
+        {
+          "speaker": "Amparo",
+          "text": "Por otro lado, hay que saber quién paga cada medio.",
+          "translation": "Z drugiej strony trzeba wiedzieć, kto finansuje każde medium."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Vale, en eso estoy de acuerdo.",
+          "translation": "Dobra, z tym się zgadzam."
+        },
+        {
+          "speaker": "Ola",
+          "text": "En definitiva, el problema no es la pantalla, sino no preguntarse nada.",
+          "translation": "W sumie problemem nie jest ekran, tylko to, że o nic się nie pytamy."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Słowa o mediach" },
+    {
+      "type": "table",
+      "caption": "Media i opinie",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["las redes (sociales)", "media społecznościowe"],
+        ["la fuente", "źródło"],
+        ["comprobar", "sprawdzać"],
+        ["rectificar", "prostować"],
+        ["fiarse de", "ufać"],
+        ["el redactor", "redaktor"],
+        ["la noticia falsa", "fałszywa wiadomość"],
+        ["estar de acuerdo", "zgadzać się"]
+      ]
+    },
+    { "type": "section", "phase": "structure", "title": "Cuanto más… i porządek argumentów" },
+    {
+      "type": "table",
+      "caption": "Proporcja",
+      "columns": ["Budowa", "Przykład", "Polski"],
+      "rows": [
+        [
+          "cuanto más + verbo, más / menos",
+          "Cuanto más leo, menos me fío.",
+          "Im więcej czytam, tym mniej ufam."
+        ],
+        [
+          "cuantos / cuantas más + rzeczownik",
+          "Cuantas más fuentes, mejor.",
+          "Im więcej źródeł, tym lepiej."
+        ],
+        [
+          "przyszłość: cuanto + subjuntivo",
+          "Cuanto más practiques, mejor hablarás.",
+          "Im więcej będziesz ćwiczyć…"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Porządek tekstu argumentacyjnego",
+      "columns": ["Etap", "Zwroty"],
+      "rows": [
+        ["teza", "en mi opinión, considero que"],
+        ["argumenty", "en primer lugar, además, por último"],
+        ["druga strona", "por otro lado, sin embargo"],
+        ["wniosek", "en definitiva, en conclusión"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "CUANTO MÁS z czasownikiem nie zmienia formy. Przy rzeczownikach zgadza się: cuantos más libros, cuantas más fuentes. Gdy mówisz o przyszłości lub czymś hipotetycznym, po cuanto używaj subjuntivo: cuanto más leas, más sabrás. Drugą część wprowadza też bez „que”: más, menos, mejor, peor."
+    },
+    {
+      "type": "comparison",
+      "source": "Im więcej czytam, tym mniej ufam. / Im więcej źródeł, tym lepiej. / Po pierwsze… / W sumie…",
+      "target": "Cuanto más leo, menos me fío. / Cuantas más fuentes, mejor. / En primer lugar… / En definitiva…",
+      "note": "Polskie „im… tym” to po hiszpańsku cuanto… más/menos, bez słowa „tym” w drugiej części."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Cuanto más leo, tanto que menos me fío.",
+      "right": "Cuanto más leo, menos me fío.",
+      "explanation": "W mowie codziennej druga część to po prostu más, menos, mejor. Nie dokładaj polskiego „tym”."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Cuanto más fuentes, mejor.",
+      "right": "Cuantas más fuentes, mejor.",
+      "explanation": "Przy rzeczowniku cuanto zgadza się z rodzajem i liczbą: cuantas más fuentes."
+    },
+    { "type": "section", "phase": "sound", "title": "Dwie części zdania" },
+    {
+      "type": "explanation",
+      "text": "W zdaniach cuanto… más głos unosi się na końcu pierwszej części i opada w drugiej: Cuanto más leo ↗, menos me fío ↘. Zrób krótką pauzę na przecinku, to pomaga słuchaczowi."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj z pauzą",
+      "columns": ["Zdanie", "Melodia"],
+      "rows": [
+        ["Cuanto más leo,", "↗"],
+        ["menos me fío.", "↘"],
+        ["En definitiva,", "↗"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Dyskutować po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Notatka Oli",
+      "paragraphs": [
+        "Ola zauważyła, że w biurowych dyskusjach często mówi się głośno i wchodzi sobie w słowo, a mimo to nikt nie czuje się obrażony.",
+        "Żeby zabrać głos, ktoś mówi „a ver” albo „yo creo que” i już.",
+        "Na koniec Carlos przyznał jedno: dziś sprawdził wiadomość w drugim źródle, zanim ją przesłał dalej."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Przerywanie w rozmowie często bywa w Hiszpanii oznaką zaangażowania, nie brakiem kultury, choć w pracy lepiej uważać.",
+        "Przy sprawdzaniu informacji pomagają serwisy weryfikujące fakty (fact-checking).",
+        "W tekście pisemnym unikaj „yo creo” na każdym kroku; lepiej: en mi opinión, considero que."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: debata i tekst" },
+    {
+      "type": "mission",
+      "title": "Argumentuj",
+      "steps": [
+        "Wybierz tezę: telefony w szkole, praca zdalna, media społecznościowe.",
+        "Dodaj dwa argumenty: en primer lugar, además.",
+        "Uwzględnij drugą stronę: por otro lado.",
+        "Użyj cuanto más…",
+        "Zakończ: en definitiva…"
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Cuanto más leo, menos me fío.",
+          "translation": "Im więcej czytam, tym mniej ufam."
+        },
+        { "text": "Cuantas más fuentes, mejor.", "translation": "Im więcej źródeł, tym lepiej." },
+        { "text": "En primer lugar…", "translation": "Po pierwsze…" },
+        { "text": "Por otro lado…", "translation": "Z drugiej strony…" },
+        { "text": "En definitiva…", "translation": "W sumie…" },
+        { "text": "Estoy de acuerdo.", "translation": "Zgadzam się." }
+      ],
+      "canDo": [
+        "wyrażać proporcję: cuanto más… más / menos",
+        "porządkować argumenty w tekście",
+        "uwzględniać drugą stronę",
+        "zgadzać się i nie zgadzać w debacie",
+        "pisać krótki tekst argumentacyjny",
+        "mówić o wiarygodności źródeł"
+      ]
+    }
+  ]
+}

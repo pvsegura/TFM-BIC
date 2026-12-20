@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11b-listen-amparo",
+  "lessonId": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Amparo mówi o gazetach?",
+  "explanation": "Redactores.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mają redaktorów i prostują błędy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nigdy się nie mylą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Są płatne przez Carlosa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11b-order-word",
+  "lessonId": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Który zwrot wprowadza wniosek?",
+  "explanation": "Koniec.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En definitiva"
+      },
+      {
+        "id": "opt-b",
+        "text": "En primer lugar"
+      },
+      {
+        "id": "opt-c",
+        "text": "Además"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

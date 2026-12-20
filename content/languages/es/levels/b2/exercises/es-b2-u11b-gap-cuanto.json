@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11b-gap-cuanto",
+  "lessonId": "es-b2-unit-11-debate",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: cuanto, cuantos, cuantas.",
+  "explanation": "Zgoda.",
+  "configuration": {
+    "text": "___ más trabajo, más cansado estoy. ___ más libros lees, más sabes. ___ más opciones, peor.",
+    "gaps": [
+      {
+        "accepted": ["Cuanto"]
+      },
+      {
+        "accepted": ["Cuantos"]
+      },
+      {
+        "accepted": ["Cuantas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
