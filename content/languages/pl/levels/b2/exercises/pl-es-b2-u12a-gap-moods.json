@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-gap-moods",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Completa (habla una mujer): choć, gdybym, żeby.",
+  "explanation": "B2.",
+  "configuration": {
+    "text": "___ to trudne, próbuję. ___ miała czas, pojechałabym. Proszę, ___ś przyszła.",
+    "gaps": [
+      {
+        "accepted": ["Choć"]
+      },
+      {
+        "accepted": ["Gdybym"]
+      },
+      {
+        "accepted": ["żeby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

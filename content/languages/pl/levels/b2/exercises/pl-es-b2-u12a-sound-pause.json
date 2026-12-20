@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-sound-pause",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde haces pausa en «To wygodne, ale nie wystarcza»?",
+  "explanation": "Contraste.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes de «ale»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de «nie»."
+      },
+      {
+        "id": "opt-c",
+        "text": "En medio de «wygodne»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

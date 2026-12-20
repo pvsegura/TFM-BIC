@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-listen-thesis",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál es la tesis de Lucía?",
+  "explanation": "Zastąpi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El traductor no sustituye a la persona."
+      },
+      {
+        "id": "opt-b",
+        "text": "El traductor siempre se equivoca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los idiomas no sirven."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

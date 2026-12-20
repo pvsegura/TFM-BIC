@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-listen-task",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Andrzej?",
+  "explanation": "Biuletyn.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un artículo de opinión sobre aprender idiomas."
+      },
+      {
+        "id": "opt-b",
+        "text": "La traducción del boletín."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un manual del traductor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

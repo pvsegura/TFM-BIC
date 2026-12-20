@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-opinion",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué expresión introduce tu opinión?",
+  "explanation": "Zdanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Moim zdaniem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Po drugie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na przykład"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

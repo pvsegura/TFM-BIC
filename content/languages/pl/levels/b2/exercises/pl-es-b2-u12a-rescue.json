@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-rescue",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "«Tłumacz mnie uratował.» ¿Qué significa?",
+  "explanation": "Kłopot.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El traductor me sacó de apuros."
+      },
+      {
+        "id": "opt-b",
+        "text": "El traductor me cobró."
+      },
+      {
+        "id": "opt-c",
+        "text": "El traductor se rompió."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u12a-write-reply",
+  "lessonId": "pl-es-b2-unit-12-article",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Has leído el artículo de Lucía y no estás del todo de acuerdo. Escribe un comentario con un argumento en contra y otro a favor.",
+  "explanation": "Comprueba: acuerdo parcial, jednak, ejemplo.",
+  "configuration": {
+    "modelAnswer": "Artykuł mi się podobał, choć nie do końca się zgadzam. To prawda, że rozmowa daje pewność siebie, jednak nie każdy ma na naukę czas. Na przykład mój tata dzięki tłumaczowi robi rzeczy, na które wcześniej nie miał odwagi.",
+    "checklist": ["acuerdo parcial", "to prawda, że", "jednak", "ejemplo"],
+    "minWords": 25,
+    "maxWords": 100
+  }
+}
