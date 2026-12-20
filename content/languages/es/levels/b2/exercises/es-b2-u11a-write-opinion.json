@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-write-opinion",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz, co sądzisz o pracy zdalnej, cieniując opinię.",
+  "explanation": "Sprawdź: no es que + subj., más bien, en realidad, tampoco es para tanto.",
+  "configuration": {
+    "modelAnswer": "No es que el teletrabajo no me guste, sino que echo de menos a mis compañeros. Más bien diría que dos días en casa son ideales. En realidad, trabajo igual, aunque en casa me distraigo más. Tampoco es para tanto: con un horario claro, funciona bien.",
+    "checklist": ["no es que + subjuntivo", "más bien", "en realidad", "tampoco es para tanto"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

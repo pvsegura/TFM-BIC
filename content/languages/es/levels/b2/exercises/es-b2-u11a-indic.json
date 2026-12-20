@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-indic",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "No es que no me guste, sino que ___ cansada.",
+  "explanation": "Druga część.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "estoy"
+      },
+      {
+        "id": "opt-b",
+        "text": "esté"
+      },
+      {
+        "id": "opt-c",
+        "text": "estuviera"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

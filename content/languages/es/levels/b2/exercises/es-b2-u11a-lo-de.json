@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-lo-de",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy „lo de la moto”?",
+  "explanation": "Lo de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta sprawa z motorem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Motor należący do mnie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Motor, który jest tam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

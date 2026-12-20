@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-gap-phrases",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: bien, realidad, tanto.",
+  "explanation": "Zwroty.",
+  "configuration": {
+    "text": "Más ___, no me convence. En ___, no importa. Tampoco es para ___.",
+    "gaps": [
+      {
+        "accepted": ["bien"]
+      },
+      {
+        "accepted": ["realidad"]
+      },
+      {
+        "accepted": ["tanto"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

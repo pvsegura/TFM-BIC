@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-contrast",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "No es que sea tarde, ___ es temprano.",
+  "explanation": "Przeciwstawienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sino que"
+      },
+      {
+        "id": "opt-b",
+        "text": "pero sino"
+      },
+      {
+        "id": "opt-c",
+        "text": "sino de"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

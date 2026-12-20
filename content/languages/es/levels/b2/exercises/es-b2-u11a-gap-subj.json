@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-gap-subj",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w subjuntivo: tener, gustar, saber.",
+  "explanation": "No es que.",
+  "configuration": {
+    "text": "No es que no ___ tiempo, es que no quiero. No es que no me ___ , es que hoy no puedo. No es que no lo ___, es que lo olvidé.",
+    "gaps": [
+      {
+        "accepted": ["tenga"]
+      },
+      {
+        "accepted": ["guste"]
+      },
+      {
+        "accepted": ["sepa"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

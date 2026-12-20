@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 110,
+  "unit": 11,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 11A. No es que no quiera — niuansowanie",
+  "description": "Prostujesz nieporozumienia i cieniujesz opinie: no es que + subjuntivo, sino que; es que; lo de + rzeczownik; más bien, tampoco es para tanto. Ola tłumaczy Nurii, czemu nie przyszła na kolację.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Lo de la cena" },
+    {
+      "type": "explanation",
+      "text": "Marzec. Ola nie przyszła na kolację u Amparo i Nuria myśli, że się obraziła. Ola chce to wyjaśnić, ale tak, żeby nikogo nie urazić. Za pierwszym razem posłuchaj, jaki był prawdziwy powód. Za drugim wypisz zdania, które prostują: no es que…, sino que…"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Nuria",
+          "text": "Oye, Ola, lo de la cena del viernes… ¿Estás enfadada con Amparo?",
+          "translation": "Słuchaj, Ola, z tą kolacją w piątek… Gniewasz się na Amparo?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "¡No, no! No es que esté enfadada, es que estaba agotada.",
+          "translation": "Nie, nie! To nie tak, że się gniewam, po prostu byłam wykończona."
+        },
+        {
+          "speaker": "Nuria",
+          "text": "Ya. Es que Amparo piensa que no te gusta cómo cocina.",
+          "translation": "No właśnie. Bo Amparo myśli, że nie smakuje ci, jak gotuje."
+        },
+        {
+          "speaker": "Ola",
+          "text": "No es que no me guste, sino que llevaba dos noches sin dormir por lo del examen.",
+          "translation": "Nie chodzi o to, że mi nie smakuje, tylko od dwóch nocy nie spałam z powodu tego egzaminu."
+        },
+        {
+          "speaker": "Nuria",
+          "text": "¿Lo del examen de traducción? Pensé que ya lo habías hecho.",
+          "translation": "Chodzi o ten egzamin z tłumaczenia? Myślałam, że już go zrobiłaś."
+        },
+        {
+          "speaker": "Ola",
+          "text": "No, es mañana. Tampoco es para tanto, pero quería descansar.",
+          "translation": "Nie, jest jutro. To nic wielkiego, ale chciałam odpocząć."
+        },
+        {
+          "speaker": "Nuria",
+          "text": "Bueno, más bien deberías habérselo dicho.",
+          "translation": "Cóż, raczej powinnaś była jej to powiedzieć."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Tienes razón. No es que quisiera ocultarlo, simplemente no pensé en ello.",
+          "translation": "Masz rację. To nie tak, że chciałam to ukryć, po prostu o tym nie pomyślałam."
+        },
+        {
+          "speaker": "Nuria",
+          "text": "Pues llámala. En realidad solo quiere saber que estás bien.",
+          "translation": "No to do niej zadzwoń. Tak naprawdę chce tylko wiedzieć, że u ciebie dobrze."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí. Y de paso le propongo cenar el sábado, que esta vez cocino yo.",
+          "translation": "Tak. A przy okazji zaproponuję kolację w sobotę, tym razem gotuję ja."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Słowa niuansowania" },
+    {
+      "type": "table",
+      "caption": "Przydatne zwroty",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["no es que…, es que…", "to nie tak, że…, po prostu…"],
+        ["no es que…, sino que…", "nie chodzi o to, że…, tylko…"],
+        ["lo de + rzeczownik", "ta sprawa z…"],
+        ["más bien", "raczej"],
+        ["en realidad", "tak naprawdę"],
+        ["tampoco es para tanto", "to nic wielkiego"],
+        ["agotado/a", "wykończony/a"],
+        ["ocultar", "ukrywać"]
+      ]
+    },
+    { "type": "section", "phase": "structure", "title": "No es que + subjuntivo" },
+    {
+      "type": "table",
+      "caption": "Jak prostować",
+      "columns": ["Budowa", "Przykład"],
+      "rows": [
+        ["no es que + subjuntivo", "No es que no quiera ir."],
+        ["…, es que + indicativo", "…, es que tengo mucho trabajo."],
+        ["…, sino que + indicativo", "…, sino que estoy cansada."],
+        ["lo de + rzeczownik / imię", "lo de Carlos, lo del piso"],
+        ["lo de + bezokolicznik", "lo de mudarnos"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Po NO ES QUE stoi subjuntivo, nawet gdy po polsku jest zwykły czas: no es que esté enfadada. Po czasie przeszłym: no es que quisiera ocultarlo (imperfecto de subjuntivo). Prawdziwy powód po es que albo sino que jest w indicativo. LO DE + coś skraca całą sprawę: lo de la cena = ta cała sprawa z kolacją."
+    },
+    {
+      "type": "comparison",
+      "source": "Nie chodzi o to, że nie chcę, tylko… / To nie tak, że się gniewam. / Z tym egzaminem… / Raczej…",
+      "target": "No es que no quiera, es que… / No es que esté enfadada. / Lo del examen… / Más bien…",
+      "note": "Po polsku po „że” jest zwykły czas teraźniejszy; po hiszpańsku po no es que konieczny jest subjuntivo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "No es que estoy enfadada.",
+      "right": "No es que esté enfadada.",
+      "explanation": "Po no es que zawsze subjuntivo. Indicativo używasz dopiero w drugiej części: es que estoy cansada."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "No es que no me guste, pero sino que estoy cansada.",
+      "right": "No es que no me guste, sino que estoy cansada.",
+      "explanation": "Sino que samo przeciwstawia. Nie łączy się go z pero."
+    },
+    { "type": "section", "phase": "sound", "title": "Intonacja prostowania" },
+    {
+      "type": "explanation",
+      "text": "W No es que… głos unosi się na końcu części pierwszej, żeby zapowiedzieć ciąg dalszy, a w es que spada: No es que no quiera ↗, es que no puedo ↘. Tym sposobem słychać, że to wyjaśnienie, a nie odmowa."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj z intonacją",
+      "columns": ["Zdanie", "Melodia"],
+      "rows": [
+        ["No es que no quiera,", "↗"],
+        ["es que no puedo.", "↘"],
+        ["Tampoco es para tanto.", "↘"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Odmawianie bez urazy" },
+    {
+      "type": "reading",
+      "title": "Wiadomość Oli",
+      "paragraphs": [
+        "Ola zadzwoniła do Amparo jeszcze tego samego dnia. Zaczęła od przeprosin, potem wyjaśniła: nie chodziło o kolację ani o gotowanie, tylko o egzamin i brak snu.",
+        "Amparo roześmiała się i powiedziała, że w tej sytuacji sama też by nie przyszła.",
+        "W sobotę Ola ugotowała pierogi. Wszyscy zjedli po dwie porcje i nikt już nie pamiętał o piątku."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "W Hiszpanii odmowę zwykle łagodzi się wyjaśnieniem i propozycją innego terminu: es que…, pero otro día.",
+        "Samo „no puedo” bez wyjaśnienia może brzmieć oschle w gronie znajomych.",
+        "„Ya”, powiedziane w odpowiedzi, często znaczy „rozumiem”, niekoniecznie „już”."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: wyjaśnij i przeproś" },
+    {
+      "type": "mission",
+      "title": "Nieporozumienie do naprawienia",
+      "steps": [
+        "Wybierz sytuację: spóźnienie, nieobecność, nieodpisana wiadomość.",
+        "Zacznij od: lo de…",
+        "Sprostuj: No es que…, es que…",
+        "Zaproponuj naprawę: otro día, el sábado…",
+        "Nagraj się i zwróć uwagę na melodię."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "No es que no quiera, es que no puedo.",
+          "translation": "Nie chodzi o to, że nie chcę, po prostu nie mogę."
+        },
+        { "text": "Lo de la cena…", "translation": "Sprawa z kolacją…" },
+        { "text": "Más bien…", "translation": "Raczej…" },
+        { "text": "Tampoco es para tanto.", "translation": "To nic wielkiego." },
+        { "text": "En realidad…", "translation": "Tak naprawdę…" },
+        { "text": "No es que esté enfadada.", "translation": "To nie tak, że się gniewam." }
+      ],
+      "canDo": [
+        "prostować nieporozumienia: no es que + subjuntivo",
+        "podawać prawdziwy powód: es que, sino que",
+        "skracać sprawę przez lo de",
+        "łagodzić opinie: más bien, tampoco es para tanto",
+        "przepraszać i proponować inny termin",
+        "brzmieć uprzejmie dzięki melodii zdania"
+      ]
+    }
+  ]
+}

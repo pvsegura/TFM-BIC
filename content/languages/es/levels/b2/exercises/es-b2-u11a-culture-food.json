@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-culture-food",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Co Ola ugotowała w sobotę?",
+  "explanation": "Polskie danie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pierogi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Paellę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bigos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

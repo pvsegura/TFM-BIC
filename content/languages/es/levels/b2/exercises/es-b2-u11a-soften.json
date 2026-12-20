@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-soften",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Chcesz złagodzić krytykę: „Raczej nie masz racji.” Co pomaga?",
+  "explanation": "Más bien.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Más bien creo que no tienes razón."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seguro que no tienes razón."
+      },
+      {
+        "id": "opt-c",
+        "text": "No tienes razón nunca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

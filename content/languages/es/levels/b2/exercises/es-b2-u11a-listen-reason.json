@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-listen-reason",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola nie przyszła?",
+  "explanation": "Examen.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Była wykończona przed egzaminem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie lubi kuchni Amparo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zapomniała o kolacji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-sound-down",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi „es que no puedo”?",
+  "explanation": "Koniec.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Głos opada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Głos rośnie jak w pytaniu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Krzycząc."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

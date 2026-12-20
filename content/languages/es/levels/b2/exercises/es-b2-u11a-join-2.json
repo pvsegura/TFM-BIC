@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u11a-join-2",
+  "lessonId": "es-b2-unit-11-nuance",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Sprostuj: Estoy triste. (nie) Estoy cansada.",
+  "explanation": "Sino que.",
+  "configuration": {
+    "acceptedAnswers": [
+      "No es que esté triste, sino que estoy cansada.",
+      "No es que esté triste, es que estoy cansada."
+    ],
+    "caseSensitive": false
+  }
+}
