@@ -12,10 +12,19 @@
   "title": "Unidad 10B. Składam reklamację — quejarse con educación",
   "description": "Reclamas con educación y supones lo que ha pasado: pewnie, chyba, musiało, participio en -wszy. Cuidado con reklama / reklamacja y ordynarny. Lucía reclama a la compañía de internet.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Tres días sin internet" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Tres días sin internet"
+    },
     {
       "type": "explanation",
       "text": "Febrero. A Lucía no le funciona internet desde hace tres días. Llama a la compañía y el operador va adivinando qué puede haber pasado. Primera escucha: ¿cómo acaba la cosa? Segunda: apunta las frases en las que alguien supone en vez de asegurar (pewnie, chyba, musiało)."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u10-router-pl.png",
+      "alt": "Una joven morena habla por teléfono con gesto de preocupación ante el portátil; detrás, un router junto al radiador y una ventana con nieve."
     },
     {
       "type": "dialogue",
@@ -72,7 +81,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Reclamaciones" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Reclamaciones"
+    },
     {
       "type": "table",
       "caption": "Vocabulario",
@@ -92,7 +105,11 @@
       "type": "explanation",
       "text": "Falsos amigos: REKLAMACJA es «reclamación» y REKLAMA es «publicidad». ORDYNARNY no es «ordinario» (zwykły), sino «grosero». KOLACJA es la cena, no la colación."
     },
-    { "type": "section", "phase": "structure", "title": "Suponer y el participio en -wszy" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Suponer y el participio en -wszy"
+    },
     {
       "type": "table",
       "caption": "Cómo suponer",
@@ -125,7 +142,11 @@
       "right": "Wróciwszy do domu, usłyszałem telefon.",
       "explanation": "El sujeto del participio y el de la frase principal tienen que ser el mismo. El teléfono no vuelve a casa."
     },
-    { "type": "section", "phase": "sound", "title": "Firme pero cortés" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Firme pero cortés"
+    },
     {
       "type": "explanation",
       "text": "En una reclamación, habla más despacio y baja la voz al final: suena firme sin ser agresivo. Sprawdziwszy suena [spraf-DZHIF-shy], con el acento en la penúltima sílaba. Pewnie: [PEV-ñe]."
@@ -140,7 +161,11 @@
         ["reklamacja", "re-kla-MAC-ja"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Reclamar en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Reclamar en Polonia"
+    },
     {
       "type": "reading",
       "title": "Notas de Lucía",
@@ -159,7 +184,11 @@
         "Al teléfono, apunta el número de la incidencia y el nombre de la persona."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: presenta una reclamación" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: presenta una reclamación"
+    },
     {
       "type": "mission",
       "title": "Llamada y escrito",
@@ -178,10 +207,22 @@
           "text": "Od trzech dni nie mam internetu.",
           "translation": "Llevo tres días sin internet."
         },
-        { "text": "Pewnie uszkodziła się linia.", "translation": "Se habrá estropeado la línea." },
-        { "text": "Musiał zawieść router.", "translation": "Habrá fallado el router." },
-        { "text": "Sprawdziwszy zgłoszenie, widzę…", "translation": "Tras revisar el aviso, veo…" },
-        { "text": "Proszę o odliczenie.", "translation": "Ruego que descuenten." },
+        {
+          "text": "Pewnie uszkodziła się linia.",
+          "translation": "Se habrá estropeado la línea."
+        },
+        {
+          "text": "Musiał zawieść router.",
+          "translation": "Habrá fallado el router."
+        },
+        {
+          "text": "Sprawdziwszy zgłoszenie, widzę…",
+          "translation": "Tras revisar el aviso, veo…"
+        },
+        {
+          "text": "Proszę o odliczenie.",
+          "translation": "Ruego que descuenten."
+        },
         {
           "text": "Czy mógłby Pan podać numer zgłoszenia?",
           "translation": "¿Me da el número de incidencia?"

@@ -1,4 +1,4 @@
-# Fotos pendientes de B2 (19)
+# Fotos pendientes de B2 (16)
 
 Cada prompt genera una foto apaisada. Guarda cada imagen con el nombre de archivo exacto del título.
 
@@ -68,49 +68,31 @@ A young dark-haired Spanish woman negotiating with a middle-aged businessman acr
 A blonde Polish woman negotiating with a middle-aged man in a suit across a meeting table in a modern Warsaw office, documents and tea cups between them, polite concentrated expressions, snow visible through the window, photorealistic colour photograph, no readable text, no letters, no logos
 ```
 
-## 12. `b2-u10-router.png`
-
-```text
-A young blonde woman on the phone looking frustrated next to a home wifi router with blinking lights in a Valencia living room, laptop on the coffee table, late afternoon light, photorealistic colour photograph, no text, no letters, no logos
-```
-
-## 13. `b2-u10-router-pl.png`
-
-```text
-A dark-haired Spanish woman on the phone looking frustrated beside a home wifi router in a Warsaw apartment, laptop on the table, snowy window behind, photorealistic colour photograph, no text, no letters, no logos
-```
-
-## 14. `b2-u11-terrace.png`
-
-```text
-Two young women talking earnestly at an outdoor cafe terrace in Valencia in early spring: one with dark hair listening with a slightly worried face, the blonde one explaining with open hands, coffee on the table, soft sunlight, photorealistic colour photograph, no text, no letters, no logos
-```
-
-## 15. `b2-u11-terrace-pl.png`
+## 12. `b2-u11-terrace-pl.png`
 
 ```text
 Two young women talking earnestly in a cosy Warsaw cafe by the window in early spring: a blonde Polish woman looking worried, a dark-haired Spanish woman explaining with open hands, mugs on the table, photorealistic colour photograph, no text, no letters, no logos
 ```
 
-## 16. `b2-u11-debate.png`
+## 13. `b2-u11-debate.png`
 
 ```text
 Three office colleagues debating over coffee in a Valencia office kitchen: a man gesturing with a phone in hand, a middle-aged woman holding a folded newspaper, a young blonde woman listening and about to speak, spring light, photorealistic colour photograph, no readable text, no letters, no logos
 ```
 
-## 17. `b2-u11-debate-pl.png`
+## 14. `b2-u11-debate-pl.png`
 
 ```text
 Three office colleagues debating over coffee in a Warsaw office kitchen: a man holding up a smartphone, a woman with a folded newspaper, a dark-haired Spanish woman leaning in to speak, bright spring light through the window, photorealistic colour photograph, no readable text, no letters, no logos
 ```
 
-## 18. `b2-u12-article.png`
+## 15. `b2-u12-article.png`
 
 ```text
 A young blonde woman writing an article on a laptop at a desk by a window in Valencia, a notebook and a coffee beside her, a smartphone lying face down, warm May evening light, photorealistic colour photograph, no readable text, no letters, no logos
 ```
 
-## 19. `b2-u12-article-pl.png`
+## 16. `b2-u12-article-pl.png`
 
 ```text
 A dark-haired Spanish woman writing on a laptop at a desk by a window in Warsaw, a cat asleep near the notebook, a smartphone face down, warm May evening light over city rooftops, photorealistic colour photograph, no readable text, no letters, no logos

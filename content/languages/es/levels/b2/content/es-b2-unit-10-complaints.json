@@ -11,10 +11,19 @@
   "title": "Jednostka 10B. Se habrá caído la línea — reklamacja po hiszpańsku",
   "description": "Reklamujesz grzecznie i skutecznie i zgadujesz, co się stało: habrá + participio, habría + participio. Ola reklamuje u dostawcy internetu, który trzy dni nie działa.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Trzy dni bez internetu" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Trzy dni bez internetu"
+    },
     {
       "type": "explanation",
       "text": "Luty. U Oli od trzech dni nie działa internet. Dzwoni do operatora, a konsultant zgaduje, co mogło się stać. Za pierwszym razem posłuchaj, jak sprawa się kończy. Za drugim wypisz zdania, w których ktoś przypuszcza, a nie twierdzi: habrá…, habría…"
+    },
+    {
+      "type": "image",
+      "asset": "b2-u10-router.png",
+      "alt": "Młoda kobieta na kanapie rozmawia przez telefon z niezadowoloną miną i rozkłada rękę; na stoliku laptop, w głębi router przy drzwiach balkonowych."
     },
     {
       "type": "dialogue",
@@ -71,7 +80,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa reklamacji" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa reklamacji"
+    },
     {
       "type": "table",
       "caption": "Słownictwo",
@@ -91,7 +104,11 @@
       "type": "explanation",
       "text": "Fałszywy przyjaciel: EL ANUNCIO to reklama, a LA RECLAMACIÓN to reklamacja. Nie mylić z „reclamo” w znaczeniu przynęty."
     },
-    { "type": "section", "phase": "structure", "title": "Przypuszczenia: habrá, habría" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Przypuszczenia: habrá, habría"
+    },
     {
       "type": "table",
       "caption": "Czas i przypuszczenie",
@@ -129,7 +146,11 @@
       "right": "Ha llegado, lo vi entrar hace una hora.",
       "explanation": "Jeśli wiesz na pewno, nie używaj trybu przypuszczenia. Habrá oznacza, że zgadujesz."
     },
-    { "type": "section", "phase": "sound", "title": "Stanowczo, ale grzecznie" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Stanowczo, ale grzecznie"
+    },
     {
       "type": "explanation",
       "text": "W reklamacji mów wolniej i niżej na końcu zdania: to brzmi stanowczo, a nie agresywnie. W habrá akcent jest na końcu: a-BRÁ; w habría na środku: a-BRÍ-a. Różnicę słychać w akcencie."
@@ -144,7 +165,11 @@
         ["reclamación", "re-kla-ma-CIÓN"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Reklamowanie w Hiszpanii" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Reklamowanie w Hiszpanii"
+    },
     {
       "type": "reading",
       "title": "Notatka Oli",
@@ -163,7 +188,11 @@
         "Gdy firma nie reaguje, pomoc daje urząd ds. ochrony konsumentów (oficina de consumo)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: złóż reklamację" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: złóż reklamację"
+    },
     {
       "type": "mission",
       "title": "Rozmowa i pismo",
@@ -182,8 +211,14 @@
           "text": "Llevo tres días sin internet.",
           "translation": "Od trzech dni nie mam internetu."
         },
-        { "text": "Se habrá caído la línea.", "translation": "Pewnie padła linia." },
-        { "text": "Habría podido venir ayer.", "translation": "Mógł przyjść wczoraj." },
+        {
+          "text": "Se habrá caído la línea.",
+          "translation": "Pewnie padła linia."
+        },
+        {
+          "text": "Habría podido venir ayer.",
+          "translation": "Mógł przyjść wczoraj."
+        },
         {
           "text": "Me habría gustado que me avisaran.",
           "translation": "Wolałbym, żeby mnie uprzedzili."

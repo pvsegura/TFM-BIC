@@ -11,10 +11,19 @@
   "title": "Jednostka 11A. No es que no quiera — niuansowanie",
   "description": "Prostujesz nieporozumienia i cieniujesz opinie: no es que + subjuntivo, sino que; es que; lo de + rzeczownik; más bien, tampoco es para tanto. Ola tłumaczy Nurii, czemu nie przyszła na kolację.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Lo de la cena" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Lo de la cena"
+    },
     {
       "type": "explanation",
       "text": "Marzec. Ola nie przyszła na kolację u Amparo i Nuria myśli, że się obraziła. Ola chce to wyjaśnić, ale tak, żeby nikogo nie urazić. Za pierwszym razem posłuchaj, jaki był prawdziwy powód. Za drugim wypisz zdania, które prostują: no es que…, sino que…"
+    },
+    {
+      "type": "image",
+      "asset": "b2-u11-terrace.png",
+      "alt": "Dwie kobiety rozmawiają przy kawiarnianym stoliku na słonecznej ulicy: blondynka tłumaczy coś, rozkładając dłonie, a brunetka słucha z zatroskaną miną."
     },
     {
       "type": "dialogue",
@@ -71,7 +80,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa niuansowania" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa niuansowania"
+    },
     {
       "type": "table",
       "caption": "Przydatne zwroty",
@@ -87,7 +100,11 @@
         ["ocultar", "ukrywać"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "No es que + subjuntivo" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "No es que + subjuntivo"
+    },
     {
       "type": "table",
       "caption": "Jak prostować",
@@ -122,7 +139,11 @@
       "right": "No es que no me guste, sino que estoy cansada.",
       "explanation": "Sino que samo przeciwstawia. Nie łączy się go z pero."
     },
-    { "type": "section", "phase": "sound", "title": "Intonacja prostowania" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Intonacja prostowania"
+    },
     {
       "type": "explanation",
       "text": "W No es que… głos unosi się na końcu części pierwszej, żeby zapowiedzieć ciąg dalszy, a w es que spada: No es que no quiera ↗, es que no puedo ↘. Tym sposobem słychać, że to wyjaśnienie, a nie odmowa."
@@ -137,7 +158,11 @@
         ["Tampoco es para tanto.", "↘"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Odmawianie bez urazy" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Odmawianie bez urazy"
+    },
     {
       "type": "reading",
       "title": "Wiadomość Oli",
@@ -156,7 +181,11 @@
         "„Ya”, powiedziane w odpowiedzi, często znaczy „rozumiem”, niekoniecznie „już”."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: wyjaśnij i przeproś" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: wyjaśnij i przeproś"
+    },
     {
       "type": "mission",
       "title": "Nieporozumienie do naprawienia",
@@ -175,11 +204,26 @@
           "text": "No es que no quiera, es que no puedo.",
           "translation": "Nie chodzi o to, że nie chcę, po prostu nie mogę."
         },
-        { "text": "Lo de la cena…", "translation": "Sprawa z kolacją…" },
-        { "text": "Más bien…", "translation": "Raczej…" },
-        { "text": "Tampoco es para tanto.", "translation": "To nic wielkiego." },
-        { "text": "En realidad…", "translation": "Tak naprawdę…" },
-        { "text": "No es que esté enfadada.", "translation": "To nie tak, że się gniewam." }
+        {
+          "text": "Lo de la cena…",
+          "translation": "Sprawa z kolacją…"
+        },
+        {
+          "text": "Más bien…",
+          "translation": "Raczej…"
+        },
+        {
+          "text": "Tampoco es para tanto.",
+          "translation": "To nic wielkiego."
+        },
+        {
+          "text": "En realidad…",
+          "translation": "Tak naprawdę…"
+        },
+        {
+          "text": "No es que esté enfadada.",
+          "translation": "To nie tak, że się gniewam."
+        }
       ],
       "canDo": [
         "prostować nieporozumienia: no es que + subjuntivo",
