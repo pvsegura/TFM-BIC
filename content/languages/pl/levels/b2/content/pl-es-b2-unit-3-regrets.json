@@ -12,10 +12,19 @@
   "title": "Unidad 3A. Żałuję, że… — arrepentimientos",
   "description": "Hablas de lo que lamentas y de lo que pudo ser distinto: żałuję, że nie obejrzałam mieszkania; powinnam była cię posłuchać; trzeba było zadzwonić; gdybym nie podpisała umowy, teraz mogłabym się wyprowadzić.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Piso nuevo, problema nuevo" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Piso nuevo, problema nuevo"
+    },
     {
       "type": "explanation",
       "text": "Primera semana de Lucía en Varsovia. Alquiló un piso por internet sin verlo, aunque la directora se lo había desaconsejado. Llama a Kasia a las dos de la madrugada. Primera escucha: ¿qué le pasa al piso? Segunda: apunta las frases que hablan de lo que pudo ser distinto y fíjate en żałuję, powinnam była y trzeba było."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u3-night-call.png",
+      "alt": "De noche, una joven en pijama habla por teléfono sentada en la cama, con cara de agobio, entre cajas sin abrir; bajo el balcón hay un bar lleno."
     },
     {
       "type": "dialogue",
@@ -87,7 +96,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Pisos y remordimientos" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Pisos y remordimientos"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -107,7 +120,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — POSŁUCHAĆ KOGOŚ va con genitivo: posłuchaj mnie, nie posłuchałam jej. PRZYJŚĆ DO GŁOWY se construye con dativo, como «ocurrírsele»: nie przyszło mi to do głowy. ŻAŁOWAĆ puede ir con genitivo (żałuję tej decyzji, lamento esa decisión) o con że + oración (żałuję, że tam pojechałam)."
     },
-    { "type": "section", "phase": "structure", "title": "Żałuję, powinienem był, trzeba było" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Żałuję, powinienem był, trzeba było"
+    },
     {
       "type": "explanation",
       "text": "Para el pasado irreal ya conoces gdybym + pasado: gdybym zobaczyła ulicę, nie podpisałabym (si hubiera visto la calle, no habría firmado). Ahora añades tres formas de lamentar: żałuję, że (nie) + pasado; powinienem był / powinnam była + infinitivo; y la impersonal trzeba było + infinitivo, muy coloquial. Y para lo que pudiste hacer: mogłem / mogłam + infinitivo."
@@ -175,7 +192,11 @@
       "right": "Żałuję, że nie obejrzałam mieszkania.",
       "explanation": "Detrás de żałuję, że va el pasado normal: lamentas algo que pasó de verdad. Sin condicional, igual que detrás de szkoda, że."
     },
-    { "type": "section", "phase": "sound", "title": "Powinnam była, trzeba było" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Powinnam była, trzeba było"
+    },
     {
       "type": "explanation",
       "text": "En powinienem el acento va en la penúltima sílaba: po-wi-NIE-nem. Powinnam: po-WIN-nam, con nn doble, que se mantiene un poco más. Powinnam była se dice de un tirón, como una sola palabra: [po-WIN-nam BY-wa]. Trzeba było, muy frecuente en la conversación, suena casi [TSHE-ba BY-wo], y con tono de reproche la voz sube en trzeba."
@@ -191,7 +212,11 @@
         ["żałuję", "[zha-WU-ye]", "me arrepiento, lo lamento"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Alquilar en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Alquilar en Polonia"
+    },
     {
       "type": "reading",
       "title": "Moje trzy błędy z mieszkaniem",
@@ -211,7 +236,11 @@
         "La cisza nocna, normalmente de 22:00 a 6:00, suele figurar en el reglamento de los edificios, y perturbar el descanso nocturno es una infracción."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: tus errores y lecciones" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: tus errores y lecciones"
+    },
     {
       "type": "mission",
       "title": "Cuenta una decisión de la que te arrepientes",
@@ -246,9 +275,18 @@
           "text": "Gdybym nie podpisała umowy, teraz mogłabym się wyprowadzić.",
           "translation": "Si no hubiera firmado el contrato, ahora podría irme."
         },
-        { "text": "Co się stało, to się nie odstanie.", "translation": "Lo hecho, hecho está." },
-        { "text": "Nie przyszło mi to do głowy.", "translation": "No se me había ocurrido." },
-        { "text": "Mogłaś mi powiedzieć!", "translation": "¡Podrías habérmelo dicho!" }
+        {
+          "text": "Co się stało, to się nie odstanie.",
+          "translation": "Lo hecho, hecho está."
+        },
+        {
+          "text": "Nie przyszło mi to do głowy.",
+          "translation": "No se me había ocurrido."
+        },
+        {
+          "text": "Mogłaś mi powiedzieć!",
+          "translation": "¡Podrías habérmelo dicho!"
+        }
       ],
       "canDo": [
         "lamentar el pasado con żałuję, że (nie) + pasado",

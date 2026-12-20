@@ -11,10 +11,19 @@
   "title": "Jednostka 4A. Llevo meses buscando — procesy",
   "description": "Opowiadasz o procesach, które trwają albo dopiero się kończą: llevo cuatro meses buscando trabajo, llevo dos semanas sin dormir bien, llevo enviados cincuenta currículos, ando buscando piso, voy mejorando, acabé trabajando de camarera. Peryfrazy z gerundio i participio.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Marta przyjeżdża do Walencji" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Marta przyjeżdża do Walencji"
+    },
     {
       "type": "explanation",
       "text": "Marta w końcu przyjeżdża do Walencji i śpi na kanapie Oli, tak jak obiecała. Od kilku miesięcy szuka pracy. Siedzą na tarasie i rozmawiają. Za pierwszym razem posłuchaj, jak idzie Marcie szukanie pracy. Za drugim wypisz wszystkie wyrażenia z llevar, andar, ir i acabar."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u4-terrace.png",
+      "alt": "Zachód słońca na tarasie na dachu: dwie dziewczyny z laptopem, jedna pokazuje coś na ekranie, druga patrzy zaskoczona."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Szukanie pracy" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Szukanie pracy"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -111,7 +124,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — ESTRENAR to typowo hiszpańskie słowo: użyć czegoś pierwszy raz (estrenar zapatos, estrenar piso) albo mieć premierę (estrenar una película). CAER BIEN działa jak gustar: le caí bien (spodobałam mu się jako osoba), me cae fatal (nie znoszę go). POQUÍSIMO to poco + -ísimo: bardzo, bardzo mało."
     },
-    { "type": "section", "phase": "structure", "title": "Llevar, andar, ir, acabar" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Llevar, andar, ir, acabar"
+    },
     {
       "type": "explanation",
       "text": "W B1 poznałeś llevar + czas + gerundio (llevo dos años viviendo aquí) i ir + gerundio (voy mejorando). B2 dodaje odcienie. LLEVAR SIN + bezokolicznik: jak długo czegoś nie robisz. LLEVAR + participio: ile już zrobiłeś (participio zgadza się z rzeczownikiem). ANDAR + gerundio: robisz coś tu i tam, bez porządku. ACABAR + gerundio: jak coś się w końcu skończyło, często nieoczekiwanie."
@@ -177,7 +194,11 @@
       "right": "Llevo un mes aquí. / Estoy aquí desde hace un mes.",
       "explanation": "Z llevar możesz pominąć gerundio przy estar: llevo un mes aquí. Po desde przy okresie czasu potrzebujesz hace: desde hace un mes (od miesiąca), ale desde marzo (od marca)."
     },
-    { "type": "section", "phase": "sound", "title": "Gerundio: -ando, -iendo" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Gerundio: -ando, -iendo"
+    },
     {
       "type": "explanation",
       "text": "Gerundio zawsze ma akcent na -AN- albo -IEN-: bus-KAN-do, en-ten-DIEN-do, a-SIEN-do. Ie wymawiasz jako jedną sylabę. W llevo cuatro meses buscando akcent zdania pada na liczbę i na czasownik: YE-vo KUA-tro ME-ses bus-KAN-do. Uwaga na ll: w większości Hiszpanii brzmi jak polskie j: [YE-vo]."
@@ -193,7 +214,11 @@
         ["acabé trabajando", "[a-ka-BE tra-ba-CHAN-do]", "skończyło się na tym, że pracowałam"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Szukanie pracy w Hiszpanii" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Szukanie pracy w Hiszpanii"
+    },
     {
       "type": "reading",
       "title": "Cuatro meses buscando",
@@ -213,7 +238,11 @@
         "Prácticas to staż, często dla studentów albo absolwentów. W rozmowach o pracy w Hiszpanii częste są pytania o dyspozycyjność (disponibilidad) i o to, kiedy możesz zacząć (incorporación inmediata)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twój proces" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twój proces"
+    },
     {
       "type": "mission",
       "title": "Opowiedz o czymś, co robisz od dłuższego czasu",
@@ -244,13 +273,22 @@
           "text": "Voy entendiendo algo de valenciano.",
           "translation": "Coraz więcej rozumiem po walencku."
         },
-        { "text": "Ando haciendo traducciones.", "translation": "Robię tu i tam tłumaczenia." },
+        {
+          "text": "Ando haciendo traducciones.",
+          "translation": "Robię tu i tam tłumaczenia."
+        },
         {
           "text": "Acabé trabajando de camarera.",
           "translation": "Skończyło się na tym, że byłam kelnerką."
         },
-        { "text": "Le caíste bien.", "translation": "Spodobałaś mu się." },
-        { "text": "¿Te paso el contacto?", "translation": "Dać ci namiar?" }
+        {
+          "text": "Le caíste bien.",
+          "translation": "Spodobałaś mu się."
+        },
+        {
+          "text": "¿Te paso el contacto?",
+          "translation": "Dać ci namiar?"
+        }
       ],
       "canDo": [
         "mówić, od kiedy coś robisz i czego nie robisz: llevar + gerundio, llevar sin + bezokolicznik",

@@ -686,6 +686,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     audio), repaso de 24; scripts `b2-exam.mjs`, `pl-es-b2-exam.mjs`, `b2-review-10-12.mjs`, `pl-es-b2-review-10-12.mjs`.
   - B2 escrito entero en los dos cursos. Falta: las fotos (prompts en los scripts `b2-unit-*.mjs`, lista entregada al
     usuario) y añadir los bloques `image`.
+  - 2026-12-20: 19 fotos de B2 integradas; quedan 19, ver `PROMPTS-FOTOS-B2.md`.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

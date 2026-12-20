@@ -11,10 +11,19 @@
   "title": "Jednostka 7A. ¿Qué pasa, tía? — język potoczny",
   "description": "Rozumiesz i używasz języka potocznego: currar, pasta, flipar, mola, estar hecho polvo, ser un rollo. Rozpoznajesz wypełniacze (o sea, en plan, es que, ¿sabes?) i wiesz, kiedy mówić tú, a kiedy usted. Piwo po pracy z kolegami Marty.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Piwo po pracy" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Piwo po pracy"
+    },
     {
       "type": "explanation",
       "text": "Piątek, siódma wieczorem. Dani, nowy stażysta, zaprasza Martę i Olę na piwo na Ruzafie. Dani mówi bardzo szybko i bardzo potocznie, a Marta nie zawsze go rozumie. Za pierwszym razem posłuchaj, o czym rozmawiają. Za drugim wypisz słowa potoczne i wypełniacze: o sea, en plan, es que, ¿sabes?"
+    },
+    {
+      "type": "image",
+      "asset": "b2-u7-canas.png",
+      "alt": "Troje młodych ludzi śmieje się przy stoliku na tarasie baru w Ruzafie, z piwem i tapas; chłopak z kręconymi włosami opowiada, gestykulując, nad nimi świecą lampki."
     },
     {
       "type": "dialogue",
@@ -81,7 +90,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa potoczne" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa potoczne"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -101,7 +114,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — MOLAR działa jak gustar: me mola, ¿os mola? FLIPAR ma wiele form: flipar, estar flipando, ¡flipas! (nie uwierzysz). TÍO / TÍA to nie tylko wujek i ciotka: między młodymi ludźmi to „stary”, „stara”. Zwrot ME APUNTO (zapisuję się) to naturalne „wchodzę w to”."
     },
-    { "type": "section", "phase": "structure", "title": "Wypełniacze i ty / usted" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Wypełniacze i ty / usted"
+    },
     {
       "type": "explanation",
       "text": "Wypełniacze (muletillas) nie zmieniają znaczenia, ale porządkują rozmowę. O SEA wprowadza wyjaśnienie (znaczy). EN PLAN to „w sensie, jakby” u młodych. ES QUE wprowadza wymówkę albo przyczynę (bo…). ¿SABES? i ¿NO? szukają zgody. BUENO zaczyna albo łagodzi odpowiedź. PUES rozpoczyna reakcję (no to). Używaj ich z umiarem: dwa albo trzy w zdaniu to już za dużo."
@@ -141,7 +158,11 @@
       "right": "Buenos días. Necesitaría el certificado de empadronamiento, por favor.",
       "explanation": "Potoczny język jest świetny między znajomymi, ale nie w urzędzie, u lekarza ani w pierwszym kontakcie z klientem. Tío / tía, ¿qué pasa? i muletillas zostaw na piwo z przyjaciółmi."
     },
-    { "type": "section", "phase": "sound", "title": "Mowa szybka: pa' y to'" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Mowa szybka: pa' y to'"
+    },
     {
       "type": "explanation",
       "text": "W mowie potocznej Hiszpanie skracają słowa. PARA często brzmi pa': voy pa' casa. TODO bywa to': to' el día. Końcówka -ADO traci d: cansado brzmi [kan-SAO], he currado brzmi [e-ku-RRAO]. Nie musisz tak mówić, ale musisz to rozumieć. W piśmie formalnym zawsze pisz pełne formy."
@@ -157,7 +178,11 @@
         ["He currado mucho.", "[e-ku-RRAO-MU-czo]", "Dużo harowałem."]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Quedar para tomar algo" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Quedar para tomar algo"
+    },
     {
       "type": "reading",
       "title": "Diccionario de supervivencia",
@@ -177,7 +202,11 @@
         "Wiele słów potocznych zmienia się z pokolenia na pokolenie i z regionu na region. Guay, mola i flipar rozumie cała Hiszpania; młodzi wymyślają co roku nowe. Gdy nie rozumiesz, po prostu zapytaj: ¿Qué significa…?"
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: wiadomość do przyjaciela" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: wiadomość do przyjaciela"
+    },
     {
       "type": "mission",
       "title": "Opowiedz o tygodniu na luzie, a potem formalnie",
@@ -192,14 +221,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Estoy hecha polvo.", "translation": "Jestem padnięta." },
-        { "text": "He currado un montón.", "translation": "Strasznie dużo harowałam." },
-        { "text": "Ha sido un rollo.", "translation": "To było nudne." },
-        { "text": "Andrés estaba flipando.", "translation": "Andrés był w szoku." },
-        { "text": "¿Os mola el plan?", "translation": "Podoba wam się plan?" },
-        { "text": "¡Va a ser una pasada!", "translation": "Będzie odlot!" },
-        { "text": "Es que tengo prisa.", "translation": "Bo się spieszę." },
-        { "text": "Puedes tutearme.", "translation": "Możesz mówić mi na ty." }
+        {
+          "text": "Estoy hecha polvo.",
+          "translation": "Jestem padnięta."
+        },
+        {
+          "text": "He currado un montón.",
+          "translation": "Strasznie dużo harowałam."
+        },
+        {
+          "text": "Ha sido un rollo.",
+          "translation": "To było nudne."
+        },
+        {
+          "text": "Andrés estaba flipando.",
+          "translation": "Andrés był w szoku."
+        },
+        {
+          "text": "¿Os mola el plan?",
+          "translation": "Podoba wam się plan?"
+        },
+        {
+          "text": "¡Va a ser una pasada!",
+          "translation": "Będzie odlot!"
+        },
+        {
+          "text": "Es que tengo prisa.",
+          "translation": "Bo się spieszę."
+        },
+        {
+          "text": "Puedes tutearme.",
+          "translation": "Możesz mówić mi na ty."
+        }
       ],
       "canDo": [
         "rozumieć i używać słów potocznych: currar, pasta, flipar, molar, ser un rollo, estar hecho polvo",

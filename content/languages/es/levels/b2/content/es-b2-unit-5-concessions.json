@@ -11,10 +11,19 @@
   "title": "Jednostka 5A. Aunque llueva — ustępstwa",
   "description": "Mówisz „mimo że” na różne sposoby: aunque está nublado (wiem, że jest pochmurno) i aunque llueva (nawet jeśli będzie padać), aunque fuera millonaria (nawet gdybym była). Dodajesz a pesar de, a pesar de que i aun así. Planujesz długi weekend w Walencji.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Plan na długi weekend" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Plan na długi weekend"
+    },
     {
       "type": "explanation",
       "text": "Marta dostała pracę i już mieszka w Walencji. Z Olą i Nurią planują wycieczkę nad Albuferę na długi weekend majowy. Prognoza nie jest dobra. Za pierwszym razem posłuchaj, co postanawiają. Za drugim wypisz zdania z aunque i zwróć uwagę, kiedy po nim stoi indicativo, a kiedy subjuntivo."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u5-albufera.png",
+      "alt": "Trzy dziewczyny w kurtkach przeciwdeszczowych śmieją się w drewnianej łódce na lagunie Albufera; słońce przebija się przez chmury."
     },
     {
       "type": "dialogue",
@@ -81,7 +90,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Pogoda i wycieczki" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Pogoda i wycieczki"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -101,7 +114,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PUENTE to dosłownie „most”: gdy święto wypada we wtorek albo czwartek, wiele osób bierze wolny poniedziałek albo piątek i robi „most” do weekendu. ¡OJO! (oko) to ostrzeżenie: ¡ojo con el bolso! LO MALO ES QUE / LO BUENO ES QUE wprowadzają złą albo dobrą stronę sprawy."
     },
-    { "type": "section", "phase": "structure", "title": "Aunque + indicativo czy subjuntivo?" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Aunque + indicativo czy subjuntivo?"
+    },
     {
       "type": "explanation",
       "text": "Po aunque wybierasz tryb według tego, co wiesz i co chcesz powiedzieć. INDICATIVO: przeszkoda jest faktem i to jest nowa informacja — aunque está nublado (wiem, że jest pochmurno). PRESENTE DE SUBJUNTIVO: przeszkoda jest możliwa albo nieważna — aunque llueva (nawet jeśli będzie padać), aunque sea cara (może jest droga, wszystko jedno). IMPERFECTO DE SUBJUNTIVO: przeszkoda jest mało prawdopodobna albo nierealna — aunque fuera millonaria."
@@ -159,7 +176,11 @@
       "right": "Aunque llueva mañana… / Aun así, se llega bien.",
       "explanation": "A pesar de que stosuj głównie do faktów (z indicativo). Dla przyszłych możliwości wybierz aunque + subjuntivo. A aun así zawsze pisz bez akcentu."
     },
-    { "type": "section", "phase": "sound", "title": "Aunque, aun así" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Aunque, aun así"
+    },
     {
       "type": "explanation",
       "text": "Aunque ma akcent na pierwszej sylabie, a au to dyftong: [AUN-ke]. Aun así brzmi [a-un-a-SI]: tutaj a i u są w osobnych sylabach, a mocne jest SI. Zdanie z aunque ma dwie części: głos wznosi się na końcu pierwszej (aunque llueva ↗) i opada na końcu drugiej (yo voy ↘). Krótka pauza między częściami pomaga słuchaczowi."
@@ -175,7 +196,11 @@
         ["a pesar de que", "[a-pe-SAR-de-ke]", "mimo że"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La Albufera" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La Albufera"
+    },
     {
       "type": "reading",
       "title": "Un sábado en la Albufera",
@@ -195,7 +220,11 @@
         "Wśród walencjan prawdziwa paella to temat poważny. Popularny w internecie żart mówi, że paella z chorizo to po prostu „ryż z dodatkami”, a nie paella."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: plan mimo wszystko" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: plan mimo wszystko"
+    },
     {
       "type": "mission",
       "title": "Zaplanuj wycieczkę mimo przeszkód",
@@ -210,7 +239,10 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Aunque llueva, yo voy.", "translation": "Nawet jeśli będzie padać, ja jadę." },
+        {
+          "text": "Aunque llueva, yo voy.",
+          "translation": "Nawet jeśli będzie padać, ja jadę."
+        },
         {
           "text": "Aunque está nublado, saldrá el sol.",
           "translation": "Chociaż jest pochmurno, wyjdzie słońce."
@@ -227,12 +259,18 @@
           "text": "A pesar de la lluvia, hay que reservar.",
           "translation": "Mimo deszczu trzeba zarezerwować."
         },
-        { "text": "A pesar de que vivo aquí…", "translation": "Mimo że tu mieszkam…" },
+        {
+          "text": "A pesar de que vivo aquí…",
+          "translation": "Mimo że tu mieszkam…"
+        },
         {
           "text": "Es lento; aun así, se llega bien.",
           "translation": "Jest wolny; mimo to dojedzie się bez problemu."
         },
-        { "text": "Lo malo es que…", "translation": "Problem w tym, że…" }
+        {
+          "text": "Lo malo es que…",
+          "translation": "Problem w tym, że…"
+        }
       ],
       "canDo": [
         "wybierać tryb po aunque: indicativo dla faktów, subjuntivo dla możliwości i rzeczy nieważnych",

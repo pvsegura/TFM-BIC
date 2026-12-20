@@ -12,10 +12,19 @@
   "title": "Unidad 5A. Choćby padało — concesiones",
   "description": "Dices «aunque» de varias maneras: chociaż pada (es un hecho), nawet jeśli będzie padać (puede pasar), nawet gdybym była milionerką (irreal), choćby padało (pase lo que pase). Añades mimo deszczu, mimo że y mimo to. Planeas la majówka en Kazimierz Dolny.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Plan para la majówka" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Plan para la majówka"
+    },
     {
       "type": "explanation",
       "text": "Kasia ha conseguido el trabajo y ya vive en Varsovia. Con Lucía y Ewa planean una escapada a Kazimierz Dolny para la majówka, el puente de mayo. La previsión no es buena. Primera escucha: ¿qué deciden? Segunda: apunta cada forma de decir «aunque» (chociaż, mimo że, nawet jeśli, nawet gdyby, choćby)."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u5-kazimierz.png",
+      "alt": "Tres jóvenes se ríen bajo dos paraguas en una mesa de café de la plaza de Kazimierz Dolny un día de lluvia; una sostiene un pan en forma de gallo, con el pozo de madera y las ruinas del castillo al fondo."
     },
     {
       "type": "dialogue",
@@ -82,7 +91,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El tiempo y las escapadas" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El tiempo y las escapadas"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -102,7 +115,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — MAJÓWKA viene de maj (mayo): el 1 y el 3 de mayo son festivos en Polonia, y mucha gente coge libre el 2 para tener un puente largo. CZAS NAJWYŻSZY (el tiempo más alto) es «ya va siendo hora»: czas najwyższy, żebyś spróbowała. PROBLEM W TYM, ŻE es el «lo malo es que» del polaco."
     },
-    { "type": "section", "phase": "structure", "title": "Cinco maneras de decir «aunque»" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cinco maneras de decir «aunque»"
+    },
     {
       "type": "explanation",
       "text": "En español cambias el modo después de aunque; en polaco cambias la conjunción. CHOCIAŻ / CHOĆ y MIMO ŻE: el obstáculo es un hecho (chociaż jest pochmurno). NAWET JEŚLI + futuro: puede pasar (nawet jeśli będzie padać). NAWET GDYBY + pasado con terminación de persona: irreal o poco probable (nawet gdybym była milionerką). CHOĆBY + pasado con terminación: «pase lo que pase» (choćby padało, jadę)."
@@ -166,7 +183,11 @@
       "right": "Nawet jeśli będzie padać… / Choćby padało, jadę.",
       "explanation": "Gdyby y choćby nunca llevan futuro ni presente: van con la forma del pasado (padało, była, miał) y la terminación de persona se pega a la conjunción: gdybym, gdybyś, choćbym, choćbyś."
     },
-    { "type": "section", "phase": "sound", "title": "Chociaż, choćby, mimo że" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Chociaż, choćby, mimo że"
+    },
     {
       "type": "explanation",
       "text": "En polaco el acento va en la penúltima sílaba: CHO-ciaż, CHOĆ-by, MI-mo że. Ojo con choćby: la ć suena suave, como una ch española muy palatal, seguida de b: [CHOĆ-by]. Gdybym también pone el acento en la penúltima: [GDY-bym]. En la frase concesiva la voz sube al final de la primera parte (choćby padało ↗) y baja al final de la segunda (jadę ↘)."
@@ -182,7 +203,11 @@
         ["nawet gdybym", "[NA-vet GDY-bym]", "aunque yo (+ irreal)"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Kazimierz Dolny" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Kazimierz Dolny"
+    },
     {
       "type": "reading",
       "title": "Majówka w Kazimierzu",
@@ -202,7 +227,11 @@
         "El kogut kazimierski, un pan con forma de gallo, es el producto típico del pueblo. Se vende en todas las panaderías del pueblo y es el recuerdo típico de la visita."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: el plan pase lo que pase" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: el plan pase lo que pase"
+    },
     {
       "type": "mission",
       "title": "Planea una escapada a pesar de los obstáculos",
@@ -217,7 +246,10 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Choćby padało, jadę.", "translation": "Aunque llueva, voy." },
+        {
+          "text": "Choćby padało, jadę.",
+          "translation": "Aunque llueva, voy."
+        },
         {
           "text": "Chociaż jest pochmurno, wyjdzie słońce.",
           "translation": "Aunque está nublado, saldrá el sol."
@@ -226,13 +258,22 @@
           "text": "Nawet jeśli będzie drożej, chcę mieszkać w centrum.",
           "translation": "Aunque sea más caro, quiero estar en el centro."
         },
-        { "text": "Nawet gdybym była milionerką…", "translation": "Aunque fuera millonaria…" },
+        {
+          "text": "Nawet gdybym była milionerką…",
+          "translation": "Aunque fuera millonaria…"
+        },
         {
           "text": "Mimo deszczu trzeba zarezerwować.",
           "translation": "A pesar de la lluvia, hay que reservar."
         },
-        { "text": "Mimo że tu mieszkam…", "translation": "Aunque vivo aquí…" },
-        { "text": "Mimo to da się dojechać.", "translation": "Aun así, se puede llegar." },
+        {
+          "text": "Mimo że tu mieszkam…",
+          "translation": "Aunque vivo aquí…"
+        },
+        {
+          "text": "Mimo to da się dojechać.",
+          "translation": "Aun así, se puede llegar."
+        },
         {
           "text": "Co prawda jest drogo, ale warto.",
           "translation": "Es verdad que es caro, pero merece la pena."

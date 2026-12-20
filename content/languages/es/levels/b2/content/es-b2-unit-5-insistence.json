@@ -11,10 +11,19 @@
   "title": "Jednostka 5B. Por mucho que insistas — mocne ustępstwa",
   "description": "Mówisz „choćby nie wiem jak”: por mucho que insistas, por más que busque, por muy caro que sea. Dodajesz digan lo que digan, pase lo que pase, aun sabiéndolo i y eso que. Marta szuka mieszkania na Ruzafie i negocjuje z agencją.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Mieszkanie na Ruzafie" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Mieszkanie na Ruzafie"
+    },
     {
       "type": "explanation",
       "text": "Marta znalazła mieszkanie na Ruzafie, ale agencja chce od niej wysokiej opłaty. Ola idzie z nią na spotkanie. Za pierwszym razem posłuchaj, jak kończy się rozmowa. Za drugim wypisz zdania z por mucho que, por más que, por muy… que i zwroty typu pase lo que pase."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u5-keys.png",
+      "alt": "Młoda kobieta pokazuje pęk kluczy w pustym, jasnym mieszkaniu z ozdobnymi płytkami na podłodze; za nią koleżanka klaszcze i się uśmiecha, obok otwarte drzwi balkonowe."
     },
     {
       "type": "dialogue",
@@ -81,7 +90,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Wynajem i negocjacje" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Wynajem i negocjacje"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -164,7 +177,11 @@
       "right": "Y eso que lo tenía todo preparado.",
       "explanation": "Y eso que zawsze wprowadza fakt, więc łączy się z indicativo. Najczęściej stoi na końcu, po głównym zdaniu, i dodaje coś, co powinno było zmienić sytuację, ale nie zmieniło."
     },
-    { "type": "section", "phase": "sound", "title": "Nacisk w mocnych ustępstwach" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Nacisk w mocnych ustępstwach"
+    },
     {
       "type": "explanation",
       "text": "W tych zdaniach mówiący podkreśla słowo „ilości”: por MUCHO que insistas, por MUY caro que sea. Mocne słowo wymawiasz wyraźniej i trochę wyżej. W pase lo que pase oba pase mają akcent na pierwszej sylabie: [PA-se-lo-ke-PA-se], a całość brzmi jak jedno słowo z dwoma szczytami. Y eso que wymawia się płynnie: [ie-SO-ke]."
@@ -180,7 +197,11 @@
         ["y eso que", "[ie-SO-ke]", "a przecież"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Wynajem mieszkania w Hiszpanii" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Wynajem mieszkania w Hiszpanii"
+    },
     {
       "type": "reading",
       "title": "Cómo no pagar lo que no te toca",
@@ -200,7 +221,11 @@
         "Przed podpisaniem warto poprosić o wszystko na piśmie: kto płaci rachunki (suministros), czy można mieć zwierzęta i kto naprawia sprzęty. Zwrot por escrito to bezpieczne słowo w każdej negocjacji."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: nie ustąpię" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: nie ustąpię"
+    },
     {
       "type": "mission",
       "title": "Wynegocjuj coś stanowczo, ale grzecznie",
@@ -223,15 +248,30 @@
           "text": "Por más que busquéis, no encontraréis nada igual.",
           "translation": "Choćbyście nie wiem jak szukały, nie znajdziecie nic takiego."
         },
-        { "text": "Por muy bonito que sea…", "translation": "Choćby było nie wiem jak ładne…" },
-        { "text": "Aun sabiendo cómo es…", "translation": "Nawet wiedząc, jaki jest…" },
+        {
+          "text": "Por muy bonito que sea…",
+          "translation": "Choćby było nie wiem jak ładne…"
+        },
+        {
+          "text": "Aun sabiendo cómo es…",
+          "translation": "Nawet wiedząc, jaki jest…"
+        },
         {
           "text": "Y eso que lo tenía todo preparado.",
           "translation": "A przecież miałam wszystko przygotowane."
         },
-        { "text": "Pase lo que pase…", "translation": "Cokolwiek się stanie…" },
-        { "text": "Digan lo que digan…", "translation": "Niech mówią, co chcą…" },
-        { "text": "Sea como sea…", "translation": "Tak czy inaczej…" }
+        {
+          "text": "Pase lo que pase…",
+          "translation": "Cokolwiek się stanie…"
+        },
+        {
+          "text": "Digan lo que digan…",
+          "translation": "Niech mówią, co chcą…"
+        },
+        {
+          "text": "Sea como sea…",
+          "translation": "Tak czy inaczej…"
+        }
       ],
       "canDo": [
         "wyrażać mocne ustępstwo: por mucho que, por más que + subjuntivo",

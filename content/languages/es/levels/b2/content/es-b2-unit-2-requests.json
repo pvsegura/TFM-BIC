@@ -11,10 +11,19 @@
   "title": "Jednostka 2A. Me pidió que fuera — przekazujemy prośby",
   "description": "Opowiadasz, o co ktoś cię prosił, co ci kazał i co radził: me pidió que fuera, me dijeron que enviara los papeles, quería que me quedara. Poznajesz zgodność czasów (correlación de tiempos) i odróżniasz me dijo que llegaba (informacja) od me dijo que llegara (polecenie).",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Telefon z Walencji" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Telefon z Walencji"
+    },
     {
       "type": "explanation",
       "text": "Piątek wieczorem. Ola dzwoni do Marty: firma z Walencji zaproponowała jej pracę. Opowiada, o co ją poproszono w rozmowie telefonicznej, co powiedziała mama i czego chce pani Moreno. Za pierwszym razem posłuchaj, jakie decyzje Ola musi podjąć. Za drugim wypisz wszystkie prośby i polecenia — i formę czasownika po que."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u2-phone.png",
+      "alt": "Młoda kobieta siedzi po turecku na kanapie z laptopem i z uśmiechem rozmawia przez telefon; obok leży wydrukowana umowa."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Umowy, przeprowadzki i gratulacje" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Umowy, przeprowadzki i gratulacje"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -111,7 +124,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — ¡ENHORABUENA! mówisz z okazji sukcesu (praca, egzamin, ślub), a ¡FELICIDADES! raczej z okazji urodzin i świąt; w praktyce często się mieszają. FORMAR to nie „formować”, tylko „szkolić, kształcić”: la formación to szkolenie, wykształcenie. TOMARSE ALGO BIEN to „przyjąć coś dobrze”: ¿cómo se lo ha tomado?"
     },
-    { "type": "section", "phase": "structure", "title": "Correlación de tiempos" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Correlación de tiempos"
+    },
     {
       "type": "explanation",
       "text": "W B1 przekazywałeś prośby w czasie teraźniejszym: me pide que vaya, dice que la llames. Kiedy czasownik prośby jest w czasie przeszłym (pidió, dijo, quería, recomendó) albo w condicional, po que stawiasz imperfecto de subjuntivo: me pidió que fuera, quería que me quedara. To właśnie correlación de tiempos: czas w zdaniu głównym „ciągnie” za sobą czas w zdaniu z que."
@@ -161,7 +178,11 @@
       "right": "Yo solo te pido que me dejes el sofá.",
       "explanation": "Correlación działa w obie strony: jeśli prośba jest w teraźniejszości (te pido), po que stoi presente de subjuntivo. Właśnie ten błąd zrobiła Marta, a Ola ją poprawiła. Imperfecto de subjuntivo idzie po czasownikach w przeszłości i w condicional."
     },
-    { "type": "section", "phase": "sound", "title": "Pidió, pidiera, pidieron" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Pidió, pidiera, pidieron"
+    },
     {
       "type": "explanation",
       "text": "Formy indefinido i imperfecto de subjuntivo brzmią podobnie, ale akcent jest w innym miejscu. Pidió ma akcent na końcu: pi-DIÓ. Pidiera, tak jak pidieron, ma akcent na -die-: pi-DIE-ra. Ie wymawiasz jako jedną sylabę, szybko: [pi-DIE-ra], a nie [pi-di-E-ra]. To samo w dijo / dijera: DI-jo, di-JE-ra, z hiszpańskim j jak polskie ch."
@@ -177,7 +198,11 @@
         ["se fue", "se fuera", "se FUE / se FUE-ra"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Zmiana pracy w Hiszpanii" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Zmiana pracy w Hiszpanii"
+    },
     {
       "type": "reading",
       "title": "Todo el mundo me pidió algo",
@@ -197,7 +222,11 @@
         "Ruzafa (po walencku Russafa) to modna dzielnica Walencji, pełna kawiarni i galerii. Zauważ, że wiele miejsc w Walencji ma dwie nazwy: kastylijską i walencką."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: kto cię o co prosił?" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: kto cię o co prosił?"
+    },
     {
       "type": "mission",
       "title": "Opowiedz o prośbach i radach",
@@ -224,7 +253,10 @@
           "text": "Me dijo que no firmara nada.",
           "translation": "Powiedziała, żebym nic nie podpisywała."
         },
-        { "text": "Me dijo que estaba orgullosa.", "translation": "Powiedziała, że jest dumna." },
+        {
+          "text": "Me dijo que estaba orgullosa.",
+          "translation": "Powiedziała, że jest dumna."
+        },
         {
           "text": "Quería que me quedara hasta febrero.",
           "translation": "Chciała, żebym została do lutego."
@@ -233,8 +265,14 @@
           "text": "Te pido que me dejes el sofá.",
           "translation": "Proszę cię, żebyś zostawiła mi kanapę."
         },
-        { "text": "¡Enhorabuena!", "translation": "Gratulacje!" },
-        { "text": "¿Cómo se lo ha tomado?", "translation": "Jak to przyjął / przyjęła?" }
+        {
+          "text": "¡Enhorabuena!",
+          "translation": "Gratulacje!"
+        },
+        {
+          "text": "¿Cómo se lo ha tomado?",
+          "translation": "Jak to przyjął / przyjęła?"
+        }
       ],
       "canDo": [
         "przekazać prośby i polecenia z przeszłości: me pidió que + imperfecto de subjuntivo",

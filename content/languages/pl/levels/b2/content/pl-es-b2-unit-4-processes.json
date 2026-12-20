@@ -12,10 +12,19 @@
   "title": "Unidad 4A. Naszukałam się… — procesos y prefijos",
   "description": "Cuentas procesos con los matices de los prefijos: naszukałam się pracy (he buscado muchísimo), przepracowałam tam pięć lat, w końcu się wyspałam, poczytam trochę, rozpłakałam się, doczytałam do końca. Y desde cuándo: szukam pracy od czterech miesięcy.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Kasia llega a Varsovia" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Kasia llega a Varsovia"
+    },
     {
       "type": "explanation",
       "text": "Kasia por fin visita a Lucía en Varsovia. Lleva meses buscando trabajo. Están en el balcón y charlan. Primera escucha: ¿cómo le va a Kasia la búsqueda? Segunda: apunta los verbos con prefijo (na-, prze-, wy-, po-, roz-, do-) y piensa qué matiz añade cada uno."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u4-terrace.png",
+      "alt": "Atardecer en una terraza: dos chicas con un portátil; una señala la pantalla y la otra mira sorprendida."
     },
     {
       "type": "dialogue",
@@ -92,7 +101,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Buscar trabajo" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Buscar trabajo"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -112,7 +125,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — para «desde cuándo» ya sabes que el polaco usa od + genitivo con el presente: szukam pracy od czterech miesięcy (llevo cuatro meses buscando). La negación va con nie normal: od dwóch tygodni nie śpię dobrze (llevo dos semanas sin dormir bien). Lo que el español dice con perífrasis, el polaco a menudo lo dice con un prefijo."
     },
-    { "type": "section", "phase": "structure", "title": "Prefijos con matiz" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Prefijos con matiz"
+    },
     {
       "type": "explanation",
       "text": "En B1 viste que el prefijo convierte un verbo en perfectivo: czytać → przeczytać. En B2 los prefijos añaden matices concretos: cuánto tiempo, con qué intensidad, hasta dónde. Muchos van con się y tienen equivalentes españoles con perífrasis: rozpłakać się = echarse a llorar, naszukać się = buscar hasta hartarse, wyspać się = dormir lo suficiente."
@@ -179,7 +196,11 @@
       "right": "Przepracowałam w firmie pięć lat. / Pracuję w firmie od pięciu lat.",
       "explanation": "Prze- marca un periodo cerrado: el tiempo va en acusativo, sin preposición (przepracowałam pięć lat). Od + genitivo es para algo que sigue ahora, con el presente: pracuję od pięciu lat."
     },
-    { "type": "section", "phase": "sound", "title": "Prefijos y się" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Prefijos y się"
+    },
     {
       "type": "explanation",
       "text": "El prefijo no se acentúa: el acento sigue en la penúltima sílaba del verbo entero, na-szu-KA-łam, prze-pra-co-WA-łam. Się es átono y se apoya en la palabra anterior: wy-SPA-łam się suena casi [wy-SPA-wam-shie]. En roz-, la z final se ensordece antes de una consonante sorda: rozpłakać suena [ros-PWA-kach]."
@@ -195,7 +216,11 @@
         ["wyspałam się", "[wy-SPA-wam shie]", "he dormido lo suficiente"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Buscar trabajo en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Buscar trabajo en Polonia"
+    },
     {
       "type": "reading",
       "title": "Cztery miesiące szukania",
@@ -215,7 +240,11 @@
         "En los anuncios de empleo polacos es habitual pedir que el CV incluya una cláusula de consentimiento para el tratamiento de datos personales (klauzula RODO). Muchos candidatos la añaden al final del currículo."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: tu proceso" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: tu proceso"
+    },
     {
       "type": "mission",
       "title": "Cuenta algo que llevas tiempo haciendo",
@@ -234,16 +263,34 @@
           "text": "Szukam pracy od czterech miesięcy.",
           "translation": "Llevo cuatro meses buscando trabajo."
         },
-        { "text": "Naszukałam się ofert.", "translation": "He buscado ofertas hasta hartarme." },
-        { "text": "Przepracowałam tam pięć lat.", "translation": "Trabajé allí cinco años." },
-        { "text": "Rozpłakałam się.", "translation": "Me eché a llorar." },
-        { "text": "W końcu się wyspałam.", "translation": "Por fin he dormido lo suficiente." },
+        {
+          "text": "Naszukałam się ofert.",
+          "translation": "He buscado ofertas hasta hartarme."
+        },
+        {
+          "text": "Przepracowałam tam pięć lat.",
+          "translation": "Trabajé allí cinco años."
+        },
+        {
+          "text": "Rozpłakałam się.",
+          "translation": "Me eché a llorar."
+        },
+        {
+          "text": "W końcu się wyspałam.",
+          "translation": "Por fin he dormido lo suficiente."
+        },
         {
           "text": "Pochodziłam trochę po Starym Mieście.",
           "translation": "He paseado un poco por el casco antiguo."
         },
-        { "text": "Naczekałam się na takie słowa!", "translation": "¡Cuánto he esperado oír eso!" },
-        { "text": "Dać ci kontakt?", "translation": "¿Te paso el contacto?" }
+        {
+          "text": "Naczekałam się na takie słowa!",
+          "translation": "¡Cuánto he esperado oír eso!"
+        },
+        {
+          "text": "Dać ci kontakt?",
+          "translation": "¿Te paso el contacto?"
+        }
       ],
       "canDo": [
         "decir desde cuándo haces algo: od + genitivo + presente",

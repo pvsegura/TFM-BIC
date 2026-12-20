@@ -11,10 +11,19 @@
   "title": "Jednostka 1A. ¿Y si pudieras…? — hipotezy",
   "description": "Pierwsza lekcja B2: wyobrażasz sobie sytuacje mało prawdopodobne i nierealne (si tuviera…, si fuera…, si pudiera…). Poznajesz pretérito imperfecto de subjuntivo i odróżniasz si me llaman (realne) od si me llamaran (wyobrażone).",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Gra przy sobremesie" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Gra przy sobremesie"
+    },
     {
       "type": "explanation",
       "text": "Niedziela po obiedzie u Marty w Madrycie. Marta, Ola i Piotr grają w karty z pytaniami „Co byś zrobił, gdyby…?”. Potem rozmowa schodzi na prawdziwy dylemat Oli: dostała ofertę pracy w Walencji. Za pierwszym razem posłuchaj, co odpowiada każdy z przyjaciół. Za drugim zwróć uwagę na nowe formy czasownika po si: pudieras, hablara, fuera, aceptara."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u1-sobremesa.png",
+      "alt": "Troje przyjaciół przy stole po obiedzie: chłopak czyta na głos kartę z pytaniem, a dwie dziewczyny słuchają i się śmieją; za nimi otwarty balkon."
     },
     {
       "type": "dialogue",
@@ -81,7 +90,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Marzenia, decyzje i przeprowadzki" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Marzenia, decyzje i przeprowadzki"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -101,7 +114,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — TOCAR to nie tylko „dotykać”: me toca znaczy „moja kolej” (i „trafiło mi się”), a te toca fregar to „ty zmywasz”. MANDAR to „wysyłać”, ale też „rządzić, wydawać polecenia”: aquí mando yo — tu ja rządzę. MUJER i HOMBRE na początku zdania nie są obraźliwe: to przyjacielskie „daj spokój, no co ty”."
     },
-    { "type": "section", "phase": "structure", "title": "Pretérito imperfecto de subjuntivo" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Pretérito imperfecto de subjuntivo"
+    },
     {
       "type": "explanation",
       "text": "Na poziomie B1 poznałeś subjuntivo w czasie teraźniejszym (que tengas, ojalá venga). Teraz czas na jego formę przeszłą: imperfecto de subjuntivo. Tworzy się ją bardzo regularnie, od 3. osoby liczby mnogiej czasu indefinido: odcinasz -ron i dodajesz -ra. Dlatego wszystkie nieregularności z indefinido przechodzą do nowej formy: tuvieron → tuviera, fueron → fuera."
@@ -182,7 +199,11 @@
       "right": "Si estuviera en Tokio… / Si fuera a Tokio…",
       "explanation": "Fuera to forma i od ser, i od ir: si fuera rica (gdybym była bogata), si fuera a Tokio (gdybym pojechała do Tokio). Znaczenie wynika z kontekstu, zwykle z przyimka a po ir. Do bycia w jakimś miejscu potrzebujesz estar: si estuviera en Tokio."
     },
-    { "type": "section", "phase": "sound", "title": "Hablara czy hablará?" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Hablara czy hablará?"
+    },
     {
       "type": "explanation",
       "text": "Imperfecto de subjuntivo i futuro różnią się czasem tylko akcentem. Hablara ma akcent na przedostatniej sylabie, bez akcentu graficznego: ha-BLA-ra (gdybym mówił). Hablará ma akcent na ostatniej sylabie i tyldę: ha-bla-RÁ (będzie mówić). W mowie słychać to wyraźnie, więc wymawiaj obie formy starannie. W formie nosotros akcent zawsze pada na trzecią sylabę od końca: ha-BLÁ-ra-mos."
@@ -198,7 +219,11 @@
         ["tuviéramos [tu-BIE-ra-mos]", "tendremos [ten-DRE-mos]", "gdybyśmy mieli / będziemy mieć"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Gdyby…" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Gdyby…"
+    },
     {
       "type": "reading",
       "title": "Un año sabático: ¿qué harías?",
@@ -218,7 +243,11 @@
         "Yo que tú + condicional (yo que tú, iría) znasz już z A2. To potoczny odpowiednik si yo fuera tú: oba znaczą „na twoim miejscu”."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: karty z pytaniami" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: karty z pytaniami"
+    },
     {
       "type": "mission",
       "title": "Przygotuj własną grę „¿Qué harías si…?”",
@@ -233,7 +262,10 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¿Qué harías si pudieras…?", "translation": "Co byś zrobił, gdybyś mógł…?" },
+        {
+          "text": "¿Qué harías si pudieras…?",
+          "translation": "Co byś zrobił, gdybyś mógł…?"
+        },
         {
           "text": "Si hablara japonés, viviría en Tokio.",
           "translation": "Gdybym mówił po japońsku, mieszkałbym w Tokio."
@@ -254,8 +286,14 @@
           "text": "Yo que tú, iría a la entrevista.",
           "translation": "Na twoim miejscu poszedłbym na rozmowę."
         },
-        { "text": "Te toca.", "translation": "Twoja kolej." },
-        { "text": "Te echaríamos de menos.", "translation": "Tęsknilibyśmy za tobą." }
+        {
+          "text": "Te toca.",
+          "translation": "Twoja kolej."
+        },
+        {
+          "text": "Te echaríamos de menos.",
+          "translation": "Tęsknilibyśmy za tobą."
+        }
       ],
       "canDo": [
         "utworzyć imperfecto de subjuntivo od formy indefinido",

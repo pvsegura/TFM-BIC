@@ -12,10 +12,19 @@
   "title": "Unidad 7A. Siema, co tam? — el polaco coloquial",
   "description": "Entiendes y usas el polaco de la calle: spoko, kasa, ogarnąć, padnięty, nuda, masakra, czad. Reconoces las muletillas (no, wiesz, w sensie, generalnie) y los diminutivos expresivos (piwko, kawka, momencik). Sabes cuándo ty y cuándo Pan / Pani. Una cerveza después del trabajo.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Una cerveza después del trabajo" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Una cerveza después del trabajo"
+    },
     {
       "type": "explanation",
       "text": "Viernes, siete de la tarde. Kuba, el becario nuevo, invita a Kasia y a Lucía a una cerveza en un bar junto al Vístula. Kuba habla muy rápido y muy coloquial, y Lucía no siempre lo entiende. Primera escucha: ¿de qué hablan? Segunda: apunta las palabras coloquiales, las muletillas (no, wiesz, w sensie) y los diminutivos."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u7-piwko.png",
+      "alt": "Tres jóvenes se ríen en tumbonas junto al Vístula al atardecer, con cerveza y una zapiekanka en la mesa; al fondo, más gente y un puente sobre el río."
     },
     {
       "type": "dialogue",
@@ -82,7 +91,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Palabras coloquiales" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Palabras coloquiales"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -102,7 +115,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — MASAKRA significa casi siempre algo horrible (korki to masakra), pero entre jóvenes también puede ser algo impresionante: depende del tono. WCHODZIĆ W COŚ (entrar en algo) es «apuntarse». WPAŚĆ (caer) se usa para el dinero que llega (wpadła wypłata) y para visitas cortas (wpadnij do mnie = pásate por casa)."
     },
-    { "type": "section", "phase": "structure", "title": "Muletillas, diminutivos y ty / Pan" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Muletillas, diminutivos y ty / Pan"
+    },
     {
       "type": "explanation",
       "text": "La muletilla más importante del polaco es NO. No significa «no»: es «sí», «bueno» o «pues». No pewnie! (¡pues claro!), No dobra (bueno, vale), No i co? (¿y qué?). Otras: WIESZ (¿sabes?), W SENSIE (o sea), GENERALNIE (en general, en plan), JAKBY (como, en plan; entre jóvenes), KURCZĘ (¡vaya!, exclamación suave). Úsalas con moderación."
@@ -147,7 +164,11 @@
       "right": "Dzień dobry. Chciałabym się zameldować, proszę.",
       "explanation": "El registro coloquial es para amigos y compañeros. En oficinas, con el médico o con un cliente nuevo: Dzień dobry, Pan / Pani, proszę y formas completas. Siema, spoko o masakra quedan para la cerveza."
     },
-    { "type": "section", "phase": "sound", "title": "No!, No?, Noo…" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "No!, No?, Noo…"
+    },
     {
       "type": "explanation",
       "text": "La misma palabra cambia de sentido con la entonación. NO! corto y bajando: «¡sí, claro!». NO? subiendo: «¿verdad?», «¿a que sí?». NOO… alargado: duda, «bueno…». En el habla rápida también se reducen grupos: w ogóle suena [vo-GU-le], trzeba suena [TSHE-ba] y jabłko suena [YAP-ko]. No hace falta que lo imites, pero sí que lo reconozcas."
@@ -163,7 +184,11 @@
         ["w ogóle", "[vo-GU-le]", "en absoluto, en general"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Wyjść na piwko" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Wyjść na piwko"
+    },
     {
       "type": "reading",
       "title": "Słownik przetrwania",
@@ -183,7 +208,11 @@
         "Las palabras coloquiales cambian rápido y muchas llegan del inglés: ogarnąć (apañárselas), lol, cringe, sorki (perdona). Si no entiendes algo, pregunta sin miedo: Co to znaczy…?"
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: mensaje a un amigo" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: mensaje a un amigo"
+    },
     {
       "type": "mission",
       "title": "Cuenta tu semana en plan informal y luego en formal",
@@ -198,14 +227,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Jestem padnięta.", "translation": "Estoy hecha polvo." },
-        { "text": "Harowałam jak wół.", "translation": "He currado como una burra." },
-        { "text": "To była masakra.", "translation": "Fue un horror." },
-        { "text": "Ale czad!", "translation": "¡Qué pasada!" },
-        { "text": "Idziemy na piwko?", "translation": "¿Vamos a tomar unas cañas?" },
-        { "text": "Spoko, wchodzę.", "translation": "Vale, me apunto." },
-        { "text": "No pewnie!", "translation": "¡Pues claro!" },
-        { "text": "Jesteśmy na ty.", "translation": "Nos tratamos de tú." }
+        {
+          "text": "Jestem padnięta.",
+          "translation": "Estoy hecha polvo."
+        },
+        {
+          "text": "Harowałam jak wół.",
+          "translation": "He currado como una burra."
+        },
+        {
+          "text": "To była masakra.",
+          "translation": "Fue un horror."
+        },
+        {
+          "text": "Ale czad!",
+          "translation": "¡Qué pasada!"
+        },
+        {
+          "text": "Idziemy na piwko?",
+          "translation": "¿Vamos a tomar unas cañas?"
+        },
+        {
+          "text": "Spoko, wchodzę.",
+          "translation": "Vale, me apunto."
+        },
+        {
+          "text": "No pewnie!",
+          "translation": "¡Pues claro!"
+        },
+        {
+          "text": "Jesteśmy na ty.",
+          "translation": "Nos tratamos de tú."
+        }
       ],
       "canDo": [
         "entender y usar palabras coloquiales: spoko, kasa, padnięty, harować, masakra, czad, ochrzan",

@@ -11,10 +11,19 @@
   "title": "Jednostka 1B. Ojalá pudiera — niemożliwe życzenia",
   "description": "Wyrażasz życzenia możliwe i niemożliwe: ojalá me llamen (może się uda) i ojalá fuera viernes (na pewno nie). Mówisz, czego chciałbyś od innych: me gustaría que vinieras, sería genial que… i wzdychasz z zazdrością: ¡quién pudiera!",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Poniedziałek rano w agencji" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Poniedziałek rano w agencji"
+    },
     {
       "type": "explanation",
       "text": "Poniedziałek, dziewiąta rano, pada deszcz. Ola i Javier piją kawę w agencji, zanim zacznie się praca. Ola wczoraj była na rozmowie w sprawie pracy w Walencji. Za pierwszym razem posłuchaj, czego sobie życzą. Za drugim zapisz, które życzenia mogą się spełnić, a które nie — i jaka forma czasownika stoi po ojalá."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u1-monday.png",
+      "alt": "Deszczowy poranek w biurze: dziewczyna i chłopak z kubkami rozmarzyli się przy ekspresie, a starsza kobieta z teczką patrzy na nich z uniesioną brwią."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Marzenia i westchnienia" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Marzenia i westchnienia"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -106,7 +119,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — COGER w Hiszpanii znaczy „wziąć, złapać”, a w rozmowie o pracy „przyjąć”: ¿te van a coger? W wielu krajach Ameryki Łacińskiej to słowo jest wulgarne; tam mówi się tomar albo contratar. LO + przymiotnik tworzy rzeczownik: lo difícil (to, co trudne), lo bueno, lo malo. YA ME GUSTARÍA A MÍ to ironiczne „chciałbym, ale nie ma szans”."
     },
-    { "type": "section", "phase": "structure", "title": "Ojalá: możliwe czy niemożliwe?" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Ojalá: możliwe czy niemożliwe?"
+    },
     {
       "type": "explanation",
       "text": "Ojalá z subjuntivo w czasie teraźniejszym znasz z B1: ojalá haga sol, ojalá vengáis. Taka forma mówi o życzeniu, które może się spełnić. Z imperfecto de subjuntivo, które poznałeś w lekcji 1A, życzenie staje się mało prawdopodobne albo niemożliwe: ojalá fuera viernes (a jest poniedziałek), ojalá mis padres hablaran español (a nie mówią). To mówiący decyduje, jak bardzo wierzy w swoje życzenie."
@@ -175,7 +192,11 @@
       "right": "Me gustaría que vinieras.",
       "explanation": "Po me gustaría que nie stawiasz indicativo, a w staranniejszym hiszpańskim także nie presente de subjuntivo. Condicional w zdaniu głównym prowadzi do imperfecto de subjuntivo. Więcej o tej zasadzie, zwanej correlación de tiempos, w jednostce 2."
     },
-    { "type": "section", "phase": "sound", "title": "¡Ojalá! — intonacja westchnienia" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "¡Ojalá! — intonacja westchnienia"
+    },
     {
       "type": "explanation",
       "text": "Ojalá ma akcent na ostatniej sylabie: o-ja-LÁ, a j brzmi jak polskie ch. Słowo pochodzi z arabskiego wyrażenia oznaczającego „jeśli Bóg zechce”. W życzeniach niemożliwych głos zwykle zaczyna wysoko i powoli opada, jak przy westchnieniu: ¡O-ja-LÁ fue-ra VIER-nes…! W ¡Quién pudiera! akcent pada mocno na quién, a całe zdanie jest krótkie i wykrzyknikowe."
@@ -195,7 +216,11 @@
         ]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Lista niemożliwych życzeń" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Lista niemożliwych życzeń"
+    },
     {
       "type": "reading",
       "title": "Mis deseos imposibles",
@@ -215,7 +240,11 @@
         "W Polsce od kilku lat większość sklepów jest zamknięta w niedziele. W Hiszpanii godziny otwarcia w niedziele zależą od regionu: w Madrycie wiele sklepów jest otwartych, a w wielu innych regionach tylko w wybrane niedziele w roku."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twoja lista życzeń" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twoja lista życzeń"
+    },
     {
       "type": "mission",
       "title": "Napisz listę życzeń możliwych i niemożliwych",
@@ -230,17 +259,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Ojalá fuera viernes.", "translation": "Szkoda, że to nie piątek." },
-        { "text": "Ojalá me llamen pronto.", "translation": "Oby szybko zadzwonili." },
-        { "text": "Ojalá estuvieras aquí.", "translation": "Szkoda, że cię tu nie ma." },
-        { "text": "Me gustaría que vinieras.", "translation": "Chciałbym, żebyś przyszedł." },
+        {
+          "text": "Ojalá fuera viernes.",
+          "translation": "Szkoda, że to nie piątek."
+        },
+        {
+          "text": "Ojalá me llamen pronto.",
+          "translation": "Oby szybko zadzwonili."
+        },
+        {
+          "text": "Ojalá estuvieras aquí.",
+          "translation": "Szkoda, że cię tu nie ma."
+        },
+        {
+          "text": "Me gustaría que vinieras.",
+          "translation": "Chciałbym, żebyś przyszedł."
+        },
         {
           "text": "Sería genial que nos dieran el viernes libre.",
           "translation": "Byłoby super, gdyby dali nam wolny piątek."
         },
-        { "text": "¡Quién pudiera!", "translation": "Kto by nie chciał!" },
-        { "text": "Ya me gustaría a mí.", "translation": "Sam bym chciał." },
-        { "text": "Lo difícil es mi familia.", "translation": "Najtrudniej jest z rodziną." }
+        {
+          "text": "¡Quién pudiera!",
+          "translation": "Kto by nie chciał!"
+        },
+        {
+          "text": "Ya me gustaría a mí.",
+          "translation": "Sam bym chciał."
+        },
+        {
+          "text": "Lo difícil es mi familia.",
+          "translation": "Najtrudniej jest z rodziną."
+        }
       ],
       "canDo": [
         "odróżnić życzenie możliwe (ojalá + presente) od niemożliwego (ojalá + imperfecto de subjuntivo)",

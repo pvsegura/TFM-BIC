@@ -12,10 +12,19 @@
   "title": "Unidad 2A. Kazała mi… — transmitir peticiones",
   "description": "Cuentas qué te pidieron, qué te mandaron y qué te aconsejaron: poprosiła, żebym zaczęła, kazała mi wysłać umowę, radziła mi, żebym szukała, zależy jej na tym, żebym została. Pasas el imperativo al estilo indirecto y distingues powiedziała, że de powiedziała, żeby.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La llamada de Varsovia" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La llamada de Varsovia"
+    },
     {
       "type": "explanation",
       "text": "Viernes por la tarde. Lucía llama a Kasia: la empresa de Varsovia le ha ofrecido el trabajo. Le cuenta qué le pidieron por teléfono, qué dijo su madre y qué quiere la señora Nowicka. Primera escucha: ¿qué decisiones tiene que tomar Lucía? Segunda: apunta todas las peticiones y órdenes, y fíjate en qué caso va la persona: mi o mnie."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u2-phone.png",
+      "alt": "Una joven sentada en el sofá con un portátil habla por teléfono muy contenta; a su lado hay un contrato impreso."
     },
     {
       "type": "dialogue",
@@ -92,7 +101,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Contratos, mudanzas y felicitaciones" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Contratos, mudanzas y felicitaciones"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -115,7 +128,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda — GRATULACJE es para un logro (trabajo, examen); para un cumpleaños se dice wszystkiego najlepszego. PRZYUCZYĆ (de uczyć, enseñar) es «formar a alguien en un trabajo». WYPOWIEDZENIE es el preaviso y también la carta de dimisión: złożyć wypowiedzenie, presentar la dimisión. ŚWIADECTWO PRACY es el certificado que te da la empresa cuando te vas."
     },
-    { "type": "section", "phase": "structure", "title": "Kazać, prosić, radzić, zależeć" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Kazać, prosić, radzić, zależeć"
+    },
     {
       "type": "explanation",
       "text": "En B1 aprendiste poprosił, żeby… El polaco tiene más verbos para transmitir peticiones y cada uno pide un caso para la persona: prosić a alguien en acusativo (poprosiła mnie), kazać y radzić en dativo (kazała mi, radziła mi). Kazać y radzić pueden ir con infinitivo o con żeby; prosić se usa sobre todo con żeby o con o + acusativo (prosić o pomoc)."
@@ -175,7 +192,11 @@
       "right": "Powiedziała, żebym nic nie podpisywała.",
       "explanation": "Una prohibición se dice con el imperfectivo (nie podpisuj, nie wyjeżdżaj), y al transmitirla también: żebym nie podpisywała, żebym nie wyjeżdżała. El perfectivo con nie suena a advertencia de un accidente: uważaj, żebyś nie spadł (cuidado, no te caigas)."
     },
-    { "type": "section", "phase": "sound", "title": "Że, żeby, żebym" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Że, żeby, żebym"
+    },
     {
       "type": "explanation",
       "text": "La ż suena como la j francesa de «journal» o la ll muy marcada del español de Buenos Aires: [zh]. Que y żeby se distinguen por una sílaba: że [zhe] (que, información) y żeby [ZHE-by] (que, petición). Con terminación de singular, el acento sigue en la primera sílaba: żebym [ZHE-bym], żebyś [ZHE-byś]. Kazała mi se dice en un solo grupo: [ka-ZA-wa-mi]."
@@ -191,7 +212,11 @@
         ["zależy mi na tym", "[za-LE-zhy mi na tym]", "me importa que"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Cambiar de trabajo en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Cambiar de trabajo en Polonia"
+    },
     {
       "type": "reading",
       "title": "Wszyscy mnie o coś prosili",
@@ -211,7 +236,11 @@
         "Mokotów es un barrio de Varsovia con muchas oficinas. A la zona de oficinas de la calle Domaniewska los varsovianos la llaman en broma «Mordor na Domaniewskiej», por el reino oscuro de Tolkien."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: ¿quién te pidió qué?" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: ¿quién te pidió qué?"
+    },
     {
       "type": "mission",
       "title": "Cuenta peticiones y consejos",
@@ -230,7 +259,10 @@
           "text": "Poprosiła mnie, żebym zaczęła w marcu.",
           "translation": "Me pidió que empezara en marzo."
         },
-        { "text": "Kazała mi odesłać umowę.", "translation": "Me mandó devolver el contrato." },
+        {
+          "text": "Kazała mi odesłać umowę.",
+          "translation": "Me mandó devolver el contrato."
+        },
         {
           "text": "Radziła mi, żebym szukała mieszkania na Mokotowie.",
           "translation": "Me aconsejó que buscara piso en Mokotów."
@@ -247,8 +279,14 @@
           "text": "Zależy jej na tym, żebym została.",
           "translation": "Le importa mucho que me quede."
         },
-        { "text": "Gratulacje!", "translation": "¡Enhorabuena!" },
-        { "text": "Jak to przyjęła?", "translation": "¿Cómo se lo ha tomado?" }
+        {
+          "text": "Gratulacje!",
+          "translation": "¡Enhorabuena!"
+        },
+        {
+          "text": "Jak to przyjęła?",
+          "translation": "¿Cómo se lo ha tomado?"
+        }
       ],
       "canDo": [
         "transmitir peticiones, órdenes y consejos con prosić, kazać, radzić y chcieć",

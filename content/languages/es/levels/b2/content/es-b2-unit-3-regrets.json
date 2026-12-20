@@ -11,10 +11,19 @@
   "title": "Jednostka 3A. Si lo hubiera sabido… — żal i wyrzuty",
   "description": "Mówisz o tym, czego żałujesz i co mogło się potoczyć inaczej: si hubiera visto el piso, no lo habría alquilado; ojalá te hubiera hecho caso; si hubiera estudiado más, ahora tendría un trabajo mejor. Poznajesz pluscuamperfecto de subjuntivo i condicional compuesto.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Piso nuevo, problema nuevo" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Piso nuevo, problema nuevo"
+    },
     {
       "type": "explanation",
       "text": "Pierwszy tydzień Oli w Walencji. Wynajęła mieszkanie przez internet, nie oglądając go — choć dyrektorka jej to odradzała. Dzwoni do Marty o drugiej w nocy. Za pierwszym razem posłuchaj, co jest nie tak z mieszkaniem. Za drugim wypisz zdania o tym, co mogło być inaczej, i zwróć uwagę na formy hubiera i habría."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u3-night-call.png",
+      "alt": "Noc: zmęczona dziewczyna w piżamie dzwoni, siedząc na łóżku wśród nierozpakowanych kartonów; za balkonem gwarny bar."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Mieszkania i wyrzuty sumienia" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Mieszkania i wyrzuty sumienia"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -106,7 +119,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — HACER CASO A ALGUIEN to „posłuchać kogoś, wziąć sobie do serca jego radę”: nunca me haces caso. OCURRÍRSELE ALGO A ALGUIEN działa jak gustar: se me ha ocurrido una idea (wpadłam na pomysł), no se me había ocurrido (nie przyszło mi to do głowy). ARREPENTIRSE DE to „żałować”: me arrepiento de no haberlo visto."
     },
-    { "type": "section", "phase": "structure", "title": "Hubiera + participio" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Hubiera + participio"
+    },
     {
       "type": "explanation",
       "text": "W jednostce 1 nauczyłeś się mówić o hipotezach teraźniejszych: si tuviera tiempo, viajaría. Aby mówić o przeszłości, która już się nie zmieni, potrzebujesz dwóch nowych form. Pluscuamperfecto de subjuntivo: hubiera + imiesłów (si hubiera visto). Condicional compuesto: habría + imiesłów (no habría firmado). Razem: si + hubiera + participio, habría + participio."
@@ -161,7 +178,11 @@
       "right": "Ojalá le hubiera hecho caso.",
       "explanation": "Ojalá + hubiera + imiesłów to żal z powodu przeszłości, której nie da się zmienić. Ojalá + haya + imiesłów to nadzieja, gdy nie wiesz, co się stało: ojalá haya llegado bien (oby dojechał szczęśliwie)."
     },
-    { "type": "section", "phase": "sound", "title": "Hubiera, habría" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Hubiera, habría"
+    },
     {
       "type": "explanation",
       "text": "H na początku nigdy się nie wymawia: hubiera [u-BIE-ra], habría [a-BRI-a]. W habría akcent pada na í, więc ía to dwie sylaby: [a-BRI-a], a nie [A-bria]. Hubiéramos ma akcent na -bié-: [u-BIE-ra-mos]. W szybkiej mowie hubiera visto i no habría firmado zlewają się w jedno: [u-bie-ra-BIS-to], [no-a-bri-a-fir-MA-do]."
@@ -181,7 +202,11 @@
         ["hubiéramos", "[u-BIE-ra-mos]", "(gdybyśmy) byli…"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Wynajmować w Hiszpanii" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Wynajmować w Hiszpanii"
+    },
     {
       "type": "reading",
       "title": "Mis tres errores con el piso",
@@ -201,7 +226,11 @@
         "Godziny zamknięcia lokali ustalają regiony i gminy. W miastach takich jak Walencja hałas nocny jest częstym tematem sporów sąsiedzkich, a gminy mają specjalne przepisy o hałasie."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twoje błędy i lekcje" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twoje błędy i lekcje"
+    },
     {
       "type": "mission",
       "title": "Opowiedz o decyzji, której żałujesz",
@@ -220,19 +249,34 @@
           "text": "Si hubiera visto la calle, no habría firmado.",
           "translation": "Gdybym zobaczyła ulicę, nie podpisałabym."
         },
-        { "text": "Ojalá le hubiera hecho caso.", "translation": "Gdybym tylko jej posłuchała." },
+        {
+          "text": "Ojalá le hubiera hecho caso.",
+          "translation": "Gdybym tylko jej posłuchała."
+        },
         {
           "text": "Si no hubiera firmado, ahora podría irme.",
           "translation": "Gdybym nie podpisała, teraz mogłabym się wyprowadzić."
         },
-        { "text": "Debería haberlo llamado.", "translation": "Powinnam była do niego zadzwonić." },
-        { "text": "Lo hecho, hecho está.", "translation": "Co się stało, to się nie odstanie." },
-        { "text": "No se me había ocurrido.", "translation": "Nie przyszło mi to do głowy." },
+        {
+          "text": "Debería haberlo llamado.",
+          "translation": "Powinnam była do niego zadzwonić."
+        },
+        {
+          "text": "Lo hecho, hecho está.",
+          "translation": "Co się stało, to się nie odstanie."
+        },
+        {
+          "text": "No se me había ocurrido.",
+          "translation": "Nie przyszło mi to do głowy."
+        },
         {
           "text": "Me arrepiento de no haberlo visto.",
           "translation": "Żałuję, że go nie obejrzałam."
         },
-        { "text": "No te tortures.", "translation": "Nie zadręczaj się." }
+        {
+          "text": "No te tortures.",
+          "translation": "Nie zadręczaj się."
+        }
       ],
       "canDo": [
         "tworzyć pluscuamperfecto de subjuntivo (hubiera + imiesłów) i condicional compuesto (habría + imiesłów)",
