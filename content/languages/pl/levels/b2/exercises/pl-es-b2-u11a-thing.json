@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-thing",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo dices «lo de la moto»?",
+  "explanation": "Sprawa z.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ta sprawa z motorem"
+      },
+      {
+        "id": "opt-b",
+        "text": "ta sprawa o motor"
+      },
+      {
+        "id": "opt-c",
+        "text": "to motoru"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

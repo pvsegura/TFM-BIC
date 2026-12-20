@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-gap-case",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa: pieniądze, czas, egzaminem.",
+  "explanation": "Casos.",
+  "configuration": {
+    "text": "Nie chodzi o ___. Nie chodzi o ___. Ta sprawa z ___.",
+    "gaps": [
+      {
+        "accepted": ["pieniądze"]
+      },
+      {
+        "accepted": ["czas"]
+      },
+      {
+        "accepted": ["egzaminem"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

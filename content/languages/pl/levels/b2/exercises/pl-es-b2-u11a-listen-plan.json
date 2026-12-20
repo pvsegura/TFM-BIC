@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-listen-plan",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué va a proponer Lucía?",
+  "explanation": "Sobota.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cenar el sábado, cocinando ella."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir al cine el viernes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pasear el domingo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

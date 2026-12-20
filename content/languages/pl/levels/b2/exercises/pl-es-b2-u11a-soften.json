@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-soften",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Quieres suavizar: «Más bien creo que no tienes razón.»",
+  "explanation": "Raczej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Raczej nie masz racji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pewno nie masz racji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nigdy nie masz racji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

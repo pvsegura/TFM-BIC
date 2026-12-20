@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-sound-down",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena «tylko nie mogę»?",
+  "explanation": "Final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La voz baja."
+      },
+      {
+        "id": "opt-b",
+        "text": "La voz sube como pregunta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gritando."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

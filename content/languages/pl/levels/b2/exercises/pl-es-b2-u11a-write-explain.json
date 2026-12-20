@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-write-explain",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Contesta a un amigo que cree que estás enfadado. Acláralo y propón quedar.",
+  "explanation": "Comprueba: ta sprawa z…, nie chodzi o to, że…, tylko…, propuesta.",
+  "configuration": {
+    "modelAnswer": "Cześć! Co do tej sprawy z twoją imprezą: to nie tak, że się gniewam, tylko w sobotę pracowałem do późna. Nie chodzi o to, że nie chciałem przyjść, tylko nie dałem rady. W gruncie rzeczy bardzo chciałem cię zobaczyć. Może kolacja w piątek? Ja stawiam. Pozdrawiam!",
+    "checklist": ["sprawa z", "nie chodzi o to, że", "tylko", "propozycja"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

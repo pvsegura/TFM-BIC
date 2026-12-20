@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-listen-when",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo es el examen?",
+  "explanation": "Jutro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dentro de una semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Fue ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

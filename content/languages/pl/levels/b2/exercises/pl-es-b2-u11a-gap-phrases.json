@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11a-gap-phrases",
+  "lessonId": "pl-es-b2-unit-11-nuance",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Completa: chodzi, tak, tylko.",
+  "explanation": "Fórmulas.",
+  "configuration": {
+    "text": "Nie ___ o to, że nie chcę. To nie ___, że śpię, ___ czytam.",
+    "gaps": [
+      {
+        "accepted": ["chodzi"]
+      },
+      {
+        "accepted": ["tak"]
+      },
+      {
+        "accepted": ["tylko"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
