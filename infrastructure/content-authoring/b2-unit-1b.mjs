@@ -26,7 +26,7 @@ b.mc(
   "perceive",
   "Dialog: kiedy Ola dostanie odpowiedź z Walencji?",
   "Me dijeron que tendrían una respuesta…",
-  ["W piątek.", "Jutro.", "Za miesiąc."],
+  ["W tym tygodniu.", "Jutro.", "Za miesiąc."],
 );
 b.mc(
   "es-b2-u1b-listen-parents",
@@ -244,9 +244,9 @@ b.ta(
 );
 // SONAR
 b.mc("es-b2-u1b-sound-ojala", "sound", "Gdzie pada akcent w ojalá?", "Tylda.", [
-  "o-ja-LÁ",
-  "O-ja-la",
-  "o-JA-la",
+  "o-cha-LÁ",
+  "O-cha-la",
+  "o-CHA-la",
 ]);
 b.mc("es-b2-u1b-sound-j", "sound", "Jak brzmi j w ojalá?", "Jak w jamón.", [
   "Jak polskie ch.",

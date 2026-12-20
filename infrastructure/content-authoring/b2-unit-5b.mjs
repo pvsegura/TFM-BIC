@@ -259,7 +259,7 @@ b.mc("es-b2-u5b-sound-pase", "sound", "Jak brzmi pase lo que pase?", "Dwa szczyt
 b.tf(
   "es-b2-u5b-sound-eso",
   "sound",
-  "Y eso que wymawia się płynnie, mniej więcej [ie-SO-ke].",
+  "Y eso que wymawia się płynnie, mniej więcej [je-SO-ke].",
   "Bez przerw.",
   true,
 );
@@ -295,7 +295,7 @@ b.write(
   "express",
   "Napisz maila do firmy, która chce od ciebie opłaty, której nie powinieneś płacić. Bądź stanowczy, ale grzeczny.",
   "Sprawdź: por mucho que / por más que, por muy… que, pase lo que pase, y eso que, por escrito, ton formalny (usted).",
-  "Estimados señores: Les escribo porque en la última factura aparece un cargo de mantenimiento que no he solicitado. Por mucho que lo busco en mi contrato, no lo encuentro. Por muy pequeña que sea la cantidad, no pienso pagar algo que no me corresponde. Y eso que llevo cinco años siendo cliente de su empresa. Les ruego que anulen el cargo y me confirmen la respuesta por escrito. Pase lo que pase, espero una solución esta semana. Atentamente, Marta Ruiz",
+  "Estimados señores: Les escribo porque en la última factura aparece un cargo de mantenimiento que no he solicitado. Por mucho que lo busco en mi contrato, no lo encuentro. Por muy pequeña que sea la cantidad, no pienso pagar algo que no me corresponde. Y eso que llevo cinco años siendo cliente de su empresa. Les ruego que anulen el cargo y me confirmen la respuesta por escrito. Pase lo que pase, espero una solución esta semana. Atentamente, Marta Nowak",
   ["por mucho que / por más que", "por muy… que", "y eso que", "pase lo que pase"],
   50,
   110,

@@ -267,7 +267,7 @@ b.tf(
   "es-b2-u2a-sound-dijera",
   "sound",
   "W dijera j brzmi jak polskie ch, a akcent pada na -je-.",
-  "di-JE-ra.",
+  "di-CHE-ra.",
   true,
 );
 // CULTURA

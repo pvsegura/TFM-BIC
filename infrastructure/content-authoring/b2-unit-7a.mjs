@@ -218,9 +218,9 @@ b.ta(
 );
 // SONAR
 b.mc("es-b2-u7a-sound-pa", "sound", "Jak w szybkiej mowie brzmi Voy para casa?", "Skrót.", [
-  "[boi-pa-KA-sa]",
-  "[boi-pa-ra-KA-sa], zawsze pełne",
-  "[boi-KA-sa], bez para",
+  "[boj-pa-KA-sa]",
+  "[boj-pa-ra-KA-sa], zawsze pełne",
+  "[boj-KA-sa], bez para",
 ]);
 b.mc(
   "es-b2-u7a-sound-ado",

@@ -317,7 +317,7 @@ b.write(
   "express",
   "Napisz formalny mail do klienta w imieniu firmy: przepraszasz za opóźnienie i proponujesz rozwiązanie.",
   "Sprawdź: Estimado/a…, en relación con, nominalizacja (el retraso, la entrega), no obstante, por consiguiente, a fin de que + subjuntivo, formuła końcowa.",
-  "Estimada señora Fernández: Me dirijo a usted en relación con la traducción del contrato. Lamentamos comunicarle que la entrega sufrirá un retraso de dos días debido a un problema técnico. No obstante, el texto ya está revisado en un ochenta por ciento. Por consiguiente, le proponemos enviarle hoy una primera parte a fin de que su equipo pueda empezar a trabajar. Quedamos a su disposición para cualquier consulta. Atentamente, Marta Ruiz.",
+  "Estimada señora Fernández: Me dirijo a usted en relación con la traducción del contrato. Lamentamos comunicarle que la entrega sufrirá un retraso de dos días debido a un problema técnico. No obstante, el texto ya está revisado en un ochenta por ciento. Por consiguiente, le proponemos enviarle hoy una primera parte a fin de que su equipo pueda empezar a trabajar. Quedamos a su disposición para cualquier consulta. Atentamente, Marta Nowak.",
   [
     "en relación con",
     "nominalización",

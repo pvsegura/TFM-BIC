@@ -256,7 +256,7 @@ b.write(
   "express",
   "Napisz mail do klienta: proponujesz inny termin i wyższą stawkę, stawiasz warunek i proponujesz coś w zamian.",
   "Sprawdź: Estimado/a…, quisiera, ¿sería posible?, siempre que + subj., a cambio, formuła końcowa.",
-  "Estimado señor Ferrer: quisiera proponerle una nueva fecha de entrega. ¿Sería posible retrasarla al veintidós? Podríamos mantener el día quince para la primera parte, siempre que ustedes nos envíen el glosario antes. La tarifa subiría un diez por ciento; a cambio, incluiremos una revisión sin coste. Quedo a la espera de su respuesta. Atentamente, Marta Ruiz.",
+  "Estimado señor Ferrer: quisiera proponerle una nueva fecha de entrega. ¿Sería posible retrasarla al veintidós? Podríamos mantener el día quince para la primera parte, siempre que ustedes nos envíen el glosario antes. La tarifa subiría un diez por ciento; a cambio, incluiremos una revisión sin coste. Quedo a la espera de su respuesta. Atentamente, Marta Nowak.",
   ["quisiera", "¿sería posible?", "siempre que", "a cambio"],
   45,
   110,

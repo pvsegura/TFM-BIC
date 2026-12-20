@@ -245,9 +245,9 @@ b.mc("es-b2-u4a-sound-gerund", "sound", "Gdzie jest akcent w entendiendo?", "-ie
   "en-ten-dien-DO",
 ]);
 b.mc("es-b2-u4a-sound-ll", "sound", "Jak w większości Hiszpanii brzmi ll w llevo?", "Ll.", [
-  "Jak polskie j: [YE-vo].",
-  "Jak polskie l: [LE-vo].",
-  "Jak polskie ł: [ŁE-vo].",
+  "Jak polskie j: [JE-bo].",
+  "Jak polskie l: [LE-bo].",
+  "Jak polskie ł: [ŁE-bo].",
 ]);
 b.tf(
   "es-b2-u4a-sound-j",
@@ -304,7 +304,7 @@ b.write(
   "express",
   "Napisz krótki e-mail z podaniem o pracę: od kiedy pracujesz w branży, co już osiągnąłeś i dlaczego chcesz zmienić pracę.",
   "Sprawdź: llevo… trabajando, llevo + participio (gestionados, hechos), voy + gerundio; ton formalny: Estimados señores, Un saludo cordial.",
-  "Estimados señores: Les escribo para solicitar el puesto de traductora que han publicado. Llevo seis años trabajando como traductora de polaco y español y llevo traducidos más de cien documentos legales. En mi trabajo actual voy asumiendo cada vez más responsabilidades, pero busco un proyecto nuevo cerca del mar. Tengo disponibilidad inmediata. Adjunto mi currículo y quedo a la espera de su respuesta. Un saludo cordial, Marta Ruiz",
+  "Estimados señores: Les escribo para solicitar el puesto de traductora que han publicado. Llevo seis años trabajando como traductora de polaco y español y llevo traducidos más de cien documentos legales. En mi trabajo actual voy asumiendo cada vez más responsabilidades, pero busco un proyecto nuevo cerca del mar. Tengo disponibilidad inmediata. Adjunto mi currículo y quedo a la espera de su respuesta. Un saludo cordial, Marta Nowak",
   ["llevo… -ando / -iendo", "llevo + participio", "voy + gerundio", "rejestr formalny"],
   50,
   110,

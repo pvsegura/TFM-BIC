@@ -247,7 +247,7 @@ b.mc(
   "culture",
   "Texto: ¿qué le pasa a Carmen los domingos por la mañana?",
   "Gdyby tylko sklepy były otwarte…",
-  ["Se encuentra las tiendas cerradas.", "Se pierde en Gdansk.", "Trabaja en una tienda."],
+  ["Se encuentra las tiendas cerradas.", "Se pierde en Gdańsk.", "Trabaja en una tienda."],
 );
 b.mc(
   "pl-es-b2-u1b-culture-reverse",
@@ -263,7 +263,7 @@ b.mc(
 b.tf(
   "pl-es-b2-u1b-culture-gdansk",
   "culture",
-  "En Gdansk, en diciembre, el sol se pone hacia las tres y media de la tarde.",
+  "En Gdańsk, en diciembre, el sol se pone hacia las tres y media de la tarde.",
   "El invierno del Báltico.",
   true,
 );

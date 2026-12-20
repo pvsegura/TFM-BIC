@@ -125,7 +125,7 @@ b.tf(
 b.tf(
   "es-b2-u12a-llevar",
   "structure",
-  "„Llevo dos años viviendo” mówi o czynności trwającej do teraz.",
+  "„Llevo más de un año viviendo” mówi o czynności trwającej do teraz.",
   "Llevar + gerundio.",
   true,
 );
