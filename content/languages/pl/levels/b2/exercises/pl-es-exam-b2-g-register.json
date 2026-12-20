@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b2-g-register",
+  "lessonId": "pl-es-b2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 96,
+    "phase": "review"
+  },
+  "prompt": "Examen B2 · Parte 3 (gramática). ¿Qué frase es propia de un escrito oficial?",
+  "explanation": "Registro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwracam się z prośbą o obniżenie opłaty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ej, obniżcie mi tę opłatę, co?"
+      },
+      {
+        "id": "opt-c",
+        "text": "No to chcę płacić mniej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b2-r2-mother",
+  "lessonId": "pl-es-b2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Examen B2 · Parte 1 (lectura). Texto 2: ¿qué le pidió su madre?",
+  "explanation": "Odłożyć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no dejara el trabajo sin ahorros para un año."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que vendiera las colmenas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no comprara guantes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

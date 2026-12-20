@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b2-r1-thesis",
+  "lessonId": "pl-es-b2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 64,
+    "phase": "review"
+  },
+  "prompt": "Examen B2 · Parte 1 (lectura). Texto 1: ¿por qué defender las tiendas pequeñas?",
+  "explanation": "Nie z nostalgii.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque allí todavía nos miramos a los ojos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo por nostalgia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque son más baratas que internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

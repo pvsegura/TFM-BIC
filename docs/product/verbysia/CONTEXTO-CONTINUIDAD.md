@@ -681,7 +681,11 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
     integra B2) y `pl-es-b2-unit-12-article` (order 1120, published), 36 / 36, scripts `b2-unit-12a.mjs` y
     `pl-es-b2-unit-12a.mjs`. Fotos pendientes: `b2-u12-article.png` (es) y `b2-u12-article-pl.png` (pl), prompts en
     `b2-unit-12a.mjs`.
-  - Siguiente: unidad 12B (examen B2) y repaso 10–12 (24 ejercicios).
+  - Unidad 12B y repaso 10–12 en los dos: `es-b2-unit-12-exam` (order 125, draft) y `pl-es-b2-unit-12-exam` (order 1125,
+    published), 38 ejercicios cada uno (formato propio, 60 puntos; la escucha son diálogos para leer en voz alta, sin
+    audio), repaso de 24; scripts `b2-exam.mjs`, `pl-es-b2-exam.mjs`, `b2-review-10-12.mjs`, `pl-es-b2-review-10-12.mjs`.
+  - B2 escrito entero en los dos cursos. Falta: las fotos (prompts en los scripts `b2-unit-*.mjs`, lista entregada al
+    usuario) y añadir los bloques `image`.
   - Aviso: no-language-branching.test.ts falla desde el commit SEO a1c6fa27 (PolishCourseLandingPage en course-landing-page.tsx
     y router.tsx).
   - El cargador de contenido (`load-content-catalog.ts`) lee los archivos en grupos de 64 desde 2026-12-02: antes iba de uno en

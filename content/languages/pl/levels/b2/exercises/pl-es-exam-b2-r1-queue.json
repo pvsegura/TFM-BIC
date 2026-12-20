@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b2-r1-queue",
+  "lessonId": "pl-es-b2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 63,
+    "phase": "review"
+  },
+  "prompt": "Examen B2 · Parte 1 (lectura). Texto 1: ¿de qué se enteraba en la cola?",
+  "explanation": "Sąsiedzi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De las novedades de los vecinos."
+      },
+      {
+        "id": "opt-b",
+        "text": "De los precios del supermercado."
+      },
+      {
+        "id": "opt-c",
+        "text": "De los horarios del autobús."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

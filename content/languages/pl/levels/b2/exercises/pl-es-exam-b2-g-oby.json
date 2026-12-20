@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b2-g-oby",
+  "lessonId": "pl-es-b2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Examen B2 · Parte 3 (gramática). «Ojalá haga buen tiempo mañana.» ¿Qué eliges?",
+  "explanation": "Deseo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Oby jutro była ładna pogoda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdyby jutro była ładna pogoda, to nie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żal mi ładnej pogody."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

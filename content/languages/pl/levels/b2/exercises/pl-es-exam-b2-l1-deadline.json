@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-b2-l1-deadline",
+  "lessonId": "pl-es-b2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 14150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Examen B2 · Parte 2 (comprensión auditiva). Grabación 1: ¿hasta cuándo debe avisar Karol si no puede?",
+  "explanation": "Przed środą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes del miércoles."
+      },
+      {
+        "id": "opt-b",
+        "text": "El jueves a las diez."
+      },
+      {
+        "id": "opt-c",
+        "text": "Antes del viernes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
