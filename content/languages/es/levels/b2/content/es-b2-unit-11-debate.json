@@ -11,10 +11,19 @@
   "title": "Jednostka 11B. Cuanto más leo, menos me fío — debata",
   "description": "Bierzesz udział w debacie o mediach: cuanto más… más / menos, en primer lugar, por otro lado, en definitiva. Piszesz krótki tekst argumentacyjny. W biurze spór o wiadomości z mediów społecznościowych.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Spór o wiadomości" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Spór o wiadomości"
+    },
     {
       "type": "explanation",
       "text": "Kwiecień. Przy kawie Carlos i Amparo kłócą się, czy media społecznościowe nadają się na źródło wiadomości. Ola słucha i w końcu zabiera głos. Za pierwszym razem posłuchaj, kto jest za, a kto przeciw. Za drugim wypisz słowa, którymi porządkują argumenty i zdania z cuanto más."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u11-debate.png",
+      "alt": "Troje kolegów dyskutuje przy kawie w biurowej kuchni: mężczyzna z telefonem w ręce, kobieta z gazetą i młoda blondynka, która zaraz zabierze głos."
     },
     {
       "type": "dialogue",
@@ -71,7 +80,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa o mediach" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa o mediach"
+    },
     {
       "type": "table",
       "caption": "Media i opinie",
@@ -87,7 +100,11 @@
         ["estar de acuerdo", "zgadzać się"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Cuanto más… i porządek argumentów" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cuanto más… i porządek argumentów"
+    },
     {
       "type": "table",
       "caption": "Proporcja",
@@ -143,7 +160,11 @@
       "right": "Cuantas más fuentes, mejor.",
       "explanation": "Przy rzeczowniku cuanto zgadza się z rodzajem i liczbą: cuantas más fuentes."
     },
-    { "type": "section", "phase": "sound", "title": "Dwie części zdania" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Dwie części zdania"
+    },
     {
       "type": "explanation",
       "text": "W zdaniach cuanto… más głos unosi się na końcu pierwszej części i opada w drugiej: Cuanto más leo ↗, menos me fío ↘. Zrób krótką pauzę na przecinku, to pomaga słuchaczowi."
@@ -158,7 +179,11 @@
         ["En definitiva,", "↗"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Dyskutować po hiszpańsku" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Dyskutować po hiszpańsku"
+    },
     {
       "type": "reading",
       "title": "Notatka Oli",
@@ -177,7 +202,11 @@
         "W tekście pisemnym unikaj „yo creo” na każdym kroku; lepiej: en mi opinión, considero que."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: debata i tekst" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: debata i tekst"
+    },
     {
       "type": "mission",
       "title": "Argumentuj",
@@ -196,11 +225,26 @@
           "text": "Cuanto más leo, menos me fío.",
           "translation": "Im więcej czytam, tym mniej ufam."
         },
-        { "text": "Cuantas más fuentes, mejor.", "translation": "Im więcej źródeł, tym lepiej." },
-        { "text": "En primer lugar…", "translation": "Po pierwsze…" },
-        { "text": "Por otro lado…", "translation": "Z drugiej strony…" },
-        { "text": "En definitiva…", "translation": "W sumie…" },
-        { "text": "Estoy de acuerdo.", "translation": "Zgadzam się." }
+        {
+          "text": "Cuantas más fuentes, mejor.",
+          "translation": "Im więcej źródeł, tym lepiej."
+        },
+        {
+          "text": "En primer lugar…",
+          "translation": "Po pierwsze…"
+        },
+        {
+          "text": "Por otro lado…",
+          "translation": "Z drugiej strony…"
+        },
+        {
+          "text": "En definitiva…",
+          "translation": "W sumie…"
+        },
+        {
+          "text": "Estoy de acuerdo.",
+          "translation": "Zgadzam się."
+        }
       ],
       "canDo": [
         "wyrażać proporcję: cuanto más… más / menos",

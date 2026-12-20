@@ -12,10 +12,19 @@
   "title": "Unidad 7B. Uprzejmie proszę o… — escritos formales",
   "description": "Escribes un escrito oficial: formas impersonales en -no / -to (stwierdzono, zgłoszono), conectores formales (ponadto, jednakże, z uwagi na, w związku z powyższym, w celu), uprzejmie proszę o y la estructura del pismo (Dotyczy:, Z poważaniem, Załączniki). Lucía se queja del ruido del pub de abajo.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "El ruido del pub" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El ruido del pub"
+    },
     {
       "type": "explanation",
       "text": "Agosto. El pub de debajo del piso de Lucía ha abierto una terraza (ogródek) y la música suena hasta las dos de la mañana. Lucía ha escrito un borrador para el ayuntamiento del distrito, pero parece un mensaje a una amiga. Kasia la ayuda a rehacerlo. Primera escucha: ¿qué cambian? Segunda: apunta los pares versión coloquial → versión formal."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u7-letter-pl.png",
+      "alt": "Noche en una cocina de un edificio antiguo de Varsovia: una chica morena escribe decidida en el portátil y su amiga rubia lee un documento impreso; por la ventana se ve la entrada iluminada de un pub."
     },
     {
       "type": "dialogue",
@@ -82,7 +91,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El lenguaje oficial" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El lenguaje oficial"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -146,7 +159,11 @@
       "right": "Stwierdzono, że muzyka jest odtwarzana do drugiej.",
       "explanation": "La forma en -no / -to no cambia con el género ni con el número, y no lleva complemento agente: nunca «przez mnie». Si quieres decir quién, usa la primera persona: Stwierdziłam, że…"
     },
-    { "type": "section", "phase": "sound", "title": "Palabras oficiales largas" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Palabras oficiales largas"
+    },
     {
       "type": "explanation",
       "text": "Las palabras oficiales son largas, pero el acento sigue en la penúltima sílaba: prze-pro-wa-DZE-nie, stwier-DZO-no, za-WIA-do-mie-nie. Ponadto: [po-NAD-to]. Jednakże: [yed-NAK-zhe], con kż muy suave. W związku z powyższym: [v-ZVION-sku s po-VYSH-shym]. Al leer un escrito en voz alta, haz una pausa después de cada conector."
@@ -162,7 +179,11 @@
         ["w związku z powyższym", "[v-ZVION-sku s po-VYSH-shym]", "por todo lo anterior"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Escribir a la administración" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Escribir a la administración"
+    },
     {
       "type": "reading",
       "title": "Pismo do urzędu",
@@ -182,7 +203,11 @@
         "Para el ruido puntual se puede llamar a la Straż Miejska (policía municipal) o a la policía; para las condiciones de un local, como el horario o la terraza, el escrito va al urząd de la ciudad o del distrito."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: del SMS a la administración" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: del SMS a la administración"
+    },
     {
       "type": "mission",
       "title": "Convierte una queja coloquial en un escrito formal",
@@ -201,13 +226,22 @@
           "text": "Niniejszym zwracam się z prośbą o…",
           "translation": "Por la presente solicito…"
         },
-        { "text": "Stwierdzono, że…", "translation": "Se ha constatado que…" },
+        {
+          "text": "Stwierdzono, że…",
+          "translation": "Se ha constatado que…"
+        },
         {
           "text": "Jednakże sytuacja nie uległa zmianie.",
           "translation": "No obstante, la situación no ha cambiado."
         },
-        { "text": "Ponadto…", "translation": "Asimismo…" },
-        { "text": "Z uwagi na to, że…", "translation": "Dado que…" },
+        {
+          "text": "Ponadto…",
+          "translation": "Asimismo…"
+        },
+        {
+          "text": "Z uwagi na to, że…",
+          "translation": "Dado que…"
+        },
         {
           "text": "w celu polubownego rozwiązania problemu",
           "translation": "a fin de solucionar el problema de forma amistosa"
@@ -216,7 +250,10 @@
           "text": "Uprzejmie proszę o przeprowadzenie kontroli.",
           "translation": "Ruego que se realice una inspección."
         },
-        { "text": "Z poważaniem", "translation": "Atentamente" }
+        {
+          "text": "Z poważaniem",
+          "translation": "Atentamente"
+        }
       ],
       "canDo": [
         "usar la forma impersonal en -no / -to: stwierdzono, zgłoszono, przeprowadzono",

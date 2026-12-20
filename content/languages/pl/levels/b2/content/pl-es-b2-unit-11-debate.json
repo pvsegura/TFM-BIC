@@ -12,10 +12,19 @@
   "title": "Unidad 11B. Im więcej czytam, tym mniej wierzę — debatir",
   "description": "Debates sobre los medios: im… tym…, po pierwsze, z drugiej strony, krótko mówiąc, y los numerales colectivos dwoje y troje. Escribes un texto argumentativo. Discusión en la oficina sobre las noticias de internet.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Discusión sobre las noticias" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Discusión sobre las noticias"
+    },
     {
       "type": "explanation",
       "text": "Abril. Tomando café, Marek y Agnieszka discuten si las redes sociales sirven para informarse. Lucía escucha y al final interviene. Primera escucha: ¿quién está a favor y quién en contra? Segunda: apunta los conectores que ordenan los argumentos y las frases con im… tym…"
+    },
+    {
+      "type": "image",
+      "asset": "b2-u11-debate-pl.png",
+      "alt": "Tres compañeros discuten tomando café en la cocina de una oficina: un hombre con el móvil en la mano, una mujer con un periódico y una chica morena que interviene."
     },
     {
       "type": "dialogue",
@@ -72,7 +81,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Hablar de los medios" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Hablar de los medios"
+    },
     {
       "type": "table",
       "caption": "Medios y opinión",
@@ -88,7 +101,11 @@
         ["zgadzać się z", "estar de acuerdo con"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Im… tym… y dwoje, troje" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Im… tym… y dwoje, troje"
+    },
     {
       "type": "table",
       "caption": "Proporción",
@@ -140,7 +157,11 @@
       "right": "Troje dzieci bawi się.",
       "explanation": "Con los numerales colectivos el verbo va en singular: bawi się, bawiło się."
     },
-    { "type": "section", "phase": "sound", "title": "Las dos partes de la frase" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Las dos partes de la frase"
+    },
     {
       "type": "explanation",
       "text": "En las frases con im… tym… la voz sube al final de la primera parte y baja en la segunda: Im więcej czytam ↗, tym mniej wierzę ↘. Dwoje suena [DVO-ie] y troje [TRO-ie]."
@@ -155,7 +176,11 @@
         ["Krótko mówiąc,", "↗"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Debatir en polaco" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Debatir en polaco"
+    },
     {
       "type": "reading",
       "title": "Notas de Lucía",
@@ -174,7 +199,11 @@
         "En un texto escrito, evita repetir «myślę, że»; alterna con moim zdaniem y uważam, że."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: debate y texto" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: debate y texto"
+    },
     {
       "type": "mission",
       "title": "Argumenta",
@@ -193,11 +222,26 @@
           "text": "Im więcej czytam, tym mniej wierzę.",
           "translation": "Cuanto más leo, menos me lo creo."
         },
-        { "text": "Po pierwsze…", "translation": "En primer lugar…" },
-        { "text": "Z drugiej strony…", "translation": "Por otro lado…" },
-        { "text": "Krótko mówiąc…", "translation": "En definitiva…" },
-        { "text": "Troje dzieci bawi się.", "translation": "Tres niños juegan." },
-        { "text": "Nie do końca się zgadzam.", "translation": "No estoy del todo de acuerdo." }
+        {
+          "text": "Po pierwsze…",
+          "translation": "En primer lugar…"
+        },
+        {
+          "text": "Z drugiej strony…",
+          "translation": "Por otro lado…"
+        },
+        {
+          "text": "Krótko mówiąc…",
+          "translation": "En definitiva…"
+        },
+        {
+          "text": "Troje dzieci bawi się.",
+          "translation": "Tres niños juegan."
+        },
+        {
+          "text": "Nie do końca się zgadzam.",
+          "translation": "No estoy del todo de acuerdo."
+        }
       ],
       "canDo": [
         "expresar proporción con im… tym…",

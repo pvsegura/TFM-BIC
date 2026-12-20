@@ -11,10 +11,19 @@
   "title": "Jednostka 8A. Me estás tomando el pelo — frazeologizmy",
   "description": "Rozumiesz i używasz hiszpańskich frazeologizmów z częściami ciała, kolorami i zwierzętami: tomar el pelo, meter la pata, ponerse rojo, estar como una cabra, haber gato encerrado. Obiad w biurze i weekend Carlosa.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Poniedziałek przy obiedzie" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Poniedziałek przy obiedzie"
+    },
     {
       "type": "explanation",
       "text": "Wrzesień, poniedziałek, przerwa obiadowa. Carlos opowiada o weekendzie u szwagra, a Ola nie rozumie połowy, choć zna wszystkie słowa. Za pierwszym razem posłuchaj, co się stało. Za drugim wypisz zwroty, których nie można tłumaczyć dosłownie, i zgadnij ich sens z kontekstu."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u8-lunch.png",
+      "alt": "Przerwa obiadowa w jasnej biurowej kuchni: mężczyzna z przejęciem opowiada historię, koleżanka śmieje się, a młoda blondynka zapisuje coś w notesie."
     },
     {
       "type": "dialogue",
@@ -76,7 +85,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Obrazy za słowami" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Obrazy za słowami"
+    },
     {
       "type": "table",
       "caption": "Zwroty z rozmowy",
@@ -96,7 +109,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — polski też ma swoje obrazy: czerwony jak BURAK, a po hiszpańsku jak TOMATE. Nie tłumacz słowo po słowie: ucz się całego zwrotu i sytuacji, w której pada. Większość z nich jest potoczna: z przyjaciółmi świetnie, w piśmie do urzędu nie."
     },
-    { "type": "section", "phase": "structure", "title": "Ciało, kolory, zwierzęta" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Ciało, kolory, zwierzęta"
+    },
     {
       "type": "table",
       "caption": "Ciało",
@@ -143,7 +160,11 @@
       "right": "Señora directora, el presupuesto ha sido muy elevado.",
       "explanation": "Frazeologizmy są potoczne. W sytuacji formalnej (szef, urząd, klient) użyj neutralnego słowa: muy caro, muy elevado, cometer un error zamiast meter la pata."
     },
-    { "type": "section", "phase": "sound", "title": "Zwroty jednym tchem" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Zwroty jednym tchem"
+    },
     {
       "type": "explanation",
       "text": "Hiszpanie mówią frazeologizmy jako jeden blok, z jednym głównym akcentem na końcu: me-tes-la-PA-ta, ko-mo-u-na-KA-bra. Samogłoski na styku słów się łączą: de la cara brzmi [dela-KA-ra]. Jeśli ktoś mówi ¡Qué fuerte!, to wykrzyknik reakcji, nie „jakie mocne”."
@@ -158,7 +179,11 @@
         ["como una cabra", "[ko-mwu-na-KA-bra]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Skąd te obrazy" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Skąd te obrazy"
+    },
     {
       "type": "reading",
       "title": "Zeszyt Oli",
@@ -177,7 +202,11 @@
         "W rozmowach często słychać też ¡No me digas! i ¡Qué fuerte!. To reakcje na czyjąś historię, a nie prośba o milczenie czy ocena siły."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: opowiedz wpadkę" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: opowiedz wpadkę"
+    },
     {
       "type": "mission",
       "title": "Anegdota z frazeologizmami",
@@ -192,14 +221,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Me estás tomando el pelo.", "translation": "Nabierasz mnie." },
-        { "text": "Me costó un ojo de la cara.", "translation": "Kosztowało mnie fortunę." },
-        { "text": "He metido la pata.", "translation": "Strzeliłem gafę." },
-        { "text": "Se puso rojo como un tomate.", "translation": "Zrobił się czerwony jak burak." },
-        { "text": "Aquí hay gato encerrado.", "translation": "Coś tu nie gra." },
-        { "text": "¿Me echas una mano?", "translation": "Pomożesz mi?" },
-        { "text": "Estoy hasta las narices.", "translation": "Mam tego po dziurki w nosie." },
-        { "text": "Me quedé en blanco.", "translation": "Miałem pustkę w głowie." }
+        {
+          "text": "Me estás tomando el pelo.",
+          "translation": "Nabierasz mnie."
+        },
+        {
+          "text": "Me costó un ojo de la cara.",
+          "translation": "Kosztowało mnie fortunę."
+        },
+        {
+          "text": "He metido la pata.",
+          "translation": "Strzeliłem gafę."
+        },
+        {
+          "text": "Se puso rojo como un tomate.",
+          "translation": "Zrobił się czerwony jak burak."
+        },
+        {
+          "text": "Aquí hay gato encerrado.",
+          "translation": "Coś tu nie gra."
+        },
+        {
+          "text": "¿Me echas una mano?",
+          "translation": "Pomożesz mi?"
+        },
+        {
+          "text": "Estoy hasta las narices.",
+          "translation": "Mam tego po dziurki w nosie."
+        },
+        {
+          "text": "Me quedé en blanco.",
+          "translation": "Miałem pustkę w głowie."
+        }
       ],
       "canDo": [
         "rozumieć zwroty z częściami ciała: tomar el pelo, echar una mano, no pegar ojo",

@@ -11,10 +11,19 @@
   "title": "Jednostka 8B. No hay mal que por bien no venga — przysłowia",
   "description": "Rozumiesz i używasz popularnych hiszpańskich refranes i znasz ich polskie odpowiedniki: No hay mal que por bien no venga, Más vale tarde que nunca, A caballo regalado no le mires el diente. Ola traci wyjazd do Madrytu, a Amparo ma na to przysłowie.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Odwołany wyjazd" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Odwołany wyjazd"
+    },
     {
       "type": "explanation",
       "text": "Październik. Szef odwołał Oli wyjazd do Madrytu, na który bardzo czekała. Amparo, koleżanka z biura, pociesza ją po swojemu: przysłowiami. Za pierwszym razem posłuchaj, co się stało i jak się kończy. Za drugim wypisz wszystkie przysłowia i spróbuj znaleźć polskie odpowiedniki."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u8-patio.png",
+      "alt": "Dwie kobiety na słonecznym tarasie wśród drzewek pomarańczowych: rozczarowana blondynka z kubkiem kawy i starsza brunetka, która ją z uśmiechem pociesza."
     },
     {
       "type": "dialogue",
@@ -81,7 +90,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Przysłowie i odpowiednik" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Przysłowie i odpowiednik"
+    },
     {
       "type": "table",
       "caption": "Przysłowia z rozmowy",
@@ -115,7 +128,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — polski i hiszpański często mówią to samo innym obrazem: tam ciento pájaros volando, tu gołąb na dachu; tam cuatro ojos, tu dwie głowy. Ucz się przysłowia razem z sytuacją, w której pada."
     },
-    { "type": "section", "phase": "structure", "title": "Jak są zbudowane" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Jak są zbudowane"
+    },
     {
       "type": "table",
       "caption": "Inne częste przysłowia",
@@ -150,7 +167,11 @@
       "right": "No hay mal que por bien no venga.",
       "explanation": "Po przeczonym poprzedniku (no hay…) w zdaniu z que stoi subjuntivo: no venga. To jedno z najczęstszych potknięć."
     },
-    { "type": "section", "phase": "sound", "title": "Rytm i rym" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Rytm i rym"
+    },
     {
       "type": "explanation",
       "text": "Przysłowia mają rytm, który pomaga je pamiętać. Często dzielą się na dwie części z małą pauzą: Más vale pájaro en mano / que ciento volando. W niektórych powtarzają się te same samogłoski, na przykład a–o w mano / volando. Mów spokojnie i zrób pauzę w środku."
@@ -165,7 +186,11 @@
         ["En casa del herrero, / cuchillo de palo.", "po przecinku"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Refranes en la vida diaria" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Refranes en la vida diaria"
+    },
     {
       "type": "reading",
       "title": "La abuela de Amparo",
@@ -184,7 +209,11 @@
         "Dobrze dobrane przysłowie brzmi serdecznie. Wciskane do każdego zdania brzmi sztucznie, a w formalnym piśmie lepiej go nie używać."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: pociesz przyjaciela" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: pociesz przyjaciela"
+    },
     {
       "type": "mission",
       "title": "Przysłowia w rozmowie",
@@ -203,7 +232,10 @@
           "text": "No hay mal que por bien no venga.",
           "translation": "Nie ma tego złego, co by na dobre nie wyszło."
         },
-        { "text": "Más vale tarde que nunca.", "translation": "Lepiej późno niż wcale." },
+        {
+          "text": "Más vale tarde que nunca.",
+          "translation": "Lepiej późno niż wcale."
+        },
         {
           "text": "Más vale pájaro en mano que ciento volando.",
           "translation": "Lepszy wróbel w garści niż gołąb na dachu."
@@ -212,8 +244,14 @@
           "text": "A caballo regalado no le mires el diente.",
           "translation": "Darowanemu koniowi w zęby się nie zagląda."
         },
-        { "text": "En boca cerrada no entran moscas.", "translation": "Milczenie jest złotem." },
-        { "text": "Cuatro ojos ven más que dos.", "translation": "Co dwie głowy, to nie jedna." },
+        {
+          "text": "En boca cerrada no entran moscas.",
+          "translation": "Milczenie jest złotem."
+        },
+        {
+          "text": "Cuatro ojos ven más que dos.",
+          "translation": "Co dwie głowy, to nie jedna."
+        },
         {
           "text": "A quien madruga, Dios le ayuda.",
           "translation": "Kto rano wstaje, temu Pan Bóg daje."

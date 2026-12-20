@@ -11,10 +11,19 @@
   "title": "Jednostka 9B. Según parece… — informowanie z dystansem",
   "description": "Przekazujesz wiadomości bez brania odpowiedzialności: según, al parecer, se dice que, dicen que, supuestamente. Używasz se bezosobowego i pasywnego (se buscan, se habla). W biurze krążą plotki o przeprowadzce.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Plotki w biurze" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Plotki w biurze"
+    },
     {
       "type": "explanation",
       "text": "Grudzień. W biurze mówi się, że firma ma się przeprowadzić. Nikt nie wie nic na pewno, każdy powołuje się na kogoś innego. Za pierwszym razem posłuchaj, co kto słyszał. Za drugim wypisz wszystkie wyrażenia, którymi mówiący zaznacza, że to nie jego pewność."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u9-rumour.png",
+      "alt": "Troje kolegów z pracy rozmawia przy ekspresie do kawy: mężczyzna mówi coś półgłosem, jedna kobieta słucha z ciekawością, druga sceptycznie krzyżuje ręce."
     },
     {
       "type": "dialogue",
@@ -71,7 +80,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Skąd wiadomo" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Skąd wiadomo"
+    },
     {
       "type": "table",
       "caption": "Wyrażenia dystansu",
@@ -85,7 +98,11 @@
         ["he oído que", "słyszałem, że", "potoczny"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Se: bezosobowe i pasywne" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Se: bezosobowe i pasywne"
+    },
     {
       "type": "table",
       "caption": "Dwa użycia",
@@ -118,7 +135,11 @@
       "right": "Según Amparo, nos mudamos.",
       "explanation": "Según nie łączy się z de: según Amparo, según el periódico. Po nim zaimki podmiotowe: según yo jest błędem, mówi się a mí me parece."
     },
-    { "type": "section", "phase": "sound", "title": "Akcent w wyrażeniach" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Akcent w wyrażeniach"
+    },
     {
       "type": "explanation",
       "text": "Según ma akcent na końcu: se-GUN. Al parecer: [al pa-re-θER] z [θ] w Hiszpanii. Gdy ktoś chce zaznaczyć wątpliwość, wydłuża supuestamente i robi po nim pauzę: supuestamente… se ofrecerá teletrabajo."
@@ -133,7 +154,11 @@
         ["supuestamente", "su-pues-ta-MEN-te"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Radio pasillo" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Radio pasillo"
+    },
     {
       "type": "reading",
       "title": "Nota de Ola",
@@ -152,7 +177,11 @@
         "W rozmowie o kimś nieobecnym dobrze zaznaczyć źródło. Bez niego łatwo przypisać komuś coś, czego nie powiedział."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: podaj wiadomość z dystansem" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: podaj wiadomość z dystansem"
+    },
     {
       "type": "mission",
       "title": "Plotka albo news",
@@ -167,12 +196,30 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Según Amparo…", "translation": "Według Amparo…" },
-        { "text": "Al parecer…", "translation": "Podobno…" },
-        { "text": "Se dice que…", "translation": "Mówi się, że…" },
-        { "text": "Se buscan oficinas.", "translation": "Szuka się biur." },
-        { "text": "Supuestamente…", "translation": "Rzekomo…" },
-        { "text": "¿Quién lo dice?", "translation": "Kto to mówi?" }
+        {
+          "text": "Según Amparo…",
+          "translation": "Według Amparo…"
+        },
+        {
+          "text": "Al parecer…",
+          "translation": "Podobno…"
+        },
+        {
+          "text": "Se dice que…",
+          "translation": "Mówi się, że…"
+        },
+        {
+          "text": "Se buscan oficinas.",
+          "translation": "Szuka się biur."
+        },
+        {
+          "text": "Supuestamente…",
+          "translation": "Rzekomo…"
+        },
+        {
+          "text": "¿Quién lo dice?",
+          "translation": "Kto to mówi?"
+        }
       ],
       "canDo": [
         "podawać źródło: según, por lo visto, he oído que",

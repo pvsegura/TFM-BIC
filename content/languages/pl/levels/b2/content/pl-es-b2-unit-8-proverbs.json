@@ -12,10 +12,19 @@
   "title": "Unidad 8B. Nie ma tego złego — przysłowia polacos",
   "description": "Entiendes y usas przysłowia polacos y conoces sus equivalentes en español: Nie ma tego złego, Lepiej późno niż wcale, Darowanemu koniowi w zęby się nie zagląda. A Lucía le cancelan un viaje a Cracovia y Kasia tiene un refrán para todo.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Un viaje cancelado" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Un viaje cancelado"
+    },
     {
       "type": "explanation",
       "text": "Octubre. El jefe ha cancelado el viaje de Lucía a Cracovia, que ella esperaba con mucha ilusión. Kasia la consuela a su manera: con refranes. Primera escucha: ¿qué ha pasado y cómo termina? Segunda: apunta todos los refranes e intenta encontrar su equivalente en español."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u8-patio-pl.png",
+      "alt": "Dos mujeres junto a la ventana de una oficina en otoño: una chica morena, desanimada, con una taza en las manos, y una compañera rubia que le pone la mano en el hombro y le sonríe."
     },
     {
       "type": "dialogue",
@@ -82,7 +91,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Refrán y equivalente" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Refrán y equivalente"
+    },
     {
       "type": "table",
       "caption": "Refranes de la conversación",
@@ -116,7 +129,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda: a menudo el español y el polaco dicen lo mismo con otra imagen: ciento pájaros volando frente a una paloma en el tejado, cuatro ojos frente a dos cabezas. Aprende cada refrán con la situación en la que se dice."
     },
-    { "type": "section", "phase": "structure", "title": "Cómo están construidos" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cómo están construidos"
+    },
     {
       "type": "table",
       "caption": "Otros refranes frecuentes",
@@ -151,7 +168,11 @@
       "right": "Darowanemu koniowi w zęby się nie zagląda.",
       "explanation": "Zaglądać komuś w zęby pide dativo: el caballo recibe la mirada. Por eso darowanemu koniowi, no darowany koń."
     },
-    { "type": "section", "phase": "sound", "title": "Ritmo y rima" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Ritmo y rima"
+    },
     {
       "type": "explanation",
       "text": "Los refranes polacos tienen ritmo y a menudo rima, que ayuda a recordarlos: Kto rano wstaje, / temu Pan Bóg daje. Haz una pausa breve en la mitad. El acento cae en la penúltima sílaba de cada palabra: RA-no, WSTA-je. La ż y la rz suenan igual, como en «zhurnal»."
@@ -166,7 +187,11 @@
         ["Lepszy wróbel w garści / niż gołąb na dachu.", "antes de niż"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Przysłowia w życiu codziennym" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Przysłowia w życiu codziennym"
+    },
     {
       "type": "reading",
       "title": "Babcia Kasi",
@@ -185,7 +210,11 @@
         "Un refrán bien elegido suena cercano. En cada frase suena artificial, y en un escrito formal es mejor evitarlo."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: consuela a un amigo" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: consuela a un amigo"
+    },
     {
       "type": "mission",
       "title": "Refranes en la conversación",
@@ -204,7 +233,10 @@
           "text": "Nie ma tego złego, co by na dobre nie wyszło.",
           "translation": "No hay mal que por bien no venga."
         },
-        { "text": "Lepiej późno niż wcale.", "translation": "Más vale tarde que nunca." },
+        {
+          "text": "Lepiej późno niż wcale.",
+          "translation": "Más vale tarde que nunca."
+        },
         {
           "text": "Lepszy wróbel w garści niż gołąb na dachu.",
           "translation": "Más vale pájaro en mano que ciento volando."
@@ -217,7 +249,10 @@
           "text": "Kto rano wstaje, temu Pan Bóg daje.",
           "translation": "A quien madruga, Dios le ayuda."
         },
-        { "text": "Co dwie głowy, to nie jedna.", "translation": "Cuatro ojos ven más que dos." },
+        {
+          "text": "Co dwie głowy, to nie jedna.",
+          "translation": "Cuatro ojos ven más que dos."
+        },
         {
           "text": "Nie chwal dnia przed zachodem słońca.",
           "translation": "No cantes victoria antes de tiempo."

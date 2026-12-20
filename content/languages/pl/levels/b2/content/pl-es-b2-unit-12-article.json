@@ -12,10 +12,19 @@
   "title": "Unidad 12A. Tarea final: artykuł z własną opinią",
   "description": "Tarea final de B2: escribes un artículo de opinión en polaco. Planteas la tesis, concedes (choć), imaginas (gdyby), te apoyas en otros (podobno) y concluyes. Lucía escribe sobre los traductores automáticos.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Po co uczyć się języków?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Po co uczyć się języków?"
+    },
     {
       "type": "explanation",
       "text": "Mayo. Andrzej pide a Lucía un artículo para el boletín de la empresa: ¿merece la pena aprender idiomas habiendo traductores automáticos? Lucía lo comenta con Kasia. Primera escucha: ¿cuál es la tesis? Segunda: apunta las herramientas de B2: choć, gdyby, nie chodzi o to, że, im… tym…"
+    },
+    {
+      "type": "image",
+      "asset": "b2-u12-article-pl.png",
+      "alt": "Una chica morena escribe en el portátil junto a una ventana sobre los tejados de Varsovia; un gato duerme junto al cuaderno."
     },
     {
       "type": "dialogue",
@@ -72,7 +81,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El artículo de opinión" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El artículo de opinión"
+    },
     {
       "type": "table",
       "caption": "Vocabulario",
@@ -88,7 +101,11 @@
         ["przekonać", "convencer"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Las herramientas de B2" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Las herramientas de B2"
+    },
     {
       "type": "table",
       "caption": "Mapa de B2 en el artículo",
@@ -125,7 +142,11 @@
       "right": "Gdybym miał czas, uczyłbym się.",
       "explanation": "Tras gdyby va la forma en -ł, no el presente."
     },
-    { "type": "section", "phase": "sound", "title": "Leer un artículo en voz alta" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Leer un artículo en voz alta"
+    },
     {
       "type": "explanation",
       "text": "Al leer, ve más despacio en la tesis y haz una pausa antes de ale. La pregunta del título sube al final y la conclusión tras krótko mówiąc baja."
@@ -140,7 +161,11 @@
         ["Krótko mówiąc, warto.", "baja"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El artículo de Lucía" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El artículo de Lucía"
+    },
     {
       "type": "reading",
       "title": "Po co uczyć się języków, skoro są tłumacze?",
@@ -160,7 +185,11 @@
         "Una buena conclusión vuelve a la pregunta del título."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Tarea final: tu artículo" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Tarea final: tu artículo"
+    },
     {
       "type": "mission",
       "title": "Un artículo de opinión",
@@ -175,12 +204,30 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Moim zdaniem…", "translation": "A mi juicio…" },
-        { "text": "To prawda, że…, ale…", "translation": "Es cierto que…, pero…" },
-        { "text": "Choć jest wygodny…", "translation": "Aunque es cómodo…" },
-        { "text": "Nie chodzi o to, że…", "translation": "No es que…" },
-        { "text": "Im bardziej, tym mniej…", "translation": "Cuanto más, menos…" },
-        { "text": "Krótko mówiąc…", "translation": "En definitiva…" }
+        {
+          "text": "Moim zdaniem…",
+          "translation": "A mi juicio…"
+        },
+        {
+          "text": "To prawda, że…, ale…",
+          "translation": "Es cierto que…, pero…"
+        },
+        {
+          "text": "Choć jest wygodny…",
+          "translation": "Aunque es cómodo…"
+        },
+        {
+          "text": "Nie chodzi o to, że…",
+          "translation": "No es que…"
+        },
+        {
+          "text": "Im bardziej, tym mniej…",
+          "translation": "Cuanto más, menos…"
+        },
+        {
+          "text": "Krótko mówiąc…",
+          "translation": "En definitiva…"
+        }
       ],
       "canDo": [
         "escribir un artículo con tesis, argumentos y conclusión",

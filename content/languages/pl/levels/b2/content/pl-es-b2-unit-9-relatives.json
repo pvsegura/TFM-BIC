@@ -12,10 +12,19 @@
   "title": "Unidad 9A. Zespół, którego praca… — participios y relativas",
   "description": "Lees y resumes un estudio en polaco: participios en -ący y -ny / -ty (badający, opisany), który con preposición (w którym, bez której), którego como «cuyo» y la pregunta czyj? Kasia ayuda a Lucía con un artículo sobre el sueño.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Un artículo sobre el sueño" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Un artículo sobre el sueño"
+    },
     {
       "type": "explanation",
       "text": "Noviembre. Lucía tiene que resumir un artículo sobre un estudio del sueño hecho en Varsovia, y las frases largas con który y los participios se le atragantan. Kasia la ayuda. Primera escucha: ¿de qué trata el artículo? Segunda: apunta cada który con preposición y cada palabra acabada en -ący, -ny o -ty."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u9-lab-pl.png",
+      "alt": "Dos jóvenes en una oficina de Varsovia con un artículo impreso: la chica morena subraya con un lápiz y su compañera rubia le explica algo sonriendo."
     },
     {
       "type": "dialogue",
@@ -77,7 +86,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Ciencia y salud" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Ciencia y salud"
+    },
     {
       "type": "table",
       "caption": "Vocabulario",
@@ -97,7 +110,11 @@
       "type": "explanation",
       "text": "Ojo con «sen»: chce mi się spać es «tengo sueño», y śnić es «soñar». «Sen» como tema de estudio es simplemente el sueño."
     },
-    { "type": "section", "phase": "structure", "title": "Participios y relativas" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Participios y relativas"
+    },
     {
       "type": "table",
       "caption": "Imiesłowy",
@@ -130,7 +147,11 @@
       "right": "Lekarka, z którą rozmawiałam.",
       "explanation": "Rozmawiać z pide instrumental: z którą. Z której es genitivo y significa «de la que»."
     },
-    { "type": "section", "phase": "sound", "title": "Las nasales ą y ę" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Las nasales ą y ę"
+    },
     {
       "type": "explanation",
       "text": "En badający la ą suena casi como «on»: ba-da-JON-cy. En zamknięty, la ę suena como «en»: zam-KNIEN-ty. El acento cae en la penúltima sílaba. La ó de który suena igual que la u: [KTU-ry]."
@@ -145,7 +166,11 @@
         ["którego", "[ktu-RE-go]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Sueño y médico" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Sueño y médico"
+    },
     {
       "type": "reading",
       "title": "Fragment artykułu",
@@ -164,7 +189,11 @@
         "El médico de cabecera puede derivarte a un especialista con un skierowanie (volante)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: resume un estudio" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: resume un estudio"
+    },
     {
       "type": "mission",
       "title": "Cinco frases sobre un estudio",
@@ -179,15 +208,30 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Zespół, w którym pracuję.", "translation": "El equipo en el que trabajo." },
-        { "text": "Lekarka, z którą rozmawiałam.", "translation": "La doctora con la que hablé." },
+        {
+          "text": "Zespół, w którym pracuję.",
+          "translation": "El equipo en el que trabajo."
+        },
+        {
+          "text": "Lekarka, z którą rozmawiałam.",
+          "translation": "La doctora con la que hablé."
+        },
         {
           "text": "Osoba, której wnioski cytujemy.",
           "translation": "La persona cuyas conclusiones citamos."
         },
-        { "text": "Ochotnicy biorący udział.", "translation": "Los voluntarios que participan." },
-        { "text": "Opisana rutyna.", "translation": "La rutina descrita." },
-        { "text": "Czyje to wnioski?", "translation": "¿De quién son estas conclusiones?" }
+        {
+          "text": "Ochotnicy biorący udział.",
+          "translation": "Los voluntarios que participan."
+        },
+        {
+          "text": "Opisana rutyna.",
+          "translation": "La rutina descrita."
+        },
+        {
+          "text": "Czyje to wnioski?",
+          "translation": "¿De quién son estas conclusiones?"
+        }
       ],
       "canDo": [
         "declinar który con preposición: w którym, z którą, bez której",

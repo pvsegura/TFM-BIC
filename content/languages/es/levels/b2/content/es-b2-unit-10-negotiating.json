@@ -11,10 +11,19 @@
   "title": "Jednostka 10A. Quisiera proponerle… — negocjowanie umowy",
   "description": "Negocjujesz grzecznie i stanowczo: quisiera, ¿sería posible?, le agradecería que + imperfecto de subjuntivo, siempre que. Unikasz fałszywych przyjaciół (firma, compromiso). Marta negocjuje warunki tłumaczenia.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Rozmowa o warunkach" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Rozmowa o warunkach"
+    },
     {
       "type": "explanation",
       "text": "Styczeń. Marta negocjuje z klientem, panem Ferrerem, umowę na tłumaczenie katalogu. Chodzi o termin i stawkę. Za pierwszym razem posłuchaj, na co się w końcu zgadzają. Za drugim wypisz grzeczne formuły, którymi każda strona proponuje, odmawia i ustępuje."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u10-deal.png",
+      "alt": "Młoda brunetka negocjuje z mężczyzną w garniturze przy małym stole w jasnym biurze; między nimi umowa i filiżanki kawy."
     },
     {
       "type": "dialogue",
@@ -71,7 +80,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa negocjacji" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa negocjacji"
+    },
     {
       "type": "table",
       "caption": "Słownictwo",
@@ -91,7 +104,11 @@
       "type": "explanation",
       "text": "Fałszywi przyjaciele: la FIRMA to podpis, a polska firma to la empresa. EL COMPROMISO to zobowiązanie, nie kompromis; kompromis to un acuerdo (un acuerdo intermedio)."
     },
-    { "type": "section", "phase": "structure", "title": "Grzeczność i warunki" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Grzeczność i warunki"
+    },
     {
       "type": "table",
       "caption": "Jak prosić i proponować",
@@ -126,7 +143,11 @@
       "right": "Trabajo en una empresa de traducción y llego a un acuerdo con la otra parte.",
       "explanation": "Firma to podpis, a compromiso to zobowiązanie. Na „firmę” mówimy empresa, na „kompromis” acuerdo."
     },
-    { "type": "section", "phase": "sound", "title": "Grzeczna intonacja" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Grzeczna intonacja"
+    },
     {
       "type": "explanation",
       "text": "W prośbach głos lekko się unosi na końcu i nie przyspiesza: ¿Sería posible? Akcent w quisiera pada na IE: qui-SIE-ra. W agradecería na końcu: a-gra-de-ce-RÍ-a. Pauza po „Lo entiendo, pero…” brzmi uprzejmie, nie ostro."
@@ -141,7 +162,11 @@
         ["sería posible", "se-RÍ-a po-SI-ble"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Negocjowanie po hiszpańsku" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Negocjowanie po hiszpańsku"
+    },
     {
       "type": "reading",
       "title": "Notatka Marty",
@@ -160,7 +185,11 @@
         "Ustalenia ustne warto potwierdzić mailem, żeby obie strony miały je na piśmie."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: wynegocjuj warunki" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: wynegocjuj warunki"
+    },
     {
       "type": "mission",
       "title": "Negocjacje w parze",
@@ -179,14 +208,26 @@
           "text": "Quisiera proponerle otra fecha.",
           "translation": "Chciałbym zaproponować inny termin."
         },
-        { "text": "¿Sería posible…?", "translation": "Czy byłoby możliwe…?" },
+        {
+          "text": "¿Sería posible…?",
+          "translation": "Czy byłoby możliwe…?"
+        },
         {
           "text": "Le agradecería que me contestara.",
           "translation": "Byłbym wdzięczny za odpowiedź."
         },
-        { "text": "Siempre que…", "translation": "Pod warunkiem że…" },
-        { "text": "Sintiéndolo mucho, no puedo.", "translation": "Bardzo mi przykro, nie mogę." },
-        { "text": "A cambio…", "translation": "W zamian…" }
+        {
+          "text": "Siempre que…",
+          "translation": "Pod warunkiem że…"
+        },
+        {
+          "text": "Sintiéndolo mucho, no puedo.",
+          "translation": "Bardzo mi przykro, nie mogę."
+        },
+        {
+          "text": "A cambio…",
+          "translation": "W zamian…"
+        }
       ],
       "canDo": [
         "grzecznie prosić i proponować: quisiera, ¿sería posible?",

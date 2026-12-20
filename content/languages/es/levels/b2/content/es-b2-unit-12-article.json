@@ -11,10 +11,19 @@
   "title": "Jednostka 12A. Zadanie końcowe: un artículo de opinión",
   "description": "Zadanie końcowe B2: piszesz artykuł z własną opinią. Stawiasz tezę, ustępujesz (aunque), przypuszczasz (si + subjuntivo), powołujesz się na innych (según) i kończysz wnioskiem. Ola pisze o tłumaczach automatycznych.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "¿Para qué aprender idiomas?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "¿Para qué aprender idiomas?"
+    },
     {
       "type": "explanation",
       "text": "Maj. Andrés prosi Olę o artykuł do firmowego biuletynu: czy warto uczyć się języków, skoro są tłumacze automatyczne? Ola omawia plan z Nurią. Za pierwszym razem posłuchaj, jaka jest teza. Za drugim wypisz narzędzia z B2: aunque, si + subjuntivo, según, cuanto más, no es que."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u12-article.png",
+      "alt": "Młoda blondynka pisze artykuł na laptopie przy oknie, obok notes i kawa, telefon leży ekranem w dół; ciepłe majowe światło."
     },
     {
       "type": "dialogue",
@@ -71,7 +80,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El artículo de opinión" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El artículo de opinión"
+    },
     {
       "type": "table",
       "caption": "Słownictwo",
@@ -87,7 +100,11 @@
         ["convencer", "przekonać"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Las herramientas de B2" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Las herramientas de B2"
+    },
     {
       "type": "table",
       "caption": "Mapa B2 w artykule",
@@ -128,7 +145,11 @@
       "right": "Aunque no lo creas, funciona.",
       "explanation": "Po zdaniu z aunque nie dodaje się pero."
     },
-    { "type": "section", "phase": "sound", "title": "Leer un artículo en voz alta" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Leer un artículo en voz alta"
+    },
     {
       "type": "explanation",
       "text": "Czytając własny tekst, zwolnij przy tezie i zrób pauzę przed pero. Pytanie w tytule ma głos w górę na końcu, a wniosek po en definitiva w dół."
@@ -143,7 +164,11 @@
         ["En definitiva, merece la pena.", "głos w dół"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El artículo de Ola" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El artículo de Ola"
+    },
     {
       "type": "reading",
       "title": "¿Para qué aprender idiomas si ya hay traductores?",
@@ -163,7 +188,11 @@
         "Dobre zakończenie wraca do pytania z tytułu."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Tarea final: tu artículo" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Tarea final: tu artículo"
+    },
     {
       "type": "mission",
       "title": "Un artículo de opinión",
@@ -178,9 +207,18 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "A mi juicio…", "translation": "Moim zdaniem…" },
-        { "text": "Es cierto que…, pero…", "translation": "To prawda, że…, ale…" },
-        { "text": "Aunque sea cómodo…", "translation": "Choćby było wygodne…" },
+        {
+          "text": "A mi juicio…",
+          "translation": "Moim zdaniem…"
+        },
+        {
+          "text": "Es cierto que…, pero…",
+          "translation": "To prawda, że…, ale…"
+        },
+        {
+          "text": "Aunque sea cómodo…",
+          "translation": "Choćby było wygodne…"
+        },
         {
           "text": "No es que se equivoque; es que…",
           "translation": "Nie chodzi o to, że się myli; po prostu…"
@@ -189,7 +227,10 @@
           "text": "Cuanto más dependemos, menos…",
           "translation": "Im bardziej zależymy, tym mniej…"
         },
-        { "text": "En definitiva…", "translation": "W sumie…" }
+        {
+          "text": "En definitiva…",
+          "translation": "W sumie…"
+        }
       ],
       "canDo": [
         "napisać artykuł z tezą, argumentami i wnioskiem",
