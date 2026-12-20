@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-to-complaint",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zażądaj grzecznie: Cambien el router. (użyj «me gustaría que»)",
+  "explanation": "Subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Me gustaría que cambiaran el router.",
+      "Me gustaría que cambiasen el router."
+    ],
+    "caseSensitive": false
+  }
+}

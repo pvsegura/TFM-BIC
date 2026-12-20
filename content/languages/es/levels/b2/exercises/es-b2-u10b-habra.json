@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-habra",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Ana no contesta. ___ salido.",
+  "explanation": "Przypuszczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Habrá"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha"
+      },
+      {
+        "id": "opt-c",
+        "text": "Habría de"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 105,
+  "unit": 10,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 10B. Se habrá caído la línea — reklamacja po hiszpańsku",
+  "description": "Reklamujesz grzecznie i skutecznie i zgadujesz, co się stało: habrá + participio, habría + participio. Ola reklamuje u dostawcy internetu, który trzy dni nie działa.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Trzy dni bez internetu" },
+    {
+      "type": "explanation",
+      "text": "Luty. U Oli od trzech dni nie działa internet. Dzwoni do operatora, a konsultant zgaduje, co mogło się stać. Za pierwszym razem posłuchaj, jak sprawa się kończy. Za drugim wypisz zdania, w których ktoś przypuszcza, a nie twierdzi: habrá…, habría…"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Ola",
+          "text": "Buenos días. Llamo porque llevo tres días sin internet y nadie me ha avisado.",
+          "translation": "Dzień dobry. Dzwonię, bo od trzech dni nie mam internetu i nikt mnie nie powiadomił."
+        },
+        {
+          "speaker": "Operador",
+          "text": "Lo siento mucho. Se habrá caído la línea en su zona.",
+          "translation": "Bardzo mi przykro. Pewnie padła linia w Pani okolicy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "No, mis vecinos sí tienen conexión. Habrán arreglado la suya.",
+          "translation": "Nie, sąsiedzi mają połączenie. Pewnie naprawili swoje."
+        },
+        {
+          "speaker": "Operador",
+          "text": "Entonces habrá fallado el router. ¿Lo ha reiniciado?",
+          "translation": "To pewnie zawiódł router. Uruchomiła go Pani ponownie?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Sí, dos veces. Me habría gustado que me lo dijeran el primer día.",
+          "translation": "Tak, dwa razy. Wolałabym, żeby mi to powiedzieli pierwszego dnia."
+        },
+        {
+          "speaker": "Operador",
+          "text": "Tiene razón. El técnico habría podido ir ayer; no sé por qué no se le avisó.",
+          "translation": "Ma Pani rację. Technik mógł przyjść wczoraj; nie wiem, dlaczego go nie powiadomiono."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Exijo que me descuenten esos tres días de la factura.",
+          "translation": "Żądam, żeby odliczono mi te trzy dni od rachunku."
+        },
+        {
+          "speaker": "Operador",
+          "text": "Lo anoto. Le enviaremos un técnico mañana entre las nueve y las doce.",
+          "translation": "Zapisuję. Wyślemy technika jutro między dziewiątą a dwunastą."
+        },
+        {
+          "speaker": "Ola",
+          "text": "De acuerdo. ¿Me puede dar el número de la incidencia?",
+          "translation": "Dobrze. Może mi Pan podać numer zgłoszenia?"
+        },
+        {
+          "speaker": "Operador",
+          "text": "Claro, se lo mando por correo. Gracias por su paciencia.",
+          "translation": "Oczywiście, wyślę mailem. Dziękuję za cierpliwość."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Słowa reklamacji" },
+    {
+      "type": "table",
+      "caption": "Słownictwo",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["la avería", "awaria"],
+        ["la incidencia", "zgłoszenie, usterka"],
+        ["la factura", "rachunek, faktura"],
+        ["descontar", "odliczyć"],
+        ["la reclamación", "reklamacja, skarga"],
+        ["el técnico", "technik"],
+        ["la línea", "linia"],
+        ["la conexión", "połączenie"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Fałszywy przyjaciel: EL ANUNCIO to reklama, a LA RECLAMACIÓN to reklamacja. Nie mylić z „reclamo” w znaczeniu przynęty."
+    },
+    { "type": "section", "phase": "structure", "title": "Przypuszczenia: habrá, habría" },
+    {
+      "type": "table",
+      "caption": "Czas i przypuszczenie",
+      "columns": ["Forma", "Znaczenie", "Przykład"],
+      "rows": [
+        ["habrá + participio", "pewnie (już) coś się stało", "Habrá fallado el router."],
+        ["habría + participio", "przypuszczenie w przeszłości lub „byłoby”", "Ya habrían salido."],
+        ["serían / estaría", "przypuszczenie o przeszłości", "Serían las ocho."],
+        [
+          "me habría gustado que + pluscuam. / imperf. subj.",
+          "żal",
+          "Me habría gustado que avisaran."
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Czas przyszły złożony (habré, habrás, habrá, habremos, habréis, habrán + participio) wyraża przypuszczenie o przeszłości bliskiej: habrá llegado = pewnie już przyszedł. Participio nie odmienia się: se habrán caído. Warunkowy złożony (habría + participio) mówi o przypuszczeniu w dalszej przeszłości albo o czymś niezrealizowanym: habría podido ir."
+    },
+    {
+      "type": "comparison",
+      "source": "Pewnie padła linia. / Pewnie już wyszli. / Technik mógł przyjść wczoraj. / Wolałbym, żeby…",
+      "target": "Se habrá caído la línea. / Ya habrán salido. / Habría podido ir ayer. / Me habría gustado que…",
+      "note": "Po polsku przypuszczenie daje „pewnie” lub „chyba”; po hiszpańsku sam czas przyszły to robi."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Habrá llegada tarde.",
+      "right": "Habrá llegado tarde.",
+      "explanation": "Po haber participio jest nieodmienne: llegado, niezależnie od rodzaju i liczby."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Habrá llegado seguro, lo vi entrar hace una hora.",
+      "right": "Ha llegado, lo vi entrar hace una hora.",
+      "explanation": "Jeśli wiesz na pewno, nie używaj trybu przypuszczenia. Habrá oznacza, że zgadujesz."
+    },
+    { "type": "section", "phase": "sound", "title": "Stanowczo, ale grzecznie" },
+    {
+      "type": "explanation",
+      "text": "W reklamacji mów wolniej i niżej na końcu zdania: to brzmi stanowczo, a nie agresywnie. W habrá akcent jest na końcu: a-BRÁ; w habría na środku: a-BRÍ-a. Różnicę słychać w akcencie."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj na głos",
+      "columns": ["Forma", "Akcent"],
+      "rows": [
+        ["habrá", "a-BRÁ"],
+        ["habría", "a-BRÍ-a"],
+        ["reclamación", "re-kla-ma-CIÓN"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Reklamowanie w Hiszpanii" },
+    {
+      "type": "reading",
+      "title": "Notatka Oli",
+      "paragraphs": [
+        "Po rozmowie Ola zapisała godzinę, imię konsultanta i numer zgłoszenia. Wie, że bez tych danych trudniej cokolwiek wyjaśnić.",
+        "Technik przyszedł o dziesiątej. Okazało się, że kabel w budynku był uszkodzony, więc winny nie był ani router, ani linia w całej okolicy.",
+        "Miesiąc później sprawdziła rachunek: trzy dni zostały odliczone, tak jak prosiła."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Wiele hiszpańskich sklepów i usług ma hojas de reclamaciones; można o nie poprosić na miejscu.",
+        "Przy reklamacji zwykle podaje się numer zgłoszenia i zachowuje potwierdzenie.",
+        "Gdy firma nie reaguje, pomoc daje urząd ds. ochrony konsumentów (oficina de consumo)."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: złóż reklamację" },
+    {
+      "type": "mission",
+      "title": "Rozmowa i pismo",
+      "steps": [
+        "Wybierz problem: internet, pralka, rachunek.",
+        "Opisz go: llevo… sin…",
+        "Zgadnij przyczynę: habrá + participio.",
+        "Zażądaj konkretnie: exijo que…, me gustaría que…",
+        "Poproś o numer zgłoszenia i powtórz ustalenia."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Llevo tres días sin internet.",
+          "translation": "Od trzech dni nie mam internetu."
+        },
+        { "text": "Se habrá caído la línea.", "translation": "Pewnie padła linia." },
+        { "text": "Habría podido venir ayer.", "translation": "Mógł przyjść wczoraj." },
+        {
+          "text": "Me habría gustado que me avisaran.",
+          "translation": "Wolałbym, żeby mnie uprzedzili."
+        },
+        {
+          "text": "Exijo que me descuenten esos días.",
+          "translation": "Żądam odliczenia tych dni."
+        },
+        {
+          "text": "¿Me puede dar el número de incidencia?",
+          "translation": "Może Pan podać numer zgłoszenia?"
+        }
+      ],
+      "canDo": [
+        "zgadywać przyczyny z habrá i habría + participio",
+        "reklamować grzecznie i stanowczo",
+        "żądać konkretnego rozwiązania z que + subjuntivo",
+        "wyrażać żal: me habría gustado que",
+        "zapisać dane zgłoszenia",
+        "unikać pomyłki reklama / reklamacja"
+      ]
+    }
+  ]
+}

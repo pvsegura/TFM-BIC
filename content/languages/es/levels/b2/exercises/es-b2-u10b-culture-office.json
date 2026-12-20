@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-culture-office",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Gdzie szukać pomocy, gdy firma nie reaguje?",
+  "explanation": "Consumo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la oficina de consumo."
+      },
+      {
+        "id": "opt-b",
+        "text": "En una agencia de viajes."
+      },
+      {
+        "id": "opt-c",
+        "text": "En correos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

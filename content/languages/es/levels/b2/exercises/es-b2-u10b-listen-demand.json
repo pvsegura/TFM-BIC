@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-listen-demand",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego żąda Ola?",
+  "explanation": "Factura.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Odliczenia trzech dni od rachunku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Darmowego telefonu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rozwiązania umowy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

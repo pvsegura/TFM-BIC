@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-complaint",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Gdzie w sklepie spisuje się skargę?",
+  "explanation": "Hojas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En las hojas de reclamaciones."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el anuncio."
+      },
+      {
+        "id": "opt-c",
+        "text": "En el menú."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-gap-phrases",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: sin, exijo, paciencia.",
+  "explanation": "Formuły.",
+  "configuration": {
+    "text": "Llevo dos días ___ luz. ___ que me devuelvan el dinero. Gracias por su ___.",
+    "gaps": [
+      {
+        "accepted": ["sin"]
+      },
+      {
+        "accepted": ["Exijo", "exijo"]
+      },
+      {
+        "accepted": ["paciencia"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

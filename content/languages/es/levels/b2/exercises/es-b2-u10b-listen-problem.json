@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-listen-problem",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: z czym dzwoni Ola?",
+  "explanation": "Internet.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od trzech dni nie ma internetu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dostała zły rachunek za prąd."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chce zmienić numer telefonu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

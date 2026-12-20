@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-listen-visit",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy ma przyjść technik?",
+  "explanation": "Mañana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jutro między dziewiątą a dwunastą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dzisiaj wieczorem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Za tydzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

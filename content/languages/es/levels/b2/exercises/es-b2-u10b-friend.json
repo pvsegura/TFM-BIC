@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10b-friend",
+  "lessonId": "es-b2-unit-10-complaints",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "„Widziałam reklamę w telewizji.” Co wybierasz?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "He visto un anuncio en la tele."
+      },
+      {
+        "id": "opt-b",
+        "text": "He visto una reclamación en la tele."
+      },
+      {
+        "id": "opt-c",
+        "text": "He visto un reclamo de cliente en la tele."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
