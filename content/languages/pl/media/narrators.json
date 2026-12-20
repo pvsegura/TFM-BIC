@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "languageId": "pl",
+  "narrators": [
+    {
+      "id": "carmen",
+      "displayName": "Carmen",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": { "model": "es_ES-sharvard-medium", "speaker": 1 },
+          "pl": { "model": "pl_PL-gosia-medium" }
+        }
+      }
+    },
+    {
+      "id": "tomek",
+      "displayName": "Tomek",
+      "tts": {
+        "provider": "piper",
+        "voices": { "pl": { "model": "pl_PL-darkman-medium", "lengthScale": 1.05 } }
+      }
+    },
+    {
+      "id": "lucia",
+      "displayName": "Lucía",
+      "tts": {
+        "provider": "piper",
+        "voices": { "pl": { "model": "pl_PL-gosia-medium", "lengthScale": 1.1 } }
+      }
+    }
+  ]
+}

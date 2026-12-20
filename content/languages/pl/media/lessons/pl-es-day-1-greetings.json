@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-day-1-greetings",
+  "objective": "Saludar, presentarte y decir de dónde eres.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "tomek"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "lucia"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "lucia",
+            "x": 420,
+            "facing": "right",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "En una cafetería de Cracovia. Lucía, de Sevilla, conoce a Tomek.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "enter",
+              "actor": "lucia",
+              "to": 560
+            }
+          ]
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Cześć! Jestem Tomek.",
+            "leadIn": 0.4
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Cześć! Mam na imię Lucía.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Así dices cómo te llamas."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Skąd jesteś?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jestem z Hiszpanii, z Sewilli. A ty?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Y así dices de dónde eres."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "lucia",
+            "x": 560,
+            "facing": "right"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Jestem z Krakowa. Miło mi!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "handshake",
+              "actor": "tomek",
+              "with": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Mnie też miło. Jak się masz?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Encantado o encantada: en polaco es igual para todos."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Dobrze, dziękuję. A ty?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Też dobrze. Na razie!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            },
+            {
+              "when": "after",
+              "do": "exit",
+              "actor": "lucia",
+              "side": "left"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Para despedirte: hasta luego."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "focus",
+      "segment": "notice",
+      "heading": "Tres pasos",
+      "phrase": "Cześć! Mam na imię Lucía.",
+      "panels": [
+        {
+          "caption": "Saluda",
+          "text": "Cześć! Jestem Tomek."
+        },
+        {
+          "caption": "Preséntate",
+          "text": "Cześć! Mam na imię Lucía."
+        },
+        {
+          "caption": "Despídete",
+          "text": "Też dobrze. Na razie!"
+        }
+      ],
+      "lines": [
+        {
+          "say": "La primera conversación tiene tres pasos.",
+          "pauseAfter": 0.4
+        },
+        {
+          "say": "Primero, el saludo."
+        },
+        {
+          "say": "Después, tu nombre."
+        },
+        {
+          "say": "Y al final, la despedida.",
+          "pauseAfter": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "lucia",
+            "x": 560,
+            "facing": "right"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Lucía se presenta. ¿Qué dice?",
+      "answer": "Cześć! Mam na imię Lucía.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "lucia",
+            "x": 560,
+            "facing": "right"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Tomek le pregunta de dónde es. ¿Qué contesta?",
+      "answer": "Jestem z Hiszpanii, z Sewilli. A ty?",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Preséntate en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: preséntate en los ejercicios debajo del vídeo."
+    }
+  ]
+}

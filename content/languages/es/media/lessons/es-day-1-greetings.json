@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-1-greetings",
+  "objective": "Przywitać się, przedstawić i powiedzieć, skąd jesteś.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "lucia"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "piotr"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "piotr",
+            "x": 420,
+            "facing": "right",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Rano, w kawiarni w Madrycie. Piotr, Polak z Krakowa, poznaje Lucíę.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "enter",
+              "actor": "piotr",
+              "to": 560
+            }
+          ]
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Hola! Buenos días.",
+            "leadIn": 0.4
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Buenos días. Me llamo Piotr.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Tak mówisz, jak masz na imię."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Yo soy Lucía. ¿De dónde eres?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Soy de Polonia, de Cracovia. ¿Y tú?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "say": "A tak mówisz, skąd jesteś."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "piotr",
+            "x": 560,
+            "facing": "right"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Soy de Madrid. ¡Encantada, Piotr!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "handshake",
+              "actor": "lucia",
+              "with": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Encantado. ¿Cómo estás?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Miło mi: kobieta kończy na a, mężczyzna na o."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Muy bien, gracias. ¿Y tú?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Bien, gracias. ¡Hasta luego!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "piotr"
+            },
+            {
+              "when": "after",
+              "do": "exit",
+              "actor": "piotr",
+              "side": "left"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "say": "Na pożegnanie: na razie."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "focus",
+      "segment": "notice",
+      "heading": "Trzy kroki",
+      "phrase": "Buenos días. Me llamo Piotr.",
+      "panels": [
+        {
+          "caption": "Przywitaj się",
+          "text": "¡Hola! Buenos días."
+        },
+        {
+          "caption": "Przedstaw się",
+          "text": "Buenos días. Me llamo Piotr."
+        },
+        {
+          "caption": "Pożegnaj się",
+          "text": "Bien, gracias. ¡Hasta luego!"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Pierwsza rozmowa ma trzy kroki.",
+          "pauseAfter": 0.4
+        },
+        {
+          "say": "Najpierw powitanie."
+        },
+        {
+          "say": "Potem imię."
+        },
+        {
+          "say": "Na koniec pożegnanie.",
+          "pauseAfter": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "piotr",
+            "x": 560,
+            "facing": "right"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Piotr się przedstawia. Co mówi?",
+      "answer": "Buenos días. Me llamo Piotr.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left",
+            "seated": true
+          },
+          {
+            "id": "piotr",
+            "x": 560,
+            "facing": "right"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Lucía pyta, skąd jest Piotr. Co odpowiada?",
+      "answer": "Soy de Polonia, de Cracovia. ¿Y tú?",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przedstaw się w ćwiczeniach pod filmem.",
+      "say": "Teraz twoja kolej: przedstaw się w ćwiczeniach pod filmem."
+    }
+  ]
+}
