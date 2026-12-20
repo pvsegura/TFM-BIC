@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-gap-prep",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: el que, la que, los que (z przyimkiem).",
+  "explanation": "Rodzaj i liczba.",
+  "configuration": {
+    "text": "El hospital en ___ trabajo. La razón por ___ llamé. Los voluntarios a ___ entrevistamos.",
+    "gaps": [
+      {
+        "accepted": ["el que"]
+      },
+      {
+        "accepted": ["la que"]
+      },
+      {
+        "accepted": ["los que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

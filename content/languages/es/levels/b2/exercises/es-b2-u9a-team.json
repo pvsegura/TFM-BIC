@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-team",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Jak brzmi „zespół, w którym pracuję”?",
+  "explanation": "Przyimek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El equipo en el que trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El equipo en que trabaja yo."
+      },
+      {
+        "id": "opt-c",
+        "text": "El equipo que trabajo en."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

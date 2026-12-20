@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-gap-cuyo",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: cuyo, cuya, cuyos.",
+  "explanation": "Zgoda z następnym rzeczownikiem.",
+  "configuration": {
+    "text": "Un estudio ___ objetivo es claro. Una mujer ___ vida cambió. Unos pacientes ___ horarios son irregulares.",
+    "gaps": [
+      {
+        "accepted": ["cuyo"]
+      },
+      {
+        "accepted": ["cuya"]
+      },
+      {
+        "accepted": ["cuyos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

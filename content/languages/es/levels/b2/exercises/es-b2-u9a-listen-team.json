@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-listen-team",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto pracuje w zespole?",
+  "explanation": "Médicos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lekarze i psychologowie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko tłumacze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Studenci i nauczyciele."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

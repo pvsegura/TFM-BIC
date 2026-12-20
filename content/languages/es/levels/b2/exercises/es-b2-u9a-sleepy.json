@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-sleepy",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Chce ci się spać. Co mówisz?",
+  "explanation": "Sueño.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo sueño."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo un sueño de dormir."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy soñando."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

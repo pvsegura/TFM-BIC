@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-listen-topic",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym jest artykuł?",
+  "explanation": "Sueño.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O badaniu snu."
+      },
+      {
+        "id": "opt-b",
+        "text": "O diecie."
+      },
+      {
+        "id": "opt-c",
+        "text": "O sporcie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-quien",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "La doctora ___ hablé es muy amable.",
+  "explanation": "Osoba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "con quien"
+      },
+      {
+        "id": "opt-b",
+        "text": "que con"
+      },
+      {
+        "id": "opt-c",
+        "text": "con que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

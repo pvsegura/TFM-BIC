@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-listen-doctor",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czyje wnioski cytują?",
+  "explanation": "Cuyas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wnioski lekarki, z którą rozmawiała Marta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wnioski Oli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wnioski szefa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

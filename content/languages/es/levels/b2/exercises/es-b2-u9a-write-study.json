@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-write-study",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Streść po hiszpańsku wymyślone badanie (ruch, sen albo ekrany), używając zdań względnych.",
+  "explanation": "Sprawdź: en el que albo con quien, cuyo, lo cual, przecinki przy wtrąceniach.",
+  "configuration": {
+    "modelAnswer": "Un equipo en el que trabajan tres médicos estudia cuánto caminan los adultos. Los participantes, a los que dieron un reloj, andaron poco, lo cual sorprendió a todos. La doctora con quien hablé, cuyo trabajo es muy interesante, recomienda subir las escaleras y bajar del autobús una parada antes.",
+    "checklist": ["en el que / con quien", "cuyo", "lo cual", "comas"],
+    "minWords": 40,
+    "maxWords": 100
+  }
+}

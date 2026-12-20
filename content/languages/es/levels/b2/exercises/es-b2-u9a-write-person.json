@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-write-person",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Opisz osobę, która dba o twoje zdrowie albo której ufasz, z trzema zdaniami względnymi.",
+  "explanation": "Sprawdź: przyimek + que/quien, cuyo, lo que.",
+  "configuration": {
+    "modelAnswer": "Mi fisioterapeuta, con quien voy desde hace dos años, es una persona en la que confío mucho. Es alguien cuyas explicaciones son muy claras, lo que me ayuda a seguir los ejercicios. Además, la clínica en la que trabaja está cerca de mi casa.",
+    "checklist": ["con quien / en la que", "cuyas", "lo que", "presente"],
+    "minWords": 35,
+    "maxWords": 90
+  }
+}

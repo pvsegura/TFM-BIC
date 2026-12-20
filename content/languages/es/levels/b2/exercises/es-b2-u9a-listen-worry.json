@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9a-listen-worry",
+  "lessonId": "es-b2-unit-9-relatives",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co niepokoi lekarzy?",
+  "explanation": "Seis horas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że ochotnicy spali mniej niż sześć godzin."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że ochotnicy nie przyszli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że artykuł jest za długi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
