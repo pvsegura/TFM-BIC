@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10a-send",
+  "lessonId": "es-b2-unit-10-negotiating",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Le agradecería que me ___ el contrato.",
+  "explanation": "Imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "enviara"
+      },
+      {
+        "id": "opt-b",
+        "text": "envía"
+      },
+      {
+        "id": "opt-c",
+        "text": "enviar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

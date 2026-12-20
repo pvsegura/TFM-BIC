@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10a-listen-deal",
+  "lessonId": "es-b2-unit-10-negotiating",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na co się w końcu zgadzają?",
+  "explanation": "Mitad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Połowa piętnastego, jeśli klient sprawdzi glosariusz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wszystko piętnastego za tę samą cenę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszystko w lutym."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

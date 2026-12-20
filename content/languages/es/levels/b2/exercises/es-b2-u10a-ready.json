@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10a-ready",
+  "lessonId": "es-b2-unit-10-negotiating",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Quisiera que la traducción ___ lista el viernes.",
+  "explanation": "Imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "estuviera"
+      },
+      {
+        "id": "opt-b",
+        "text": "está"
+      },
+      {
+        "id": "opt-c",
+        "text": "estará"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

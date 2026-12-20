@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u10a-write-offer",
+  "lessonId": "es-b2-unit-10-negotiating",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz mail do klienta: proponujesz inny termin i wyższą stawkę, stawiasz warunek i proponujesz coś w zamian.",
+  "explanation": "Sprawdź: Estimado/a…, quisiera, ¿sería posible?, siempre que + subj., a cambio, formuła końcowa.",
+  "configuration": {
+    "modelAnswer": "Estimado señor Ferrer: quisiera proponerle una nueva fecha de entrega. ¿Sería posible retrasarla al veintidós? Podríamos mantener el día quince para la primera parte, siempre que ustedes nos envíen el glosario antes. La tarifa subiría un diez por ciento; a cambio, incluiremos una revisión sin coste. Quedo a la espera de su respuesta. Atentamente, Marta Ruiz.",
+    "checklist": ["quisiera", "¿sería posible?", "siempre que", "a cambio"],
+    "minWords": 45,
+    "maxWords": 110
+  }
+}

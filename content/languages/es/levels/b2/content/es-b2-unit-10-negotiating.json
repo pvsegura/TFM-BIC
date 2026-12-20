@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-unit-10-negotiating",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "draft",
+  "order": 100,
+  "unit": 10,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 10A. Quisiera proponerle… — negocjowanie umowy",
+  "description": "Negocjujesz grzecznie i stanowczo: quisiera, ¿sería posible?, le agradecería que + imperfecto de subjuntivo, siempre que. Unikasz fałszywych przyjaciół (firma, compromiso). Marta negocjuje warunki tłumaczenia.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Rozmowa o warunkach" },
+    {
+      "type": "explanation",
+      "text": "Styczeń. Marta negocjuje z klientem, panem Ferrerem, umowę na tłumaczenie katalogu. Chodzi o termin i stawkę. Za pierwszym razem posłuchaj, na co się w końcu zgadzają. Za drugim wypisz grzeczne formuły, którymi każda strona proponuje, odmawia i ustępuje."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Sr. Ferrer",
+          "text": "Marta, quisiera que la traducción estuviera lista el día quince.",
+          "translation": "Marto, chciałbym, żeby tłumaczenie było gotowe piętnastego."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Lo entiendo, pero son doscientas páginas. ¿Sería posible entregarla el veintidós?",
+          "translation": "Rozumiem, ale to dwieście stron. Czy byłoby możliwe oddać je dwudziestego drugiego?"
+        },
+        {
+          "speaker": "Sr. Ferrer",
+          "text": "El veintidós es tarde para nosotros. Le agradecería que hiciera un esfuerzo.",
+          "translation": "Dwudziesty drugi to dla nas za późno. Byłbym wdzięczny, gdyby Pani się postarała."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Podría entregar la mitad el quince, siempre que ustedes revisen el glosario antes.",
+          "translation": "Mogłabym oddać połowę piętnastego, pod warunkiem że wcześniej sprawdzą Państwo glosariusz."
+        },
+        {
+          "speaker": "Sr. Ferrer",
+          "text": "De acuerdo. En cuanto al precio, nos gustaría mantener la tarifa del año pasado.",
+          "translation": "Zgoda. Jeśli chodzi o cenę, chcielibyśmy utrzymać zeszłoroczną stawkę."
+        },
+        {
+          "speaker": "Marta",
+          "text": "Sintiéndolo mucho, no puedo. Los plazos son más cortos y eso tiene un coste.",
+          "translation": "Bardzo mi przykro, nie mogę. Terminy są krótsze, a to kosztuje."
+        },
+        {
+          "speaker": "Sr. Ferrer",
+          "text": "¿Le importaría detallar el porcentaje?",
+          "translation": "Czy mogłaby Pani podać procent?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Un diez por ciento más. A cambio, incluyo una revisión sin coste.",
+          "translation": "Dziesięć procent więcej. W zamian dołączam jedną darmową korektę."
+        },
+        {
+          "speaker": "Sr. Ferrer",
+          "text": "Lo veo razonable. ¿Me envía el contrato para la firma?",
+          "translation": "Wydaje mi się rozsądne. Prześle mi Pani umowę do podpisu?"
+        },
+        {
+          "speaker": "Marta",
+          "text": "Por supuesto. Se lo mando esta tarde. Muchas gracias por su comprensión.",
+          "translation": "Oczywiście. Wyślę dziś po południu. Bardzo dziękuję za zrozumienie."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Słowa negocjacji" },
+    {
+      "type": "table",
+      "caption": "Słownictwo",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["el contrato", "umowa"],
+        ["el plazo", "termin"],
+        ["la tarifa", "stawka"],
+        ["la firma", "podpis"],
+        ["la empresa", "firma (przedsiębiorstwo)"],
+        ["el compromiso", "zobowiązanie"],
+        ["el acuerdo", "porozumienie, kompromis"],
+        ["a cambio", "w zamian"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Fałszywi przyjaciele: la FIRMA to podpis, a polska firma to la empresa. EL COMPROMISO to zobowiązanie, nie kompromis; kompromis to un acuerdo (un acuerdo intermedio)."
+    },
+    { "type": "section", "phase": "structure", "title": "Grzeczność i warunki" },
+    {
+      "type": "table",
+      "caption": "Jak prosić i proponować",
+      "columns": ["Forma", "Przykład"],
+      "rows": [
+        ["quisiera", "Quisiera proponerle otra fecha."],
+        ["¿sería posible + bezokolicznik?", "¿Sería posible entregarlo el viernes?"],
+        ["le agradecería que + imperfecto de subj.", "Le agradecería que me contestara hoy."],
+        ["¿le importaría + bezokolicznik?", "¿Le importaría repetirlo?"],
+        ["siempre que + subjuntivo", "Acepto, siempre que me paguen antes."]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Quisiera i le agradecería to grzeczniej niż quiero. Po czasowniku w warunkowym (me gustaría, le agradecería) i po quisiera zdanie z que idzie w imperfecto de subjuntivo: enviara, hiciera, pudiera, estuviera. SIEMPRE QUE w znaczeniu „pod warunkiem że” wymaga subjuntivo: siempre que revisen."
+    },
+    {
+      "type": "comparison",
+      "source": "Chciałbym zaproponować… / Byłbym wdzięczny, gdyby Pan… / Pod warunkiem że… / Przykro mi, ale nie.",
+      "target": "Quisiera proponerle… / Le agradecería que… / Siempre que… / Sintiéndolo mucho, no puedo.",
+      "note": "Po polsku grzeczność niesie „byłbym” i forma Pan/Pani; po hiszpańsku warunkowy i imperfecto de subjuntivo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Le agradecería que me envía el contrato.",
+      "right": "Le agradecería que me enviara el contrato.",
+      "explanation": "Po le agradecería que stoi imperfecto de subjuntivo: enviara, nie indicativo ani presente."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Trabajo en una firma de traducción y firmo un compromiso con la otra parte.",
+      "right": "Trabajo en una empresa de traducción y llego a un acuerdo con la otra parte.",
+      "explanation": "Firma to podpis, a compromiso to zobowiązanie. Na „firmę” mówimy empresa, na „kompromis” acuerdo."
+    },
+    { "type": "section", "phase": "sound", "title": "Grzeczna intonacja" },
+    {
+      "type": "explanation",
+      "text": "W prośbach głos lekko się unosi na końcu i nie przyspiesza: ¿Sería posible? Akcent w quisiera pada na IE: qui-SIE-ra. W agradecería na końcu: a-gra-de-ce-RÍ-a. Pauza po „Lo entiendo, pero…” brzmi uprzejmie, nie ostro."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj na głos",
+      "columns": ["Forma", "Akcent"],
+      "rows": [
+        ["quisiera", "qui-SIE-ra"],
+        ["agradecería", "a-gra-de-ce-RÍ-a"],
+        ["sería posible", "se-RÍ-a po-SI-ble"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Negocjowanie po hiszpańsku" },
+    {
+      "type": "reading",
+      "title": "Notatka Marty",
+      "paragraphs": [
+        "Marta zauważyła, że w Hiszpanii negocjacje często zaczynają się od krótkiej rozmowy o niczym: o weekendzie, o pogodzie, o drodze do biura.",
+        "Dopiero potem przechodzi się do rzeczy. Odmowa rzadko brzmi jak twarde „no”: mówi się raczej „lo veo complicado” albo „sintiéndolo mucho”.",
+        "Na koniec warto powtórzyć ustalenia pisemnie. Marta wysyła krótki mail z terminem, stawką i tym, co każda strona ma zrobić."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Z nowym klientem zwykle zaczyna się od usted, choć w wielu branżach szybko przechodzi się na tú, gdy druga strona to zaproponuje.",
+        "Sformułowanie „lo veo complicado” to często grzeczna odmowa, nie tylko ocena trudności.",
+        "Ustalenia ustne warto potwierdzić mailem, żeby obie strony miały je na piśmie."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: wynegocjuj warunki" },
+    {
+      "type": "mission",
+      "title": "Negocjacje w parze",
+      "steps": [
+        "Wybierz temat: termin projektu, czynsz, cena korepetycji.",
+        "Zaproponuj: Quisiera proponerle… / ¿Sería posible…?",
+        "Postaw warunek: siempre que + subjuntivo.",
+        "Odmów uprzejmie i zaproponuj coś w zamian.",
+        "Podsumuj ustalenia w dwóch zdaniach na piśmie."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Quisiera proponerle otra fecha.",
+          "translation": "Chciałbym zaproponować inny termin."
+        },
+        { "text": "¿Sería posible…?", "translation": "Czy byłoby możliwe…?" },
+        {
+          "text": "Le agradecería que me contestara.",
+          "translation": "Byłbym wdzięczny za odpowiedź."
+        },
+        { "text": "Siempre que…", "translation": "Pod warunkiem że…" },
+        { "text": "Sintiéndolo mucho, no puedo.", "translation": "Bardzo mi przykro, nie mogę." },
+        { "text": "A cambio…", "translation": "W zamian…" }
+      ],
+      "canDo": [
+        "grzecznie prosić i proponować: quisiera, ¿sería posible?",
+        "używać le agradecería que + imperfecto de subjuntivo",
+        "stawiać warunki z siempre que + subjuntivo",
+        "odmawiać uprzejmie i ustępować",
+        "unikać fałszywych przyjaciół: firma, compromiso",
+        "potwierdzić ustalenia na piśmie"
+      ]
+    }
+  ]
+}
