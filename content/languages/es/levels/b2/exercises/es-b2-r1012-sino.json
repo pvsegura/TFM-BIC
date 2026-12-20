@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r1012-sino",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 46,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. No es que sea feo, ___ es caro.",
+  "explanation": "Przeciwstawienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sino que"
+      },
+      {
+        "id": "opt-b",
+        "text": "pero sino"
+      },
+      {
+        "id": "opt-c",
+        "text": "aunque que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

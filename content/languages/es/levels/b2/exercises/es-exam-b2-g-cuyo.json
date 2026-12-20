@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-cuyo",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). Es la vecina ___ perro ladra por la noche.",
+  "explanation": "Posesión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cuyo"
+      },
+      {
+        "id": "opt-b",
+        "text": "que su"
+      },
+      {
+        "id": "opt-c",
+        "text": "cuya"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r1012-friend",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 43,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Które zdanie o słowie „firma” jest prawdziwe?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Po hiszpańsku „firma” to podpis."
+      },
+      {
+        "id": "opt-b",
+        "text": "Po hiszpańsku „firma” to tylko przedsiębiorstwo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Po hiszpańsku „firma” to promocja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

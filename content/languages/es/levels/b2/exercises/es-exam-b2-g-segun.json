@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-segun",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). „Podobno ceny wzrosną.” Co wybierasz?",
+  "explanation": "Dystans do informacji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al parecer, los precios subirán."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seguro que los precios subirán."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los precios subirán, lo prometo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

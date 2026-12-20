@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-gap-se",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 95,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). Uzupełnij pasywę zwrotną: vender, buscar.",
+  "explanation": "Liczba czasownika.",
+  "configuration": {
+    "text": "En este mercado se ___ frutas. Se ___ camarero.",
+    "gaps": [
+      {
+        "accepted": ["venden"]
+      },
+      {
+        "accepted": ["busca"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-listo",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). „Jesteś gotowy?” Co wybierasz?",
+  "explanation": "Ser czy estar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Estás listo?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Eres listo?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Tienes listo?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

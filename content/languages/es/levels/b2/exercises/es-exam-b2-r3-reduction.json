@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-r3-reduction",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 72,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 1 (czytanie). Tekst 3: kto może prosić o obniżkę opłaty za ogródek?",
+  "explanation": "Comerciantes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poszkodowani przedsiębiorcy, do 31 lipca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wszyscy mieszkańcy, do 3 czerwca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko właściciele mieszkań."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

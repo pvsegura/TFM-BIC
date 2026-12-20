@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r1012-gap-article",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1230,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 59,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij: juicio, definitiva.",
+  "explanation": "Artykuł.",
+  "configuration": {
+    "text": "A mi ___, merece la pena. En ___, hay que probarlo.",
+    "gaps": [
+      {
+        "accepted": ["juicio"]
+      },
+      {
+        "accepted": ["definitiva"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-si-past",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). Si ___ antes, habríamos cogido el tren.",
+  "explanation": "Hipoteza o przeszłości.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "hubiéramos salido"
+      },
+      {
+        "id": "opt-b",
+        "text": "habríamos salido"
+      },
+      {
+        "id": "opt-c",
+        "text": "salimos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

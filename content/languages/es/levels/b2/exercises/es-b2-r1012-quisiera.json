@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r1012-quisiera",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 37,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Która prośba jest najuprzejmiejsza?",
+  "explanation": "Negocjacje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quisiera proponerle otro plazo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiero otro plazo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dame otro plazo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

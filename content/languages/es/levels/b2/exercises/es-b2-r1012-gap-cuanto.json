@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r1012-gap-cuanto",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij: Cuanto, Cuantas.",
+  "explanation": "Zgoda.",
+  "configuration": {
+    "text": "___ más leo, menos me fío. ___ más fuentes, mejor.",
+    "gaps": [
+      {
+        "accepted": ["Cuanto"]
+      },
+      {
+        "accepted": ["Cuantas"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

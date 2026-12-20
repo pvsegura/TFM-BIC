@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-register",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 96,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). Które zdanie pasuje do pisma urzędowego?",
+  "explanation": "Rejestr.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por la presente solicito una reducción de la tasa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oye, ¿me bajáis la tasa, porfa?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pues nada, que quiero pagar menos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-r3-works",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 69,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 1 (czytanie). Tekst 3: jakie prace się odbędą?",
+  "explanation": "Red de agua.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wymiana sieci wodociągowej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Remont biblioteki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Budowa parkingu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

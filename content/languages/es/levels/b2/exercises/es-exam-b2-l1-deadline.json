@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-l1-deadline",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 2 (słuchanie). Nagranie 1: do kiedy Carlos ma dać znać, jeśli nie może?",
+  "explanation": "Antes del miércoles.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przed środą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do czwartku o dziesiątej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do piątku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-g-llevar",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 3 (gramatyka). „Od dwóch godzin na ciebie czekam.” Co wybierasz?",
+  "explanation": "Llevar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevo dos horas esperándote."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevo dos horas a esperarte."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estoy dos horas para esperarte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

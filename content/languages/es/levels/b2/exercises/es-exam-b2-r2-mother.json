@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-b2-r2-mother",
+  "lessonId": "es-b2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Egzamin B2 · Część 1 (czytanie). Tekst 2: o co poprosiła ją matka?",
+  "explanation": "Ahorros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby nie odchodziła z pracy, póki nie odłoży na rok."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby sprzedała ule."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby nie kupowała rękawic."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
