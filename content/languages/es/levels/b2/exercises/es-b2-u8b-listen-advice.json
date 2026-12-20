@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-listen-advice",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Amparo radzi w sprawie Andrésa?",
+  "explanation": "Boca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poczekać do jutra i przemyśleć."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od razu się poskarżyć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zmienić pracę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

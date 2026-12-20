@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-listen-course",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki problem ma z propozycją kursu?",
+  "explanation": "Pagan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Słabo płacą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest za daleko."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie zna tematu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

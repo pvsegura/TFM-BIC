@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-gap-caballo",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: caballo, diente, mires.",
+  "explanation": "Prezent.",
+  "configuration": {
+    "text": "A ___ regalado no le ___ el ___.",
+    "gaps": [
+      {
+        "accepted": ["caballo"]
+      },
+      {
+        "accepted": ["mires"]
+      },
+      {
+        "accepted": ["diente"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

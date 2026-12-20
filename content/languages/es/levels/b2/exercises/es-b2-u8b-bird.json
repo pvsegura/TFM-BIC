@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-bird",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Masz pewną, ale skromną ofertę i mglistą obietnicę lepszej. Co mówisz?",
+  "explanation": "Pewne.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Más vale pájaro en mano que ciento volando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quien mucho abarca, poco aprieta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuatro ojos ven más que dos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

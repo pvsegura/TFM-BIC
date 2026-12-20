@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-culture-april",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Co mówi „En abril, aguas mil”?",
+  "explanation": "Pogoda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że w kwietniu dużo pada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że w kwietniu jest upał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że w kwietniu wysycha rzeka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

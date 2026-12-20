@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-abarca",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Kolega zapisał się na pięć kursów naraz i nic nie kończy. Co mówisz?",
+  "explanation": "Za dużo naraz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quien mucho abarca, poco aprieta."
+      },
+      {
+        "id": "opt-b",
+        "text": "A caballo regalado no le mires el diente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Más vale tarde que nunca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

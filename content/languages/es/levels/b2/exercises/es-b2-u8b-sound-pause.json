@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-sound-pause",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie robisz pauzę w „A quien madruga, Dios le ayuda”?",
+  "explanation": "Przecinek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Po „madruga”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Po „quien”."
+      },
+      {
+        "id": "opt-c",
+        "text": "Po „Dios”."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

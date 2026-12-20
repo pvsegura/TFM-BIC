@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-herrero",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Programista ma w domu stary, zepsuty komputer. Które przysłowie?",
+  "explanation": "Rzemieślnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En casa del herrero, cuchillo de palo."
+      },
+      {
+        "id": "opt-b",
+        "text": "A quien madruga, Dios le ayuda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojos que no ven, corazón que no siente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

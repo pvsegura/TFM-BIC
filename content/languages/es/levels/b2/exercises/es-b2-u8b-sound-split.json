@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-sound-split",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Jak dzieli się „Más vale pájaro en mano que ciento volando”?",
+  "explanation": "Dwie części.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Más vale pájaro en mano / que ciento volando."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más / vale pájaro en mano que ciento volando."
+      },
+      {
+        "id": "opt-c",
+        "text": "Más vale pájaro / en mano que / ciento volando."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

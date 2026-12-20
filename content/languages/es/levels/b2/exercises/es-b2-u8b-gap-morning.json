@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-gap-morning",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: madruga, ayuda, ojos.",
+  "explanation": "Rano i oczy.",
+  "configuration": {
+    "text": "A quien ___, Dios le ___. Cuatro ___ ven más que dos.",
+    "gaps": [
+      {
+        "accepted": ["madruga"]
+      },
+      {
+        "accepted": ["ayuda"]
+      },
+      {
+        "accepted": ["ojos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

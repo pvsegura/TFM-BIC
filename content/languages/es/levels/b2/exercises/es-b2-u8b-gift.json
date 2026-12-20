@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u8b-gift",
+  "lessonId": "es-b2-unit-8-proverbs",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Ktoś narzeka na darmowy, stary rower. Które przysłowie pasuje?",
+  "explanation": "Prezent.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A caballo regalado no le mires el diente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dime con quién andas y te diré quién eres."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quien mucho abarca, poco aprieta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
