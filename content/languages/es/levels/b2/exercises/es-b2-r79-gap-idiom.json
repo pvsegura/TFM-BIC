@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r79-gap-idiom",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: ojo, mano, narices.",
+  "explanation": "Części ciała.",
+  "configuration": {
+    "text": "Cuesta un ___ de la cara. ¿Me echas una ___? Estoy hasta las ___.",
+    "gaps": [
+      {
+        "accepted": ["ojo"]
+      },
+      {
+        "accepted": ["mano"]
+      },
+      {
+        "accepted": ["narices"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

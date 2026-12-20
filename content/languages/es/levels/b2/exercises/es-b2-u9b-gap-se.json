@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-gap-se",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: se habla, se alquilan, se ha anunciado.",
+  "explanation": "Zgoda.",
+  "configuration": {
+    "text": "Aquí ___ español. Ya ___ el nuevo horario. ___ habitaciones.",
+    "gaps": [
+      {
+        "accepted": ["se habla"]
+      },
+      {
+        "accepted": ["se ha anunciado"]
+      },
+      {
+        "accepted": ["Se alquilan", "se alquilan"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

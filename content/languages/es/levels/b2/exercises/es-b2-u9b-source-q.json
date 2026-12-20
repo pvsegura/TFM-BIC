@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-source-q",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Chcesz zapytać o źródło. Co mówisz?",
+  "explanation": "Kto to mówi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Quién lo dice?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cómo lo dices?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Dónde vas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

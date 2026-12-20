@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r79-gap-relative",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: el que, quien, lo cual.",
+  "explanation": "Zdania względne.",
+  "configuration": {
+    "text": "El piso en ___ vivo es pequeño. La vecina con ___ hablo es simpática. No llamó, ___ me extrañó.",
+    "gaps": [
+      {
+        "accepted": ["el que"]
+      },
+      {
+        "accepted": ["quien"]
+      },
+      {
+        "accepted": ["lo cual"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

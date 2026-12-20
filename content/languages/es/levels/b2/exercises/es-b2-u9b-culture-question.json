@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-culture-question",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "O co Ola pyta, zanim powtórzy wiadomość?",
+  "explanation": "Źródło.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Według kogo to wiadomo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy to dobra wiadomość."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy można o tym mówić w domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

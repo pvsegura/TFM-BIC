@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-write-rumour",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 71,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz koleżance, co słyszałeś o zmianach w twoim mieście, z dystansem i z podaniem źródła.",
+  "explanation": "Sprawdź: según, al parecer lub se dice que, se pasywne, pytanie o opinię.",
+  "configuration": {
+    "modelAnswer": "¿Sabes lo último? Según mi vecino, se van a cerrar dos calles del centro a los coches. Al parecer, se está discutiendo en el Ayuntamiento, pero todavía no se ha publicado nada. Se dice que también habrá más autobuses. ¿Tú qué opinas? Yo no me lo creo hasta verlo.",
+    "checklist": ["según", "al parecer / se dice que", "se pasywne", "pytanie"],
+    "minWords": 35,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-se-impersonal",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Tu dobrze się żyje.” Co wybierasz?",
+  "explanation": "Bezosobowe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aquí se vive bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aquí se viven bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aquí vive se bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

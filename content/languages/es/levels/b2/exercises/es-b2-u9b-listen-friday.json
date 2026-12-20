@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-listen-friday",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy sprawa ma być omówiona?",
+  "explanation": "Reunión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na spotkaniu w piątek."
+      },
+      {
+        "id": "opt-b",
+        "text": "W poniedziałek rano."
+      },
+      {
+        "id": "opt-c",
+        "text": "W przyszłym roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

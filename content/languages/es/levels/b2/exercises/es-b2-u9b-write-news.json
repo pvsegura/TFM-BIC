@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-write-news",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz krótką notkę informacyjną o wydarzeniu w okolicy, używając se i źródła.",
+  "explanation": "Sprawdź: según fuentes, se ha anunciado, se abrirá / se cerrará, rejestr neutralny.",
+  "configuration": {
+    "modelAnswer": "Según fuentes del Ayuntamiento, el próximo año se abrirá una biblioteca nueva en el barrio de Ruzafa. Al parecer, se han reservado los fondos, aunque no se ha fijado la fecha de las obras. Los vecinos, que llevan años pidiéndola, se han mostrado satisfechos.",
+    "checklist": ["según fuentes", "se pasywne", "al parecer", "rejestr neutralny"],
+    "minWords": 35,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u9b-translate",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Podobno szef wyjechał.",
+  "explanation": "Al parecer.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Al parecer, el jefe se ha ido.",
+      "Al parecer, el jefe se fue.",
+      "Por lo visto, el jefe se ha ido."
+    ],
+    "caseSensitive": false
+  }
+}

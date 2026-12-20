@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r79-formal",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Która forma pasuje do pisma do urzędu?",
+  "explanation": "Rejestr.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solicito que se me informe del plazo."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Me dices cuándo es el plazo, porfa?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Oye, ¿para cuándo es?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

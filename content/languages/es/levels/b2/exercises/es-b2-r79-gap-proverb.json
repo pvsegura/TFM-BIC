@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-r79-gap-proverb",
+  "lessonId": "es-b2-unit-9-reporting",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: dos, mal, mano.",
+  "explanation": "Przysłowia.",
+  "configuration": {
+    "text": "Cuatro ojos ven más que ___. No hay ___ que por bien no venga. Más vale pájaro en ___.",
+    "gaps": [
+      {
+        "accepted": ["dos"]
+      },
+      {
+        "accepted": ["mal"]
+      },
+      {
+        "accepted": ["mano"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
