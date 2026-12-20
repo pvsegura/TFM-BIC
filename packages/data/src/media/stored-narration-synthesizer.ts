@@ -77,7 +77,9 @@ export class StoredNarrationSynthesizer implements NarrationSynthesizer {
   fingerprint(narratorId: string): string {
     if (this.options.mode.kind === "draft") return "draft";
     const { tts } = this.narrator(narratorId);
-    return sha(JSON.stringify({ ...tts, model: this.options.mode.model })).slice(0, 16);
+    return sha(
+      JSON.stringify(tts.provider === "piper" ? tts : { ...tts, model: this.options.mode.model }),
+    ).slice(0, 16);
   }
 
   private narrator(narratorId: string) {

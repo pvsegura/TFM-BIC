@@ -20,12 +20,26 @@ export const narratorsFileSchema = z.strictObject({
       z.strictObject({
         id: narratorId,
         displayName: z.string().min(1).max(40),
-        tts: z.strictObject({
-          provider: z.literal("gemini"),
-          /** A prebuilt voice name from the Gemini speech-generation docs (verified 2026-09-30). */
-          voice: z.string().regex(/^[A-Z][a-z]+$/),
-          style: z.string().min(1).max(300),
-        }),
+        tts: z.discriminatedUnion("provider", [
+          z.strictObject({
+            provider: z.literal("gemini"),
+            /** A prebuilt voice name from the Gemini speech-generation docs (verified 2026-09-30). */
+            voice: z.string().regex(/^[A-Z][a-z]+$/),
+            style: z.string().min(1).max(300),
+          }),
+          z.strictObject({
+            /** Offline Piper (2026-12-20): one model per language the narrator speaks. */
+            provider: z.literal("piper"),
+            voices: z.record(
+              slug,
+              z.strictObject({
+                model: z.string().regex(/^[A-Za-z0-9_-]+$/),
+                speaker: z.number().int().min(0).optional(),
+                lengthScale: z.number().min(0.5).max(2).optional(),
+              }),
+            ),
+          }),
+        ]),
       }),
     )
     .min(1),

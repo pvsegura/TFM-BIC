@@ -15,6 +15,7 @@ import { createLanguageId, narrationOf, voiceOf, type LanguageId } from "@verbys
 
 import { SystemClock } from "../clock/system-clock.js";
 import { GeminiAudioProvider } from "../audio/gemini-audio.provider.js";
+import { PiperAudioProvider } from "../audio/piper-audio.provider.js";
 import { DEFAULT_CONTENT_ROOT } from "../content/content-root.js";
 import { loadContentRepositories } from "../content/load-content-repositories.js";
 import { FileMediaManifestRepository } from "./file-media-manifest.repository.js";
@@ -184,14 +185,19 @@ async function main() {
           kind: "provider",
           model,
           providerFor: (narratorId) => {
-            if (!key)
-              throw new Error(
-                "GEMINI_API_KEY is not configured (see docs/m21-content-generation.md).",
-              );
             let provider = providers.get(narratorId);
             if (!provider) {
               const narrator = plan.narrators.get(narratorId);
               if (!narrator) throw new Error(`Unknown narrator ${narratorId}`);
+              if (narrator.tts.provider === "piper") {
+                provider = new PiperAudioProvider({ voices: narrator.tts.voices });
+                providers.set(narratorId, provider);
+                return provider;
+              }
+              if (!key)
+                throw new Error(
+                  "GEMINI_API_KEY is not configured (see docs/m21-content-generation.md).",
+                );
               provider = new GeminiAudioProvider({
                 apiKey: key,
                 model,
@@ -290,7 +296,7 @@ async function planCommand(ctx: PipelineContext): Promise<void> {
     mediaRoot,
     tools,
     localeOf,
-    draft ? "draft-silence" : `gemini:${model}`,
+    draft ? "draft-silence" : audioGeneratorName(plan, model),
   );
   const seen = new Set<string>();
   let newLines = 0;
@@ -406,7 +412,8 @@ async function generate(ctx: PipelineContext): Promise<void> {
   const { repos, plan, localeOf, tools, model, filter, draft, mediaRoot, manifest, synthesizer } =
     ctx;
   const key = draft ? undefined : loadKey();
-  if (!draft && !key) {
+  const needsKey = [...plan.narrators.values()].some((n) => n.tts.provider === "gemini");
+  if (!draft && needsKey && !key) {
     throw new Error(
       "GEMINI_API_KEY is not configured. Use --draft to check layout without any provider call.",
     );
@@ -428,7 +435,7 @@ async function generate(ctx: PipelineContext): Promise<void> {
     mediaRoot,
     tools,
     localeOf,
-    draft ? "draft-silence" : `gemini:${model}`,
+    draft ? "draft-silence" : audioGeneratorName(plan, model),
     (k, status, detail) => {
       out(
         `${new Date().toISOString().slice(11, 19)}  ${k.padEnd(34)} ${status}${detail ? ` — ${detail}` : ""}`,
@@ -451,6 +458,15 @@ async function generate(ctx: PipelineContext): Promise<void> {
     `Provider calls this run: ${String(synth.providerCalls)}${draft ? " (draft: none are real)" : ""}`,
   );
   if (outcomes.some((o) => o.status === "failed")) process.exitCode = 1;
+}
+
+/** What made the audio, for the manifest: Piper, Gemini (with its model) or both. */
+function audioGeneratorName(plan: PipelineContext["plan"], model: string): string {
+  const providers = new Set([...plan.narrators.values()].map((n) => n.tts.provider));
+  return [...providers]
+    .sort()
+    .map((p) => (p === "gemini" ? `gemini:${model}` : p))
+    .join("+");
 }
 
 function useCaseFor(
