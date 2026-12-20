@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-listen-demand",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Lucía?",
+  "explanation": "Rachunek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que le descuenten tres días de la factura."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un teléfono gratis."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cancelar el contrato."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

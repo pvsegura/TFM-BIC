@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1105,
+  "unit": 10,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 10B. Składam reklamację — quejarse con educación",
+  "description": "Reclamas con educación y supones lo que ha pasado: pewnie, chyba, musiało, participio en -wszy. Cuidado con reklama / reklamacja y ordynarny. Lucía reclama a la compañía de internet.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Tres días sin internet" },
+    {
+      "type": "explanation",
+      "text": "Febrero. A Lucía no le funciona internet desde hace tres días. Llama a la compañía y el operador va adivinando qué puede haber pasado. Primera escucha: ¿cómo acaba la cosa? Segunda: apunta las frases en las que alguien supone en vez de asegurar (pewnie, chyba, musiało)."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Lucía",
+          "text": "Dzień dobry. Dzwonię, bo od trzech dni nie mam internetu i nikt mnie o tym nie uprzedził.",
+          "translation": "Buenos días. Llamo porque llevo tres días sin internet y nadie me ha avisado."
+        },
+        {
+          "speaker": "Konsultant",
+          "text": "Bardzo przepraszam. Pewnie uszkodziła się linia w Pani okolicy.",
+          "translation": "Lo siento mucho. Se habrá estropeado la línea en su zona."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Nie, sąsiedzi mają internet. Chyba naprawili swój.",
+          "translation": "No, mis vecinos tienen internet. Habrán arreglado el suyo."
+        },
+        {
+          "speaker": "Konsultant",
+          "text": "To musiał zawieść router. Czy uruchomiła go Pani ponownie?",
+          "translation": "Entonces habrá fallado el router. ¿Lo ha reiniciado?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Tak, dwa razy. Wolałabym, żeby mnie o tym poinformowano pierwszego dnia.",
+          "translation": "Sí, dos veces. Habría preferido que me informaran el primer día."
+        },
+        {
+          "speaker": "Konsultant",
+          "text": "Ma Pani rację. Sprawdziwszy zgłoszenie, widzę, że nikt go nie przekazał technikowi.",
+          "translation": "Tiene razón. Tras revisar el aviso, veo que nadie lo pasó al técnico."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Proszę o odliczenie tych trzech dni od rachunku.",
+          "translation": "Ruego que me descuenten esos tres días de la factura."
+        },
+        {
+          "speaker": "Konsultant",
+          "text": "Zapisuję. Technik przyjdzie jutro między dziewiątą a dwunastą.",
+          "translation": "Lo anoto. El técnico irá mañana entre las nueve y las doce."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dobrze. Czy mógłby Pan podać numer zgłoszenia?",
+          "translation": "De acuerdo. ¿Me puede dar el número de la incidencia?"
+        },
+        {
+          "speaker": "Konsultant",
+          "text": "Oczywiście, wyślę mailem. Dziękuję za cierpliwość.",
+          "translation": "Por supuesto, se lo mando por correo. Gracias por su paciencia."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Reclamaciones" },
+    {
+      "type": "table",
+      "caption": "Vocabulario",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["awaria", "la avería"],
+        ["zgłoszenie", "el aviso, la incidencia"],
+        ["rachunek", "la factura"],
+        ["odliczyć", "descontar"],
+        ["reklamacja", "la reclamación"],
+        ["reklama", "la publicidad, el anuncio"],
+        ["technik", "el técnico"],
+        ["ordynarny", "grosero, vulgar"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Falsos amigos: REKLAMACJA es «reclamación» y REKLAMA es «publicidad». ORDYNARNY no es «ordinario» (zwykły), sino «grosero». KOLACJA es la cena, no la colación."
+    },
+    { "type": "section", "phase": "structure", "title": "Suponer y el participio en -wszy" },
+    {
+      "type": "table",
+      "caption": "Cómo suponer",
+      "columns": ["Forma", "Uso", "Ejemplo"],
+      "rows": [
+        ["pewnie / chyba", "suposición habitual", "Pewnie wyszli."],
+        ["musiał + infinitivo", "deducción segura", "Musiał zawieść router."],
+        ["-wszy / -łszy", "acción anterior (formal, escrito)", "Sprawdziwszy zgłoszenie, …"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "El participio en -WSZY (-łszy tras consonante) expresa una acción acabada ANTES de la principal y solo se forma de verbos PERFECTIVOS: sprawdzić → sprawdziwszy, przeczytać → przeczytawszy, wejść → wszedłszy. Es invariable y propio del registro escrito o formal. El sujeto debe ser el mismo en las dos partes."
+    },
+    {
+      "type": "comparison",
+      "source": "Se habrá estropeado. / Habrá fallado el router. / Tras revisar el aviso, veo… / Ruego que descuenten.",
+      "target": "Pewnie się uszkodziło. / Musiał zawieść router. / Sprawdziwszy zgłoszenie, widzę… / Proszę o odliczenie.",
+      "note": "El español usa el futuro compuesto para suponer; el polaco usa pewnie, chyba o musiał."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Sprawdzając zgłoszenie (ya revisado), widzę, że…",
+      "right": "Sprawdziwszy zgłoszenie, widzę, że…",
+      "explanation": "-ąc indica acción simultánea; -wszy, anterior. Si primero revisas y luego ves, es -wszy."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Wróciwszy do domu, zadzwonił telefon.",
+      "right": "Wróciwszy do domu, usłyszałem telefon.",
+      "explanation": "El sujeto del participio y el de la frase principal tienen que ser el mismo. El teléfono no vuelve a casa."
+    },
+    { "type": "section", "phase": "sound", "title": "Firme pero cortés" },
+    {
+      "type": "explanation",
+      "text": "En una reclamación, habla más despacio y baja la voz al final: suena firme sin ser agresivo. Sprawdziwszy suena [spraf-DZHIF-shy], con el acento en la penúltima sílaba. Pewnie: [PEV-ñe]."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Palabra", "Acento"],
+      "rows": [
+        ["sprawdziwszy", "spraw-DZIW-szy"],
+        ["pewnie", "PEW-nie"],
+        ["reklamacja", "re-kla-MAC-ja"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Reclamar en Polonia" },
+    {
+      "type": "reading",
+      "title": "Notas de Lucía",
+      "paragraphs": [
+        "Tras la llamada, Lucía apuntó la hora, el nombre del consultor y el número de la incidencia. Zapisawszy wszystko, poczuła się spokojniej.",
+        "Technik przyszedł o dziesiątej. Okazało się, że w budynku uszkodzony był kabel, więc nie zawinił ani router, ani linia w całej okolicy.",
+        "Miesiąc później sprawdziła rachunek: trzy dni zostały odliczone, tak jak prosiła."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Qué conviene saber",
+      "paragraphs": [
+        "Las reklamacje se pueden presentar por escrito o por correo; conviene guardar una copia y la confirmación.",
+        "Si la empresa no responde, ayuda el rzecznik konsumentów (defensor del consumidor) de tu ayuntamiento o distrito.",
+        "Al teléfono, apunta el número de la incidencia y el nombre de la persona."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: presenta una reclamación" },
+    {
+      "type": "mission",
+      "title": "Llamada y escrito",
+      "steps": [
+        "Elige un problema: internet, lavadora, factura.",
+        "Descríbelo: od … nie mam…",
+        "Supón la causa: pewnie, chyba, musiał…",
+        "Pide algo concreto: proszę o…",
+        "Escribe una frase con -wszy para resumir."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Od trzech dni nie mam internetu.",
+          "translation": "Llevo tres días sin internet."
+        },
+        { "text": "Pewnie uszkodziła się linia.", "translation": "Se habrá estropeado la línea." },
+        { "text": "Musiał zawieść router.", "translation": "Habrá fallado el router." },
+        { "text": "Sprawdziwszy zgłoszenie, widzę…", "translation": "Tras revisar el aviso, veo…" },
+        { "text": "Proszę o odliczenie.", "translation": "Ruego que descuenten." },
+        {
+          "text": "Czy mógłby Pan podać numer zgłoszenia?",
+          "translation": "¿Me da el número de incidencia?"
+        }
+      ],
+      "canDo": [
+        "suponer con pewnie, chyba y musiał",
+        "reclamar con educación y firmeza",
+        "formar y entender el participio en -wszy",
+        "pedir una solución concreta con proszę o",
+        "apuntar los datos de la incidencia",
+        "no confundir reklama y reklamacja"
+      ]
+    }
+  ]
+}

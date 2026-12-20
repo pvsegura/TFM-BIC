@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-sound-rec",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en «reklamacja»?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "re-kla-MAC-ja"
+      },
+      {
+        "id": "opt-b",
+        "text": "RE-kla-mac-ja"
+      },
+      {
+        "id": "opt-c",
+        "text": "re-kla-mac-JA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

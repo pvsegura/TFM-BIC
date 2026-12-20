@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-culture-copy",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué conviene guardar al reclamar?",
+  "explanation": "Kopia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una copia y la confirmación."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo el teléfono de un amigo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

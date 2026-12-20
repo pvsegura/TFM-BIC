@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-write-guess",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Un compañero no ha venido a la reunión. Escribe tres suposiciones sobre lo que ha pasado.",
+  "explanation": "Comprueba: pewnie, chyba, musiał; pregunta al compañero.",
+  "configuration": {
+    "modelAnswer": "Cześć, co się stało? Pewnie zaspałeś albo metro się zepsuło. Chyba nie przeczytałeś też wiadomości o nowej godzinie, bo musiała dojść późno. Wszystko w porządku? Daj znać, kiedy się spotkamy.",
+    "checklist": ["pewnie", "chyba", "musiał / musiała", "pytanie"],
+    "minWords": 20,
+    "maxWords": 90
+  }
+}

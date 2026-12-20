@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-culture-cause",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cuál fue la causa de la avería?",
+  "explanation": "Kabel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un cable roto en el edificio."
+      },
+      {
+        "id": "opt-b",
+        "text": "El router de Lucía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una avería en toda la ciudad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

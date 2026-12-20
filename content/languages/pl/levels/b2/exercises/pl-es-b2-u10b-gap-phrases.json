@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-gap-phrases",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Completa: od, proszę o, cierpliwość.",
+  "explanation": "Fórmulas.",
+  "configuration": {
+    "text": "Nie mam internetu ___ wtorku. ___ zwrot pieniędzy. Dziękuję za ___.",
+    "gaps": [
+      {
+        "accepted": ["od"]
+      },
+      {
+        "accepted": ["Proszę o", "proszę o"]
+      },
+      {
+        "accepted": ["cierpliwość"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-pewnie",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«Se habrán ido.» ¿Qué eliges?",
+  "explanation": "Suposición.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pewnie wyszli."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wyszli na pewno widziałem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy wyszli?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

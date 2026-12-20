@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-write-claim",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 71,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe en polaco una reclamación a una tienda: la lavadora llegó rota. Descríbelo, supón la causa y pide una solución.",
+  "explanation": "Comprueba: Szanowni Państwo, pewnie / chyba / musiał, proszę o + sustantivo, Z poważaniem.",
+  "configuration": {
+    "modelAnswer": "Szanowni Państwo, w poniedziałek otrzymałam pralkę, która nie działa. Pewnie uszkodziła się w transporcie, bo pudełko było zniszczone. Wolałabym, żeby mnie o tym uprzedzono. Proszę o wymianę pralki albo o zwrot pieniędzy. Załączam fakturę. Z poważaniem, Lucía Martínez",
+    "checklist": ["suposición", "proszę o", "wolałabym, żeby", "formuła końcowa"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

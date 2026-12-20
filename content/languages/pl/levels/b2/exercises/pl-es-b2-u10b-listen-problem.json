@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-listen-problem",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué llama Lucía?",
+  "explanation": "Internet.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No tiene internet desde hace tres días."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le han cobrado mal la luz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quiere cambiar de número."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

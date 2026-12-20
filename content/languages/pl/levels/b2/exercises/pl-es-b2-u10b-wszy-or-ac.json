@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-wszy-or-ac",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Primero pagas la factura y luego te vas:",
+  "explanation": "Anterior.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zapłaciwszy rachunek, wyszedłem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Płacąc rachunek, wyszedłem godzinę później."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zapłacony rachunek, wyszedłem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

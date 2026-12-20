@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-listen-visit",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo irá el técnico?",
+  "explanation": "Jutro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mañana entre las nueve y las doce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Esta noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dentro de una semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

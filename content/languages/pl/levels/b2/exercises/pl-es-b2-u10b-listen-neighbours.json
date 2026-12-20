@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10b-listen-neighbours",
+  "lessonId": "pl-es-b2-unit-10-complaints",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pasa con los vecinos?",
+  "explanation": "Sąsiedzi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tienen internet."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tampoco tienen internet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se han mudado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
