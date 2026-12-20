@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-gap-words",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Completa: się, Podobno, rzekomo.",
+  "explanation": "Dystans.",
+  "configuration": {
+    "text": "Mówi ___, że wraca. ___ szef jest chory. Ten lek ___ pomaga na wszystko.",
+    "gaps": [
+      {
+        "accepted": ["się"]
+      },
+      {
+        "accepted": ["Podobno", "podobno"]
+      },
+      {
+        "accepted": ["rzekomo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

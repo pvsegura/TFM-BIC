@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-r79-gap-relative",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa: którym, którą, co.",
+  "explanation": "Zdania względne.",
+  "configuration": {
+    "text": "Mieszkanie, w ___ mieszkam, jest małe. Sąsiadka, z ___ rozmawiam, jest miła. Nie zadzwonił, ___ mnie zdziwiło.",
+    "gaps": [
+      {
+        "accepted": ["którym"]
+      },
+      {
+        "accepted": ["którą"]
+      },
+      {
+        "accepted": ["co"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

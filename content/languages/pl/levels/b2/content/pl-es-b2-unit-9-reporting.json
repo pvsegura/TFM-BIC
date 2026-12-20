@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1095,
+  "unit": 9,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 9B. Podobno… — informar con distancia",
+  "description": "Cuentas noticias sin hacerte responsable: podobno, rzekomo, mówi się, że, według, z tego co słyszałem. Usas się impersonal (mówi się, buduje się). En la oficina corren rumores de una mudanza.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Rumores en la oficina" },
+    {
+      "type": "explanation",
+      "text": "Diciembre. En la oficina se dice que la empresa se va a mudar. Nadie sabe nada seguro y cada uno cita a otra persona. Primera escucha: ¿qué ha oído cada uno? Segunda: apunta todas las expresiones con las que el hablante indica que no es algo que él pueda asegurar."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Marek",
+          "text": "Mówi się, że przenosimy się na przedmieścia.",
+          "translation": "Se dice que nos mudamos a las afueras."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "A kto to mówi?",
+          "translation": "¿Y quién lo dice?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Według Ewy słyszała to w recepcji. Podobno czynsz mocno wzrósł.",
+          "translation": "Según Ewa, lo ha oído en recepción. Al parecer el alquiler ha subido mucho."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Z tego, co słyszałam, szukają biur w centrum, nie na przedmieściach.",
+          "translation": "Por lo que he oído, buscan oficinas en el centro, no en las afueras."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Ojej. A ogłoszono coś oficjalnie?",
+          "translation": "Vaya. ¿Y se ha anunciado algo oficial?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Jeszcze nie. Ponoć będzie o tym mowa na piątkowym spotkaniu.",
+          "translation": "Todavía no. Por lo visto, se hablará de ello en la reunión del viernes."
+        },
+        {
+          "speaker": "Marek",
+          "text": "Rzekomo będzie można pracować zdalnie dwa dni w tygodniu.",
+          "translation": "Supuestamente se podrá teletrabajar dos días a la semana."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "To by mi się podobało. Ale nie uwierzę, dopóki nie ogłoszą.",
+          "translation": "Eso me gustaría. Pero no me lo creo hasta que se publique."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "I słusznie. Kiedy tak dużo się mówi, łatwo o przesadę.",
+          "translation": "Haces bien. Cuando se habla tanto, es fácil exagerar."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Wygląda na to, że najlepiej zapytać wprost Andrzeja.",
+          "translation": "Parece que lo mejor es preguntar directamente a Andrzej."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "De dónde se sabe" },
+    {
+      "type": "table",
+      "caption": "Expresiones de distancia",
+      "columns": ["Polaco", "Español", "Tono"],
+      "rows": [
+        ["według + genitivo", "según…", "neutro"],
+        ["podobno", "al parecer, dicen que", "neutro, muy frecuente"],
+        ["ponoć", "por lo visto", "coloquial"],
+        ["mówi się, że", "se dice que", "rumor"],
+        ["rzekomo", "supuestamente", "con escepticismo"],
+        ["z tego, co słyszałem", "por lo que he oído", "coloquial"]
+      ]
+    },
+    { "type": "section", "phase": "structure", "title": "Się impersonal y según" },
+    {
+      "type": "table",
+      "caption": "Usos",
+      "columns": ["Estructura", "Ejemplo", "Español"],
+      "rows": [
+        ["mówi się, że…", "Mówi się, że wyjeżdża.", "Se dice que se va."],
+        ["verbo + się (impersonal)", "Tu dobrze się pracuje.", "Aquí se trabaja bien."],
+        ["szuka się + genitivo", "Szuka się tłumaczy.", "Se buscan traductores."],
+        ["według + genitivo", "według Ewy, według gazety", "según Ewa, según el periódico"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "La impersonal polaca se forma con się + 3.ª persona del singular: mówi się, pracuje się. El objeto sigue en el caso que pide el verbo: szukać pide genitivo, así que szuka się TŁUMACZY (no cambia a «se buscan»). Według pide genitivo: według Marka, według niej. PODOBNO no cambia nunca y se coloca delante o dentro de la frase."
+    },
+    {
+      "type": "comparison",
+      "source": "Al parecer, nos mudamos. / Según Ewa… / Se dice que… / Se buscan oficinas.",
+      "target": "Podobno się przenosimy. / Według Ewy… / Mówi się, że… / Szuka się biur.",
+      "note": "El español concuerda «se buscan oficinas»; el polaco deja el verbo en singular y pone el objeto en genitivo: szuka się biur."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Według Ewa przenosimy się.",
+      "right": "Według Ewy przenosimy się.",
+      "explanation": "Według pide genitivo: Ewa → Ewy, Marek → Marka, gazeta → gazety."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Szukają się biura.",
+      "right": "Szuka się biur.",
+      "explanation": "En la impersonal el verbo queda en singular y szukać pide genitivo: szuka się biur."
+    },
+    { "type": "section", "phase": "sound", "title": "Entonar la duda" },
+    {
+      "type": "explanation",
+      "text": "Podobno lleva el acento en DOB: po-DOB-no. Rzekomo: rze-KO-mo, con rz como [zh]. Para mostrar escepticismo, los polacos alargan rzekomo y hacen una pausa detrás: rzekomo… będzie praca zdalna. Ponoć acaba en ć, muy suave."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Palabra", "Suena más o menos"],
+      "rows": [
+        ["podobno", "[po-DOB-no]"],
+        ["rzekomo", "[zhe-KO-mo]"],
+        ["według", "[VE-dwuk]"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Plotki w pracy" },
+    {
+      "type": "reading",
+      "title": "Notatka Lucíi",
+      "paragraphs": [
+        "W biurze wiadomości krążą po korytarzu. Kiedy ktoś zaczyna od „podobno”, Lucía już wie, że nikt nie widział żadnego dokumentu.",
+        "Zanim coś powtórzy, pyta: według kogo? Jeśli odpowiedź brzmi „tak się mówi”, zapisuje to jako plotkę, a nie wiadomość.",
+        "W piątek Andrzej wyjaśnił sytuację i podał dane. Biuro zostaje w tej samej dzielnicy, a przedmieścia były tylko plotką."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Qué conviene saber",
+      "paragraphs": [
+        "La radio de pasillo se llama en polaco poczta pantoflowa («correo de zapatillas»): dowiedziałem się pocztą pantoflową.",
+        "En las noticias es frecuente według informacji z… y jak podaje…, que señalan la fuente.",
+        "Al hablar de alguien ausente conviene indicar la fuente, para no atribuirle lo que no dijo."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: cuenta una noticia" },
+    {
+      "type": "mission",
+      "title": "Rumor o noticia",
+      "steps": [
+        "Elige una noticia: una tienda nueva, un cambio de horario, una obra.",
+        "Cuéntala de tres formas: według…, podobno, mówi się, że…",
+        "Pregunta por la fuente: Kto to mówi?",
+        "Añade una frase impersonal: mówi się, buduje się.",
+        "Grábate marcando la duda con la voz."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Według Ewy…", "translation": "Según Ewa…" },
+        { "text": "Podobno…", "translation": "Al parecer…" },
+        { "text": "Mówi się, że…", "translation": "Se dice que…" },
+        { "text": "Szuka się biur.", "translation": "Se buscan oficinas." },
+        { "text": "Rzekomo…", "translation": "Supuestamente…" },
+        { "text": "Kto to mówi?", "translation": "¿Quién lo dice?" }
+      ],
+      "canDo": [
+        "citar la fuente con według + genitivo",
+        "marcar distancia con podobno, ponoć y rzekomo",
+        "usar się impersonal",
+        "preguntar por la fuente de una información",
+        "distinguir un rumor de una noticia",
+        "hablar de cambios en el trabajo"
+      ]
+    }
+  ]
+}

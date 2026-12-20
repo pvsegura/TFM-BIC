@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-listen-rumour",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué son los rumores?",
+  "explanation": "Przenosimy się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De una mudanza de la oficina."
+      },
+      {
+        "id": "opt-b",
+        "text": "De un jefe nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "De las vacaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

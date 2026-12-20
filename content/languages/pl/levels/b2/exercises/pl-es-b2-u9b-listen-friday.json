@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-listen-friday",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuándo se tratará el asunto?",
+  "explanation": "Spotkanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la reunión del viernes."
+      },
+      {
+        "id": "opt-b",
+        "text": "El lunes por la mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "El año que viene."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

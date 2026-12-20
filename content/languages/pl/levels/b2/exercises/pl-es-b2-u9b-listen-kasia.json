@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-listen-kasia",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha oído Kasia?",
+  "explanation": "Centrum.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que buscan oficinas en el centro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que la oficina se queda donde está."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que todos pierden el trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

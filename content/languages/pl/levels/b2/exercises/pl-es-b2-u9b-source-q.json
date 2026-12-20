@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-source-q",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Quieres preguntar por la fuente. ¿Qué dices?",
+  "explanation": "Kto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kto to mówi?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak to mówisz?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdzie idziesz?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

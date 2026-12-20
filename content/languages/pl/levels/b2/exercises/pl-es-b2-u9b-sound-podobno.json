@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-sound-podobno",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en «podobno»?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "po-DOB-no"
+      },
+      {
+        "id": "opt-b",
+        "text": "PO-dob-no"
+      },
+      {
+        "id": "opt-c",
+        "text": "po-dob-NO"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

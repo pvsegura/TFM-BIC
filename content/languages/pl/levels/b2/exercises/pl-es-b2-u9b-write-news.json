@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-write-news",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe una noticia breve sobre un acontecimiento del barrio, con fuente y registro neutro.",
+  "explanation": "Comprueba: według informacji, mówi się o czymś, data aún sin fijar.",
+  "configuration": {
+    "modelAnswer": "Według informacji z urzędu w przyszłym roku na Mokotowie otworzy się nowa biblioteka. Podobno zarezerwowano już pieniądze, choć nie ustalono jeszcze terminu prac. Mieszkańcy, którzy od lat o nią prosili, są zadowoleni.",
+    "checklist": ["według informacji", "podobno", "forma bezosobowa", "rejestr neutralny"],
+    "minWords": 25,
+    "maxWords": 100
+  }
+}

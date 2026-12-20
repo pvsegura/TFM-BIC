@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9b-culture-question",
+  "lessonId": "pl-es-b2-unit-9-reporting",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué pregunta Lucía antes de repetir algo?",
+  "explanation": "Źródło.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quién lo dice."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si es una buena noticia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si se puede contar en casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
