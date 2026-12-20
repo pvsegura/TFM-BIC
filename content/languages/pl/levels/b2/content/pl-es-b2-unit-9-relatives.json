@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-unit-9-relatives",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "lesson",
+  "status": "published",
+  "order": 1090,
+  "unit": 9,
+  "instructionLanguage": "es",
+  "access": "free",
+  "title": "Unidad 9A. Zespół, którego praca… — participios y relativas",
+  "description": "Lees y resumes un estudio en polaco: participios en -ący y -ny / -ty (badający, opisany), który con preposición (w którym, bez której), którego como «cuyo» y la pregunta czyj? Kasia ayuda a Lucía con un artículo sobre el sueño.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Un artículo sobre el sueño" },
+    {
+      "type": "explanation",
+      "text": "Noviembre. Lucía tiene que resumir un artículo sobre un estudio del sueño hecho en Varsovia, y las frases largas con który y los participios se le atragantan. Kasia la ayuda. Primera escucha: ¿de qué trata el artículo? Segunda: apunta cada który con preposición y cada palabra acabada en -ący, -ny o -ty."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Lucía",
+          "text": "Kasiu, pomóż. Jest zespół, w którym pracują lekarze i psycholodzy, i którego badanie dotyczy snu.",
+          "translation": "Kasia, ayúdame. Hay un equipo en el que trabajan médicos y psicólogos, y cuyo estudio trata sobre el sueño."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Dobrze. A które zdanie ci nie idzie?",
+          "translation": "Vale. ¿Y qué frase se te atasca?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "„Ochotnicy biorący udział w badaniu spali krótko, co niepokoi lekarzy”. Co to „biorący”?",
+          "translation": "«Los voluntarios que participan en el estudio dormían poco, lo cual preocupa a los médicos». ¿Qué es «biorący»?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "To imiesłów: ci, którzy biorą udział. A „co” odnosi się do całego zdania.",
+          "translation": "Es un participio: «los que participan». Y «co» se refiere a toda la frase."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dalej: „opisana rutyna, bez której trudno odpocząć”. „Opisana” to ta, którą opisano?",
+          "translation": "Sigue: «la rutina descrita, sin la cual es difícil descansar». ¿«Opisana» es la que se ha descrito?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Tak. Imiesłowy z -ny i -ty to bierne: opisany, zamknięty. Odmieniają się jak przymiotniki.",
+          "translation": "Sí. Los participios en -ny y -ty son pasivos: opisany, zamknięty. Se declinan como adjetivos."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Jest lekarka, z którą rozmawiałam. To osoba, której wnioski cytujemy.",
+          "translation": "Hay una doctora con la que he hablado. Es la persona cuyas conclusiones citamos."
+        },
+        {
+          "speaker": "Kasia",
+          "text": "Zauważ: „której” zgadza się z lekarką, nie z wnioskami. Po hiszpańsku jest odwrotnie, prawda?",
+          "translation": "Fíjate: «której» concuerda con la doctora, no con las conclusiones. En español es al revés, ¿no?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Tak, u nas „cuyas” zgadza się z wnioskami. A jak zapytać, czyje to wnioski?",
+          "translation": "Sí, nuestro «cuyas» concuerda con las conclusiones. ¿Y cómo pregunto de quién son las conclusiones?"
+        },
+        {
+          "speaker": "Kasia",
+          "text": "„Czyje to wnioski?”. „Czyj” pyta o właściciela i zgadza się z rzeczą: czyj, czyja, czyje.",
+          "translation": "«¿De quién son estas conclusiones?». «Czyj» pregunta por el dueño y concuerda con la cosa: czyj, czyja, czyje."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dzięki! Najtrudniej mi było znaleźć słowo, z którym to uzgodnić.",
+          "translation": "¡Gracias! Lo que más me costaba era encontrar la palabra con la que concordarlo."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Ciencia y salud" },
+    {
+      "type": "table",
+      "caption": "Vocabulario",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["badanie", "el estudio"],
+        ["zespół", "el equipo"],
+        ["ochotnik", "el voluntario"],
+        ["wniosek", "la conclusión"],
+        ["sen", "el sueño"],
+        ["nawyk", "la costumbre, el hábito"],
+        ["odpoczywać", "descansar"],
+        ["bezsenność", "el insomnio"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Ojo con «sen»: chce mi się spać es «tengo sueño», y śnić es «soñar». «Sen» como tema de estudio es simplemente el sueño."
+    },
+    { "type": "section", "phase": "structure", "title": "Participios y relativas" },
+    {
+      "type": "table",
+      "caption": "Imiesłowy",
+      "columns": ["Forma", "De dónde", "Ejemplo"],
+      "rows": [
+        ["-ący, -ąca, -ące", "verbo imperfectivo: badać → badający", "lekarz badający pacjenta"],
+        ["-ny, -na, -ne", "pasivo: opisać → opisany", "opisana rutyna"],
+        ["-ty, -ta, -te", "pasivo: zamknąć → zamknięty", "zamknięty sklep"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "El participio en -ący dice quién hace la acción (= który + verbo); el de -ny / -ty, quién la recibe. Ambos concuerdan en género, número y caso: z lekarzem badającym pacjenta. Con preposición, który se declina según la preposición: w którym (locativo), z którą (instrumental), bez której (genitivo), dzięki któremu (dativo), dla których (genitivo)."
+    },
+    {
+      "type": "comparison",
+      "source": "El equipo cuyo trabajo… / La doctora cuyo equipo… / ¿De quién es? / Dormían poco, lo cual preocupa.",
+      "target": "Zespół, którego praca… / Lekarka, której zespół… / Czyje to? / Spali krótko, co niepokoi.",
+      "note": "En polaco którego concuerda con el poseedor; en español cuyo concuerda con lo poseído. Es la trampa más habitual."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Zespół, czyj praca dotyczy snu.",
+      "right": "Zespół, którego praca dotyczy snu.",
+      "explanation": "Czyj es sobre todo interrogativo («¿de quién?»). Para «cuyo» se usa którego, której o których."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Lekarka, z której rozmawiałam.",
+      "right": "Lekarka, z którą rozmawiałam.",
+      "explanation": "Rozmawiać z pide instrumental: z którą. Z której es genitivo y significa «de la que»."
+    },
+    { "type": "section", "phase": "sound", "title": "Las nasales ą y ę" },
+    {
+      "type": "explanation",
+      "text": "En badający la ą suena casi como «on»: ba-da-JON-cy. En zamknięty, la ę suena como «en»: zam-KNIEN-ty. El acento cae en la penúltima sílaba. La ó de który suena igual que la u: [KTU-ry]."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Palabra", "Suena más o menos"],
+      "rows": [
+        ["badający", "[ba-da-YON-tsy]"],
+        ["zamknięty", "[zam-KNIEN-ty]"],
+        ["którego", "[ktu-RE-go]"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "Sueño y médico" },
+    {
+      "type": "reading",
+      "title": "Fragment artykułu",
+      "paragraphs": [
+        "Zespół z warszawskiego szpitala, w którym pracują lekarze i psycholodzy, bada sen dorosłych. Ochotnicy biorący udział w badaniu opowiedzieli o swoich godzinach snu.",
+        "Wielu spało mniej niż sześć godzin, co niepokoi badaczy, których zalecenia są proste: kłaść się i wstawać o stałej porze i odłożyć telefon przed snem.",
+        "Lekarka, z którą rozmawialiśmy, mówi, że dobry nawyk, bez którego trudno odpocząć, pomaga bardziej niż długie spanie w weekend."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Qué conviene saber",
+      "paragraphs": [
+        "En Polonia se cena a menudo antes que en España y muchas personas empiezan a trabajar temprano.",
+        "Si tienes problemas de sueño durante semanas, se va al médico de cabecera (lekarz rodzinny, lekarz POZ) en la clínica (przychodnia).",
+        "El médico de cabecera puede derivarte a un especialista con un skierowanie (volante)."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: resume un estudio" },
+    {
+      "type": "mission",
+      "title": "Cinco frases sobre un estudio",
+      "steps": [
+        "Elige un tema: sueño, ejercicio, tiempo de pantalla.",
+        "Presenta el equipo: zespół, w którym…, którego praca…",
+        "Describe a los participantes con un participio en -ący.",
+        "Añade una conclusión general con co.",
+        "Léelo en voz alta cuidando las nasales."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        { "text": "Zespół, w którym pracuję.", "translation": "El equipo en el que trabajo." },
+        { "text": "Lekarka, z którą rozmawiałam.", "translation": "La doctora con la que hablé." },
+        {
+          "text": "Osoba, której wnioski cytujemy.",
+          "translation": "La persona cuyas conclusiones citamos."
+        },
+        { "text": "Ochotnicy biorący udział.", "translation": "Los voluntarios que participan." },
+        { "text": "Opisana rutyna.", "translation": "La rutina descrita." },
+        { "text": "Czyje to wnioski?", "translation": "¿De quién son estas conclusiones?" }
+      ],
+      "canDo": [
+        "declinar który con preposición: w którym, z którą, bez której",
+        "usar którego / której / których como «cuyo»",
+        "reconocer y formar participios en -ący, -ny y -ty",
+        "preguntar de quién es algo con czyj, czyja, czyje",
+        "resumir un estudio científico",
+        "hablar del sueño y los hábitos"
+      ]
+    }
+  ]
+}

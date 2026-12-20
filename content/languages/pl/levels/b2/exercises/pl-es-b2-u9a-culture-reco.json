@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u9a-culture-reco",
+  "lessonId": "pl-es-b2-unit-9-relatives",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué recomiendan los investigadores?",
+  "explanation": "Stała pora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Acostarse y levantarse a la misma hora y dejar el teléfono antes de dormir."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dormir mucho solo el fin de semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tomar café antes de acostarse."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
