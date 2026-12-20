@@ -162,3 +162,43 @@ y + 5 (B), en `content/languages/pl/levels/b2`, publicadas y gratuitas como B1. 
 | 10  | Negociar; quejarse                     | Participio anterior en -wszy; cortesía (byłbym wdzięczny, gdyby…); falsos amigos                                       |
 | 11  | Matizar; debatir                       | Nie chodzi o to, że…; im… tym…; numerales colectivos (dwoje, troje)                                                    |
 | 12  | Tarea final y examen B2                | Integración — repaso 10–12                                                                                             |
+
+## C1 y C2 — plan aprobado el 2026-12-20
+
+Mismo formato que B2: 12 unidades por nivel y curso, lecciones A y B, unos 36 ejercicios por lección, repasos en las
+unidades 3, 6, 9 y 12, tarea final en 12A y examen en 12B. Ids y `order` como en B2. Los dos cursos comparten tema.
+
+### C1 — precisión y registro
+
+| #   | Tema                 | es (para polacos)                      | pl-es (para hispanohablantes)     |
+| --- | -------------------- | -------------------------------------- | --------------------------------- |
+| 1   | Contar con estilo    | Tiempos narrativos, presente histórico | Aspecto fino, frecuentativos      |
+| 2   | Opinar con matices   | Modalidad y atenuación                 | Partículas (bynajmniej, przecież) |
+| 3   | Trabajo y reuniones  | Concesivas avanzadas                   | Numerales y concordancia          |
+| 4   | Universidad          | Nominalización                         | Sustantivos verbales              |
+| 5   | Economía y consumo   | Condicionales sin «si»                 | Condicionales sin «gdyby»         |
+| 6   | Emociones            | Verbos de cambio y régimen             | Régimen verbal y casos            |
+| 7   | Prensa               | Estilo periodístico, pasivas           | Participios y formas en -no / -to |
+| 8   | Humor e ironía       | Dobles sentidos                        | Juegos de palabras                |
+| 9   | Burocracia y derecho | Lenguaje jurídico básico               | Estilo oficial                    |
+| 10  | Ciencia y tecnología | Relativas complejas                    | Construcciones participiales      |
+| 11  | Debate               | Conectores argumentativos              | Conectores argumentativos         |
+| 12  | Ensayo y examen C1   | Integración                            | Integración                       |
+
+### C2 — dominio
+
+| #    | Tema                       | Contenido                                             |
+| ---- | -------------------------- | ----------------------------------------------------- |
+| 1–2  | Literatura y cine          | Figuras, voces del narrador                           |
+| 3–4  | Variedades                 | Español de América y de España; regionalismos polacos |
+| 5–6  | Oralidad                   | Habla rápida, jerga, implícitos                       |
+| 7–8  | Retórica                   | Discurso, persuasión, debate formal                   |
+| 9–10 | Escritura experta          | Informe, reseña, columna; cambio de registro          |
+| 11   | Mediación y traducción     | PL↔ES                                                 |
+| 12   | Proyecto final y examen C2 | Integración                                           |
+
+## Vídeos de las lecciones — pendientes
+
+Los cursos es y pl-es no tienen vídeos (2026-12-20). Voz: **Piper en local** (gratis), nunca una API de pago
+(Gemini descartado). Alternativas consideradas: Gemini TTS (de pago) y grabación propia (no escala a ~300 lecciones).
+Orden: vídeo de muestra por curso → aprobación → A1–B2 en segundo plano, mientras se escribe C1; C2 al final.
