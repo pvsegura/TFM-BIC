@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11b-culture-turn",
+  "lessonId": "pl-es-b2-unit-11-debate",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cómo suelen ser las discusiones en la oficina?",
+  "explanation": "Zdanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Calurosas, pero se espera a que el otro termine."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siempre a gritos y a la vez."
+      },
+      {
+        "id": "opt-c",
+        "text": "En silencio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

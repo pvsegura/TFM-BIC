@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11b-other-side",
+  "lessonId": "pl-es-b2-unit-11-debate",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué expresión introduce la otra postura?",
+  "explanation": "Contraste.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z drugiej strony"
+      },
+      {
+        "id": "opt-b",
+        "text": "Po pierwsze"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na koniec"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

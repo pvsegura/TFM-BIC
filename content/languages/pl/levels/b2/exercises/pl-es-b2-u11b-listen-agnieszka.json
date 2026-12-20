@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u11b-listen-agnieszka",
+  "lessonId": "pl-es-b2-unit-11-debate",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dice Agnieszka de los periódicos?",
+  "explanation": "Redaktorów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tienen redactores y corrigen errores."
+      },
+      {
+        "id": "opt-b",
+        "text": "No se equivocan nunca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los paga Marek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
