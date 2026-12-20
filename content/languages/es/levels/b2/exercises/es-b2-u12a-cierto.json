@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-cierto",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Es cierto que el traductor ___ mucho.",
+  "explanation": "Es cierto que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ayuda"
+      },
+      {
+        "id": "opt-b",
+        "text": "ayude"
+      },
+      {
+        "id": "opt-c",
+        "text": "ayudara"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

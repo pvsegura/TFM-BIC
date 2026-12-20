@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-cuyo",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Un país ___ idioma no conozco.",
+  "explanation": "Posesión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cuyo"
+      },
+      {
+        "id": "opt-b",
+        "text": "que"
+      },
+      {
+        "id": "opt-c",
+        "text": "del cual"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

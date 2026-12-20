@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-write-reply",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Przeczytałeś artykuł Oli i nie do końca się zgadzasz. Napisz komentarz z jednym argumentem przeciw i jednym za.",
+  "explanation": "Sprawdź: zgoda częściowa, sin embargo, przykład.",
+  "configuration": {
+    "modelAnswer": "Me ha gustado el artículo, aunque no estoy del todo de acuerdo. Es cierto que hablar da confianza; sin embargo, no todo el mundo tiene tiempo. A mi padre, por ejemplo, el traductor le ha abierto la puerta a hacer cosas que antes no se atrevía.",
+    "checklist": ["zgoda częściowa", "es cierto que", "sin embargo", "przykład"],
+    "minWords": 30,
+    "maxWords": 100
+  }
+}

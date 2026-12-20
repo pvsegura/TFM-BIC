@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-opinion",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Który zwrot wyraża „moim zdaniem” w stylu formalnym?",
+  "explanation": "Juicio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A mi juicio"
+      },
+      {
+        "id": "opt-b",
+        "text": "En efecto"
+      },
+      {
+        "id": "opt-c",
+        "text": "Por cierto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

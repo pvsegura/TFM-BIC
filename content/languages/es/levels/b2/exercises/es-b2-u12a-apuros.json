@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-apuros",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy „sacar de apuros”?",
+  "explanation": "Kłopot.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pomóc wyjść z kłopotu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wyciągnąć telefon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Spieszyć się."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

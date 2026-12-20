@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-si",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Si mañana ___ que viajar, usaría un traductor.",
+  "explanation": "Imperfecto de subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "tuviera"
+      },
+      {
+        "id": "opt-b",
+        "text": "tengo"
+      },
+      {
+        "id": "opt-c",
+        "text": "tendría"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

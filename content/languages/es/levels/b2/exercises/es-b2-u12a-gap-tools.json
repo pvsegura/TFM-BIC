@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-gap-tools",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: cuanto, menos, convertirse.",
+  "explanation": "B2.",
+  "configuration": {
+    "text": "___ más dependemos, ___ hablamos. Aprender es ___ en parte de un lugar.",
+    "gaps": [
+      {
+        "accepted": ["Cuanto"]
+      },
+      {
+        "accepted": ["menos"]
+      },
+      {
+        "accepted": ["convertirse"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

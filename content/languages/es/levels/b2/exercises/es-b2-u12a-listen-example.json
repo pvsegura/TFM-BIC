@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-listen-example",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy Ola poczuła się w Walencji jak w domu?",
+  "explanation": "Bromear.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy zaczęła żartować po hiszpańsku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy kupiła mieszkanie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy przyjechała."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

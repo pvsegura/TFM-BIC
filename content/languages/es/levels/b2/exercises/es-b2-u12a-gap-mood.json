@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-b2-u12a-gap-mood",
+  "lessonId": "es-b2-unit-12-article",
+  "languageId": "es",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: ser (subj.), ayudar (indic.), hablar (imperf. subj.).",
+  "explanation": "Tryby.",
+  "configuration": {
+    "text": "Aunque ___ cómodo, no basta. Es cierto que ___. Si no ___, me aburriría.",
+    "gaps": [
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["ayuda"]
+      },
+      {
+        "accepted": ["hablara", "hablase"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
