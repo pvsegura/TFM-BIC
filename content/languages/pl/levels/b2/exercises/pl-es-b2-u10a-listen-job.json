@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-listen-job",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tiene que traducir Kasia?",
+  "explanation": "Katalog, stron.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un catálogo de doscientas páginas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una carta de motivación."
+      },
+      {
+        "id": "opt-c",
+        "text": "Unas instrucciones de dos páginas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

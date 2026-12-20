@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-gap-phrases",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Completa: zamian, warunkiem, niestety.",
+  "explanation": "Fórmulas.",
+  "configuration": {
+    "text": "W ___ dołączam korektę. Pod ___ że sprawdzą Państwo słowniczek. ___ nie mogę.",
+    "gaps": [
+      {
+        "accepted": ["zamian"]
+      },
+      {
+        "accepted": ["warunkiem"]
+      },
+      {
+        "accepted": ["Niestety", "niestety"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

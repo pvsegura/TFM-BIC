@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-listen-deal",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué quedan al final?",
+  "explanation": "Połowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La mitad el quince, si el cliente revisa el glosario."
+      },
+      {
+        "id": "opt-b",
+        "text": "Todo el quince por el mismo precio."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todo en febrero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

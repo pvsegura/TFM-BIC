@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-sound-niestety",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en «niestety»?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "nie-STE-ty"
+      },
+      {
+        "id": "opt-b",
+        "text": "NIE-ste-ty"
+      },
+      {
+        "id": "opt-c",
+        "text": "nie-ste-TY"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

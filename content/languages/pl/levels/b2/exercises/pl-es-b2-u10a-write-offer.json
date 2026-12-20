@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-write-offer",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "open-writing",
+  "status": "published",
+  "order": 350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe un correo en polaco a un cliente: propones otro plazo y una tarifa mayor, pones una condición y ofreces algo a cambio.",
+  "explanation": "Comprueba: Szanowny Panie, czy byłaby możliwość, pod warunkiem że, w zamian, Z poważaniem.",
+  "configuration": {
+    "modelAnswer": "Szanowny Panie, chciałabym zaproponować nowy termin oddania tłumaczenia. Czy byłaby możliwość przełożyć go na dwudziestego drugiego? Pierwszą część możemy wysłać piętnastego, pod warunkiem że otrzymamy wcześniej słowniczek. Stawka wzrośnie o dziesięć procent, a w zamian dodamy jedną darmową korektę. Z poważaniem, Kasia Nowak",
+    "checklist": ["czy byłaby możliwość", "pod warunkiem że", "w zamian", "Z poważaniem"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}

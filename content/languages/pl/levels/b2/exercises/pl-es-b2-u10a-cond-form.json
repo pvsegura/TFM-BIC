@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-cond-form",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«¿Podría repetirlo? (a una señora)» ¿Qué eliges?",
+  "explanation": "Czy + mogłaby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy mogłaby Pani powtórzyć?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy mógłby Pani powtórzyć?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy mogłaby Pani powtórzyła?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

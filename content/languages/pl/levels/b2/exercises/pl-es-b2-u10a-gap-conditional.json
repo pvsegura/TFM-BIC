@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-gap-conditional",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Completa: byłbym, gdyby, żeby.",
+  "explanation": "Partícula by.",
+  "configuration": {
+    "text": "Chciałbym, ___ było gotowe. ___ wdzięczny, ___ Pan odpisał.",
+    "gaps": [
+      {
+        "accepted": ["żeby"]
+      },
+      {
+        "accepted": ["Byłbym", "byłbym"]
+      },
+      {
+        "accepted": ["gdyby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

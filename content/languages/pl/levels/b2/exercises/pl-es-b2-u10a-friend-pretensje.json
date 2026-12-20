@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-friend-pretensje",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa «mam do ciebie pretensje»?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo algo que reprocharte."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo pretensiones contigo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te pretendo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

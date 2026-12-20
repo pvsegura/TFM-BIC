@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-culture-confirm",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué se recomienda después de acordar de palabra?",
+  "explanation": "Mail.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Confirmarlo por correo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Olvidarlo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llamar al jefe del cliente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

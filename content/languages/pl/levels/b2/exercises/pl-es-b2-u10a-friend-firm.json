@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u10a-friend-firm",
+  "lessonId": "pl-es-b2-unit-10-negotiating",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "«Trabajo en una empresa de traducción.» ¿Qué dices?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pracuję w firmie tłumaczeniowej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pracuję w podpisie tłumaczeniowym."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pracuję w empresie tłumaczeniowej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
