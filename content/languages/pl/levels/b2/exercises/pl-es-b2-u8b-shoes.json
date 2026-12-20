@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-shoes",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Un informático tiene el ordenador de casa roto. ¿Qué refrán?",
+  "explanation": "Rzemieślnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szewc bez butów chodzi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kto rano wstaje, temu Pan Bóg daje."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lepiej późno niż wcale."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

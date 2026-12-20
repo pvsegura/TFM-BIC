@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-culture-grandma",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿dónde vivía la abuela de Kasia?",
+  "explanation": "Wieś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un pueblo de Podlasie."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el centro de Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Gdańsk."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

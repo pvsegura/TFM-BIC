@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-listen-course",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problema tiene el curso que le ofrecen?",
+  "explanation": "Płacą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pagan poco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está muy lejos."
+      },
+      {
+        "id": "opt-c",
+        "text": "No conoce el tema."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

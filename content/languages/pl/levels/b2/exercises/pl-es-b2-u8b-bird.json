@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-bird",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Tienes una oferta segura pero modesta y una promesa vaga de otra mejor. ¿Qué dices?",
+  "explanation": "Seguro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lepszy wróbel w garści niż gołąb na dachu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie taki diabeł straszny, jak go malują."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z kim przestajesz, takim się stajesz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-sound-rz",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué dos grafías suenan igual?",
+  "explanation": "Zhurnal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ż y rz"
+      },
+      {
+        "id": "opt-b",
+        "text": "z y ź"
+      },
+      {
+        "id": "opt-c",
+        "text": "s y ś"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

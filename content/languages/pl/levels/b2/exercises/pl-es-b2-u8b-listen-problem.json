@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-listen-problem",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le ha pasado a Lucía?",
+  "explanation": "Kraków.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le han cancelado el viaje a Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha perdido el trabajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha perdido el tren."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

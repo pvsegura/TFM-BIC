@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-consolation",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Un amigo no ha conseguido un trabajo y busca uno mejor. ¿Qué dices?",
+  "explanation": "Consuelo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie ma tego złego, co by na dobre nie wyszło."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szewc bez butów chodzi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Apetyt rośnie w miarę jedzenia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

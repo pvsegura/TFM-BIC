@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-gift",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Alguien se queja de una bicicleta vieja que le han regalado. ¿Qué refrán?",
+  "explanation": "Regalo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Darowanemu koniowi w zęby się nie zagląda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z kim przestajesz, takim się stajesz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie chwal dnia przed zachodem słońca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

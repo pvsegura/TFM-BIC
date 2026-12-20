@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-gap-shoemaker",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "gap-fill",
+  "status": "published",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Completa: Szewc, butów, głowy.",
+  "explanation": "Zawody i głowy.",
+  "configuration": {
+    "text": "___ bez ___ chodzi. Co dwie ___, to nie jedna.",
+    "gaps": [
+      {
+        "accepted": ["Szewc"]
+      },
+      {
+        "accepted": ["butów"]
+      },
+      {
+        "accepted": ["głowy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

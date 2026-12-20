@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-b2-u8b-devil",
+  "lessonId": "pl-es-b2-unit-8-proverbs",
+  "languageId": "pl",
+  "levelId": "b2",
+  "type": "multiple-choice",
+  "status": "published",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Un compañero teme un examen que al final es fácil. ¿Qué refrán?",
+  "explanation": "Diabeł.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie taki diabeł straszny, jak go malują."
+      },
+      {
+        "id": "opt-b",
+        "text": "Darowanemu koniowi w zęby się nie zagląda."
+      },
+      {
+        "id": "opt-c",
+        "text": "Apetyt rośnie w miarę jedzenia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
