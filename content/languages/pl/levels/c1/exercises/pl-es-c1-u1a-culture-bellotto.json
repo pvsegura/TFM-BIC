@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-culture-bellotto",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué ayudó a reconstruir el casco antiguo?",
+  "explanation": "Canaletto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Planos, fotos, dibujos y cuadros de Bernardo Bellotto del siglo XVIII."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo la memoria de los vecinos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un modelo de madera guardado en Cracovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

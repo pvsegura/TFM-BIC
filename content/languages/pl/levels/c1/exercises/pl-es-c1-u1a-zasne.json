@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-zasne",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa zasnę?",
+  "explanation": "Verbo perfectivo en forma de presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me dormiré."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me duermo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me dormía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

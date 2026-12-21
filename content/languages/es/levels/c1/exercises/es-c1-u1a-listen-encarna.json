@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-listen-encarna",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim jest doña Encarna?",
+  "explanation": "Siempre asomada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sąsiadką z naprzeciwka, która o wszystkim wie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Właścicielką baru na dole."
+      },
+      {
+        "id": "opt-c",
+        "text": "Koleżanką Nurii z pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-nagle",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase suena natural en una anécdota?",
+  "explanation": "Tras nagle: un hecho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nagle zadzwonił telefon."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nagle dzwonił telefon."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nagle zadzwoni telefon."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

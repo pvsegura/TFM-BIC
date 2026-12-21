@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-culture-plan",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 29,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co zrobiono z rzeką Turia po powodzi?",
+  "explanation": "El Plan Sur.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przeniesiono ją nowym korytem na południe od miasta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zbudowano na niej wysokie wały w centrum."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zasypano ją i zbudowano autostradę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

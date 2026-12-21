@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-which-hist",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu jest presente histórico?",
+  "explanation": "Teraźniejszy o przeszłości.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De repente, la puerta se cierra de golpe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Era sábado y hacía sol."
+      },
+      {
+        "id": "opt-c",
+        "text": "Doña Encarna los había llamado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

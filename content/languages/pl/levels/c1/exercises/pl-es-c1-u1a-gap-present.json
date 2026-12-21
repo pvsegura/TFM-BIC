@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-gap-present",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Completa el clímax en presente narrativo: otwierać (ja), słyszeć (ja), widzieć (ja).",
+  "explanation": "Solo imperfectivos.",
+  "configuration": {
+    "text": "___ drzwi, ___ dziwny hałas i ___ kota na stole.",
+    "gaps": [
+      {
+        "accepted": ["Otwieram"]
+      },
+      {
+        "accepted": ["słyszę"]
+      },
+      {
+        "accepted": ["widzę"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

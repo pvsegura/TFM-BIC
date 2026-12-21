@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-narrative-aspect",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Elige la frase correcta en un relato en presente.",
+  "explanation": "Solo imperfectivos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nagle zasypiam i budzę się w zajezdni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nagle zasnę i obudzę się w zajezdni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nagle zasnę i budzę się w zajezdni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

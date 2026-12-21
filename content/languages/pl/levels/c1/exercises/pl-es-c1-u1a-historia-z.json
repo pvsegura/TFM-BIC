@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-historia-z",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se dice «lo del tranvía» en polaco?",
+  "explanation": "Historia z + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "historia z tramwajem"
+      },
+      {
+        "id": "opt-b",
+        "text": "historia o tramwaj"
+      },
+      {
+        "id": "opt-c",
+        "text": "historia od tramwaju"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

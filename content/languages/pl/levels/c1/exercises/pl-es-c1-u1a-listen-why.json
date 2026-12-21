@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-listen-why",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué se durmió Lucía?",
+  "explanation": "Było ciepło i cicho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estaba cansada y en el tranvía hacía calorcito y había silencio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Había bebido demasiado en la fiesta."
+      },
+      {
+        "id": "opt-c",
+        "text": "El viaje era muy largo, de dos horas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

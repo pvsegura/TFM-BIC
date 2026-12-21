@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-translate-after",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Po chwili pojawia się sąsiadka.",
+  "explanation": "Al rato…",
+  "configuration": {
+    "acceptedAnswers": [
+      "Al rato aparece la vecina.",
+      "Al rato, aparece la vecina.",
+      "Al poco rato aparece la vecina."
+    ],
+    "caseSensitive": false
+  }
+}

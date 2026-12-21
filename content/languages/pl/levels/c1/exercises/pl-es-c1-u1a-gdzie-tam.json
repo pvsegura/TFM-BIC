@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-gdzie-tam",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Gdzie tam! como respuesta a I co, wystraszył się??",
+  "explanation": "No pregunta por un lugar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Qué va!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Dónde estaba?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Por ahí!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

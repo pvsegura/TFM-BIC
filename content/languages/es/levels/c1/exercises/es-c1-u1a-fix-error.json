@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-fix-error",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 35,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Popraw błąd: Después diez minutos, llegaron los bomberos.",
+  "explanation": "Po dziesięciu minutach.",
+  "configuration": {
+    "acceptedAnswers": [
+      "A los diez minutos, llegaron los bomberos.",
+      "A los diez minutos llegaron los bomberos.",
+      "Diez minutos después, llegaron los bomberos.",
+      "Diez minutos después llegaron los bomberos."
+    ],
+    "caseSensitive": false
+  }
+}

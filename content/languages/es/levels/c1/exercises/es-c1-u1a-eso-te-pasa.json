@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-eso-te-pasa",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Eso te pasa por regar las plantas?",
+  "explanation": "Żartobliwy komentarz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Masz za swoje, trzeba było nie podlewać kwiatków."
+      },
+      {
+        "id": "opt-b",
+        "text": "To się zdarza, kiedy podlewasz kwiatki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dobrze ci tak, że podlewasz kwiatki codziennie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

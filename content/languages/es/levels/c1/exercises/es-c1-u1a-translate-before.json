@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-translate-before",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Kiedy przyjechali strażacy, sąsiadka już otworzyła drzwi.",
+  "explanation": "Ya había abierto.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Cuando llegaron los bomberos, la vecina ya había abierto la puerta.",
+      "Cuando llegaron los bomberos la vecina ya había abierto la puerta."
+    ],
+    "caseSensitive": false
+  }
+}

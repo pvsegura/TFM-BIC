@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-listen-where",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie była Ola, kiedy zaczęła się jej historia?",
+  "explanation": "Regar las plantas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na balkonie, w piżamie, podlewała kwiatki."
+      },
+      {
+        "id": "opt-b",
+        "text": "W barze na dole, przy śniadaniu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na klatce schodowej, bez kluczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

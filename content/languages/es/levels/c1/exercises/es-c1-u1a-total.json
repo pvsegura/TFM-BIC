@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-total",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Do czego służy total, que…?",
+  "explanation": "Koniec historii.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zapowiada zakończenie: „krótko mówiąc, w rezultacie”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wzmacnia przymiotnik: „totalnie”."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wprowadza nowy wątek: „a poza tym”."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

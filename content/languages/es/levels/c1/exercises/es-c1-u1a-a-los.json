@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-a-los",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "„Po dziesięciu minutach przyjechała policja.” Co wybierasz?",
+  "explanation": "Upływ czasu w opowieści.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A los diez minutos llegó la policía."
+      },
+      {
+        "id": "opt-b",
+        "text": "En diez minutos llegó la policía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Después diez minutos llegó la policía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

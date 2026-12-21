@@ -61,7 +61,7 @@ describe("the shipped content catalog", () => {
     });
   });
 
-  it("registers Spanish as the active course: A1 and A2 available, B1-B2 planned", () => {
+  it("registers Spanish as the active course: A1 and A2 available, B1-C1 planned", () => {
     expect(catalog.languages.find((l) => l.code === ES)).toEqual({
       code: "es",
       name: "Spanish",
@@ -73,7 +73,13 @@ describe("the shipped content catalog", () => {
     const status = Object.fromEntries(
       catalog.languageLevels.filter((l) => l.languageId === ES).map((l) => [l.levelId, l.status]),
     );
-    expect(status).toEqual({ a1: "available", a2: "available", b1: "planned", b2: "planned" });
+    expect(status).toEqual({
+      a1: "available",
+      a2: "available",
+      b1: "planned",
+      b2: "planned",
+      c1: "planned",
+    });
   });
 
   it("declares Polish A1-B2 available and C1-C2 planned, and backs each available level with published content", () => {
@@ -161,11 +167,15 @@ describe("the shipped content through the real use cases", () => {
     expect(languages.map((l) => l.code).sort()).toEqual(["es", "pl"]);
   });
 
-  it("offers Spanish A1 and A2 as selectable and B1-B2 as planned", async () => {
+  it("offers Spanish A1 and A2 as selectable and B1-C1 as planned", async () => {
     const { levels } = await new ListLanguageLevelsUseCase(repository).execute({ languageId: ES });
 
     expect(levels.filter((l) => l.status === "available").map((l) => l.id)).toEqual(["a1", "a2"]);
-    expect(levels.filter((l) => l.status === "planned").map((l) => l.id)).toEqual(["b1", "b2"]);
+    expect(levels.filter((l) => l.status === "planned").map((l) => l.id)).toEqual([
+      "b1",
+      "b2",
+      "c1",
+    ]);
   });
 
   it("lists published Spanish A1 content (the 7-day challenge) in order, and every item can be read in full", async () => {

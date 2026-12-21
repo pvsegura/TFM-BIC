@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-sound-stress",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 26,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en zajezdnia?",
+  "explanation": "Penúltima sílaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "za-JEZD-nia"
+      },
+      {
+        "id": "opt-b",
+        "text": "ZA-jezd-nia"
+      },
+      {
+        "id": "opt-c",
+        "text": "za-jezd-NIA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

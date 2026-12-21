@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-de-repente",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest naturalne w mówionej anegdocie?",
+  "explanation": "Po de repente: wydarzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De repente, sonó el teléfono."
+      },
+      {
+        "id": "opt-b",
+        "text": "De repente, sonaba el teléfono."
+      },
+      {
+        "id": "opt-c",
+        "text": "De repente, había sonado el teléfono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

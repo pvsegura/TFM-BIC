@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1a-order-start",
+  "lessonId": "pl-es-c1-unit-1-anecdotes",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Pues nada, volvía tarde del trabajo.",
+  "explanation": "Marcador + fondo.",
+  "configuration": {
+    "items": ["No więc", "wracałam późno", "z pracy."],
+    "joiner": " "
+  }
+}

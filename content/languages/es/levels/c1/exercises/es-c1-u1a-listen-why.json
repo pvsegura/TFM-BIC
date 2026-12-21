@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1a-listen-why",
+  "lessonId": "es-c1-unit-1-anecdotes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola nie mogła wrócić do mieszkania?",
+  "explanation": "Se levanta aire.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wiatr zatrzasnął drzwi balkonowe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zgubiła klucze na ulicy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sąsiadka zamknęła jej drzwi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
