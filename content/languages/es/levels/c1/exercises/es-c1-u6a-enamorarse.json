@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-enamorarse",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Zakochała się w swoim nauczycielu.” Co wybierasz?",
+  "explanation": "Enamorarse de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se enamoró de su profesor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se enamoró en su profesor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se enamoró con su profesor."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

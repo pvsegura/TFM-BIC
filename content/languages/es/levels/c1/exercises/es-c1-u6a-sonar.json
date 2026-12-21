@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-sonar",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Marzę o domu nad morzem.” Co wybierasz?",
+  "explanation": "Soñar con.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sueño con una casa en la playa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sueño de una casa en la playa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sueño sobre una casa en la playa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

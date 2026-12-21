@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u6a-zalowac",
+  "lessonId": "pl-es-c1-unit-6-quarrel",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "«Me arrepiento de esa decisión.» ¿Qué eliges?",
+  "explanation": "Żałować + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żałuję tej decyzji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żałuję tę decyzję."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żałuję z tej decyzji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

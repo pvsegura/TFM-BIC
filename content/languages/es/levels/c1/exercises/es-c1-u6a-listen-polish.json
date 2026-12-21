@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-listen-polish",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na co uparł się Pablo?",
+  "explanation": "Se ha empeñado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na naukę polskiego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na kupno samochodu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na powrót do domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

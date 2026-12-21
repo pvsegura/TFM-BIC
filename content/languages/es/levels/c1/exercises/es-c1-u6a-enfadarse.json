@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-enfadarse",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Gniewa się na mnie o głupstwo.” Co wybierasz?",
+  "explanation": "Con + por.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se ha enfadado conmigo por una tontería."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se ha enfadado a mí por una tontería."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se ha enfadado por mí con una tontería."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-se-le-pasara",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Przyjaciel jest zły na brata. Jak go pocieszysz?",
+  "explanation": "Pociecha.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tranquilo, se le pasará."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tranquilo, se le pasó el tren."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tranquilo, pásalo bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

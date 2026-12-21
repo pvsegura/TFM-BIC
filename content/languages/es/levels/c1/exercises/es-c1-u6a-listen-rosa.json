@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-listen-rosa",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: do czego zapaliła się Rosa?",
+  "explanation": "Ilusionarse con.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do pomysłu, żeby latem odwiedzić syna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do nauki gotowania polskich dań."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do przeprowadzki do Polski."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

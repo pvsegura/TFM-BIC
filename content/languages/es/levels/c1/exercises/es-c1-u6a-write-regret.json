@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-write-regret",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Opisz decyzję, której żałujesz albo nie żałujesz. Użyj arrepentirse de, soñar con, ilusionarse con i jednego czasownika zmiany.",
+  "explanation": "Sprawdź: arrepentirse de + bezokolicznik złożony albo rzeczownik, soñar con, ilusionarse con, czasownik zmiany bez ponerse.",
+  "configuration": {
+    "modelAnswer": "Hace cinco años me mudé a Valencia y no me arrepiento de nada. Desde pequeña soñaba con vivir junto al mar. Al principio me entristecía a veces porque echaba de menos a mi familia, pero luego me ilusioné con el trabajo y con mis nuevos amigos. Solo me arrepiento de no haber aprendido español antes.",
+    "checklist": ["cuatro formas", "spójność", "przyimki"],
+    "minWords": 40,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-ilusion",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Me hace mucha ilusión el viaje?",
+  "explanation": "Ilusión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bardzo się cieszę na tę podróż."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta podróż to iluzja."
+      },
+      {
+        "id": "opt-c",
+        "text": "Boję się tej podróży."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

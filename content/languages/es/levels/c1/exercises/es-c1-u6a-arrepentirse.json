@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-arrepentirse",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Arrepentirse de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No me arrepiento de nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "No me arrepiento nada."
+      },
+      {
+        "id": "opt-c",
+        "text": "No me arrepiento en nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

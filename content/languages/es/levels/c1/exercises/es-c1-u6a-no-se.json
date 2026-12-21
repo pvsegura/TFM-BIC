@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-no-se",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Bez se.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mi abuela ha adelgazado mucho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mi abuela se ha adelgazado mucho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mi abuela ha adelgazada mucho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

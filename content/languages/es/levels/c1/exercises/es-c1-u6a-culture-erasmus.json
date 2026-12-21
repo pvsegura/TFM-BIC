@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6a-culture-erasmus",
+  "lessonId": "es-c1-unit-6-erasmus",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 25,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: jaką rolę odgrywa Hiszpania w programie Erasmus?",
+  "explanation": "Envía y recibe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest jednym z krajów, które najwięcej studentów wysyłają i przyjmują."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie uczestniczy w programie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko przyjmuje studentów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

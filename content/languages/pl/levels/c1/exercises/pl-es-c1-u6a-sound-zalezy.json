@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u6a-sound-zalezy",
+  "lessonId": "pl-es-c1-unit-6-quarrel",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 22,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en Zależy mi na nim?",
+  "explanation": "Mi átono.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "za-LE-zhi mi na ñim"
+      },
+      {
+        "id": "opt-b",
+        "text": "ZA-le-zhi MI na ñim"
+      },
+      {
+        "id": "opt-c",
+        "text": "za-le-ZHI mi na ÑIM"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
