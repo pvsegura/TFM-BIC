@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-gap-pluperfect",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij: salir (yo) w pluscuamperfecto, darse cuenta (yo) w indefinido.",
+  "explanation": "Co stało się wcześniej?",
+  "configuration": {
+    "text": "Cuando ___ de que no tenía llaves, ya ___ de casa.",
+    "gaps": [
+      {
+        "accepted": ["me di cuenta"]
+      },
+      {
+        "accepted": ["había salido"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

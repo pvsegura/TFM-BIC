@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r13-dla",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «Una mesa para siete personas.» ¿Qué eliges?",
+  "explanation": "Dla + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "stolik dla siedmiu osób"
+      },
+      {
+        "id": "opt-b",
+        "text": "stolik dla siedem osób"
+      },
+      {
+        "id": "opt-c",
+        "text": "stolik dla siedmioma osobami"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

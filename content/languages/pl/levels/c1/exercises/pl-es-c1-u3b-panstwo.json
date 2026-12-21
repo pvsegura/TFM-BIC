@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-panstwo",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Czy będą z państwem dzieci?",
+  "explanation": "Państwo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Vendrán niños con ustedes?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Vendrán niños del Estado?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Tienen ustedes hijos?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

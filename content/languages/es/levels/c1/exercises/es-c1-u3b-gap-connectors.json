@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-gap-connectors",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: sin embargo, en cambio, aun así.",
+  "explanation": "Jednak, natomiast, mimo to.",
+  "configuration": {
+    "text": "El proyecto era difícil; ___, lo terminamos a tiempo. Ola prefiere el diseño; Carlos, ___, prefiere los números. Me dijeron que no; ___, volví a intentarlo.",
+    "gaps": [
+      {
+        "accepted": ["sin embargo", "aun así"]
+      },
+      {
+        "accepted": ["en cambio"]
+      },
+      {
+        "accepted": ["aun así", "sin embargo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

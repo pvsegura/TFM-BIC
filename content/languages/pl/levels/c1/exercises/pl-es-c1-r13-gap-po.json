@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r13-gap-po",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9930,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa con po + locativo: koncert, praca.",
+  "explanation": "Po + locativo.",
+  "configuration": {
+    "text": "Po ___ poszliśmy na pizzę, a po ___ wróciłam do domu.",
+    "gaps": [
+      {
+        "accepted": ["koncercie"]
+      },
+      {
+        "accepted": ["pracy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

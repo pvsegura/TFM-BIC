@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-pero-ok",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Pero dodaje informację.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No tengo coche, pero tengo bici."
+      },
+      {
+        "id": "opt-b",
+        "text": "No tengo coche, sino tengo bici."
+      },
+      {
+        "id": "opt-c",
+        "text": "No tengo coche, sino que bici."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-write-appraisal",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Jesteś szefem. Napisz krótką ocenę pracownika: pochwała, dwie rzeczy do poprawy i propozycja. Użyj co najmniej pięciu różnych łączników kontrastu.",
+  "explanation": "Sprawdź: ahora bien albo sin embargo po pochwale, no es que…, sino que…, en cambio, no solo…, sino también, aun así albo de todos modos; interpunkcja po łącznikach.",
+  "configuration": {
+    "modelAnswer": "Marta, este año tu trabajo ha sido muy bueno: no solo has cumplido los plazos, sino que también has ayudado a los nuevos. Ahora bien, hay dos cosas que mejorar. No es que tus informes estén mal, sino que son demasiado largos. Por otro lado, con los clientes hablas con mucha seguridad; en cambio, en las reuniones internas casi no participas. Sé que te cuesta. Aun así, me gustaría que el próximo trimestre presentaras tú el resumen mensual. De todos modos, lo hablamos con calma la semana que viene.",
+    "checklist": ["pochwała", "dwie uwagi", "pięć łączników", "propozycja"],
+    "minWords": 60,
+    "maxWords": 130
+  }
+}

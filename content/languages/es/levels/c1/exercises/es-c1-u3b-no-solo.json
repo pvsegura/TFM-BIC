@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-no-solo",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "No solo… sino también.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No solo habla inglés, sino también árabe."
+      },
+      {
+        "id": "opt-b",
+        "text": "No solo habla inglés, pero también árabe."
+      },
+      {
+        "id": "opt-c",
+        "text": "No solo habla inglés, sino que también árabe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

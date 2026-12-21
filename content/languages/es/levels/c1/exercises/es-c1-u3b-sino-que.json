@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-sino-que",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: No es que no quiera, ___ no puedo.",
+  "explanation": "Zdanie po sino.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sino que"
+      },
+      {
+        "id": "opt-b",
+        "text": "sino"
+      },
+      {
+        "id": "opt-c",
+        "text": "pero que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

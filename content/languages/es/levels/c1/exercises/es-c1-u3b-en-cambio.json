@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-en-cambio",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Gdzie en cambio pasuje najlepiej?",
+  "explanation": "Dwie różne rzeczy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mi hermana es muy ordenada; en cambio, yo soy un desastre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llovía mucho; en cambio, salimos a pasear."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estudió mucho; en cambio, aprobó."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

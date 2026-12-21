@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-culture-pagas",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: ile pag rocznie dostaje wielu Hiszpanów?",
+  "explanation": "Catorce.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czternaście: dwanaście miesięcznych i dwie dodatkowe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dwanaście, bez dodatkowych."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzynaście, z jedną na urodziny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

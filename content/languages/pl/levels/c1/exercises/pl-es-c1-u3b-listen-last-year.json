@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-listen-last-year",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué el año pasado fueron solo cuatro?",
+  "explanation": "Nikt nikomu…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque nadie le dijo nada a nadie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque el restaurante estaba cerrado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque nevó mucho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r13-single",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9950,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Elige la frase correcta.",
+  "explanation": "Hecho único.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wczoraj byłam u babci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wczoraj bywałam u babci."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wczoraj bywam u babci."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

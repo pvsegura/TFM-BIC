@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-dla",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Una mesa para seis personas.» ¿Qué eliges?",
+  "explanation": "Dla + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "stolik dla sześciu osób"
+      },
+      {
+        "id": "opt-b",
+        "text": "stolik dla sześć osób"
+      },
+      {
+        "id": "opt-c",
+        "text": "stolik dla sześcioma osobami"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

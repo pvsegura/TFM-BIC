@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-gap-sino",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij pero, sino albo sino que.",
+  "explanation": "Dodanie czy poprawka?",
+  "configuration": {
+    "text": "No vino Carlos, ___ Amparo. No llegó tarde, ___ se perdió. Es caro, ___ merece la pena.",
+    "gaps": [
+      {
+        "accepted": ["sino"]
+      },
+      {
+        "accepted": ["sino que"]
+      },
+      {
+        "accepted": ["pero"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

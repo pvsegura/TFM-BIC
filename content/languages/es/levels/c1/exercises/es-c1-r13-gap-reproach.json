@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-gap-reproach",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij: tener que (yo) i poder (tú) + haber + participio.",
+  "explanation": "Niespełniona przeszłość.",
+  "configuration": {
+    "text": "Yo ___ llamado antes, y tú ___ preguntado.",
+    "gaps": [
+      {
+        "accepted": ["tendría que haber"]
+      },
+      {
+        "accepted": ["podrías haber"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

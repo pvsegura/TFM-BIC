@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-narrative",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie poprawnie łączy tło i wydarzenie?",
+  "explanation": "Imperfecto + indefinido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estaba en el balcón cuando se cerró la puerta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estuve en el balcón cuando se cerraba la puerta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estaba en el balcón cuando se cerraba la puerta de golpe una vez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

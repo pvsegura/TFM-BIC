@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-listen-why",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿para qué es la cena?",
+  "explanation": "Powitać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para dar la bienvenida a las personas nuevas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Para despedir a Marek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para celebrar el cumpleaños de Ewa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-haberlo",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. „Trzeba było mi powiedzieć!” Co wybierasz?",
+  "explanation": "¡Haber + participio!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Haberlo dicho!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Tenías que decirlo!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Lo has dicho!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

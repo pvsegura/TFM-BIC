@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-culture-ask",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: o co warto dopytać, kiedy ktoś podaje swoją pensję?",
+  "explanation": "Bruto, pagas…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy to brutto rocznie, ile pag i przed czy po podatkach."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy pensja jest w euro."
+      },
+      {
+        "id": "opt-c",
+        "text": "W jakim banku ma konto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

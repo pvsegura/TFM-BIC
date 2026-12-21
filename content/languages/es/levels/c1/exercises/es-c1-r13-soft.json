@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-soft",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie najłagodniej krytykuje czyjś tekst?",
+  "explanation": "Łagodzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me encanta. Yo diría, eso sí, que el final es algo largo."
+      },
+      {
+        "id": "opt-b",
+        "text": "El final es demasiado largo."
+      },
+      {
+        "id": "opt-c",
+        "text": "El final está mal."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

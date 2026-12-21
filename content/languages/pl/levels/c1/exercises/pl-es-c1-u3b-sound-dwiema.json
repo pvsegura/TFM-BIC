@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-sound-dwiema",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué distingue dwoma de dwiema al oído?",
+  "explanation": "Vocal del medio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo la vocal: DWO-ma / DWIE-ma."
+      },
+      {
+        "id": "opt-b",
+        "text": "El acento: dwo-MA / DWIE-ma."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada, suenan igual."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-listen-problem1",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki jest pierwszy problem?",
+  "explanation": "Muy al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ola mówi o problemach w ostatniej chwili."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ola oddaje prace po terminie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ola spóźnia się do biura."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

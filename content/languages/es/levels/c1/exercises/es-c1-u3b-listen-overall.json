@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-listen-overall",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Amparo ocenia ogólnie pracę Oli?",
+  "explanation": "En general…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jako świetną, z kilkoma rzeczami do poprawy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jako słabą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie ocenia jej wcale."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

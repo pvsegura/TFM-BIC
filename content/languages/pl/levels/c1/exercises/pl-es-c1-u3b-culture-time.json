@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-culture-time",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿a qué hora suelen cenar fuera los polacos, comparados con los españoles?",
+  "explanation": "Wcześniej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes: reservar a las seis o las siete es normal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más tarde: a las once."
+      },
+      {
+        "id": "opt-c",
+        "text": "A la misma hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

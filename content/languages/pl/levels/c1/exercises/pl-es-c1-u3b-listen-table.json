@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-listen-table",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué solución encuentran en el restaurante?",
+  "explanation": "Dostawić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una mesa para ocho con dos sillas añadidas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos mesas separadas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cambiar la cena al sábado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

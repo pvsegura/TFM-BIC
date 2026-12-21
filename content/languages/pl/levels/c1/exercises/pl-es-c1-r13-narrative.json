@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r13-narrative",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9910,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. En un relato en presente, ¿qué frase es correcta?",
+  "explanation": "Presente narrativo: imperfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wsiadam do tramwaju i od razu zasypiam."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wsiądę do tramwaju i od razu zasnę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wsiadłam do tramwaju i od razu zasypiam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

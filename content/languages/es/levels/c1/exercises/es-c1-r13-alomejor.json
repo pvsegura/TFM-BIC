@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-alomejor",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1070,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "A lo mejor + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A lo mejor es un pelín largo."
+      },
+      {
+        "id": "opt-b",
+        "text": "A lo mejor sea un pelín largo."
+      },
+      {
+        "id": "opt-c",
+        "text": "A lo mejor fuera un pelín largo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

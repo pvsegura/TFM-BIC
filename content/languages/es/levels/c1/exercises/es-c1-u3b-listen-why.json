@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-listen-why",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola tak robi?",
+  "explanation": "Prefiero…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo woli rozwiązywać problemy sama."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo chce coś ukryć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo Amparo nie odpisuje na maile."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

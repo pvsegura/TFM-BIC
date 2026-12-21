@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3b-write-booking",
+  "lessonId": "pl-es-c1-unit-3-booking",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 73,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe en polaco un correo a un restaurante para reservar una cena de grupo: cuántas personas sois, si vienen niños, dietas especiales y alguna petición extra.",
+  "explanation": "Comprueba: dla + genitivo, z + instrumental (dwoma / dwiema, pięcioma), colectivos para niños o grupos mixtos, fórmulas con państwo / Szanowni Państwo.",
+  "configuration": {
+    "modelAnswer": "Szanowni Państwo, chciałabym zarezerwować stolik dla dwunastu osób na sobotę, dwudziestego marca, na dziewiętnastą. Przyjdzie z nami dwoje dzieci, więc prosimy o dwa wysokie krzesełka. Dwie osoby są wegetariankami, a jeden kolega nie je glutenu. Czy byłoby możliwe posadzić nas przy jednym stole, a nie przy dwóch? Z góry dziękuję za odpowiedź. Z poważaniem, Lucía.",
+    "checklist": ["dla + genitivo", "colectivo", "z + instrumental o petición"],
+    "minWords": 40,
+    "maxWords": 100
+  }
+}

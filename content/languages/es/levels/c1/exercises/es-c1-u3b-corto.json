@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-corto",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Me quedé corta con la comida?",
+  "explanation": "Quedarse corto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zrobiłam za mało jedzenia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zjadłam za mało."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jedzenie było za krótko w piekarniku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

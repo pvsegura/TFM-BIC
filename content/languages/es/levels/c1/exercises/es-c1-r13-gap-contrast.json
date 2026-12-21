@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-gap-contrast",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij: sino que, en cambio.",
+  "explanation": "Poprawka i zestawienie.",
+  "configuration": {
+    "text": "No es que no quiera, ___ no puedo. Yo trabajo de día; mi pareja, ___, trabaja de noche.",
+    "gaps": [
+      {
+        "accepted": ["sino que"]
+      },
+      {
+        "accepted": ["en cambio"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

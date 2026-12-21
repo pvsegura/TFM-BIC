@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-sound-pause",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "Co robisz po sin embargo w mowie?",
+  "explanation": "Sygnał.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Krótką pauzę: teraz przychodzi ważna część."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyspieszam bez pauzy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ściszam głos do szeptu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

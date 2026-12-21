@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-listen-raise",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest w tym roku ogólna podwyżka?",
+  "explanation": "Subida general.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzy procent."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzydzieści procent."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie ma podwyżki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

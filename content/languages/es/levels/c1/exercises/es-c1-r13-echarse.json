@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-echarse",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "Echarse a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuando lo vio, se echó a llorar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuando lo vio, se echó a estudiar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuando lo vio, se echó de llorar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

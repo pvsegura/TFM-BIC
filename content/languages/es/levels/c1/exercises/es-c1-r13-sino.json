@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-sino",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "Sino.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No es caro, sino carísimo."
+      },
+      {
+        "id": "opt-b",
+        "text": "No es caro, pero carísimo."
+      },
+      {
+        "id": "opt-c",
+        "text": "No es caro, sino que carísimo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

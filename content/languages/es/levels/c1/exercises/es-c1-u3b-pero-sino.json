@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-pero-sino",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Poprawka po przeczeniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No es mi hermano, sino mi primo."
+      },
+      {
+        "id": "opt-b",
+        "text": "No es mi hermano, pero mi primo."
+      },
+      {
+        "id": "opt-c",
+        "text": "No es mi hermano, sino que mi primo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

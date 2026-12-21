@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r13-si-bien",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Które zdanie jest poprawne?",
+  "explanation": "Si bien + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si bien el plan es bueno, es caro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si bien el plan sea bueno, es caro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si bien el plan fuera bueno, es caro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3b-translate-natomiast",
+  "lessonId": "es-c1-unit-3-feedback",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Moja siostra mieszka w Madrycie, natomiast ja mieszkam w Walencji.",
+  "explanation": "En cambio.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Mi hermana vive en Madrid; en cambio, yo vivo en Valencia.",
+      "Mi hermana vive en Madrid, en cambio yo vivo en Valencia.",
+      "Mi hermana vive en Madrid; yo, en cambio, vivo en Valencia."
+    ],
+    "caseSensitive": false
+  }
+}
