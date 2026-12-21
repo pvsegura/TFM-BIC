@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-listen-ola",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co martwi Olę?",
+  "explanation": "Con lo cansados…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zespół jest zmęczony po kampanii świątecznej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Klient płaci za mało."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie lubi branży hotelowej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

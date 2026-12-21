@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-ilu",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«¿Cuántos clientes se han quejado?» ¿Qué eliges?",
+  "explanation": "Ilu + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ilu klientów się poskarżyło?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ile klientów się poskarżyli?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ilu klienci się poskarżyło?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

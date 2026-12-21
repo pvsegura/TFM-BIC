@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-listen-client",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce Hoteles Brisa?",
+  "explanation": "Dos meses.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nowej strony internetowej w dwa miesiące."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kampanii świątecznej w dwa tygodnie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zniżki dla swoich pracowników."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

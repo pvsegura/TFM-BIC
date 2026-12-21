@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-write-limits",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 370,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz krótką wypowiedź na zebranie: na co w pracy nigdy się nie zgodzisz i co mógłbyś przyjąć jako minimum. Użyj así + subjuntivo i aunque sea.",
+  "explanation": "Sprawdź: así + subjuntivo dla twardej granicy, aunque sea dla minimum, si bien albo pese a dla przyznania racji.",
+  "configuration": {
+    "modelAnswer": "Si bien entiendo que este mes hay mucho trabajo, hay una cosa que no voy a aceptar: así me ofrezcan un bonus, no contestaré correos a medianoche. Pese a todo, quiero ayudar. Puedo quedarme hasta más tarde dos días, aunque sea hasta las siete, si a cambio el viernes salimos antes.",
+    "checklist": ["twarda granica z así", "minimum z aunque sea", "przyznanie racji"],
+    "minWords": 35,
+    "maxWords": 90
+  }
+}

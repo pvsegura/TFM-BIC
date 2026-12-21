@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-sound-pause",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi Si bien es importante, el plazo es corto?",
+  "explanation": "Melodia zastrzeżenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Głos wznosi się przed przecinkiem, potem opada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cały czas na jednym tonie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Głos opada przed przecinkiem i wznosi się na końcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

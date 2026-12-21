@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-translate-approx",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Di en polaco: Han venido unas doscientas personas.",
+  "explanation": "Około + genitivo.",
+  "configuration": {
+    "acceptedAnswers": ["Przyszło około dwustu osób.", "Około dwustu osób przyszło."],
+    "caseSensitive": false
+  }
+}

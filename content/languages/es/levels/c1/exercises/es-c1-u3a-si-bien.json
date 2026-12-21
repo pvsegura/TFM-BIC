@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-si-bien",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Si bien + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si bien el precio es alto, la calidad es excelente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si bien el precio sea alto, la calidad es excelente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si bien el precio fuera alto, la calidad es excelente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

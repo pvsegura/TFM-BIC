@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-aunque-sea",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Llámame, aunque sea cinco minutos?",
+  "explanation": "Aunque sea.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zadzwoń, choćby na pięć minut."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zadzwoń, chociaż to pięć minut."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zadzwoń za pięć minut."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-sound-dwanascie",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en dwanaście?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dwa-NAŚ-cie"
+      },
+      {
+        "id": "opt-b",
+        "text": "DWA-naś-cie"
+      },
+      {
+        "id": "opt-c",
+        "text": "dwa-naś-CIE"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

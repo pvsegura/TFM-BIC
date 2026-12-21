@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-byle",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Byle nie padało?",
+  "explanation": "Byle.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con tal de que no llueva."
+      },
+      {
+        "id": "opt-b",
+        "text": "Seguro que no llueve."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojalá llueva."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

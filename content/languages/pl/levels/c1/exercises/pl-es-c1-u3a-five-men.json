@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-five-men",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«Cinco programadores.» ¿Qué eliges?",
+  "explanation": "-u.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pięciu programistów"
+      },
+      {
+        "id": "opt-b",
+        "text": "pięć programistów"
+      },
+      {
+        "id": "opt-c",
+        "text": "pięciu programiści"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

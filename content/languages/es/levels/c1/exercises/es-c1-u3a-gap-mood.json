@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-gap-mood",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą ser albo estar: fakt po si bien, subjuntivo po así.",
+  "explanation": "Es / sea.",
+  "configuration": {
+    "text": "Si bien el proyecto ___ interesante, no tenemos tiempo. Así ___ el mejor proyecto del mundo, no lo acepto.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["sea"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-llegar",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy No sé si llegamos w rozmowie o projekcie?",
+  "explanation": "Llegar w pracy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie wiem, czy zdążymy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie wiem, czy dojedziemy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wiem, czy przyjdziemy na zebranie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

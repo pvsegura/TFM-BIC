@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-con-lo",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Zgoda przymiotnika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con lo cara que es la web, no funciona bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con lo caro que es la web, no funciona bien."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con la cara que es la web, no funciona bien."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-culture-leave",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿quién tiene derecho a 26 días de vacaciones?",
+  "explanation": "Dziesięć lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quien tiene al menos diez años de antigüedad, contando los estudios."
+      },
+      {
+        "id": "opt-b",
+        "text": "Todos los trabajadores desde el primer año."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo los jefes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-asi",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Choćby mnie błagali, nie zgodzę się.” Co wybierasz?",
+  "explanation": "Así + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Así me lo supliquen, no voy a aceptar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Así me lo suplican, no voy a aceptar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Así que me lo supliquen, no voy a aceptar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

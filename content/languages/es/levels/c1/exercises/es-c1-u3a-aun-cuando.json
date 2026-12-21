@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-aun-cuando",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "„Nawet jeśli klient się zgodzi, nie pracujemy w soboty.” Co wybierasz?",
+  "explanation": "Aun cuando + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aun cuando el cliente acepte, no trabajamos los sábados."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aun cuando el cliente aceptará, no trabajamos los sábados."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aún cuando el cliente aceptar, no trabajamos los sábados."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

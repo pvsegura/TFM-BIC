@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-listen-training",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuántas personas se han apuntado a la formación?",
+  "explanation": "Dwanaście osób.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Doce: dos del equipo y el resto de Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Veinte, todas de Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

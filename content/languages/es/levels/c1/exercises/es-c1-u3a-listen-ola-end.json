@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-listen-ola-end",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego chce Ola na pierwszym spotkaniu z klientem?",
+  "explanation": "Aunque sea…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przynajmniej kawy i rogalików."
+      },
+      {
+        "id": "opt-b",
+        "text": "Podwójnej stawki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wolnej soboty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

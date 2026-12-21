@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-order-polowa",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: Los viernes la mitad de las mesas está libre.",
+  "explanation": "Połowa + femenino singular.",
+  "configuration": {
+    "items": ["W piątki", "połowa biurek", "jest wolna."],
+    "joiner": " "
+  }
+}

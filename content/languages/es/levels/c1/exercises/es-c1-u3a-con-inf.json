@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-con-inf",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Con estudiar tanto, suspendió?",
+  "explanation": "Con + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mimo że tak dużo się uczył, oblał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ucząc się dużo, zdał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Oblał, bo za dużo się uczył."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

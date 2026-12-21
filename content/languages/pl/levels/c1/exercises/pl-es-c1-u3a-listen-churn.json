@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-listen-churn",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuántos clientes se han dado de baja?",
+  "explanation": "Około dwustu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Unos doscientos, menos del cinco por ciento."
+      },
+      {
+        "id": "opt-b",
+        "text": "Más de dos mil."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ninguno."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

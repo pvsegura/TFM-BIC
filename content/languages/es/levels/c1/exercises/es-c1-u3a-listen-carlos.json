@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-listen-carlos",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Carlos chce przyjąć zlecenie?",
+  "explanation": "Con lo que pagan…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo klient dobrze płaci."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo nie mają innej pracy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo zna dyrektora hoteli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

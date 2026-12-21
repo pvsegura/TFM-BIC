@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 1030,
+  "unit": 3,
+  "instructionLanguage": "es",
+  "title": "Unidad 3A. Pięć osób przyszło — numerales y concordancia",
+  "description": "Presentas cifras en una reunión sin fallar la concordancia: dwie osoby przyszły pero pięć osób przyszło, dwóch kolegów, pięciu programistów, piętnaście procent, połowa zespołu, półtorej godziny, około dwustu osób.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "La reunión de los lunes" },
+    {
+      "type": "explanation",
+      "text": "Enero, oficina de Varsovia. En la reunión de los lunes, Marek presenta los resultados del trimestre; Ewa y Lucía preguntan. Primera escucha: ¿qué tal ha ido el trimestre y qué novedades hay? Segunda: fíjate en la forma del verbo detrás de cada número: przyszły o przyszło, zapisały o zapisało, przyjdzie o przyjdą."
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Marek",
+          "text": "Dobra, zaczynamy. W ostatnim kwartale mieliśmy ponad dwa tysiące nowych klientów, a sprzedaż wzrosła o piętnaście procent.",
+          "translation": "Bueno, empezamos. En el último trimestre hemos tenido más de dos mil clientes nuevos y las ventas han subido un quince por ciento."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Brawo. A ilu klientów zrezygnowało?",
+          "translation": "Bravo. ¿Y cuántos clientes se han dado de baja?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Niewielu. Około dwustu, czyli mniej niż pięć procent.",
+          "translation": "Pocos. Unos doscientos, o sea, menos del cinco por ciento."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "A na szkolenie w lutym ile osób się zapisały?",
+          "translation": "¿Y para la formación de febrero cuántas personas se han apuntado?"
+        },
+        {
+          "speaker": "Marek",
+          "text": "Zapisało się dwanaście osób. Dwie osoby z naszego zespołu, reszta z Krakowa.",
+          "translation": "Se han apuntado doce personas. Dos de nuestro equipo, el resto de Cracovia."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Zapisało, racja. Liczebniki to mój koszmar.",
+          "translation": "«Zapisało», es verdad. Los numerales son mi pesadilla."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Spokojnie, Polacy też się w tym mylą. Szczególnie przy dużych liczbach.",
+          "translation": "Tranquila, los polacos también nos equivocamos. Sobre todo con los números grandes."
+        },
+        {
+          "speaker": "Marek",
+          "text": "Kolejna sprawa: w marcu przyjdzie do nas trzech nowych programistów. Przyjdą też dwie projektantki.",
+          "translation": "Siguiente punto: en marzo vienen tres programadores nuevos. También vienen dos diseñadoras."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Pięć osób więcej? A gdzie one będą siedzieć? Już teraz połowa zespołu pracuje przy jednym stole.",
+          "translation": "¿Cinco personas más? ¿Y dónde se van a sentar? Ya ahora la mitad del equipo trabaja en una sola mesa."
+        },
+        {
+          "speaker": "Marek",
+          "text": "Bez przesady. W piątki połowa biurek jest wolna, bo wszyscy pracują z domu.",
+          "translation": "No exageres. Los viernes la mitad de las mesas está libre, porque todos trabajan desde casa."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Ja w piątki przychodzę do biura. Czyli będę miała dla siebie pięć biurek.",
+          "translation": "Yo los viernes vengo a la oficina. O sea, que tendré cinco mesas para mí sola."
+        },
+        {
+          "speaker": "Marek",
+          "text": "I półtora metra kwadratowego kuchni. Ostatni punkt: budżet na imprezę firmową to dwanaście tysięcy złotych.",
+          "translation": "Y metro y medio cuadrado de cocina. Último punto: el presupuesto para la fiesta de la empresa es de doce mil złotys."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Na sto dwadzieścia osób? To sto złotych na osobę. Da się.",
+          "translation": "¿Para ciento veinte personas? Son cien złotys por persona. Se puede."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Byle przemówienia nie trwały znowu półtorej godziny.",
+          "translation": "Con tal de que los discursos no vuelvan a durar hora y media."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Cifras y resultados" },
+    {
+      "type": "table",
+      "caption": "Vocabulario de la conversación",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["kwartał", "trimestre"],
+        ["sprzedaż wzrosła o…", "las ventas han subido un…"],
+        ["zrezygnować", "darse de baja, renunciar"],
+        ["szkolenie", "formación, curso"],
+        ["zapisać się na…", "apuntarse a…"],
+        ["kolejna sprawa", "siguiente punto"],
+        ["projektantka", "diseñadora"],
+        ["biurko", "mesa de trabajo, escritorio"],
+        ["budżet", "presupuesto"],
+        ["impreza firmowa", "fiesta de empresa"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — WZROSNĄĆ O + acusativo es «subir en»: wzrosła o piętnaście procent (subió un 15 %), spadła o dwa procent (bajó un 2 %). Sin o, la cifra es el resultado: wzrosła do miliona (subió hasta un millón). ZAPISAĆ SIĘ NA + acusativo es «apuntarse a»: na kurs, na szkolenie. Y BYLE + frase es «con tal de que»: byle nie padało."
+    },
+    { "type": "section", "phase": "structure", "title": "Número, sustantivo y verbo" },
+    {
+      "type": "explanation",
+      "text": "En español el número no cambia nada: «dos personas vinieron», «cinco personas vinieron». En polaco el número decide el caso del sustantivo y la forma del verbo. Hay tres grupos: el 1; el 2, 3 y 4 (y los compuestos que acaban en 2, 3, 4, salvo 12, 13, 14); y todos los demás, del 5 en adelante, además de kilka, kilkanaście, ile o wiele."
+    },
+    {
+      "type": "table",
+      "caption": "Los tres grupos",
+      "columns": ["Número", "Sustantivo", "Verbo", "Ejemplo"],
+      "rows": [
+        ["1", "nominativo singular", "concuerda (singular)", "Jedna osoba przyszła."],
+        [
+          "2, 3, 4, 22, 33, 54…",
+          "nominativo plural",
+          "plural",
+          "Dwie osoby przyszły. Trzy projekty są gotowe."
+        ],
+        [
+          "5–21, 25–31…, kilka, ile",
+          "genitivo plural",
+          "3.ª singular; en pasado, neutro -ło",
+          "Pięć osób przyszło. Dwanaście osób się zapisało."
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "En los compuestos manda la última cifra: dwadzieścia dwie osoby przyszły (como 2), pero dwadzieścia pięć osób przyszło (como 5). Ojo con el 21, 31, 41…: jeden no cambia y el grupo es el de 5: dwadzieścia jeden osób przyszło. Recuerda también el femenino de dos: dwie osoby, dwie projektantki, pero dwa projekty, dwa biurka."
+    },
+    {
+      "type": "table",
+      "caption": "Grupos de hombres (masculino personal)",
+      "columns": ["Número", "Forma 1", "Forma 2"],
+      "rows": [
+        ["2", "dwaj programiści przyszli", "dwóch programistów przyszło"],
+        ["3", "trzej koledzy przyszli", "trzech kolegów przyszło"],
+        ["4", "czterej klienci przyszli", "czterech klientów przyszło"],
+        ["5 y más", "—", "pięciu programistów przyszło"],
+        ["kilka / ile / wiele", "—", "kilku kolegów, ilu klientów, wielu ludzi"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Con hombres o grupos mixtos, el 2, 3 y 4 tienen dos posibilidades: dwaj + nominativo + verbo en plural, o dwóch + genitivo + verbo en neutro singular. Las dos son correctas; dwóch es hoy la más frecuente. Del 5 en adelante solo existe la forma en -u: pięciu, dwunastu, dwudziestu, y por eso Marek dice trzech nowych programistów przyjdzie… y Ewa pregunta ilu klientów zrezygnowało."
+    },
+    {
+      "type": "table",
+      "caption": "Porcentajes, fracciones y cifras grandes",
+      "columns": ["Polaco", "Regla", "Español"],
+      "rows": [
+        [
+          "dwa procent, piętnaście procent",
+          "procent no cambia tras el número",
+          "dos por ciento, quince por ciento"
+        ],
+        [
+          "połowa zespołu jest…",
+          "połowa + genitivo; verbo en femenino singular",
+          "la mitad del equipo está…"
+        ],
+        [
+          "półtora metra / półtorej godziny",
+          "półtora (masc. y neutro), półtorej (fem.)",
+          "metro y medio / hora y media"
+        ],
+        [
+          "tysiąc, dwa tysiące, pięć tysięcy",
+          "tysiąc sigue los tres grupos",
+          "mil, dos mil, cinco mil"
+        ],
+        [
+          "milion, dwa miliony, pięć milionów",
+          "milion igual",
+          "un millón, dos millones, cinco millones"
+        ],
+        ["około dwustu osób", "około + genitivo", "unas doscientas personas"],
+        ["ponad dwa tysiące klientów", "ponad + acusativo", "más de dos mil clientes"]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Se han apuntado doce personas. Vienen tres programadores. ¿Cuántos clientes se han dado de baja?",
+      "target": "Zapisało się dwanaście osób. Przyjdzie trzech programistów. Ilu klientów zrezygnowało?",
+      "note": "Donde el español pone el verbo en plural, el polaco lo pone en singular (zapisało, przyjdzie, zrezygnowało), porque el sujeto es un número del grupo del 5 o la forma masculina en -ch / -u. Piensa en «se ha apuntado una docena de personas»."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Pięć osób przyszły. / Dwanaście osób się zapisały.",
+      "right": "Pięć osób przyszło. / Dwanaście osób się zapisało.",
+      "explanation": "Del 5 en adelante el verbo va en tercera persona del singular y, en pasado, en neutro: przyszło, zapisało się, było. Es el error que comete Lucía en la reunión."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Pięć programistów. / Dwa koleżanki.",
+      "right": "Pięciu programistów. / Dwie koleżanki.",
+      "explanation": "Con hombres, del 5 en adelante el número termina en -u: pięciu, sześciu, dziesięciu. Con sustantivos femeninos, dos es dwie: dwie koleżanki, dwie godziny."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Dwadzieścia jeden osoby. / Dwadzieścia jedna osoba.",
+      "right": "Dwadzieścia jeden osób.",
+      "explanation": "En los compuestos jeden no se declina ni concuerda, y el sustantivo va en genitivo plural, como con 5."
+    },
+    { "type": "section", "phase": "sound", "title": "Números largos" },
+    {
+      "type": "explanation",
+      "text": "Cada parte de un número compuesto lleva su propio acento en la penúltima sílaba: DWA-dzie-ścia DWIE, STO dwa-DZIE-ścia. En una reunión, di las cifras despacio y con una pequeña pausa antes del sustantivo: dwanaście… osób. Así ganas un segundo para elegir la forma correcta."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Palabra", "Suena (aprox.)", "Fíjate en"],
+      "rows": [
+        ["dwanaście", "[dva-NASH-che]", "acento en na"],
+        ["dwustu", "[DVUS-tu]", "genitivo de dwieście"],
+        ["piętnaście procent", "[pyent-NASH-che PRO-tsent]", "ę antes de t suena «en»"],
+        ["półtorej", "[puł-TO-rei]", "ó = u"],
+        ["tysięcy", "[ti-SHEN-tsi]", "ę antes de c suena «en»"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "El trabajo en Polonia" },
+    {
+      "type": "reading",
+      "title": "Polska praca w liczbach",
+      "paragraphs": [
+        "W Polsce standardowy czas pracy to osiem godzin dziennie i czterdzieści godzin tygodniowo. Wiele firm zaczyna pracę wcześnie, o ósmej albo nawet o siódmej, więc kończy się ją około szesnastej.",
+        "Pracownik ma prawo do dwudziestu albo dwudziestu sześciu dni urlopu rocznie. Dwadzieścia sześć dni przysługuje osobom, które pracują co najmniej dziesięć lat, a do tego stażu wlicza się też lata nauki w szkole lub na studiach.",
+        "Po pandemii wiele firm wprowadziło pracę hybrydową. Często wygląda to tak, że część zespołu przychodzi do biura dwa albo trzy dni w tygodniu, a w piątki połowa biurek jest pusta.",
+        "W wielu firmach na koniec roku organizuje się imprezę firmową, a w grudniu wigilię firmową: wspólną kolację przed świętami, z życzeniami i opłatkiem."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Lo que conviene saber",
+      "paragraphs": [
+        "En las reuniones polacas se suele ir al grano y con orden: kolejna sprawa, ostatni punkt. Las cifras se presentan con precisión y es normal que alguien pregunte por los detalles: a ilu…?, ile dokładnie…?",
+        "Los polacos empiezan a trabajar antes que los españoles y comen más pronto. Una reunión a las cinco de la tarde puede parecer tardía: mucha gente ya se ha ido a casa.",
+        "Equivocarse con los numerales es normal, incluso para los nativos. Si dudas, puedes reformular: en vez de pięć osób przyszło, di przyszło pięć osób; con el verbo delante, la concordancia en singular suena más natural."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: presentar resultados" },
+    {
+      "type": "mission",
+      "title": "Presenta las cifras de un proyecto",
+      "steps": [
+        "Elige un proyecto real o inventado: ventas, un curso, un evento, un club.",
+        "Da tres cifras con personas: una con 2–4, otra con 5 o más y otra con hombres (dwóch, pięciu…).",
+        "Añade un porcentaje con wzrosła / spadła o… procent.",
+        "Usa połowa, półtora o półtorej y una cifra aproximada con około o ponad.",
+        "Termina con una pregunta con ile o ilu y su respuesta.",
+        "Preséntalo en voz alta, despacio, con una pausa antes de cada sustantivo."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Sprzedaż wzrosła o piętnaście procent.",
+          "translation": "Las ventas han subido un quince por ciento."
+        },
+        {
+          "text": "Ilu klientów zrezygnowało?",
+          "translation": "¿Cuántos clientes se han dado de baja?"
+        },
+        { "text": "Około dwustu.", "translation": "Unos doscientos." },
+        { "text": "Zapisało się dwanaście osób.", "translation": "Se han apuntado doce personas." },
+        { "text": "Przyjdą dwie projektantki.", "translation": "Vienen dos diseñadoras." },
+        {
+          "text": "Przyjdzie trzech nowych programistów.",
+          "translation": "Vienen tres programadores nuevos."
+        },
+        { "text": "Połowa biurek jest wolna.", "translation": "La mitad de las mesas está libre." },
+        { "text": "Półtorej godziny.", "translation": "Hora y media." }
+      ],
+      "canDo": [
+        "concordar sustantivo y verbo con 1, con 2–4 y con 5 o más",
+        "usar las formas masculino-personales: dwaj / dwóch, pięciu, ilu, kilku",
+        "dar porcentajes, mitades y cifras grandes: procent, połowa, półtora, tysiące",
+        "aproximar cifras con około y ponad",
+        "evitar los errores típicos: dwie / dwa, dwadzieścia jeden osób",
+        "presentar resultados en una reunión con orden y claridad"
+      ]
+    }
+  ]
+}

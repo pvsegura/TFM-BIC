@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u3a-culture-hours",
+  "lessonId": "pl-es-c1-unit-3-numbers",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cuál es el horario estándar en Polonia?",
+  "explanation": "Osiem godzin.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ocho horas al día y cuarenta a la semana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Siete horas al día y treinta y cinco a la semana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Diez horas al día y cincuenta a la semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

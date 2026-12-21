@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-gap-con-lo",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przymiotnik w odpowiedniej formie: cansado (nosotras), bueno (la propuesta).",
+  "explanation": "Con lo… que.",
+  "configuration": {
+    "text": "Con lo ___ que estamos, mejor lo dejamos. Con lo ___ que era la propuesta, la rechazaron.",
+    "gaps": [
+      {
+        "accepted": ["cansadas"]
+      },
+      {
+        "accepted": ["buena"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u3a-culture-start",
+  "lessonId": "es-c1-unit-3-objections",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: jak często zaczyna się zebranie w Hiszpanii?",
+  "explanation": "Charla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od kilku minut luźnej rozmowy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od razu od liczb."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od podpisania listy obecności."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
