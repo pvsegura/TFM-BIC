@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-culture-veremos",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co zwykle znaczy Ya veremos?",
+  "explanation": "Diccionario.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Raczej nie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pewno tak."
+      },
+      {
+        "id": "opt-c",
+        "text": "Odpowiem jutro rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

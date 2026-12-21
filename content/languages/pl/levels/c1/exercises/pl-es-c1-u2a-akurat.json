@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-akurat",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Tu amigo dice: «Mañana empiezo a correr a las seis». Contestas con ironía:",
+  "explanation": "¡Sí, hombre!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Akurat!"
+      },
+      {
+        "id": "opt-b",
+        "text": "W sumie!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bynajmniej!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

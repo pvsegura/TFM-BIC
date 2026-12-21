@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-gap-conditional",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w condicional: decir (yo), probar (yo), haber.",
+  "explanation": "Diría, probaría, habría.",
+  "configuration": {
+    "text": "Yo ___ que el título es largo. Yo ___ con algo más corto. ___ que preguntar al cliente.",
+    "gaps": [
+      {
+        "accepted": ["diría"]
+      },
+      {
+        "accepted": ["probaría"]
+      },
+      {
+        "accepted": ["Habría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

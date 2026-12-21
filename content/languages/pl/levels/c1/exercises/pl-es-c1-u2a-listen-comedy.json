@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-listen-comedy",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué Kasia no se cree lo de la comedia?",
+  "explanation": "Akurat!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque la última vez Tomek dijo lo mismo y vieron una de terror."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque a Kasia no le gustan las comedias."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque no hay comedias en el cine Muranów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

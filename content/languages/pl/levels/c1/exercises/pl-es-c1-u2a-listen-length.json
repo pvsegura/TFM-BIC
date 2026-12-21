@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-listen-length",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuánto duraba la película?",
+  "explanation": "Półtorej godziny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hora y media."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos horas y media."
+      },
+      {
+        "id": "opt-c",
+        "text": "Una hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

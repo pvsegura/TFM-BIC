@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-przeciez",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Tu amigo dice que no sabía que hoy había reunión. ¿Cómo protestas?",
+  "explanation": "Algo evidente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przecież mówiłem ci wczoraj!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Chyba mówiłem ci wczoraj."
+      },
+      {
+        "id": "opt-c",
+        "text": "Raczej mówiłem ci wczoraj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

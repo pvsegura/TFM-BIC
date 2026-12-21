@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-zdjecia",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "En una película, ¿qué son las zdjęcia?",
+  "explanation": "Autor zdjęć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La fotografía de la película."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las fotos del cartel."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los fotogramas eliminados."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-listen-cry",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué escena lloró Lucía?",
+  "explanation": "Aż się popłakałam.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En la escena de la estación."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al final de la película."
+      },
+      {
+        "id": "opt-c",
+        "text": "En una escena de terror."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-mood-tampoco",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Tampoco es que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tampoco es que esté mal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tampoco es que está mal."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tampoco es que estar mal."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

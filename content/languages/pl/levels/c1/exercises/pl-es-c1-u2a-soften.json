@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-soften",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Suaviza con chyba: Ten film jest za długi.",
+  "explanation": "Chyba delante de za długi.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Ten film jest chyba za długi.",
+      "Ten film chyba jest za długi.",
+      "Chyba ten film jest za długi."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-listen-colour",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Carlosowi nie pasuje w logo?",
+  "explanation": "Un pelín…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kolor jest trochę za ciemny jak na piekarnię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Logo jest za małe."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na logo nie ma nazwy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

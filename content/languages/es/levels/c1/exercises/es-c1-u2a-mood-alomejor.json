@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-mood-alomejor",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "A lo mejor + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A lo mejor es demasiado oscuro."
+      },
+      {
+        "id": "opt-b",
+        "text": "A lo mejor sea demasiado oscuro."
+      },
+      {
+        "id": "opt-c",
+        "text": "A lo mejor fuera demasiado oscuro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

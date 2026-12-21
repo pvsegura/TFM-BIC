@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-write-dialogue",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 370,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe un diálogo breve en polaco (6–8 réplicas) entre dos amigos que no se ponen de acuerdo sobre un restaurante. Uno protesta con przecież, el otro responde con niby tak, ale…, y uno termina con ironía: akurat!",
+  "explanation": "Comprueba: przecież de protesta, niby tak, ale…, chyba o raczej, akurat irónico al final, réplicas naturales.",
+  "configuration": {
+    "modelAnswer": "— Chodźmy do tej nowej pizzerii. — Przecież byliśmy tam w zeszłym tygodniu! — Niby tak, ale wtedy była zamknięta kuchnia. — W sumie racja. Ale tam jest chyba drogo. — Raczej nie, ceny są normalne. — Dobra, ale tym razem ja wybieram deser. — Ty? Akurat! Zawsze zamawiasz to samo.",
+    "checklist": ["przecież", "niby tak, ale", "akurat irónico"],
+    "minWords": 35,
+    "maxWords": 100
+  }
+}

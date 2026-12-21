@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-culture-dekalog",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 340,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 28,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué es el «Dekalog» de Kieślowski?",
+  "explanation": "Dziesięć filmów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Diez películas cortas sobre los diez mandamientos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una trilogía sobre tres colores."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un festival de diez días."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

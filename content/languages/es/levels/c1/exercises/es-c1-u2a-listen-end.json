@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-listen-end",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Nuria wspomina o trzystu euro?",
+  "explanation": "No es por nada…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo tyle zapłaciła projektantowi i nie chce tego wyrzucić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo tyle kosztuje szyld."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo chce, żeby Carlos jej zapłacił."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-listen-what",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Nuria pokazuje przyjaciołom?",
+  "explanation": "La panadería.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Logo swojej nowej piekarni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Projekt swojego mieszkania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nowy przepis na chleb."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

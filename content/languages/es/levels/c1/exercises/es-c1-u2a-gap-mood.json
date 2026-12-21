@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-gap-mood",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij odpowiednią formą ser: indicativo po a lo mejor, subjuntivo po tampoco es que.",
+  "explanation": "Es / sea.",
+  "configuration": {
+    "text": "A lo mejor ___ algo complicado, pero tampoco es que ___ imposible.",
+    "gaps": [
+      {
+        "accepted": ["es"]
+      },
+      {
+        "accepted": ["sea"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

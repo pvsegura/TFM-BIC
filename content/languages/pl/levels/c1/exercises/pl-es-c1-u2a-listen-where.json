@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-listen-where",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de dónde salen los tres amigos?",
+  "explanation": "Muranów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De un cine de Varsovia, después de una película polaca de autor."
+      },
+      {
+        "id": "opt-b",
+        "text": "De un teatro de Cracovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "De la casa de la abuela de Kasia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

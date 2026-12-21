@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-proposal",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Jak uprzejmie zaproponować zmianę?",
+  "explanation": "Condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿No sería mejor poner menos texto?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pon menos texto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tienes que poner menos texto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

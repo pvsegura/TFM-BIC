@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-listen-lucia",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pareció la película a Lucía?",
+  "explanation": "W sumie tak.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le gustó, pero le pareció un poco larga."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le pareció aburridísima y mala."
+      },
+      {
+        "id": "opt-c",
+        "text": "Le encantó y quiere verla otra vez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

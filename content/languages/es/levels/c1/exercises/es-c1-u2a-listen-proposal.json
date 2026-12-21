@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-listen-proposal",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co proponuje Carlos?",
+  "explanation": "Yo probaría…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jaśniejszy brąz i prostszą czcionkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zmienić nazwę piekarni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poszukać innego projektanta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

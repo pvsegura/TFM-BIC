@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-igual",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Igual me equivoco?",
+  "explanation": "Igual na początku zdania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Może się mylę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tak samo się mylę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zawsze się mylę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2a-bynajmniej",
+  "lessonId": "pl-es-c1-unit-2-particles",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Elige la frase correcta.",
+  "explanation": "Bynajmniej ≠ przynajmniej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przeczytaj przynajmniej pierwszy rozdział."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przeczytaj bynajmniej pierwszy rozdział."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bynajmniej przeczytaj pierwszy rozdział."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

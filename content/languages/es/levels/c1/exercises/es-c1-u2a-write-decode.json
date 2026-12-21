@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2a-write-decode",
+  "lessonId": "es-c1-unit-2-softening",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Kolega z pracy odpowiedział na twoje zaproszenie: «Sí, sí, a ver si quedamos un día. Ya te diré». Napisz, co to według ciebie znaczy, i zaproponuj konkretną odpowiedź, która pozwoli sprawdzić, czy to prawdziwe „tak”.",
+  "explanation": "Sprawdź: interpretacja (raczej nie / niezobowiązująco), konkretna propozycja z dniem i godziną, uprzejmy ton bez nacisku.",
+  "configuration": {
+    "modelAnswer": "Creo que no es un sí de verdad: «a ver si quedamos» y «ya te diré» suelen significar que no hay plan. Para saberlo, le escribiría algo concreto pero sin presionar: «¡Genial! ¿Te viene bien el jueves a las siete en el bar de abajo? Si no puedes, no pasa nada». Si contesta con una hora, es un sí; si vuelve a decir «ya veremos», lo dejo estar.",
+    "checklist": ["interpretacja", "konkretna propozycja", "uprzejmy ton"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}
