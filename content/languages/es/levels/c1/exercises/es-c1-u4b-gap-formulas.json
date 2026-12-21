@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-gap-formulas",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: cabe, conviene, resulta.",
+  "explanation": "Cabe señalar, conviene destacar, resulta llamativo.",
+  "configuration": {
+    "text": "___ señalar que la muestra es pequeña. ___ destacar, sin embargo, los resultados. ___ llamativo que nadie lo haya estudiado antes.",
+    "gaps": [
+      {
+        "accepted": ["Cabe"]
+      },
+      {
+        "accepted": ["Conviene"]
+      },
+      {
+        "accepted": ["Resulta"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

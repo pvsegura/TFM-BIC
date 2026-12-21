@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-posibilidad",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Cabe la posibilidad de que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cabe la posibilidad de que la situación sea distinta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cabe la posibilidad de que la situación es distinta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cabe la posibilidad que la situación será distinta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

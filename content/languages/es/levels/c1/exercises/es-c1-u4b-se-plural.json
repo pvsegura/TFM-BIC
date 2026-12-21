@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-se-plural",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Zgoda z rzeczownikiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se analizan los datos del ayuntamiento."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se analiza los datos del ayuntamiento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se analizamos los datos del ayuntamiento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

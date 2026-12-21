@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-listen-data",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na czym opiera się praca Oli?",
+  "explanation": "Datos y entrevistas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na danych urzędu miasta i dwudziestu wywiadach z kupcami."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na ankiecie wśród turystów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko na artykułach prasowych."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

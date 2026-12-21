@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-culture-public",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: kto może przyjść na obronę TFM?",
+  "explanation": "Acto público.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwykle każdy: rodzina, przyjaciele, osoby zainteresowane."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko członkowie komisji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko inni studenci z grupy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

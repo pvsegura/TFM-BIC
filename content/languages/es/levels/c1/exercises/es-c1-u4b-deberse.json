@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-deberse",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy El retraso se debe a la lluvia?",
+  "explanation": "Deberse a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Opóźnienie wynika z deszczu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Opóźnienie musi poczekać na deszcz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Deszcz jest winien opóźnienie pieniądze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

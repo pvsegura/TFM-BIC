@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4b-culture-mgr",
+  "lessonId": "pl-es-c1-unit-4-presentation",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué significa la abreviatura mgr antes de un nombre?",
+  "explanation": "Título.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Magister."
+      },
+      {
+        "id": "opt-b",
+        "text": "Doctor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Director."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

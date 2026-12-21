@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-listen-question",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co pyta profesor Soler?",
+  "explanation": "La muestra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy dwadzieścia wywiadów to nie za mało, żeby uogólniać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dlaczego Ola wybrała Ruzafę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ile kosztował czynsz w 2010 roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

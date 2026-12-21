@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-enhorabuena",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Co powiesz Oli po udanej obronie?",
+  "explanation": "Po sukcesie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Enhorabuena!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Que aproveche!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Buen viaje!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

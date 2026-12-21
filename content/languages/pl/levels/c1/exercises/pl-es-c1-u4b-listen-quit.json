@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4b-listen-quit",
+  "lessonId": "pl-es-c1-unit-4-presentation",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué abandonan muchos el estudio?",
+  "explanation": "Dwie przyczyny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por la falta de tiempo y la gramática difícil."
+      },
+      {
+        "id": "opt-b",
+        "text": "Por la pronunciación."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por el precio de los cursos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

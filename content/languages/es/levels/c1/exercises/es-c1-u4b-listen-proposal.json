@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-listen-proposal",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola proponuje urzędowi miasta?",
+  "explanation": "Locales municipales.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wspierać młodych kupców niższymi czynszami w lokalach miejskich."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zamknąć centrum dla samochodów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zakazać nowych kawiarni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

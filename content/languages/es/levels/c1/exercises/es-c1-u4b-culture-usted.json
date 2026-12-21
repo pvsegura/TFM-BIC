@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-culture-usted",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 740,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Dlaczego profesorowie mówią do Oli usted w czasie obrony?",
+  "explanation": "Sytuacja oficjalna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo obrona ma oficjalny charakter; potem wracają do tú."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo są na nią źli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo nie znają jej wcześniej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

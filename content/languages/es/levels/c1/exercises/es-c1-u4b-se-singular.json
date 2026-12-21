@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-se-singular",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Se + 3. os. lp.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se observa que muchas tiendas cierran pronto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se observan que muchas tiendas cierran pronto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se observo que muchas tiendas cierran pronto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

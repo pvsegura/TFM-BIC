@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-gap-se",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formą z se: presentar, recoger, observar.",
+  "explanation": "Zgoda z rzeczownikiem albo zdaniem.",
+  "configuration": {
+    "text": "Primero se ___ los resultados. Después se ___ veinte entrevistas. Por último, se ___ que el barrio ha cambiado.",
+    "gaps": [
+      {
+        "accepted": ["presentan"]
+      },
+      {
+        "accepted": ["recogen"]
+      },
+      {
+        "accepted": ["observa"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

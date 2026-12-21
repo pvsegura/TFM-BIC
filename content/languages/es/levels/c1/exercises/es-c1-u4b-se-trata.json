@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-se-trata",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "No se trata de…, sino de…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No se trata de generalizar, sino de describir tendencias."
+      },
+      {
+        "id": "opt-b",
+        "text": "No se trata de generalizar, pero de describir tendencias."
+      },
+      {
+        "id": "opt-c",
+        "text": "No trata generalizar, sino describir tendencias."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

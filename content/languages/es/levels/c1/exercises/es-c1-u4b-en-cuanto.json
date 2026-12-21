@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-en-cuanto",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Jeśli chodzi o przyczyny…” Co wybierasz?",
+  "explanation": "En cuanto a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En cuanto a las causas…"
+      },
+      {
+        "id": "opt-b",
+        "text": "En cuanto las causas…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuanto a las causas…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

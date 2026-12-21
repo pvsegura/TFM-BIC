@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4b-listen-goal",
+  "lessonId": "pl-es-c1-unit-4-presentation",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál es el objetivo del trabajo de Lucía?",
+  "explanation": "Celem pracy jest…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mostrar por qué los españoles aprenden polaco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Comparar la gramática polaca y la española."
+      },
+      {
+        "id": "opt-c",
+        "text": "Describir la Universidad de Varsovia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

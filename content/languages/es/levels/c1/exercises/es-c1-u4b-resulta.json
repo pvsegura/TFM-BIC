@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-resulta",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Resulta + przymiotnik + que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Resulta llamativo que tantas tiendas cierren en dos años."
+      },
+      {
+        "id": "opt-b",
+        "text": "Resulta llamativo que tantas tiendas cierran en dos años."
+      },
+      {
+        "id": "opt-c",
+        "text": "Resulta llamativo de que tantas tiendas cierren en dos años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

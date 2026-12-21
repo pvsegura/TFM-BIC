@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-sound-pause",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie najlepiej zrobić pauzę?",
+  "explanation": "Po formule.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En primer lugar | se presentan los datos."
+      },
+      {
+        "id": "opt-b",
+        "text": "En | primer lugar se presentan los datos."
+      },
+      {
+        "id": "opt-c",
+        "text": "En primer lugar se presentan | los datos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

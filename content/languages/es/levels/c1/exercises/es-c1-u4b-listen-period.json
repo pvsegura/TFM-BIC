@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-listen-period",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki okres analizuje Ola?",
+  "explanation": "Entre 2010 y 2025.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lata 2010–2025."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lata 2000–2010."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko rok 2025."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

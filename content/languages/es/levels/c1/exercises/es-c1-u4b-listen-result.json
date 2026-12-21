@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4b-listen-result",
+  "lessonId": "es-c1-unit-4-defence",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki jest główny wynik?",
+  "explanation": "Una de cada tres.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zamknął się co trzeci tradycyjny sklep."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zamknęła się połowa sklepów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żaden sklep się nie zamknął."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

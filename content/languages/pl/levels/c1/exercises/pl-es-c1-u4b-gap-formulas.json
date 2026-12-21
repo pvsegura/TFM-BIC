@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4b-gap-formulas",
+  "lessonId": "pl-es-c1-unit-4-presentation",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: należy, warto, podsumowując.",
+  "explanation": "Fórmulas de la presentación.",
+  "configuration": {
+    "text": "___ podkreślić, że próba jest mała. ___ zauważyć, że nikt nie wymienił wymowy. ___, Hiszpanie uczą się polskiego z powodów praktycznych.",
+    "gaps": [
+      {
+        "accepted": ["Należy"]
+      },
+      {
+        "accepted": ["Warto"]
+      },
+      {
+        "accepted": ["Podsumowując"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
