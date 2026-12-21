@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-culture-grado",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: ile trwa większość hiszpańskich studiów licencjackich (grado)?",
+  "explanation": "Plan Bolonia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cztery lata."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzy lata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pięć lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

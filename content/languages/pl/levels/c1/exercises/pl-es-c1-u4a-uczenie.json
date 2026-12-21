@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-uczenie",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa uczenie dzieci?",
+  "explanation": "Sin się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La enseñanza a niños."
+      },
+      {
+        "id": "opt-b",
+        "text": "El aprendizaje de los niños."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los niños que estudian."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

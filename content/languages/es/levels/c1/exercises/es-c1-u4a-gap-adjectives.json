@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-gap-adjectives",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przymiotnikami od przysłówków: fuertemente, lentamente.",
+  "explanation": "Fuerte, lenta.",
+  "configuration": {
+    "text": "Se observa una ___ subida de los precios y una ___ recuperación del empleo.",
+    "gaps": [
+      {
+        "accepted": ["fuerte"]
+      },
+      {
+        "accepted": ["lenta"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-vecinos",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy asociación de vecinos?",
+  "explanation": "Vecinos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Stowarzyszenie mieszkańców dzielnicy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Grupa sąsiadów z jednego piętra."
+      },
+      {
+        "id": "opt-c",
+        "text": "Rada miasta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

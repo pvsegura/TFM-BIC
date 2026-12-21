@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-wymagac",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Elige la frase correcta.",
+  "explanation": "Wymagać + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To wymaga czasu."
+      },
+      {
+        "id": "opt-b",
+        "text": "To wymaga czas."
+      },
+      {
+        "id": "opt-c",
+        "text": "To wymaga czasem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

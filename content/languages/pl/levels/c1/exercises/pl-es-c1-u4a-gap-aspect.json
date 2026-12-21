@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-gap-aspect",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: rozumienie o zrozumienie.",
+  "explanation": "Proceso o resultado.",
+  "configuration": {
+    "text": "Ćwiczymy ___ ze słuchu na każdych zajęciach. Po jednym przeczytaniu ___ tekstu było niemożliwe.",
+    "gaps": [
+      {
+        "accepted": ["rozumienie"]
+      },
+      {
+        "accepted": ["zrozumienie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

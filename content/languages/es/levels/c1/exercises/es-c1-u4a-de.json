@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-de",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Zamień: Los precios bajan. Co wybierasz?",
+  "explanation": "Podmiot → de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "la bajada de los precios"
+      },
+      {
+        "id": "opt-b",
+        "text": "la bajada por los precios"
+      },
+      {
+        "id": "opt-c",
+        "text": "los precios de la bajada"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

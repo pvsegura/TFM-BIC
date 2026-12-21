@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-gap-forms",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Completa con sustantivos verbales de: pisać, pytać, zamknąć.",
+  "explanation": "Pisanie, pytanie, zamknięcie.",
+  "configuration": {
+    "text": "Mam dużo do ___. Wszedł bez ___. Po ___ biura poszliśmy na kawę.",
+    "gaps": [
+      {
+        "accepted": ["pisania"]
+      },
+      {
+        "accepted": ["pytania"]
+      },
+      {
+        "accepted": ["zamknięciu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

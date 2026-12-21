@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-listen-sign",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿con qué compara Lucía el estilo excesivamente nominal?",
+  "explanation": "Zakaz…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con el cartel «Zakaz palenia i parkowania»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con una canción infantil."
+      },
+      {
+        "id": "opt-c",
+        "text": "Con un mensaje de móvil."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

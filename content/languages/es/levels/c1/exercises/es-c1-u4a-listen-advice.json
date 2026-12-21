@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-listen-advice",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką ogólną radę daje profesor Vidal?",
+  "explanation": "Mezclar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nominalizować w tytule, streszczeniu i wnioskach, a w analizie używać czasowników."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nominalizować każde zdanie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nigdy nie używać rzeczowników abstrakcyjnych."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

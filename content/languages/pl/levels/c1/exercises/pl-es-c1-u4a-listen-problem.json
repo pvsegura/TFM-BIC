@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-listen-problem",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué problema tiene el texto?",
+  "explanation": "Za potoczny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El estilo es demasiado coloquial."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene muchas faltas de ortografía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es demasiado corto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-listen-title",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki tytuł proponuje profesor Vidal?",
+  "explanation": "Causas y consecuencias.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El cierre del comercio tradicional en Ruzafa: causas y consecuencias"
+      },
+      {
+        "id": "opt-b",
+        "text": "Por qué cierran las tiendas de Ruzafa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ruzafa: un barrio de moda"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

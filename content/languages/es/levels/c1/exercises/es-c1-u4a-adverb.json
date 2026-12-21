@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-adverb",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Które wyrażenie jest poprawne?",
+  "explanation": "Przysłówek → przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "el rápido crecimiento de la ciudad"
+      },
+      {
+        "id": "opt-b",
+        "text": "el crecimiento rápidamente de la ciudad"
+      },
+      {
+        "id": "opt-c",
+        "text": "el rápidamente crecimiento de la ciudad"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

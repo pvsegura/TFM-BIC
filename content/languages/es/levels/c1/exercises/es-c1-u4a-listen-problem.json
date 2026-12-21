@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-listen-problem",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jest nie tak ze streszczeniem?",
+  "explanation": "Demasiado oral.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Styl jest zbyt potoczny jak na pracę naukową."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest za krótkie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ma dużo błędów ortograficznych."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

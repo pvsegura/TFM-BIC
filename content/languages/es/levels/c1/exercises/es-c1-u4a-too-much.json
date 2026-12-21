@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-too-much",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest najbardziej czytelne?",
+  "explanation": "Nie przesadzaj.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La subida de los alquileres en el centro se ha reducido."
+      },
+      {
+        "id": "opt-b",
+        "text": "La reducción de la subida del precio del alquiler de los pisos del centro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Reducción subida alquileres centro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

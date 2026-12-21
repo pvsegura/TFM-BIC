@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-listen-praise",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co profesor Vidal chwali na końcu?",
+  "explanation": "El hecho de que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To, że Ola wybrała tak bliski temat."
+      },
+      {
+        "id": "opt-b",
+        "text": "To, że Ola pisze bardzo szybko."
+      },
+      {
+        "id": "opt-c",
+        "text": "Długość streszczenia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

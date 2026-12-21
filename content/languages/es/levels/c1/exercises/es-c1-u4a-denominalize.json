@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-denominalize",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Odwrotnie: zamień na zdanie z czasownikiem, żeby było jasne, kto co robi: La compra del edificio por parte del ayuntamiento.",
+  "explanation": "Kto? Co robi?",
+  "configuration": {
+    "acceptedAnswers": [
+      "El ayuntamiento compró el edificio.",
+      "El ayuntamiento ha comprado el edificio.",
+      "El ayuntamiento compra el edificio."
+    ],
+    "caseSensitive": false
+  }
+}

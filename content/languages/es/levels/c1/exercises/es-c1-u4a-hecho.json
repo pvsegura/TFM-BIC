@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-hecho",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "El hecho de que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El hecho de que la tienda cierre afecta a todo el barrio."
+      },
+      {
+        "id": "opt-b",
+        "text": "El hecho que la tienda cierra afecta a todo el barrio."
+      },
+      {
+        "id": "opt-c",
+        "text": "El hecho de la tienda cerrar afecta a todo el barrio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

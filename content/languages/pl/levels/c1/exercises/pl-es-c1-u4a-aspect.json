@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-aspect",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«Después de leer la carta, la llamé.» ¿Qué eliges?",
+  "explanation": "Hecho único terminado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Po przeczytaniu listu zadzwoniłam do niej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Po czytaniu listu zadzwoniłam do niej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Po przeczytać list zadzwoniłam do niej."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

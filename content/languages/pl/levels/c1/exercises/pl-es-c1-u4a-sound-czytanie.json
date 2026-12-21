@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-sound-czytanie",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en czytanie?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "czy-TA-nie"
+      },
+      {
+        "id": "opt-b",
+        "text": "CZY-ta-nie"
+      },
+      {
+        "id": "opt-c",
+        "text": "czy-ta-NIE"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

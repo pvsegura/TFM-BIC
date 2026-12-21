@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-listen-topic",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de qué trata la redacción de Lucía?",
+  "explanation": "Hiszpanie i polski.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De por qué los españoles aprenden polaco."
+      },
+      {
+        "id": "opt-b",
+        "text": "De la historia de la Universidad de Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "De la gramática del español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

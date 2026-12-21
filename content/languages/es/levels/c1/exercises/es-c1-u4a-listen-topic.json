@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-listen-topic",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym jest praca Oli?",
+  "explanation": "Ruzafa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O zamykaniu małych sklepów na Ruzafie."
+      },
+      {
+        "id": "opt-b",
+        "text": "O turystyce w centrum Walencji."
+      },
+      {
+        "id": "opt-c",
+        "text": "O historii Falles."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

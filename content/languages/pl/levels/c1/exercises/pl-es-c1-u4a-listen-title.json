@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-listen-title",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué título propone la profesora?",
+  "explanation": "Motywacje…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Motywacje Hiszpanów do uczenia się języka polskiego"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dlaczego Hiszpanie uczą się polskiego?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Polski jest trudny"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

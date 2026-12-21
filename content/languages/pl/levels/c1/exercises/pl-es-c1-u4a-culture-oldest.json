@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u4a-culture-oldest",
+  "lessonId": "pl-es-c1-unit-4-verbal-nouns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿cuál es la universidad más antigua de Polonia?",
+  "explanation": "1364.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La Universidad Jagellónica de Cracovia."
+      },
+      {
+        "id": "opt-b",
+        "text": "La Universidad de Varsovia."
+      },
+      {
+        "id": "opt-c",
+        "text": "La Universidad de Gdańsk."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

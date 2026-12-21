@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-gender",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Który rzeczownik jest rodzaju męskiego?",
+  "explanation": "-is.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "el análisis"
+      },
+      {
+        "id": "opt-b",
+        "text": "la crisis"
+      },
+      {
+        "id": "opt-c",
+        "text": "la tesis"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-apertura",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Otwarcie nowej biblioteki.” Co wybierasz?",
+  "explanation": "Abrir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "la apertura de la nueva biblioteca"
+      },
+      {
+        "id": "opt-b",
+        "text": "la abertura de la nueva biblioteca"
+      },
+      {
+        "id": "opt-c",
+        "text": "el abrir de la nueva biblioteca"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

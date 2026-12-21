@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u4a-culture-tfm",
+  "lessonId": "es-c1-unit-4-abstract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co to jest TFM?",
+  "explanation": "Fin de Máster.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Praca kończąca studia magisterskie, broniona przed komisją."
+      },
+      {
+        "id": "opt-b",
+        "text": "Egzamin wstępny na studia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ocena końcowa z hiszpańskiego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
