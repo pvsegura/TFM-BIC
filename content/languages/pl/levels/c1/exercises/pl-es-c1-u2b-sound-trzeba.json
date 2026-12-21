@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-sound-trzeba",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 50,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena Trzeba było powiedzieć! como reproche?",
+  "explanation": "Exclamación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con golpes claros: TRZE-ba BY-ło po-WIE-dzieć!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Muy bajo y monótono."
+      },
+      {
+        "id": "opt-c",
+        "text": "Subiendo como una pregunta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-listen-cost",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile kosztuje zmiana?",
+  "explanation": "Por billete.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziesięć euro za bilet."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziesięć euro za wszystkie bilety."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic, zmiana jest darmowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

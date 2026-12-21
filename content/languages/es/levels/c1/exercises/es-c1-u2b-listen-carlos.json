@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-listen-carlos",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Carlos mówi o mailu o zmianie?",
+  "explanation": "Debí de…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że pewnie go przeczytał i zapomniał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że nigdy go nie dostał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że wysłał go Oli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

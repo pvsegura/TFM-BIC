@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-culture-greeting",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 56,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué felicitación tradicional usan a veces los mayores?",
+  "explanation": "Tradycyjne.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do siego roku!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wesołych świąt!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Sto lat!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

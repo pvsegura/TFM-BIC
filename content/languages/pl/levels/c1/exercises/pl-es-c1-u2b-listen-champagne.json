@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-listen-champagne",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué más tenía que hacer Tomek?",
+  "explanation": "Szampan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Comprar el champán."
+      },
+      {
+        "id": "opt-b",
+        "text": "Reservar la cena."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llamar a la pensión."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

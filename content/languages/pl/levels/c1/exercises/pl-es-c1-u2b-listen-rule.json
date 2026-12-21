@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-listen-rule",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué propone Kasia para la próxima vez?",
+  "explanation": "Najpierw…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Primero la reserva y luego los billetes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ir siempre en coche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que Lucía no compre nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

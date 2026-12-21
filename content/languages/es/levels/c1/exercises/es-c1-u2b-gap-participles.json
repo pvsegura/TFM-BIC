@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-gap-participles",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij participio: decir, hacer, poner.",
+  "explanation": "Nieregularne.",
+  "configuration": {
+    "text": "Tendrías que haberlo ___. Podrías haber ___ la cena. Deberías haber ___ la mesa.",
+    "gaps": [
+      {
+        "accepted": ["dicho"]
+      },
+      {
+        "accepted": ["hecho"]
+      },
+      {
+        "accepted": ["puesto"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

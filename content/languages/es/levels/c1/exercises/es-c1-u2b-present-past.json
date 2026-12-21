@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-present-past",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Powinienem był jej to powiedzieć” (ale nie powiedziałem). Co wybierasz?",
+  "explanation": "Przeszłość niespełniona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tendría que habérselo dicho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tendría que decírselo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo que decírselo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

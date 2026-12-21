@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-listen-problem",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki jest problem?",
+  "explanation": "La feria.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Targi przesunięto na czwartek, a Ola kupiła bilety na środę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Targi odwołano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ola kupiła za mało biletów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

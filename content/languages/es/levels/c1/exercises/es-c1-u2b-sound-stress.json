@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-sound-stress",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie padają akcenty w te lo tendría que haber dicho?",
+  "explanation": "Łańcuch.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tylko na tendría i dicho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na każdym słowie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na te, lo i que."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

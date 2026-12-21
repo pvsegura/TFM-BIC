@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-participle",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Haber + participio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Debería haber llamado antes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Debería haber llamar antes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Debería he llamado antes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

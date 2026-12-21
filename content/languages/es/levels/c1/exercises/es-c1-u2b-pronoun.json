@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-pronoun",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie znaczy to samo co Te lo tendría que haber dicho?",
+  "explanation": "Zaimki z przodu albo przy haber.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tendría que habértelo dicho."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tendría que haber te lo dicho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tendría que haberlo te dicho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

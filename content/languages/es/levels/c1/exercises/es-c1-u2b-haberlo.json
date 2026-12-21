@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-haberlo",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Kolega mówi, że nie lubi ryby, kiedy obiad jest już na stole. Co mówisz z wyrzutem?",
+  "explanation": "¡Haber + participio!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Haberlo dicho!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Tenías que decirlo!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Lo haber dicho!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

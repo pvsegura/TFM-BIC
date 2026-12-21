@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-como-que",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Ktoś mówi: «La reunión es mañana». Jak protestujesz z niedowierzaniem?",
+  "explanation": "¿Cómo que…?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cómo que mañana?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cómo mañana es?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué mañana como?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

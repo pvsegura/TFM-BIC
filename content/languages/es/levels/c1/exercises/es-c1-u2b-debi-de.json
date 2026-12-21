@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-debi-de",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest przypuszczeniem?",
+  "explanation": "Debí de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Debí de dejar las llaves en el coche."
+      },
+      {
+        "id": "opt-b",
+        "text": "Debí dejar las llaves en casa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Debería haber dejado las llaves en casa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-culture-react",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: jak zwykle reaguje osoba, którą przepraszamy?",
+  "explanation": "Quitar importancia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Umniejsza problem: no pasa nada, tranquilo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Długo wylicza winy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Milczy przez cały dzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

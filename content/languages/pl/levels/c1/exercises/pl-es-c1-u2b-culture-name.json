@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-culture-name",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿de dónde viene el nombre Sylwester?",
+  "explanation": "Papież.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Del papa Silvestre I, que murió el 31 de diciembre."
+      },
+      {
+        "id": "opt-b",
+        "text": "De un rey polaco del siglo XV."
+      },
+      {
+        "id": "opt-c",
+        "text": "De una palabra latina para «bosque»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-listen-why-early",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola kupiła bilety tak wcześnie?",
+  "explanation": "El doble.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poprosiła ją Amparo, a późno kupione bilety są dwa razy droższe."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo chciała mieć dobre miejsca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo Carlos jej kazał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

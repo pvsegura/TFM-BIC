@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-translate-guess",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku: Pewnie zostawiłem telefon w biurze.",
+  "explanation": "Debí de.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Debí de dejar el móvil en la oficina.",
+      "Debí de dejarme el móvil en la oficina.",
+      "Debí de dejar el teléfono en la oficina."
+    ],
+    "caseSensitive": false
+  }
+}

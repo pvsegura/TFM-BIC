@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-musial",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es una deducción?",
+  "explanation": "Musiałem + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Musiałem zostawić klucze w samochodzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powinienem był zostawić klucze w domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mogłem zostawić klucze w domu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

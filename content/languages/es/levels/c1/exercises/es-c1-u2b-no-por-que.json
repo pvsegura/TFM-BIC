@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-no-por-que",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Nie musiałeś przynosić prezentu.” Co wybierasz?",
+  "explanation": "Brak konieczności.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No tenías por qué traer nada."
+      },
+      {
+        "id": "opt-b",
+        "text": "No tenías que traer nada."
+      },
+      {
+        "id": "opt-c",
+        "text": "No debías de traer nada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

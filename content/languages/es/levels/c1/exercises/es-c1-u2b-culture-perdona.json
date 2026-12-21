@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u2b-culture-perdona",
+  "lessonId": "es-c1-unit-2-reproaches",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: kiedy używa się zwykle «lo siento», a nie «perdona»?",
+  "explanation": "Más serio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy naprawdę stało się coś złego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedy chcesz przejść w tłumie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy przerywasz komuś rozmowę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

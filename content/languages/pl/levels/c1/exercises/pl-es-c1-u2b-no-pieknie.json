@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-no-pieknie",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo suena No pięknie en el diálogo?",
+  "explanation": "Ironía.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Irónico, como «¡pues qué bien!»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Entusiasta: «¡qué bonito!»."
+      },
+      {
+        "id": "opt-c",
+        "text": "Neutro: «bueno, vale»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u2b-write-mixup",
+  "lessonId": "pl-es-c1-unit-2-reproaches",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe en polaco un mensaje a un amigo después de un malentendido (por ejemplo, os habéis esperado en sitios distintos). Reconoce tu parte de culpa, hazle un reproche suave y propón una solución.",
+  "explanation": "Comprueba: powinienem był / powinnam była con concordancia, mogłeś… o trzeba było…, miałem…, lepiej było…, to moja wina y una propuesta.",
+  "configuration": {
+    "modelAnswer": "Cześć Marek! Przepraszam za wczoraj. Powinienem był napisać, pod którym wejściem czekam, to moja wina. Ale ty też mogłeś do mnie zadzwonić, zamiast czekać pół godziny! Miałem ci wysłać mapkę i oczywiście zapomniałem. Lepiej było umówić się w kawiarni, a nie przed dworcem. Następnym razem ja wybieram miejsce i stawiam kawę. Zgoda?",
+    "checklist": ["parte de culpa", "reproche suave", "propuesta"],
+    "minWords": 45,
+    "maxWords": 110
+  }
+}
