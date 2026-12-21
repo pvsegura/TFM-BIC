@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1b-single",
+  "lessonId": "pl-es-c1-unit-1-frequentatives",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Elige la frase correcta.",
+  "explanation": "Hecho único o costumbre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wczoraj byłam w kinie, a w młodości często bywałam w teatrze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wczoraj bywałam w kinie, a w młodości często byłam w teatrze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wczoraj bywałam w kinie i często bywam w teatrze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

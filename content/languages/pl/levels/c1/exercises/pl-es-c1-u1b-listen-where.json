@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1b-listen-where",
+  "lessonId": "pl-es-c1-unit-1-frequentatives",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde vivía Zofia en los años sesenta?",
+  "explanation": "Na Mokotowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En Varsovia, en el barrio de Mokotów."
+      },
+      {
+        "id": "opt-b",
+        "text": "En Gdańsk, con su hermana."
+      },
+      {
+        "id": "opt-c",
+        "text": "En Cracovia, cerca del centro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

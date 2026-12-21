@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1b-listen-eat",
+  "lessonId": "pl-es-c1-unit-1-frequentatives",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde comían los jóvenes?",
+  "explanation": "Tanio i smacznie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En el bar de leche, porque no había dinero para restaurantes."
+      },
+      {
+        "id": "opt-b",
+        "text": "En casa de sus padres."
+      },
+      {
+        "id": "opt-c",
+        "text": "En restaurantes, una vez por semana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

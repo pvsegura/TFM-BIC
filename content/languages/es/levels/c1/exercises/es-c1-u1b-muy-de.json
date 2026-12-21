@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1b-muy-de",
+  "lessonId": "es-c1-unit-1-periphrases",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy una historia muy de Fallas?",
+  "explanation": "Muy de + rzeczownik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Historia bardzo w klimacie Falles."
+      },
+      {
+        "id": "opt-b",
+        "text": "Historia bardzo daleka od Falles."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bardzo długa historia o Fallas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1b-sound-stress",
+  "lessonId": "pl-es-c1-unit-1-frequentatives",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 51,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento culto en jadaliśmy?",
+  "explanation": "-liśmy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ja-DA-li-śmy"
+      },
+      {
+        "id": "opt-b",
+        "text": "ja-da-LI-śmy"
+      },
+      {
+        "id": "opt-c",
+        "text": "JA-da-li-śmy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1b-listen-question",
+  "lessonId": "es-c1-unit-1-periphrases",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co zapytała go dziewczyna?",
+  "explanation": "La calle de la Paz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy wie, gdzie jest ulica de la Paz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy ma ogień."
+      },
+      {
+        "id": "opt-c",
+        "text": "Która jest godzina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

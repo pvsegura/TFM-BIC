@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1b-a-punto",
+  "lessonId": "es-c1-unit-1-periphrases",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Zawsze z de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estaba a punto de salir cuando sonó el teléfono."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estaba a punto salir cuando sonó el teléfono."
+      },
+      {
+        "id": "opt-c",
+        "text": "Estuve a punto salir cuando sonaba el teléfono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

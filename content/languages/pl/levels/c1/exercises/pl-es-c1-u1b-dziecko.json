@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1b-dziecko",
+  "lessonId": "pl-es-c1-unit-1-frequentatives",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Zofia llama a Lucía dziecko. ¿Cómo suena?",
+  "explanation": "Cariñoso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cariñoso, como «hija» en español."
+      },
+      {
+        "id": "opt-b",
+        "text": "Condescendiente: la trata de niña."
+      },
+      {
+        "id": "opt-c",
+        "text": "Formal, como «señorita»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

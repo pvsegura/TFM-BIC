@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1b-acabar",
+  "lessonId": "es-c1-unit-1-periphrases",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Skończyło się na tym, że zostaliśmy do świtu.” Co wybierasz?",
+  "explanation": "Acabar + gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Acabamos quedándonos hasta el amanecer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Acabamos de quedarnos hasta el amanecer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Acabamos a quedarnos hasta el amanecer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

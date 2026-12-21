@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1b-listen-confession",
+  "lessonId": "es-c1-unit-1-periphrases",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co dziewczyna wyznała w barze?",
+  "explanation": "Se echó a reír.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że mieszka na ulicy, której szukali."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że ma chłopaka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że jest z Albacete."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

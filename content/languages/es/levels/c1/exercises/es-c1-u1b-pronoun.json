@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u1b-pronoun",
+  "lessonId": "es-c1-unit-1-periphrases",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 44,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie znaczy to samo co Volví a llamarla?",
+  "explanation": "Zaimek przed albo po.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La volví a llamar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Volví la a llamar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Volví a la llamar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

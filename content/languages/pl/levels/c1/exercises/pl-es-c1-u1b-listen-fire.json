@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u1b-listen-fire",
+  "lessonId": "pl-es-c1-unit-1-frequentatives",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le preguntó el abuelo a Zofia la primera vez?",
+  "explanation": "Ogień.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si tenía fuego, aunque ella no fumaba."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si quería bailar con él."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si le gustaba la guitarra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
