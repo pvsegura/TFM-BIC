@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-unit-11-health",
+  "objective": "Dices qué te duele y desde cuándo, describes síntomas y entiendes al médico: boli mnie gardło, bolą mnie nogi, mam gorączkę, jestem przeziębiony, od trzech dni, powinien pan odpoczywać, trzy razy dziennie, zdrowia!",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "lekarka",
+      "name": "Lekarka",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lekarka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Después del fin de semana en Zakopane, Javier se encuentra mal. Avisa en la oficina y va al centro de salud (przychodnia), a su médica de familia.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Dzień dobry. Proszę usiąść. Co panu dolega?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lekarka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Dzień dobry, pani doktor. Źle się czuję. Boli mnie gardło i głowa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Od kiedy?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Od trzech dni, od soboty. Chyba przez zimno w Zakopanem.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Ma pan gorączkę?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Tak, trzydzieści osiem i pół. Mam też katar i kaszel, i bolą mnie mięśnie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lekarka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Proszę otworzyć usta i powiedzieć „aaa”. Gardło jest bardzo czerwone. Teraz proszę głęboko oddychać… Płuca są w porządku.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lekarka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "To coś poważnego?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Nie, to grypa. Musi pan dużo odpoczywać i pić dużo herbaty z cytryną i miodem.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "A mogę jutro iść do pracy?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Nie, powinien pan zostać w domu do piątku. Wystawię panu zwolnienie lekarskie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Zwolnienie? To znaczy L4, tak? Kasia mi o tym mówiła.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lekarka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Tak, L4. I wypiszę e-receptę: syrop na kaszel trzy razy dziennie po jedzeniu i lek na gorączkę co osiem godzin. Kod dostanie pan SMS-em.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lekarka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Dziękuję bardzo, pani doktor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lekarka",
+            "target": "Proszę bardzo. Zdrowia życzę!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lekarka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Lekarka dice: «Buenos días. Siéntese, por favor. ¿Qué le pasa?». ¿Qué contesta Javier?",
+      "answer": "Dzień dobry, pani doktor. Źle się czuję. Boli mnie gardło i głowa.",
+      "answerMeaning": "Buenos días, doctora. Me encuentro mal. Me duelen la garganta y la cabeza.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lekarka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lekarka"
+        }
+      ],
+      "prompt": "Javier dice: «Muchas gracias, doctora.». ¿Qué contesta Lekarka?",
+      "answer": "Proszę bardzo. Zdrowia życzę!",
+      "answerMeaning": "De nada. ¡Que se mejore!",
+      "answerBy": "lekarka"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

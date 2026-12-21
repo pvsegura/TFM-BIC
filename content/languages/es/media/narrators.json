@@ -8,8 +8,13 @@
       "tts": {
         "provider": "piper",
         "voices": {
-          "pl": { "model": "pl_PL-gosia-medium" },
-          "es": { "model": "es_ES-sharvard-medium", "speaker": 1 }
+          "pl": {
+            "model": "pl_PL-gosia-medium"
+          },
+          "es": {
+            "model": "es_ES-sharvard-medium",
+            "speaker": 1
+          }
         }
       }
     },
@@ -18,7 +23,13 @@
       "displayName": "Lucía",
       "tts": {
         "provider": "piper",
-        "voices": { "es": { "model": "es_ES-sharvard-medium", "speaker": 1, "lengthScale": 1.05 } }
+        "voices": {
+          "es": {
+            "model": "es_ES-sharvard-medium",
+            "speaker": 1,
+            "lengthScale": 1.05
+          }
+        }
       }
     },
     {
@@ -26,7 +37,94 @@
       "displayName": "Piotr",
       "tts": {
         "provider": "piper",
-        "voices": { "es": { "model": "es_ES-davefx-medium", "lengthScale": 1.05 } }
+        "voices": {
+          "es": {
+            "model": "es_ES-davefx-medium",
+            "lengthScale": 1.05
+          }
+        }
+      }
+    },
+    {
+      "id": "f1",
+      "displayName": "F1",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": {
+            "model": "es_ES-sharvard-medium",
+            "speaker": 1,
+            "lengthScale": 1.05
+          }
+        }
+      }
+    },
+    {
+      "id": "f2",
+      "displayName": "F2",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": {
+            "model": "es_ES-sharvard-medium",
+            "speaker": 1,
+            "lengthScale": 0.95
+          }
+        }
+      }
+    },
+    {
+      "id": "f3",
+      "displayName": "F3",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": {
+            "model": "es_ES-sharvard-medium",
+            "speaker": 1,
+            "lengthScale": 1.15
+          }
+        }
+      }
+    },
+    {
+      "id": "m1",
+      "displayName": "M1",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": {
+            "model": "es_ES-davefx-medium",
+            "lengthScale": 1.05
+          }
+        }
+      }
+    },
+    {
+      "id": "m2",
+      "displayName": "M2",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": {
+            "model": "es_ES-sharvard-medium",
+            "speaker": 0,
+            "lengthScale": 1.05
+          }
+        }
+      }
+    },
+    {
+      "id": "m3",
+      "displayName": "M3",
+      "tts": {
+        "provider": "piper",
+        "voices": {
+          "es": {
+            "model": "es_ES-davefx-medium",
+            "lengthScale": 0.95
+          }
+        }
       }
     }
   ]

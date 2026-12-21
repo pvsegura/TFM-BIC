@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-a2-unit-6-office",
+  "objective": "Atiendes llamadas y escribes correos en el trabajo: z kim rozmawiam?, chwileczkę, łączę, pan dyrektor jest na spotkaniu, czy chce pani zostawić wiadomość?, właśnie piszę maila, Szanowna Pani, piszę w sprawie… — frases de teléfono, el presente para «estar haciendo», el correo formal.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "pani-wojcik",
+      "name": "Pani Wójcik",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "bartek",
+      "name": "Bartek",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "g-os",
+      "name": "Głos",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pani-wojcik",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "bartek",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "g-os",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "¡Lucía ha conseguido el trabajo!",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Hotel Warszawa Centrum, dzień dobry, mówi Lucía. W czym mogę pomóc?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-wojcik",
+            "target": "Dzień dobry. Czy mogę rozmawiać z panem dyrektorem Nowickim?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Z kim rozmawiam?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-wojcik",
+            "target": "Anna Wójcik z biura podróży Słoneczne Wakacje.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pani-wojcik"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Proszę chwileczkę poczekać… Przykro mi, pan dyrektor jest na spotkaniu. Czy chce pani zostawić wiadomość?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-wojcik",
+            "target": "Tak, poproszę. Jutrzejsza grupa przyjeżdża o dziesiątej, a nie o dwunastej. To dwadzieścia osób.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pani-wojcik",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "bartek",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "g-os",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dobrze: o dziesiątej, dwadzieścia osób. Czy może mi pani podać numer telefonu?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-wojcik",
+            "target": "Oczywiście: sześćset, zero zero zero, zero zero zero.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dziękuję. Przekażę wiadomość. Pan dyrektor zadzwoni do pani po południu. Do usłyszenia!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Lucía, co robisz?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "bartek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Właśnie piszę maila do biura podróży. Właśnie zmienili godzinę przyjazdu grupy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Powiedziałaś już dyrektorowi?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pani-wojcik",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "bartek",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "g-os",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jeszcze nie. Od rana jest na spotkaniu. Zostawiłam mu kartkę na biurku.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Dobra. Słuchaj, możesz przez dziesięć minut odbierać telefony? Muszę zejść do magazynu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jasne, nie ma sprawy… Słucham? Hotel Warszawa Centrum, dzień dobry.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "g-os",
+            "target": "Czy jest Zbyszek?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Przykro mi, to pomyłka. Tu hotel.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "g-os",
+            "target": "Ojej, przepraszam!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pani-wojcik",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "bartek",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "g-os",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pani-wojcik"
+        }
+      ],
+      "prompt": "¿Qué dice ahora esta persona?",
+      "answer": "Dzień dobry. Czy mogę rozmawiać z panem dyrektorem Nowickim?",
+      "answerMeaning": "Buenos días. ¿Podría hablar con el director, el señor Nowicki?",
+      "answerBy": "pani-wojcik"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pani-wojcik",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "bartek",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "g-os",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Ahora eres Lucía. ¿Qué dices?",
+      "answer": "Przykro mi, to pomyłka. Tu hotel.",
+      "answerMeaning": "Lo siento, se ha equivocado. Esto es un hotel.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

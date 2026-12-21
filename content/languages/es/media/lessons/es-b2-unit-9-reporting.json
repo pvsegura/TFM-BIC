@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-9-reporting",
+  "objective": "Przekazujesz wiadomości bez brania odpowiedzialności: según, al parecer, se dice que, dicen que, supuestamente. Używasz se bezosobowego i pasywnego (se buscan, se habla). W biurze krążą plotki o przeprowadzce.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Grudzień. W biurze mówi się, że firma ma się przeprowadzić. Nikt nie wie nic na pewno, każdy powołuje się na kogoś innego.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Se dice que nos mudamos a un polígono en las afueras.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Quién lo dice?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Según Amparo, lo ha oído en recepción. Al parecer, el alquiler se ha disparado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Yo he oído que se buscan oficinas en el centro, no en las afueras.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vaya. ¿Y se ha anunciado algo oficial?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Todavía no. Por lo visto, se va a hablar de ello en la reunión del viernes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Dicen que, supuestamente, se ofrecerá teletrabajo dos días a la semana.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Eso me gustaría. Pero no me lo creo hasta que se publique.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Haces bien. Cuando se habla tanto, se acaba exagerando.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Según parece, lo mejor es preguntar directamente a Andrés.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carlos mówi: „Mówi się, że przenosimy się do strefy przemysłowej na przedmieściach.”. Co odpowiada Ola?",
+      "answer": "¿Quién lo dice?",
+      "answerMeaning": "Kto to mówi?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Nuria mówi: „Dobrze robisz. Gdy tak dużo się mówi, w końcu się przesadza.”. Co odpowiada Ola?",
+      "answer": "Según parece, lo mejor es preguntar directamente a Andrés.",
+      "answerMeaning": "Wygląda na to, że najlepiej zapytać wprost Andrésa.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

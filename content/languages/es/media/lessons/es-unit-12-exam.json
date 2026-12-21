@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-12-exam",
+  "objective": "Egzamin próbny na zakończenie poziomu A1 w formacie wzorowanym na DELE (własny model, nie oficjalny): czytanie, słuchanie, gramatyka i słownictwo, pisanie i mówienie.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "farmaceutica",
+      "name": "Farmacéutica",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "cliente",
+      "name": "Cliente",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "megafonia",
+      "name": "Megafonía",
+      "look": "woman-d",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutica",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "cliente",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucas",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "sara",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "megafonia",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "To egzamin próbny z całego poziomu A1. Ma pięć części, jak egzaminy DELE, ale to nasz własny model, nie oficjalny egzamin Instytutu Cervantesa. Część 1 — czytanie (3 teksty, 12 pytań). Część 2 — słuchanie (3 nagrania, 8 pytań).",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "farmaceutica",
+            "target": "Buenas tardes. ¿Qué le pasa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "farmaceutica"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "cliente",
+            "target": "Tengo tos y me duele un poco la cabeza. ¿Tiene algo para la tos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "farmaceutica",
+            "target": "Sí, este jarabe. Se toma tres veces al día, después de comer. Son seis euros con cincuenta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucas",
+            "target": "Hola, Sara. ¿Quedamos el sábado para ir al cine?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucas"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sara",
+            "target": "El sábado no puedo, tengo que trabajar. ¿Qué te parece el domingo por la tarde?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucas",
+            "target": "Vale. La película empieza a las siete. ¿Quedamos a las seis y media en la puerta del cine?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutica",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "cliente",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucas",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "sara",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "megafonia",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sara",
+            "target": "Perfecto. ¡Hasta el domingo!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sara"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "megafonia",
+            "target": "Atención, por favor. El tren con destino a Barcelona, con salida a las diez y veinte, va a salir de la vía cinco. El tren lleva un retraso de quince minutos. Disculpen las molestias.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutica",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "cliente",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucas",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "sara",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "megafonia",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "cliente"
+        }
+      ],
+      "prompt": "Farmacéutica mówi: „Dzień dobry. Co panu dolega?”. Co odpowiada Cliente?",
+      "answer": "Tengo tos y me duele un poco la cabeza. ¿Tiene algo para la tos?",
+      "answerMeaning": "Mam kaszel i trochę boli mnie głowa. Ma pani coś na kaszel?",
+      "answerBy": "cliente"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutica",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "cliente",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucas",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "sara",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "megafonia",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sara"
+        }
+      ],
+      "prompt": "Lucas mówi: „Dobra. Film zaczyna się o siódmej. Spotkamy się o wpół do siódmej przed kinem?”. Co odpowiada Sara?",
+      "answer": "Perfecto. ¡Hasta el domingo!",
+      "answerMeaning": "Świetnie. Do niedzieli!",
+      "answerBy": "sara"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

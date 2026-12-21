@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-3-today-yesterday",
+  "objective": "Opowiadasz o pechowym poranku i o dawnych podróżach, wybierając właściwy czas przeszły: esta mañana he perdido el autobús, ayer llegué tarde, ¿has estado en Gdańsk? — sí, fui en 2022 — kontrast pretérito perfecto i indefinido oraz wykrzyknienia ¡Qué mañana!, ¡Vaya!",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "luis",
+      "name": "Luis",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "luis",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Jest wtorek, wpół do jedenastej. Ola wpada do biura spóźniona i zdyszana. Luis i Sofía pytają, co się stało, a potem rozmowa schodzi na wizytę klientów z Gdańska.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "luis",
+            "target": "¡Ola, por fin! ¿Qué te ha pasado?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "luis"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué mañana! No ha sonado el despertador y me he levantado a las nueve.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Luego he perdido el autobús, he esperado veinte minutos el siguiente… y al final he venido andando.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "luis",
+            "target": "¡Vaya! Tranquila, no pasa nada. A mí ayer me pasó algo parecido: perdí el tren de las ocho y llegué a las diez.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "luis"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y la reunión de las nueve?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "luis",
+            "target": "Empezaron sin mí, ¡y fue la reunión más corta del año!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "luis",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Oye, ¿habéis visto el correo de los clientes de Gdańsk? Han confirmado el viaje.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "luis",
+            "target": "¡Estupendo! Ola, tú has estado en Gdańsk, ¿verdad?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, muchas veces. La última vez fui en 2022, a la boda de una amiga. Estuve una semana.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "luis",
+            "target": "Yo estuve en Polonia hace diez años, en Cracovia. Me encantó.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "luis"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Pues yo nunca he ido a Polonia. Este año casi no he viajado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Ven conmigo en verano! Te enseño el Báltico.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "luis",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Luis mówi: „Ola, nareszcie! Co ci się stało?”. Co odpowiada Ola?",
+      "answer": "¡Qué mañana! No ha sonado el despertador y me he levantado a las nueve.",
+      "answerMeaning": "Co za poranek! Budzik nie zadzwonił i wstałam o dziewiątej.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "luis",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „A ja nigdy nie byłam w Polsce. W tym roku prawie nigdzie nie jeździłam.”. Co odpowiada Ola?",
+      "answer": "¡Ven conmigo en verano! Te enseño el Báltico.",
+      "answerMeaning": "Przyjedź ze mną latem! Pokażę ci Bałtyk.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

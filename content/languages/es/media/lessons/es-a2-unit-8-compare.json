@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-8-compare",
+  "objective": "Porównujesz miasta, mieszkania i styl życia: Madrid es más grande que Valencia, los pisos son más caros, Valencia no es tan cara como Madrid, hay tantos museos como…, aquí se vive mejor, tiene más de tres millones de habitantes — stopień wyższy i porównania równości.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piotr dostał propozycję pracy w hotelu w Madrycie i nie wie, czy się przeprowadzić. Pyta Olę o radę przy kawie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Ola, necesito tu consejo. Me han ofrecido un trabajo en un hotel de Madrid. ¿Qué hago?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué bien! Bueno, Madrid es mucho más grande que Valencia: tiene más de tres millones de habitantes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Sí, y hay más trabajo y más vida cultural. Hay muchos más museos y teatros que aquí.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pero los pisos son más caros. Mi prima paga el doble que yo por un piso más pequeño.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿El doble? Bueno, el sueldo también es mejor que aquí.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Puede ser. Pero en Madrid no hay mar, y el clima es peor: en verano hace más calor y en invierno hace más frío.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Eso es verdad. Valencia es más tranquila y menos estresante.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y aquí tienes la playa a veinte minutos en bici. En Madrid tardas casi una hora en metro en ir de un lado a otro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Pero el metro de Madrid es muy bueno, ¿no?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, es muy bueno. Pero Valencia también tiene buen transporte, y es tan bonita como Madrid… o más.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Ja, ja, no eres objetiva. ¿Y la gente?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "La gente es igual de simpática en las dos ciudades. Pero aquí tienes tantos amigos como en Cracovia… ¡y a mí!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Eso es lo más importante. Bueno, voy a pensarlo un poco más.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Ola mówi: „Super! No cóż, Madryt jest dużo większy od Walencji: ma ponad trzy miliony mieszkańców.”. Co odpowiada Piotr?",
+      "answer": "Sí, y hay más trabajo y más vida cultural. Hay muchos más museos y teatros que aquí.",
+      "answerMeaning": "Tak, i jest więcej pracy i więcej życia kulturalnego. Jest dużo więcej muzeów i teatrów niż tutaj.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Ola mówi: „Ludzie są tak samo sympatyczni w obu miastach. Ale tutaj masz tylu przyjaciół co w Krakowie… i mnie!”. Co odpowiada Piotr?",
+      "answer": "Eso es lo más importante. Bueno, voy a pensarlo un poco más.",
+      "answerMeaning": "To najważniejsze. Dobra, jeszcze to przemyślę.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

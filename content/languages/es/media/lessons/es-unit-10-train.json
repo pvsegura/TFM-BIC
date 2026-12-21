@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-10-train",
+  "objective": "Kupujesz bilet na pociąg w kasie, rozumiesz godziny odjazdu i przyjazdu, pytasz o peron i jedziesz taksówką: ¿A qué hora sale?, ¿de qué vía?, el viaje dura…, guárdelos, lléveme a…, para Sevilla, por Córdoba.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "empleada",
+      "name": "Empleada",
+      "look": "woman-c",
+      "voice": "f3"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "taxista",
+      "name": "Taxista",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "empleada",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "taxista",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Po szkoleniu w Madrycie Marek ma wolny weekend i chce wreszcie zobaczyć Sewillę. W piątek po pracy idzie do kasy na dworcu Atocha, a w sobotę z dworca w Sewilli jedzie taksówką do hotelu.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "empleada",
+            "target": "Buenas tardes, ¿qué desea?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "empleada"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Buenas tardes. Quería un billete de ida y vuelta para Sevilla. Voy mañana por la mañana y vuelvo el domingo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "empleada",
+            "target": "Mañana hay un AVE a las ocho y media y otro a las nueve treinta y cinco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "El de las ocho y media. ¿A qué hora llega a Sevilla? ¿Es directo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "empleada",
+            "target": "Sí, es directo, pero para en Córdoba. Llega a las once: el viaje dura dos horas y media. ¿Ventanilla o pasillo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Ventanilla, por favor. ¿Y para volver el domingo por la tarde?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "empleada",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "taxista",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "empleada",
+            "target": "Hay uno a las dieciocho cuarenta y cinco que llega a Madrid a las veintiuna quince.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "empleada"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Perfecto. ¿Y de qué vía sale mañana el tren?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "empleada",
+            "target": "Todavía no se sabe. Mírelo en las pantallas media hora antes y llegue con tiempo, porque hay control de equipaje. Tome, sus billetes: guárdelos bien.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "taxista",
+            "target": "Buenos días. ¿Adónde vamos?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "taxista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Buenos días. Lléveme a la calle Betis, en Triana, por favor. ¿Tardamos mucho?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "taxista",
+            "target": "Con este tráfico, unos quince minutos. Déjeme la maleta, que la pongo en el maletero. ¿Es la primera vez que viene a Sevilla?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "empleada",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "taxista",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marek",
+            "target": "Sí, ¡y ya me encanta! Aquí hace sol y buen tiempo hasta en noviembre.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "empleada",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "taxista",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "empleada"
+        }
+      ],
+      "prompt": "Marek mówi: „Dzień dobry. Chciałbym bilet w obie strony do Sewilli. Jadę jutro rano i wracam w niedzielę.”. Co odpowiada Empleada?",
+      "answer": "Mañana hay un AVE a las ocho y media y otro a las nueve treinta y cinco.",
+      "answerMeaning": "Jutro jest AVE o wpół do dziewiątej i drugi o dziewiątej trzydzieści pięć.",
+      "answerBy": "empleada"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "empleada",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "taxista",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Taxista mówi: „Przy takim ruchu jakieś piętnaście minut. Proszę mi dać walizkę, włożę ją do bagażnika. Pierwszy raz jest pan w Sewilli?”. Co odpowiada Marek?",
+      "answer": "Sí, ¡y ya me encanta! Aquí hace sol y buen tiempo hasta en noviembre.",
+      "answerMeaning": "Tak, i już mi się podoba! Tu nawet w listopadzie świeci słońce i jest ładna pogoda.",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

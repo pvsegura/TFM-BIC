@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-9-holidays",
+  "objective": "Opowiadasz o planach urlopowych, mówisz, dokąd, czym i na jak długo jedziesz, i czego chciałbyś: pensar + bezokolicznik, tener ganas de, me gustaría, ir a / estar en / viajar en tren i muchísimo.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W przerwie na lunch Marek i Lucía rozmawiają o wakacjach. Lucía pierwszy raz jedzie do Polski, a Marek w tym roku zostaje w Hiszpanii.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Lucía, ¿qué vas a hacer en vacaciones?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Pienso ir a Polonia en agosto. ¡Me gustaría conocer Cracovia y Gdansk!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¡Qué bien! ¿Cuántos días vas a estar?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dos semanas. Voy a volar a Cracovia y después voy a ir en tren a Gdansk.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Buena idea. El tren es cómodo y no es muy caro. ¿Dónde vas a dormir?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "En Cracovia, en un hotel del centro; en Gdansk, en un apartamento cerca de la playa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿En la playa? El Báltico está frío, ¿eh? A unos dieciocho grados.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Uf! Entonces voy a tomar el sol, pero no voy a bañarme mucho. ¿Y tú? ¿Vas a ir a Polonia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Este año no. Tengo muchas ganas de conocer Andalucía: voy a ir a Sevilla y a Granada con unos amigos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿En agosto? ¡Va a hacer muchísimo calor! Cuarenta grados.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Ya lo sé. Por eso vamos a visitar los monumentos por la mañana y por la tarde vamos a descansar en la piscina.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Muy bien pensado. Oye, ¿qué me recomiendas en Cracovia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marek",
+            "target": "Tienes que ver el Rynek y el castillo de Wawel y probar los pierogi. ¡Y aprender a decir dziękuję!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Marek mówi: „Lucía, co będziesz robić na urlopie?”. Co odpowiada Lucía?",
+      "answer": "Pienso ir a Polonia en agosto. ¡Me gustaría conocer Cracovia y Gdansk!",
+      "answerMeaning": "Zamierzam pojechać do Polski w sierpniu. Chciałabym poznać Kraków i Gdańsk!",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Marek mówi: „Wiem. Dlatego będziemy zwiedzać zabytki rano, a po południu odpoczywać na basenie.”. Co odpowiada Lucía?",
+      "answer": "Muy bien pensado. Oye, ¿qué me recomiendas en Cracovia?",
+      "answerMeaning": "Bardzo dobrze przemyślane. Słuchaj, co mi polecasz w Krakowie?",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

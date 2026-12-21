@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-12-review",
+  "objective": "Rezerwujesz hotel, proponujesz plany i organizujesz weekend w Hiszpanii, używając wszystkiego z poziomu A1: quería reservar una habitación, ¿está incluido el desayuno?, ¿te apetece…?, ¿qué te parece si…?, ser / estar / hay / tener, gustar, ir a, tryb rozkazujący.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "recepcionista",
+      "name": "Recepcionista",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Gratulacje — to ostatnia jednostka poziomu A1. Marek przyjeżdża na weekend do Walencji, gdzie mieszka Ola.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Hotel Palmera, buenas tardes. ¿En qué puedo ayudarle?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Buenas tardes. Quería reservar una habitación individual para el fin de semana, del viernes al domingo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Un momento… Sí, tenemos una habitación exterior con balcón. Son setenta euros por noche.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Perfecto. ¿Está incluido el desayuno?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Sí, está incluido; se sirve de siete a diez y media. ¿A nombre de quién hago la reserva?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "De Marek Nowak. Nowak se escribe ene, o, uve doble, a, ka.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Muy bien, señor Nowak. ¿A qué hora va a llegar el viernes?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Llego en tren a las nueve de la noche. ¿El hotel está lejos de la estación?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "No, está muy cerca. Salga de la estación, cruce la plaza y siga todo recto cinco minutos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Marek! ¿Ya tienes hotel? Mira, te propongo un plan: el sábado por la mañana vamos al Mercado Central y luego comemos una paella en la Albufera. ¿Te apetece?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¡Me encanta la idea! ¿Y qué tiempo va a hacer?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Va a hacer sol y veinte grados. ¿Qué te parece si por la tarde vamos en bici a la Ciudad de las Artes y las Ciencias?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marek",
+            "target": "Genial. ¿Y el domingo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Playa, paseo y una horchata con fartons. Pero trae un jersey: por la noche hace fresco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¡Vale! Tengo muchas ganas de verte. ¡Hasta el viernes!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "recepcionista"
+        }
+      ],
+      "prompt": "Marek mówi: „Dzień dobry. Chciałbym zarezerwować pokój jednoosobowy na weekend, od piątku do niedzieli.”. Co odpowiada Recepcionista?",
+      "answer": "Un momento… Sí, tenemos una habitación exterior con balcón. Son setenta euros por noche.",
+      "answerMeaning": "Chwileczkę… Tak, mamy pokój od ulicy z balkonem. Kosztuje siedemdziesiąt euro za noc.",
+      "answerBy": "recepcionista"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Marek. Co mówisz?",
+      "answer": "¡Vale! Tengo muchas ganas de verte. ¡Hasta el viernes!",
+      "answerMeaning": "Dobra! Nie mogę się doczekać, żeby cię zobaczyć. Do piątku!",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

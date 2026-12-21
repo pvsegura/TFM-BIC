@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-10-interview",
+  "objective": "Przechodzisz rozmowę o pracę i mówisz, od jak dawna coś robisz: Hace dos años que vivo en Madrid, Vivo aquí desde hace dos años, Llevo tres años trabajando en turismo, Acabo de terminar un curso. Odróżniasz hace dos años (temu) od desde hace dos años (od).",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sra-moreno",
+      "name": "Sra. Moreno",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola ma rozmowę o pracę w biurze podróży, które szuka kogoś do obsługi klientów z Polski. Rozmowę prowadzi pani Moreno.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Buenos días, Aleksandra. Siéntese, por favor. Cuénteme un poco sobre usted.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Soy polaca, de Cracovia. Hace dos años que vivo en Madrid.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Habla muy bien español. ¿Desde cuándo lo estudia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Desde el instituto. Y acabo de terminar un curso de español para el turismo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Muy bien. ¿Y su experiencia profesional?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Llevo tres años trabajando en turismo. En Cracovia trabajé dos años en un hotel, y aquí trabajo desde hace un año en una agencia pequeña.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "¿Y por qué quiere cambiar de trabajo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Porque en mi agencia casi no hay clientes polacos, y yo quiero usar mis idiomas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Entiendo. Una pregunta clásica: ¿cuál es su mayor defecto?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues… soy perfeccionista.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Todo el mundo dice eso. Llevo veinte años haciendo entrevistas. Dígame uno de verdad.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale: hablo demasiado cuando estoy nerviosa. Como ahora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Eso me gusta más. Mire, hace una semana nos llamó un grupo de Varsovia y nadie aquí entendía nada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Quiere que los llame yo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Acabo de decidirlo: sí. ¿Cuándo puede empezar?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sra. Moreno mówi: „Dzień dobry, Aleksandro. Proszę usiąść. Proszę opowiedzieć trochę o sobie.”. Co odpowiada Ola?",
+      "answer": "Soy polaca, de Cracovia. Hace dos años que vivo en Madrid.",
+      "answerMeaning": "Jestem Polką, z Krakowa. Od dwóch lat mieszkam w Madrycie.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sra-moreno"
+        }
+      ],
+      "prompt": "Ola mówi: „Chce pani, żebym ja do nich zadzwoniła?”. Co odpowiada Sra. Moreno?",
+      "answer": "Acabo de decidirlo: sí. ¿Cuándo puede empezar?",
+      "answerMeaning": "Właśnie zdecydowałam: tak. Kiedy może pani zacząć?",
+      "answerBy": "sra-moreno"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

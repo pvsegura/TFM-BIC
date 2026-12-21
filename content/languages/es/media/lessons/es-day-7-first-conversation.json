@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-7-first-conversation",
+  "objective": "Łączysz cały tydzień w jednej prowadzonej rozmowie — powitanie, przedstawienie się, pytania, zamówienie i pożegnanie — i sprawdzasz pięć typowych błędów.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "agnieszka",
+      "name": "Agnieszka",
+      "look": "woman-c",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "agnieszka",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Dziś składasz cały tydzień w jedną rozmowę. Agnieszka z Poznania jest na wakacjach w Walencji. Siedzi na tarasie baru, kiedy podchodzi do niej Javier.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Hola! ¿Está libre esta silla?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Sí, claro. Siéntate.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Gracias. Me llamo Javier. ¿Y tú?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Soy Agnieszka. Soy de Polonia, de Poznań.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "agnieszka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Qué bien! ¿Estás de vacaciones?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Sí, estoy aquí una semana. Quiero aprender español.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "agnieszka",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Pues hablas muy bien. ¿A qué te dedicas?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Soy diseñadora. ¿Y tú?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Soy profesor. ¿Quieres tomar algo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Sí, un café con leche, por favor.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "agnieszka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Perfecto. Encantado, Agnieszka.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Encantada. ¡Hasta luego!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "agnieszka",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "agnieszka"
+        }
+      ],
+      "prompt": "Javier mówi: „Cześć! Czy to krzesło jest wolne?”. Co odpowiada Agnieszka?",
+      "answer": "Sí, claro. Siéntate.",
+      "answerMeaning": "Tak, oczywiście. Usiądź.",
+      "answerBy": "agnieszka"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "agnieszka",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "agnieszka"
+        }
+      ],
+      "prompt": "Javier mówi: „Świetnie. Miło mi, Agnieszko.”. Co odpowiada Agnieszka?",
+      "answer": "Encantada. ¡Hasta luego!",
+      "answerMeaning": "Miło mi. Na razie!",
+      "answerBy": "agnieszka"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

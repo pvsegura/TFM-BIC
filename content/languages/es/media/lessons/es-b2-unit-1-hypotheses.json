@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-1-hypotheses",
+  "objective": "Pierwsza lekcja B2: wyobrażasz sobie sytuacje mało prawdopodobne i nierealne (si tuviera…, si fuera…, si pudiera…). Poznajesz pretérito imperfecto de subjuntivo i odróżniasz si me llaman (realne) od si me llamaran (wyobrażone).",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Niedziela po obiedzie u Marty w Madrycie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Venga, otra tarjeta. Piotr, te toca: «¿Qué harías si pudieras hablar cualquier idioma perfectamente?».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Fácil: japonés. Si hablara japonés, me iría un año a Tokio a trabajar en un restaurante.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿En un restaurante? Si yo pudiera vivir en Tokio, no trabajaría: me pasaría el día paseando.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Ya, ¿y con qué dinero? Ahora tú, Ola: «Si fueras alcaldesa de tu ciudad durante un día, ¿qué cambiarías?».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Si fuera alcaldesa de Cracovia, cerraría el centro a los coches y pondría muchos más bancos en los parques.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Más bancos? Si tú mandaras, la ciudad estaría llena de gente tomando el sol.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "No estaría mal. Bueno, ahora una pregunta de verdad, sin tarjeta: Ola, ¿qué vas a hacer con la oferta de Valencia?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Todavía no lo sé. Si me ofrecen un buen sueldo, lo acepto. Pero si aceptara, tendría que dejar el piso… y a vosotros.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Mujer, Valencia está a menos de dos horas en tren. Si te fueras, iríamos a verte cada mes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Y si no te gustara, siempre podrías volver. Yo que tú, iría a la entrevista y luego decidiría.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tenéis razón. Si me llaman mañana, les digo que sí a la entrevista.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¡Así me gusta! Y si te dan el trabajo, nos invitas a una paella.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Marta mówi: „No dalej, następna karta. Piotr, twoja kolej: Co byś zrobił, gdybyś mógł mówić perfekcyjnie w dowolnym języku?.”. Co odpowiada Piotr?",
+      "answer": "Fácil: japonés. Si hablara japonés, me iría un año a Tokio a trabajar en un restaurante.",
+      "answerMeaning": "Łatwe: japoński. Gdybym mówił po japońsku, pojechałbym na rok do Tokio pracować w restauracji.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Ola mówi: „Macie rację. Jeśli jutro zadzwonią, powiem im, że przyjdę na rozmowę.”. Co odpowiada Piotr?",
+      "answer": "¡Así me gusta! Y si te dan el trabajo, nos invitas a una paella.",
+      "answerMeaning": "I tak trzymaj! A jeśli dostaniesz tę pracę, stawiasz nam paellę.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

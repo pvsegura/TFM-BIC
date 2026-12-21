@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-4-reactions",
+  "objective": "Opowiadasz o nagłych reakcjach i o tym, co o mało się nie stało: me eché a reír, rompió a llorar, estuve a punto de irme, le ha dado por correr. Mówisz o tym, co masz już gotowe: tengo preparadas las preguntas, tengo entendido que…, lo dejé dicho.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marta właśnie wyszła z rozmowy kwalifikacyjnej w firmie Oli. Spotykają się w kawiarni naprzeciwko. Marta jest jeszcze zdenerwowana i opowiada wszystko po kolei.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Cuéntamelo todo! ¿Qué tal ha ido?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Ay, no sé ni por dónde empezar. Para empezar, estuve a punto de llegar tarde: el autobús se averió en mitad de la avenida.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡No me digas! ¿Y qué hiciste?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Me eché a correr. Llegué sudando, pero a la hora. Menos mal que tenía preparadas las respuestas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y la entrevista? ¿Te tocó con Andrés o con la directora?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Con los dos. Al principio me puse tan nerviosa que me puse a hablar en inglés sin darme cuenta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué dices! ¿Y ellos?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Andrés se echó a reír y me dijo: «Tranquila, aquí todos hablamos raro». A partir de ahí, todo fue mejor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es muy majo. Tengo entendido que también fue él quien te eligió del montón de currículos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Pues casi la fastidio. Cuando me preguntaron por qué Valencia, estuve a punto de decir «por el mar y por la paella».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Ja, ja! ¿Y qué dijiste al final?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "La verdad: que me apetece un cambio y que mi mejor amiga trabaja aquí. La directora rompió a reír.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buena señal. Por cierto, ¿les dejaste dicho cuándo puedes empezar?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Sí, lo dejé dicho y escrito. Ahora solo me queda esperar. ¡Y ya me ha dado por mirar pisos en Ruzafa!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „Ach, nie wiem nawet, od czego zacząć. Na początek o mało się nie spóźniłam: autobus zepsuł się w połowie alei.”. Co odpowiada Ola?",
+      "answer": "¡No me digas! ¿Y qué hiciste?",
+      "answerMeaning": "Nie mów! I co zrobiłaś?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „Prawdę: że mam ochotę na zmianę i że moja najlepsza przyjaciółka tu pracuje. Dyrektorka parsknęła śmiechem.”. Co odpowiada Ola?",
+      "answer": "Buena señal. Por cierto, ¿les dejaste dicho cuándo puedes empezar?",
+      "answerMeaning": "Dobry znak. A właśnie, zostawiłaś im informację, kiedy możesz zacząć?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

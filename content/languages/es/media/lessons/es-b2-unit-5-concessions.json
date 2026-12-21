@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-5-concessions",
+  "objective": "Mówisz „mimo że” na różne sposoby: aunque está nublado (wiem, że jest pochmurno) i aunque llueva (nawet jeśli będzie padać), aunque fuera millonaria (nawet gdybym była). Dodajesz a pesar de, a pesar de que i aun así. Planujesz długi weekend w Walencji.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marta dostała pracę i już mieszka w Walencji. Z Olą i Nurią planują wycieczkę nad Albuferę na długi weekend majowy. Prognoza nie jest dobra.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Chicas, he visto la previsión para el sábado: lluvia por la mañana.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¿Y qué? Aunque llueva, yo voy a la Albufera. Llevo un mes en Valencia y todavía no la he visto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Yo también. Aunque está nublado desde el jueves, dicen que por la tarde saldrá el sol.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Vale, pero a pesar de la lluvia hay que reservar el restaurante. En puente de mayo se llena todo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¿Comemos paella en El Palmar? Aunque sea un poco cara, quiero probar la auténtica.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Claro. Y ojo: la de verdad lleva pollo, conejo y judías verdes. Aunque te digan otra cosa, nada de chorizo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Ja, ja! A pesar de que vivo aquí, todavía no me atrevo a opinar sobre la paella.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Haces bien. Y después, paseo en barca por el lago. Aunque haga viento, me apetece muchísimo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Lo malo es que solo tengo coche hasta las seis. Mi hermano lo necesita el sábado por la noche.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No pasa nada. Hay autobús. Es un poco lento; aun así, se llega bien.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Pues decidido. Y si llueve todo el día, nos quedamos en el restaurante. Aunque fuera millonaria, no encontraría mejor plan.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Esa es la actitud. ¡Bienvenida a Valencia, Marta!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „No i co? Nawet jeśli będzie padać, ja jadę nad Albuferę. Jestem w Walencji od miesiąca i jeszcze jej nie widziałam.”. Co odpowiada Ola?",
+      "answer": "Yo también. Aunque está nublado desde el jueves, dicen que por la tarde saldrá el sol.",
+      "answerMeaning": "Ja też. Chociaż od czwartku jest pochmurno, mówią, że po południu wyjdzie słońce.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "nuria"
+        }
+      ],
+      "prompt": "Marta mówi: „No to postanowione. A jeśli będzie padać cały dzień, zostaniemy w restauracji. Nawet gdybym była milionerką, nie znalazłabym lepszego planu.”. Co odpowiada Nuria?",
+      "answer": "Esa es la actitud. ¡Bienvenida a Valencia, Marta!",
+      "answerMeaning": "I o to chodzi. Witaj w Walencji, Marto!",
+      "answerBy": "nuria"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

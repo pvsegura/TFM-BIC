@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-11-complaints",
+  "objective": "Grzecznie składasz skargę w restauracji: llevamos cuarenta minutos esperando, he pedido merluza, no salmón, la sopa está fría, está demasiado salada, no hay bastante pan, creo que hay un error en la cuenta — demasiado, bastante, estar + przymiotnik i grzeczne formuły skargi.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "camarero",
+      "name": "Camarero",
+      "look": "barista",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "camarero",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piątkowy wieczór. Ola i Piotr próbują nowej restauracji w centrum Walencji, ale prawie nic nie idzie dobrze.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Llevamos cuarenta minutos esperando. ¿Llamamos al camarero?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí. ¡Perdone! Disculpe, ¿falta mucho para nuestros platos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Lo siento, hoy tenemos demasiados clientes. Ahora mismo salen.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Aquí tienen: la sopa de pescado y el salmón.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Perdone, pero yo he pedido merluza, no salmón.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "¡Uy, perdone! Es verdad. Se lo cambio enseguida.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "camarero",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y la sopa está fría. ¿Me la puede calentar, por favor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Claro, disculpe. Ahora se la traigo bien caliente.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "La merluza está buena, pero está demasiado salada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y no hay bastante pan para los dos: ¡solo nos han traído dos trocitos!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Bueno, no pasa nada. La sopa ahora está bastante buena, ¿no?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, está rica. Pero el servicio es demasiado lento.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "camarero",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Mira la cuenta: nos han cobrado tres aguas y solo hemos tomado una.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perdone, creo que hay un error en la cuenta. Solo hemos pedido un agua.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Tiene razón, lo siento mucho. Y por las molestias, el postre lo invita la casa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¡Muchas gracias! Así da gusto.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Al final no ha estado tan mal. Pero en la reseña voy a poner tres estrellas, no cinco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "camarero",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Piotr mówi: „Czekamy już czterdzieści minut. Zawołamy kelnera?”. Co odpowiada Ola?",
+      "answer": "Sí. ¡Perdone! Disculpe, ¿falta mucho para nuestros platos?",
+      "answerMeaning": "Tak. Przepraszam! Przepraszam, czy długo jeszcze na nasze dania?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "camarero",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Piotr mówi: „Dziękujemy bardzo! Tak to miło.”. Co odpowiada Ola?",
+      "answer": "Al final no ha estado tan mal. Pero en la reseña voy a poner tres estrellas, no cinco.",
+      "answerMeaning": "W końcu nie było tak źle. Ale w recenzji dam trzy gwiazdki, nie pięć.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

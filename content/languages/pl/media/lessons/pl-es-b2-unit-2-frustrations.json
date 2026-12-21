@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b2-unit-2-frustrations",
+  "objective": "Cuentas qué te molestaba, qué te sorprendía y qué esperabas: denerwowało mnie, że nikt się nie uśmiechał; chciałam, żeby mnie rozumieli; nie sądziłam, żeby to było możliwe; mówiłam wolno, żeby mnie zrozumieli. Distingues że (un hecho) de żeby (un deseo, un fin, una duda).",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Lucía hace cajas antes de mudarse a Varsovia. Tomek la ayuda y encuentra un cuaderno de sus primeras semanas en Cracovia. Recuerdan qué le molestaba y qué le sorprendía.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "A to co? „Słowa, których nie rozumiem”. To twój zeszyt z pierwszego miesiąca!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Ale wstyd! Na początku wszystko zapisywałam. Przerażało mnie, że w polskim jest tyle końcówek.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "A czego się spodziewałaś? Siedem przypadków to nie żart.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Myślałam, że po kursie będę wszystko rozumieć. A w tramwaju ludzie mówili zupełnie inaczej niż w podręczniku.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "No tak, nikt nie mówi „Czy mogłaby pani łaskawie…” na przystanku.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "I denerwowało mnie, że nikt się nie uśmiechał. Myślałam, że wszyscy są na mnie źli.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Bo u nas nie uśmiechamy się do obcych. To nie znaczy, że jesteśmy niemili.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Teraz to wiem. Wtedy mówiłam bardzo wolno, żeby mnie zrozumieli. A wy odpowiadaliście mi po angielsku!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Robiliśmy to, żeby ci pomóc.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Wiem, ale ja chciałam, żebyście mówili do mnie po polsku. Tylko o to prosiłam.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "A teraz? Dalej cię to denerwuje?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Teraz mnie to śmieszy. Szczerze mówiąc, nie sądziłam, żebym kiedyś poczuła się tu jak w domu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "No to teraz zaczynasz od nowa. Ale w Warszawie zeszyt już ci się nie przyda.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Nie byłabym taka pewna. Słyszałam, że tam mówią jeszcze szybciej!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomek"
+        }
+      ],
+      "prompt": "Lucía dice: «¡Qué vergüenza! Al principio lo apuntaba todo. Me agobiaba que el polaco tuviera tantas terminaciones.». ¿Qué contesta Tomek?",
+      "answer": "A czego się spodziewałaś? Siedem przypadków to nie żart.",
+      "answerMeaning": "¿Y qué esperabas? Siete casos no son broma.",
+      "answerBy": "tomek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Tomek dice: «Pues ahora te toca empezar otra vez. Pero en Varsovia el cuaderno ya no te servirá.». ¿Qué contesta Lucía?",
+      "answer": "Nie byłabym taka pewna. Słyszałam, że tam mówią jeszcze szybciej!",
+      "answerMeaning": "Yo no estaría tan segura. ¡He oído que allí hablan todavía más rápido!",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-1-alphabet",
+  "objective": "Witasz się, mówisz, jak się nazywasz, pytasz o imię, literujesz nazwisko i adres e-mail.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "recepcionista",
+      "name": "Recepcionista",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "pawe",
+      "name": "Paweł",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "¡Hola, buenos días!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Buenos días. Quiero apuntarme al curso de español.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Muy bien. ¿Cómo se llama usted?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Me llamo Paweł. Paweł Wójcik.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pawe"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Perdone, ¿cómo se escribe su apellido?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Uve doble, o con acento, jota, ce, i, ka.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Gracias. ¿Y su correo electrónico?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Pawel punto wojcik arroba correo punto pl.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Perfecto. Encantada, Paweł. Yo soy Elena.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Mucho gusto, Elena.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pawe"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pawe"
+        }
+      ],
+      "prompt": "Recepcionista mówi: „Dzień dobry!”. Co odpowiada Paweł?",
+      "answer": "Buenos días. Quiero apuntarme al curso de español.",
+      "answerMeaning": "Dzień dobry. Chcę zapisać się na kurs hiszpańskiego.",
+      "answerBy": "pawe"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pawe"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Paweł. Co mówisz?",
+      "answer": "Mucho gusto, Elena.",
+      "answerMeaning": "Bardzo mi miło, Eleno.",
+      "answerBy": "pawe"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-7-shopping",
+  "objective": "Kupujesz ubrania: pytasz o kolor, rozmiar i cenę, przymierzasz i mówisz, jak leży: este, ese, aquel, kolory, me queda grande, lo / la / los / las i liczby do tysiąca.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "dependienta",
+      "name": "Dependienta",
+      "look": "shopkeeper",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependienta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola, Polka mieszkająca w Walencji, idzie na wesele koleżanki z pracy i szuka sukienki. Wchodzi do sklepu z ubraniami.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Hola, buenas tardes. ¿Te puedo ayudar?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "dependienta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, gracias. Busco un vestido para una boda.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "¿De qué color lo buscas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Azul o verde. Nada negro: es una boda de día.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Mira, tenemos este vestido azul y aquel verde de allí, al lado de la ventana.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Me gusta mucho ese azul. ¿Lo tienes en la talla treinta y ocho?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependienta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Sí, aquí está. Los probadores están al fondo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dependienta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "¿Qué tal te queda?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Me queda un poco grande. ¿Tienes una talla menos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Sí, la treinta y seis. Toma… ¿Y ahora?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dependienta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Perfecto! Me queda muy bien. ¿Cuánto cuesta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Ochenta euros, pero hoy tiene un veinte por ciento de descuento: sesenta y cuatro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependienta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Genial! Me lo llevo. ¿Puedo pagar con tarjeta?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Claro. ¿Quieres una bolsa? Cuesta diez céntimos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No, gracias, tengo una.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependienta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Dependienta mówi: „Dzień dobry. Mogę ci pomóc?”. Co odpowiada Ola?",
+      "answer": "Sí, gracias. Busco un vestido para una boda.",
+      "answerMeaning": "Tak, dziękuję. Szukam sukienki na wesele.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependienta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Dependienta mówi: „Jasne. Chcesz torbę? Kosztuje dziesięć centów.”. Co odpowiada Ola?",
+      "answer": "No, gracias, tengo una.",
+      "answerMeaning": "Nie, dziękuję, mam swoją.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

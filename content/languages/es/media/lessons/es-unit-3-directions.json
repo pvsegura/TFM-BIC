@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-3-directions",
+  "objective": "Pytasz o drogę i ją wyjaśniasz, podajesz adres z numerem i piętrem, opisujesz miasto przymiotnikami z ser i estar.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ania",
+      "name": "Ania",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ania przyjeżdża do Madrytu i dzwoni do Carlosa, u którego wynajmuje pokój.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Dígame?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "Hola, Carlos, soy Ania. Estoy en la salida del metro, en la plaza de Lavapiés.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¡Perfecto! Estás muy cerca. ¿Ves una farmacia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "Sí, a la derecha.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ania"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Pues sigues todo recto por esa calle y tomas la segunda a la izquierda.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "Vale. ¿Y luego?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Es la calle del Olivar. Mi casa es el número quince, enfrente de un bar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "¿Qué piso es?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Tercero B. Llama al timbre y te abro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "Genial, llego en cinco minutos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ania"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ania"
+        }
+      ],
+      "prompt": "Carlos mówi: „Słucham?”. Co odpowiada Ania?",
+      "answer": "Hola, Carlos, soy Ania. Estoy en la salida del metro, en la plaza de Lavapiés.",
+      "answerMeaning": "Cześć, Carlos, tu Ania. Jestem przy wyjściu z metra, na placu Lavapiés.",
+      "answerBy": "ania"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ania"
+        }
+      ],
+      "prompt": "Carlos mówi: „Trzecie piętro, drzwi B. Zadzwoń domofonem, to ci otworzę.”. Co odpowiada Ania?",
+      "answer": "Genial, llego en cinco minutos.",
+      "answerMeaning": "Super, będę za pięć minut.",
+      "answerBy": "ania"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

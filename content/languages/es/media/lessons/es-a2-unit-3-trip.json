@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-3-trip",
+  "objective": "Opowiadasz o podróży dzień po dniu i oceniasz ją: el primer día fuimos…, al día siguiente…, después de comer…, lo mejor fue…, me encantaron los pintxos — łączniki opowieści, después de / antes de + bezokolicznik, oceny w przeszłości i powtórka jednostek 1–3.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Hola, viajera! ¿Qué tal el puente?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Increíble! He estado con Marta en el País Vasco: en Bilbao y en San Sebastián.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué envidia! ¡Cuenta, cuenta!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El sábado fuimos en avión a Bilbao. El primer día visitamos el Museo Guggenheim. Por fuera es espectacular.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Y por dentro?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Bueno… el arte moderno no es para mí. Pero después de la visita comimos en el casco viejo y fue genial.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Al día siguiente tomamos un autobús a San Sebastián. Paseamos por la playa de La Concha y por la noche salimos de pintxos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Y qué tal los pintxos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Me encantaron! Probamos unos diez diferentes. Lo mejor fue la tortilla de bacalao.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Y lo peor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "La lluvia. Llovió los tres días. Y el último día, antes de volver, Marta perdió el móvil en el autobús.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡No me digas! ¿Y apareció?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, al final llamamos a la compañía de autobuses y recuperamos el móvil. ¡Qué suerte!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Pues para mí es el viaje perfecto. ¿Vais a volver?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Claro! Pero la próxima vez, en verano y con paraguas nuevo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „Cześć, podróżniczko! Jak długi weekend?”. Co odpowiada Ola?",
+      "answer": "¡Increíble! He estado con Marta en el País Vasco: en Bilbao y en San Sebastián.",
+      "answerMeaning": "Niesamowicie! Byłam z Martą w Kraju Basków: w Bilbao i w San Sebastián.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „No to dla mnie podróż idealna. Pojedziecie tam jeszcze raz?”. Co odpowiada Ola?",
+      "answer": "¡Claro! Pero la próxima vez, en verano y con paraguas nuevo.",
+      "answerMeaning": "Jasne! Ale następnym razem latem i z nowym parasolem.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

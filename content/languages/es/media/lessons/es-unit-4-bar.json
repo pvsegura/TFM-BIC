@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-4-bar",
+  "objective": "Zamawiasz kawę, napoje i tapas, pytasz o cenę i płacisz kartą albo gotówką.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "camarero",
+      "name": "Camarero",
+      "look": "barista",
+      "voice": "m2"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Sobota, godzina 13:00. Marek i jego hiszpańska koleżanka Lucía wchodzą do baru na przekąskę przed obiadem.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Hola, buenas. ¿Qué os pongo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Para mí, una caña, por favor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Y yo quería un vino tinto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Muy bien. ¿Algo para comer?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Sí. ¿Nos pone una ración de patatas bravas y unas croquetas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Qué es la tortilla de patatas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Es una tortilla con huevos, patata y cebolla. Está muy buena.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Entonces, un pincho de tortilla también.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Nos cobras, por favor? ¿Cuánto es?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Son quince euros con cincuenta. ¿Con tarjeta o en efectivo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Con tarjeta. Y quédate con el cambio… ¡ah, no, que pago con tarjeta!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Camarero mówi: „Dzień dobry. Co podać?”. Co odpowiada Lucía?",
+      "answer": "Para mí, una caña, por favor.",
+      "answerMeaning": "Dla mnie małe piwo, poproszę.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Camarero mówi: „Piętnaście euro pięćdziesiąt. Kartą czy gotówką?”. Co odpowiada Marek?",
+      "answer": "Con tarjeta. Y quédate con el cambio… ¡ah, no, que pago con tarjeta!",
+      "answerMeaning": "Kartą. I proszę zatrzymać resztę… a nie, przecież kartą!",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

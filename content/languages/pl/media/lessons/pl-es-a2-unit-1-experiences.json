@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-a2-unit-1-experiences",
+  "objective": "Preguntas y cuentas lo que ya has hecho en la vida y lo que todavía no: byłeś kiedyś w…?, byłem / byłam, jadłem, widziałam, nigdy nie, raz, kilka razy, jeszcze nigdy — el pasado polaco y su concordancia con el género.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Javier, el madrileño que vive en Varsovia, cena en casa de su compañera Kasia. También está Tomek. Después del postre, Kasia propone un juego: cada uno pregunta a otro si alguna vez en la vida ha hecho algo.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Gramy w „Czy kiedyś…?”. Ja zaczynam. Javier, byłeś kiedyś w polskich górach?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Tak, byłem dwa razy w Zakopanem. Widziałem Morskie Oko i bardzo mi się podobało.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Tomek, a ty byłeś kiedyś w Hiszpanii?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Nie, nigdy nie byłem w Hiszpanii, ale jadłem paellę w hiszpańskiej restauracji tutaj, w Warszawie.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "I smakowała ci?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Bardzo! Kasia, teraz ty. Robiłaś kiedyś coś niebezpiecznego?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No tak. Raz skakałam ze spadochronem… i nigdy więcej!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ale jesteś odważna! Tomek, pisałeś kiedyś wiersz?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Nie, jeszcze nigdy. Pisałem dużo maili w pracy, ale wierszy nigdy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Javier, widziałeś kiedyś na żywo kogoś sławnego?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Raz widziałem na lotnisku w Madrycie bardzo sławnego aktora, ale nic nie powiedziałem. Ale wstyd!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Szkoda! Ostatnie pytanie: kto nigdy nie morsował?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Ja. Nigdy nie morsowałem. Za zimno!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Serio? A ja morsuję co niedzielę! W styczniu idziesz ze mną.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Kasia dice: «¿Jugamos a ¿Alguna vez…?? Empiezo yo. Javier, ¿has estado alguna vez en las montañas polacas?». ¿Qué contesta Javier?",
+      "answer": "Tak, byłem dwa razy w Zakopanem. Widziałem Morskie Oko i bardzo mi się podobało.",
+      "answerMeaning": "Sí, he estado dos veces en Zakopane. He visto el Morskie Oko y me ha encantado.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Tomek dice: «Yo. Nunca me he bañado en agua helada. ¡Hace demasiado frío!». ¿Qué contesta Kasia?",
+      "answer": "Serio? A ja morsuję co niedzielę! W styczniu idziesz ze mną.",
+      "answerMeaning": "¿En serio? ¡Pues yo me baño cada domingo! En enero vienes conmigo.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

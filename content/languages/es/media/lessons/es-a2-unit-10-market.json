@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-10-market",
+  "objective": "Sprawdzasz, co zostało w lodówce, piszesz listę zakupów i kupujesz na targu: queda poca leche, no queda ninguna cerveza, una caja de cervezas, cuarto y mitad de jamón, uno semicurado, ¿algo más? — quedar, algún / ningún, uno / una zamiast rzeczownika i opakowania.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "senora",
+      "name": "Señora",
+      "look": "woman-d",
+      "voice": "f1"
+    },
+    {
+      "id": "vendedor",
+      "name": "Vendedor",
+      "look": "shopkeeper",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vendedor",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Sobota rano. Wieczorem Ola i Piotr urządzają w domu urodziny Marty. Najpierw sprawdzają, co zostało w lodówce, a potem idą na targ do stoiska z wędlinami i serami.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Esta noche vienen ocho personas al cumpleaños de Marta. ¿Qué queda en la nevera?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "A ver… Queda poca leche, quedan dos huevos y no queda nada de queso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y cerveza? ¿Hay alguna?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "No, no queda ninguna. Y tampoco tenemos pan.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale, apunta: dos barras de pan, un cartón de huevos, una caja de cervezas y un trozo de queso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Y algo para picar?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vendedor",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Jamón y aceitunas. Eso lo compramos en el mercado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. ¿Quién es el último?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "Yo, guapa. Después de mí vas tú.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vendedor",
+            "target": "¡Siguiente! ¿Qué os pongo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vendedor"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Póngame cuarto y mitad de jamón serrano, por favor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vendedor",
+            "target": "¿Os lo corto en lonchas finas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vendedor",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Sí, muy finas. ¿Y tiene queso manchego?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vendedor",
+            "target": "Claro. ¿Cuál queréis, uno curado o uno semicurado?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Uno semicurado. Un trozo de medio kilo, más o menos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vendedor",
+            "target": "Este pesa seiscientos gramos. ¿Os vale?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vendedor"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, perfecto. ¿Tiene también aceitunas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vendedor",
+            "target": "Hoy no me queda ninguna, lo siento. Mirad en el puesto de enfrente. ¿Algo más?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vendedor",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "No, nada más. ¿Cuánto es?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vendedor",
+            "target": "Son dieciocho con treinta. ¿Queréis bolsa? Son diez céntimos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "No, gracias, traemos la nuestra.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vendedor",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Ola mówi: „Wieczorem przychodzi osiem osób na urodziny Marty. Co zostało w lodówce?”. Co odpowiada Piotr?",
+      "answer": "A ver… Queda poca leche, quedan dos huevos y no queda nada de queso.",
+      "answerMeaning": "Zobaczmy… Zostało mało mleka, zostały dwa jajka i nie ma już wcale sera.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vendedor",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Vendedor mówi: „Osiemnaście trzydzieści. Chcecie torbę? Kosztuje dziesięć centów.”. Co odpowiada Piotr?",
+      "answer": "No, gracias, traemos la nuestra.",
+      "answerMeaning": "Nie, dziękujemy, mamy swoją.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b1-unit-5-opinions",
+  "objective": "Dices lo que piensas, estás de acuerdo o no: uważam, że…, nie sądzę, żeby…, to prawda, że…, ale…, masz rację, nie masz racji, to zależy. Y hablas de grupos de personas: Polacy są zmęczeni, Hiszpanie są mili.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "magda",
+      "name": "Magda",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "magda",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "En un bar de Varsovia, la tele vuelve a hablar del cambio de hora: dos veces al año, los relojes se adelantan o se atrasan una hora. Kasia, Tomek, Javier y Magda empiezan a discutir enseguida.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Słyszeliście? Znowu mówią o tym, żeby zlikwidować zmianę czasu.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "magda",
+            "target": "Najwyższy czas. Uważam, że przestawianie zegarków dwa razy w roku to absurd.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Dlaczego? W Hiszpanii latem jest jasno do dziesiątej wieczorem. To wspaniałe!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Ale my nie jesteśmy w Hiszpanii. W grudniu o wpół do czwartej jest już ciemno.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Właśnie. Wydaje mi się, że Polacy są zimą po prostu zmęczeni.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "magda",
+            "target": "Nie sądzę, żeby to była wina zegarka. Jesteśmy zmęczeni, bo oglądamy seriale do pierwszej.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "magda",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "W tym masz rację.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "To prawda, że oglądamy dużo seriali, ale prawdą jest też, że po zmianie czasu wszyscy źle śpią.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "No właśnie. I dziwne, że Unia od lat o tym mówi i nic się nie zmienia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Nie zgadzam się z wami. Hiszpanie są przyzwyczajeni i nikt nie narzeka.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Hiszpanie narzekają na wszystko!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "magda",
+            "target": "A ty, Tomek, co o tym myślisz? Czas letni czy zimowy?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "magda",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "To zależy. Jeśli zmiana czasu oznacza, że bar wcześniej zamykają, to się nie zgadzam.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "O nie! Która godzina? Uciekł nam ostatni tramwaj!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Nie sądzę, żeby tramwaj na kogoś czekał, ani latem, ani zimą.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "magda",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "magda"
+        }
+      ],
+      "prompt": "Tomek dice: «¿Lo habéis oído? Otra vez hablan de quitar el cambio de hora.». ¿Qué contesta Magda?",
+      "answer": "Najwyższy czas. Uważam, że przestawianie zegarków dwa razy w roku to absurd.",
+      "answerMeaning": "Ya era hora. Creo que cambiar los relojes dos veces al año es absurdo.",
+      "answerBy": "magda"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "magda",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Javier dice: «¡Oh, no! ¿Qué hora es? ¡Se nos ha escapado el último tranvía!». ¿Qué contesta Kasia?",
+      "answer": "Nie sądzę, żeby tramwaj na kogoś czekał, ani latem, ani zimą.",
+      "answerMeaning": "No creo que el tranvía espere a nadie, ni en verano ni en invierno.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

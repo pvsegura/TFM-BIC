@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-unit-5-my-day",
+  "objective": "Cuentas cómo es tu día, preguntas y dices la hora y a qué hora haces cada cosa, y con qué frecuencia: która jest godzina?, o której?, o ósmej, wpół do dziewiątej, verbos con się, zawsze, często, nigdy nie.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Javier bosteza en la oficina. Kasia le pregunta qué le pasa y comparan sus rutinas: la española y la polaca.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Javier, jesteś zmęczony?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Trochę. Codziennie wstaję o szóstej.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "O szóstej? Dlaczego tak wcześnie?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Rano biegam w parku. Potem biorę prysznic, jem śniadanie i o ósmej jadę do pracy.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "A ja wstaję o wpół do ósmej i nigdy nie jem śniadania w domu. Kupuję kanapkę po drodze.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "W Hiszpanii jemy obiad o czternastej albo o piętnastej. O której jecie obiad tutaj?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "W pracy zwykle jem coś małego o dwunastej. Prawdziwy obiad jem w domu, o piątej.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "O piątej? Dla mnie to już podwieczorek!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "A o której kładziesz się spać?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Zwykle o północy. W Hiszpanii to normalne.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No widzisz, dlatego jesteś zmęczony! Ja zawsze kładę się o dwudziestej drugiej trzydzieści.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Może masz rację. Od jutra: o dziesiątej do łóżka!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Kasia dice: «Javier, ¿estás cansado?». ¿Qué contesta Javier?",
+      "answer": "Trochę. Codziennie wstaję o szóstej.",
+      "answerMeaning": "Un poco. Todos los días me levanto a las seis.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Kasia dice: «¿Lo ves? ¡Por eso estás cansado! Yo siempre me acuesto a las diez y media de la noche.». ¿Qué contesta Javier?",
+      "answer": "Może masz rację. Od jutra: o dziesiątej do łóżka!",
+      "answerMeaning": "Quizá tengas razón. Desde mañana: ¡a las diez, a la cama!",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

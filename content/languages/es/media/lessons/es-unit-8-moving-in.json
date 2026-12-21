@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-8-moving-in",
+  "objective": "Opowiadasz, co teraz robisz, opisujesz mieszkanie i współlokatora i mówisz, jak się czujesz: estar + gerundio, ser czy estar, przymiotniki, które zmieniają znaczenie, i wykrzyknienia ¡Qué…!",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marek wynajął mieszkanie z Pablem, współlokatorem z Grenady. Jest w trakcie przeprowadzki, gdy dzwoni do niego Lucía, koleżanka z pracy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Hola, Marek! ¿Qué tal la mudanza? ¿Qué estás haciendo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¡Hola! Estoy montando una estantería. ¡Es muy difícil!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Ja, ja! Enséñame el piso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Mira, este es el salón. Es pequeño, pero es muy luminoso. Ahora está muy desordenado: hay cajas por todas partes.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Qué bonito! ¿Y esa puerta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Es mi dormitorio. La cama ya está montada, pero el armario todavía está vacío.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Y tu compañero de piso? ¿Está en casa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Sí, Pablo está en la cocina. Está haciendo una tortilla para los dos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Qué suerte! ¿Cómo es Pablo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Es muy simpático y muy ordenado. Es de Granada y es enfermero. Hoy está un poco cansado porque trabaja de noche.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Y tú cómo estás? ¿Contento?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Estoy cansado, pero muy contento. El barrio es tranquilo y está cerca del trabajo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Genial! Oye, ¿necesitas ayuda el sábado?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¡Sí, por favor! El sábado pintamos el salón. ¡Trae ropa vieja!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Lucía mówi: „Cześć, Marek! Jak przeprowadzka? Co robisz?”. Co odpowiada Marek?",
+      "answer": "¡Hola! Estoy montando una estantería. ¡Es muy difícil!",
+      "answerMeaning": "Cześć! Skręcam regał. To bardzo trudne!",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Lucía mówi: „Super! Słuchaj, potrzebujesz pomocy w sobotę?”. Co odpowiada Marek?",
+      "answer": "¡Sí, por favor! El sábado pintamos el salón. ¡Trae ropa vieja!",
+      "answerMeaning": "Tak, proszę! W sobotę malujemy salon. Przynieś stare ubranie!",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

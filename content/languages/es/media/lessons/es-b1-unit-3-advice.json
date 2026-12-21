@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-3-advice",
+  "objective": "Doradzasz znajomym i odpowiadasz na rady: te recomiendo que te tomes una tila, es mejor que dejes el café, lo mejor es que salgas a andar. Wybierasz między radą ogólną (es importante dormir) a radą dla konkretnej osoby (es importante que duermas).",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piotr od tygodnia prawie nie śpi. Siedzi na kanapie u Oli, a Ola i Javier prześcigają się w radach.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Piotr, tienes muy mala cara. ¿Qué te pasa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Llevo una semana sin dormir. Me acuesto a las doce y a las cuatro sigo mirando el techo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Te recomiendo que te tomes una tila antes de acostarte.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Una tila? Es mejor que deje el café. ¿Cuántos tomas al día, Piotr?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Cuatro. O cinco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Cinco! Es importante que no tomes café después de comer.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "A mí me funciona el deporte. Te aconsejo que salgas a correr por la noche.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Por la noche? ¡Pero si eso te despierta! Es mejor hacer deporte por la mañana.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Por la mañana no puedo ni abrir los ojos…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Mi abuela siempre decía: «Cuenta ovejas».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Ya lo he intentado. Llegué a dos mil trescientas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo mejor es que dejes el móvil fuera de la habitación. La luz de la pantalla no ayuda.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Y te sugiero que leas algo aburrido. Yo leo las instrucciones de la lavadora.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Si no mejora, conviene que vaya al médico, ¿no crees?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Sí. Y es necesario que tenga un horario: hay que acostarse siempre a la misma hora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Piotr, ¿tú qué opinas?… ¿Piotr?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Se ha dormido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues ya sabemos qué funciona: ¡nuestros consejos son aburridísimos!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Ola mówi: „Piotr, bardzo źle wyglądasz. Co ci jest?”. Co odpowiada Piotr?",
+      "answer": "Llevo una semana sin dormir. Me acuesto a las doce y a las cuatro sigo mirando el techo.",
+      "answerMeaning": "Od tygodnia nie śpię. Kładę się o dwunastej, a o czwartej dalej patrzę w sufit.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Javier mówi: „Zasnął.”. Co odpowiada Ola?",
+      "answer": "Pues ya sabemos qué funciona: ¡nuestros consejos son aburridísimos!",
+      "answerMeaning": "No to już wiemy, co działa: nasze rady są strasznie nudne!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

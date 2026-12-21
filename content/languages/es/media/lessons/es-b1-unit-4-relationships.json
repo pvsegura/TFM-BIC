@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-4-relationships",
+  "objective": "Opisujesz charakter ludzi i relacje między nimi: me cae genial, nos llevamos bien, nos parecemos mucho, es tímido, pero hoy estaba callado. Odróżniasz ser od estar przy przymiotnikach, które zmieniają znaczenie (es listo / está listo), i używasz się we wzajemnym znaczeniu.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "kuba",
+      "name": "Kuba",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Kuba, kuzyn Oli, został w Walencji na tydzień i mieszka u Javiera. Ola pyta każdego z nich osobno, jak im się razem mieszka.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Bueno, Javier, ¿qué tal con Kuba? Ya lleváis una semana juntos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Muy bien. Me cae genial. Nos llevamos como hermanos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿En serio? ¿No te molesta nada?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Bueno… es un poco desordenado. Deja los calcetines en la cocina.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Eso es de familia. ¿Y qué más?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Es muy generoso: ayer me hizo pierogi. Pero es tímido con la gente que no conoce.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Tímido? ¡Si Kuba es la persona más abierta del mundo!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Pues el primer día estaba muy callado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Porque estaba cansado del viaje. Ya verás.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Kuba, ¿y tú qué tal con Javier?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Me cae muy bien. Es divertidísimo y muy ordenado. Quizás demasiado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Demasiado?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Ha puesto etiquetas en todos los cajones. Y se enfada si dejo los calcetines en la cocina.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y de qué habláis?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "De todo. Bueno, sobre todo de Sofía. Está enamoradísimo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya. ¿Y os parecéis en algo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Sí, los dos somos muy cabezotas. Ayer discutimos una hora sobre quién hace mejor la tortilla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y quién ganó?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Nadie. Al final nos comimos las dos sin hablar. ¡Estaban buenísimas!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es que, en el fondo, os entendéis muy bien.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „No, Javier, jak tam z Kubą? Mieszkacie razem już tydzień.”. Co odpowiada Javier?",
+      "answer": "Muy bien. Me cae genial. Nos llevamos como hermanos.",
+      "answerMeaning": "Bardzo dobrze. Bardzo go lubię. Dogadujemy się jak bracia.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Kuba mówi: „Nikt. W końcu zjedliśmy obie w milczeniu. Były pyszne!”. Co odpowiada Ola?",
+      "answer": "Es que, en el fondo, os entendéis muy bien.",
+      "answerMeaning": "Bo w gruncie rzeczy świetnie się rozumiecie.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

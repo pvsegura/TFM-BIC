@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-3-rules",
+  "objective": "Zabraniasz, ostrzegasz i ustalasz zasady: no lo toques, no se preocupe, no abráis la puerta, no se lo digas a nadie, ten cuidado con… Tworzysz przeczący tryb rozkazujący we wszystkich osobach, ustawiasz przy nim zaimki i rozumiesz znaki z zakazami.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "look": "woman-c",
+      "voice": "f3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "pepe",
+      "name": "Pepe",
+      "look": "man-b",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pepe",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Pamiętasz Carmen, sąsiadkę, która podlewała kwiaty Oli? Teraz to ona wyjeżdża na tydzień i prosi Olę i Piotra o opiekę nad papugą. Zostawia im listę zasad.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Gracias por quedaros con Pepe esta semana. Os he escrito unas normas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No se preocupe, Carmen. Un loro no puede dar mucho trabajo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Primera norma: no le deis chocolate ni aguacate. Son veneno para él.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Ni chocolate ni aguacate. Apuntado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Segunda: no dejéis la ventana abierta y no pongáis la jaula al sol.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y puede salir de la jaula?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pepe",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Un rato por la tarde. Pero ten cuidado con los pendientes, Ola: le encantan. No te los pongas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pepe",
+            "target": "¡No me toques! ¡No me toques!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¡Pero si habla!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Demasiado. Tercera norma, y la más importante: no contéis secretos delante de él. Lo repite todo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Todo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pepe",
+            "target": "¡No se lo digas a Antonio! ¡No se lo digas a Antonio!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pepe",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Quién es Antonio?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "El presidente de la comunidad. No le hagáis caso al loro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pepe",
+            "target": "¡Carmen rompió la maceta! ¡Carmen rompió la maceta!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "¡Pepe, cállate!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿La maceta del portal? ¡Todos creen que la rompió el cartero!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Cuarta norma: si viene Antonio, no abráis la puerta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pepe",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tranquila, Carmen. No diremos nada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pepe",
+            "target": "¡No diremos nada! ¡No diremos nada!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pepe",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carmen mówi: „Dziękuję, że zaopiekujecie się Pepe w tym tygodniu. Napisałam wam kilka zasad.”. Co odpowiada Ola?",
+      "answer": "No se preocupe, Carmen. Un loro no puede dar mucho trabajo.",
+      "answerMeaning": "Proszę się nie martwić, pani Carmen. Z papugą nie może być dużo pracy.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pepe",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pepe"
+        }
+      ],
+      "prompt": "Ola mówi: „Spokojnie, pani Carmen. Nic nie powiemy.”. Co odpowiada Pepe?",
+      "answer": "¡No diremos nada! ¡No diremos nada!",
+      "answerMeaning": "Nic nie powiemy! Nic nie powiemy!",
+      "answerBy": "pepe"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-8-idioms",
+  "objective": "Rozumiesz i używasz hiszpańskich frazeologizmów z częściami ciała, kolorami i zwierzętami: tomar el pelo, meter la pata, ponerse rojo, estar como una cabra, haber gato encerrado. Obiad w biurze i weekend Carlosa.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Wrzesień, poniedziałek, przerwa obiadowa. Carlos opowiada o weekendzie u szwagra, a Ola nie rozumie połowy, choć zna wszystkie słowa.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "No os vais a creer lo del sábado. Mi cuñado se ha comprado una moto que le ha costado un ojo de la cara.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Otra? Me estás tomando el pelo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perdona, ¿quién te toma el pelo? Nadie te está tocando.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Ja, ja. Tomar el pelo es reírse de alguien, engañarle en broma.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Total, que estaba su madre delante y yo metí la pata: pregunté cuánto pagaba al mes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Qué fuerte. ¿Y él?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Se puso rojo como un tomate. Su madre no sabía que la había comprado a plazos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Vaya! Entonces había gato encerrado. ¿Lo digo bien?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Perfecto. Su hermana dice que está como una cabra y que yo hablo por los codos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Las dos cosas son verdad. Oye, ¿me echas una mano con el informe? Estoy hasta las narices.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Claro. Y me apunto esas frases, que yo me quedo en blanco en cuanto habláis rápido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "nuria"
+        }
+      ],
+      "prompt": "Carlos mówi: „Nie uwierzycie, co było w sobotę. Mój szwagier kupił motor, który kosztował go fortunę.”. Co odpowiada Nuria?",
+      "answer": "¿Otra? Me estás tomando el pelo.",
+      "answerMeaning": "Znowu? Nabierasz mnie.",
+      "answerBy": "nuria"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Nuria mówi: „Jedno i drugie to prawda. Słuchaj, pomożesz mi z raportem? Mam go po dziurki w nosie.”. Co odpowiada Ola?",
+      "answer": "Claro. Y me apunto esas frases, que yo me quedo en blanco en cuanto habláis rápido.",
+      "answerMeaning": "Jasne. I zapiszę te zwroty, bo jak mówicie szybko, mam pustkę w głowie.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

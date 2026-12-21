@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-9-flat",
+  "objective": "Opisujesz mieszkanie, którego szukasz, i to, które znalazłeś: busco un piso que tenga terraza / he visto un piso que tiene terraza. No hay ninguno que…, ¿Hay alguno que…? Zdania względne z que, donde, en el que, con quien, a do tego słownictwo ogłoszeń i ich eufemizmy.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola chce zamieszkać sama i z Martą przegląda ogłoszenia. Wie dokładnie, czego szuka, ale ogłoszenia mówią czasem coś innego, niż znaczą.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "A ver, ¿qué buscas exactamente?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Busco un piso que tenga terraza, que esté cerca del metro y que no cueste más de novecientos euros.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "En Madrid… Bueno, vamos a mirar. Este: «Acogedor estudio en el centro, 750 euros».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Acogedor? Qué bonito.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Acogedor significa que mide veinte metros. Mira la foto: la cama está en la cocina.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Siguiente. ¿Hay alguno que tenga dos habitaciones? Quiero una habitación donde pueda trabajar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Aquí hay uno que tiene dos habitaciones y terraza, por 850. «Piso con encanto, a reformar».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿A reformar?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Que no tiene cocina. Ni baño, casi. Lo del encanto es la terraza.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale, no hay ningún piso que sea perfecto. ¿Y uno luminoso, exterior, con ascensor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Mira este: el piso que está al lado de la panadería de mi calle. Exterior, ascensor, dos habitaciones, 890.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y la terraza?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "No tiene terraza. Pero tiene una vecina que tiene terraza y que te invita a cenar los viernes.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Qué vecina?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Yo. Vivo justo enfrente. Llama al dueño antes de que lo alquile otra persona.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Ola mówi: „Szukam mieszkania, które ma taras, jest blisko metra i nie kosztuje więcej niż dziewięćset euro.”. Co odpowiada Marta?",
+      "answer": "En Madrid… Bueno, vamos a mirar. Este: «Acogedor estudio en el centro, 750 euros».",
+      "answerMeaning": "W Madrycie… No dobrze, poszukajmy. To: „Przytulna kawalerka w centrum, 750 euro”.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Ola mówi: „Jaka sąsiadka?”. Co odpowiada Marta?",
+      "answer": "Yo. Vivo justo enfrente. Llama al dueño antes de que lo alquile otra persona.",
+      "answerMeaning": "Ja. Mieszkam dokładnie naprzeciwko. Dzwoń do właściciela, zanim wynajmie je ktoś inny.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

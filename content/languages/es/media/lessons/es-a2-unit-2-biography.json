@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-2-biography",
+  "objective": "Opowiadasz historię życia — swoją, babci albo sławnej osoby: nací en 1950, a los dieciocho años vine a Valencia, me casé, se jubiló, murió hace cinco años — kolejne formy nieregularne indefinido (vine, pude, dije, quise, puse), zmiany e → i, o → u (pidió, murió) i daty.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola je niedzielny obiad u rodziny Marty. Po deserze babcia Carmen wyjmuje album ze starymi zdjęciami i opowiada o swoim życiu.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Carmen, ¿esta foto es de usted? ¡Qué guapa!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Sí, hija. Es de 1968, el año en que llegué a Valencia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿No nació usted en Valencia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "No, nací en un pueblo de Teruel, en 1950. A los dieciocho años vine a Valencia a trabajar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y dónde trabajó?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Primero estuve dos años en una fábrica de muebles. Luego hice un curso y trabajé en una tienda de ropa durante treinta años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y cómo conoció a su marido?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "En un baile, en las fiestas del barrio, en 1972. Me pidió un baile… y le dije que no.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Abuela! ¿Le dijiste que no al abuelo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Sí, la primera vez. Pero vino otra vez el domingo siguiente y ya no pude decir que no.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué romántico! ¿Y cuándo se casaron?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Dos años después, en 1974. Tuvimos tres hijos; la madre de Marta nació en 1978.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Y el abuelo murió hace cinco años…",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Sí. Estuvimos casados casi cuarenta y siete años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y nunca quiso volver a Teruel?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Volví muchas veces de vacaciones, pero mi vida está aquí. Ahora el pueblo tiene solo cien habitantes.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y cuándo se jubiló?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "En 2015. Desde entonces cuido a mis nietos… ¡y voy a clases de baile!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carmen"
+        }
+      ],
+      "prompt": "Ola mówi: „Carmen, to pani na tym zdjęciu? Ale ładnie pani wygląda!”. Co odpowiada Carmen?",
+      "answer": "Sí, hija. Es de 1968, el año en que llegué a Valencia.",
+      "answerMeaning": "Tak, kochanie. Jest z 1968 roku, z roku, w którym przyjechałam do Walencji.",
+      "answerBy": "carmen"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carmen"
+        }
+      ],
+      "prompt": "Ola mówi: „A kiedy przeszła pani na emeryturę?”. Co odpowiada Carmen?",
+      "answer": "En 2015. Desde entonces cuido a mis nietos… ¡y voy a clases de baile!",
+      "answerMeaning": "W 2015 roku. Od tamtej pory zajmuję się wnukami… i chodzę na lekcje tańca!",
+      "answerBy": "carmen"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

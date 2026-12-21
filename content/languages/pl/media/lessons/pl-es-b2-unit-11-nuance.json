@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b2-unit-11-nuance",
+  "objective": "Aclaras malentendidos y matizas opiniones: nie chodzi o to, że…, to nie tak, że…, tylko…, sprawa z…, raczej, w gruncie rzeczy. Lucía explica a Kasia por qué no fue a la cena.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marzo. Lucía no fue a la cena de Ewa y Kasia cree que se ha enfadado. Lucía quiere aclararlo sin herir a nadie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Słuchaj, ta sprawa z piątkową kolacją… Gniewasz się na Ewę?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Nie, nie! To nie tak, że się gniewam, po prostu byłam wykończona.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No właśnie. Bo Ewa myśli, że nie smakuje ci jej kuchnia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Nie chodzi o to, że mi nie smakuje, tylko od dwóch nocy nie spałam przez egzamin.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Ten egzamin z tłumaczenia? Myślałam, że już go zdałaś.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Nie, jest jutro. To nic wielkiego, ale chciałam odpocząć.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Raczej powinnaś była jej to powiedzieć.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Masz rację. To nie tak, że chciałam to ukryć, po prostu o tym nie pomyślałam.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Zadzwoń do niej. W gruncie rzeczy chce tylko wiedzieć, że u ciebie dobrze.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dobrze. A przy okazji zaproponuję kolację w sobotę, tym razem gotuję ja.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Kasia dice: «Oye, lo de la cena del viernes… ¿Estás enfadada con Ewa?». ¿Qué contesta Lucía?",
+      "answer": "Nie, nie! To nie tak, że się gniewam, po prostu byłam wykończona.",
+      "answerMeaning": "¡No, no! No es que esté enfadada, es que estaba agotada.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Kasia dice: «Llámala. En el fondo solo quiere saber que estás bien.». ¿Qué contesta Lucía?",
+      "answer": "Dobrze. A przy okazji zaproponuję kolację w sobotę, tym razem gotuję ja.",
+      "answerMeaning": "Sí. Y de paso le propongo cenar el sábado, que esta vez cocino yo.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

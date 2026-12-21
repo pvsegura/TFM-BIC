@@ -74,6 +74,17 @@ export const LOOKS: Record<string, Look> = {
     shoes: "#2a2320",
     height: 0.98,
   },
+  /** Blonde, for the Polish heroines Ola and Kasia (2026-12-21). */
+  "woman-e": {
+    skin: "#f6d3bb",
+    hair: "#e2bf72",
+    hairStyle: "long",
+    top: "#e9e2d0",
+    jacket: "#3f8f7a",
+    bottom: "#33406b",
+    shoes: "#2b2140",
+    height: 0.98,
+  },
   "man-a": {
     skin: "#f0c09c",
     hair: "#4a2c1d",

@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-6-plans",
+  "objective": "Zapraszasz, przyjmujesz zaproszenie albo grzecznie odmawiasz i umawiasz się na konkretny dzień, godzinę i miejsce: ¿quieres…?, ¿te apetece…?, poder, saber, quedar i nazwy sportów.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marek, Polak, który pracuje w biurze w Madrycie, rozmawia przy ekspresie do kawy z koleżanką z pracy, Lucíą.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Oye, Marek, ¿qué haces este sábado? ¿Quieres jugar al pádel con nosotros?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Al pádel? Me apetece mucho, pero no sé jugar. Solo juego al tenis.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "No pasa nada, es muy fácil. Si juegas al tenis, puedes jugar al pádel.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Vale, pero el sábado no puedo. Tengo que ayudar a mi hermano con la mudanza.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Qué pena! ¿Y el domingo? ¿Puedes el domingo por la mañana?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "El domingo sí. ¿A qué hora quedamos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Te va bien a las diez? Jugamos una hora y después tomamos algo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Perfecto. ¿Y dónde quedamos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "En el polideportivo del barrio, al lado del parque. ¿Sabes dónde está?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Sí, sí, voy allí a nadar los jueves. ¿Tengo que llevar raqueta?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "No, yo tengo dos. Solo tienes que llevar agua y zapatillas de deporte.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "De acuerdo. Entonces quedamos el domingo a las diez en el polideportivo. ¡Hasta el domingo!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Lucía mówi: „Słuchaj, Marek, co robisz w tę sobotę? Chcesz z nami zagrać w padla?”. Co odpowiada Marek?",
+      "answer": "¿Al pádel? Me apetece mucho, pero no sé jugar. Solo juego al tenis.",
+      "answerMeaning": "W padla? Bardzo mam ochotę, ale nie umiem grać. Gram tylko w tenisa.",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Marek mówi: „Tak, tak, chodzę tam pływać w czwartki. Muszę wziąć rakietę?”. Co odpowiada Lucía?",
+      "answer": "No, yo tengo dos. Solo tienes que llevar agua y zapatillas de deporte.",
+      "answerMeaning": "Nie, ja mam dwie. Musisz wziąć tylko wodę i buty sportowe.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

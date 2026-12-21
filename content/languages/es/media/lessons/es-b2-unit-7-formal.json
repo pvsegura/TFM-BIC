@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-7-formal",
+  "objective": "Piszesz formalne pismo do urzędu: zamieniasz czasowniki na rzeczowniki (el ruido, la apertura, la instalación), łączysz zdania formalnymi spójnikami (no obstante, asimismo, dado que, por consiguiente) i używasz struktury EXPONE / SOLICITA. Marta skarży się na hałas z baru pod mieszkaniem.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Sierpień. Bar pod mieszkaniem Marty postawił nowy taras i muzyka gra do drugiej w nocy. Marta napisała szkic skargi do ratusza, ale brzmi jak wiadomość do przyjaciółki. Ola pomaga jej go przerobić.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Mira lo que he escrito: «Hola, el bar de abajo pone la música superalta y no puedo dormir. ¿Podéis hacer algo?».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Ja, ja! Eso parece un wasap. Para el Ayuntamiento hay que empezar con tus datos y con «expone».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Vale. ¿Y cómo digo que ponen la música muy alta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Con un sustantivo: «el elevado volumen de la música». En los escritos formales se usan muchos sustantivos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Entonces, «desde que abrieron la terraza» sería «desde la apertura de la terraza».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Exacto. Y en vez de «pero» o «además», usa conectores formales: «no obstante», «asimismo».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "«Hablé con el dueño, pero no hizo nada»… ¿«He hablado con el propietario; no obstante, la situación no ha cambiado»?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perfecto. Y al final, «solicita», con lo que pides: que se compruebe el horario y el nivel de ruido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "«Dado que la situación afecta a todo el edificio, solicito que se realice una inspección». ¿Suena bien?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Suena a abogada. Asimismo, puedes añadir que los vecinos del tercero están dispuestos a firmar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Y lo presento por la sede electrónica, ¿no? Así queda registrado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Eso es. Y por consiguiente, tendrán que contestarte. ¡Qué diferencia con el wasap!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Marta. Co mówisz?",
+      "answer": "Vale. ¿Y cómo digo que ponen la música muy alta?",
+      "answerMeaning": "Dobra. A jak powiedzieć, że puszczają bardzo głośną muzykę?",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „I składam to przez elektroniczny urząd, tak? Wtedy jest zarejestrowane.”. Co odpowiada Ola?",
+      "answer": "Eso es. Y por consiguiente, tendrán que contestarte. ¡Qué diferencia con el wasap!",
+      "answerMeaning": "Właśnie. A w konsekwencji będą musieli ci odpowiedzieć. Co za różnica w porównaniu z tamtą wiadomością!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

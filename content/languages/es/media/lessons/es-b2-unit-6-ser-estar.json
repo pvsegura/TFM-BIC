@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-6-ser-estar",
+  "objective": "Idziesz dalej niż es listo / está listo: ser atento i estar atento, ser despierto i estar despierto, estar negro, estar verde, estar de baja, ¡qué guapa estás! Mówisz, gdzie jest impreza (la cena es en la terraza). Pierwsze tygodnie Marty w nowej pracy.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Wracamy do pierwszego tygodnia Marty w firmie Oli, gdzie pracuje jako tłumaczka. Po tym tygodniu siedzą z Olą na balkonie i Marta opowiada, jacy są ludzie w biurze.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Qué tal tu primera semana? ¿Ya conoces a todo el mundo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Casi. Nuria es muy atenta: el primer día me trajo un café y me enseñó la oficina.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, es un sol. ¿Y Carlos? No lo has visto, ¿verdad?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "No, me han dicho que está de baja. Se rompió un pie jugando al pádel.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Pobre! ¿Y Amparo? Esta semana estaba rarísima.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Amparo está negra con la impresora. Se atasca cada dos por tres. Pero ella es encantadora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y el becario nuevo? Parece muy joven.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Es muy despierto, pero todavía está muy verde. Ayer envió un correo a un cliente sin adjunto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Ja, ja! Eso nos ha pasado a todos. ¿Y Andrés? ¿Qué tal como jefe?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Es muy atento con todos, aunque en las reuniones no siempre está atento: mira el móvil todo el rato.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Típico. Por cierto, ¿sabes dónde es la cena de empresa?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Es en la terraza de un hotel del puerto. ¡Y estoy orgullosísima de que me hayan invitado la primera semana!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Ola mówi: „Jak twój pierwszy tydzień? Znasz już wszystkich?”. Co odpowiada Marta?",
+      "answer": "Casi. Nuria es muy atenta: el primer día me trajo un café y me enseñó la oficina.",
+      "answerMeaning": "Prawie. Nuria jest bardzo uprzejma: pierwszego dnia przyniosła mi kawę i pokazała biuro.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „Jest bardzo uprzejmy dla wszystkich, chociaż na spotkaniach nie zawsze uważa: cały czas patrzy w telefon.”. Co odpowiada Ola?",
+      "answer": "Típico. Por cierto, ¿sabes dónde es la cena de empresa?",
+      "answerMeaning": "Typowe. A właśnie, wiesz, gdzie jest kolacja firmowa?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

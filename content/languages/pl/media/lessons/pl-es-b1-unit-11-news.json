@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b1-unit-11-news",
+  "objective": "Lees y comentas noticias: Obraz został skradziony, Złodzieja zatrzymano, Linia zostanie otwarta w maju, Muzeum jest zamknięte. La pasiva con zostać y być + participio en -ny / -ty (concordancia, przez + acusativo) y las formas impersonales en -no / -to.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Domingo por la mañana. Tomek lee las noticias en la tableta y Lucía prepara café.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Lucía, widziałaś wiadomości? Posłuchaj: „Z muzeum w Krakowie został skradziony obraz”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Okropne! A wiedzą, kto to zrobił?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Czekaj, jest dalej: „Obraz został znaleziony dziś rano w taksówce. Taksówkarz mówi, że pasażer go zapomniał”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zapomniał? To nie był zbyt profesjonalny złodziej.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "„Podejrzanego zatrzymano dwie godziny później na przystanku tramwajowym”. Z biletem do muzeum w kieszeni.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Ha, ha. A druga wiadomość?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Dobra: „Nowa linia tramwajowa zostanie otwarta w maju”. Będzie jeździć dwie ulice stąd.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "To samo pisali w zeszłym roku. I dwa lata temu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "I ostatnia. Zobacz zdjęcie: „Hiszpańska kucharka nagrodzona w krakowskim konkursie kulinarnym”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Przecież to Carmen! Moja przyjaciółka z Walencji! Co piszą?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "„Jej paella została wybrana najlepszym daniem konkursu przez jury złożone z pięciu szefów kuchni”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Wiedziałam. Mówiłam ci tysiąc razy: moje przyjaciółki gotują najlepiej.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "To następny obiad zostanie przygotowany przez ciebie.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Nikt tak nie mówi w domu, Tomek. Powiedz „następny obiad ty robisz”, to ci odpowiem, że nie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Tomek dice: «Lucía, ¿has visto las noticias? Escucha: Un cuadro fue robado de un museo de Cracovia.». ¿Qué contesta Lucía?",
+      "answer": "Okropne! A wiedzą, kto to zrobił?",
+      "answerMeaning": "¡Qué horror! ¿Y saben quién ha sido?",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomek"
+        }
+      ],
+      "prompt": "Lucía dice: «Lo sabía. Te lo he dicho mil veces: mis amigas cocinan mejor que nadie.». ¿Qué contesta Tomek?",
+      "answer": "To następny obiad zostanie przygotowany przez ciebie.",
+      "answerMeaning": "Entonces la próxima comida será preparada por ti.",
+      "answerBy": "tomek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

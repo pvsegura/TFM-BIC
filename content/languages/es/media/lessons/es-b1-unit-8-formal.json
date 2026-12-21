@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-8-formal",
+  "objective": "Piszesz formalny e-mail: Estimada señora:, Le escribo para…, ¿Podría indicarme…?, Quedo a la espera de su respuesta, Atentamente. Wyrażasz cel i kolejność: para que, antes de que, sin que + subjuntivo, a gdy podmiot jest ten sam, para / antes de / sin + bezokolicznik.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Szefowa poprosiła Olę, żeby napisała do hotelu w Granadzie w sprawie wyjazdu firmowego. Ola pokazuje pierwszą wersję koledze z pracy, Javierowi.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Javier, ¿puedes leer esto antes de que lo envíe? Es para el hotel de Granada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "A ver… «¡Hola, guapa! ¿Qué tal? ¿Tenéis habitaciones para veinte personas en mayo?» Ola, no es tu prima.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya, ya. ¿Cómo empiezo entonces?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Con «Estimada señora:» y dos puntos. Luego, «Le escribo para pedir información sobre…». Siempre de usted.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. «Le escribo para pedir información sobre un viaje de empresa del 14 al 16 de mayo.»",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Perfecto. ¿Y qué más necesitas saber?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "El precio, y si tienen una sala para que el equipo pueda trabajar por las mañanas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Bien. Entonces: «¿Podría indicarme el precio por persona?». Con podría suena mucho más educado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y la jefa quiere saber el precio antes de que lo decidamos todo. Y que reserven sin que paguemos nada por adelantado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Eso es difícil. Escribe: «¿Sería posible hacer una reserva provisional sin pago previo?».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Qué bonito. Y al final, ¿«Besos, Ola»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡No! «Quedo a la espera de su respuesta. Atentamente,» y tu nombre completo, con el cargo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Aleksandra Nowak, asistente de dirección. Suena a otra persona.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Esa es la idea. Te lo envío corregido para que lo revises.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Gracias. Oye, ¿y si la del hotel me contesta «¡Hola, guapa!»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Entonces le contestas tú también así. Pero tú no empiezas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Javier mówi: „Zobaczmy… Cześć, kochana! Co słychać? Macie pokoje dla dwudziestu osób w maju? Ola, to nie twoja kuzynka.”. Co odpowiada Ola?",
+      "answer": "Ya, ya. ¿Cómo empiezo entonces?",
+      "answerMeaning": "Wiem, wiem. To jak mam zacząć?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „Dzięki. Słuchaj, a jak pani z hotelu odpisze mi Cześć, kochana!?”. Co odpowiada Javier?",
+      "answer": "Entonces le contestas tú también así. Pero tú no empiezas.",
+      "answerMeaning": "To wtedy ty też tak jej odpiszesz. Ale ty nie zaczynasz.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

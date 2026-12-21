@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-11-worries",
+  "objective": "Mówisz o tym, co cię martwi, i przedstawiasz dane: Lo que me preocupa es el calor, el barrio donde vivo, la vecina con quien hablé, El 60 % de los vecinos ha votado, La mayoría quiere un parque. Lo que, donde, quien, procenty i ułamki, me preocupa que + subjuntivo.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "presidenta",
+      "name": "Presidenta",
+      "look": "woman-a",
+      "voice": "f3"
+    },
+    {
+      "id": "don-ramon",
+      "name": "Don Ramón",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "dona-pilar",
+      "name": "Doña Pilar",
+      "look": "woman-c",
+      "voice": "f2"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presidenta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "don-ramon",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "dona-pilar",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W dzielnicy Oli i Javiera jest zebranie mieszkańców. Ratusz chce zamienić pusty plac na parking albo na park.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "presidenta",
+            "target": "Buenas tardes. Como saben, el ayuntamiento quiere usar la plaza vacía. Hemos hecho una encuesta en el barrio: el sesenta por ciento de los vecinos prefiere un parque.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "presidenta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "don-ramon",
+            "target": "Pues lo que necesita este barrio es un aparcamiento. Yo tardo media hora en aparcar todas las noches.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo entiendo, pero lo que me preocupa a mí es el calor. En agosto la plaza parece un horno.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dona-pilar",
+            "target": "Tiene razón la chica. En la calle donde vivo no hay ni un árbol. Los mayores no podemos salir hasta las nueve de la noche.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dona-pilar"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Además, la mitad de los coches que aparcan aquí no son del barrio. Vienen de fuera porque es gratis.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "don-ramon",
+            "target": "¿Y quién ha dicho eso? ¿El mismo que dice que en verano va a llover?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presidenta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "don-ramon",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "dona-pilar",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Lo ha dicho la policía municipal, con quien hablé la semana pasada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "presidenta",
+            "target": "Vamos a ver los datos. Un tercio de las familias no tiene coche. Y casi el cuarenta por ciento de los vecinos tiene más de sesenta y cinco años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dona-pilar",
+            "target": "Lo que yo quiero es un banco a la sombra donde leer el periódico. No pido más.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y me preocupa que los niños no tengan dónde jugar. Ahora juegan entre los coches.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "don-ramon",
+            "target": "Bueno, bueno… ¿Y si hacemos un parque con un aparcamiento debajo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "presidenta",
+            "target": "Eso es lo que propuso el ayuntamiento hace dos años. Costaba demasiado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presidenta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "don-ramon",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "dona-pilar",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Entonces votamos. ¿Quién está a favor del parque?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "presidenta",
+            "target": "La mayoría. Lo siento, don Ramón. Pero le guardamos el banco más cercano a la calle.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presidenta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "don-ramon",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "dona-pilar",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Lo entiendo, pero lo que me preocupa a mí es el calor. En agosto la plaza parece un horno.",
+      "answerMeaning": "Rozumiem, ale mnie martwi przede wszystkim upał. W sierpniu ten plac jest jak piec.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presidenta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "don-ramon",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "dona-pilar",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "presidenta"
+        }
+      ],
+      "prompt": "Javier mówi: „To głosujmy. Kto jest za parkiem?”. Co odpowiada Presidenta?",
+      "answer": "La mayoría. Lo siento, don Ramón. Pero le guardamos el banco más cercano a la calle.",
+      "answerMeaning": "Większość. Przykro mi, panie Ramonie. Ale zarezerwujemy panu ławkę najbliżej ulicy.",
+      "answerBy": "presidenta"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

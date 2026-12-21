@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-5-about-me",
+  "objective": "Opowiadasz, kim jesteś, czym się zajmujesz, co lubisz i jak wygląda twój dzień: soy contable, trabajo en…, tengo una hija, me gusta / me gustan, me levanto a las siete.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "elena",
+      "name": "Elena",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "tomasz",
+      "name": "Tomasz",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomasz",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Tomasz, księgowy z Warszawy, ćwiczy hiszpański z Eleną na spotkaniu wymiany językowej przez internet.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "Hola, Tomasz. ¿A qué te dedicas?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "elena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomasz",
+            "target": "Soy contable. Trabajo en una empresa en Varsovia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "¿Y qué te gusta hacer en tu tiempo libre?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomasz",
+            "target": "Me gusta correr y me gustan mucho las películas españolas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomasz"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "¡Qué bien! ¿Tienes familia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomasz",
+            "target": "Sí, tengo una mujer y una hija. Mi hija tiene cinco años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomasz",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "elena",
+            "target": "¿Y cómo es tu día normal?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "elena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomasz",
+            "target": "Me levanto a las seis y media, corro un poco, desayuno y voy al trabajo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomasz",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomasz"
+        }
+      ],
+      "prompt": "Elena mówi: „Cześć, Tomasz. Czym się zajmujesz?”. Co odpowiada Tomasz?",
+      "answer": "Soy contable. Trabajo en una empresa en Varsovia.",
+      "answerMeaning": "Jestem księgowym. Pracuję w firmie w Warszawie.",
+      "answerBy": "tomasz"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomasz",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomasz"
+        }
+      ],
+      "prompt": "Elena mówi: „A jak wygląda twój zwykły dzień?”. Co odpowiada Tomasz?",
+      "answer": "Me levanto a las seis y media, corro un poco, desayuno y voy al trabajo.",
+      "answerMeaning": "Wstaję o wpół do siódmej, trochę biegam, jem śniadanie i idę do pracy.",
+      "answerBy": "tomasz"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

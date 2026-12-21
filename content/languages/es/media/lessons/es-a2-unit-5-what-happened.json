@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-5-what-happened",
+  "objective": "Opowiadasz historię z podróży z tłem i zdarzeniami: hacía frío, había nieve, mientras mi madre hacía fotos, mi padre perdió la cartera, de repente se acercó un vigilante — imperfecto (tło) i indefinido (zdarzenia), cuando / mientras, estaba + gerundio.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Po Trzech Królach Ola wraca do pracy i opowiada Sofíi, co się wydarzyło z jej rodzicami w Granadzie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Hola, Ola! ¿Qué tal con tus padres en Granada?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Muy bien… pero con aventura. El sábado fuimos a la Alhambra. Hacía muchísimo frío, pero el cielo estaba azul y había nieve en Sierra Nevada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué bonito!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí. Mientras mi madre hacía fotos en los jardines, mi padre se sentó en un banco para descansar. Cuando nos levantamos, se olvidó la cartera en el banco.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡No me digas! ¿Y qué pasó?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Media hora después, estábamos en el palacio cuando mi padre buscó la cartera… y no estaba. Se puso blanco. Tenía dentro el dinero, las tarjetas y el pasaporte.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué susto!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Volvimos corriendo al jardín, pero el banco estaba vacío. Mi madre estaba nerviosísima y mi padre no decía nada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Y entonces?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "De repente se acercó un vigilante. Llevaba una cartera en la mano y nos preguntó: «¿Es de ustedes?». Una turista japonesa la encontró y la llevó a la entrada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué suerte! ¿Y qué hizo tu padre?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Le dio las gracias en polaco, en inglés y en español… ¡y luego nos invitó a todos a churros con chocolate para celebrarlo!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué historia! Bueno, al final fue un día perfecto.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sofia"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Sofía. Co mówisz?",
+      "answer": "¡Qué bonito!",
+      "answerMeaning": "Jak pięknie!",
+      "answerBy": "sofia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sofia"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Sofía. Co mówisz?",
+      "answer": "¡Qué historia! Bueno, al final fue un día perfecto.",
+      "answerMeaning": "Co za historia! No, w końcu był to idealny dzień.",
+      "answerBy": "sofia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

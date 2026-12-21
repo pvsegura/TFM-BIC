@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-5-hotel",
+  "objective": "Rezerwujesz hotel przez telefon, meldujesz się i zgłaszasz problem z pokojem: quería reservar una habitación doble del 3 al 6 de enero, la calefacción no funciona, falta una toalla — grzeczne quería, daty, ser i estar w opisie, faltar.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "recepcionista",
+      "name": "Recepcionista",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Rodzice Oli przylatują z Poznania na Trzech Króli i chcą zobaczyć Granadę. Nie mówią po hiszpańsku, więc Ola wszystko organizuje: najpierw dzwoni do hotelu, a w dniu przyjazdu pomaga przy recepcji, gdy okazuje się, że z pokojem jest problem.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Hotel Albaicín, buenos días, ¿en qué puedo ayudarle?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. Quería reservar una habitación doble del 3 al 6 de enero, para mis padres.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Un momento… Sí, tenemos habitaciones libres. ¿Con cama de matrimonio o con dos camas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Con cama de matrimonio, por favor. ¿Cuánto cuesta la noche?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Noventa euros por noche. Son tres noches, en total doscientos setenta euros.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Está incluido el desayuno?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Sí, el desayuno está incluido, de siete y media a diez y media. ¿Me dice su nombre, por favor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, a nombre de Krystyna Nowak. Nowak se escribe con uve doble al final.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Perfecto, ya está reservada. ¡Hasta el día 3!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perdone, tenemos un problema con la habitación 214. La calefacción no funciona y hace mucho frío.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "¡Vaya, lo siento mucho! ¿Hay algo más?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí: el baño no está muy limpio y falta una toalla. Además, la habitación da a la calle y hay mucho ruido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mis padres están muy cansados. ¿Nos puede cambiar de habitación, por favor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Por supuesto. Les doy la 305: es más grande, es interior y da a un patio muy tranquilo. Y está recién limpiada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Muchas gracias, es usted muy amable!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Buenos días. Quería reservar una habitación doble del 3 al 6 de enero, para mis padres.",
+      "answerMeaning": "Dzień dobry. Chciałam zarezerwować pokój dwuosobowy od 3 do 6 stycznia, dla moich rodziców.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Recepcionista mówi: „Oczywiście. Dam państwu 305: jest większy, od podwórza, wychodzi na bardzo cichy dziedziniec. I jest świeżo posprzątany.”. Co odpowiada Ola?",
+      "answer": "¡Muchas gracias, es usted muy amable!",
+      "answerMeaning": "Bardzo dziękuję, jest pan bardzo uprzejmy!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

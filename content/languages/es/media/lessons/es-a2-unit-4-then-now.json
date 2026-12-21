@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-4-then-now",
+  "objective": "Porównujesz, jak było kiedyś i jak jest teraz: antes aquí había un río, ahora es un parque; antes trabajaba diez horas, ya no trabajo; sigo viviendo en el barrio — imperfecto i czas teraźniejszy, ya no / todavía, seguir + gerundio, dejar de w przeszłości.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "look": "woman-c",
+      "voice": "f3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W niedzielne przedpołudnie Ola spaceruje z babcią Marty, Carmen, po Jardín del Turia — parku urządzonym w dawnym korycie rzeki. Carmen opowiada, jak Walencja wyglądała, kiedy przyjechała tu w 1968 roku.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "¿Sabes que aquí antes había un río? Cuando llegué a Valencia, esto era un cauce seco, lleno de piedras y hierbas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿En serio? ¿Y dónde está el río ahora?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Después de la gran riada de 1957, lo desviaron al sur de la ciudad. Y en los ochenta convirtieron el cauce viejo en este parque.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues ahora es el sitio más bonito de Valencia. Yo corro aquí dos veces por semana.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "La ciudad ha cambiado muchísimo. Antes casi nadie tenía coche: íbamos a todas partes andando o en autobús.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Y antes no había tantos turistas. Ahora los ves por todas partes, ¡hasta en mi barrio!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y usted? ¿Su vida también ha cambiado mucho?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "¡Claro! Antes trabajaba diez horas al día en la tienda. Ahora ya no trabajo: estoy jubilada y voy a clases de baile.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Pero hay cosas que no cambian: sigo viviendo en el mismo barrio y todavía compro en el mismo mercado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "En Polonia también han cambiado muchas cosas. Cuando yo era pequeña, las tiendas abrían los domingos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "¿Y ahora no?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ahora casi todos los domingos están cerradas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carmen",
+            "target": "¡Qué curioso! Y tú, ¿echas de menos algo de Polonia?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El invierno con nieve. Antes lo odiaba, pero ahora, en Valencia, ¡lo echo de menos!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carmen mówi: „Wiesz, że kiedyś była tu rzeka? Kiedy przyjechałam do Walencji, to było suche koryto pełne kamieni i chwastów.”. Co odpowiada Ola?",
+      "answer": "¿En serio? ¿Y dónde está el río ahora?",
+      "answerMeaning": "Serio? A gdzie jest teraz rzeka?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "park",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carmen",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carmen mówi: „Ciekawe! A ty tęsknisz za czymś z Polski?”. Co odpowiada Ola?",
+      "answer": "El invierno con nieve. Antes lo odiaba, pero ahora, en Valencia, ¡lo echo de menos!",
+      "answerMeaning": "Za zimą ze śniegiem. Kiedyś jej nienawidziłam, a teraz, w Walencji, za nią tęsknię!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

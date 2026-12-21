@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b2-unit-7-colloquial",
+  "objective": "Entiendes y usas el polaco de la calle: spoko, kasa, ogarnąć, padnięty, nuda, masakra, czad. Reconoces las muletillas (no, wiesz, w sensie, generalnie) y los diminutivos expresivos (piwko, kawka, momencik). Sabes cuándo ty y cuándo Pan / Pani. Una cerveza después del trabajo.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kuba",
+      "name": "Kuba",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Viernes, siete de la tarde. Kuba, el becario nuevo, invita a Kasia y a Lucía a una cerveza en un bar junto al Vístula. Kuba habla muy rápido y muy coloquial, y Lucía no siempre lo entiende.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Siema, dziewczyny! Idziemy na piwko? Ja stawiam, bo dziś wpadła wypłata.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No pewnie! Ale tylko jedno, bo jestem padnięta. W tym tygodniu harowałam jak wół.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "No, ja też. W sensie, ten raport dla Niemców to była masakra, wiesz?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "No ale wyszedł ci super. Andrzej był w szoku.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Serio? Ale czad! Bo myślałem, że dostanę ochrzan.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Przepraszam, Kuba, „ochrzan” to jak „nagana”?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kuba",
+            "target": "No, generalnie tak, tylko mocniej. Super mówisz po polsku, ale strasznie oficjalnie.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Bo w Krakowie pracowałam ze starszymi ludźmi i mówiłam do nich per pan, pani.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "U nas z szefem jesteśmy na ty. Ale do pani Basi z portierni mówimy „pani”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Słuchajcie, jutro plaża nad Wisłą, a potem koncert. Wchodzicie w to? Będzie czad!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Spoko, wchodzę. Ale ile kasy kosztuje bilet?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Nic, jest za darmo. Momencik… Ty już gadasz jak warszawianka!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Kuba dice: «¿Qué pasa, chicas? ¿Unas cañas? Invito yo, que hoy he cobrado.». ¿Qué contesta Kasia?",
+      "answer": "No pewnie! Ale tylko jedno, bo jestem padnięta. W tym tygodniu harowałam jak wół.",
+      "answerMeaning": "¡Pues claro! Pero solo una, que estoy hecha polvo. Esta semana he currado como una burra.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kuba"
+        }
+      ],
+      "prompt": "Lucía dice: «Vale, me apunto. Pero ¿cuánta pasta cuesta la entrada?». ¿Qué contesta Kuba?",
+      "answer": "Nic, jest za darmo. Momencik… Ty już gadasz jak warszawianka!",
+      "answerMeaning": "Nada, es gratis. Espera un momentito… ¡Ya hablas como una varsoviana!",
+      "answerBy": "kuba"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

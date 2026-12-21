@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-unit-3-directions",
+  "objective": "Preguntas por el camino, entiendes indicaciones y explicas cómo llegar: jak dojść do…?, prosto, w prawo, w lewo, proszę skręcić, iść y jechać, do + genitivo y el transporte con tramwajem, autobusem.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pan",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Escucha la conversación.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Przepraszam pana, jak dojść do ulicy Floriańskiej?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan",
+            "target": "Do Floriańskiej? To niedaleko. Proszę iść prosto do końca tej ulicy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Prosto do końca ulicy… I potem?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan",
+            "target": "Potem na skrzyżowaniu proszę skręcić w lewo. Tam jest duży kościół.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pan"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan",
+            "target": "Za kościołem druga ulica w prawo — to już jest Floriańska.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Czyli druga ulica w lewo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pan",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pan",
+            "target": "Nie, nie: najpierw w lewo, przy kościele, a potem druga w prawo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pan"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Rozumiem. A czy to daleko? Mogę iść pieszo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan",
+            "target": "Tak, pieszo to jakieś dziesięć minut. Ale jeśli pan się spieszy, może pan jechać tramwajem.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "A który tramwaj jedzie do centrum?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan",
+            "target": "Dwójka albo czwórka. Przystanek jest tam, naprzeciwko banku. Bilet kupuje pan w automacie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Bardzo panu dziękuję!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pan",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pan",
+            "target": "Proszę bardzo. Miłego wieczoru!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pan"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pan",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pan"
+        }
+      ],
+      "prompt": "Ahora eres Pan. ¿Qué dices?",
+      "answer": "Do Floriańskiej? To niedaleko. Proszę iść prosto do końca tej ulicy.",
+      "answerMeaning": "¿A la Floriańska? No está lejos. Siga recto hasta el final de esta calle.",
+      "answerBy": "pan"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pan",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pan"
+        }
+      ],
+      "prompt": "Javier dice: «¡Muchas gracias, señor!». ¿Qué contesta Pan?",
+      "answer": "Proszę bardzo. Miłego wieczoru!",
+      "answerMeaning": "De nada. ¡Que pase una buena tarde!",
+      "answerBy": "pan"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

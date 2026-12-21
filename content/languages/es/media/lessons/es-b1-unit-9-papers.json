@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-9-papers",
+  "objective": "Załatwiasz sprawy w urzędzie i pytasz, jak się coś robi: ¿Cómo se pide la cita?, Se necesitan dos fotos, Aquí no se puede comer, Dicen que se tarda mucho. Se bezosobowe i bierne, zgoda czasownika (se alquila / se alquilan) i 3. osoba liczby mnogiej bez podmiotu.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "funcionaria",
+      "name": "Funcionaria",
+      "look": "woman-b",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "funcionaria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola mieszka w Hiszpanii już ponad trzy miesiące i musi się zarejestrować jako obywatelka Unii. Javier idzie z nią do biura dla cudzoziemców.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Javier, ¿cómo se pide la cita para el certificado de registro?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Se pide por internet, en la página de la Policía. Pero dicen que se tarda semanas en conseguirla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya la tengo: hoy a las diez. ¿Y qué se necesita?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Se necesita el formulario EX-18, el pasaporte o el DNI polaco, y el contrato de trabajo. Y se paga una tasa en el banco.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Se necesitan fotocopias?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Siempre. En España, los papeles se llevan con fotocopia. Es una regla no escrita.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "funcionaria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "funcionaria",
+            "target": "Número cuarenta y tres. ¿Qué desea?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "funcionaria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. Vengo a pedir el certificado de registro de ciudadana de la Unión.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "funcionaria",
+            "target": "Muy bien. ¿Ha pagado la tasa? Sin el justificante no se puede tramitar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, aquí está. Y el contrato, el pasaporte… y las fotocopias de todo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "funcionaria",
+            "target": "Perfecto. Se nota que alguien le ha explicado cómo funciona esto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ese soy yo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "funcionaria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "funcionaria",
+            "target": "Pues firme aquí, por favor. El certificado se entrega en el momento.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "funcionaria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Ya está? ¿Así de rápido? En Polonia dicen que en España todo se hace mañana.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "funcionaria",
+            "target": "Y en España dicen que los polacos traen siempre fotocopias de todo. Ya ve que no es verdad: usted ha traído dos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "funcionaria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Ya la tengo: hoy a las diez. ¿Y qué se necesita?",
+      "answerMeaning": "Już ją mam: dziś o dziesiątej. A co jest potrzebne?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "funcionaria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Funcionaria mówi: „To proszę tu podpisać. Zaświadczenie wydaje się od ręki.”. Co odpowiada Ola?",
+      "answer": "¿Ya está? ¿Así de rápido? En Polonia dicen que en España todo se hace mañana.",
+      "answerMeaning": "Już? Tak szybko? W Polsce mówią, że w Hiszpanii wszystko robi się jutro.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

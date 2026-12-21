@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-11-pharmacy",
+  "objective": "Kupujesz w aptece, pytasz, jak brać lek, dajesz i przyjmujesz rady i mówisz o nawykach: ¿tiene algo para…?, ¿cómo se toma?, se toma cada… horas, deberías dormir más, te recomiendo…, dejar de fumar, dos veces por semana.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "farmaceutico",
+      "name": "Farmacéutico",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutico",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola wychodzi od lekarki z receptą i idzie do apteki na rogu. Tydzień później, już zdrowa, wraca do pracy i rozmawia z koleżanką Sofíą o zdrowym trybie życia.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "farmaceutico",
+            "target": "Buenos días. ¿Qué le pongo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "farmaceutico"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. Tengo esta receta de la médica. Y… ¿tiene algo para el dolor de garganta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "farmaceutico",
+            "target": "Sí, estas pastillas para chupar van muy bien.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y cómo se toman?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "farmaceutico",
+            "target": "Se toma una cada tres o cuatro horas; como máximo, seis al día. ¿Algo más?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, un paquete de pañuelos. Ah, ¿y se necesita receta para el ibuprofeno?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutico",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "farmaceutico",
+            "target": "Para el normal, no. Pero si ya toma paracetamol, no lo necesita. Lo mejor es descansar y beber mucho líquido.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "farmaceutico"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es que duermo muy poco. Trabajo mucho y estoy un poco estresada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "farmaceutico",
+            "target": "Pues debería dormir más, por lo menos siete u ocho horas. Le recomiendo una manzanilla antes de dormir.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Ola, ya estás aquí! ¿Qué tal estás?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mucho mejor, gracias. Y quiero cambiar mis hábitos: voy a dormir más, comer mejor y hacer deporte.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué bien! Yo tengo que dejar de fumar. Todavía fumo cinco cigarrillos al día.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutico",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues deberías correr conmigo. Voy a correr dos veces por semana por el jardín del Turia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Vale, ¡empiezo a correr el lunes! Pero hoy… ¿comemos una paella para celebrar que estás bien?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Claro! La paella es muy sana: tiene verduras, arroz… y mucho aceite de oliva.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutico",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Farmacéutico mówi: „Dzień dobry. Co podać?”. Co odpowiada Ola?",
+      "answer": "Buenos días. Tengo esta receta de la médica. Y… ¿tiene algo para el dolor de garganta?",
+      "answerMeaning": "Dzień dobry. Mam tę receptę od lekarki. I… czy ma pan coś na ból gardła?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "farmaceutico",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sofia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „Dobra, zaczynam biegać w poniedziałek! Ale dziś… zjemy paellę, żeby uczcić, że jesteś zdrowa?”. Co odpowiada Ola?",
+      "answer": "¡Claro! La paella es muy sana: tiene verduras, arroz… y mucho aceite de oliva.",
+      "answerMeaning": "Jasne! Paella jest bardzo zdrowa: ma warzywa, ryż… i dużo oliwy.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

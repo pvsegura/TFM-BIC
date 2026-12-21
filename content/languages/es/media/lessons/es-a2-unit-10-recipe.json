@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-10-recipe",
+  "objective": "Gotujesz według przepisu i wydajesz polecenia: lavaos las manos, echa el aceite y caliéntalo, dáselos a Piotr, repartid el arroz, se echa el agua, el arroz no se toca — tryb rozkazujący dla tú i vosotros z jednym i dwoma zaimkami oraz se w przepisach.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "kitchen",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Niedziela, mieszkanie Marty. Marta uczy Olę i Piotra robić prawdziwą paellę valenciana według przepisu swojej babci, ale sama tylko wydaje polecenia.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Lavaos las manos y venid a la cocina. ¡Hoy la paella la hacéis vosotros!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Nosotros? Vale, pero tú dinos qué hay que hacer.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Piotr, echa un buen chorro de aceite en la paella y caliéntalo a fuego medio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y yo qué hago?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Tú sala el pollo y el conejo y dáselos a Piotr.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Gracias, Ola. ¿Los echo ya?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "kitchen",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Sí, échalos y dóralos bien, unos quince minutos. Y dales la vuelta de vez en cuando.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y las judías verdes?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Están en la nevera. Sácalas, córtalas en trozos y échalas con la carne. Y el garrofó también.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Garrofó? ¿Qué es eso?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Una judía blanca muy grande, típica de Valencia. Ahora, el tomate rallado y el pimentón. ¡Removedlo rápido, que se quema!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Echamos ya el arroz?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "kitchen",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Todavía no. Primero se echa el agua con el azafrán y la sal, y se deja hervir veinte minutos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Ahora sí: echad el arroz y repartidlo bien por toda la paella. Y a partir de ahora, el arroz no se toca.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Nada? ¿Ni con la cuchara?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Ni con la cuchara. Así se hace el socarrat: el arroz tostado del fondo, la mejor parte.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué bien huele! Marta, ¿me das la receta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Te la escribo esta noche. Pero la receta de verdad es de mi abuela… ¡y no se la da a nadie!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "kitchen",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Marta mówi: „Umyjcie ręce i chodźcie do kuchni. Dziś paellę robicie wy!”. Co odpowiada Piotr?",
+      "answer": "¿Nosotros? Vale, pero tú dinos qué hay que hacer.",
+      "answerMeaning": "My? Dobra, ale ty mów nam, co trzeba robić.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "kitchen",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "¡Qué bien huele! Marta, ¿me das la receta?",
+      "answerMeaning": "Ale pachnie! Marta, dasz mi przepis?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

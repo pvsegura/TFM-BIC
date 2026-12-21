@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-6-job-interview",
+  "objective": "Przechodzisz rozmowę o pracę: vivo en Valencia desde hace un año, llevo tres años estudiando español, trabajé cuatro años en un hotel, ahora estoy trabajando en una cafetería, sé usar programas de reservas — desde / desde hace, llevar + gerundio, estar + gerundio, saber i poder.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sra-ruiz",
+      "name": "Sra. Ruiz",
+      "look": "woman-b",
+      "voice": "f1"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-ruiz",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piotr, kolega Oli z Krakowa, od roku mieszka w Walencji. Wysłał CV do hotelu w centrum, który szuka recepcjonisty, i dziś ma rozmowę z panią Ruiz z działu kadr.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "Buenos días, Piotr. Siéntese, por favor. Hábleme un poco de usted.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sra-ruiz"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Buenos días. Soy de Cracovia, tengo veintiocho años y vivo en Valencia desde hace un año.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "Habla usted muy bien español. ¿Cuánto tiempo lleva estudiándolo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Llevo tres años estudiando español. Empecé en Cracovia y aquí practico todos los días.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "En su currículum dice que tiene experiencia en hoteles.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Sí. Trabajé cuatro años en un hotel de Cracovia, de 2019 a 2023. Primero fui camarero y después recepcionista.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-ruiz",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "¿Y ahora? ¿Dónde trabaja?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-ruiz"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Ahora estoy trabajando en una cafetería, por las mañanas. Pero busco un trabajo en mi sector.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "¿Qué idiomas habla?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Polaco, que es mi lengua materna; inglés con fluidez; español bastante bien y un poco de alemán.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "Perfecto, tenemos muchos clientes del norte de Europa. ¿Sabe usar programas de reservas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Sí, sé usar dos programas diferentes. Además, me gusta mucho trabajar con gente y soy muy organizado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-ruiz",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "¿Puede trabajar los fines de semana y en el turno de noche?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-ruiz"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Sí, puedo. Tengo un horario flexible.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ruiz",
+            "target": "Muy bien. Le llamamos la semana que viene. Muchas gracias por venir.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Gracias a usted por su tiempo. ¡Hasta pronto!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-ruiz",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Sra. Ruiz mówi: „Dzień dobry, Piotrze. Proszę usiąść. Proszę mi coś o sobie opowiedzieć.”. Co odpowiada Piotr?",
+      "answer": "Buenos días. Soy de Cracovia, tengo veintiocho años y vivo en Valencia desde hace un año.",
+      "answerMeaning": "Dzień dobry. Jestem z Krakowa, mam dwadzieścia osiem lat i od roku mieszkam w Walencji.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-ruiz",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Sra. Ruiz mówi: „Bardzo dobrze. Zadzwonimy do pana w przyszłym tygodniu. Dziękuję, że pan przyszedł.”. Co odpowiada Piotr?",
+      "answer": "Gracias a usted por su tiempo. ¡Hasta pronto!",
+      "answerMeaning": "To ja dziękuję za pani czas. Do zobaczenia!",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

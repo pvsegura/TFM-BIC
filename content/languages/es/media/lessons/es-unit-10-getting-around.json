@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-10-getting-around",
+  "objective": "Kupujesz bilet, jeździsz metrem i autobusem, pytasz o drogę i ją wskazujesz: coge la línea uno, baje en Sol, haz transbordo, sal por aquí, ¿cuánto se tarda? Tryb rozkazujący dla tú i usted.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "senora",
+      "name": "Señora",
+      "look": "woman-d",
+      "voice": "f3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marek jest w Madrycie na szkoleniu.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Perdone, señora, ¿cómo compro un billete? Es la primera vez que tomo el metro en Madrid.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "Mire, es muy fácil. Primero compre una tarjeta de transporte. Después elija «billete sencillo» o «diez viajes» y pague con tarjeta o en efectivo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Diez viajes, entonces. ¿Y para ir a Plaza de Castilla? Tengo una reunión a las diez.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "Coja la línea uno, la azul clara, dirección Pinar de Chamartín, y baje en Plaza de Castilla.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "senora"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Tengo que hacer transbordo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "No, es directo. Se tarda unos veinte minutos. Al salir, cruce la plaza: las dos torres inclinadas están enfrente.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marek",
+            "target": "Muchísimas gracias, es usted muy amable.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Hola, Marek! ¿Dónde estás? ¿Ya estás en el metro?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Sí, estoy en Sol, en el andén. Voy en la línea uno hasta Plaza de Castilla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Perfecto. Sal por la salida de la plaza y llámame. La oficina está a cinco minutos a pie: cruza la plaza, sigue todo recto y gira la primera a la derecha.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Vale. ¿Llego a tiempo? Ya son las diez menos cuarto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Sí, tranquilo. La reunión empieza a las diez y cuarto. Ven sin prisa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marek",
+            "target": "¡Genial! Ah, ya viene el metro. ¡Hasta ahora!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¡Hasta ahora! Y ten cuidado con la mochila: a esta hora hay mucha gente.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Señora mówi: „Proszę spojrzeć, to bardzo proste. Najpierw proszę kupić kartę miejską. Potem wybrać bilet jednorazowy albo dziesięć przejazdów i zapłacić kartą albo gotówką.”. Co odpowiada Marek?",
+      "answer": "Diez viajes, entonces. ¿Y para ir a Plaza de Castilla? Tengo una reunión a las diez.",
+      "answerMeaning": "To dziesięć przejazdów. A żeby dojechać na Plaza de Castilla? Mam spotkanie o dziesiątej.",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Lucía. Co mówisz?",
+      "answer": "¡Hasta ahora! Y ten cuidado con la mochila: a esta hora hay mucha gente.",
+      "answerMeaning": "Do zobaczenia! I uważaj na plecak: o tej porze jest dużo ludzi.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b1-unit-4-emotions",
+  "objective": "Dices lo que te alegra, te preocupa, te da miedo o te da vergüenza: cieszę się, że przyszliście, martwię się o ciebie, boję się egzaminu, tęsknię za wami, jest mi smutno, wstyd mi. Aprendes qué caso pide cada emoción y dónde colocar się.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ania",
+      "name": "Ania",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-c",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ania ha cumplido su palabra: llega de Valencia para pasar la Navidad. En el aeropuerto de Varsovia la esperan Javier y un Tomek muy nervioso.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Dlaczego to tak długo trwa? Boję się, że spóźniła się na samolot.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Samolot wylądował dziesięć minut temu. Dziwię się, że jesteś taki zdenerwowany.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Nie jestem zdenerwowany. Po prostu nie lubię czekać.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Jasne. A kwiaty?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Wstyd mi przychodzić z pustymi rękami.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Patrz, idzie!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ania",
+            "target": "Chłopaki! Tak się cieszę, że przyszliście!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ania"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "A gdzie twoja czapka? Jest minus pięć!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "W Walencji zapomniałam, co to jest zima. Tomek, dlaczego jesteś taki czerwony?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "To z zimna. Proszę, to dla ciebie.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "Margerytki! Jak mi miło, że pamiętasz o moich ulubionych kwiatach.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Słuchaj… a kim jest ten chłopak, który niesie twoją walizkę?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ania",
+            "target": "Oj, przepraszam! To jest Pablo. Pablo, poznaj Tomka.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ania"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Bardzo mi miło. Przykro mi, że tak słabo mówię po polsku.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Nie, nie, mówisz bardzo dobrze. Za dobrze…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Pablo! Nie wierzę! Co za niespodzianka!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Chwileczkę. Wy się znacie?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "No pewnie! To mój kuzyn, syn cioci z Walencji.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Twój kuzyn? Pablo, nawet nie wiesz, jak się cieszę, że jesteś jego kuzynem!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Z czego on się tak cieszy?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ania",
+            "target": "Nie wiem, ale podoba mi się to.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Tomek dice: «¿Por qué tarda tanto? Tengo miedo de que haya perdido el avión.». ¿Qué contesta Javier?",
+      "answer": "Samolot wylądował dziesięć minut temu. Dziwię się, że jesteś taki zdenerwowany.",
+      "answerMeaning": "El avión ha aterrizado hace diez minutos. Me sorprende que estés tan nervioso.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ania",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ania"
+        }
+      ],
+      "prompt": "Pablo dice: «¿De qué se alegra tanto?». ¿Qué contesta Ania?",
+      "answer": "Nie wiem, ale podoba mi się to.",
+      "answerMeaning": "No lo sé, pero me gusta.",
+      "answerBy": "ania"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

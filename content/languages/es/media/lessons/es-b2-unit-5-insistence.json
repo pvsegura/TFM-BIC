@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-5-insistence",
+  "objective": "Mówisz „choćby nie wiem jak”: por mucho que insistas, por más que busque, por muy caro que sea. Dodajesz digan lo que digan, pase lo que pase, aun sabiéndolo i y eso que. Marta szuka mieszkania na Ruzafie i negocjuje z agencją.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "look": "woman-d",
+      "voice": "f1"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marta znalazła mieszkanie na Ruzafie, ale agencja chce od niej wysokiej opłaty. Ola idzie z nią na spotkanie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "Bueno, el piso es vuestro si queréis. Solo falta pagar los honorarios de la agencia: un mes de alquiler.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "agente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Perdone, pero tengo entendido que eso lo paga el propietario. Lo dice la ley de vivienda.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "Sí, sí, pero aquí siempre se ha hecho así. Por mucho que diga la ley, el propietario no lo va a pagar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues por mucho que insista, no vamos a pagar algo que no nos corresponde.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "Mirad, por más que busquéis, no vais a encontrar nada igual en Ruzafa a este precio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Es posible. Y eso que llevo semanas buscando. Pero por muy bonito que sea el piso, no pienso hacer algo ilegal.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "agente",
+            "target": "Bueno… déjame que hable con el propietario. Aun sabiendo cómo es, puedo intentarlo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "agente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Se lo agradecemos. Y pase lo que pase, nos gustaría tener una respuesta por escrito.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "(Saliendo) ¡Uf! Me temblaban las piernas. Y eso que lo tenía todo preparado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo has hecho genial. Digan lo que digan, la ley está de tu parte.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Sea como sea, si no lo consigo, sigo en tu sofá. ¡Lo siento por tu espalda!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tranquila. Por mucho que ronques, eres la mejor compañera de piso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Agente mówi: „No dobrze, mieszkanie jest wasze, jeśli chcecie. Brakuje tylko opłaty dla agencji: jeden miesięczny czynsz.”. Co odpowiada Marta?",
+      "answer": "Perdone, pero tengo entendido que eso lo paga el propietario. Lo dice la ley de vivienda.",
+      "answerMeaning": "Przepraszam, ale z tego, co wiem, to płaci właściciel. Tak mówi ustawa mieszkaniowa.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „Tak czy inaczej, jeśli mi się nie uda, zostaję na twojej kanapie. Przykro mi z powodu twoich pleców!”. Co odpowiada Ola?",
+      "answer": "Tranquila. Por mucho que ronques, eres la mejor compañera de piso.",
+      "answerMeaning": "Spokojnie. Choćbyś nie wiem jak chrapała, jesteś najlepszą współlokatorką.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

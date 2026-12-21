@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-11-favours",
+  "objective": "Prosisz o przysługę i o pozwolenie, zgadzasz się i grzecznie odmawiasz: ¿le importaría regar mis plantas?, ¿podrías quedarte con mi gata?, ¿te importa si…?, ¿me dejas tu bici?, me encantaría, pero es que… — tryb warunkowy (condicional) grzecznościowy i jego formy.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "piotr",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W sobotę Ola leci do Polski na dwa tygodnie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenas tardes, Carmen. ¿Le puedo pedir un favor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Claro, hija, dime.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El sábado me voy a Polonia dos semanas. ¿Le importaría regar mis plantas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "No, mujer, no me importa nada. ¿Cada cuánto las riego?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carmen"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Dos veces por semana, más o menos. ¿Podría también recoger el correo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "Por supuesto. Déjame una llave y yo me encargo de todo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "piotr",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Muchísimas gracias. Le traeré algo de Polonia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carmen",
+            "target": "¡Huy, no hace falta! Bueno… si es chocolate, no digo que no.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Marta, ¿me harías un favor enorme? ¿Podrías quedarte con Misi dos semanas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Uf, me encantaría, pero es que mi compañera de piso tiene alergia a los gatos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vaya… ¿Y Piotr?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Pregúntale a él. Seguro que te dice que sí.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "piotr",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Piotr, ¿te importaría quedarte con Misi? Solo son dos semanas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Sin problema. Pero ¿me dejas tu bici mientras estás fuera?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Claro! Trato hecho. ¿Te importa si te traigo a Misi el viernes?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Mejor el jueves, que el viernes trabajo hasta tarde.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perfecto. ¡Eres un sol!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "piotr",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carmen"
+        }
+      ],
+      "prompt": "Ola mówi: „Dzień dobry, pani Carmen. Mogę panią prosić o przysługę?”. Co odpowiada Carmen?",
+      "answer": "Claro, hija, dime.",
+      "answerMeaning": "Oczywiście, dziecko, mów.",
+      "answerBy": "carmen"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carmen",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "piotr",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Piotr mówi: „Lepiej w czwartek, bo w piątek pracuję do późna.”. Co odpowiada Ola?",
+      "answer": "Perfecto. ¡Eres un sol!",
+      "answerMeaning": "Świetnie. Jesteś kochany!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

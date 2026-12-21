@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-4-cafe-and-shop",
+  "objective": "Zamawiasz, pytasz o cenę i płacisz — uprzejmie i naturalnie: un café, por favor, ¿me pone…?, quería…, la cuenta, ¿puedo pagar con tarjeta?, un / una, el / la.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "camarero",
+      "name": "Camarero",
+      "look": "barista",
+      "voice": "m2"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Kasia jest pierwszy raz w hiszpańskim barze. Kelner jest szybki i mówi krótko.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Hola, buenas tardes. ¿Qué le pongo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Un café con leche y un agua, por favor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "¿El agua fría o natural?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Fría, por favor. ¿Y tiene algo para comer?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Tenemos tostadas, cruasanes y tortilla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Una tostada con tomate, por favor. ¿Cuánto es?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Son cinco euros con cincuenta.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "¿Puedo pagar con tarjeta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Sí, claro. ¡Gracias!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Camarero mówi: „Dzień dobry. Co podać?”. Co odpowiada Kasia?",
+      "answer": "Un café con leche y un agua, por favor.",
+      "answerMeaning": "Kawę z mlekiem i wodę, proszę.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "camarero"
+        }
+      ],
+      "prompt": "Kasia mówi: „Mogę zapłacić kartą?”. Co odpowiada Camarero?",
+      "answer": "Sí, claro. ¡Gracias!",
+      "answerMeaning": "Tak, oczywiście. Dziękuję!",
+      "answerBy": "camarero"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

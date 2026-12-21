@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-6-changes",
+  "objective": "Opisujesz, jak zmieniają się ludzie: se puso roja, se ha vuelto muy tranquilo, se hizo médico, se quedó de piedra, se convirtió en influencer, llegó a ser directora. Wybierasz czasownik według rodzaju zmiany. Noc świętojańska na plaży w Walencji.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucas",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Jest 23 czerwca. Lucas, przyjaciel Marty ze szkoły, przyjeżdża do Walencji na noc świętojańską. Nie widzieli się dziesięć lat. Siedzą z Olą na plaży Malvarrosa i opowiadają, co się zmieniło.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "lucas",
+            "target": "¡Marta! Estás igual. Bueno, no: te has vuelto muy valenciana. ¡Hasta dices «xe»!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucas"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Qué va! Llevo aquí dos meses. Tú sí que has cambiado: ¿de verdad te hiciste médico?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucas",
+            "target": "Sí, pediatra. Y eso que en el instituto me ponía blanco al ver una aguja.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y el resto de la clase? Marta siempre habla de una tal Paula.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucas",
+            "target": "Paula se ha convertido en una influencer de cocina. Tiene medio millón de seguidores.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡No me digas! Si no sabía ni freír un huevo… Me he quedado de piedra.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucas",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucas",
+            "target": "Y el profe de Física se quedó calvo, se hizo budista y ahora da clases de meditación.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucas"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y Javi? El que te gustaba, Marta…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Ola! (Se pone roja.) Bueno, sí… ¿Qué fue de él?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucas",
+            "target": "Llegó a ser director de un banco a los treinta. Pero se volvió muy serio y muy aburrido.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucas"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Pues me alegro de que no se hiciera mi novio. ¡Me habría puesto de los nervios!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Venga, son las doce. ¡A saltar las olas y a quemar lo que queremos dejar atrás!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucas",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Lucas mówi: „Marta! Wyglądasz tak samo. No, nie: zrobiłaś się bardzo walencka. Nawet mówisz xe!”. Co odpowiada Marta?",
+      "answer": "¡Qué va! Llevo aquí dos meses. Tú sí que has cambiado: ¿de verdad te hiciste médico?",
+      "answerMeaning": "Coś ty! Jestem tu od dwóch miesięcy. To ty się zmieniłeś: naprawdę zostałeś lekarzem?",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucas",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Marta mówi: „No to cieszę się, że nie został moim chłopakiem. Działałby mi na nerwy!”. Co odpowiada Ola?",
+      "answer": "Venga, son las doce. ¡A saltar las olas y a quemar lo que queremos dejar atrás!",
+      "answerMeaning": "Dalej, jest północ. Skaczemy przez fale i palimy to, co chcemy zostawić za sobą!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-7-exchange",
+  "objective": "Wymieniasz i zwracasz rzeczy w sklepie: quería cambiar este libro por otro, me quedan pequeñas, ¿las tiene en un 39?, no tengo el tique, le damos un vale — otro / otra bez un, el mismo, cambiar por, quedar jak gustar i zaimki z bezokolicznikiem.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "dependiente",
+      "name": "Dependiente",
+      "look": "shopkeeper",
+      "voice": "m2"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependiente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Kilka dni po urodzinach Marta odkrywa, że jej brat też dał jej tę samą książkę kucharską. Idzie z Olą do sklepu, żeby ją wymienić. Ola przy okazji chce zwrócić botki, które kupiła w zeszłym tygodniu.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "Buenos días. ¿En qué puedo ayudarles?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "dependiente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Buenos días. Me regalaron este libro, pero mi hermano me ha regalado el mismo. ¿Me lo puede cambiar por otro?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "Claro. ¿Tiene el tique de regalo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Sí, aquí lo tengo. ¿Puedo cambiarlo por esta novela?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "Sí, cuesta lo mismo, así que no tiene que pagar nada más.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Yo quería devolver estas botas. Las compré la semana pasada, pero me quedan pequeñas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependiente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "¿Qué número son? ¿Quiere probarse otro número?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dependiente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Son un 38. ¿Las tiene en un 39?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "En negro ya no tenemos, lo siento. Las tengo en marrón. ¿Se las traigo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No, gracias, prefiero negras. ¿Me devuelve el dinero?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "¿Tiene el tique?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Uy… creo que no. Lo he perdido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependiente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "dependiente",
+            "target": "Sin tique no le puedo devolver el dinero, pero le puedo dar un vale para comprar otra cosa en la tienda.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dependiente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale, de acuerdo. ¡Y con el vale me compro otras botas en enero!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependiente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "dependiente"
+        }
+      ],
+      "prompt": "Marta mówi: „Dzień dobry. Dostałam tę książkę, ale brat podarował mi tę samą. Może mi ją pan wymienić na inną?”. Co odpowiada Dependiente?",
+      "answer": "Claro. ¿Tiene el tique de regalo?",
+      "answerMeaning": "Oczywiście. Ma pani paragon prezentowy?",
+      "answerBy": "dependiente"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "dependiente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Dependiente mówi: „Bez paragonu nie mogę oddać pani pieniędzy, ale mogę dać pani bon na zakupy czegoś innego w sklepie.”. Co odpowiada Ola?",
+      "answer": "Vale, de acuerdo. ¡Y con el vale me compro otras botas en enero!",
+      "answerMeaning": "Dobrze, zgoda. A za bon kupię sobie inne botki w styczniu!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-3-places",
+  "objective": "Nazywasz miejsca w mieście, pytasz, czy coś jest w pobliżu, i opisujesz, gdzie się znajduje: hay czy está, cerca de, al lado de.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "turista",
+      "name": "Turista",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "vecino",
+      "name": "Vecino",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vecino",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Turystka w Walencji szuka apteki i bankomatu.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "Perdone, ¿hay una farmacia por aquí?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "turista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vecino",
+            "target": "Sí, hay una en la calle Mayor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "¿Y está lejos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vecino",
+            "target": "No, está muy cerca, al lado del banco, a unos cinco minutos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vecino"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "¿Y hay un cajero automático cerca?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vecino",
+            "target": "Hay uno en el banco y otro enfrente del museo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vecino",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "turista",
+            "target": "¿Dónde está el museo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "turista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vecino",
+            "target": "En la plaza, entre el ayuntamiento y la iglesia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "Muchas gracias, muy amable.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vecino",
+            "target": "De nada. ¡Que vaya bien!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vecino"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vecino",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "vecino"
+        }
+      ],
+      "prompt": "Turista mówi: „Przepraszam, czy jest tu gdzieś apteka?”. Co odpowiada Vecino?",
+      "answer": "Sí, hay una en la calle Mayor.",
+      "answerMeaning": "Tak, jest jedna na ulicy Mayor.",
+      "answerBy": "vecino"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vecino",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "vecino"
+        }
+      ],
+      "prompt": "Turista mówi: „Bardzo dziękuję, to bardzo miło z Pana strony.”. Co odpowiada Vecino?",
+      "answer": "De nada. ¡Que vaya bien!",
+      "answerMeaning": "Nie ma za co. Powodzenia!",
+      "answerBy": "vecino"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

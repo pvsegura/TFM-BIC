@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-2-family",
+  "objective": "Przedstawiasz rodzinę, mówisz, kto ile ma lat i czym się zajmuje, opisujesz wygląd i charakter.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "elena",
+      "name": "Elena",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "bartek",
+      "name": "Bartek",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "bartek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Bartek pokazuje koleżance z pracy, Elenie, zdjęcia rodziny w telefonie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "¿Quién es este chico?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "elena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Es mi hermano Kuba. Tiene veintiocho años y es ingeniero.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "Es muy alto. ¿Y esta chica rubia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Es mi hermana Ola. Es estudiante de Medicina en Cracovia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "bartek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "¿Y estos señores son tus padres?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Sí. Mi madre es profesora y mi padre está jubilado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "bartek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "elena",
+            "target": "Tu madre parece muy simpática.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "elena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "bartek",
+            "target": "Sí, es muy alegre. ¿Y tú tienes hermanos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "elena",
+            "target": "No, soy hija única. Pero tengo muchos primos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "bartek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "bartek"
+        }
+      ],
+      "prompt": "Elena mówi: „Kim jest ten chłopak?”. Co odpowiada Bartek?",
+      "answer": "Es mi hermano Kuba. Tiene veintiocho años y es ingeniero.",
+      "answerMeaning": "To mój brat Kuba. Ma dwadzieścia osiem lat i jest inżynierem.",
+      "answerBy": "bartek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "elena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "bartek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "elena"
+        }
+      ],
+      "prompt": "Bartek mówi: „Tak, jest bardzo wesoła. A ty masz rodzeństwo?”. Co odpowiada Elena?",
+      "answer": "No, soy hija única. Pero tengo muchos primos.",
+      "answerMeaning": "Nie, jestem jedynaczką. Ale mam dużo kuzynów.",
+      "answerBy": "elena"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

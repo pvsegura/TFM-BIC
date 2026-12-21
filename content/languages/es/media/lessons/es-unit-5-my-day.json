@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-5-my-day",
+  "objective": "Opowiadasz o swoim dniu: czasowniki zwrotne, godziny, kolejność czynności i to, jak często coś robisz.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "pawe",
+      "name": "Paweł",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Lucía przeprowadza wywiad do szkolnej gazetki z Pawłem, Polakiem, który pracuje w Madrycie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Cómo es un día normal para ti?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Me levanto a las seis y media, me ducho y desayuno un café con una tostada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿A qué hora empiezas a trabajar?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "A las ocho. Voy al trabajo en metro; son veinte minutos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pawe"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Y dónde comes?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Normalmente como en la oficina con mis compañeros, a las dos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿Y por la tarde?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "Termino a las cinco. A veces voy al gimnasio y luego vuelvo a casa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "¿A qué hora cenas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pawe",
+            "target": "A las nueve, como los españoles. Y me acuesto a las once. ¡Nunca veo la tele!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pawe"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pawe"
+        }
+      ],
+      "prompt": "Lucía mówi: „Jak wygląda twój zwykły dzień?”. Co odpowiada Paweł?",
+      "answer": "Me levanto a las seis y media, me ducho y desayuno un café con una tostada.",
+      "answerMeaning": "Wstaję o wpół do siódmej, biorę prysznic i jem na śniadanie kawę z tostem.",
+      "answerBy": "pawe"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "pawe",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pawe"
+        }
+      ],
+      "prompt": "Lucía mówi: „O której jesz kolację?”. Co odpowiada Paweł?",
+      "answer": "A las nueve, como los españoles. Y me acuesto a las once. ¡Nunca veo la tele!",
+      "answerMeaning": "O dziewiątej, jak Hiszpanie. I kładę się o jedenastej. Nigdy nie oglądam telewizji!",
+      "answerBy": "pawe"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

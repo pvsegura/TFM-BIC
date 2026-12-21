@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-2-building-sentences",
+  "objective": "Cztery czasowniki, z których zbudujesz dziesiątki zdań — i najważniejsza różnica między ser a estar: soy de Polonia, estoy cansada, tengo treinta años, quiero un café.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ewa",
+      "name": "Ewa",
+      "look": "woman-d",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ewa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ewa pracuje w biurze w Madrycie. W przerwie podchodzi do niej kolega, Carlos.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Hola, Ewa. ¿Estás bien?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Estoy un poco cansada. Tengo mucho trabajo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Quieres un café?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Sí, quiero un café con leche, por favor.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Oye, ¿tu hermana es médica, verdad?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Sí, es médica. Tiene veintiocho años y está en Polonia, en Gdańsk.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ewa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Y tú quieres vivir en España?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "¡Sí! Quiero aprender español y vivir aquí.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ewa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ewa"
+        }
+      ],
+      "prompt": "Carlos mówi: „Cześć, Ewa. Wszystko w porządku?”. Co odpowiada Ewa?",
+      "answer": "Estoy un poco cansada. Tengo mucho trabajo.",
+      "answerMeaning": "Jestem trochę zmęczona. Mam dużo pracy.",
+      "answerBy": "ewa"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ewa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ewa"
+        }
+      ],
+      "prompt": "Carlos mówi: „A ty chcesz mieszkać w Hiszpanii?”. Co odpowiada Ewa?",
+      "answer": "¡Sí! Quiero aprender español y vivir aquí.",
+      "answerMeaning": "Tak! Chcę nauczyć się hiszpańskiego i mieszkać tutaj.",
+      "answerBy": "ewa"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

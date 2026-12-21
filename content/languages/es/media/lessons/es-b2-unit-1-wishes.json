@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-1-wishes",
+  "objective": "Wyrażasz życzenia możliwe i niemożliwe: ojalá me llamen (może się uda) i ojalá fuera viernes (na pewno nie). Mówisz, czego chciałbyś od innych: me gustaría que vinieras, sería genial que… i wzdychasz z zazdrością: ¡quién pudiera!",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "sra-moreno",
+      "name": "Sra. Moreno",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sra-moreno",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Poniedziałek, dziewiąta rano, pada deszcz. Ola i Javier piją kawę w agencji, zanim zacznie się praca. Ola wczoraj była na rozmowie w sprawie pracy w Walencji.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Qué lunes! Ojalá fuera viernes.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y ojalá no lloviera. Llevo una semana sin ver el sol.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Me gustaría que la oficina estuviera en la playa. Trabajaríamos con los pies en la arena.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Quién pudiera! Por cierto, el viernes hice la entrevista de Valencia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Y qué tal? ¿Te van a coger?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No lo sé. Me dijeron que tendrían una respuesta esta semana. Ojalá me llamen pronto, porque no duermo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sra-moreno",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ojalá te lo den… aunque, si te fueras, te echaría muchísimo de menos. ¿Quién me traería pierogi?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tranquilo, te enseñaría a hacerlos. Lo difícil es mi familia: me gustaría que mis padres hablaran español.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Para qué?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Para que pudieran visitarme solos sin perderse. Mi madre se pierde hasta en el aeropuerto de Cracovia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Buenos días. ¿Qué pasa aquí? ¿Soñando despiertos un lunes por la mañana?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Más o menos. Ojalá usted nos diera el viernes libre…",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sra-moreno",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Ya me gustaría a mí que me lo dieran a mí. ¡Venga, a trabajar!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sra-moreno",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Javier mówi: „Co za poniedziałek! Szkoda, że to nie piątek.”. Co odpowiada Ola?",
+      "answer": "Y ojalá no lloviera. Llevo una semana sin ver el sol.",
+      "answerMeaning": "I gdyby tylko nie padało. Od tygodnia nie widziałam słońca.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "sra-moreno",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sra-moreno"
+        }
+      ],
+      "prompt": "Ola mówi: „Mniej więcej. Gdyby tak dała nam pani wolny piątek…”. Co odpowiada Sra. Moreno?",
+      "answer": "Ya me gustaría a mí que me lo dieran a mí. ¡Venga, a trabajar!",
+      "answerMeaning": "Sama bym chciała, żeby ktoś mi go dał. No już, do pracy!",
+      "answerBy": "sra-moreno"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

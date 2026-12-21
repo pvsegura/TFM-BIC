@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-9-weather",
+  "objective": "Mówisz o pogodzie i temperaturze, rozumiesz prognozę i planujesz weekend: hace calor, está nublado, hay niebla, llueve, estamos a veinte grados, tengo frío i ir a + bezokolicznik.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Jest listopad w Walencji. Ola i Sofía planują weekend i patrzą na prognozę pogody.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Ola, ¿qué vamos a hacer este fin de semana?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Vamos a ir a la playa! En Polonia ahora hace mucho frío y aquí hace sol.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Uf, no sé. Mira el pronóstico: el sábado va a llover.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿En serio? ¿Y el domingo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "El domingo va a hacer sol, pero también va a hacer viento. Vamos a estar a veinte grados.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Veinte grados en noviembre? ¡Para mí eso es verano! En Varsovia hoy están a dos grados bajo cero y nieva.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Pues para mí veinte grados con viento es frío. En la playa voy a tener frío.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Entonces, ¿qué hacemos el sábado si llueve?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Podemos ir al cine o a un museo. Y el domingo vamos a la montaña a hacer senderismo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Buena idea! ¿Va a hacer frío en la montaña?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Un poco. Lleva un jersey y un chubasquero, por si acaso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. Pero en diciembre vas a venir conmigo a Polonia. ¡Allí vas a saber qué es el frío de verdad!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Va a nevar? ¡Me encanta la nieve, pero en Valencia casi nunca nieva!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „Ola, co robimy w ten weekend?”. Co odpowiada Ola?",
+      "answer": "¡Vamos a ir a la playa! En Polonia ahora hace mucho frío y aquí hace sol.",
+      "answerMeaning": "Jedziemy na plażę! W Polsce jest teraz bardzo zimno, a tu świeci słońce.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sofia"
+        }
+      ],
+      "prompt": "Ola mówi: „Dobra. Ale w grudniu jedziesz ze mną do Polski. Tam się dowiesz, co to prawdziwe zimno!”. Co odpowiada Sofía?",
+      "answer": "¿Va a nevar? ¡Me encanta la nieve, pero en Valencia casi nunca nieva!",
+      "answerMeaning": "Będzie padał śnieg? Uwielbiam śnieg, ale w Walencji prawie nigdy nie pada!",
+      "answerBy": "sofia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

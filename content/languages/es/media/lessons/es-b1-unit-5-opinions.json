@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-5-opinions",
+  "objective": "Mówisz, co myślisz, zgadzasz się i nie zgadzasz: creo que…, no creo que sea verdad, es verdad que…, pero…, me parece absurdo que…, tienes razón, depende. Wiesz, kiedy opinia wymaga indicativo, a kiedy subjuntivo.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W barze telewizor podaje wiadomość: znów dyskutuje się o tym, czy Hiszpania powinna mieć czas Londynu zamiast czasu Berlina. Marta, Javier, Ola i Piotr od razu się kłócą.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Habéis oído la noticia? Otra vez se habla de volver a la hora de Londres.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Ya era hora. Creo que vivimos con la hora equivocada desde 1940.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿Desde 1940? ¿Y eso?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Franco adelantó los relojes una hora, y se dice que fue para tener la hora de Alemania.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No creo que sea tan sencillo. Ese año otros países también cambiaron la hora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Puede ser, pero el resultado es el mismo: cenamos tardísimo y dormimos poco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "No es verdad que durmamos poco por culpa de la hora. Dormimos poco porque vemos series hasta la una.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "En eso tienes razón.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Es verdad que vemos muchas series, pero también es cierto que en Galicia, en diciembre, amanece casi a las nueve.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Exacto. Me parece absurdo que los niños vayan al colegio de noche.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues yo no estoy de acuerdo. En Polonia, en diciembre, a las cuatro ya es de noche y nadie se queja.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Hombre, yo sí me quejo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "¿Y tú qué opinas, Piotr? ¿Hora de Londres o de Berlín?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Depende. Si cambiar la hora significa que el bar cierra antes, no estoy de acuerdo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Uy! ¿Qué hora es? ¡Se nos ha escapado el último metro!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues no creo que el metro espere a nadie, ni con la hora de Londres ni con la de Berlín.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Javier mówi: „Słyszeliście wiadomość? Znowu mówi się o powrocie do czasu Londynu.”. Co odpowiada Marta?",
+      "answer": "Ya era hora. Creo que vivimos con la hora equivocada desde 1940.",
+      "answerMeaning": "Najwyższy czas. Uważam, że od 1940 roku żyjemy w złej strefie czasowej.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "piotr",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Pues no creo que el metro espere a nadie, ni con la hora de Londres ni con la de Berlín.",
+      "answerMeaning": "No to nie sądzę, żeby metro na kogoś czekało, ani według czasu Londynu, ani Berlina.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

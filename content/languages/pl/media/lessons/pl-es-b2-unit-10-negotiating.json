@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b2-unit-10-negotiating",
+  "objective": "Negocias con cortesía y firmeza: czy byłaby możliwość, byłbym wdzięczny, gdyby…, pod warunkiem że, niestety. Cuidado con los falsos amigos (firma, termin, pretensje). Kasia negocia una traducción.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "pan-wisniewski",
+      "name": "Pan Wiśniewski",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pan-wisniewski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Enero. Kasia negocia con un cliente, pan Wiśniewski, el contrato para traducir un catálogo. Se trata del plazo y de la tarifa.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "pan-wisniewski",
+            "target": "Pani Kasiu, chciałbym, żeby tłumaczenie było gotowe piętnastego.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "pan-wisniewski"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Rozumiem, ale to dwieście stron. Czy byłaby możliwość oddać je dwudziestego drugiego?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-wisniewski",
+            "target": "Dwudziesty drugi to dla nas za późno. Byłbym wdzięczny, gdyby Pani się postarała.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Mogłabym oddać połowę piętnastego, pod warunkiem że sprawdzą Państwo słowniczek.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-wisniewski",
+            "target": "Zgoda. A jeśli chodzi o cenę, chcielibyśmy utrzymać zeszłoroczną stawkę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Niestety nie mogę. Terminy są krótsze, a to kosztuje.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pan-wisniewski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pan-wisniewski",
+            "target": "Czy mogłaby Pani podać procent?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pan-wisniewski"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Dziesięć procent więcej. W zamian dołączam jedną darmową korektę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-wisniewski",
+            "target": "Brzmi rozsądnie. Prześle mi Pani umowę do podpisu?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Oczywiście, wyślę dziś po południu. Dziękuję za wyrozumiałość.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pan-wisniewski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Pan Wiśniewski dice: «Señora Kasia, quisiera que la traducción estuviera lista el día quince.». ¿Qué contesta Kasia?",
+      "answer": "Rozumiem, ale to dwieście stron. Czy byłaby możliwość oddać je dwudziestego drugiego?",
+      "answerMeaning": "Lo entiendo, pero son doscientas páginas. ¿Sería posible entregarlas el veintidós?",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pan-wisniewski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Pan Wiśniewski dice: «Suena razonable. ¿Me envía el contrato para la firma?». ¿Qué contesta Kasia?",
+      "answer": "Oczywiście, wyślę dziś po południu. Dziękuję za wyrozumiałość.",
+      "answerMeaning": "Por supuesto, lo mando esta tarde. Gracias por su comprensión.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-6-listening",
+  "objective": "Strategie słuchania: wyłapujesz słowa-klucze, rozumiesz godziny i liczby, łączysz wyrazy jak Hiszpanie i rozumiesz sens z kontekstu: son las tres y media, pero, porque, también.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "recepcionista",
+      "name": "Recepcionista",
+      "look": "woman-a",
+      "voice": "f2"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marek przyjeżdża późnym wieczorem do hotelu w Sewilli. Recepcjonistka mówi szybko. Dziś ćwiczysz technikę trzech odsłuchów. 1) Słuchasz bez tekstu i odpowiadasz sobie, o czym jest rozmowa.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Buenas noches. ¿Tiene una reserva?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Sí, a nombre de Marek Nowak.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Perfecto. Es una habitación doble para tres noches, ¿verdad?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Sí. ¿A qué hora es el desayuno?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "De siete a diez, en el primer piso. Su habitación es la doscientos cuatro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Y hay wifi en la habitación?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "recepcionista",
+            "target": "Sí, la contraseña está en la tarjeta. Pero el ascensor no funciona hoy, lo siento.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "recepcionista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "No pasa nada. Muchas gracias. ¡Buenas noches!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Recepcionista mówi: „Dobry wieczór. Ma pan rezerwację?”. Co odpowiada Marek?",
+      "answer": "Sí, a nombre de Marek Nowak.",
+      "answerMeaning": "Tak, na nazwisko Marek Nowak.",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "recepcionista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Recepcionista mówi: „Tak, hasło jest na karcie. Ale winda dziś nie działa, przykro mi.”. Co odpowiada Marek?",
+      "answer": "No pasa nada. Muchas gracias. ¡Buenas noches!",
+      "answerMeaning": "Nic nie szkodzi. Bardzo dziękuję. Dobranoc!",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

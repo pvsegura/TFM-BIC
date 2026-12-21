@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-6-office",
+  "objective": "Odbierasz telefony i piszesz maile w pracy: ¿de parte de quién?, un momento, le paso, está reunido, ¿quiere dejar un mensaje?, estoy escribiendo un correo, Estimada señora: le escribo para… — zwroty telefoniczne, estar + gerundio i estar + przymiotnik, formalny mail.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "sra-martinez",
+      "name": "Sra. Martínez",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "laura",
+      "name": "Laura",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "voz",
+      "name": "Voz",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "sra-martinez",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "laura",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "voz",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piotr dostał pracę! To jego pierwszy tydzień w recepcji hotelu. Dzwoni pani z biura podróży, która chce rozmawiać z dyrektorem, a potem koleżanka Laura pyta Piotra, co robi.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Hotel Valencia Centro, buenos días, le atiende Piotr. ¿En qué puedo ayudarle?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-martinez",
+            "target": "Buenos días. ¿Podría hablar con el señor Gómez, por favor?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿De parte de quién?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-martinez",
+            "target": "De Elena Martínez, de la agencia Viajes Sol.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-martinez"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Un momento, por favor… Lo siento, señora Martínez, el señor Gómez está reunido. ¿Quiere dejarle un mensaje?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-martinez",
+            "target": "Sí, por favor. El grupo de mañana llega a las diez, no a las doce. Son veinte personas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "sra-martinez",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "laura",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "voz",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "De acuerdo: llegan a las diez, veinte personas. ¿Me da su número de teléfono, por favor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-martinez",
+            "target": "Sí, es el seiscientos, cero, cero, cero, cero, cero, cero.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Perfecto. El señor Gómez la llama esta tarde. ¡Hasta luego!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "laura",
+            "target": "Piotr, ¿qué estás haciendo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "laura"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Estoy escribiendo un correo a la agencia. Acaban de cambiar la hora de llegada del grupo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "laura",
+            "target": "¿Ya has avisado al señor Gómez?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "sra-martinez",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "laura",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "voz",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Todavía no. Lleva toda la mañana reunido. Le he dejado una nota en la mesa.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "piotr"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "laura",
+            "target": "Vale. Oye, ¿puedes atender el teléfono diez minutos? Tengo que bajar al almacén.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Claro, no te preocupes… ¿Sí? Hotel Valencia Centro, buenos días.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "voz",
+            "target": "¿Está Pepe?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Lo siento, se ha equivocado de número. Esto es un hotel.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "voz",
+            "target": "¡Uy, perdone!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "sra-martinez",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "laura",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "voz",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sra-martinez"
+        }
+      ],
+      "prompt": "Co mówi teraz ta osoba?",
+      "answer": "Buenos días. ¿Podría hablar con el señor Gómez, por favor?",
+      "answerMeaning": "Dzień dobry. Czy mogłabym rozmawiać z panem Gómezem?",
+      "answerBy": "sra-martinez"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "piotr",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "sra-martinez",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "laura",
+            "x": 880,
+            "facing": "left"
+          },
+          {
+            "id": "voz",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Piotr. Co mówisz?",
+      "answer": "Lo siento, se ha equivocado de número. Esto es un hotel.",
+      "answerMeaning": "Przykro mi, pomyłka. Tu hotel.",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

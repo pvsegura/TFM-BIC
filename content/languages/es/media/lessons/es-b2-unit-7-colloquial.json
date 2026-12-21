@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-7-colloquial",
+  "objective": "Rozumiesz i używasz języka potocznego: currar, pasta, flipar, mola, estar hecho polvo, ser un rollo. Rozpoznajesz wypełniacze (o sea, en plan, es que, ¿sabes?) i wiesz, kiedy mówić tú, a kiedy usted. Piwo po pracy z kolegami Marty.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "dani",
+      "name": "Dani",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "dani",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piątek, siódma wieczorem. Dani, nowy stażysta, zaprasza Martę i Olę na piwo na Ruzafie. Dani mówi bardzo szybko i bardzo potocznie, a Marta nie zawsze go rozumie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "dani",
+            "target": "¿Qué pasa, tías? ¿Unas cañas? Invito yo, que hoy he cobrado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "dani"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Vale! Pero solo una, que estoy hecha polvo. Esta semana he currado un montón.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dani",
+            "target": "Ya, ya. Yo también. O sea, el informe de los alemanes ha sido un rollo, ¿sabes?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Bueno, pero te ha quedado muy bien. Andrés estaba flipando.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dani",
+            "target": "¿En serio? ¡Qué fuerte! Es que yo pensaba que me iba a echar la bronca.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Perdona, Dani, ¿«echar la bronca» es como «reñir»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "dani",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "dani",
+            "target": "Sí, en plan regañarte fuerte. Tú hablas superbién, tía, pero muy formal.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dani"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Es que en Madrid trabajaba con gente mayor y les hablaba de usted.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Aquí al jefe le hablamos de tú. Pero a la señora de la limpieza, que tiene setenta años, de usted.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dani",
+            "target": "Oye, ¿os mola el plan de mañana? Vamos a la playa y luego a un concierto. ¡Va a ser una pasada!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dani"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Me apunto. Pero ¿cuánta pasta cuesta la entrada?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dani",
+            "target": "Nada, es gratis. ¡Ya estás hablando como una valenciana, tía!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "dani",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Dani mówi: „Siema, dziewczyny! Po piwku? Ja stawiam, bo dziś dostałem wypłatę.”. Co odpowiada Marta?",
+      "answer": "¡Vale! Pero solo una, que estoy hecha polvo. Esta semana he currado un montón.",
+      "answerMeaning": "Dobra! Ale tylko jedno, bo jestem padnięta. W tym tygodniu strasznie dużo harowałam.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "dani",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "dani"
+        }
+      ],
+      "prompt": "Marta mówi: „Piszę się. Ale ile kasy kosztuje bilet?”. Co odpowiada Dani?",
+      "answer": "Nada, es gratis. ¡Ya estás hablando como una valenciana, tía!",
+      "answerMeaning": "Nic, jest za darmo. Już gadasz jak walenczanka!",
+      "answerBy": "dani"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-8-complaint",
+  "objective": "Składasz reklamację: opisujesz, co się stało, i żądasz rozwiązania. Solicito que me devuelvan…, No pagaré hasta que…, En cuanto reciba…, Les envío fotos para que comprueben… Znasz swoje prawa: 14 dni na zwrot, hoja de reclamaciones.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola zamówiła przez internet nową kanapę. Przyszła tydzień za późno i z dużą plamą. Sklep nie odbiera telefonu, więc Ola i Javier piszą reklamację.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Y esa cara? ¿No te gusta el sofá nuevo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mira: llegó una semana tarde, y además tiene una mancha enorme aquí. Y en la tienda nadie contesta al teléfono.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Pues hay que poner una reclamación por escrito. Por correo y con fotos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. Empiezo: «Estimados señores: Me pongo en contacto con ustedes para presentar una reclamación».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Bien. Ahora los hechos, en orden: qué compraste, cuándo, qué pasó. Con el número de pedido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«El 2 de diciembre compré el sofá Lisboa, pedido 48213. Debía llegar el día 9, pero llegó el 16 y con una mancha.»",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Perfecto. Adjunta las fotos para que comprueben el daño. ¿Y qué quieres: otro sofá o el dinero?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Otro sofá. Pero no quiero pagar el transporte otra vez.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Entonces: «Solicito que me cambien el sofá sin coste adicional».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y si añado: «No voy a usar el sofá hasta que vengan a recogerlo»?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Muy bien. Y al final: «En cuanto reciba su respuesta, les indicaré qué días estoy en casa».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y si no contestan? Ya los he llamado cinco veces.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Entonces vas a la OMIC, la oficina del consumidor del ayuntamiento. Pero normalmente con un correo así contestan.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Enviado. Ahora, hasta que llegue el sofá nuevo, ¿me dejas tu sillón?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Con una condición: sin que comas nada encima.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „Popatrz: przyszła tydzień za późno, a do tego ma tu ogromną plamę. A w sklepie nikt nie odbiera telefonu.”. Co odpowiada Javier?",
+      "answer": "Pues hay que poner una reclamación por escrito. Por correo y con fotos.",
+      "answerMeaning": "No to trzeba złożyć reklamację na piśmie. Mailem i ze zdjęciami.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „Wysłane. A teraz, dopóki nie przyjdzie nowa kanapa, pożyczysz mi swój fotel?”. Co odpowiada Javier?",
+      "answer": "Con una condición: sin que comas nada encima.",
+      "answerMeaning": "Pod jednym warunkiem: że nie będziesz na nim nic jeść.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

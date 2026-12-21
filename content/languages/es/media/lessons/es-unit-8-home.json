@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-8-home",
+  "objective": "Oglądasz mieszkanie do wynajęcia: pytasz o pokoje, meble i cenę, mówisz, gdzie co jest, i porównujesz: hay i está, encima de, al lado de, entre, más… que, mejor, tan… como i piętra (primer piso, tercer piso).",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "duena",
+      "name": "Dueña",
+      "look": "woman-c",
+      "voice": "f2"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "duena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marek, Polak, który pracuje w Madrycie, szuka mieszkania. Ogląda jedno w dzielnicy Chamberí; pokazuje mu je właścicielka.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "duena",
+            "target": "Hola, ¿eres Marek? Pasa, pasa. Este es el piso.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "duena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Hola, encantado. ¡Qué luminoso!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "duena",
+            "target": "Sí, es exterior y está en un cuarto piso con ascensor. Aquí está el salón, con el sofá y la mesa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Cuántos dormitorios hay?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "duena",
+            "target": "Hay dos: este, que es más grande, y aquel, que es más pequeño pero más tranquilo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Y la cocina?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "duena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "duena",
+            "target": "Está al lado del salón. Tiene lavadora, frigorífico y horno. Y el baño está entre los dos dormitorios.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "duena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Tiene calefacción? Soy polaco, pero en invierno siempre tengo frío.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "duena",
+            "target": "Sí, tiene calefacción y aire acondicionado. En verano en Madrid hace mucho calor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Cuánto es el alquiler?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "duena",
+            "target": "Novecientos euros al mes. Es un poco más caro que otros pisos del barrio, pero está mejor: está reformado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "¿Y la luz y el agua?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "duena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "duena",
+            "target": "Aparte, unos sesenta euros al mes.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "duena"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Me gusta mucho. ¿Puedo pensarlo hasta mañana?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "duena",
+            "target": "Claro, pero hay otras personas interesadas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "duena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Dueña mówi: „Cześć, ty jesteś Marek? Wejdź, wejdź. To jest to mieszkanie.”. Co odpowiada Marek?",
+      "answer": "Hola, encantado. ¡Qué luminoso!",
+      "answerMeaning": "Dzień dobry, miło mi. Ale jasne!",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "duena",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "duena"
+        }
+      ],
+      "prompt": "Marek mówi: „Bardzo mi się podoba. Mogę się zastanowić do jutra?”. Co odpowiada Dueña?",
+      "answer": "Claro, pero hay otras personas interesadas.",
+      "answerMeaning": "Jasne, ale są też inne zainteresowane osoby.",
+      "answerBy": "duena"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

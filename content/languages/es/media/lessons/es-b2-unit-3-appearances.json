@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-3-appearances",
+  "objective": "Opisujesz, jak ktoś się zachowuje i jakie sprawia wrażenie: habla como si fuera el jefe, siguió como si no hubiera pasado nada, parece que está enfadado, se nota que es nueva. Poznajesz como si + subjuntivo i de + bezokolicznik złożony: de haberlo sabido…",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola pracuje od tygodnia w biurze w Walencji. Podczas porannej przerwy na almuerzo rozmawia z koleżanką Nurią o nowych współpracownikach.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Qué tal tu primera semana? ¿Ya te has hecho al ritmo de la oficina?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Más o menos. Pero tengo una duda: ¿Carlos es el jefe? Habla como si fuera el director.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¡Qué va! Lleva aquí dos años más que tú, nada más. Le encanta dar órdenes como si mandara él.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya decía yo. Ayer me explicó cómo usar la impresora como si yo no hubiera visto una en mi vida.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Es su estilo. Y el lunes borró un archivo importante y siguió trabajando como si nada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿En serio? Pues parece muy seguro de sí mismo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Lo parece, sí. Pero no creas que todo es lo que parece. En el fondo es buena gente.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y la chica de la ventana? Da la impresión de que está siempre enfadada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Amparo? ¡Es la más simpática! Lo que pasa es que es muy tímida. Se nota que tú también lo eres un poco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Un poco, sí. Es que todo es nuevo. ¡Y nadie me había dicho que aquí se almuerza a las diez y media!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Es el esmorzaret, una institución en Valencia. De haberlo sabido, te lo habría dicho el primer día.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues ya lo sé. A partir de mañana me traigo el bocadillo como si fuera valenciana de toda la vida.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Nuria mówi: „Jak twój pierwszy tydzień? Przyzwyczaiłaś się już do rytmu biura?”. Co odpowiada Ola?",
+      "answer": "Más o menos. Pero tengo una duda: ¿Carlos es el jefe? Habla como si fuera el director.",
+      "answerMeaning": "Mniej więcej. Ale mam pytanie: Carlos jest szefem? Mówi, jakby był dyrektorem.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Nuria mówi: „Wygląda, tak. Ale nie myśl, że wszystko jest takie, jak wygląda. W gruncie rzeczy to dobry człowiek.”. Co odpowiada Ola?",
+      "answer": "¿Y la chica de la ventana? Da la impresión de que está siempre enfadada.",
+      "answerMeaning": "A dziewczyna przy oknie? Sprawia wrażenie, jakby ciągle była zła.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-a2-unit-11-favours",
+  "objective": "Pides favores y permiso, aceptas y rechazas con educación: czy mogłaby pani podlewać kwiaty?, mógłbyś wziąć kota?, czy byłaby pani tak miła i…?, pożyczysz mi rower?, bardzo bym chciał, ale… — el condicional (tryb przypuszczający), sus formas según el género y su acento.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "halina",
+      "name": "Halina",
+      "look": "woman-c",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "halina",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "El sábado Kasia vuela a España dos semanas. Primero pide un favor a su vecina, la señora Halina, y después busca a alguien que cuide de su gato Mruczek.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Dzień dobry, pani Halino. Czy mogłabym panią prosić o przysługę?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Oczywiście, kochanie. Słucham.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "W sobotę lecę do Hiszpanii na dwa tygodnie. Czy mogłaby pani podlewać moje kwiaty?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Nie ma sprawy. Jak często mam je podlewać?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "halina"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Mniej więcej dwa razy w tygodniu. I czy byłaby pani tak miła i odebrała paczkę, jeśli przyjdzie?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Oczywiście. Proszę mi zostawić klucz, wszystkim się zajmę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "halina",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Bardzo dziękuję. Przywiozę pani coś z Hiszpanii.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Ależ nie trzeba! No… chyba że turrón. Tego bym spróbowała.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Javier, zrobiłbyś mi wielką przysługę? Mógłbyś zaopiekować się Mruczkiem przez dwa tygodnie?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Bardzo bym chciał, ale mój współlokator ma alergię na koty.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Szkoda… A Tomek?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Zapytaj go. Na pewno się zgodzi.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "halina",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Tomek, czy mógłbyś wziąć Mruczka na dwa tygodnie?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Nie ma sprawy. Ale pożyczyłabyś mi rower, kiedy cię nie będzie?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Jasne! Umowa stoi. Czy mogę przywieźć ci Mruczka w piątek?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Lepiej w czwartek, bo w piątek pracuję do późna.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Świetnie. Jesteś kochany!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "halina",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "halina"
+        }
+      ],
+      "prompt": "Kasia dice: «Buenas tardes, señora Halina. ¿Le podría pedir un favor?». ¿Qué contesta Halina?",
+      "answer": "Oczywiście, kochanie. Słucham.",
+      "answerMeaning": "Claro, cariño. Dime.",
+      "answerBy": "halina"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "halina",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Tomek dice: «Mejor el jueves, que el viernes trabajo hasta tarde.». ¿Qué contesta Kasia?",
+      "answer": "Świetnie. Jesteś kochany!",
+      "answerMeaning": "Perfecto. ¡Eres un sol!",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-4-restaurant",
+  "objective": "Zamawiasz menu dnia, pytasz o skład potraw, mówisz o preferencjach i alergiach, prosisz o rachunek.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "camarero",
+      "name": "Camarero",
+      "look": "barista",
+      "voice": "m2"
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "look": "woman-b",
+      "voice": "f2"
+    },
+    {
+      "id": "tomas",
+      "name": "Tomás",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "anna",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomas",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Wtorek, 14:30, mała restauracja w Salamance. Anna i jej kolega Tomás zamawiają menu dnia.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Buenas tardes. ¿Qué van a tomar?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "anna",
+            "target": "Yo quería el menú del día. ¿Qué hay de primero?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Hay gazpacho, ensalada mixta o lentejas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "anna",
+            "target": "De primero, gazpacho, y de segundo, pollo asado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "anna"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomas",
+            "target": "Para mí, la ensalada. ¿El pescado lleva salsa?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Sí, lleva una salsa de mantequilla y nata.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "anna",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomas",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomas",
+            "target": "Es que soy alérgico a la lactosa. ¿Puede ser sin salsa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomas"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "Claro, sin problema. ¿Y de beber?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "anna",
+            "target": "Agua sin gas para los dos, por favor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "camarero",
+            "target": "¿Qué quieren de postre? Hay flan, fruta o arroz con leche.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "camarero"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomas",
+            "target": "Fruta, por favor. Y la cuenta cuando pueda.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "anna",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomas",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "anna"
+        }
+      ],
+      "prompt": "Camarero mówi: „Dzień dobry. Co Państwo zamawiają?”. Co odpowiada Anna?",
+      "answer": "Yo quería el menú del día. ¿Qué hay de primero?",
+      "answerMeaning": "Poproszę menu dnia. Co jest na pierwsze danie?",
+      "answerBy": "anna"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "camarero",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "anna",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomas",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomas"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Tomás. Co mówisz?",
+      "answer": "Fruta, por favor. Y la cuenta cuando pueda.",
+      "answerMeaning": "Owoce, poproszę. I rachunek, kiedy Pan będzie mógł.",
+      "answerBy": "tomas"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-7-gift",
+  "objective": "Wybierasz prezent i dajesz go na urodzinach: ¿qué le regalamos?, la bufanda, la compramos, ¿se lo envolvemos?, ¿te gusta?, me lo ha regalado Ola, conozco a Marta — zaimki dopełnienia lo, la, los, las i le, les, połączenie se lo i „a” przed osobą.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "dependienta",
+      "name": "Dependienta",
+      "look": "shopkeeper",
+      "voice": "f2"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "dependienta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W sobotę Marta ma urodziny. Ola i Sofía idą do sklepu, żeby kupić jej prezent, a wieczorem dają go na przyjęciu.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "El sábado es el cumpleaños de Marta. ¿Qué le regalamos?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mira esta bufanda. Es preciosa y Marta siempre tiene frío.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Sí! Pero no me gusta el color. ¿La tienen en azul?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Sí, aquí la tienen. Es de lana, muy suave. Cuesta treinta y cinco euros.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dependienta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perfecto, la compramos. Y también este libro de cocina, Marta lo quiere desde hace meses.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Muy bien. ¿Es para regalo? ¿Se lo envuelvo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "dependienta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Sí, por favor. ¿Y si a Marta no le gusta, la puede cambiar?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dependienta",
+            "target": "Claro, con el tique la puede cambiar en un mes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Feliz cumpleaños, Marta! Esto es para ti, de parte de Sofía y mía.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Gracias! ¿Lo abro ahora? … ¡Una bufanda! ¡Y el libro de cocina! ¿Cómo lo sabíais?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Porque nos lo has dicho veinte veces.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Me encanta la bufanda! Me la pongo ahora mismo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "dependienta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Marta, ¿conoces a mi hermano? Ha venido de Madrid para la fiesta.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "No, no lo conozco. ¡Encantada! Ahora, ¿quién quiere tarta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "dependienta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „W sobotę są urodziny Marty. Co jej kupimy w prezencie?”. Co odpowiada Ola?",
+      "answer": "Mira esta bufanda. Es preciosa y Marta siempre tiene frío.",
+      "answerMeaning": "Zobacz ten szalik. Jest śliczny, a Marcie zawsze jest zimno.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "dependienta",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Javier mówi: „Marto, znasz mojego brata? Przyjechał z Madrytu na imprezę.”. Co odpowiada Marta?",
+      "answer": "No, no lo conozco. ¡Encantada! Ahora, ¿quién quiere tarta?",
+      "answerMeaning": "Nie, nie znam go. Miło mi! A teraz — kto chce tort?",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-day-3-questions",
+  "objective": "Qué, quién, dónde, cuándo, cuánto, cómo — sześć pytań, które otwierają każdą rozmowę, i szybkie odpowiedzi: aquí, allí, hoy, mañana, a las diez.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "turista",
+      "name": "Turista",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "senora",
+      "name": "Señora",
+      "look": "woman-d",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "Perdón, señora, ¿dónde está la estación?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "turista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "Está allí, a la derecha.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "¿Y cuándo sale el tren a Toledo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "A las diez. Y hay otro a las doce.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "senora"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "turista",
+            "target": "¿Cuánto cuesta el billete?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "Unos quince euros, creo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "turista",
+            "target": "¡Muchas gracias!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "turista"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "senora",
+            "target": "De nada. ¡Buen viaje!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "senora"
+        }
+      ],
+      "prompt": "Turista mówi: „Przepraszam panią, gdzie jest dworzec?”. Co odpowiada Señora?",
+      "answer": "Está allí, a la derecha.",
+      "answerMeaning": "Jest tam, po prawej.",
+      "answerBy": "senora"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "turista",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "senora",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "senora"
+        }
+      ],
+      "prompt": "Turista mówi: „Bardzo dziękuję!”. Co odpowiada Señora?",
+      "answer": "De nada. ¡Buen viaje!",
+      "answerMeaning": "Nie ma za co. Szczęśliwej podróży!",
+      "answerBy": "senora"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

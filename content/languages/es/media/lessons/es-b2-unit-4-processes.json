@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-4-processes",
+  "objective": "Opowiadasz o procesach, które trwają albo dopiero się kończą: llevo cuatro meses buscando trabajo, llevo dos semanas sin dormir bien, llevo enviados cincuenta currículos, ando buscando piso, voy mejorando, acabé trabajando de camarera. Peryfrazy z gerundio i participio.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marta w końcu przyjeżdża do Walencji i śpi na kanapie Oli, tak jak obiecała. Od kilku miesięcy szuka pracy. Siedzą na tarasie i rozmawiają.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Por fin estrenas el sofá! ¿Qué tal estás? Por teléfono te noto cansada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Lo estoy. Llevo cuatro meses buscando trabajo y llevo dos semanas sin dormir bien.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Cuatro meses ya? ¿Y cuántas solicitudes has enviado?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Llevo enviados más de cincuenta currículos. Y solo me han llamado de dos sitios.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Bueno, dos son más que ninguno. ¿Y qué pasó en las entrevistas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "En la primera me ofrecieron unas prácticas sin sueldo. En la segunda acabamos hablando de fútbol durante media hora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Eso es buena señal! A lo mejor le caíste bien.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Eso espero. Mientras tanto ando haciendo traducciones para una agencia, pero pagan poquísimo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Yo cuando llegué a Madrid acabé trabajando de camarera tres meses. Y luego mira.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Ya. ¿Y tú qué tal por aquí? ¿Te vas acostumbrando?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Poco a poco. Voy entendiendo algo de valenciano y ya me sé el camino al trabajo sin mapa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Se te ve feliz. Llevas aquí un mes y parece que llevas años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es que el mar ayuda. Y oye, mi empresa lleva semanas buscando traductores. ¿Te paso el contacto?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¿En serio? ¡Llevo cuatro meses esperando oír eso!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Ola mówi: „W końcu testujesz kanapę! Jak się masz? Przez telefon wydajesz się zmęczona.”. Co odpowiada Marta?",
+      "answer": "Lo estoy. Llevo cuatro meses buscando trabajo y llevo dos semanas sin dormir bien.",
+      "answerMeaning": "Bo jestem. Od czterech miesięcy szukam pracy i od dwóch tygodni nie śpię dobrze.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Ola mówi: „Bo morze pomaga. I słuchaj, moja firma od kilku tygodni szuka tłumaczy. Dać ci kontakt?”. Co odpowiada Marta?",
+      "answer": "¿En serio? ¡Llevo cuatro meses esperando oír eso!",
+      "answerMeaning": "Serio? Od czterech miesięcy czekam, żeby to usłyszeć!",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

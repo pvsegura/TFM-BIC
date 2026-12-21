@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-1-countries",
+  "objective": "Mówisz, skąd jesteś, jakiej jesteś narodowości i jakimi językami mówisz; pytasz o to innych.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "profesora",
+      "name": "Profesora",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "luca",
+      "name": "Luca",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "luca",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Pierwsze zajęcia w szkole językowej w Walencji. Uczniowie się poznają.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "profesora",
+            "target": "Hola a todos. Yo soy Carmen, la profesora. ¿Y tú?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "profesora"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Hola, soy Marta. Soy polaca, de Wrocław.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora",
+            "target": "¡Qué bien! ¿Y tú, de dónde eres?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "luca",
+            "target": "Me llamo Luca y soy italiano, de Turín.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "luca"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora",
+            "target": "¿Qué lenguas hablas, Luca?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "luca",
+            "target": "Hablo italiano, inglés y un poco de español.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "luca",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Yo hablo polaco, alemán y también un poco de español.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora",
+            "target": "Perfecto. Aquí todos somos estudiantes de español.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "luca",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marta"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Marta. Co mówisz?",
+      "answer": "Hola, soy Marta. Soy polaca, de Wrocław.",
+      "answerMeaning": "Cześć, jestem Marta. Jestem Polką, z Wrocławia.",
+      "answerBy": "marta"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marta",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "luca",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "profesora"
+        }
+      ],
+      "prompt": "Marta mówi: „Ja mówię po polsku, po niemiecku i też trochę po hiszpańsku.”. Co odpowiada Profesora?",
+      "answer": "Perfecto. Aquí todos somos estudiantes de español.",
+      "answerMeaning": "Doskonale. Tutaj wszyscy jesteśmy uczniami hiszpańskiego.",
+      "answerBy": "profesora"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

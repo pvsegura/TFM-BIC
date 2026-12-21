@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-2-wishes",
+  "objective": "Składasz życzenia i mówisz, czego chcesz od innych: ¡que tengas suerte!, quiero que vuelvas, espero que vengáis, ojalá haya vuelos baratos. Poznajesz subjuntivo, czyli hiszpański tryb łączący, i odróżniasz espero volver od espero que vuelvas.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Sofía dostała pracę w Krakowie i jutro wyjeżdża z Walencji na rok. Przyjaciele urządzają jej pożegnanie i dają nietypowy prezent.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Un momento, por favor! Antes del brindis, Sofía tiene que abrir su regalo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Una caja llena de papelitos? ¿Qué es esto?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Son deseos. Queremos que abras uno cada domingo en Cracovia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué bonito! ¿Puedo leer uno ahora?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Solo uno. Y espero que no sea el mío, que es muy cursi.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "«Ojalá encuentres pronto un abrigo de verdad. El tuyo es para la playa.» ¡Este es de Ola!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Claro! En enero me lo agradecerás.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Otro, otro… «Que tengas mucha suerte, que hagas amigos y que no te olvides de nosotros.» Ay, voy a llorar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ese es mío. Aunque, la verdad, yo quiero que vuelvas pronto. Pero eso no lo he escrito.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "¡Javier! Nosotros queremos que Sofía sea feliz, ¿no?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Sí, sí. Que sea feliz… y que venga en Fallas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Yo también espero venir en marzo. ¡Ya he mirado los vuelos!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Por cierto, mi tía vive en Cracovia y quiere que comas con ella el domingo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿En serio? ¿Y qué le llevo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Unas flores. Y mucha hambre: te pondrá tres platos y el postre.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Venga, el brindis. ¡Por Sofía! ¡Que te vaya muy bien!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Gracias, de verdad. Y espero que vengáis todos a verme.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Ojalá haya vuelos baratos!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sofia"
+        }
+      ],
+      "prompt": "Javier mówi: „Chwileczkę! Przed toastem Sofía musi otworzyć prezent.”. Co odpowiada Sofía?",
+      "answer": "¿Una caja llena de papelitos? ¿Qué es esto?",
+      "answerMeaning": "Pudełko pełne karteczek? Co to jest?",
+      "answerBy": "sofia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Sofía mówi: „Naprawdę dziękuję. I mam nadzieję, że wszyscy mnie odwiedzicie.”. Co odpowiada Javier?",
+      "answer": "¡Ojalá haya vuelos baratos!",
+      "answerMeaning": "Oby były tanie loty!",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

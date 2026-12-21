@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-12-report",
+  "objective": "Zadanie końcowe B1: piszesz reportaż o swoim mieście dla hiszpańskich czytelników. Opisujesz historię (fue construido), przytaczasz słowa innych (me contó que…), doradzasz (os recomiendo que vayáis) i podkreślasz (lo que más me gusta…). Łączysz narzędzia całego B1.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sra-moreno",
+      "name": "Sra. Moreno",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Biuro podróży, w którym pracuje Ola, prosi ją o reportaż o Krakowie na swoją stronę. Ola rozmawia z szefową, panią Moreno, i z Javierem, który był w Krakowie tylko raz.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Aleksandra, necesito que escribas un reportaje sobre Cracovia para la web. Que no sea una guía aburrida: quiero que la gente tenga ganas de ir.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perfecto. Llevo semanas pensando en ello. Lo que quiero contar no es solo lo que hay que ver, sino cómo se vive allí.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "¿Y por dónde empezarías?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Por la plaza del Mercado. Es una de las plazas medievales más grandes de Europa. En el centro está la Lonja de los Paños, que fue reconstruida en el siglo dieciséis.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Y lo de la trompeta. Cuando estuve allí, un guía me dijo que desde la torre se toca una melodía cada hora y que se para en medio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El hejnał. Cuenta la leyenda que un trompetista fue alcanzado por una flecha mientras avisaba de un ataque. Por eso la melodía se corta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "Eso me encanta. ¿Y qué recomendarías a alguien que va solo tres días?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Le recomiendo que suba al Wawel por la mañana y que pase la tarde en Kazimierz, el antiguo barrio judío.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y que no se vayan sin probar un obwarzanek, el pan en forma de anillo que se vende en carritos por toda la ciudad. Mi abuela dice que es el desayuno de los estudiantes desde hace siglos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-moreno",
+            "target": "¿Cuándo crees que estará listo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-moreno"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "En cuanto tenga las fotos, se lo mando. Ya he dejado de buscar en internet: este fin de semana vuelvo a Cracovia y las hago yo misma.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Y si te acompaño? Para el reportaje, claro. Alguien tendrá que probar los obwarzanki.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sra-moreno"
+        }
+      ],
+      "prompt": "Ola mówi: „Świetnie. Od tygodni o tym myślę. To, co chcę opowiedzieć, to nie tylko co trzeba zobaczyć, ale jak się tam żyje.”. Co odpowiada Sra. Moreno?",
+      "answer": "¿Y por dónde empezarías?",
+      "answerMeaning": "A od czego byś zaczęła?",
+      "answerBy": "sra-moreno"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sra-moreno",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „Jak tylko będę miała zdjęcia, wyślę go pani. Przestałam już szukać w internecie: w ten weekend wracam do Krakowa i zrobię je sama.”. Co odpowiada Javier?",
+      "answer": "¿Y si te acompaño? Para el reportaje, claro. Alguien tendrá que probar los obwarzanki.",
+      "answerMeaning": "A jeśli z tobą pojadę? Dla reportażu, oczywiście. Ktoś będzie musiał spróbować obwarzanków.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

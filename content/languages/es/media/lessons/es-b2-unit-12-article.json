@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-12-article",
+  "objective": "Zadanie końcowe B2: piszesz artykuł z własną opinią. Stawiasz tezę, ustępujesz (aunque), przypuszczasz (si + subjuntivo), powołujesz się na innych (según) i kończysz wnioskiem. Ola pisze o tłumaczach automatycznych.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "andres",
+      "name": "Andrés",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "andres",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Maj. Andrés prosi Olę o artykuł do firmowego biuletynu: czy warto uczyć się języków, skoro są tłumacze automatyczne? Ola omawia plan z Nurią.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Ola, me gustaría que escribieras un artículo para el boletín: ¿merece la pena aprender idiomas habiendo traductores automáticos?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "andres"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. ¿Quieres un texto informativo o mi opinión?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Tu opinión. Pero que se note que has pensado en los que opinan lo contrario.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Y cuál es tu tesis?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Que aunque el traductor sea cómodo, no sustituye a la persona. No es que traduzca mal; es que no conoce a quien tienes delante.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Si yo tuviera que viajar mañana, usaría el traductor y punto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "andres",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y te sacaría de apuros. Pero cuanto más dependes de él, menos te atreves a hablar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Pon un ejemplo, que así convence más.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mi propio caso: llevo más de un año viviendo en Valencia y hasta que no empecé a bromear en español no me sentí en casa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Eso sí que no lo hace ninguna máquina.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "andres",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Andrés mówi: „Ola, chciałbym, żebyś napisała artykuł do biuletynu: czy warto uczyć się języków, skoro są tłumacze automatyczne?”. Co odpowiada Ola?",
+      "answer": "Vale. ¿Quieres un texto informativo o mi opinión?",
+      "answerMeaning": "Dobrze. Chcesz tekst informacyjny czy moją opinię?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "andres",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "nuria"
+        }
+      ],
+      "prompt": "Ola mówi: „Mój własny przypadek: od ponad roku mieszkam w Walencji i dopóki nie zaczęłam żartować po hiszpańsku, nie czułam się jak w domu.”. Co odpowiada Nuria?",
+      "answer": "Eso sí que no lo hace ninguna máquina.",
+      "answerMeaning": "Tego akurat żadna maszyna nie zrobi.",
+      "answerBy": "nuria"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-1-experiences",
+  "objective": "Pytasz i opowiadasz o tym, co już w życiu robiłeś, a czego jeszcze nie: ¿has estado alguna vez en…?, he visto, nunca he probado, una vez, muchas veces, todavía no — pretérito perfecto i nieregularne imiesłowy.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola, Polka, która od roku pracuje w Walencji, je kolację na tarasie u koleżanki z pracy, Sofíi. Są też Javier i Marta. Po deserze Sofía proponuje grę: każdy pyta drugą osobę, czy coś kiedyś w życiu zrobiła.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¿Jugamos a «¿Alguna vez…?»? Empiezo yo. Ola, ¿has estado alguna vez en Andalucía?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, he estado dos veces, en Sevilla y en Granada. He visto la Alhambra y me ha encantado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Javier, ¿y tú has estado alguna vez en Polonia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "No, nunca he estado en Polonia, pero he comido pierogi en un restaurante polaco aquí, en Valencia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y te han gustado?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Muchísimo! Marta, te toca. ¿Has hecho alguna vez algo peligroso?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Pues sí. He saltado en paracaídas una vez… ¡y no he vuelto a hacerlo!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Qué valiente! Ola, ¿has escrito alguna vez un poema en español?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No, todavía no. He escrito muchos correos de trabajo, pero poemas… nunca.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Sofía, ¿has conocido alguna vez a una persona famosa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Una vez he visto a un actor muy famoso en el aeropuerto de Madrid, pero no he dicho nada. ¡Qué vergüenza!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué pena! Última pregunta: ¿quién no ha ido nunca a una mascletà?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "marta",
+            "target": "Yo. Nunca he ido. No me gusta el ruido.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿En serio? ¡Pero si eres de Valencia!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sofía mówi: „Zagramy w Czy kiedyś…?? Ja zaczynam. Ola, byłaś kiedyś w Andaluzji?”. Co odpowiada Ola?",
+      "answer": "Sí, he estado dos veces, en Sevilla y en Granada. He visto la Alhambra y me ha encantado.",
+      "answerMeaning": "Tak, byłam dwa razy, w Sewilli i w Granadzie. Widziałam Alhambrę i bardzo mi się podobała.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sofia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "marta",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Marta mówi: „Ja. Nigdy nie byłam. Nie lubię hałasu.”. Co odpowiada Javier?",
+      "answer": "¿En serio? ¡Pero si eres de Valencia!",
+      "answerMeaning": "Serio? Przecież jesteś z Walencji!",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

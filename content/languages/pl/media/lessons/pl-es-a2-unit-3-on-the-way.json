@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-a2-unit-3-on-the-way",
+  "objective": "Cuentas una mañana desastrosa y tus viajes: zaspałem, wyszedłem z domu, autobus nie przyjechał, poszedłem pieszo, szedłem czterdzieści minut, ostatni raz pojechałam tam w 2022 roku — iść / chodzić, jechać / jeździć y sus perfectivos con prefijo (pójść, przyjść, wyjść, pojechać, przyjechać).",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "pani-anna",
+      "name": "Pani Anna",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-anna",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Es martes, las diez y media. Javier llega a la oficina tarde y sin aliento. La señora Anna y Tomek le preguntan qué ha pasado y después la conversación pasa a la visita de los clientes de Valencia.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "pani-anna",
+            "target": "Panie Javierze, nareszcie! Co się stało?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "pani-anna"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Co za poranek! Budzik nie zadzwonił i zaspałem. Wyszedłem z domu dopiero o dziewiątej.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Potem czekałem dwadzieścia minut na przystanku, ale autobus nie przyjechał, więc poszedłem pieszo. Szedłem czterdzieści minut!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-anna",
+            "target": "Ojej! Spokojnie, nic się nie stało. Mnie wczoraj też to spotkało: tramwaj się zepsuł i przyjechałam do pracy o dziesiątej.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pani-anna"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "A zebranie o dziewiątej?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-anna",
+            "target": "Zaczęli beze mnie i to było najkrótsze zebranie w roku!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-anna",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Słuchajcie, widzieliście maila od klientów z Walencji? Potwierdzili przyjazd.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-anna",
+            "target": "Świetnie! Tomek, byłeś kiedyś w Walencji?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Nie, nigdy. W tym roku prawie nigdzie nie jeździłem.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ja jeździłem do Walencji wiele razy. Ostatni raz pojechałem tam w 2022 roku na ślub kolegi.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-anna",
+            "target": "A ja byłam w Hiszpanii dziesięć lat temu, w Barcelonie. Bardzo mi się podobało.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Tomek, pojedź ze mną latem! Pokażę ci Morze Śródziemne.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-anna",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Pani Anna dice: «¡Javier, por fin! ¿Qué ha pasado?». ¿Qué contesta Javier?",
+      "answer": "Co za poranek! Budzik nie zadzwonił i zaspałem. Wyszedłem z domu dopiero o dziewiątej.",
+      "answerMeaning": "¡Qué mañana! No ha sonado el despertador y me he dormido. No he salido de casa hasta las nueve.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-anna",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Pani Anna dice: «Y yo estuve en España hace diez años, en Barcelona. Me gustó mucho.». ¿Qué contesta Javier?",
+      "answer": "Tomek, pojedź ze mną latem! Pokażę ci Morze Śródziemne.",
+      "answerMeaning": "¡Tomek, vente conmigo en verano! Te enseño el Mediterráneo.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

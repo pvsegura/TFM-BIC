@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-5-debate",
+  "objective": "Porządkujesz argumenty i prowadzisz dyskusję: por un lado… por otro…, en primer lugar, además, sin embargo, en cambio, aunque, por eso, es decir, en resumen. Mówisz, co jest dobre, a co złe: lo bueno es que…, lo malo es que…",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "sergio",
+      "name": "Sergio",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "andres",
+      "name": "Andrés",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "pilar",
+      "name": "Pilar",
+      "look": "woman-d",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sergio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "andres",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pilar",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Stara kamienica w Madrycie, pięć pięter i ani jednej windy. Sąsiedzi zebrali się na klatce schodowej, bo jest wreszcie kosztorys windy. Sergio prowadzi zebranie, pani Pilar mieszka na czwartym piętrze, Andrés na parterze, a Ola na piątym.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "sergio",
+            "target": "Buenas tardes a todos. Primer punto: el ascensor. Por fin tenemos el presupuesto.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sergio"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "A ver, ¿cuánto?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sergio",
+            "target": "Noventa mil euros. Somos diez pisos, así que sale a nueve mil por vecino.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "¡Nueve mil euros! Yo vivo en el bajo. ¿Para qué quiero yo un ascensor?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "andres"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pilar",
+            "target": "Pues para subir a verme, hijo, que nunca subes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Yo lo veo así. Por un lado, es mucho dinero, eso está claro. Por otro lado, doña Pilar tiene ochenta y dos años y vive en el cuarto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sergio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "andres",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pilar",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pilar",
+            "target": "Y sin ascensor ya casi no bajo a la calle. Por eso la compra me la sube el chico de la frutería.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pilar"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Lo entiendo, doña Pilar. Sin embargo, nueve mil euros es lo que gano en seis meses.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Además, un piso con ascensor vale más. Es decir, no es un gasto, es una inversión.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Eso es verdad para vosotros. En cambio, mi piso vale lo mismo con ascensor o sin él.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "andres"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sergio",
+            "target": "Lo bueno es que podemos pagarlo en tres años. Lo malo es que las obras duran cuatro meses, con polvo y ruido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Ya, pero en tres años también son nueve mil euros.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sergio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "andres",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pilar",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Andrés, una pregunta: ¿tú cuántos años tienes?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Cincuenta y ocho. ¿Por qué?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Porque dentro de veinte años tú también vas a tener casi ochenta. Por eso conviene pensarlo ahora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "andres",
+            "target": "Vale, vale. En resumen: soy el malo de la película.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "andres"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sergio",
+            "target": "Nadie ha dicho eso. Vamos a votar. ¿Quién está a favor? ¿Y en contra?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sergio",
+            "target": "Siete a favor y tres en contra. Así que vamos a tener ascensor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sergio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "andres",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pilar",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "andres",
+            "target": "Pues, por lo menos, que el ascensor pare en el bajo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "andres"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pilar",
+            "target": "Claro, hijo. Así subes a verme.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sergio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "andres",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pilar",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "andres"
+        }
+      ],
+      "prompt": "Sergio mówi: „Dzień dobry wszystkim. Punkt pierwszy: winda. Wreszcie mamy kosztorys.”. Co odpowiada Andrés?",
+      "answer": "A ver, ¿cuánto?",
+      "answerMeaning": "No to ile?",
+      "answerBy": "andres"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sergio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "andres",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pilar",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pilar"
+        }
+      ],
+      "prompt": "Andrés mówi: „No to przynajmniej niech winda zatrzymuje się na parterze.”. Co odpowiada Pilar?",
+      "answer": "Claro, hijo. Así subes a verme.",
+      "answerMeaning": "Oczywiście, synku. Wtedy będziesz mnie odwiedzał.",
+      "answerBy": "pilar"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

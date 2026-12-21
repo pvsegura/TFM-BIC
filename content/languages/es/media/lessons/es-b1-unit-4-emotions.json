@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-4-emotions",
+  "objective": "Mówisz, co cię cieszy, martwi, złości i zaskakuje: me alegro de que estés aquí, me preocupa que tarde, me da vergüenza hablar, siento que no puedas venir. Używasz subjuntivo po wyrażeniach emocji i poznajesz formę que hayas venido.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "kuba",
+      "name": "Kuba",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Sofía dotrzymała słowa: przylatuje z Krakowa na Fallas. Na lotnisku w Walencji czekają Ola i bardzo zdenerwowany Javier.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Por qué tarda tanto? Me preocupa que haya perdido el avión.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El avión ha aterrizado hace diez minutos. Me sorprende que estés tan nervioso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "No estoy nervioso. Es que me molesta esperar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya. ¿Y las flores?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Me da vergüenza venir con las manos vacías.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Mira, ahí está!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Chicos! ¡Me alegro muchísimo de que hayáis venido!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Pero si llevas un abrigo de verdad! ¡Hace veintidós grados!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "No me lo quito ni para dormir. Javier, ¿te has puesto rojo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Es el calor. Toma, son para ti.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Margaritas! Me encanta que te acuerdes de mis flores favoritas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Oye… ¿y quién es ese chico que lleva tu maleta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sofia",
+            "target": "¡Ay, perdón! Este es Kuba. Kuba, te presento a Javier.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Encantado. Siento que mi español sea tan malo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "No, no, hablas muy bien. Demasiado bien…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Kuba! ¡No me lo puedo creer! ¡Qué alegría!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Un momento. ¿Os conocéis?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Claro! Es mi primo, el hijo de mi tía de Cracovia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Tu primo? ¡Kuba, no sabes cuánto me alegro de que seas su primo!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "¿Por qué está tan contento?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "No lo sé, pero me gusta que se alegre.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Javier mówi: „Dlaczego to tak długo trwa? Martwię się, że spóźniła się na samolot.”. Co odpowiada Ola?",
+      "answer": "El avión ha aterrizado hace diez minutos. Me sorprende que estés tan nervioso.",
+      "answerMeaning": "Samolot wylądował dziesięć minut temu. Dziwię się, że jesteś taki zdenerwowany.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "airport",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "kuba",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sofia"
+        }
+      ],
+      "prompt": "Kuba mówi: „Dlaczego on jest taki zadowolony?”. Co odpowiada Sofía?",
+      "answer": "No lo sé, pero me gusta que se alegre.",
+      "answerMeaning": "Nie wiem, ale podoba mi się, że się cieszy.",
+      "answerBy": "sofia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

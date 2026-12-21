@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-10-complaints",
+  "objective": "Reklamujesz grzecznie i skutecznie i zgadujesz, co się stało: habrá + participio, habría + participio. Ola reklamuje u dostawcy internetu, który trzy dni nie działa.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "operador",
+      "name": "Operador",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "operador",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Luty.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. Llamo porque llevo tres días sin internet y nadie me ha avisado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "operador",
+            "target": "Lo siento mucho. Se habrá caído la línea en su zona.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No, mis vecinos sí tienen conexión. Habrán arreglado la suya.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "operador",
+            "target": "Entonces habrá fallado el router. ¿Lo ha reiniciado?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "operador"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, dos veces. Me habría gustado que me lo dijeran el primer día.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "operador",
+            "target": "Tiene razón. El técnico habría podido ir ayer; no sé por qué no se le avisó.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "operador",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Exijo que me descuenten esos tres días de la factura.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "operador",
+            "target": "Lo anoto. Le enviaremos un técnico mañana entre las nueve y las doce.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "De acuerdo. ¿Me puede dar el número de la incidencia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "operador",
+            "target": "Claro, se lo mando por correo. Gracias por su paciencia.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "operador"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "operador",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "operador"
+        }
+      ],
+      "prompt": "Ola mówi: „Dzień dobry. Dzwonię, bo od trzech dni nie mam internetu i nikt mnie nie powiadomił.”. Co odpowiada Operador?",
+      "answer": "Lo siento mucho. Se habrá caído la línea en su zona.",
+      "answerMeaning": "Bardzo mi przykro. Pewnie padła linia w Pani okolicy.",
+      "answerBy": "operador"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "operador",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "operador"
+        }
+      ],
+      "prompt": "Ola mówi: „Dobrze. Może mi Pan podać numer zgłoszenia?”. Co odpowiada Operador?",
+      "answer": "Claro, se lo mando por correo. Gracias por su paciencia.",
+      "answerMeaning": "Oczywiście, wyślę mailem. Dziękuję za cierpliwość.",
+      "answerBy": "operador"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

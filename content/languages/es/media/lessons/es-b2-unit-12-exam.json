@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b2-unit-12-exam",
+  "objective": "Egzamin próbny na zakończenie poziomu B2 w formacie wzorowanym na DELE (własny model, nie oficjalny): czytanie, słuchanie, gramatyka i słownictwo, pisanie i mówienie.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "contestador",
+      "name": "Contestador",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "locutora",
+      "name": "Locutora",
+      "look": "woman-a",
+      "voice": "f3"
+    },
+    {
+      "id": "entrevistadora",
+      "name": "Entrevistadora",
+      "look": "woman-b",
+      "voice": "f1"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistadora",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "To egzamin próbny z całego poziomu B2. Ma pięć części, jak egzaminy DELE, ale to nasz własny model, nie oficjalny egzamin Instytutu Cervantesa. Część 1: czytanie (3 teksty, 12 pytań). Część 2: słuchanie (3 nagrania, 8 pytań).",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "contestador",
+            "target": "Hola, Carlos, soy Irene. Ayer me llamó el casero y me pidió que te dijera que la caldera no funciona.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "contestador",
+            "target": "Quería que estuviéramos los dos cuando venga el técnico, pero yo no puedo: tengo un examen.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "contestador",
+            "target": "El técnico llega el jueves a las diez. ¿Podrías quedarte tú? Y si no, avísame antes del miércoles.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "locutora",
+            "target": "Según fuentes municipales, la biblioteca del barrio podría reabrir en otoño, después de dos años cerrada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "locutora",
+            "target": "Al parecer, las obras se habrían retrasado porque se encontró humedad en el sótano.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "locutora",
+            "target": "Mientras tanto, los vecinos pueden recoger libros en el centro cultural, que abre por las tardes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistadora",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "entrevistadora",
+            "target": "Cuénteme, Tomek: ¿cuánto tiempo lleva trabajando como programador?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "entrevistadora"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Seis años. Antes trabajaba en una tienda, pero me puse a estudiar por las noches.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "entrevistadora",
+            "target": "¿Y por qué quiere cambiar de empresa ahora?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "No es que esté mal allí. Es que me gustaría que mi trabajo tuviera más contacto con las personas que usan lo que hago.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "entrevistadora",
+            "target": "Muy bien. Le agradecería que nos enviara un ejemplo de su trabajo antes del viernes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistadora",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "entrevistadora"
+        }
+      ],
+      "prompt": "Locutora mówi: „Tymczasem mieszkańcy mogą odbierać książki w domu kultury, który jest otwarty popołudniami.”. Co odpowiada Entrevistadora?",
+      "answer": "Cuénteme, Tomek: ¿cuánto tiempo lleva trabajando como programador?",
+      "answerMeaning": "Proszę powiedzieć, Tomku: od jak dawna pracuje pan jako programista?",
+      "answerBy": "entrevistadora"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistadora",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "entrevistadora"
+        }
+      ],
+      "prompt": "Tomek mówi: „Nie chodzi o to, że jest mi tam źle. Chciałbym, żeby moja praca miała więcej kontaktu z ludźmi, którzy używają tego, co robię.”. Co odpowiada Entrevistadora?",
+      "answer": "Muy bien. Le agradecería que nos enviara un ejemplo de su trabajo antes del viernes.",
+      "answerMeaning": "Bardzo dobrze. Byłabym wdzięczna, gdyby przesłał pan przykład swojej pracy przed piątkiem.",
+      "answerBy": "entrevistadora"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

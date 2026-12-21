@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-unit-11-health",
+  "objective": "Mówisz, co cię boli i od kiedy, opisujesz objawy i rozumiesz zalecenia lekarza: me duele la garganta, me duelen los ojos, tengo fiebre, estoy cansada, desde hace tres días, tiene que descansar, debe beber agua, ¡que se mejore!",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "medica",
+      "name": "Médica",
+      "look": "woman-b",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "medica",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Po weekendzie w górach Ola źle się czuje. Rano dzwoni do pracy, że nie przyjdzie, i idzie do przychodni (centro de salud) do swojej lekarki rodzinnej.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "medica",
+            "target": "Buenos días. Siéntese, por favor. ¿Qué le pasa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "medica"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días, doctora. Me encuentro fatal. Me duele mucho la garganta y también me duele la cabeza.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "medica",
+            "target": "¿Desde cuándo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Desde hace tres días, desde el lunes. Creo que es por el frío de la montaña.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "medica",
+            "target": "¿Tiene fiebre?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, tengo treinta y ocho y medio. Y también tengo tos, me duelen los ojos y estoy muy cansada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "medica",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "medica",
+            "target": "A ver… Abra la boca y diga «aaa». Sí, tiene la garganta muy roja. Ahora respire hondo. Los pulmones están bien.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "medica"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Es algo grave?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "medica",
+            "target": "No, tranquila, no es grave: es una gripe. Tiene que descansar y beber mucha agua.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Puedo ir a trabajar mañana?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "medica",
+            "target": "Mejor no. Debe quedarse en casa dos o tres días. Le doy un justificante para el trabajo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. ¿Y tengo que tomar algún medicamento?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "medica",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "medica",
+            "target": "Tome paracetamol cada ocho horas si tiene fiebre, y este jarabe para la tos tres veces al día, después de las comidas. Si el viernes no está mejor, vuelva.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "medica"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Muchas gracias, doctora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "medica",
+            "target": "De nada. ¡Que se mejore!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "medica",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "medica"
+        }
+      ],
+      "prompt": "Ola mówi: „Dzień dobry, pani doktor. Czuję się okropnie. Bardzo boli mnie gardło i boli mnie też głowa.”. Co odpowiada Médica?",
+      "answer": "¿Desde cuándo?",
+      "answerMeaning": "Od kiedy?",
+      "answerBy": "medica"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "medica",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "medica"
+        }
+      ],
+      "prompt": "Ola mówi: „Bardzo dziękuję, pani doktor.”. Co odpowiada Médica?",
+      "answer": "De nada. ¡Que se mejore!",
+      "answerMeaning": "Nie ma za co. Proszę wracać do zdrowia!",
+      "answerBy": "medica"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

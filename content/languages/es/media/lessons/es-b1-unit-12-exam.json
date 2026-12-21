@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-12-exam",
+  "objective": "Egzamin próbny na zakończenie poziomu B1 w formacie wzorowanym na DELE (własny model, nie oficjalny): czytanie, słuchanie, gramatyka i słownictwo, pisanie i mówienie.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "contestador",
+      "name": "Contestador",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "locutora",
+      "name": "Locutora",
+      "look": "woman-a",
+      "voice": "f3"
+    },
+    {
+      "id": "entrevistador",
+      "name": "Entrevistador",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistador",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "To egzamin próbny z całego poziomu B1. Ma pięć części, jak egzaminy DELE, ale to nasz własny model, nie oficjalny egzamin Instytutu Cervantesa. Część 1 — czytanie (3 teksty, 12 pytań). Część 2 — słuchanie (3 nagrania, 8 pytań).",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "contestador",
+            "target": "Hola, Marta, soy Elena. Te llamo porque ayer hablé con Luis y me dijo que no podía venir a la cena del sábado, que tenía que trabajar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "contestador",
+            "target": "Me preguntó si podíamos cambiarla al domingo. A mí me da igual, pero quiero que me digas qué prefieres tú antes de reservar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "contestador",
+            "target": "Ah, y me pidió que no se lo contemos a Ana, porque quiere darle una sorpresa. Llámame cuando puedas. ¡Un beso!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "locutora",
+            "target": "Noticias locales. El puente viejo será cerrado al tráfico a partir del lunes por obras. Las obras durarán aproximadamente tres meses.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "locutora",
+            "target": "Durante este tiempo, los autobuses de las líneas 3 y 7 pasarán por el puente nuevo. Se recomienda a los conductores que salgan con tiempo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "locutora",
+            "target": "Según el ayuntamiento, el sesenta por ciento de los vecinos votó a favor de reformar el puente y hacerlo solo para peatones y bicicletas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistador",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "entrevistador",
+            "target": "Bueno, Kasia, ¿cuánto tiempo hace que vive en España?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "entrevistador"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Hace cuatro años. Primero estuve en Valencia estudiando un máster y desde hace dos años vivo aquí, en Málaga.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "entrevistador",
+            "target": "¿Y por qué le interesa este puesto?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Porque acabo de terminar un curso de turismo sostenible y me gustaría trabajar con grupos pequeños. Lo que no quiero es volver a trabajar en un hotel enorme.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "entrevistador",
+            "target": "Entiendo. Le llamaremos en cuanto tengamos una respuesta, probablemente la semana que viene.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistador",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "entrevistador"
+        }
+      ],
+      "prompt": "Locutora mówi: „Według ratusza sześćdziesiąt procent mieszkańców głosowało za przebudową mostu i przeznaczeniem go tylko dla pieszych i rowerów.”. Co odpowiada Entrevistador?",
+      "answer": "Bueno, Kasia, ¿cuánto tiempo hace que vive en España?",
+      "answerMeaning": "Dobrze, Kasiu, od jak dawna mieszka pani w Hiszpanii?",
+      "answerBy": "entrevistador"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "contestador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "locutora",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "entrevistador",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "entrevistador"
+        }
+      ],
+      "prompt": "Kasia mówi: „Od czterech lat. Najpierw byłam w Walencji na studiach magisterskich, a od dwóch lat mieszkam tutaj, w Maladze.”. Co odpowiada Entrevistador?",
+      "answer": "¿Y por qué le interesa este puesto?",
+      "answerMeaning": "A dlaczego interesuje panią to stanowisko?",
+      "answerBy": "entrevistador"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

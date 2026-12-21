@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-b1-unit-10-changes",
+  "objective": "Opowiadasz o zmianach w życiu: Dejé de fumar, Volví a estudiar, Sigo viviendo en el pueblo, Empecé a pintar, Ya no trabajo. Peryfrazy dejar de, volver a, seguir + gerundio, empezar a / ponerse a, seguir sin + bezokolicznik oraz ya no i todavía.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "antonio",
+      "name": "Antonio",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "antonio",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola i Javier jadą na weekend do Cuenki, do ojca Javiera. Antonio rok temu przeszedł na emeryturę i bardzo się zmienił.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Papá! ¿Qué haces con ese pincel? ¿Desde cuándo pintas?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "antonio",
+            "target": "Empecé a pintar en primavera. Y mira, también dejé de fumar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Tú? ¿Después de cuarenta años? Llevo toda la vida pidiéndotelo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "antonio",
+            "target": "Pues ya ves. El médico me lo dijo una vez y me puse a pensar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "antonio"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y sigue trabajando en la farmacia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "antonio",
+            "target": "No, ya no. Me jubilé el año pasado. Pero sigo yendo todas las mañanas a tomar café con mis compañeros.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "antonio",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Y mamá me ha contado que has vuelto a estudiar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "antonio",
+            "target": "Sí, he vuelto a la universidad. Historia del Arte, en la universidad de mayores. Soy el más joven de la clase.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué bien! Mi abuela en Cracovia hace lo mismo. Ha empezado a aprender inglés a los setenta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Y la guitarra? Hace años que no la tocas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "antonio",
+            "target": "Sigo sin tocarla, la verdad. Pero no he dejado de cantar en la ducha.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Eso ya lo sé. Te oímos todos los vecinos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "antonio",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "antonio",
+            "target": "Y tú, hijo, ¿cuándo vas a volver a venir más a menudo? Ahora tengo tiempo para todo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "antonio"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Prometido, papá. Pero no te pongas a cantar cuando lleguemos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "antonio",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "antonio"
+        }
+      ],
+      "prompt": "Javier mówi: „Tato! Co robisz z tym pędzlem? Od kiedy malujesz?”. Co odpowiada Antonio?",
+      "answer": "Empecé a pintar en primavera. Y mira, también dejé de fumar.",
+      "answerMeaning": "Zacząłem malować wiosną. I patrz, rzuciłem też palenie.",
+      "answerBy": "antonio"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "antonio",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Antonio mówi: „A ty, synu, kiedy znowu zaczniesz przyjeżdżać częściej? Teraz mam czas na wszystko.”. Co odpowiada Javier?",
+      "answer": "Prometido, papá. Pero no te pongas a cantar cuando lleguemos.",
+      "answerMeaning": "Obiecuję, tato. Ale nie zaczynaj śpiewać, kiedy przyjedziemy.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

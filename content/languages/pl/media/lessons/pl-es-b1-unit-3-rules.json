@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-b1-unit-3-rules",
+  "objective": "Prohíbes, avisas y pones normas: nie dotykaj, nie mówcie nikomu, proszę się nie martwić, nie wolno palić, zakaz wstępu. Cambias de aspecto al prohibir (powiedz / nie mów) y aprendes la excepción de los avisos: nie zapomnij, nie zgub, nie spadnij.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "halina",
+      "name": "Halina",
+      "look": "woman-c",
+      "voice": "f3"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "gucio",
+      "name": "Gucio",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "halina",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "gucio",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "¿Te acuerdas de la señora Halina, la vecina que regó las plantas de Kasia? Ahora es ella quien se va una semana, y les deja su loro a Kasia y a Javier con una lista de normas.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Dziękuję, że zaopiekujecie się Guciem. Napisałam wam kilka zasad.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "halina"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Proszę się nie martwić, pani Halino. Z papugą nie może być dużo pracy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Po pierwsze: nie dawajcie mu czekolady ani awokado. To dla niego trucizna.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ani czekolady, ani awokado. Zapisane.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Po drugie: nie zostawiajcie otwartego okna i nie stawiajcie klatki na słońcu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "A wolno mu wychodzić z klatki?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "halina",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "gucio",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "halina",
+            "target": "Tak, po południu. Tylko uważaj na kolczyki, Kasiu: on je uwielbia. Lepiej ich nie zakładaj.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "halina"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "gucio",
+            "target": "Nie dotykaj mnie! Nie dotykaj mnie!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Przecież on mówi!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Za dużo. Po trzecie, i to najważniejsze: nie opowiadajcie przy nim sekretów. Wszystko powtarza.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "halina"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Wszystko?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "gucio",
+            "target": "Nie mów Antoniemu! Nie mów Antoniemu!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "halina",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "gucio",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Kto to jest Antoni?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Przewodniczący naszej wspólnoty. Nie słuchajcie tej papugi.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "gucio",
+            "target": "Halina stłukła doniczkę! Halina stłukła doniczkę!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Gucio, cicho bądź!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "halina"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Tę doniczkę na klatce? Wszyscy myślą, że stłukł ją listonosz!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "halina",
+            "target": "Po czwarte: jeśli przyjdzie Antoni, nie otwierajcie drzwi. I nie zapomnijcie zamknąć klatki na noc!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "halina",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "gucio",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Spokojnie, pani Halino. Nikomu nie powiemy.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "gucio",
+            "target": "Nikomu nie powiemy! Nikomu nie powiemy!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "halina",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "gucio",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Halina dice: «Gracias por quedaros con Gucio. Os he escrito unas normas.». ¿Qué contesta Kasia?",
+      "answer": "Proszę się nie martwić, pani Halino. Z papugą nie może być dużo pracy.",
+      "answerMeaning": "No se preocupe, señora Halina. Un loro no puede dar mucho trabajo.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "halina",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "gucio",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "gucio"
+        }
+      ],
+      "prompt": "Kasia dice: «Tranquila, señora Halina. No se lo diremos a nadie.». ¿Qué contesta Gucio?",
+      "answer": "Nikomu nie powiemy! Nikomu nie powiemy!",
+      "answerMeaning": "¡No se lo diremos a nadie! ¡No se lo diremos a nadie!",
+      "answerBy": "gucio"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

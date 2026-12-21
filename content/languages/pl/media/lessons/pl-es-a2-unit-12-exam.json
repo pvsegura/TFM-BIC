@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-a2-unit-12-exam",
+  "objective": "Examen de prueba para cerrar el nivel A2, inspirado en los exámenes de certificado de polaco como lengua extranjera (modelo propio, no oficial): lectura, comprensión auditiva, gramática y vocabulario, expresión escrita y oral.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "klientka",
+      "name": "Klientka",
+      "look": "woman-a",
+      "voice": "f3"
+    },
+    {
+      "id": "sprzedawca",
+      "name": "Sprzedawca",
+      "look": "shopkeeper",
+      "voice": "m3"
+    },
+    {
+      "id": "kucharka-radio",
+      "name": "Kucharka (radio)",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "prezenter",
+      "name": "Prezenter",
+      "look": "man-c",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "klientka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sprzedawca",
+            "x": 780,
+            "facing": "left"
+          },
+          {
+            "id": "kucharka-radio",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "prezenter",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Es un examen de prueba de todo el nivel A2. Tiene cinco partes, como los exámenes oficiales de certificado de polaco, pero es un modelo propio, no un examen oficial. Parte 1: lectura (3 textos, 12 preguntas).",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "klientka",
+            "target": "Dzień dobry. Chciałabym oddać tę kurtkę. Dostałam ją w prezencie, ale jest na mnie za mała.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "klientka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Ma pani paragon?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "klientka",
+            "target": "Tak, proszę. Kurtka była kupiona dziesięć dni temu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Dobrze. Nie mogę oddać pani pieniędzy, ale mogę wymienić kurtkę na inny rozmiar albo dać pani bon.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sprzedawca"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "klientka",
+            "target": "To poproszę większy rozmiar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kucharka-radio",
+            "target": "Dziś pokażę wam bardzo prosty przepis: placki ziemniaczane dla czterech osób. Potrzebujecie kilograma ziemniaków, jednej cebuli, dwóch jajek, dwóch łyżek mąki, soli i oleju.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "klientka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sprzedawca",
+            "x": 780,
+            "facing": "left"
+          },
+          {
+            "id": "kucharka-radio",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "prezenter",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kucharka-radio",
+            "target": "Obierzcie ziemniaki i cebulę, zetrzyjcie je na tarce, dodajcie jajka, mąkę i sól. Wszystko dobrze wymieszajcie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kucharka-radio",
+            "target": "Smażcie placki na gorącym oleju około trzech minut z każdej strony. I podawajcie od razu, ze śmietaną albo z cukrem!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "prezenter",
+            "target": "A teraz pogoda na jutro, sobotę. Na północy kraju przez cały dzień będzie padać, a temperatura spadnie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "prezenter",
+            "target": "W centrum rano będzie pochmurno, ale po południu wyjdzie słońce. Na południu będzie ciepło, do dwudziestu pięciu stopni.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "prezenter",
+            "target": "W niedzielę w całym kraju utrzyma się ładna pogoda.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "klientka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sprzedawca",
+            "x": 780,
+            "facing": "left"
+          },
+          {
+            "id": "kucharka-radio",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "prezenter",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sprzedawca"
+        }
+      ],
+      "prompt": "Klientka dice: «Buenos días. Quería devolver esta chaqueta. Me la regalaron, pero me queda pequeña.». ¿Qué contesta Sprzedawca?",
+      "answer": "Ma pani paragon?",
+      "answerMeaning": "¿Tiene el tique?",
+      "answerBy": "sprzedawca"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "klientka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sprzedawca",
+            "x": 780,
+            "facing": "left"
+          },
+          {
+            "id": "kucharka-radio",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "prezenter",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "klientka"
+        }
+      ],
+      "prompt": "Sprzedawca dice: «Muy bien. No le puedo devolver el dinero, pero le puedo cambiar la chaqueta por otra talla o darle un vale.». ¿Qué contesta Klientka?",
+      "answer": "To poproszę większy rozmiar.",
+      "answerMeaning": "Entonces quiero una talla más grande, por favor.",
+      "answerBy": "klientka"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-a2-unit-8-records",
+  "objective": "Grasz w quiz o Hiszpanii i mówisz o rekordach: ¿cuál es la montaña más alta de España?, el río más largo, el restaurante más antiguo del mundo, uno de los platos más famosos, la paella está riquísima, lo mejor de Valencia es… — stopień najwyższy, -ísimo i lo más.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "presentador",
+      "name": "Presentador",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "piotr",
+      "name": "Piotr",
+      "look": "man-a",
+      "voice": "m2"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presentador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "piotr",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "W czwartki w barze na rogu odbywa się quiz. Ola, Piotr, Sofía i Javier grają w jednej drużynie. Prowadzący zadaje pytania o Hiszpanię.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "presentador",
+            "target": "Pregunta número cinco: ¿cuál es la montaña más alta de España?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "¿El Mulhacén? Está en Sierra Nevada, ¿no?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "No, el Mulhacén es el más alto de la península. El más alto de España es el Teide, en Tenerife.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Apunta el Teide!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "presentador",
+            "target": "Pregunta seis: ¿cuál es el río más largo que está completamente en España?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Es una trampa! El Tajo es el más largo, pero termina en Portugal. Así que es el Ebro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presentador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "piotr",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "presentador",
+            "target": "Pregunta siete: ¿dónde está el restaurante más antiguo del mundo, según el libro Guinness?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡En Madrid! Es el Botín, de 1725. Fui el año pasado: el cochinillo estaba riquísimo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "presentador",
+            "target": "Y la última: ¿cuál es el plato español más famoso del mundo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "La paella, claro. Es uno de los platos más conocidos de Europa.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "piotr",
+            "target": "Y la mejor paella es la de Valencia, ¿verdad?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sofia",
+            "target": "Lo mejor de Valencia es la paella… y la gente, ¡claro!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presentador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "piotr",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "presentador",
+            "target": "¡Y el equipo ganador de esta noche es… «Los Más Listos»!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¡Somos nosotros! ¡Es el mejor día de la semana!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presentador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "piotr",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "piotr"
+        }
+      ],
+      "prompt": "Presentador mówi: „Pytanie numer pięć: jaka jest najwyższa góra Hiszpanii?”. Co odpowiada Piotr?",
+      "answer": "¿El Mulhacén? Está en Sierra Nevada, ¿no?",
+      "answerMeaning": "Mulhacén? Jest w Sierra Nevada, prawda?",
+      "answerBy": "piotr"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "presentador",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "piotr",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "sofia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "javier",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Presentador mówi: „A zwycięską drużyną tego wieczoru jest… Najmądrzejsi!”. Co odpowiada Javier?",
+      "answer": "¡Somos nosotros! ¡Es el mejor día de la semana!",
+      "answerMeaning": "To my! To najlepszy dzień tygodnia!",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}
