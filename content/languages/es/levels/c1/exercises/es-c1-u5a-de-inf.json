@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-de-inf",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "„Jeśli tak dalej pójdzie, skończę w maju.” Co wybierasz?",
+  "explanation": "De + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De seguir así, terminaré en mayo."
+      },
+      {
+        "id": "opt-b",
+        "text": "De sigo así, terminaré en mayo."
+      },
+      {
+        "id": "opt-c",
+        "text": "De que siga así, terminaré en mayo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

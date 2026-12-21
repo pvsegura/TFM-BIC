@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5a-listen-installments",
+  "lessonId": "pl-es-c1-unit-5-installments",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué condiciones tienen los plazos?",
+  "explanation": "Raty zero procent.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sin intereses en veinte meses, si se paga a tiempo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un diez por ciento de interés."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo para ciudadanos polacos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

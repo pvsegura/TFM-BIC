@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5a-imperative",
+  "lessonId": "pl-es-c1-unit-5-installments",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué significa Kup dwa, a trzeci dostaniesz gratis?",
+  "explanation": "Imperativo condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si compras dos, el tercero es gratis."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tienes que comprar dos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Compraste dos y te regalaron el tercero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

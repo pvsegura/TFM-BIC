@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5a-w-przypadku",
+  "lessonId": "pl-es-c1-unit-5-installments",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "«En caso de problemas, contacte con nosotros.» ¿Qué eliges?",
+  "explanation": "Registro formal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W przypadku problemów prosimy o kontakt."
+      },
+      {
+        "id": "opt-b",
+        "text": "W przypadku problemy prosimy o kontakt."
+      },
+      {
+        "id": "opt-c",
+        "text": "W przypadku z problemami prosimy o kontakt."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

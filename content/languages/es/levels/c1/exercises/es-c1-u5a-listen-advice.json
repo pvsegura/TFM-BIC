@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-listen-advice",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką stopę poleca pani Ibáñez?",
+  "explanation": "A no ser que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Stałą, jeśli Ola nie chce ryzykować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zmienną, bo zawsze jest tańsza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żadną, bo lepiej wynajmować."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

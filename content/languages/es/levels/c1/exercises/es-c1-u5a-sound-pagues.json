@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-sound-pagues",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak wymawiasz pagues?",
+  "explanation": "gue = [ge].",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[PA-ges]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[PA-gues]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[PA-hes]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

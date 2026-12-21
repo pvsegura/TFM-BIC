@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-como-threat",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest ostrzeżeniem?",
+  "explanation": "Como + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como no pagues, te cortan la luz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como no pagaste, te cortaron la luz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como no pagas nunca, nadie te presta dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

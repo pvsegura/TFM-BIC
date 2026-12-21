@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-culture-euribor",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: od czego zależy rata hipoteki zmiennej?",
+  "explanation": "Índice.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od Euriboru."
+      },
+      {
+        "id": "opt-b",
+        "text": "Od ceny mieszkania w danym miesiącu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Od pensji klienta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

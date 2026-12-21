@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-a-no-ser",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "„Przyjdę, chyba że będę musiała pracować.” Co wybierasz?",
+  "explanation": "Wyjątek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Iré, a no ser que tenga que trabajar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Iré, a no ser que tengo que trabajar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Iré, con tal de que tenga que trabajar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

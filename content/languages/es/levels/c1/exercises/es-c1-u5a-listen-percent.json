@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-listen-percent",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaką część wartości zwykle finansuje bank?",
+  "explanation": "La entrada lo pone usted.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do 80 %."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do 100 %."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do 50 %."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

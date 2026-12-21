@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-con-que",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "„Wystarczy, że zadzwonisz.” Co wybierasz?",
+  "explanation": "Con que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con que me llames, es suficiente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Con que me llamas, es suficiente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Conque me llames, es suficiente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

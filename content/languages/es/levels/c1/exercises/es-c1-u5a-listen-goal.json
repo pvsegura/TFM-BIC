@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-listen-goal",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Ola przychodzi do banku?",
+  "explanation": "Benimaclet.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pyta o kredyt na małe mieszkanie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chce otworzyć konto oszczędnościowe."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chce wymienić złotówki na euro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

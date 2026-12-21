@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-gerund",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie wyraża warunek przez gerundio?",
+  "explanation": "Gerundio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pagando al contado, le hacemos un descuento."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pagado al contado, le hacemos un descuento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Para pagar al contado, le hacemos un descuento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

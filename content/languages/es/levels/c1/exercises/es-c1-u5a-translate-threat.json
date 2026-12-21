@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-translate-threat",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku jako ostrzeżenie (tú): Jeśli nie oddasz książki, zapłacisz karę.",
+  "explanation": "Como + subjuntivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Como no devuelvas el libro, pagarás una multa.",
+      "Como no devuelvas el libro, vas a pagar una multa."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-con-tal",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "„Zapłacę ile trzeba, byle tylko szybko to naprawili.” Co wybierasz?",
+  "explanation": "Byle tylko.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pago lo que sea con tal de que lo arreglen pronto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pago lo que sea a menos que lo arreglen pronto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pago lo que sea en caso de que lo arreglan pronto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

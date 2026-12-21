@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5a-reklamacja",
+  "lessonId": "pl-es-c1-unit-5-installments",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Tu portátil nuevo no enciende. ¿Qué presentas?",
+  "explanation": "Producto defectuoso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "reklamację"
+      },
+      {
+        "id": "opt-b",
+        "text": "skargę"
+      },
+      {
+        "id": "opt-c",
+        "text": "fakturę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

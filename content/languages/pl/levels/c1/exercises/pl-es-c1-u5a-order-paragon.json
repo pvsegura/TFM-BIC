@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5a-order-paragon",
+  "lessonId": "pl-es-c1-unit-5-installments",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena: No tires el tique, que si no, no conseguirás nada.",
+  "explanation": "Bo inaczej.",
+  "configuration": {
+    "items": ["Nie wyrzucaj paragonu,", "bo inaczej", "nic nie", "załatwisz."],
+    "joiner": " "
+  }
+}

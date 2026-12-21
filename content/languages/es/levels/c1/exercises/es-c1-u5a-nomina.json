@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5a-nomina",
+  "lessonId": "es-c1-unit-5-mortgage",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy la nómina?",
+  "explanation": "Dwa znaczenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pensja albo pasek z wypłatą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Imię i nazwisko."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lista gości."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

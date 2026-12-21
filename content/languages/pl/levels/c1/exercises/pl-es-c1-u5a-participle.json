@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5a-participle",
+  "lessonId": "pl-es-c1-unit-5-installments",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Mismo sujeto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Płacąc kartą, dostaje pani punkty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Płacąc kartą, bank daje pani punkty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Płacąc kartą, punkty są dla pani."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
