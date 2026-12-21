@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-sound-acaso",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w por si acaso?",
+  "explanation": "Jednym ciągiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "por-si-a-CA-so"
+      },
+      {
+        "id": "opt-b",
+        "text": "POR-si-a-ca-so"
+      },
+      {
+        "id": "opt-c",
+        "text": "por-si-a-ca-SO"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-mientras-subj",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Możesz zostać, pod warunkiem że nie będziesz hałasować.” Co wybierasz?",
+  "explanation": "Mientras + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Puedes quedarte, mientras no hagas ruido."
+      },
+      {
+        "id": "opt-b",
+        "text": "Puedes quedarte, mientras no haces ruido."
+      },
+      {
+        "id": "opt-c",
+        "text": "Puedes quedarte, mientras no harás ruido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

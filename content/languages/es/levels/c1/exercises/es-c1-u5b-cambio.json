@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-cambio",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "W sklepie z odzieżą: Quiero hacer un cambio. Co to znaczy?",
+  "explanation": "El cambio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chcę wymienić produkt."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chcę wymienić pieniądze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chcę dostać resztę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-listen-condition",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: pod jakim warunkiem kurier zabierze starą pralkę?",
+  "explanation": "A cambio de que…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli będzie odłączona i pusta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli Ola zapłaci dodatkowo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli Ola zniesie ją na dół."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

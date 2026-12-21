@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-w-takim",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«En ese caso, me lo llevo.» ¿Qué eliges?",
+  "explanation": "W takim razie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W takim razie biorę."
+      },
+      {
+        "id": "opt-b",
+        "text": "W tym razie biorę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Takim razem biorę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-por-si-past",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Przeszłość.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Hice fotos por si había problemas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hice fotos por si haya problemas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hice fotos por si habrá problemas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-de-no-ser",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„Gdyby nie ty, nie zdałabym.” Co wybierasz?",
+  "explanation": "De no ser por.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De no ser por ti, no habría aprobado."
+      },
+      {
+        "id": "opt-b",
+        "text": "De no ser para ti, no habría aprobado."
+      },
+      {
+        "id": "opt-c",
+        "text": "De no ser tú, no habría aprobado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-w-razie-czego",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "¿Cuál es la forma correcta?",
+  "explanation": "W razie czego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zadzwoń, w razie czego."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zadzwoń, w razu czego."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zadzwoń, w razie czemu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

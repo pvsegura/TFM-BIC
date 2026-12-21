@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-listen-backup",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le recomienda hacer la señora Ewa?",
+  "explanation": "W razie czego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una copia de seguridad de los datos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Comprar un cargador nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llamar al fabricante."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

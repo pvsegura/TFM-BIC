@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-aun",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Aun en el caso de que + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aun en el caso de que la hayas usado, puedes devolverla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Aun en el caso de que la has usado, puedes devolverla."
+      },
+      {
+        "id": "opt-c",
+        "text": "Aun en el caso que la usarías, puedes devolverla."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

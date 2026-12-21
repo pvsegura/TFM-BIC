@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-listen-problem",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le pasa al portátil de Lucía?",
+  "explanation": "Ładowanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ha dejado de cargar."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tiene la pantalla rota."
+      },
+      {
+        "id": "opt-c",
+        "text": "No tiene teclado polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

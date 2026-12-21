@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-llego-a",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Która potoczna forma znaczy „Gdybym wiedziała, nie przyszłabym”?",
+  "explanation": "Si llego a + bezokolicznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si llego a saberlo, no vengo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si llego a saberlo, no habría venido."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si llegué a saberlo, no vine."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

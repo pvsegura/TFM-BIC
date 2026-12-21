@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-listen-preference",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué prefiere Lucía?",
+  "explanation": "Byleby…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El cambio; la reparación vale si no tarda un mes."
+      },
+      {
+        "id": "opt-b",
+        "text": "La devolución del dinero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Arreglarlo ella misma."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

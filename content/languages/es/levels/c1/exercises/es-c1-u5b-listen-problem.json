@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-listen-problem",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jest nie tak z pralką?",
+  "explanation": "Golpe y desagüe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ma wgniecenie na drzwiach i nie odprowadza wody."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest w złym kolorze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie przyszła wcale."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-golpe",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy La puerta tiene un golpe?",
+  "explanation": "Golpe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Drzwi mają wgniecenie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ktoś zapukał do drzwi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Drzwi są zamknięte na klucz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-gap-mientras",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w presente de subjuntivo: funcionar, pagar.",
+  "explanation": "Mientras + subjuntivo.",
+  "configuration": {
+    "text": "No pienso cambiar de móvil mientras ___. Trabajo los sábados mientras me lo ___ aparte.",
+    "gaps": [
+      {
+        "accepted": ["funcione"]
+      },
+      {
+        "accepted": ["paguen"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

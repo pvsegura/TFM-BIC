@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-wszelki",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«Por si acaso me llevo el paraguas.» ¿Qué eliges?",
+  "explanation": "Expresión fija.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na wszelki wypadek wezmę parasol."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na wszystkie wypadki wezmę parasol."
+      },
+      {
+        "id": "opt-c",
+        "text": "W wszelkim wypadku wezmę parasol."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

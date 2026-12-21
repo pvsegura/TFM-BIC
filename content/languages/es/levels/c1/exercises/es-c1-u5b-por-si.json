@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-por-si",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Wezmę parasol, na wypadek gdyby padało.” Co wybierasz?",
+  "explanation": "Por si + indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me llevo el paraguas por si llueve."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me llevo el paraguas por si llueva."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me llevo el paraguas por si lloverá."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

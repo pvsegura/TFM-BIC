@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-byleby",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«Con tal de que no tarde mucho.» ¿Qué eliges?",
+  "explanation": "Byleby + pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Byleby nie trwało długo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Byleby nie trwa długo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Byleby nie będzie trwało długo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-listen-neighbour",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dzięki komu Ola zauważyła wgniecenie?",
+  "explanation": "De no ser por…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzięki sąsiadowi, który pomógł jej wnieść pralkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dzięki kurierowi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dzięki Carlosowi z pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

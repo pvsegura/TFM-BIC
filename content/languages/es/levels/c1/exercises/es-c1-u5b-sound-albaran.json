@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-sound-albaran",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w albarán?",
+  "explanation": "Kreska.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "al-ba-RÁN"
+      },
+      {
+        "id": "opt-b",
+        "text": "AL-ba-rán"
+      },
+      {
+        "id": "opt-c",
+        "text": "al-BA-rán"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

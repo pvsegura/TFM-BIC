@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u5b-listen-advice",
+  "lessonId": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Javier radzi na przyszłość?",
+  "explanation": "Albarán.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Odmówić przyjęcia albo zaznaczyć uszkodzenia w dokumencie dostawy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nigdy nie kupować przez internet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zawsze płacić gotówką."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

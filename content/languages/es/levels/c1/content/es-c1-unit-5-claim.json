@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-unit-5-claim",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 55,
+  "unit": 5,
+  "instructionLanguage": "pl",
+  "title": "Jednostka 5B. Por si acaso — reklamacja i warunki potoczne",
+  "description": "Reklamujesz uszkodzoną pralkę z internetu: por si + indicativo, por si acaso, mientras + subjuntivo, aun en el caso de que, a cambio de que, de no ser por, potoczne si llego a saberlo, no lo compro i en ese caso. Poznajesz prawa konsumenta w Hiszpanii.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Atención al cliente" },
+    {
+      "type": "explanation",
+      "text": "Kwiecień. Ola kupiła przez internet pralkę. Przyszła z wgnieceniem i nie odprowadza wody. Ola dzwoni do działu obsługi klienta, gdzie odbiera Javier. Za pierwszym razem posłuchaj, co proponuje sklep i co wybiera Ola. Za drugim wypisz warunki: por si, mientras, aun en el caso de que, a cambio de que, de no ser por, si llego a saberlo…"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Javier",
+          "text": "Atención al cliente, le atiende Javier. ¿En qué puedo ayudarla?",
+          "translation": "Dział obsługi klienta, mówi Javier. W czym mogę pomóc?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Hola. Compré una lavadora en su web y llegó el lunes con un golpe en la puerta. Y encima no desagua.",
+          "translation": "Dzień dobry. Kupiłam pralkę w państwa sklepie internetowym i przyszła w poniedziałek z wgnieceniem na drzwiach. A na dodatek nie odprowadza wody."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Lo siento mucho. ¿Me da el número de pedido? Y, por si se corta la llamada, ¿un teléfono de contacto?",
+          "translation": "Bardzo mi przykro. Poda mi pani numer zamówienia? I na wypadek, gdyby połączenie się przerwało, telefon kontaktowy?"
+        },
+        {
+          "speaker": "Ola",
+          "text": "Claro. Hice fotos del golpe por si acaso.",
+          "translation": "Jasne. Na wszelki wypadek zrobiłam zdjęcia wgniecenia."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Perfecto. Tiene dos opciones: le cambiamos la lavadora o le devolvemos el dinero.",
+          "translation": "Świetnie. Ma pani dwie możliwości: wymienimy pralkę albo zwrócimy pieniądze."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Prefiero el cambio, mientras no tenga que esperar otro mes.",
+          "translation": "Wolę wymianę, byle tylko nie trzeba było czekać kolejnego miesiąca."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Se la llevamos esta semana. Eso sí, el transportista se lleva la vieja a cambio de que esté desconectada y vacía.",
+          "translation": "Dostarczymy ją w tym tygodniu. Ale uwaga: kurier zabierze starą pod warunkiem, że będzie odłączona i pusta."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Vale. ¿Y si la nueva también viene mal?",
+          "translation": "Dobrze. A jeśli nowa też przyjdzie uszkodzona?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "En ese caso, le devolvemos el dinero sin más. Aun en el caso de que la haya instalado, tiene catorce días para desistir.",
+          "translation": "W takim razie po prostu zwrócimy pieniądze. Nawet jeśli ją pani zainstaluje, ma pani czternaście dni na odstąpienie od umowy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Menos mal. De no ser por mi vecino, que me ayudó a subirla, ni me habría dado cuenta del golpe.",
+          "translation": "Całe szczęście. Gdyby nie sąsiad, który pomógł mi ją wnieść, nawet nie zauważyłabym wgniecenia."
+        },
+        {
+          "speaker": "Javier",
+          "text": "Hizo bien en revisarla. Si la llega a instalar sin mirarla, habría sido más complicado.",
+          "translation": "Dobrze, że ją pani obejrzała. Gdyby ją pani zainstalowała bez sprawdzenia, byłoby trudniej."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Ya. Si llego a saber que la caja venía rota, no la acepto.",
+          "translation": "No tak. Gdybym wiedziała, że karton przyszedł rozdarty, nie przyjęłabym jej."
+        },
+        {
+          "speaker": "Javier",
+          "text": "La próxima vez, en caso de que vea daños, puede rechazar la entrega o anotarlo en el albarán.",
+          "translation": "Następnym razem, jeśli zobaczy pani uszkodzenia, może pani odmówić przyjęcia albo zaznaczyć to w dokumencie dostawy."
+        },
+        {
+          "speaker": "Ola",
+          "text": "Lo apunto. ¿Me manda la confirmación por correo, por si las moscas?",
+          "translation": "Zapisuję. Wyśle mi pan potwierdzenie mailem, tak na wszelki wypadek?"
+        },
+        {
+          "speaker": "Javier",
+          "text": "Ahora mismo se la envío. Disculpe las molestias y que tenga buen día.",
+          "translation": "Zaraz je wysyłam. Przepraszam za kłopot i życzę miłego dnia."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Reclamar" },
+    {
+      "type": "table",
+      "caption": "Słownictwo z rozmowy",
+      "columns": ["Hiszpański", "Polski"],
+      "rows": [
+        ["atención al cliente", "obsługa klienta"],
+        ["el pedido", "zamówienie"],
+        ["un golpe", "wgniecenie, uderzenie"],
+        ["desaguar", "odprowadzać wodę"],
+        ["el cambio", "wymiana"],
+        ["devolver el dinero", "zwrócić pieniądze"],
+        ["el transportista", "kurier, przewoźnik"],
+        ["desistir", "odstąpić od umowy"],
+        ["el albarán", "dokument dostawy"],
+        ["disculpe las molestias", "przepraszamy za kłopot"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Łącz i zapamiętuj — GOLPE to tu nie „cios”, tylko ślad uderzenia na rzeczy: la puerta tiene un golpe. EL CAMBIO w sklepie to „wymiana”, ale w banku „reszta” albo „kurs”: ¿tiene cambio? DESISTIR to termin prawny: derecho de desistimiento = prawo do odstąpienia od umowy. POR SI LAS MOSCAS to żartobliwa wersja por si acaso; dosłownie „na wypadek much”."
+    },
+    { "type": "section", "phase": "structure", "title": "Warunki codzienne" },
+    {
+      "type": "explanation",
+      "text": "W lekcji 5A poznałeś formalne spójniki warunkowe. W tej lekcji są konstrukcje, które Hiszpanie słyszą codziennie: w sklepie, przez telefon, w rozmowie. Najważniejsza pułapka: POR SI łączy się zwykle z indicativo (por si se corta), a MIENTRAS zmienia znaczenie zależnie od trybu."
+    },
+    {
+      "type": "table",
+      "caption": "Konstrukcje z lekcji",
+      "columns": ["Konstrukcja", "Znaczenie", "Przykład"],
+      "rows": [
+        ["por si + indicativo", "na wypadek gdyby", "Por si se corta la llamada…"],
+        ["por si acaso / por si las moscas", "na wszelki wypadek", "Hice fotos por si acaso."],
+        ["mientras + subjuntivo", "byle tylko, pod warunkiem że", "Mientras no tenga que esperar…"],
+        [
+          "a cambio de que + subjuntivo",
+          "w zamian za to, że; pod warunkiem że",
+          "…a cambio de que esté vacía."
+        ],
+        [
+          "aun en el caso de que + subjuntivo",
+          "nawet jeśli, nawet gdyby",
+          "Aun en el caso de que la haya instalado…"
+        ],
+        ["de no ser por + rzeczownik", "gdyby nie", "De no ser por mi vecino…"],
+        [
+          "en ese caso / de lo contrario",
+          "w takim razie / w przeciwnym razie (B1)",
+          "En ese caso, le devolvemos el dinero."
+        ]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Potoczny warunek nierzeczywisty: SI LLEGO A + bezokolicznik + presente. Zamiast si lo hubiera sabido, no lo habría aceptado Hiszpanie mówią często: si llego a saberlo, no lo acepto. Znaczy to samo (przeszłość nierzeczywista), choć czasowniki stoją w czasie teraźniejszym. To styl mówiony; w tekście pisanym zostań przy formie z hubiera."
+    },
+    {
+      "type": "table",
+      "caption": "Mientras: dwa znaczenia",
+      "columns": ["Forma", "Znaczenie", "Przykład"],
+      "rows": [
+        ["mientras + indicativo", "podczas gdy (czas)", "Mientras esperaba, leí las condiciones."],
+        [
+          "mientras + subjuntivo",
+          "pod warunkiem że, dopóki",
+          "Mientras no tenga que esperar, acepto el cambio."
+        ]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Na wypadek gdyby połączenie się przerwało… Gdyby nie sąsiad… Gdybym wiedziała, nie przyjęłabym jej.",
+      "target": "Por si se corta la llamada… De no ser por mi vecino… Si llego a saberlo, no la acepto.",
+      "note": "Polski używa gdyby w każdym z tych zdań. Hiszpański mówiony ma na to krótsze formy: por si + indicativo, de no ser por i si llego a + bezokolicznik z presente."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Hice fotos por si se rompa.",
+      "right": "Hice fotos por si se rompía. / …por si se rompiera.",
+      "explanation": "Po por si nie stoi presente de subjuntivo. W teraźniejszości używasz indicativo (por si llueve), a w przeszłości imperfecto de indicativo albo, rzadziej, imperfecto de subjuntivo (por si llovía / lloviera)."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Mientras no tengo que esperar, acepto el cambio.",
+      "right": "Mientras no tenga que esperar, acepto el cambio.",
+      "explanation": "Z indicativo mientras znaczy „podczas gdy”, a zdanie traci sens warunku. Jeśli chodzi o „byle tylko”, użyj subjuntivo."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Si llego a saberlo, no lo habría aceptado.",
+      "right": "Si llego a saberlo, no lo acepto. / Si lo hubiera sabido, no lo habría aceptado.",
+      "explanation": "Nie mieszaj dwóch systemów. Potoczna forma ma presente w obu częściach, a pełna forma ma hubiera i habría. Mieszanka brzmi niezręcznie."
+    },
+    { "type": "section", "phase": "sound", "title": "Al teléfono" },
+    {
+      "type": "explanation",
+      "text": "Przez telefon mów wolniej i wyraźniej niż na żywo, zwłaszcza numery i nazwy. Por si acaso wymawiasz jednym ciągiem, z akcentem na ca: por-si-a-CA-so. W si llego a saberlo Hiszpanie łączą llego i a: [ʝe-goa]. W zwrotach grzecznościowych głos opada spokojnie: disculpe las molestias ↘."
+    },
+    {
+      "type": "table",
+      "caption": "Przeczytaj na głos",
+      "columns": ["Fraza", "Jak ją wymówić", "Na co uważać"],
+      "rows": [
+        ["por si acaso", "[por-si-a-KA-so]", "jednym ciągiem"],
+        ["si llego a saberlo", "[si JE-goa sa-BER-lo]", "llego + a razem"],
+        ["desaguar", "[de-sa-GUAR]", "gua = [gua]"],
+        ["el albarán", "[el al-ba-RAN]", "akcent na końcu"],
+        ["disculpe las molestias", "[dis-KUL-pe las mo-LES-tias ↘]", "spokojny spadek"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "El consumidor en España" },
+    {
+      "type": "reading",
+      "title": "Catorce días, tres años y una hoja",
+      "paragraphs": [
+        "Como en toda la Unión Europea, quien compra por internet en España puede desistir de la compra en un plazo de catorce días, sin tener que explicar por qué.",
+        "Además, los productos tienen garantía legal. En España, para los productos comprados desde 2022, el vendedor responde durante tres años de los defectos que aparezcan.",
+        "Todos los comercios abiertos al público deben tener hojas de reclamaciones y dárselas al cliente que las pida. Muchos lo anuncian con un cartel en la entrada.",
+        "Si el problema no se resuelve, el consumidor puede acudir a la oficina municipal de información al consumidor o a las asociaciones de consumidores, que ayudan a reclamar."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Co warto wiedzieć",
+      "paragraphs": [
+        "Na infolinii Hiszpanie są uprzejmi, ale bezpośredni: od razu mówią, co się stało i czego chcą. Formuły typu le atiende… i disculpe las molestias pojawiają się w prawie każdej rozmowie.",
+        "Kiedy kurier przynosi duży sprzęt, warto obejrzeć opakowanie przed podpisaniem. Napis „recibido con daños” na dokumencie dostawy bardzo ułatwia późniejszą reklamację.",
+        "Hiszpańskie ¡Menos mal! to „całe szczęście”, „dobrze, że…”. Usłyszysz je wszędzie, gdy coś mogło pójść gorzej."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misja: reclamar" },
+    {
+      "type": "mission",
+      "title": "Zareklamuj wadliwy produkt przez telefon",
+      "steps": [
+        "Wybierz produkt i opisz problem w dwóch zdaniach.",
+        "Podaj dane i dodaj por si…: Le doy mi móvil, por si se corta.",
+        "Wybierz rozwiązanie z warunkiem: Prefiero…, mientras…",
+        "Zapytaj o zły scenariusz: ¿Y si…? i odpowiedz w roli sprzedawcy: En ese caso…",
+        "Skomentuj sytuację potocznie: Si llego a saberlo, no… / De no ser por…",
+        "Zakończ uprzejmie i poproś o potwierdzenie por si acaso."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Por si se corta la llamada, ¿me da un teléfono?",
+          "translation": "Na wypadek gdyby połączenie się przerwało, poda mi pani telefon?"
+        },
+        {
+          "text": "Hice fotos por si acaso.",
+          "translation": "Na wszelki wypadek zrobiłam zdjęcia."
+        },
+        {
+          "text": "Prefiero el cambio, mientras no tenga que esperar.",
+          "translation": "Wolę wymianę, byle nie trzeba było czekać."
+        },
+        { "text": "A cambio de que esté vacía", "translation": "Pod warunkiem że będzie pusta" },
+        {
+          "text": "Aun en el caso de que la haya instalado…",
+          "translation": "Nawet jeśli ją pani zainstaluje…"
+        },
+        { "text": "De no ser por mi vecino…", "translation": "Gdyby nie mój sąsiad…" },
+        {
+          "text": "Si llego a saberlo, no la acepto.",
+          "translation": "Gdybym wiedziała, nie przyjęłabym jej."
+        },
+        {
+          "text": "En ese caso, le devolvemos el dinero.",
+          "translation": "W takim razie zwrócimy pieniądze."
+        }
+      ],
+      "canDo": [
+        "użyć por si + indicativo i por si acaso",
+        "postawić warunek przez mientras + subjuntivo i a cambio de que",
+        "odróżnić mientras + indicativo od mientras + subjuntivo",
+        "wyrazić ustępstwo warunkowe: aun en el caso de que",
+        "mówić potocznie o przeszłości nierzeczywistej: si llego a saberlo…, de no ser por…",
+        "zareklamować produkt przez telefon"
+      ]
+    }
+  ]
+}

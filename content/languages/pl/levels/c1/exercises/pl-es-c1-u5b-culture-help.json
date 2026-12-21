@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-culture-help",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿quién ayuda gratis si la tienda rechaza la reclamación?",
+  "explanation": "Rzecznik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El defensor municipal o comarcal del consumidor."
+      },
+      {
+        "id": "opt-b",
+        "text": "La policía."
+      },
+      {
+        "id": "opt-c",
+        "text": "El banco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

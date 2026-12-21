@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u5b-sound-byleby",
+  "lessonId": "pl-es-c1-unit-5-complaint",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en byleby?",
+  "explanation": "Penúltima.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "by-LE-by"
+      },
+      {
+        "id": "opt-b",
+        "text": "BY-le-by"
+      },
+      {
+        "id": "opt-c",
+        "text": "by-le-BY"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
