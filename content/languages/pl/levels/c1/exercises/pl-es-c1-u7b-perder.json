@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7b-perder",
+  "lessonId": "pl-es-c1-unit-7-saxophone",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "«He perdido el paraguas.» ¿Qué eliges?",
+  "explanation": "Perder un objeto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zgubiłam parasol."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przegrałam parasol."
+      },
+      {
+        "id": "opt-c",
+        "text": "Spóźniłam się na parasol."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

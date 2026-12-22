@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7b-order",
+  "lessonId": "pl-es-c1-unit-7-saxophone",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«La carta encontrada en el armario» ¿Qué orden usa la prensa?",
+  "explanation": "El complemento va dentro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "znaleziony w szafie list"
+      },
+      {
+        "id": "opt-b",
+        "text": "w szafie list znaleziony"
+      },
+      {
+        "id": "opt-c",
+        "text": "znaleziony list w szafie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

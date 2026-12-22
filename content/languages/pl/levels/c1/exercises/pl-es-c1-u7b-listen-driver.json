@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7b-listen-driver",
+  "lessonId": "pl-es-c1-unit-7-saxophone",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué sorpresa daba el conductor?",
+  "explanation": "Zagrał do słuchawki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tocaba el saxofón mejor que Marek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Era primo de Agnieszka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quería quedarse con el instrumento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

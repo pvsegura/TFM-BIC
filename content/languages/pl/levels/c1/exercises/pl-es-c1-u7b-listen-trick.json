@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7b-listen-trick",
+  "lessonId": "pl-es-c1-unit-7-saxophone",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué consejo da Marek para leer esas frases?",
+  "explanation": "Rzeczownik na końcu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Buscar el sustantivo y volver al principio."
+      },
+      {
+        "id": "opt-b",
+        "text": "Leer solo los verbos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Traducir palabra por palabra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

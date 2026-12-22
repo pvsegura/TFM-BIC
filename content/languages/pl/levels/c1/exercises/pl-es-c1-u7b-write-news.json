@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7b-write-news",
+  "lessonId": "pl-es-c1-unit-7-saxophone",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 71,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Escribe en polaco una noticia breve sobre un animal escapado y recuperado en tu ciudad. Usa al menos cuatro participios con complementos delante del nombre, uno de ellos en -ły, y un titular sin verbo.",
+  "explanation": "Comprueba: complemento dentro del grupo, concordancia de caso, -ący para lo que está en curso, titular sin być ni zostać.",
+  "configuration": {
+    "modelAnswer": "Pingwin odnaleziony w fontannie. Zbiegły z zoo pingwin spędził noc w centrum miasta. Kąpiące się w fontannie zwierzę zauważył wracający z imprezy student. Zaskoczony policjant przez dwie minuty myślał, że to żart. Przybyli na miejsce pracownicy zoo przywieźli przygotowane rano śledzie i pingwin sam wszedł do samochodu. Czekające na przystanku dzieci biły brawo.",
+    "checklist": ["cuatro participios", "casos correctos", "estilo de prensa"],
+    "minWords": 40,
+    "maxWords": 100
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7b-listen-nurse",
+  "lessonId": "pl-es-c1-unit-7-saxophone",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién vio primero el instrumento?",
+  "explanation": "Jechała do pracy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una enfermera"
+      },
+      {
+        "id": "opt-b",
+        "text": "El conductor"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un policía"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
