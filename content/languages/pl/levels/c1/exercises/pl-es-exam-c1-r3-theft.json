@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c1-r3-theft",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 67,
+    "phase": "review"
+  },
+  "prompt": "Examen C1 · Parte 1 (lectura). Texto 3: ¿qué pasa si no se denuncia un robo en un día?",
+  "explanation": "W przeciwnym razie…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El usuario responde del valor de la bicicleta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se pagan cinco złotych."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se pierde la tarjeta durante un mes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

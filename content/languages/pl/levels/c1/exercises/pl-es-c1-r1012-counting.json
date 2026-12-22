@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r1012-counting",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9940,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 40,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Przyszło dziesięć osób, nie licząc ___.",
+  "explanation": "Verbo negado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dzieci i psa"
+      },
+      {
+        "id": "opt-b",
+        "text": "dziećmi i psem"
+      },
+      {
+        "id": "opt-c",
+        "text": "dzieciom i psu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

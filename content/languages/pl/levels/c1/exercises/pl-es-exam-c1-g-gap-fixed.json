@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c1-g-gap-fixed",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 14330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Examen C1 · Parte 3 (gramática). Completa en el caso correcto: wiek (biorąc pod uwagę), mina (sądząc po).",
+  "explanation": "Acusativo y locativo.",
+  "configuration": {
+    "text": "Biorąc pod uwagę jej ___, to rekord. Sądząc po ___ trenera, jest zadowolony.",
+    "gaps": [
+      {
+        "accepted": ["wiek"]
+      },
+      {
+        "accepted": ["minie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

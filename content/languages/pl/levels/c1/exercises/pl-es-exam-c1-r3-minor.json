@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c1-r3-minor",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14090,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Examen C1 · Parte 1 (lectura). Texto 3: ¿qué necesita alguien de diecisiete años?",
+  "explanation": "Niepełnoletni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El permiso escrito de su padre, su madre o su tutor."
+      },
+      {
+        "id": "opt-b",
+        "text": "El carné de conducir."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada, basta con tener dieciséis años."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c1-r1-thesis",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 60,
+    "phase": "review"
+  },
+  "prompt": "Examen C1 · Parte 1 (lectura). Texto 1: ¿qué pide al final?",
+  "explanation": "Coś skromniejszego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que los niños sigan aprendiendo a escribir a mano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que los periódicos acepten servilletas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que se prohíban los móviles en la escuela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

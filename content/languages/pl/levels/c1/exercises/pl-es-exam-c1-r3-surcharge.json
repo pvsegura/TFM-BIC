@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c1-r3-surcharge",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Examen C1 · Parte 1 (lectura). Texto 3: ¿cuándo no se paga el recargo?",
+  "explanation": "Awaria.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si hubo una avería y se avisó enseguida."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si el retraso es de menos de una hora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si llueve."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

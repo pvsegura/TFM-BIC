@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c1-r1-doctor",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 57,
+    "phase": "review"
+  },
+  "prompt": "Examen C1 · Parte 1 (lectura). Texto 1: ¿por qué le preguntaron si era médico?",
+  "explanation": "Piszę tak brzydko…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque su letra no se entendía."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque sabía mucho de medicinas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque llevaba bata blanca."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

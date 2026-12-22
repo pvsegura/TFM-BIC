@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r1012-gap-rebut",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 50,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa: podczas, wprawdzie, ale.",
+  "explanation": "Contraste y concesión.",
+  "configuration": {
+    "text": "On śpi, ___ gdy my sprzątamy. Zupa jest ___ zimna, ___ smaczna.",
+    "gaps": [
+      {
+        "accepted": ["podczas"]
+      },
+      {
+        "accepted": ["wprawdzie"]
+      },
+      {
+        "accepted": ["ale"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

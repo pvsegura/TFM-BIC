@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r1012-silence",
+  "lessonId": "pl-es-c1-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10090,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 55,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Los dos dejaron de hablar y se miraron. ¿Qué hubo?",
+  "explanation": "Alguien calla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "milczenie"
+      },
+      {
+        "id": "opt-b",
+        "text": "głośność"
+      },
+      {
+        "id": "opt-c",
+        "text": "cichość"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
