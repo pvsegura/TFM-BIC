@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-sound-ado",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz w barze: Me he quedao atrapao. Jak to zapiszesz?",
+  "explanation": "Znikające d.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me he quedado atrapado."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me he quedo atrapo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me ha quedado atrapada."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

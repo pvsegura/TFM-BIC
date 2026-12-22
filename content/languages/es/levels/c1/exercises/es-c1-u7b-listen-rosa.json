@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-listen-rosa",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Rosa nie odzywa się do Carlosa?",
+  "explanation": "Se quedó sin…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo nie miała tortu na urodziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo zapomniał o jej urodzinach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo nie zadzwonił z windy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

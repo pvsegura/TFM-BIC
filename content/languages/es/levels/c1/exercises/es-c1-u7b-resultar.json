@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-resultar",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„W wypadku ranne zostały dwie kobiety.” Co napisze kronikarz?",
+  "explanation": "Skutek + zgoda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dos mujeres resultaron heridas en el accidente."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dos mujeres resultaron herido en el accidente."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos mujeres se vieron heridas el accidente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

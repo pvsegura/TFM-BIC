@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-listen-time",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: ile czasu tam spędzili?",
+  "explanation": "Hora y media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Półtorej godziny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pół godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Do jedenastej rano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

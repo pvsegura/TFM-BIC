@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-absolute-meaning",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy Vista la película, entendí el libro?",
+  "explanation": "Najpierw jedno, potem drugie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedy obejrzałem film, zrozumiałem książkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chociaż nie widziałem filmu, zrozumiałem książkę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zanim obejrzałem film, zrozumiałem książkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

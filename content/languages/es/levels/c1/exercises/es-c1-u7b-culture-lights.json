@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-culture-lights",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co działo się z sygnalizacją świetlną?",
+  "explanation": "Los semáforos…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie działała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Działała na baterie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Świeciła tylko na czerwono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

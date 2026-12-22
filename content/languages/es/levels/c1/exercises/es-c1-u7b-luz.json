@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-luz",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Sąsiad dzwoni: ¿A ti también se te ha ido la luz? O co pyta?",
+  "explanation": "Luz w domu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy u ciebie też nie ma prądu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy też zgasiłeś lampę przed snem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy też widziałeś to światło."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

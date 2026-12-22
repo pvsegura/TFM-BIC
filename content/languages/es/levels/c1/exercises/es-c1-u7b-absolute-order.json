@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-absolute-order",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie zawiera participio absoluto?",
+  "explanation": "Co stoi najpierw?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Abierta la caja, encontramos las cartas."
+      },
+      {
+        "id": "opt-b",
+        "text": "La caja abierta estaba en el suelo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hemos abierto la caja esta mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

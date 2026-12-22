@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-write-chronicle",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 71,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz kronikę do lokalnej gazety o burzy, która przerwała letni koncert w parku. Użyj resultar, quedar, verse oraz dwóch konstrukcji participio absoluto.",
+  "explanation": "Sprawdź: zgoda imiesłowów, a po verse obligado, przecinek po participio absoluto, brak pierwszej osoby.",
+  "configuration": {
+    "modelAnswer": "Una tormenta interrumpió anoche el concierto del parque. Los músicos se vieron obligados a dejar el escenario a los veinte minutos y los instrumentos quedaron empapados. Un espectador resultó herido leve al resbalar en la hierba. Pasada la tormenta, unas cien personas seguían allí. Recogidas las sillas, el grupo tocó tres canciones sin micrófono. Una vez terminado el concierto, el público aplaudió durante cinco minutos.",
+    "checklist": ["trzy czasowniki", "participio absoluto", "styl kroniki"],
+    "minWords": 45,
+    "maxWords": 110
+  }
+}

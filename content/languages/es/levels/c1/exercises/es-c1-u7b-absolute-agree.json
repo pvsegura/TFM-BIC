@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-absolute-agree",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Po podpisaniu umów pojechali na obiad.” Co wybierasz?",
+  "explanation": "Rodzaj i liczba rzeczownika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Firmados los contratos, se fueron a comer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Firmado los contratos, se fueron a comer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los contratos firmados, se fueron a comer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

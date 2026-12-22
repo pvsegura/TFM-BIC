@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-verse",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Musieliśmy odwołać koncert, nie mieliśmy wyboru.” Co wybierasz?",
+  "explanation": "Imiesłów i przyimek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nos vimos obligados a cancelar el concierto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nos vimos obligados cancelar el concierto."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nos vimos obligado a cancelar el concierto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

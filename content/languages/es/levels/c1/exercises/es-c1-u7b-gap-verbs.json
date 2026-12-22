@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-gap-verbs",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w indefinido: resultar, quedar, verse.",
+  "explanation": "Bilans, stan, przymus.",
+  "configuration": {
+    "text": "Tres personas ___ heridas. El museo ___ cerrado hasta el lunes. El alcalde ___ obligado a dimitir.",
+    "gaps": [
+      {
+        "accepted": ["resultaron"]
+      },
+      {
+        "accepted": ["quedó"]
+      },
+      {
+        "accepted": ["se vio"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

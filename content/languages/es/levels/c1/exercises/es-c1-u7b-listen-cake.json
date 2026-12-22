@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-listen-cake",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co stało się z tortem?",
+  "explanation": "Perdida toda esperanza…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zjedli go w windzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Carlos dowiózł go Rosie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zjedli go strażacy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

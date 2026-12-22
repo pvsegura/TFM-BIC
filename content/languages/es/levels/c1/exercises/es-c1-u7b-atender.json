@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-atender",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy Me atendió una enfermera muy amable?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zajęła się mną bardzo miła pielęgniarka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czekała na mnie bardzo miła pielęgniarka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Słuchała mnie uważnie bardzo miła pielęgniarka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

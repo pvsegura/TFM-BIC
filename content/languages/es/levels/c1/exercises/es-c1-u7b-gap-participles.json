@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7b-gap-participles",
+  "lessonId": "es-c1-unit-7-blackout",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij imiesłowami: terminar, hacer, decir.",
+  "explanation": "Zgoda i formy nieregularne.",
+  "configuration": {
+    "text": "___ la clase, los alumnos salieron. ___ las maletas, llamamos un taxi. ___ esto, se levantó y se fue.",
+    "gaps": [
+      {
+        "accepted": ["Terminada"]
+      },
+      {
+        "accepted": ["Hechas"]
+      },
+      {
+        "accepted": ["Dicho"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
