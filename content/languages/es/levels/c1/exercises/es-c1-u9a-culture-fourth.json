@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-culture-fourth",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co gwarantuje Oli klauzula czwarta?",
+  "explanation": "Dopisana na prośbę kupującej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwrot zadatku, jeśli bank odmówi kredytu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Niższą cenę po trzech miesiącach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Podwójny zwrot w każdej sytuacji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

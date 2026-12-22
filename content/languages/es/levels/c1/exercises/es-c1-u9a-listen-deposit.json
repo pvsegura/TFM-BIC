@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-listen-deposit",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co stanie się z 18 000 euro, jeśli Ola kupi mieszkanie?",
+  "explanation": "Se descontará.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zostaną odliczone od ceny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzeba je będzie zapłacić dodatkowo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wrócą na jej konto po roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

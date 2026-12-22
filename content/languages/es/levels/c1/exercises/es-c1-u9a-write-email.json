@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-write-email",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz mail do agencji: dostałeś projekt umowy najmu i prosisz o wyjaśnienie jednej klauzuli oraz o dodanie innej. Bądź uprzejmy i konkretny.",
+  "explanation": "Sprawdź: forma usted, wskazanie numeru klauzuli, solicitar albo pedir que + subjuntivo, prośba o odpowiedź przed podpisaniem.",
+  "configuration": {
+    "modelAnswer": "Estimada señora Gil: He leído el borrador del contrato y tengo dos dudas. En la cláusula tercera se dice que las reparaciones correrán a cargo del inquilino. ¿Se refiere dicha cláusula a todas las reparaciones o solo a las pequeñas? Por otra parte, le pido que añadan una cláusula sobre la devolución de la fianza en un plazo de treinta días. Le agradecería una respuesta antes de la firma. Un cordial saludo, Aleksandra Nowak",
+    "checklist": ["uprzejmość", "precyzja", "tryb"],
+    "minWords": 45,
+    "maxWords": 110
+  }
+}

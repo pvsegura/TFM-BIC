@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-listen-withdraw",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jeśli wycofa się Ola?",
+  "explanation": "Adiós dinero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Straci wpłaconą kwotę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zapłaci dwa razy tyle."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic, odzyska całość."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

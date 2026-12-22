@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-sound-groups",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak podzielić zdanie przy czytaniu?",
+  "explanation": "Grupy znaczeniowe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La parte compradora | deberá abonar | dicha cantidad."
+      },
+      {
+        "id": "opt-b",
+        "text": "La parte | compradora deberá | abonar dicha | cantidad."
+      },
+      {
+        "id": "opt-c",
+        "text": "La | parte | compradora | deberá | abonar | dicha | cantidad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

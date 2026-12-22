@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-future",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "El inquilino entregará las llaves el día 30. Co to znaczy w umowie?",
+  "explanation": "Czas przyszły w dokumencie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Najemca ma obowiązek oddać klucze 30."
+      },
+      {
+        "id": "opt-b",
+        "text": "Najemca być może odda klucze 30."
+      },
+      {
+        "id": "opt-c",
+        "text": "Najemca oddał klucze 30."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

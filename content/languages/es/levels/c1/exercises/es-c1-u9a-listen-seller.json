@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-listen-seller",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jeśli wycofa się sprzedający?",
+  "explanation": "Duplicada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Odda Oli podwójną kwotę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Odda Oli połowę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przeprosi na piśmie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

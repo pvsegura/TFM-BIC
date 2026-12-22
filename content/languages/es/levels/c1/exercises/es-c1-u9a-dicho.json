@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-dicho",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Bez rodzajnika, ze zgodą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dichas facturas se pagarán en mayo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las dichas facturas se pagarán en mayo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dicho facturas se pagarán en mayo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

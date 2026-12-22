@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-gap-future",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij w czasie przyszłym: deber, entregar, correr.",
+  "explanation": "Obowiązek w umowie.",
+  "configuration": {
+    "text": "El comprador ___ abonar 10.000 euros. El vendedor ___ las llaves ante notario. Los gastos ___ a cargo de ambas partes.",
+    "gaps": [
+      {
+        "accepted": ["deberá"]
+      },
+      {
+        "accepted": ["entregará"]
+      },
+      {
+        "accepted": ["correrán"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

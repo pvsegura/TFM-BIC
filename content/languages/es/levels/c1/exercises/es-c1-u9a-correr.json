@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-correr",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Los gastos de notaría correrán a cargo del comprador. Kto płaci?",
+  "explanation": "Koszty obciążają…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kupujący"
+      },
+      {
+        "id": "opt-b",
+        "text": "Notariusz"
+      },
+      {
+        "id": "opt-c",
+        "text": "Sprzedający"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

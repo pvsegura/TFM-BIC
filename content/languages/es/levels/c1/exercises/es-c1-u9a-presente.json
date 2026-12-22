@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-presente",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Co to jest el presente contrato?",
+  "explanation": "Dokument mówi o sobie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta umowa, którą właśnie czytasz."
+      },
+      {
+        "id": "opt-b",
+        "text": "Umowa darowizny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umowa z poprzedniego roku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

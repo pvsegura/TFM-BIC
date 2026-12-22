@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-fix-dicha",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 33,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Popraw błąd: La dicha vivienda está en el centro.",
+  "explanation": "Rodzajnik jest zbędny.",
+  "configuration": {
+    "acceptedAnswers": ["Dicha vivienda está en el centro."],
+    "caseSensitive": false
+  }
+}

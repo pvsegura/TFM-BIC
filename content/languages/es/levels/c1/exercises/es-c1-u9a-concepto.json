@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-concepto",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Co znaczy 300 € en concepto de fianza?",
+  "explanation": "Na co są te pieniądze?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "300 euro tytułem kaucji."
+      },
+      {
+        "id": "opt-b",
+        "text": "300 euro za pomysł na kaucję."
+      },
+      {
+        "id": "opt-c",
+        "text": "300 euro zniżki od kaucji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

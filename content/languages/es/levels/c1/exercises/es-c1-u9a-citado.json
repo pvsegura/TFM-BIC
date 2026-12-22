@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-citado",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Tu rodzajnik jest potrzebny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La citada vivienda tiene dos habitaciones."
+      },
+      {
+        "id": "opt-b",
+        "text": "Citada vivienda tiene dos habitaciones."
+      },
+      {
+        "id": "opt-c",
+        "text": "La citado vivienda tiene dos habitaciones."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

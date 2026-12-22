@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-write-contract",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz żartobliwą umowę między współlokatorami: trzy klauzule stylem prawnym. Użyj deberá, se compromete a, queda prohibido, correr a cargo de i dicho.",
+  "explanation": "Sprawdź: czas przyszły dla obowiązków, a po comprometerse, dicho bez rodzajnika, konsekwencje za niedotrzymanie.",
+  "configuration": {
+    "modelAnswer": "PRIMERA. La parte cocinera se compromete a preparar la cena los lunes y los jueves. La parte comensal deberá fregar los platos antes de medianoche. SEGUNDA. Queda prohibido comerse el último yogur sin autorización escrita. Dicho yogur pertenece a quien lo compró. TERCERA. Los gastos de pizza correrán a cargo de quien pierda al parchís. En caso de incumplimiento, la parte culpable limpiará el baño durante un mes.",
+    "checklist": ["styl umowy", "pięć zwrotów", "poprawność"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}

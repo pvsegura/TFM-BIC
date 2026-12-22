@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-listen-missing",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego Rosa nie znajduje w umowie?",
+  "explanation": "La hipoteca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co się stanie, gdy bank odmówi kredytu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ceny mieszkania."
+      },
+      {
+        "id": "opt-c",
+        "text": "Daty przeprowadzki."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

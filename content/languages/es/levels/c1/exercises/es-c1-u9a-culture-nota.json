@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-culture-nota",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Po co zamawia się nota simple?",
+  "explanation": "Registro de la Propiedad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby sprawdzić właściciela i długi mieszkania."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby umówić wizytę u notariusza."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby zapisać dziecko do szkoły."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

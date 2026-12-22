@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9a-comprometerse",
+  "lessonId": "es-c1-unit-9-contract",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Firma zobowiązuje się naprawić szkody.” Co wybierasz?",
+  "explanation": "Czasownik + przyimek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La empresa se compromete a reparar los daños."
+      },
+      {
+        "id": "opt-b",
+        "text": "La empresa se compromete de reparar los daños."
+      },
+      {
+        "id": "opt-c",
+        "text": "La empresa compromete a reparar los daños."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
