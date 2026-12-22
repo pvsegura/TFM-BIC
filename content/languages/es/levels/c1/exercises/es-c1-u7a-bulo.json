@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-bulo",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "connect"
+  },
+  "prompt": "Czym bulo różni się od rumor?",
+  "explanation": "Prawda czy fałsz?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bulo jest fałszywy, a rumor może się potwierdzić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bulo dotyczy tylko polityków."
+      },
+      {
+        "id": "opt-c",
+        "text": "Niczym, to pełne synonimy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

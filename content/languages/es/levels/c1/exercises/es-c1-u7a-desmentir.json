@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-desmentir",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 26,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Zaprzeczenie wymaga trybu łączącego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El club desmiente que haya fichado al jugador."
+      },
+      {
+        "id": "opt-b",
+        "text": "El club desmiente que ha fichado al jugador."
+      },
+      {
+        "id": "opt-c",
+        "text": "El club desmiente de haber fichado al jugador."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

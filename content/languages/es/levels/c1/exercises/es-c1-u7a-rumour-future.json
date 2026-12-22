@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-rumour-future",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Która wersja nagłówka sygnalizuje niepotwierdzoną wiadomość?",
+  "explanation": "Autor nie ręczy za treść.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El festival se celebraría en julio."
+      },
+      {
+        "id": "opt-b",
+        "text": "El festival se celebra en julio."
+      },
+      {
+        "id": "opt-c",
+        "text": "El festival se celebrará en julio."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

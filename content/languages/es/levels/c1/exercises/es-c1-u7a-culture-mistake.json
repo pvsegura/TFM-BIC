@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-culture-mistake",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 51,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: jaki błąd popełniła redakcja?",
+  "explanation": "Una sola fuente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nikt nie zadzwonił do właścicielki przed publikacją."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pomyliła nazwę ulicy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Opublikowała zdjęcie bez zgody."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

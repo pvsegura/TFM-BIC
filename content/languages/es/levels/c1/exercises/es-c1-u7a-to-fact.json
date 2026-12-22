@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-to-fact",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 59,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Policja potwierdziła. Zamień pogłoskę w fakt (indefinido): Dos hombres habrían entrado por el garaje.",
+  "explanation": "Koniec wątpliwości.",
+  "configuration": {
+    "acceptedAnswers": ["Dos hombres entraron por el garaje."],
+    "caseSensitive": false
+  }
+}

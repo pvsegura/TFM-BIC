@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-listen-buyer",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto według artykułu miał kupić lokal?",
+  "explanation": "Habría vendido el local a…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sieć siłowni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Apteka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sąsiadka z trzeciego piętra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

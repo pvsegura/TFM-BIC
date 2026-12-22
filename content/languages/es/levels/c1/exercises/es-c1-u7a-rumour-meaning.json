@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-rumour-meaning",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "structure"
+  },
+  "prompt": "Co znaczy w wiadomościach: Habría tres heridos?",
+  "explanation": "Haber w condicional.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podobno są trzy osoby ranne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pewno są trzy osoby ranne."
+      },
+      {
+        "id": "opt-c",
+        "text": "Były kiedyś trzy osoby ranne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

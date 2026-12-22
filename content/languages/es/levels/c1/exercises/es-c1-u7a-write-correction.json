@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-write-correction",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 70,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Jesteś właścicielem miejsca z tej pogłoski. Napisz do gazety prośbę o sprostowanie. Użyj desmentir que, admitir que i słowa fuente.",
+  "explanation": "Sprawdź: subjuntivo po desmentir que, indicativo po admitir que, grzeczna forma usted, konkretna prośba na końcu.",
+  "configuration": {
+    "modelAnswer": "Señor director: Soy la dueña del Café Central y desmiento que vayamos a cerrar. No hemos recibido ninguna oferta. Admito que dos señores visitaron el local, pero eran los técnicos del aire acondicionado. Me sorprende que nadie me llamara antes de publicar la noticia: una sola fuente no es suficiente. Le ruego que publique una rectificación mañana mismo. Un saludo, Marta Gil.",
+    "checklist": ["tryby", "forma usted", "prośba"],
+    "minWords": 40,
+    "maxWords": 100
+  }
+}

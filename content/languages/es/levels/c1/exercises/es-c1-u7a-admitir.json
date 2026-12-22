@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-admitir",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 27,
+    "phase": "structure"
+  },
+  "prompt": "Firma mówi o własnym błędzie. Który czasownik najlepiej pasuje?",
+  "explanation": "Coś niewygodnego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La empresa reconoce que se equivocó."
+      },
+      {
+        "id": "opt-b",
+        "text": "La empresa advierte de que se equivocó."
+      },
+      {
+        "id": "opt-c",
+        "text": "La empresa desmiente que se equivocara."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

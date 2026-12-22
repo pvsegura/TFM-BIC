@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-gap-mood",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 30,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij czasownikiem ir w dobrym trybie.",
+  "explanation": "Kto zapewnia, a kto zaprzecza?",
+  "configuration": {
+    "text": "El alcalde asegura que el metro ___ a funcionar en mayo. El alcalde desmiente que los precios ___ a subir.",
+    "gaps": [
+      {
+        "accepted": ["va"]
+      },
+      {
+        "accepted": ["vayan"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

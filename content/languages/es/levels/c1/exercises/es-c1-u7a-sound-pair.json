@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-sound-pair",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 46,
+    "phase": "sound"
+  },
+  "prompt": "Lektor mówi [ben-de-RI-a]. Które to słowo?",
+  "explanation": "Policz sylaby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "vendería"
+      },
+      {
+        "id": "opt-b",
+        "text": "vendía"
+      },
+      {
+        "id": "opt-c",
+        "text": "vendida"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-listen-origin",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd wzięła się plotka?",
+  "explanation": "La del tercero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nuria powiedziała sąsiadce, że zapisała się na siłownię."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nuria szukała kupca przez agencję."
+      },
+      {
+        "id": "opt-c",
+        "text": "Carlos zażartował w pracy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

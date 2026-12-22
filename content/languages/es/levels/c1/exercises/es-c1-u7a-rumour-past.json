@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-rumour-past",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "„Aktor miał podobno odrzucić rolę.” Co napisze gazeta?",
+  "explanation": "Pogłoska o przeszłości.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El actor habría rechazado el papel."
+      },
+      {
+        "id": "opt-b",
+        "text": "El actor rechazaría el papel ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "El actor había rechazado el papel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-presunto",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 25,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu presunto jest użyte poprawnie?",
+  "explanation": "Zarzut bez wyroku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La policía busca al presunto autor del robo."
+      },
+      {
+        "id": "opt-b",
+        "text": "La policía habló con un presunto testigo del robo."
+      },
+      {
+        "id": "opt-c",
+        "text": "El presunto ladrón fue condenado y ya está en la cárcel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

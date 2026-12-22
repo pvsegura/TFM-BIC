@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u7a-plan-or-rumour",
+  "lessonId": "es-c1-unit-7-headline",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 24,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu „ma” oddasz przez condicional de rumor?",
+  "explanation": "Plan czy pogłoska?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prezes ma podobno odejść w maju."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mam jutro zadzwonić do banku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ona ma dwa psy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
