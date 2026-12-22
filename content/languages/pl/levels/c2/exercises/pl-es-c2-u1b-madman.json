@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-madman",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Marek quiere como un loco. ¿Qué escribe?",
+  "explanation": "El loco es el sujeto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kocham cię jak wariat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kocham cię jak wariata."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kocham cię jak wariatem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

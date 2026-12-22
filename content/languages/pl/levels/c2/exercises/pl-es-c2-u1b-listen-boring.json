@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-listen-boring",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué opina Tomek de las estrellas y las frambuesas?",
+  "explanation": "Flaki z olejem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que aburren, porque salen en todas partes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que son demasiado difíciles."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que ofenden a Agnieszka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

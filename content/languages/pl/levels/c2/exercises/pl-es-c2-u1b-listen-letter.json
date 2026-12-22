@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-listen-letter",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué error detecta Lucía en la canción?",
+  "explanation": "Una letra de más.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una terminación llama loca a la persona equivocada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Falta el nombre de Agnieszka."
+      },
+      {
+        "id": "opt-c",
+        "text": "La rima no funciona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

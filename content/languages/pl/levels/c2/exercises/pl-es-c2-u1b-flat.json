@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-flat",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "W sobotę leżałem plackiem na plaży. ¿Qué hice?",
+  "explanation": "Como una tortita.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estar tumbado sin moverme"
+      },
+      {
+        "id": "opt-b",
+        "text": "Comer dulces"
+      },
+      {
+        "id": "opt-c",
+        "text": "Buscar conchas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

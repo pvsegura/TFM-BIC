@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-listen-method",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo ayuda Lucía a encontrar imágenes nuevas?",
+  "explanation": "Naprawdę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pregunta por la vida real de Agnieszka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Traduce una canción española."
+      },
+      {
+        "id": "opt-c",
+        "text": "Propone palabras más cultas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

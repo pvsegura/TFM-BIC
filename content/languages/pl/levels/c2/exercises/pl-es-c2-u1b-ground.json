@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-ground",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Pomyliłem imię szefowej. Chciałem zapaść się pod ziemię. ¿Qué sentía?",
+  "explanation": "Vergüenza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que se moría de vergüenza"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que estaba agotado"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que quería irse de viaje"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

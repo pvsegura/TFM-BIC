@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-sound-nasal",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena la ą de wątpliwości?",
+  "explanation": "Delante de t.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como on"
+      },
+      {
+        "id": "opt-b",
+        "text": "Como a"
+      },
+      {
+        "id": "opt-c",
+        "text": "Como u"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

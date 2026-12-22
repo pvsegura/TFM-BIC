@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-wall",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Cały zespół stanął za nią murem. ¿Qué hizo el equipo?",
+  "explanation": "Una muralla protege.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La apoyó sin reservas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Le bloqueó el paso."
+      },
+      {
+        "id": "opt-c",
+        "text": "La ignoró."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

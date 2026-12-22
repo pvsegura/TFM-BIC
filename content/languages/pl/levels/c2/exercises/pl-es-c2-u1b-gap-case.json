@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-gap-case",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Pon en el caso correcto: brat (yo soy el hermano), brat (él es el hermano), cień (ella es la sombra).",
+  "explanation": "Busca con quién se compara cada uno.",
+  "configuration": {
+    "text": "Kocham go jak ___, czyli to ja jestem bratem. Traktuję go jak ___, czyli to on jest dla mnie bratem. Szła za nim niczym ___.",
+    "gaps": [
+      {
+        "accepted": ["brat"]
+      },
+      {
+        "accepted": ["brata"]
+      },
+      {
+        "accepted": ["cień"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1b-comma",
+  "lessonId": "pl-es-c2-unit-1-figures",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase está bien puntuada?",
+  "explanation": "Coma solo si hay otro verbo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Biega, jakby ktoś go gonił."
+      },
+      {
+        "id": "opt-b",
+        "text": "Biega, jak zając."
+      },
+      {
+        "id": "opt-c",
+        "text": "Biega jakby ktoś go gonił."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
