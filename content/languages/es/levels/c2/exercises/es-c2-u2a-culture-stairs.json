@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-culture-stairs",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Recenzja Oli: co mówi o filmie ostatnie zdanie?",
+  "explanation": "Nikt nie wsiadł.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podziałał na widzów silniej niż słowa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Winda w kinie była zepsuta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Widzowie wyszli przed końcem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

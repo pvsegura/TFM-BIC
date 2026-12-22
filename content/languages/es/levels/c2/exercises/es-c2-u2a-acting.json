@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-acting",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "La actuación de Carlos. O czym mowa?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O jego grze aktorskiej"
+      },
+      {
+        "id": "opt-b",
+        "text": "O jego aktualnych sprawach"
+      },
+      {
+        "id": "opt-c",
+        "text": "O jego aktach w urzędzie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

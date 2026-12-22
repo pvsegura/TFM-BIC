@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-listen-poster",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Javier zrobi z cytatem?",
+  "explanation": "Jedno wyrażenie wypadnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Usunie słowa, które osłabiają pochwałę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Przetłumaczy go na polski."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poprosi o dłuższy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

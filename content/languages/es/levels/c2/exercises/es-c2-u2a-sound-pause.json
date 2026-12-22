@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-sound-pause",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Co sugeruje pauza w: El actor… se entrega?",
+  "explanation": "Szukanie grzecznego słowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że mówiący coś przemilcza"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że zdanie jest pytaniem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że aktor jest obecny"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

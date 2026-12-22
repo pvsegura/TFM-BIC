@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-mood",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "No hay director que ___ mejor el silencio.",
+  "explanation": "Zaprzeczone istnienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "entienda"
+      },
+      {
+        "id": "opt-b",
+        "text": "entiende"
+      },
+      {
+        "id": "opt-c",
+        "text": "entendía"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

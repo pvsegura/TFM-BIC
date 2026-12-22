@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-dejarse",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Este vino ___. No es un gran vino, pero entra bien.",
+  "explanation": "Da się i to przyjemnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "se deja beber"
+      },
+      {
+        "id": "opt-b",
+        "text": "deja beber"
+      },
+      {
+        "id": "opt-c",
+        "text": "se deja bebido"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

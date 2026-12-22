@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-pecar",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "La serie peca de ___: todos sabemos quién es el asesino.",
+  "explanation": "Cecha w nadmiarze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "previsible"
+      },
+      {
+        "id": "opt-b",
+        "text": "previsiblemente"
+      },
+      {
+        "id": "opt-c",
+        "text": "ser previsibles"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

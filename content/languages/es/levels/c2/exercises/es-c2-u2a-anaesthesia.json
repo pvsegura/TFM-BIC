@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-anaesthesia",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Dímelo sin anestesia. O co prosi rozmówca?",
+  "explanation": "Może zaboleć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O szczerość bez łagodzenia"
+      },
+      {
+        "id": "opt-b",
+        "text": "O szybkie leczenie"
+      },
+      {
+        "id": "opt-c",
+        "text": "O dyskrecję"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

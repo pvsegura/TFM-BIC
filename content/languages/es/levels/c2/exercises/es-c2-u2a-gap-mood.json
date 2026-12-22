@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-gap-mood",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw haber w odpowiedniej formie.",
+  "explanation": "Fakt albo zaprzeczone istnienie.",
+  "configuration": {
+    "text": "Es la mejor que ___ visto este mes, y la he visto dos veces. No conozco a nadie que la ___ visto tres.",
+    "gaps": [
+      {
+        "accepted": ["he"]
+      },
+      {
+        "accepted": ["haya"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

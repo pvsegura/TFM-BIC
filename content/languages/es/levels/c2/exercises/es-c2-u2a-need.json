@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-need",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "No sabe cocinar, ni falta que le hace. Co mówisz?",
+  "explanation": "Bez współczucia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "I wcale nie musi umieć."
+      },
+      {
+        "id": "opt-b",
+        "text": "I bardzo mu tego brakuje."
+      },
+      {
+        "id": "opt-c",
+        "text": "I nigdy się nie nauczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

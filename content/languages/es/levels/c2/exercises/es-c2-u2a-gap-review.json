@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-gap-review",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: ser, acaba, deja, peca.",
+  "explanation": "Trzy krytyki i jedna miarka.",
+  "configuration": {
+    "text": "Para ___ su primera novela, promete. ___ de ingenua y el final no ___ de encajar, pero se ___ leer.",
+    "gaps": [
+      {
+        "accepted": ["ser"]
+      },
+      {
+        "accepted": ["Peca"]
+      },
+      {
+        "accepted": ["acaba"]
+      },
+      {
+        "accepted": ["deja"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

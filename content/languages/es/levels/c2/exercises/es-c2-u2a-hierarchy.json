@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-hierarchy",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Która ocena jest najlepsza dla twórcy?",
+  "explanation": "Uważaj na nada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No está nada mal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se deja ver."
+      },
+      {
+        "id": "opt-c",
+        "text": "No acaba de despegar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

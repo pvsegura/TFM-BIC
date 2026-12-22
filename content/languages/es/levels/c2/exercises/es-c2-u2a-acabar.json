@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-acabar",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "No acaba de convencerme. Co to znaczy?",
+  "explanation": "Zostaje wątpliwość.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie do końca mnie przekonuje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Właśnie przestał mnie przekonywać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeszcze nie skończył mówić."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

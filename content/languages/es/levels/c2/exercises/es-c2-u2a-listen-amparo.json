@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-listen-amparo",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego pochwała Amparo niewiele znaczy?",
+  "explanation": "Liczba w ostatniej odpowiedzi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie ma z czym porównać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zasnęła na projekcji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mówi o innym filmie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-culture-vose",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "W repertuarze hiszpańskiego kina widzisz VOSE. Co to oznacza?",
+  "explanation": "Skrót dla miłośników oryginału.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Oryginalną ścieżkę z hiszpańskimi napisami"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dubbing na hiszpański"
+      },
+      {
+        "id": "opt-c",
+        "text": "Seans tylko dla dorosłych"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

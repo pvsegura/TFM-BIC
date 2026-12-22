@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-listen-script",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola zarzuca scenariuszowi?",
+  "explanation": "Bóg, kredyt i klimat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chce zmieścić zbyt wiele tematów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest nudny i powolny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Skopiowano go z innego filmu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

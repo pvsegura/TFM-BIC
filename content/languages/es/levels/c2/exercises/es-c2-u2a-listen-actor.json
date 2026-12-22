@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2a-listen-actor",
+  "lessonId": "es-c2-unit-2-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co kryje się za słowami El actor… se entrega?",
+  "explanation": "Wymowna pauza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zapał Carlosa jest większy niż efekt."
+      },
+      {
+        "id": "opt-b",
+        "text": "Carlos zasłużył na nagrodę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Carlos nie nauczył się roli."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
