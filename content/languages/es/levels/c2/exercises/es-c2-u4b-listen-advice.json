@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-listen-advice",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co radzi Oli zrobić najpierw?",
+  "explanation": "Kolejność ma znaczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zapytać, kto, gdzie i po co tak mówi"
+      },
+      {
+        "id": "opt-b",
+        "text": "Otworzyć słownik"
+      },
+      {
+        "id": "opt-c",
+        "text": "Unikać wątpliwych słów"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

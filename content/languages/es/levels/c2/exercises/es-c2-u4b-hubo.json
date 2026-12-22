@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-hubo",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "El año pasado ___ dos incendios.",
+  "explanation": "Liczba pojedyncza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "hubo"
+      },
+      {
+        "id": "opt-b",
+        "text": "hubieron"
+      },
+      {
+        "id": "opt-c",
+        "text": "han habido"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

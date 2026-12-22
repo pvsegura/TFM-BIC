@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-write-kind",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 71,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Znajomy przysłał ci do przeczytania ogłoszenie: «Pensamos de que habían demasiadas normas. Estamos seguros que os gustará». Odpisz mu: popraw błędy, krótko wyjaśnij i zadbaj, żeby się nie obraził.",
+  "explanation": "Sprawdź: trzy poprawki, wyjaśnienie testem, komplement, ciepły ton.",
+  "configuration": {
+    "modelAnswer": "¡Hola, Marcos! Me encanta el anuncio, sobre todo la idea de reírte de las normas en la primera línea. Solo te cambiaría tres cositas. En «pensamos de que» sobra el «de»: piensas algo, no «de algo». En cambio, en «estamos seguros» falta, porque estás seguro de algo. Y «habían» va en singular, «había», aunque las normas fueran mil. Quedaría así: «Pensamos que había demasiadas normas. Estamos seguros de que os gustará». Lo demás no lo toques, que tiene gracia. Un abrazo.",
+    "checklist": ["poprawność", "wyjaśnienie", "takt"],
+    "minWords": 50,
+    "maxWords": 150
+  }
+}

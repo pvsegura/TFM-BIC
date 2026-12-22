@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-listen-had",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co ma do zarzucenia zdaniu Amparo o kolejce?",
+  "explanation": "Aunque fueran doscientas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Liczbę czasownika"
+      },
+      {
+        "id": "opt-b",
+        "text": "Liczbę osób"
+      },
+      {
+        "id": "opt-c",
+        "text": "Miejsce kolejki"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-gap-haber",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw haber: imperfecto, indefinido, futuro.",
+  "explanation": "Zawsze pojedynczo.",
+  "configuration": {
+    "text": "Antes ___ tres hornos. En 1957 ___ inundaciones. El año que viene ___ más obras.",
+    "gaps": [
+      {
+        "accepted": ["había"]
+      },
+      {
+        "accepted": ["hubo"]
+      },
+      {
+        "accepted": ["habrá"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-write-opinion",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 72,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Napisz felieton w kilku zdaniach: czy należy poprawiać innych? Podaj jeden przykład błędu, jeden regionalizmu i jeden zapożyczenia, i zajmij stanowisko.",
+  "explanation": "Sprawdź: trzy przykłady, jasna teza, zapożyczenie zapisane zgodnie z normą.",
+  "configuration": {
+    "modelAnswer": "Corregir a los demás es como apagarles la luz del baño: a veces ayuda, pero conviene llamar antes. Si un alumno escribe «opino de que», se lo digo, porque ese «de» le va a costar un suspenso. Si mi vecina dice que «ha hecho tarde», me callo: no se equivoca, es de aquí. Y si el bar de la esquina anuncia un brunch, me limito a pedir que lo pongan en cursiva y que no se enfríe. Creo que la norma sirve para elegir, no para humillar. Quien corrige sin que se lo pidan no defiende la lengua: defiende su sitio en la mesa.",
+    "checklist": ["teza", "przykłady", "styl"],
+    "minWords": 60,
+    "maxWords": 160
+  }
+}

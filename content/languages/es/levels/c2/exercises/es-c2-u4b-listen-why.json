@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-listen-why",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd według niej biorą się błędy?",
+  "explanation": "Queriendo sonar serio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z chęci, by brzmieć poważnie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z pośpiechu"
+      },
+      {
+        "id": "opt-c",
+        "text": "Z internetu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

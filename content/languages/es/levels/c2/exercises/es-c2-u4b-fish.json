@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-fish",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "W Bilbao ktoś mówi: Este pescado me sabe mal. O czym mówi?",
+  "explanation": "Znaczenie ogólne.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O smaku ryby"
+      },
+      {
+        "id": "opt-b",
+        "text": "O żalu nad rybą"
+      },
+      {
+        "id": "opt-c",
+        "text": "O spóźnieniu na obiad"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

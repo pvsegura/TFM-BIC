@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-calco",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Czym jest calco?",
+  "explanation": "Przezroczysty papier.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Obcym wzorem odtworzonym własnymi słowami"
+      },
+      {
+        "id": "opt-b",
+        "text": "Słowem pisanym kursywą"
+      },
+      {
+        "id": "opt-c",
+        "text": "Błędem ortograficznym"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

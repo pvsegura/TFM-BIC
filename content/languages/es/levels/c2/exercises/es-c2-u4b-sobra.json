@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-sobra",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Aquí sobra una coma. Co radzi redaktorka?",
+  "explanation": "Verbo de editora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Usunąć przecinek"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dodać przecinek"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zamienić go na kropkę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

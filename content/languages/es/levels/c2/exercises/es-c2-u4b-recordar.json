@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-recordar",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Recordar algo, acordarse de algo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Recuerdo que hacía frío."
+      },
+      {
+        "id": "opt-b",
+        "text": "Recuerdo de que hacía frío."
+      },
+      {
+        "id": "opt-c",
+        "text": "Acuerdo que hacía frío."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-las",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "—¿Había manzanas? —Sí, ___.",
+  "explanation": "Manzanas są dopełnieniem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "las había"
+      },
+      {
+        "id": "opt-b",
+        "text": "habían"
+      },
+      {
+        "id": "opt-c",
+        "text": "ellas había"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

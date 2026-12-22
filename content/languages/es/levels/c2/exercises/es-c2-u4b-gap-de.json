@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-gap-de",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw que albo de que.",
+  "explanation": "Test z eso.",
+  "configuration": {
+    "text": "Pienso ___ exageras. Me alegro ___ hayas venido. Estoy convencida ___ te gustará.",
+    "gaps": [
+      {
+        "accepted": ["que"]
+      },
+      {
+        "accepted": ["de que"]
+      },
+      {
+        "accepted": ["de que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

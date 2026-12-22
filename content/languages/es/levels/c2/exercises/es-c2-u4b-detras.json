@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-detras",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Hay alguien ___.",
+  "explanation": "Tekst staranny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "detrás de ti"
+      },
+      {
+        "id": "opt-b",
+        "text": "detrás tuyo"
+      },
+      {
+        "id": "opt-c",
+        "text": "detrás tú"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

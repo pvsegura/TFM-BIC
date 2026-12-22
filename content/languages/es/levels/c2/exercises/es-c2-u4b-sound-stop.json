@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4b-sound-stop",
+  "lessonId": "es-c2-unit-4-norm",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jak Hiszpan najczęściej wymówi stop?",
+  "explanation": "Dodatkowa samogłoska.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[es-TOP]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[STOP]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[to-ES]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
