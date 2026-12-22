@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-gap-vocative",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa con el vocativo: Zofia, Zbyszek, doktor.",
+  "explanation": "Tras pani y panie.",
+  "configuration": {
+    "text": "Pani ___, dzwonił lekarz. Panie ___, proszę odebrać. Halo, panie ___?",
+    "gaps": [
+      {
+        "accepted": ["Zofio"]
+      },
+      {
+        "accepted": ["Zbyszku"]
+      },
+      {
+        "accepted": ["doktorze"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

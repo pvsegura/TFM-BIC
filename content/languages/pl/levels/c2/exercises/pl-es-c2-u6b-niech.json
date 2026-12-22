@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-niech",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Invitas a pasar a un señor mayor: ___",
+  "explanation": "Pan no admite el imperativo de ty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Niech pan wejdzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pan, wejdź."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wejdźcie, pan."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

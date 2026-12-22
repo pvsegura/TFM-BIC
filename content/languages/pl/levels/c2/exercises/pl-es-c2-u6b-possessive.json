@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-possessive",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Encuentras unas llaves tras irse una pareja: Czy to ___ klucze?",
+  "explanation": "Posesivo cortés.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "państwa"
+      },
+      {
+        "id": "opt-b",
+        "text": "państwo"
+      },
+      {
+        "id": "opt-c",
+        "text": "wasze pana"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

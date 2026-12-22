@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-culture-soup",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Nota: ¿qué ocurrió con sus condolencias?",
+  "explanation": "Dwa talerze zupy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las guardó en el bolsillo y nunca las leyó"
+      },
+      {
+        "id": "opt-b",
+        "text": "Las leyó en el funeral"
+      },
+      {
+        "id": "opt-c",
+        "text": "Las envió por correo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

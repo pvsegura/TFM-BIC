@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-prosze-1",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Llamas a una desconocida que ha perdido un guante: ___, rękawiczka!",
+  "explanation": "Llamada, no ruego.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Proszę pani"
+      },
+      {
+        "id": "opt-b",
+        "text": "Proszę panią"
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę paniom"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

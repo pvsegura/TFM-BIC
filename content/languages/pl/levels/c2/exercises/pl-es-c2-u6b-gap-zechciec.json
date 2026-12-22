@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-gap-zechciec",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa con zechcieć en futuro: a una mujer, a un grupo.",
+  "explanation": "Tercera persona.",
+  "configuration": {
+    "text": "___ pani podpisać tutaj? A ___ państwo chwilę zaczekać?",
+    "gaps": [
+      {
+        "accepted": ["Zechce"]
+      },
+      {
+        "accepted": ["zechcą"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

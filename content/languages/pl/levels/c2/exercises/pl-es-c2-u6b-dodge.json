@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-dodge",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "No sabes si tutear. ¿Qué frase esquiva la elección?",
+  "explanation": "Sin sujeto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy to miejsce jest wolne?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Siedzisz tu?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy pan tu siedzi?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

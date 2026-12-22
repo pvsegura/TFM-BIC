@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-listen-slip",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué tropieza Zbyszek al ofrecer té?",
+  "explanation": "Napije się pani…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vuelve al usted por costumbre"
+      },
+      {
+        "id": "opt-b",
+        "text": "Olvida el nombre de Zofia"
+      },
+      {
+        "id": "opt-c",
+        "text": "Confunde té con café"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-culture-hinge",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Nota: ¿con qué compara Zbyszek el usted?",
+  "explanation": "Trzymało drzwi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con una bisagra"
+      },
+      {
+        "id": "opt-b",
+        "text": "Con una tubería"
+      },
+      {
+        "id": "opt-c",
+        "text": "Con un espejo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

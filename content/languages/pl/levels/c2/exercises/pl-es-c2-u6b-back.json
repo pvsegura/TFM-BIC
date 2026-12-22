@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6b-back",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Tras una pelea, tu amigo te dice „Dziękuję panu”. ¿Qué ha hecho?",
+  "explanation": "No hay vuelta atrás.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Romper la confianza a propósito"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mostrarte más cariño"
+      },
+      {
+        "id": "opt-c",
+        "text": "Equivocarse de persona"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
