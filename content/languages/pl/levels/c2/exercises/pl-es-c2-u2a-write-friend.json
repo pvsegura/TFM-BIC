@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-write-friend",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Un amigo polaco te ha mandado su primer cortometraje y te pide tu opinión. No te ha convencido. Contéstale en polaco con sinceridad y cariño.",
+  "explanation": "Comprueba: la verdad está dicha, hay un acierto concreto, la crítica propone una solución, tono de amigo.",
+  "configuration": {
+    "modelAnswer": "Cześć, Olek! Obejrzałam twój film dwa razy, bo za pierwszym byłam głodna. Prosiłeś o szczerość, więc proszę: nie do końca mnie wciągnął. Dom jest przepiękny, a twoja babcia gra tak naturalnie, że powinna mieć agenta. Tyle że głos zza kadru jest trochę przegadany: opowiada mi to, co właśnie widzę. Spróbuj go wyciąć, choćby na jeden wieczór, i zobacz, co zostanie. Jak na pierwszy raz masz świetne oko. Pogadamy przy kawie?",
+    "checklist": ["sinceridad", "tacto", "registro"],
+    "minWords": 50,
+    "maxWords": 140
+  }
+}

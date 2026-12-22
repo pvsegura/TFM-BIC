@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-few",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "To przyjaciel, jakich mało. ¿Qué dices de él?",
+  "explanation": "Una rareza buena.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que es excepcional"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que tiene pocos amigos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que es bajito"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-photos",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Aktor jest teraz na zdjęciach w Gdańsku. ¿Dónde está?",
+  "explanation": "Otro sentido de la palabra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En un rodaje"
+      },
+      {
+        "id": "opt-b",
+        "text": "En un álbum"
+      },
+      {
+        "id": "opt-c",
+        "text": "En una exposición"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

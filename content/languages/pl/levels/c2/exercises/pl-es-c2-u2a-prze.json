@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-prze",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "¿Cuál es el grado más alto?",
+  "explanation": "El prefijo que sube al máximo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "przepiękny"
+      },
+      {
+        "id": "opt-b",
+        "text": "dość piękny"
+      },
+      {
+        "id": "opt-c",
+        "text": "ładnawy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

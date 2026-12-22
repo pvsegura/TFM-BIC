@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-standard",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Para su edad, corre muy rápido»: ___ swój wiek biega bardzo szybko.",
+  "explanation": "Fija el listón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak na"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dla"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby być"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

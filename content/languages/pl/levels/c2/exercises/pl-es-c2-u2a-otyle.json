@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-otyle",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Ta książka jest o tyle ważna, ___ napisał ją świadek.",
+  "explanation": "Da la razón del mérito.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "że"
+      },
+      {
+        "id": "opt-b",
+        "text": "ile"
+      },
+      {
+        "id": "opt-c",
+        "text": "jak"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

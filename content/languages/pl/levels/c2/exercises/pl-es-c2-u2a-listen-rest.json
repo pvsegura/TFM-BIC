@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-listen-rest",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué es cómica la crítica de Tomek al «resto»?",
+  "explanation": "Dwie godziny i dziesięć minut.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque el resto es casi toda la película."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque no ha visto el final."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque habla de otra película."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

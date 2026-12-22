@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-listen-medal",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué diferencia ve Lucía entre najlepszych y lepszych?",
+  "explanation": "Medal i uścisk dłoni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El segundo es un elogio más modesto."
+      },
+      {
+        "id": "opt-b",
+        "text": "El segundo es más entusiasta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ninguna, solo cambia el estilo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

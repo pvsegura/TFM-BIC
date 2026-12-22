@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-gap-adj",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Forma el adjetivo matizado (masculino): długi con przy-, słodki con -awy, śmieszny con prze-.",
+  "explanation": "Prefijo, sufijo, prefijo.",
+  "configuration": {
+    "text": "Wykład był ___, deser ___, a kelner ___.",
+    "gaps": [
+      {
+        "accepted": ["przydługi"]
+      },
+      {
+        "accepted": ["słodkawy"]
+      },
+      {
+        "accepted": ["prześmieszny"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

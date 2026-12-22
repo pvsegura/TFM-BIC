@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-culture-lektor",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué hace el lektor en la televisión polaca?",
+  "explanation": "Una sola voz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lee la traducción sobre el sonido original."
+      },
+      {
+        "id": "opt-b",
+        "text": "Presenta las noticias."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dobla solo a los niños."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

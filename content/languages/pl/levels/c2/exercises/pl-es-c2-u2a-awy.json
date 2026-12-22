@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-awy",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "La película aburre un poco: Film jest ___.",
+  "explanation": "Rebaja con un sufijo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "nudnawy"
+      },
+      {
+        "id": "opt-b",
+        "text": "przenudny"
+      },
+      {
+        "id": "opt-c",
+        "text": "nudniejszy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

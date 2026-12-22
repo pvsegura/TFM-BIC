@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-listen-dialogue",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué reprocha Lucía a los diálogos?",
+  "explanation": "Myszka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que suenan anticuados"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que son vulgares"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no se oyen"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

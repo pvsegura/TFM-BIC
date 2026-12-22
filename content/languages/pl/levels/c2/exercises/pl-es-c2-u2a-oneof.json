@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-oneof",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es la más elogiosa?",
+  "explanation": "Medalla o apretón de manos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To jeden z najlepszych koncertów roku."
+      },
+      {
+        "id": "opt-b",
+        "text": "To jeden z lepszych koncertów roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "To co najwyżej niezły koncert."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

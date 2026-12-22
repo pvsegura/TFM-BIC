@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-mouse",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Ten dowcip trochę trąci myszką. ¿Cómo es el chiste?",
+  "explanation": "Olor a tiempo pasado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está pasado de moda."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trata de animales."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es de mal gusto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

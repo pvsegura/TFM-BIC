@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-gap-review",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: jak na, tyle że, o tyle.",
+  "explanation": "Listón, pega y mérito delimitado.",
+  "configuration": {
+    "text": "___ pierwszą powieść to duży sukces, ___ zakończenie jest słabe. Książka jest ___ cenna, że opisuje zwykłych ludzi.",
+    "gaps": [
+      {
+        "accepted": ["Jak na"]
+      },
+      {
+        "accepted": ["tyle że"]
+      },
+      {
+        "accepted": ["o tyle"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

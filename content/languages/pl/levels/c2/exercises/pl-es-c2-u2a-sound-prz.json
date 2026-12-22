@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-sound-prz",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena prz en przydługi?",
+  "explanation": "P sorda contagia a rz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como psh"
+      },
+      {
+        "id": "opt-b",
+        "text": "Como pr"
+      },
+      {
+        "id": "opt-c",
+        "text": "Como bzh"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

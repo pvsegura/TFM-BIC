@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-listen-role",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué papel hace el señor Zbyszek?",
+  "explanation": "Parasol.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un transeúnte que cruza la imagen"
+      },
+      {
+        "id": "opt-b",
+        "text": "El comisario"
+      },
+      {
+        "id": "opt-c",
+        "text": "El conductor del tranvía"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

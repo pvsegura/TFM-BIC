@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2a-listen-kasia",
+  "lessonId": "pl-es-c2-unit-2-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué salva Kasia de la película?",
+  "explanation": "Deszcz na torach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La fotografía"
+      },
+      {
+        "id": "opt-b",
+        "text": "La música"
+      },
+      {
+        "id": "opt-c",
+        "text": "El guion"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
