@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-listen-baca",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué descubre Lucía del baca?",
+  "explanation": "Zimą w Krakowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que es ingeniero jubilado"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que nació en España"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que nunca ha salido de la montaña"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

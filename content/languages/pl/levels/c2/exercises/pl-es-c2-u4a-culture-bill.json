@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-culture-bill",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Rozliczenie: ¿por qué paga Ewa cincuenta groszy más?",
+  "explanation": "Za „Poznaniaka”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por la broma sobre Szymon"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque comió más queso"
+      },
+      {
+        "id": "opt-c",
+        "text": "Por un error de cálculo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

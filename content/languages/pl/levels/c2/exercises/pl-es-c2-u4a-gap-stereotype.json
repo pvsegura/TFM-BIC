@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-gap-stereotype",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa la réplica de Szymon.",
+  "explanation": "Dos conectores.",
+  "configuration": {
+    "text": "To, ___ jestem z Poznania, nie ___, że kocham tabelki. Robię je nie dlatego, że muszę, ___ dlatego, że lubię.",
+    "gaps": [
+      {
+        "accepted": ["że"]
+      },
+      {
+        "accepted": ["znaczy"]
+      },
+      {
+        "accepted": ["tylko", "lecz", "ale"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

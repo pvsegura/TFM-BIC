@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-culture-silence",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Rozliczenie: ¿por qué guarda el baca un minuto de silencio?",
+  "explanation": "Psysedłem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque Szymon ha destrozado su habla"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque ha muerto una oveja"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque empieza la misa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

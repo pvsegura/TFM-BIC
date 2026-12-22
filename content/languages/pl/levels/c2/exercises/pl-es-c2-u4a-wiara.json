@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-wiara",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "En Poznań: Cała wiara już przyszła. ¿Quién ha llegado?",
+  "explanation": "No es religión.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todo el grupo de amigos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Una procesión"
+      },
+      {
+        "id": "opt-c",
+        "text": "La novia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

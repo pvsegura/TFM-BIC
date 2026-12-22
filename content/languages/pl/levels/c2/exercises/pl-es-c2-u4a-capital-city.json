@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-capital-city",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué forma sigue la norma vigente desde 2026?",
+  "explanation": "Habitante de una ciudad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mój szef jest Krakowianinem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mój szef jest krakowianinem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mój Szef jest krakowianinem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

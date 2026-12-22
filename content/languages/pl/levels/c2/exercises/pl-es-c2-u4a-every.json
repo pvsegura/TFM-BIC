@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-every",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "«No todo el mundo en Zakopane esquía»: ___ w Zakopanem jeździ na nartach.",
+  "explanation": "La negación va delante.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie każdy"
+      },
+      {
+        "id": "opt-b",
+        "text": "Każdy nie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nikt nie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

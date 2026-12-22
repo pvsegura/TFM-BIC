@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-cause",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Milczę nie dlatego, że się gniewam, ___, że słucham.",
+  "explanation": "Corrige la causa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "tylko dlatego"
+      },
+      {
+        "id": "opt-b",
+        "text": "tylko jeżeli"
+      },
+      {
+        "id": "opt-c",
+        "text": "ale po to"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

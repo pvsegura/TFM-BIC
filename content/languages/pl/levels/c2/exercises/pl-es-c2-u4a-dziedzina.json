@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-dziedzina",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "W jakiej dziedzinie pan pracuje? ¿Qué te preguntan en polaco general?",
+  "explanation": "La trampa montañesa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En qué campo trabajas"
+      },
+      {
+        "id": "opt-b",
+        "text": "En qué aldea trabajas"
+      },
+      {
+        "id": "opt-c",
+        "text": "En qué herencia trabajas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

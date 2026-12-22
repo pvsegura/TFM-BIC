@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-listen-order",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Szymon que nadie entiende?",
+  "explanation": "Drożdżówka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un bollo glaseado"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un queso de caracol"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un café con miel"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

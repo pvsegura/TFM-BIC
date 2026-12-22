@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-sound-tag",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Zimno dziś, nie? ¿Qué hace nie??",
+  "explanation": "Sube al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Busca que le den la razón"
+      },
+      {
+        "id": "opt-b",
+        "text": "Niega que haga frío"
+      },
+      {
+        "id": "opt-c",
+        "text": "Rechaza una invitación"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

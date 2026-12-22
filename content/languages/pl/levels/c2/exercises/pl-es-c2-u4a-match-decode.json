@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-match-decode",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Descifra el habla del Podhale.",
+  "explanation": "Devuelve sz, cz, ż.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "jesce",
+        "right": "jeszcze"
+      },
+      {
+        "left": "cysto",
+        "right": "czysto"
+      },
+      {
+        "left": "zaba",
+        "right": "żaba"
+      },
+      {
+        "left": "sukać",
+        "right": "szukać"
+      }
+    ]
+  }
+}

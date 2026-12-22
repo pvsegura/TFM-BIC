@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-gap-inhabitants",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Escribe el gentilicio con la mayúscula o minúscula correcta: mujer de Varsovia, hombre de Silesia, mujer de las montañas.",
+  "explanation": "Ciudad, región, nombre común.",
+  "configuration": {
+    "text": "Moja żona jest ___, teść jest ___, a teściowa to prawdziwa ___.",
+    "gaps": [
+      {
+        "accepted": ["Warszawianką", "Warszawiaczką"]
+      },
+      {
+        "accepted": ["Ślązakiem"]
+      },
+      {
+        "accepted": ["góralka"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-capital-goral",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase está bien escrita?",
+  "explanation": "Nombre común frente a región.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ten góral ożenił się ze Ślązaczką."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ten Góral ożenił się ze ślązaczką."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ten góral ożenił się ze ślązaczką."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

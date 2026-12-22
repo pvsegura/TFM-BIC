@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-listen-defence",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se defiende Szymon?",
+  "explanation": "Umiem liczyć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Diciendo que preguntar no es ser tacaño"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pagando la cuenta de todos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cambiando de tema"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

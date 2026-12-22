@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-decode-cas",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Oyes en el Podhale: Mos cas? ¿Qué te preguntan?",
+  "explanation": "c → cz, s → sz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Masz czas?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Masz las?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Masz pas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

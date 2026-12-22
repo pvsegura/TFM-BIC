@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-juhas",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Quién ayuda al baca con las ovejas?",
+  "explanation": "Podhale.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El juhas"
+      },
+      {
+        "id": "opt-b",
+        "text": "La watra"
+      },
+      {
+        "id": "opt-c",
+        "text": "El szczun"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

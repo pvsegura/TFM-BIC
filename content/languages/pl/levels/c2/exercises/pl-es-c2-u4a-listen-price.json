@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4a-listen-price",
+  "lessonId": "pl-es-c2-unit-4-poznan-podhale",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tópico le aplica Ewa a Szymon?",
+  "explanation": "Od razu pyta o cenę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que los de Poznań miran mucho el dinero"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que los de Poznań comen demasiado"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que los de Poznań no saben andar por la montaña"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
