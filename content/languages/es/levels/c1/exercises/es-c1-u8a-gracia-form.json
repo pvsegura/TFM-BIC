@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-gracia-form",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Działa jak gustar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me hacen gracia tus chistes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hago gracia de tus chistes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Me hace gracias tus chistes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-write-joke",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz dwa krótkie dowcipy: jeden w formie historyjki w presente, drugi z el colmo. Każdy ma się opierać na słowie o dwóch znaczeniach. Potem jednym zdaniem wskaż to słowo.",
+  "explanation": "Sprawdź: czasownik na początku historyjki, que + subjuntivo w el colmo, oba znaczenia są prawdziwe, puenta jest krótka.",
+  "configuration": {
+    "modelAnswer": "Entra un hombre en un hotel y pregunta: «¿Tienen habitaciones en la tercera planta?». «No, señor, pero tenemos un cactus en la segunda». La palabra es planta: piso y vegetal. ¿Cuál es el colmo de un banquero? Que se quede dormido en un banco del parque. La palabra es banco: una empresa y un asiento.",
+    "checklist": ["podwójne znaczenie", "ramka dowcipu", "tryb"],
+    "minWords": 35,
+    "maxWords": 90
+  }
+}

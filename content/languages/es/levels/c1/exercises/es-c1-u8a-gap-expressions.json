@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-gap-expressions",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij słowami: gracia, corriente, plantada.",
+  "explanation": "Stałe wyrażenia.",
+  "configuration": {
+    "text": "Le doy la razón y le sigo la ___. Esperé una hora y no vino: me dejó ___. Tu broma no me ha hecho ninguna ___.",
+    "gaps": [
+      {
+        "accepted": ["corriente"]
+      },
+      {
+        "accepted": ["plantada"]
+      },
+      {
+        "accepted": ["gracia"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

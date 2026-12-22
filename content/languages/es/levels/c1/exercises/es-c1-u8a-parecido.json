@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-parecido",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "¿En qué se parecen un libro y un árbol? Która odpowiedź jest poprawna?",
+  "explanation": "Fakt, więc bez subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En que los dos tienen hojas."
+      },
+      {
+        "id": "opt-b",
+        "text": "En que los dos tengan hojas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que los dos tienen hojas en."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

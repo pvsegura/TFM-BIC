@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-listen-works",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: który żart według Oli działa też po polsku?",
+  "explanation": "Wyczerpany.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O książkach o zmęczeniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "O rybie."
+      },
+      {
+        "id": "opt-c",
+        "text": "O ogrodniku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

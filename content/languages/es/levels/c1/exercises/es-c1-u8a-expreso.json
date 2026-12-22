@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-expreso",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Cuál es el café más peligroso del mundo? El expreso. Jakie drugie słowa słyszysz?",
+  "explanation": "Kto siedział w więzieniu?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ex preso"
+      },
+      {
+        "id": "opt-b",
+        "text": "es preciso"
+      },
+      {
+        "id": "opt-c",
+        "text": "el espeso"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-nada",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Na czym polega żart: ¿Qué hace un pez? Nada?",
+  "explanation": "Dwie formy, jedna pisownia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nada to „nic” i „pływa”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nada to „nic” i „ryba”."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada to „pływa” i „śpi”."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

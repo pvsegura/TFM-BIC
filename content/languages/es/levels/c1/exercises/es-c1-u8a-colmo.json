@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-colmo",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Kiedy ktoś zawoła ¡Esto es el colmo!?",
+  "explanation": "Emocja: oburzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdy autobus nie przyjechał trzeci raz z rzędu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdy dostał piękny prezent."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdy wszedł na szczyt góry."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

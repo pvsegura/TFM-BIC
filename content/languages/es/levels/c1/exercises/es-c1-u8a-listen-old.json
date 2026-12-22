@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-listen-old",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Amparo zarzuca pierwszemu żartowi?",
+  "explanation": "Me lo contaba mi abuelo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że jest bardzo stary."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że jest niegrzeczny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że jest za długi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

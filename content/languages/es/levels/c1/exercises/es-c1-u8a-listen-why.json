@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-listen-why",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Carlos opowiada żarty?",
+  "explanation": "Micrófono abierto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ćwiczy przed występem w barze."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chce rozweselić chorą Olę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pisze książkę z dowcipami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

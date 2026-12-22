@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-colmo-mood",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "¿Cuál es el colmo de un panadero? Która puenta jest poprawna gramatycznie?",
+  "explanation": "Tryb po colmo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que su hijo sea un pan sin sal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que su hijo es un pan sin sal."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que su hijo será un pan sin sal."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

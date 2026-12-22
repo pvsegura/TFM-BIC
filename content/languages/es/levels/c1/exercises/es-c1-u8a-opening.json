@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-opening",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Jak najnaturalniej zacząć dowcip-historyjkę?",
+  "explanation": "Czasownik na początku, presente.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Va un hombre al médico y le dice…"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un hombre habrá ido al médico y le dijo…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Había ido un hombre al médico para decirle…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-sound-acido",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Chemicy żegnają się słowami ¡Ácido un placer! Jakie zdanie naśladują?",
+  "explanation": "Pożegnanie po spotkaniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ha sido un placer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Así da un placer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Has ido con placer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

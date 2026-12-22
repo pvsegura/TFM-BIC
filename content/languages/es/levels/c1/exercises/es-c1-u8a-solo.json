@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-solo",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "—Camarero, ¿el pescado viene solo? —No, se lo traigo yo. O co pytał klient?",
+  "explanation": "Dwa znaczenia solo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy ryba jest podawana bez dodatków."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy ryba przychodzi o własnych siłach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy kelner jest dziś sam na zmianie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

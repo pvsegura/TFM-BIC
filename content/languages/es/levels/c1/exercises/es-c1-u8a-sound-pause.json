@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-sound-pause",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie robisz pauzę, opowiadając żart?",
+  "explanation": "Napięcie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tuż przed puentą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaraz po puencie, żeby ją wyjaśnić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Po każdym słowie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

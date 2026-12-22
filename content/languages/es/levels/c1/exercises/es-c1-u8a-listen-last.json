@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-listen-last",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Carlos zostawia żart o ogrodniku na koniec?",
+  "explanation": "En primera fila.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo boi się reakcji żony."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jest najdłuższy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo zawsze go zapomina."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

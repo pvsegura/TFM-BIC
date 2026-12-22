@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8a-listen-lost",
+  "lessonId": "es-c1-unit-8-jokes",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: którego wyrażenia Ola nie zna?",
+  "explanation": "Ahí me pierdo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "seguir la corriente"
+      },
+      {
+        "id": "opt-b",
+        "text": "dejar plantado"
+      },
+      {
+        "id": "opt-c",
+        "text": "estar agotado"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
