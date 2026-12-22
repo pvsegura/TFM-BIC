@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-rygor-case",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Pod rygorem + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pod rygorem odrzucenia wniosku"
+      },
+      {
+        "id": "opt-b",
+        "text": "pod rygorem odrzuceniem wniosku"
+      },
+      {
+        "id": "opt-c",
+        "text": "pod rygorem odrzucić wniosek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

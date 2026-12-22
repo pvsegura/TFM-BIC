@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-listen-rygor",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo explica Tomek pod rygorem?",
+  "explanation": "Bo inaczej…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si no, no tramitarán el asunto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Si no, habrá una multa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Si no, irá a la cárcel."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

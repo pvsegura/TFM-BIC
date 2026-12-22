@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-translate-missing",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Pregunta en polaco en la oficina: ¿Qué documento falta?",
+  "explanation": "Brakuje + genitivo: który → którego.",
+  "configuration": {
+    "acceptedAnswers": ["Którego dokumentu brakuje?", "Jakiego dokumentu brakuje?"],
+    "caseSensitive": false
+  }
+}

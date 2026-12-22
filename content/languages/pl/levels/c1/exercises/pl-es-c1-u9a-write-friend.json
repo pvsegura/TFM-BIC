@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-write-friend",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Una amiga ha recibido una carta como la de Lucía y está asustada. Explícale en polaco sencillo qué le piden, hasta cuándo tiene tiempo y qué debe hacer.",
+  "explanation": "Comprueba: ninguna fórmula oficial sin explicar, plazo contado desde la recepción, instrucciones en orden, tono tranquilizador.",
+  "configuration": {
+    "modelAnswer": "Cześć, Marta! Nie martw się, to nic strasznego. Urząd pisze tylko, że we wniosku brakuje twojego podpisu. Masz siedem dni od dnia, w którym odebrałaś list, więc zachowaj kopertę i zapisz datę. Idź do pokoju numer dwanaście, weź ze sobą dowód i podpisz się na czwartej stronie. „Pod rygorem” znaczy tylko, że jeśli tego nie zrobisz, nie zajmą się twoją sprawą. Jeżeli nie zdążysz, napisz do nich przed końcem terminu. Trzymam kciuki!",
+    "checklist": ["claridad", "plazo correcto", "tono"],
+    "minWords": 45,
+    "maxWords": 120
+  }
+}

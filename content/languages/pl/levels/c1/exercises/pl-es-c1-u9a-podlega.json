@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-podlega",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Bilet nie podlega zwrotowi. ¿Qué significa?",
+  "explanation": "Sujeto a…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No te devolverán el dinero del billete."
+      },
+      {
+        "id": "opt-b",
+        "text": "El billete no está validado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hay que devolver el billete."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

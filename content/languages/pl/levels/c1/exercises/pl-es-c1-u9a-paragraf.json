@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-paragraf",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "En una carta lees § 3. ¿Cómo se llama ese signo en polaco y qué indica?",
+  "explanation": "No es un párrafo de texto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "paragraf: un apartado de una norma"
+      },
+      {
+        "id": "opt-b",
+        "text": "akapit: un párrafo de texto"
+      },
+      {
+        "id": "opt-c",
+        "text": "strona: una página"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

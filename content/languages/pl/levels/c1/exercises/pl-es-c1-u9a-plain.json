@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-plain",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Uprasza się o niepalenie. ¿Cómo lo dirías normalmente?",
+  "explanation": "Mismo mensaje, otro registro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prosimy nie palić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wolno tu palić."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chyba nikt tu nie pali."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

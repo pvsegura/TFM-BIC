@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-brak",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "«Por falta de tiempo» ¿Qué eliges?",
+  "explanation": "Brak + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "z powodu braku czasu"
+      },
+      {
+        "id": "opt-b",
+        "text": "z powodu brak czas"
+      },
+      {
+        "id": "opt-c",
+        "text": "z powodu braku czasem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9a-culture-note",
+  "lessonId": "pl-es-c1-unit-9-notice",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué hay escrito a mano en el reverso?",
+  "explanation": "Pokój 12.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un mensaje amable que lo explica todo en dos frases."
+      },
+      {
+        "id": "opt-b",
+        "text": "Una segunda advertencia."
+      },
+      {
+        "id": "opt-c",
+        "text": "El número de cuenta para pagar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
