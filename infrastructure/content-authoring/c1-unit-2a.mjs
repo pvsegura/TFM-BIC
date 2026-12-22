@@ -297,7 +297,7 @@ planImages([
   {
     asset: "c1-u2-logo.png",
     prompt:
-      "A small new bakery in Valencia before opening: a woman in her thirties proudly holds up a printed logo design on paper while two friends, a man in his forties and a young blonde woman, look at it with polite, slightly hesitant smiles, bread shelves and a wooden counter behind them, warm morning light, photorealistic colour photograph, the paper seen from behind so no design is visible, no text, no letters, no logos",
+      "A small new bakery in Valencia before opening: a friendly baker in her late fifties proudly holds up a printed logo design on paper while two friends, a man in his forties and a young blonde woman, look at it with polite, slightly hesitant smiles, bread shelves and a wooden counter behind them, warm morning light, photorealistic colour photograph, the paper seen from behind so no design is visible, no text, no letters, no logos",
   },
 ]);
 console.log("C1 2A", a.save(), "unit 2 total", renumber(2, C1));

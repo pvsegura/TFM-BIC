@@ -300,7 +300,7 @@ planImages([
   {
     asset: "c1-u11-assembly.png",
     prompt:
-      "Evening neighbours' meeting inside a small old bakery in Valencia: a baker in her fifties in an apron behind the counter, an energetic woman in her late sixties standing and gesturing, a man in his late forties raising his hand reluctantly with a piece of bread in the other, a young blonde woman counting raised hands with a notebook, folding chairs, bread shelves, warm light, lively comic mood, photorealistic colour photograph, no readable text, no logos",
+      "Evening neighbours' meeting inside a small old bakery in Valencia: a friendly baker in her late fifties in a white apron behind the counter, an energetic woman in her late sixties standing and gesturing, a man in his late forties raising his hand reluctantly with a piece of bread in the other, a young blonde woman counting raised hands with a notebook, folding chairs, bread shelves, warm light, lively comic mood, photorealistic colour photograph, no readable text, no logos",
   },
 ]);
 console.log("C1 11A", b.save(), "unit 11 total", renumber(11, C1));

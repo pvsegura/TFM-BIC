@@ -294,7 +294,7 @@ planImages([
   {
     asset: "c1-u12-essay.png",
     prompt:
-      "Terrace of a small café in Valencia in June: a young blonde Polish woman with a printed essay full of red corrections (text not readable) holds her head in mock despair, an elegant literature professor in her early sixties with reading glasses and a red pen smiles calmly, a man in his late forties leans in from the next table with a coffee as if interrupting, a traffic light in the blurred background, warm morning light, gentle comic mood, photorealistic colour photograph, no readable text, no logos",
+      "Terrace of a small café in Valencia in June: a young blonde Polish woman with a printed essay full of red corrections (text not readable) holds her head in mock despair, a woman professor in her sixties with grey hair and glasses and a red pen smiles calmly, a man in his late forties leans in from the next table with a coffee as if interrupting, a traffic light in the blurred background, warm morning light, gentle comic mood, photorealistic colour photograph, no readable text, no logos",
   },
 ]);
 console.log("C1 12A", b.save(), "unit 12 total", renumber(12, C1));

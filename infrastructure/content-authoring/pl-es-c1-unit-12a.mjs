@@ -304,7 +304,7 @@ planImages([
   {
     asset: "c1-u12-essay-pl.png",
     prompt:
-      "University office in Warsaw in June with tall bookshelves and an open window: a young dark-haired Spanish woman with a printed essay full of red corrections (text not readable) presses her lips together in comic silence, a professor in his sixties with a grey beard and a red pen raises an eyebrow kindly, a young woman friend beside her suppresses a laugh, a plate of pierogi stands absurdly on a pile of books, warm light, photorealistic colour photograph, no readable text, no logos",
+      "University office in Warsaw in June with tall bookshelves and an open window: a young dark-haired Spanish woman with a printed essay full of red corrections (text not readable) presses her lips together in comic silence, a professor in his forties with glasses and a red pen raises an eyebrow kindly, a young woman friend beside her suppresses a laugh, a plate of pierogi stands absurdly on a pile of books, warm light, photorealistic colour photograph, no readable text, no logos",
   },
 ]);
 console.log("C1 12A", b.save(), "unit 12 total", renumber(12, PL));
