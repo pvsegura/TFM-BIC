@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9b-sign",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué cartel es correcto y neutro?",
+  "explanation": "Z powodu + genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nieczynne z powodu choroby."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nieczynne z powodu chorobą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nieczynne dzięki chorobie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

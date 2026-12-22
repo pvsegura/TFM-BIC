@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9b-listen-advice",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué aconseja Tomek no mencionar?",
+  "explanation": "Lepiej nie wspominaj.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Berlín"
+      },
+      {
+        "id": "opt-b",
+        "text": "El error"
+      },
+      {
+        "id": "opt-c",
+        "text": "El abono"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9b-listen-paper",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué papel le han dado a Lucía?",
+  "explanation": "Asia la corrige.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un requerimiento de pago"
+      },
+      {
+        "id": "opt-b",
+        "text": "Una multa de la policía"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un abono nuevo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

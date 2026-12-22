@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9b-culture-proverb",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué quiere decir Nieznajomość prawa szkodzi?",
+  "explanation": "Dicho jurídico.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no conocer la ley no te libra de cumplirla."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que estudiar Derecho es malo para la salud."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que los abogados son caros."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

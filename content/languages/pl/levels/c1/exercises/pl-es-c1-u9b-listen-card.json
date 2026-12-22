@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u9b-listen-card",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde está la tarjeta de Lucía?",
+  "explanation": "Zielony płaszcz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En el abrigo que le prestó a Kasia."
+      },
+      {
+        "id": "opt-b",
+        "text": "En el tranvía."
+      },
+      {
+        "id": "opt-c",
+        "text": "En casa de Asia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
