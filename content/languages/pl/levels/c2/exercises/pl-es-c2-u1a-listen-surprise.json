@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-listen-surprise",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le llama la atención a Lucía de la gramática?",
+  "explanation": "Nie cofnął się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que el tiempo verbal no retrocede"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que falta el sujeto"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que se usa el condicional"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

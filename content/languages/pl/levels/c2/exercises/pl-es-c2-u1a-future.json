@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-future",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Pensamiento: „Jutro do niego zadzwonię”. En mowa pozornie zależna: ___",
+  "explanation": "Solo cambia la persona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jutro do niego zadzwoni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jutro do niego zadzwoniłaby."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jutro do niego zadzwoniła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

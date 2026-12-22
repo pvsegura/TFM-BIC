@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-witness",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase escribe un narrator-świadek?",
+  "explanation": "Solo sabe lo que vio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Widziałam, jak wychodzi z płaczem; nigdy nie poznałam powodu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wyszła z płaczem, bo przypomniała sobie ojca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wyszłam z płaczem i się nie odwróciłam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

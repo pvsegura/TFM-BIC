@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-sound-question",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suele acabar la melodía de Gdzie jest ten sernik?",
+  "explanation": "Pregunta con palabra interrogativa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Baja"
+      },
+      {
+        "id": "opt-b",
+        "text": "Sube mucho"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se queda plana y sin acento"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-omniscient",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Nikt nie podejrzewał, że Marta kłamie, nawet ona sama. ¿Qué narrador es?",
+  "explanation": "Sabe lo que hay en las cabezas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "wszechwiedzący"
+      },
+      {
+        "id": "opt-b",
+        "text": "świadek"
+      },
+      {
+        "id": "opt-c",
+        "text": "pierwszoosobowy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

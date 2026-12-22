@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-bohater",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Bohater tej powieści to tchórz i kłamca. ¿Hay contradicción?",
+  "explanation": "Dos sentidos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No: aquí bohater es el personaje principal."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sí: un héroe no puede ser cobarde."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sí: falta la negación."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

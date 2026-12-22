@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-write-unreliable",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Da voz en polaco a un narrador poco fiable: asegura en primera persona que es paciente, modesto o valiente, y los hechos dicen lo contrario.",
+  "explanation": "Comprueba: el narrador no sabe que se delata, tres hechos lo desmienten, ningún comentario del autor.",
+  "configuration": {
+    "modelAnswer": "Jeśli coś mnie wyróżnia, to cierpliwość. Wczoraj czekałem w kolejce na poczcie prawie cztery minuty. Westchnąłem tylko jedenaście razy, i to cichutko. Starszej pani przede mną życzliwie wytłumaczyłem, że znaczki można kupić także w innym mieście. Nie podziękowała, ale ja się nie obrażam: zapisałem sobie jej nazwisko i tyle. Potem urzędniczka poprosiła, żebym nie krzyczał. Ja, który nigdy nie podnoszę głosu! Na szczęście ochroniarz był bardzo uprzejmy i odprowadził mnie aż na ulicę.",
+    "checklist": ["voz del narrador", "ironía", "corrección"],
+    "minWords": 50,
+    "maxWords": 140
+  }
+}

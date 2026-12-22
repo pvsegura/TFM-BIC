@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-listen-who",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién es el narrador del cuento?",
+  "explanation": "Zawsze patrzą z góry.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un perro"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un detective bajito"
+      },
+      {
+        "id": "opt-c",
+        "text": "El marido de Halina"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

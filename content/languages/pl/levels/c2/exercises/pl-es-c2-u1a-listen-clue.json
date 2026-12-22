@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-listen-clue",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál de estas pistas menciona Lucía?",
+  "explanation": "Ucho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le tiembla la oreja cuando se abre la nevera."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lleva un collar rojo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Duerme debajo de la cama."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

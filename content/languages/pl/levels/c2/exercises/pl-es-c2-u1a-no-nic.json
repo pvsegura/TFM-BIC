@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-no-nic",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Se ha roto la taza. —No nic, mam drugą. ¿Qué actitud expresa?",
+  "explanation": "Un suspiro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Resignación"
+      },
+      {
+        "id": "opt-b",
+        "text": "Entusiasmo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Amenaza"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

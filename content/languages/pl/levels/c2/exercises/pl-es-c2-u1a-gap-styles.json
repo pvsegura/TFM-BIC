@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u1a-gap-styles",
+  "lessonId": "pl-es-c2-unit-1-narrators",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con niezależna, zależna, pozornie.",
+  "explanation": "Comillas, conjunción o nada.",
+  "configuration": {
+    "text": "„Mam dość”, powiedziała: mowa ___. Powiedziała, że ma dość: mowa ___. Rzuciła słuchawkę. Ma dość, naprawdę dość: mowa ___ zależna.",
+    "gaps": [
+      {
+        "accepted": ["niezależna"]
+      },
+      {
+        "accepted": ["zależna"]
+      },
+      {
+        "accepted": ["pozornie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
