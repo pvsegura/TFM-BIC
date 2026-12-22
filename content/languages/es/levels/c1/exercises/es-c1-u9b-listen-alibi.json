@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-listen-alibi",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: gdzie naprawdę był wtedy Carlos?",
+  "explanation": "El día del apagón.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W zepsutej windzie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Na avenida del Puerto."
+      },
+      {
+        "id": "opt-c",
+        "text": "W piekarni Nurii."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

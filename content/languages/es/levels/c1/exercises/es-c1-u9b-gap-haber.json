@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-gap-haber",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij jednym imiesłowem: aparcar, romper, decir.",
+  "explanation": "Dwa są nieregularne.",
+  "configuration": {
+    "text": "Lo multaron por haber ___ en la acera. Pidió perdón por haber ___ el cristal. La felicitaron por haber ___ la verdad.",
+    "gaps": [
+      {
+        "accepted": ["aparcado"]
+      },
+      {
+        "accepted": ["roto"]
+      },
+      {
+        "accepted": ["dicho"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

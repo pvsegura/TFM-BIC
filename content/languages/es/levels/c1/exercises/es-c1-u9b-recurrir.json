@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-recurrir",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "„Odwołam się od tej decyzji.” Co wybierasz?",
+  "explanation": "Czasownik + dopełnienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Voy a recurrir esta decisión."
+      },
+      {
+        "id": "opt-b",
+        "text": "Voy a recurrirme de esta decisión."
+      },
+      {
+        "id": "opt-c",
+        "text": "Voy a recorrer esta decisión."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

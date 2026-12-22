@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-listen-discount",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Carlos straci, jeśli wniesie zastrzeżenia?",
+  "explanation": "La mitad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zniżkę za szybką zapłatę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prawo jazdy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Samochód."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

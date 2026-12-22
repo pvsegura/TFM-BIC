@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-perdon",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Przepraszam, że nie zadzwoniłem wczoraj.” Co wybierasz?",
+  "explanation": "Wcześniejszy czyn.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Perdona por no haberte llamado ayer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Perdona por no te haber llamado ayer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Perdona para no haberte llamado ayer."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

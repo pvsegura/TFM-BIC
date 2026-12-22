@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-al-order",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Miejsce podmiotu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al estar cerrada la oficina, envié el escrito por internet."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al la oficina estar cerrada, envié el escrito por internet."
+      },
+      {
+        "id": "opt-c",
+        "text": "Al está cerrada la oficina, envié el escrito por internet."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

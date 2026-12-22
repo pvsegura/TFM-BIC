@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-por-haber",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Participio po haber.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las multaron por haber cruzado en rojo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Las multaron por haber cruzadas en rojo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las multaron por han cruzado en rojo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-desestimar",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "El ayuntamiento ha desestimado las alegaciones. Co to znaczy?",
+  "explanation": "Des- odwraca sens.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Urząd oddalił zastrzeżenia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Urząd przyznał rację."
+      },
+      {
+        "id": "opt-c",
+        "text": "Urząd jeszcze nie odpowiedział."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-al-haber",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "„Ponieważ nie otrzymałam odpowiedzi, piszę ponownie.”",
+  "explanation": "Przyczyna wcześniejsza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al no haber recibido respuesta, escribo de nuevo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al no había recibido respuesta, escribo de nuevo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Al haber no recibido respuesta, escribo de nuevo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

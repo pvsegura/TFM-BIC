@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-listen-photo",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co widać na zdjęciu?",
+  "explanation": "Zwróć uwagę na cyfrę i kolor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czerwony samochód z rejestracją na 8."
+      },
+      {
+        "id": "opt-b",
+        "text": "Czerwony samochód z rejestracją na 3."
+      },
+      {
+        "id": "opt-c",
+        "text": "Samochód Carlosa bez tablic."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

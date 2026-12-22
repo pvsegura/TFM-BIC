@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-listen-cake",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym Ola radzi nie pisać?",
+  "explanation": "Ostatnia kwestia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O torcie"
+      },
+      {
+        "id": "opt-b",
+        "text": "O sąsiadach"
+      },
+      {
+        "id": "opt-c",
+        "text": "O artykule"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-conforme",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "„zgodnie z regulaminem” Co wybierasz?",
+  "explanation": "Reglamento, rodzaj męski.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "conforme al reglamento"
+      },
+      {
+        "id": "opt-b",
+        "text": "conforme del reglamento"
+      },
+      {
+        "id": "opt-c",
+        "text": "conforme el al reglamento"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

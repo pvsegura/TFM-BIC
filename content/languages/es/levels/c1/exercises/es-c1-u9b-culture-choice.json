@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u9b-culture-choice",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Mandat DGT: co oznacza zapłata ze zniżką 50%?",
+  "explanation": "Jedno albo drugie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rezygnację z zastrzeżeń."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uznanie zastrzeżeń."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dodatkowe 20 dni na odwołanie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
