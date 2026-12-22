@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r13-harshest",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9970,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. ¿Cuál es la opinión más dura?",
+  "explanation": "Traduce la cortesía a contenido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To co najwyżej poprawny film."
+      },
+      {
+        "id": "opt-b",
+        "text": "To jeden z lepszych filmów roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "To film, jakich mało."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

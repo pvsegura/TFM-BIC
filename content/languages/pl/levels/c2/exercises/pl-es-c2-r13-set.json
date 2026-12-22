@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r13-set",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9950,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa las imágenes polacas.",
+  "explanation": "Sin calcos.",
+  "configuration": {
+    "text": "Leje jak z ___, a on patrzy na mnie ___. Mam morze ___, czy w ogóle wychodzić.",
+    "gaps": [
+      {
+        "accepted": ["cebra"]
+      },
+      {
+        "accepted": ["wilkiem"]
+      },
+      {
+        "accepted": ["wątpliwości"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

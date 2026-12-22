@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r13-voice",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9910,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Ewa spojrzała na rachunek. Kto tyle dzwonił? ¿De quién es la pregunta?",
+  "explanation": "Mowa pozornie zależna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De Ewa"
+      },
+      {
+        "id": "opt-b",
+        "text": "Del lector"
+      },
+      {
+        "id": "opt-c",
+        "text": "Del autor"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

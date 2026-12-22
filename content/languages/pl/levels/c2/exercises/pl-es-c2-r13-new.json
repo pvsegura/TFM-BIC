@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r13-new",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. «Entró UN gato en la cocina» (primera vez que aparece).",
+  "explanation": "Lo nuevo al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do kuchni wszedł kot."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kot wszedł do kuchni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ten kot wszedł do kuchni."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

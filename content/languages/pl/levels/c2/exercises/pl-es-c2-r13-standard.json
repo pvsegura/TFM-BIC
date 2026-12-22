@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r13-standard",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 1–3. Completa: listón, pega.",
+  "explanation": "Dos expresiones de dos palabras.",
+  "configuration": {
+    "text": "___ swój wiek dziadek świetnie tańczy, ___ szybko się męczy.",
+    "gaps": [
+      {
+        "accepted": ["Jak na"]
+      },
+      {
+        "accepted": ["tyle że"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
