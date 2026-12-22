@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r79-gap-dative",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa en dativo: pasażerowie, zmiana, opłata.",
+  "explanation": "Przysługiwać, ulec, podlegać.",
+  "configuration": {
+    "text": "___ przysługuje zwrot pieniędzy. Rozkład jazdy uległ ___. Rezerwacja miejsca podlega ___.",
+    "gaps": [
+      {
+        "accepted": ["Pasażerom"]
+      },
+      {
+        "accepted": ["zmianie"]
+      },
+      {
+        "accepted": ["opłacie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

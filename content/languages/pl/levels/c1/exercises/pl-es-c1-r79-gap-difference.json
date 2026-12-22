@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r79-gap-difference",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9980,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con las preposiciones: od, między, a.",
+  "explanation": "Czym się różni…, różnica…",
+  "configuration": {
+    "text": "Czym się różni kawa ___ herbaty? Jaka jest różnica ___ kawą ___ herbatą?",
+    "gaps": [
+      {
+        "accepted": ["od"]
+      },
+      {
+        "accepted": ["między"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r79-przybyly",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9960,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Przybyli na miejsce strażacy ugasili ogień. ¿Quiénes apagaron el fuego?",
+  "explanation": "Busca el nombre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los bomberos que llegaron"
+      },
+      {
+        "id": "opt-b",
+        "text": "Los vecinos del lugar"
+      },
+      {
+        "id": "opt-c",
+        "text": "Los que avisaron a los bomberos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

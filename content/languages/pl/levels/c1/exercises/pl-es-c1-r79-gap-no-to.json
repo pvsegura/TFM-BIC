@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r79-gap-no-to",
+  "lessonId": "pl-es-c1-unit-9-ticket",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa con la forma impersonal del pasado: znaleźć, wezwać.",
+  "explanation": "-ono y -ano.",
+  "configuration": {
+    "text": "W parku ___ stary zegarek. Natychmiast ___ policję.",
+    "gaps": [
+      {
+        "accepted": ["znaleziono"]
+      },
+      {
+        "accepted": ["wezwano"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
