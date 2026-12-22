@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-sound-deadline",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se pronuncia deadline en polaco?",
+  "explanation": "Diccionario: dedlajn.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[DED-lajn]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[de-ad-LI-ne]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[did-LIN]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

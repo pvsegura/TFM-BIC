@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-dedicated",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué uso de dedykować es el tradicional en polaco?",
+  "explanation": "Con cariño, el autor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Autor dedykuje książkę żonie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Serwer jest dedykowany firmom."
+      },
+      {
+        "id": "opt-c",
+        "text": "Oferta dedykowana klientom."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

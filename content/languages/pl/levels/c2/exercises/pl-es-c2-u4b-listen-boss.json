@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-listen-boss",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide el jefe en su correo?",
+  "explanation": "Uwagi klienta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que le reenvíe los comentarios del cliente"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que llame ayer al cliente"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que despida al cliente"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

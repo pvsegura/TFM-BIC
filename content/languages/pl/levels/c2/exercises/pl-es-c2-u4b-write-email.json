@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-write-email",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 71,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Reescribe en polaco claro y cortés este correo: «Hej, zrobiłeś research? Potrzebuję feedbacku ASAP, bo o 15 mam calla z klientem i deadline jest na wczoraj». Añade un motivo y un agradecimiento.",
+  "explanation": "Comprueba: ningún anglicismo evitable, toda la información, tono amable.",
+  "configuration": {
+    "modelAnswer": "Cześć, Michale! Czy udało Ci się już zebrać informacje o konkurencji? Bardzo potrzebuję Twoich uwag, najlepiej do godziny czternastej, bo o piętnastej rozmawiam z klientem i chciałabym mu przedstawić konkrety. Wiem, że termin był bardzo krótki, a właściwie minął wczoraj, dlatego tym bardziej dziękuję za pomoc. Jeśli nie zdążysz ze wszystkim, przyślij proszę choć trzy najważniejsze punkty. Resztę uzupełnimy jutro przy kawie, którą stawiam ja. Pozdrawiam, Lucía",
+    "checklist": ["claridad", "información completa", "cortesía"],
+    "minWords": 50,
+    "maxWords": 150
+  }
+}

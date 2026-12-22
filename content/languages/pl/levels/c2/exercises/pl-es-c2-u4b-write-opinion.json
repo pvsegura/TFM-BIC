@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-write-opinion",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 72,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "¿Hay que defender el polaco de las palabras inglesas? Da tu opinión en polaco con dos ejemplos: un préstamo útil y uno superfluo. Declina al menos dos préstamos.",
+  "explanation": "Comprueba: tesis clara, dos ejemplos, declinación y apóstrofo correctos.",
+  "configuration": {
+    "modelAnswer": "Nie boję się obcych słów, boję się lenistwa. Weekendu nikt już nie zamieni na „koniec tygodnia” i bardzo dobrze: słowo jest krótkie, odmienia się i wszyscy je lubią. Ale kiedy słyszę, że ktoś „nie dostał feedbacku przed deadline'em”, mam wrażenie, że sam nie wie, o co prosi. O uwagi? O zgodę? O pochwałę? Język nie jest twierdzą, której trzeba bronić, tylko kuchnią. Można dodać przyprawę z daleka, pod warunkiem że potrafi się ugotować zupę bez niej.",
+    "checklist": ["tesis", "ejemplos", "corrección"],
+    "minWords": 50,
+    "maxWords": 150
+  }
+}

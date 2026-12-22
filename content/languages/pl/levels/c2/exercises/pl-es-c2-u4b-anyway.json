@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-anyway",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Bądź co bądź to mój brat. ¿Qué significa Bądź co bądź?",
+  "explanation": "Fórmula fija.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al fin y al cabo"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pase lo que pase con él"
+      },
+      {
+        "id": "opt-c",
+        "text": "Sea quien sea"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

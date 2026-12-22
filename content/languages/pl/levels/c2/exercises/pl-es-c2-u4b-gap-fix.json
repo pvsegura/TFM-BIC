@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-gap-fix",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la forma correcta: iść (yo, hombre, pasado perfectivo), włączać (él, presente).",
+  "explanation": "Dos clásicos.",
+  "configuration": {
+    "text": "Kiedy ___ do kuchni, brat jak zwykle ___ telewizor.",
+    "gaps": [
+      {
+        "accepted": ["poszedłem"]
+      },
+      {
+        "accepted": ["włączał", "włącza"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

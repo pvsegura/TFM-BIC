@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-yesterday",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "To jest na wczoraj! ¿Qué te dicen?",
+  "explanation": "Un plazo imposible.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que es urgentísimo"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que ya está hecho"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que es de ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

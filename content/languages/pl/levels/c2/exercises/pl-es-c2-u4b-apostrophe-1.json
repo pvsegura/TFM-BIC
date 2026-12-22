@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-apostrophe-1",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Zostały dwa dni do ___.",
+  "explanation": "La e final es muda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "deadline'u"
+      },
+      {
+        "id": "opt-b",
+        "text": "deadlinu"
+      },
+      {
+        "id": "opt-c",
+        "text": "deadlineu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

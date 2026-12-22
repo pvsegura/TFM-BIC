@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-culture-coffee",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Regulamin: ¿qué le pasa a quien corrige al jefe ante un cliente?",
+  "explanation": "Punkt trzeci.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tiene razón y busca otro trabajo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prepara el café."
+      },
+      {
+        "id": "opt-c",
+        "text": "Recibe un aumento."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

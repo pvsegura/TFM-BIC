@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-listen-book",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde admite la profesora tą książkę?",
+  "explanation": "Dwie normy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tomando un café"
+      },
+      {
+        "id": "opt-b",
+        "text": "En una tesina"
+      },
+      {
+        "id": "opt-c",
+        "text": "En ningún sitio"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-gap-decline",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Declina: weekend (genitivo), mejl (acusativo, forma coloquial), Joyce (genitivo).",
+  "explanation": "¿Se pronuncia la última letra?",
+  "configuration": {
+    "text": "Po powrocie z ___ napisałam ___ do znawcy ___.",
+    "gaps": [
+      {
+        "accepted": ["weekendu"]
+      },
+      {
+        "accepted": ["mejla"]
+      },
+      {
+        "accepted": ["Joyce'a", "Joyce’a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

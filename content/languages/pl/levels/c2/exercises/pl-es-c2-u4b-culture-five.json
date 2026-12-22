@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-culture-five",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Regulamin: ¿por qué dicen «Pracujemy nad nim»?",
+  "explanation": "El punto quinto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque el jefe sigue hablando en jerga"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque el reglamento no está terminado"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque el cliente se ha quejado"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

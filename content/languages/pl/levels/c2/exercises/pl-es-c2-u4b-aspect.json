@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-aspect",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Jutro ___ ci ten plik. (una vez, resultado; jerga)",
+  "explanation": "Prefijo perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sforwarduję"
+      },
+      {
+        "id": "opt-b",
+        "text": "forwarduję"
+      },
+      {
+        "id": "opt-c",
+        "text": "będę sforwardować"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

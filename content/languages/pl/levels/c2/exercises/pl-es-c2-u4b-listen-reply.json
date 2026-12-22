@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u4b-listen-reply",
+  "lessonId": "pl-es-c2-unit-4-norm",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 4,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué respuesta recomienda enviar?",
+  "explanation": "Wszyscy odetchną.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una breve y en polaco claro"
+      },
+      {
+        "id": "opt-b",
+        "text": "Una en inglés"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una larga y con disculpas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
