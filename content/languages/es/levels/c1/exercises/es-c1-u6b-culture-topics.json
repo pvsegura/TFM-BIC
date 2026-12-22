@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-culture-topics",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 53,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: o czym nikt nie rozmawia na kolacji klasowej?",
+  "explanation": "Lo curioso…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O tym, czego nauczył się na lekcjach."
+      },
+      {
+        "id": "opt-b",
+        "text": "O nauczycielu, którego się bali."
+      },
+      {
+        "id": "opt-c",
+        "text": "O tym, kto był w kim zakochany."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

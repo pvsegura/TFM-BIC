@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-acordarse",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 32,
+    "phase": "structure"
+  },
+  "prompt": "„Nie pamiętam jego nazwiska.” Które zdanie jest poprawne?",
+  "explanation": "Dwa wzory.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No me acuerdo de su apellido."
+      },
+      {
+        "id": "opt-b",
+        "text": "No acuerdo su apellido."
+      },
+      {
+        "id": "opt-c",
+        "text": "No me recuerdo de su apellido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

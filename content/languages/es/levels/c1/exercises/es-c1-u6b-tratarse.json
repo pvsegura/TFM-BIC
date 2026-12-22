@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-tratarse",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Bez podmiotu, zawsze w lp.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se trata de dos problemas distintos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se tratan de dos problemas distintos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tratan de dos problemas distintos el asunto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

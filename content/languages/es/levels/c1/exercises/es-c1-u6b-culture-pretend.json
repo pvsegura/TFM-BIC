@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-culture-pretend",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Tekst: co robią wszyscy przez pierwsze dziesięć minut?",
+  "explanation": "Fingen.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Udają, że wszystkich pamiętają."
+      },
+      {
+        "id": "opt-b",
+        "text": "Oglądają stare zdjęcia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zamawiają jedzenie w ciszy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

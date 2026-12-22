@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-sound-negue",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 47,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi me negué a hablar w naturalnej mowie?",
+  "explanation": "a + ha zlewają się.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[me-ne-GE-a-BLAR]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[me-ne-GUE-a-ha-BLAR]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[me-NE-ge-a-cha-BLAR]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

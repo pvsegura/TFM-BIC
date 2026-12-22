@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r46-como",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Które zdanie jest groźbą?",
+  "explanation": "Como + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como llegues tarde otra vez, me voy sola."
+      },
+      {
+        "id": "opt-b",
+        "text": "Como llegas tarde siempre, me voy sola."
+      },
+      {
+        "id": "opt-c",
+        "text": "Como llegaste tarde, me fui sola."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

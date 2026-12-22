@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-acordar",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu chodzi o ustalenie, a nie o pamięć?",
+  "explanation": "Acordar bez se.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Acordamos vernos en septiembre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nos acordamos de aquel septiembre."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Te acuerdas de septiembre?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-fix-tratar",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Popraw błąd: El artículo se trata de la amistad.",
+  "explanation": "Artykuł jest podmiotem.",
+  "configuration": {
+    "acceptedAnswers": ["El artículo trata de la amistad.", "El artículo trata sobre la amistad."],
+    "caseSensitive": false
+  }
+}

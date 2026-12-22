@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r46-gap-hecho",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Uzupełnij w subjuntivo: cerrar, haber.",
+  "explanation": "El hecho de que + subjuntivo.",
+  "configuration": {
+    "text": "El hecho de que la librería ___ preocupa a los vecinos. El hecho de que nadie ___ protestado resulta extraño.",
+    "gaps": [
+      {
+        "accepted": ["cierre"]
+      },
+      {
+        "accepted": ["haya"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r46-en-cuanto",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Jeśli chodzi o wyniki…” Co wybierasz?",
+  "explanation": "Temat, nie czas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En cuanto a los resultados…"
+      },
+      {
+        "id": "opt-b",
+        "text": "En cuanto los resultados…"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuanto los resultados…"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

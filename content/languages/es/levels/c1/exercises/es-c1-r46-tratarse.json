@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r46-tratarse",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Które zdanie jest poprawne?",
+  "explanation": "Bezosobowe, zawsze w lp.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se trata de tres casos distintos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se tratan de tres casos distintos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tratan de tres casos distintos aquí."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

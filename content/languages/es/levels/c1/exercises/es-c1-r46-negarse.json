@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r46-negarse",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. „Odmówiła podpisania umowy.” Co wybierasz?",
+  "explanation": "Odmowa, nie zaprzeczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se negó a firmar el contrato."
+      },
+      {
+        "id": "opt-b",
+        "text": "Negó firmar el contrato."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se negó firmar el contrato."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

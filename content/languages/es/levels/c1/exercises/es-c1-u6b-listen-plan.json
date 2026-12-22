@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-listen-plan",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co ustaliły obie przyjaciółki?",
+  "explanation": "Hemos quedado en…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że raz w miesiącu zjedzą razem obiad."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że pojadą razem na wakacje."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że spotkają się znowu za czterdzieści lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

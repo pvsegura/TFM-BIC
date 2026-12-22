@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-no-caigo",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Ktoś mówi: Me suena su cara, pero no caigo. Co to znaczy?",
+  "explanation": "Skojarzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Znam skądś tę twarz, ale nie mogę skojarzyć."
+      },
+      {
+        "id": "opt-b",
+        "text": "Podoba mi się ta twarz, ale nie upadnę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie lubię tej osoby."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-parecerse",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "„Jesteś podobna do swojej babci.” Co wybierasz?",
+  "explanation": "Podobieństwo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te pareces a tu abuela."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pareces a tu abuela."
+      },
+      {
+        "id": "opt-c",
+        "text": "Te pareces con tu abuela."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

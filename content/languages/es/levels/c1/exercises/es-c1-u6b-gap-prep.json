@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-gap-prep",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij przyimkami: a, con, de, en.",
+  "explanation": "Znaczenie zależy od przyimka.",
+  "configuration": {
+    "text": "He quedado ___ Marta a las ocho. Quedamos ___ repartir los gastos. Se negó ___ contestar. No me acuerdo ___ nada.",
+    "gaps": [
+      {
+        "accepted": ["con"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["de"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

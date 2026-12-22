@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u6b-negarse",
+  "lessonId": "es-c1-unit-6-reunion",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "„Odmówił zapłacenia rachunku.” Co wybierasz?",
+  "explanation": "Odmowa działania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se negó a pagar la cuenta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Negó pagar la cuenta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Se negó de pagar la cuenta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
