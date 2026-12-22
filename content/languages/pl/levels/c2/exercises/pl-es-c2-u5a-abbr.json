@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-abbr",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué serie está bien puntuada?",
+  "explanation": "¿Conserva la última letra?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dr, nr, np., itd."
+      },
+      {
+        "id": "opt-b",
+        "text": "dr., nr., np, itd"
+      },
+      {
+        "id": "opt-c",
+        "text": "dr, nr., np, itd."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

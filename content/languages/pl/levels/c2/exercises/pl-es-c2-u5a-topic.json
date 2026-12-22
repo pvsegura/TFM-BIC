@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-topic",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "«¿Y el gato? Dormido»: ___ Śpi.",
+  "explanation": "Tema y pregunta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A kot co?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Co kot a?"
+      },
+      {
+        "id": "opt-c",
+        "text": "A co kota?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

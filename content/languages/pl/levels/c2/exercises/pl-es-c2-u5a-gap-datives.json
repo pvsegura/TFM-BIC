@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-gap-datives",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con ci o mi de adorno.",
+  "explanation": "¿Implica al oyente o al hablante?",
+  "configuration": {
+    "text": "Ale ___ była kolejka, mówię poważnie! I pamiętaj: tylko ___ nie zgub paragonu, bo się zdenerwuję.",
+    "gaps": [
+      {
+        "accepted": ["ci"]
+      },
+      {
+        "accepted": ["mi"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

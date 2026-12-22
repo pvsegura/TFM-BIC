@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-match-chat",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Une la abreviatura del chat con su sentido.",
+  "explanation": "Solo consonantes.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "wgl",
+        "right": "w ogóle"
+      },
+      {
+        "left": "nwm",
+        "right": "nie wiem"
+      },
+      {
+        "left": "zw",
+        "right": "zaraz wracam"
+      },
+      {
+        "left": "nmzc",
+        "right": "nie ma za co"
+      }
+    ]
+  }
+}

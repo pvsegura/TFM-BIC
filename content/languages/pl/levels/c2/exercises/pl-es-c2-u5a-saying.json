@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-saying",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Pytam o cenę, a ona ___: „Drogo”.",
+  "explanation": "Relato sin verbo de decir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "mi tu"
+      },
+      {
+        "id": "opt-b",
+        "text": "tu mnie"
+      },
+      {
+        "id": "opt-c",
+        "text": "mi ci"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

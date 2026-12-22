@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-ci",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Ale ci on śpiewa! ¿Qué aporta ci?",
+  "explanation": "No hay destinatario.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Implica al oyente: «no veas cómo»"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dice que canta para ti"
+      },
+      {
+        "id": "opt-c",
+        "text": "Hace la frase más formal"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

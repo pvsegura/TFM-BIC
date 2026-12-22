@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-tezmi",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "—Wygrał pięć złotych. —Też mi coś! ¿Qué piensa quien responde?",
+  "explanation": "Palabra a palabra engaña.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no es para tanto"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que quiere su parte"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que se alegra muchísimo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

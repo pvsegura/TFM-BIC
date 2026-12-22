@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-listen-ticket",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué tuvo que comprar otro billete?",
+  "explanation": "Trzy procent.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se le acababa la batería con el billete dentro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se había equivocado de tren."
+      },
+      {
+        "id": "opt-c",
+        "text": "Había perdido la cartera."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

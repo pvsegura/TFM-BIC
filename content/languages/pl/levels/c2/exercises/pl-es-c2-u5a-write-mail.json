@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-write-mail",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Convierte este chat en un correo cortés a la señora Halina: «hej, kasa oddana? wgl dzieki za pomoc, bateria padla, pozdro». Añade una invitación.",
+  "explanation": "Comprueba: Pani con mayúscula, diacríticos, frases completas, agradecimiento concreto.",
+  "configuration": {
+    "modelAnswer": "Szanowna Pani Halino, chciałbym raz jeszcze serdecznie podziękować za pomoc w pociągu. Gdyby nie Pani, dojechałbym najwyżej do Poznania. Mam nadzieję, że koleżanka oddała Pani całą kwotę i że podróż do domu minęła spokojnie. Telefon jest już naładowany, zgodnie z Pani zaleceniem. Jeśli będzie Pani miała ochotę, chcielibyśmy zaprosić Panią w niedzielę na kawę i sernik. Obiecuję mówić powoli i używać wielkich liter. Z wyrazami szacunku, Jakub",
+    "checklist": ["registro", "corrección", "cortesía"],
+    "minWords": 45,
+    "maxWords": 130
+  }
+}

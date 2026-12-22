@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-aco",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Zjadłem cały tort, ___!",
+  "explanation": "Desafío alegre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "a co"
+      },
+      {
+        "id": "opt-b",
+        "text": "no bo"
+      },
+      {
+        "id": "opt-c",
+        "text": "no to"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

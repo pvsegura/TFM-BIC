@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-hundred",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Kosztowało trzy stówy. ¿Cuánto?",
+  "explanation": "Dinero coloquial.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trescientos złotys"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tres złotys"
+      },
+      {
+        "id": "opt-c",
+        "text": "Tres mil złotys"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-listen-reproach",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le reprocha Kasia?",
+  "explanation": "Też mi coś!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que solo llame para pedir"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que viaje sin maleta"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que hable con extraños"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

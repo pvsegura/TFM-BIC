@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-listen-sweat",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué entiende mal Lucía?",
+  "explanation": "Komu się spociłeś?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un ci que no significa «a ti»"
+      },
+      {
+        "id": "opt-b",
+        "text": "El precio del billete"
+      },
+      {
+        "id": "opt-c",
+        "text": "El nombre de la señora"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

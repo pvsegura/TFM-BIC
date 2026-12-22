@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-sound-anchor",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué parte de la palabra casi nunca desaparece?",
+  "explanation": "Tu ancla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La sílaba acentuada"
+      },
+      {
+        "id": "opt-b",
+        "text": "La última consonante"
+      },
+      {
+        "id": "opt-c",
+        "text": "El prefijo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

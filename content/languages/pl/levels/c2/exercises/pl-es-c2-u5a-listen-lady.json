@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-listen-lady",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién le prestó el dinero?",
+  "explanation": "Siedzi naprzeciwko.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una pasajera desconocida"
+      },
+      {
+        "id": "opt-b",
+        "text": "El revisor"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una prima"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

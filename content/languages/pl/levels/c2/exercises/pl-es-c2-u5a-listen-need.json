@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-listen-need",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué necesita Kuba al llegar?",
+  "explanation": "Z kasą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Kasia lleve dinero a la estación"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que alguien le compre un móvil"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que le busquen un hotel"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

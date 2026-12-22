@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-gap-full",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Escribe la forma completa de lo que oyes: [cheba], [vogle], [pshpañi].",
+  "explanation": "Reconstruye los grupos.",
+  "configuration": {
+    "text": "___ poczekać. ___ się nie spieszę, ___.",
+    "gaps": [
+      {
+        "accepted": ["Trzeba"]
+      },
+      {
+        "accepted": ["W ogóle"]
+      },
+      {
+        "accepted": ["proszę pani"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5a-sound-six",
+  "lessonId": "pl-es-c2-unit-5-fast-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Oyes [SHEI-set]. ¿Qué número es?",
+  "explanation": "Grupo simplificado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "600"
+      },
+      {
+        "id": "opt-b",
+        "text": "60"
+      },
+      {
+        "id": "opt-c",
+        "text": "160"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
