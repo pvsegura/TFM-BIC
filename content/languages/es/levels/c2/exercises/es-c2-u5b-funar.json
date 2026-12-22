@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-funar",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Lo han funado en redes. Co go spotkało?",
+  "explanation": "Słowo z Chile.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Publiczne napiętnowanie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wielka popularność"
+      },
+      {
+        "id": "opt-c",
+        "text": "Blokada konta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

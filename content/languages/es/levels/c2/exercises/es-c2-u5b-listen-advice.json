@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-listen-advice",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Pablo radzi powiedzieć?",
+  "explanation": "Lo de siempre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Coś prostego i własnego"
+      },
+      {
+        "id": "opt-b",
+        "text": "Coś jeszcze nowszego"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nic"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

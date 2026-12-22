@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-culture-polish",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Toast: jakie „no” Pablo przywiózł z Krakowa?",
+  "explanation": "Para decir que sí.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Polskie potwierdzenie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zwyczaj odmawiania"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nazwę lokalu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

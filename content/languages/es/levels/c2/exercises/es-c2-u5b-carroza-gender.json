@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-carroza-gender",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "La reina llegó en una carroza. Kim lub czym przyjechała?",
+  "explanation": "Rodzaj żeński.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Karocą"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z wapniakiem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Autobusem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-listen-carroza",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o kim mówiono carroza w młodości Amparo?",
+  "explanation": "Qué risa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O trzydziestolatkach"
+      },
+      {
+        "id": "opt-b",
+        "text": "O dziewięćdziesięciolatkach"
+      },
+      {
+        "id": "opt-c",
+        "text": "O bogaczach"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-culture-bus",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Toast: co oznacza obraz przystanku?",
+  "explanation": "Basta con estar en la parada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że wystarczy być obok, gdy syn wraca"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że trzeba gonić za modą"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że Pablo spóźnia się na autobus"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

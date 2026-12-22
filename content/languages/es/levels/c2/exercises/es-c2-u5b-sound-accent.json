@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-sound-accent",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Na którą sylabę pada akcent w ghosteó?",
+  "explanation": "Czas przeszły.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ostatnią"
+      },
+      {
+        "id": "opt-b",
+        "text": "pierwszą"
+      },
+      {
+        "id": "opt-c",
+        "text": "środkową"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

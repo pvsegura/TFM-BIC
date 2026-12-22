@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-ata-gender",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Me he comido ___ de calamares.",
+  "explanation": "Bocadillo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "un bocata"
+      },
+      {
+        "id": "opt-b",
+        "text": "una bocata"
+      },
+      {
+        "id": "opt-c",
+        "text": "unas bocata"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

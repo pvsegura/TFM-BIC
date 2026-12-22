@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-ear",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "No me ___, que ves mis fotos a las dos de la mañana. (stalkear, tú)",
+  "explanation": "Rozkaz przeczący.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "stalkees"
+      },
+      {
+        "id": "opt-b",
+        "text": "stalkeas"
+      },
+      {
+        "id": "opt-c",
+        "text": "stalkea"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

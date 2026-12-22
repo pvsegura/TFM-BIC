@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-renta",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "A nosotros no ___ ir en coche.",
+  "explanation": "Jak gustar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "nos renta"
+      },
+      {
+        "id": "opt-b",
+        "text": "rentamos"
+      },
+      {
+        "id": "opt-c",
+        "text": "nos rentamos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

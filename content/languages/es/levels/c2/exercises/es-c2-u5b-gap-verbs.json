@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-gap-verbs",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw ghostear (él, indefinido), rentar (a mí, teraźniejszy, z zaimkiem).",
+  "explanation": "Regularna odmiana.",
+  "configuration": {
+    "text": "Me ___ después de la segunda cita. Mejor: no ___ salir con gente así.",
+    "gaps": [
+      {
+        "accepted": ["ghosteó"]
+      },
+      {
+        "accepted": ["me renta"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

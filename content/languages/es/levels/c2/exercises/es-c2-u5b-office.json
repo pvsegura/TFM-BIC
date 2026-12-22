@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-office",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Jak zwrócisz się do rówieśnika w okienku banku?",
+  "explanation": "Nie ta sama paczka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Perdona, ¿me puedes ayudar?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Bro, ayúdame."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tronco, una cosa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

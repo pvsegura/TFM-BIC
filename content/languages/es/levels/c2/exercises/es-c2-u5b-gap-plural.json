@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-gap-plural",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw liczbę mnogą: finde, peli, situación cringe.",
+  "explanation": "Które słowo się nie zmienia?",
+  "configuration": {
+    "text": "Los ___ vemos ___ malas y buscamos situaciones ___.",
+    "gaps": [
+      {
+        "accepted": ["findes"]
+      },
+      {
+        "accepted": ["pelis"]
+      },
+      {
+        "accepted": ["cringe"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

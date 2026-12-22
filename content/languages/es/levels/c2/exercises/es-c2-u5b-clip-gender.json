@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-clip-gender",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "¿Has visto ___ peli que te dije?",
+  "explanation": "Rodzaj pełnego słowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "la"
+      },
+      {
+        "id": "opt-b",
+        "text": "el"
+      },
+      {
+        "id": "opt-c",
+        "text": "lo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

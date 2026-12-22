@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5b-listen-crush",
+  "lessonId": "es-c2-unit-5-slang",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki błąd popełnia Carlos ze słowem crush?",
+  "explanation": "Algo muy raro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Myśli, że to ogólny komplement."
+      },
+      {
+        "id": "opt-b",
+        "text": "Źle je wymawia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uważa je za obelgę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
