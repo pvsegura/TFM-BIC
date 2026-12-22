@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-culture-company",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Wystąpienie: o co prosi końcówka?",
+  "explanation": "Que nos acompañen.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O wspólną jazdę nocnym autobusem"
+      },
+      {
+        "id": "opt-b",
+        "text": "O podpisanie petycji"
+      },
+      {
+        "id": "opt-c",
+        "text": "O dymisję radnych"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

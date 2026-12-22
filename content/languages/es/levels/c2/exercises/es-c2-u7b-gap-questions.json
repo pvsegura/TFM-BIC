@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-gap-questions",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: acaso, de qué, hasta cuándo.",
+  "explanation": "Pytania bez pytania.",
+  "configuration": {
+    "text": "¿___ sirve protestar? ¿___ vamos a callar? ¿___ no somos vecinos?",
+    "gaps": [
+      {
+        "accepted": ["De qué"]
+      },
+      {
+        "accepted": ["Hasta cuándo"]
+      },
+      {
+        "accepted": ["Acaso"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-apelar",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "El orador apeló ___ la memoria de todos.",
+  "explanation": "Stały przyimek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "a"
+      },
+      {
+        "id": "opt-b",
+        "text": "de"
+      },
+      {
+        "id": "opt-c",
+        "text": "por"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

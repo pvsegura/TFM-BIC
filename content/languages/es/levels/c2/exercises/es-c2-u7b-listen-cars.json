@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-listen-cars",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na czym polega sztuczka z samochodami?",
+  "explanation": "¡Pero si ya has hablado!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wspomina się o nich, twierdząc, że się nie wspomina."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prosi się burmistrza o podwiezienie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przemilcza się temat całkowicie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-sound-anaphora",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie kładziesz nacisk w anaforze?",
+  "explanation": "Początek już znamy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na nowym słowie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na powtarzanym początku"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na każdym słowie po równo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-listen-argument",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki jest argument ratusza?",
+  "explanation": "Once de media.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Autobus wozi za mało osób."
+      },
+      {
+        "id": "opt-b",
+        "text": "Autobus hałasuje."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kierowcy nie chcą jeździć nocą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-listen-cleaner",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego przykład Amparo jest celny?",
+  "explanation": "El propio ayuntamiento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dotyczy samych radnych"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest najśmieszniejszy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mówi o jej rodzinie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

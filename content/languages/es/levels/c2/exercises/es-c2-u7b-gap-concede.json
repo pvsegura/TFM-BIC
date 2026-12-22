@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-gap-concede",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: cierto, precisamente.",
+  "explanation": "Ustąp i zwróć.",
+  "configuration": {
+    "text": "___, somos pocos. Pero ___ por eso cada uno cuenta.",
+    "gaps": [
+      {
+        "accepted": ["Cierto"]
+      },
+      {
+        "accepted": ["precisamente"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

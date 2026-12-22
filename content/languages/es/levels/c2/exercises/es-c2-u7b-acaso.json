@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-acaso",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "¿Acaso soy tu criado? Jaką odpowiedź narzuca pytanie?",
+  "explanation": "Mówiący ją zna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie, nie jesteś"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tak, jesteś"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wiadomo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

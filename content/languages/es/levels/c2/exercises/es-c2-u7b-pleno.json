@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-pleno",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "El tema se tratará en el pleno del jueves. Gdzie?",
+  "explanation": "Rada w komplecie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na posiedzeniu rady"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na pełnym stadionie"
+      },
+      {
+        "id": "opt-c",
+        "text": "W zatłoczonym autobusie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

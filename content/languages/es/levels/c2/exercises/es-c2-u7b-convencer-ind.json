@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-convencer-ind",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Me convenció de que el autobús ___ necesario.",
+  "explanation": "Prawda, nie prośba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "era"
+      },
+      {
+        "id": "opt-b",
+        "text": "fuera"
+      },
+      {
+        "id": "opt-c",
+        "text": "sea"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

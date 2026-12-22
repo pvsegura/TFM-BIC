@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-listen-end",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak zakończą wystąpienie?",
+  "explanation": "Hay sitio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zaproszeniem do autobusu"
+      },
+      {
+        "id": "opt-b",
+        "text": "Groźbą protestu"
+      },
+      {
+        "id": "opt-c",
+        "text": "Prośbą o taksówki"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

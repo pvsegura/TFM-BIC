@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-write-reply",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 72,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Jesteś radnym, który popiera likwidację autobusu. Odpowiedz sąsiadom uczciwie i z klasą: przyznaj rację w dwóch punktach, użyj antytezy i zaproponuj coś konkretnego.",
+  "explanation": "Sprawdź: szacunek, ustępstwo, fakt do sprawdzenia, propozycja z datą.",
+  "configuration": {
+    "modelAnswer": "Señores vecinos: tienen razón en dos cosas. Encarna limpia esta sala, y yo no sabía su nombre. Y once personas no son una media. Ahora bien, con lo que cuesta esa línea pagamos también dos profesoras de refuerzo. No elijo entre lo útil y lo inútil; elijo entre lo útil y lo necesario. Les propongo una prueba: un minibús, desde el 1 de marzo, durante seis meses, con las mismas paradas. En septiembre contaremos juntos, no viajeros, sino turnos cubiertos. Y esta noche iré con ustedes. Guárdenme sitio.",
+    "checklist": ["ustępstwo", "logika", "ton"],
+    "minWords": 55,
+    "maxWords": 150
+  }
+}

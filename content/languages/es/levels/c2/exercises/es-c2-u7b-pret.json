@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-pret",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie to preterición?",
+  "explanation": "Mówi, że nie mówi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No mencionaré siquiera que llegaste borracho."
+      },
+      {
+        "id": "opt-b",
+        "text": "No sé si llegaste borracho."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nadie dijo que llegaras borracho."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

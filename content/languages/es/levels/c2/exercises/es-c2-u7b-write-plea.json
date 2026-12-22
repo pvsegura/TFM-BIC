@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-write-plea",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 71,
+    "phase": "express",
+    "lines": 13
+  },
+  "prompt": "Napisz dwuminutowe wystąpienie w obronie czegoś małego, co chcą zlikwidować: ławki, targu, kina, drzewa. Jedno ustępstwo, anafora, antyteza, najwyżej dwa pytania retoryczne i zaproszenie na końcu.",
+  "explanation": "Sprawdź: liczba zamieniona w twarz, pytania włączają słuchacza, brak oskarżeń.",
+  "configuration": {
+    "modelAnswer": "Vecinos: quieren quitar el banco de la calle Mayor. Es cierto, está viejo. Le falta una tabla y le sobran corazones grabados. // En ese banco descansa Pilar, que tiene ochenta y seis años y vive a doscientos metros del mercado. En ese banco esperan los que han olvidado las llaves. En ese banco me dijeron que sí. // ¿Cuánto cuesta arreglarlo? Una tabla. ¿Cuánto cuesta que Pilar deje de salir de casa? Eso no viene en el presupuesto. Quitarlo es cuestión de un minuto; sustituirlo, de una vida. // El sábado a las once llevo un martillo y café. Traigan ustedes los clavos.",
+    "checklist": ["argumentacja", "figury", "zakończenie"],
+    "minWords": 70,
+    "maxWords": 180
+  }
+}

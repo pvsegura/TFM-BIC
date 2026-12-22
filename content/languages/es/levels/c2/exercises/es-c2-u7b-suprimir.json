@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7b-suprimir",
+  "lessonId": "es-c2-unit-7-persuasion",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Han suprimido dos trenes. Co się stało z pociągami?",
+  "explanation": "Zła wiadomość.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zlikwidowano je"
+      },
+      {
+        "id": "opt-b",
+        "text": "Przyspieszono je"
+      },
+      {
+        "id": "opt-c",
+        "text": "Opóźniono je"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
