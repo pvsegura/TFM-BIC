@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-sound-hit",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "En A ja jak nie parsknę!, ¿dónde va el golpe de voz?",
+  "explanation": "No en la partícula.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En parsknę"
+      },
+      {
+        "id": "opt-b",
+        "text": "En nie"
+      },
+      {
+        "id": "opt-c",
+        "text": "En ja"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

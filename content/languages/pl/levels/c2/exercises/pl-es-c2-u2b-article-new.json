@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-article-new",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«Llamó UNA mujer» (no sabemos quién es).",
+  "explanation": "Lo nuevo al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zadzwoniła kobieta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kobieta zadzwoniła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ta kobieta zadzwoniła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

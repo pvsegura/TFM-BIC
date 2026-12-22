@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-sound-pause",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Drzwi otworzył Staszek. ¿Dónde pones la pausa dramática?",
+  "explanation": "Antes de la noticia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes de Staszek"
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de drzwi"
+      },
+      {
+        "id": "opt-c",
+        "text": "En mitad de otworzył"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

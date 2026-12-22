@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-gas",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Dodaj gazu, bo się spóźnimy! ¿Qué te piden?",
+  "explanation": "El pie derecho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que aceleres"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que enciendas la cocina"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que pares a repostar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

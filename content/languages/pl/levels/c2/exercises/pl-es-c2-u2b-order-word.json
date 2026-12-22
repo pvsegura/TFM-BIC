@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-order-word",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "«Ponlos por orden alfabético»: Ustaw je w ___ alfabetycznej.",
+  "explanation": "El orden de una serie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "kolejności"
+      },
+      {
+        "id": "opt-b",
+        "text": "porządku"
+      },
+      {
+        "id": "opt-c",
+        "text": "kolejce"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

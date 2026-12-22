@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-article-known",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Na stole leżały klucz i list. «LA carta estaba abierta».",
+  "explanation": "Ya la conocemos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "List był otwarty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Otwarty był list."
+      },
+      {
+        "id": "opt-c",
+        "text": "Był list otwarty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

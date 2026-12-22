@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-order-scene",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 42,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena la escena: calma, ruptura, espera, revelación.",
+  "explanation": "El personaje nuevo cierra.",
+  "configuration": {
+    "items": [
+      "Siedzieliśmy przy stole i rozmawialiśmy.",
+      "Nagle huk.",
+      "Wszyscy spojrzeli na okno.",
+      "Na parapecie siedział kot sąsiada."
+    ],
+    "joiner": " "
+  }
+}

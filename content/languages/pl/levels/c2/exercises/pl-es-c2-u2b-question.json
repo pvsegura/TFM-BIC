@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-question",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "¿A qué pregunta responde Kawę zrobiła Ewa?",
+  "explanation": "Mira la última palabra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Quién ha hecho el café?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Qué ha hecho Ewa?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cuándo ha hecho Ewa el café?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

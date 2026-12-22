@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-gap-moved",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Pega la terminación al pronombre: my staliśmy → a myśmy stali.",
+  "explanation": "La terminación viaja, el verbo se queda en tercera persona.",
+  "configuration": {
+    "text": "Wy czekaliście → a wyście ___. My śpiewaliśmy → a ___ śpiewali.",
+    "gaps": [
+      {
+        "accepted": ["czekali"]
+      },
+      {
+        "accepted": ["myśmy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

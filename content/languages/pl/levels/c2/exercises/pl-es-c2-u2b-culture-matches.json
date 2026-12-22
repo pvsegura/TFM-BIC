@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-culture-matches",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Relato: ¿qué revela la frase Miałam je w kieszeni?",
+  "explanation": "Zapałki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Zofia alargó la búsqueda a propósito"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que Staszek era ladrón"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que hacía frío en el pasillo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

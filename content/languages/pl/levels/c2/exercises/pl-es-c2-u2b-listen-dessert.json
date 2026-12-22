@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-listen-dessert",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué compara Kasia a Staszek con un postre?",
+  "explanation": "Na koniec.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque hay que servirlo al final de la frase"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque trajo una tarta"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque era muy dulce"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

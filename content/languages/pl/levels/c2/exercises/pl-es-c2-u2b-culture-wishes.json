@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-culture-wishes",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué hacen los polacos a medianoche en sylwester?",
+  "explanation": "Składać życzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Brindan y se desean cosas unos a otros."
+      },
+      {
+        "id": "opt-b",
+        "text": "Comen doce uvas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Reparten los regalos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

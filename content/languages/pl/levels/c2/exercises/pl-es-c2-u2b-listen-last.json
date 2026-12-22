@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-listen-last",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dos cosas «arregló» Staszek?",
+  "explanation": "Minuta i czterdzieści lat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La luz y a Zofia"
+      },
+      {
+        "id": "opt-b",
+        "text": "La puerta y la radio"
+      },
+      {
+        "id": "opt-c",
+        "text": "El motor y la casa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

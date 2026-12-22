@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-listen-laugh",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿se rio Zofia o no?",
+  "explanation": "To „nie” dodaje gazu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sí, y a carcajadas"
+      },
+      {
+        "id": "opt-b",
+        "text": "No, se contuvo"
+      },
+      {
+        "id": "opt-c",
+        "text": "No se sabe"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-slow",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase frena el relato?",
+  "explanation": "Que el lector se canse un poco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jechaliśmy i jechaliśmy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wsiadł, ruszył, zniknął."
+      },
+      {
+        "id": "opt-c",
+        "text": "Huk. Cisza."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-listen-change",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha cambiado Lucía en el relato?",
+  "explanation": "Kolejność.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo el orden de las palabras"
+      },
+      {
+        "id": "opt-b",
+        "text": "El nombre del protagonista"
+      },
+      {
+        "id": "opt-c",
+        "text": "El final de la historia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

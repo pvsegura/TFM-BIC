@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-listen-look",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo apareció Staszek en la puerta?",
+  "explanation": "Świeca i wąsy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con una vela y nieve en el bigote"
+      },
+      {
+        "id": "opt-b",
+        "text": "Con uniforme y flores"
+      },
+      {
+        "id": "opt-c",
+        "text": "Con una caja de fusibles"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

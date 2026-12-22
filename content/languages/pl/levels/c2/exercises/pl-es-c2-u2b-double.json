@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u2b-double",
+  "lessonId": "pl-es-c2-unit-2-storytelling",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«La sopa la ha cocinado mi hermano».",
+  "explanation": "Sin duplicar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zupę ugotował brat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zupę ją ugotował brat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zupa ją ugotował brat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
