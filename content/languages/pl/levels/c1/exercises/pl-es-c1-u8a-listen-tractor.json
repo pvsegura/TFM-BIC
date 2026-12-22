@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8a-listen-tractor",
+  "lessonId": "pl-es-c1-unit-8-puns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué funciona el chiste del tractor?",
+  "explanation": "Sustantivo y verbo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque warkocze son trenzas y también «ruge»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque los tractores llevan peluca."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque fryzjer significa también «mecánico»."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

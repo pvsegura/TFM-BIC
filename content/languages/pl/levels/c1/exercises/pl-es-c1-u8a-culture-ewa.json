@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8a-culture-ewa",
+  "lessonId": "pl-es-c1-unit-8-puns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué hizo Ewa al leer el chiste de Lucía?",
+  "explanation": "Przez zamknięte drzwi…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se escondió en el baño para reírse."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo tachó de la hoja."
+      },
+      {
+        "id": "opt-c",
+        "text": "Votó por Tomek sin leerlo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

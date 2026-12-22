@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8a-listen-ewa",
+  "lessonId": "pl-es-c1-unit-8-puns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué opina Ewa de los chistes de Tomek?",
+  "explanation": "Błagam cię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que son insoportables, y más a las nueve."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que son los mejores de la oficina."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no los entiende."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

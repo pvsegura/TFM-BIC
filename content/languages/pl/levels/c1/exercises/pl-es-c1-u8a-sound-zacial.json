@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8a-sound-zacial",
+  "lessonId": "pl-es-c1-unit-8-puns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suena el final de zaciął?",
+  "explanation": "ą ante ł.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "«-ou», sin nasal."
+      },
+      {
+        "id": "opt-b",
+        "text": "«-onl», con las tres letras."
+      },
+      {
+        "id": "opt-c",
+        "text": "«-an», como en español."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

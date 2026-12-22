@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8a-married",
+  "lessonId": "pl-es-c1-unit-8-puns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "«Kasia se casó en junio.» ¿Qué eliges?",
+  "explanation": "Una sola persona, mujer.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kasia wyszła za mąż w czerwcu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Kasia pobrała się w czerwcu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kasia ożeniła się w czerwcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

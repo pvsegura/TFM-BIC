@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8a-culture-win",
+  "lessonId": "pl-es-c1-unit-8-puns",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué chiste gana cada mes?",
+  "explanation": "Jęczeć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El que provoca los gemidos más fuertes."
+      },
+      {
+        "id": "opt-b",
+        "text": "El que hace reír a más gente."
+      },
+      {
+        "id": "opt-c",
+        "text": "El más largo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
