@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-ensayo",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Los actores tienen ensayo a las seis. Co mają?",
+  "explanation": "Nie tylko tekst.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Próbę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Esej do napisania"
+      },
+      {
+        "id": "opt-c",
+        "text": "Egzamin ustny"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

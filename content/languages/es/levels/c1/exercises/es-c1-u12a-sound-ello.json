@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-sound-ello",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Co odróżnia ello od él w wymowie?",
+  "explanation": "Druga sylaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ello ma dwie sylaby, él jedną."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ello ma akcent na o."
+      },
+      {
+        "id": "opt-c",
+        "text": "Niczym się nie różnią."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

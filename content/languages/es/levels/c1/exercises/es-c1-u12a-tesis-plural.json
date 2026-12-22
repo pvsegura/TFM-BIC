@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-tesis-plural",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Dwie sprzeczne tezy” to…",
+  "explanation": "Liczba mnoga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dos tesis contrarias"
+      },
+      {
+        "id": "opt-b",
+        "text": "dos tesises contrarias"
+      },
+      {
+        "id": "opt-c",
+        "text": "dos tesis contrarios"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-cautious",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie najlepiej pasuje do eseju?",
+  "explanation": "Bez przesady.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los jóvenes suelen leer en el móvil."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ningún joven ha abierto jamás un libro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todos los jóvenes son iguales."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

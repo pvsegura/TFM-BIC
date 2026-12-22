@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-is-thesis",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest prawdziwą tezą?",
+  "explanation": "Można się z nim nie zgodzić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Viajar solo enseña más que cualquier máster."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hay muchas formas de viajar."
+      },
+      {
+        "id": "opt-c",
+        "text": "En este texto voy a hablar de los viajes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

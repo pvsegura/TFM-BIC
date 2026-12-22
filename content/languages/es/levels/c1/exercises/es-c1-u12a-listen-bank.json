@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-listen-bank",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola powiedziała pracownikowi banku?",
+  "explanation": "Que esperara él.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że to on ma poczekać"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że zmienia bank"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że zgubiła kartę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

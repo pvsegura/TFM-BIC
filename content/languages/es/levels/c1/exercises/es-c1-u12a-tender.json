@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-tender",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "„Mamy skłonność do zapominania dat.”",
+  "explanation": "Przyimek po tender.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tendemos a olvidar las fechas."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tendemos de olvidar las fechas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tendemos olvidar las fechas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

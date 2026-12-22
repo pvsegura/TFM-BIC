@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-culture-window",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Esej Oli: do czego porównuje naukę języka?",
+  "explanation": "Zakończenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do otwarcia kolejnego okna"
+      },
+      {
+        "id": "opt-b",
+        "text": "Do przeprowadzki"
+      },
+      {
+        "id": "opt-c",
+        "text": "Do zmiany ubrania"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

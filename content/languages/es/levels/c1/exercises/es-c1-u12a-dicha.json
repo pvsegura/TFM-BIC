@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-dicha",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Cerraron el parque. ___ decisión molestó a los vecinos.",
+  "explanation": "Bez rodzajnika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dicha"
+      },
+      {
+        "id": "opt-b",
+        "text": "La dicha"
+      },
+      {
+        "id": "opt-c",
+        "text": "Dicho"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

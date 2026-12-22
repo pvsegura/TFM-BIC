@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-duda",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "No cabe duda ___ tiene talento.",
+  "explanation": "Przyimek w starannym tekście.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "de que"
+      },
+      {
+        "id": "opt-b",
+        "text": "a que"
+      },
+      {
+        "id": "opt-c",
+        "text": "con que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

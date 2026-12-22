@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-sound-dicho",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi Dicho esto na początku zdania?",
+  "explanation": "Zapowiada zastrzeżenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Głos w górę i pauza"
+      },
+      {
+        "id": "opt-b",
+        "text": "Głos w dół, bez pauzy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cicho, jak nawias na końcu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

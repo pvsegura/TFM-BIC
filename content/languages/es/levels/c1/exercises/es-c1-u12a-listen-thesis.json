@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-listen-thesis",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest teza Oli?",
+  "explanation": "Hablo más alto…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Po hiszpańsku jest tą samą osobą, tylko odważniejszą."
+      },
+      {
+        "id": "opt-b",
+        "text": "Po hiszpańsku jest zupełnie inną osobą."
+      },
+      {
+        "id": "opt-c",
+        "text": "Po hiszpańsku mówi gorzej niż po polsku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

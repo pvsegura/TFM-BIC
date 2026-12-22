@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-gap-map",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: bien, lejos, ahí.",
+  "explanation": "Wyrażenia z jednostek 3 i 11.",
+  "configuration": {
+    "text": "Si ___ el método es lento, funciona. Exige repetir, de ___ que muchos lo abandonen. ___ de rendirme, yo seguí.",
+    "gaps": [
+      {
+        "accepted": ["bien"]
+      },
+      {
+        "accepted": ["ahí"]
+      },
+      {
+        "accepted": ["Lejos"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

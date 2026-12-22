@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-listen-where",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki błąd popełniła Ola z tezą?",
+  "explanation": "La página dos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podała ją zbyt późno."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powtórzyła ją sześć razy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zapisała ją po polsku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-listen-first",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co profesora Vidal robi z pierwszym zdaniem eseju?",
+  "explanation": "Fuera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skreśla je."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chwali je."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przenosi je na koniec."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

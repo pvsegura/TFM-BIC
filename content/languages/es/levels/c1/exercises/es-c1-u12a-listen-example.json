@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u12a-listen-example",
+  "lessonId": "es-c1-unit-12-essay",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto podsuwa brakujący przykład?",
+  "explanation": "Historia z bankiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Carlos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nuria"
+      },
+      {
+        "id": "opt-c",
+        "text": "Amparo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
