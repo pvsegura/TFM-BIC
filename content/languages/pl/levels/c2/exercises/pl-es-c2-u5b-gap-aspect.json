@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-gap-aspect",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa con postować / zapostować en pasado (ella).",
+  "explanation": "¿Costumbre o hecho único?",
+  "configuration": {
+    "text": "Kiedyś ___ codziennie, a w tym roku ___ tylko jedno zdjęcie.",
+    "gaps": [
+      {
+        "accepted": ["postowała"]
+      },
+      {
+        "accepted": ["zapostowała"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

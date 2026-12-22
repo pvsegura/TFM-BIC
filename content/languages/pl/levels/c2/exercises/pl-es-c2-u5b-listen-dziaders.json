@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-listen-dziaders",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: según Kasia, ¿qué define a un dziaders?",
+  "explanation": "No es la edad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que alecciona a los demás"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que tiene más de sesenta años"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que viste mal"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

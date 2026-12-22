@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-fix-case",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Corrige: Mam bekę z ten mem.",
+  "explanation": "Genitivo.",
+  "configuration": {
+    "acceptedAnswers": ["Mam bekę z tego mema.", "Mam bekę z tego memu."],
+    "caseSensitive": false
+  }
+}

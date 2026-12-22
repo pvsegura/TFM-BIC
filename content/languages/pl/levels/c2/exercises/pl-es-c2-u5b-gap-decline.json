@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-gap-decline",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa con formas de krindż: genitivo, adjetivo femenino.",
+  "explanation": "El préstamo se declina.",
+  "configuration": {
+    "text": "Pełno ___ w tym odcinku. A ta ___ piosenka na koniec!",
+    "gaps": [
+      {
+        "accepted": ["krindżu"]
+      },
+      {
+        "accepted": ["krindżowa"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

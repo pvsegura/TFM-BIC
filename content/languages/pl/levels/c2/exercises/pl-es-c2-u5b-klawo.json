@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-klawo",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿A quién le pega más decir Klawo!?",
+  "explanation": "Tendencia, no ley.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A un señor jubilado"
+      },
+      {
+        "id": "opt-b",
+        "text": "A una adolescente"
+      },
+      {
+        "id": "opt-c",
+        "text": "A un presentador del telediario"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

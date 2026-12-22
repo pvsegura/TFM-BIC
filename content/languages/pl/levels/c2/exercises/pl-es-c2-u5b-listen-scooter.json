@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-listen-scooter",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué es un kukiriniarz para la abuela?",
+  "explanation": "Bez kasku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Alguien que va como loco en patinete"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un vendedor de kebabs"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un locutor de radio"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

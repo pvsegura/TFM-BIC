@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u5b-stary",
+  "lessonId": "pl-es-c2-unit-5-slang",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 5,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Mój stary znowu śpiewa pod prysznicem. ¿Quién canta?",
+  "explanation": "Falta el sustantivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mi padre"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mi viejo amigo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mi abuelo, con respeto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
