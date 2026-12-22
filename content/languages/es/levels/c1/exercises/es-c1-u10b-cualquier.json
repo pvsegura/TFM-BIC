@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-cualquier",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Przed rzeczownikiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llámame a cualquier hora."
+      },
+      {
+        "id": "opt-b",
+        "text": "Llámame a cualquiera hora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llámame a cualquieres hora."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

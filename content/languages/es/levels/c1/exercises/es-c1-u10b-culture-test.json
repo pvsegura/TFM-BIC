@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-culture-test",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Ogłoszenie: jak najprościej sprawdzić, czy pisze prawdziwe dziecko?",
+  "explanation": "El número de siempre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zadzwonić na jego stary numer."
+      },
+      {
+        "id": "opt-b",
+        "text": "Poprosić o zdjęcie dowodu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wysłać jedno euro na próbę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

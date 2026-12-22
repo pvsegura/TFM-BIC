@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-sound-cualquiera",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie pada akcent w cualquiera?",
+  "explanation": "Przedostatnia sylaba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cual-QUIE-ra"
+      },
+      {
+        "id": "opt-b",
+        "text": "CUAL-quie-ra"
+      },
+      {
+        "id": "opt-c",
+        "text": "cual-quie-RA"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

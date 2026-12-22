@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-known",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "El que lleva gafas es mi hermano. Dlaczego indicativo?",
+  "explanation": "Konkretna osoba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo wiem, o kogo chodzi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo to życzenie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo nikt nie nosi okularów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

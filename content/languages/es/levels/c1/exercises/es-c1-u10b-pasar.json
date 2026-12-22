@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-pasar",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "„Podał się za policjanta.” Co wybierasz?",
+  "explanation": "Hacerse pasar…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se hizo pasar por policía."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se hizo pasar de policía."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hizo pasarse para policía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

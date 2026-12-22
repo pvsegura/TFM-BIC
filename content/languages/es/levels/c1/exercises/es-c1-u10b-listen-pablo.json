@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-listen-pablo",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: skąd wiadomo, że wiadomość nie jest od Pabla?",
+  "explanation": "Medio metro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pablo siedzi obok z telefonem w ręce."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pablo nie ma telefonu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pablo jest za granicą."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

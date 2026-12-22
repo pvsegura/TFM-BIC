@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-aquel",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie pasuje do oficjalnego komunikatu?",
+  "explanation": "Uroczysty ton.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todo aquel que desee participar deberá inscribirse."
+      },
+      {
+        "id": "opt-b",
+        "text": "El que quiera venir, que venga y ya está."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todo aquel que desea participar, hala, a inscribirse."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

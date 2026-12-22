@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-quien",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "„Kto skończy pierwszy, niech podniesie rękę.” Co wybierasz?",
+  "explanation": "Jeszcze nie wiadomo kto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quien termine primero, que levante la mano."
+      },
+      {
+        "id": "opt-b",
+        "text": "Quien termina primero, que levanta la mano."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quien terminó primero, que levante la mano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

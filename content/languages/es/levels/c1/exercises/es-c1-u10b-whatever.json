@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-whatever",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "„Zrób, cokolwiek ci powie lekarka.” (jeszcze jej nie widział)",
+  "explanation": "Przyszłość, nieznane.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Haz lo que te diga la médica."
+      },
+      {
+        "id": "opt-b",
+        "text": "Haz lo que te dice la médica."
+      },
+      {
+        "id": "opt-c",
+        "text": "Haz lo que te dijo la médica."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-translate-anyone",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 680,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 68,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz po hiszpańsku z poder i pasarle: To się może zdarzyć każdemu.",
+  "explanation": "Przyimek a + cualquiera.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Puede pasarle a cualquiera.",
+      "Eso puede pasarle a cualquiera.",
+      "Le puede pasar a cualquiera.",
+      "Eso le puede pasar a cualquiera.",
+      "Esto puede pasarle a cualquiera.",
+      "Esto le puede pasar a cualquiera."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-culture-lady",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Ogłoszenie: co sąsiadka z szóstego wysłała oszustowi?",
+  "explanation": "Dopisek ołówkiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przepis kulinarny"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pieniądze"
+      },
+      {
+        "id": "opt-c",
+        "text": "Swoje hasło"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

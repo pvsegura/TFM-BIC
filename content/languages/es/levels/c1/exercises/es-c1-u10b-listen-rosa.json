@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-listen-rosa",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czym, według Rosy, oszust różni się od jej syna?",
+  "explanation": "Con más educación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pisze grzeczniej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pisze z błędami."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pisze za długo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

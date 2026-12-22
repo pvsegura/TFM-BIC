@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-sound-beats",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Które słowa są mocne w sean cuales sean?",
+  "explanation": "Rytm powtórzenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pierwsze i ostatnie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko środkowe"
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszystkie jednakowo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

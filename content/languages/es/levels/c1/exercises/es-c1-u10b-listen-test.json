@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-listen-test",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co Carlos pyta oszusta?",
+  "explanation": "Algo que solo sepa Pablo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O imię rybki"
+      },
+      {
+        "id": "opt-b",
+        "text": "O numer konta"
+      },
+      {
+        "id": "opt-c",
+        "text": "O datę urodzenia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

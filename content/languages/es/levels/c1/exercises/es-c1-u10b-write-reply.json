@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-write-reply",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 72,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Dostałeś wiadomość „Hola, mamá / papá, es mi número nuevo”, choć nie masz dzieci. Napisz zabawną odpowiedź, w której niczego nie zdradzasz i nie wysyłasz pieniędzy.",
+  "explanation": "Sprawdź: ironia bez obrażania, brak danych osobowych, co najmniej jedno zdanie z subjuntivo.",
+  "configuration": {
+    "modelAnswer": "¡Hijo mío, qué alegría! No sabía que existías. Llevo cincuenta años sin noticias tuyas y me escribes para pedirme dinero: se nota que eres de la familia. Sea cual sea tu problema, la respuesta de una madre es siempre la misma: come bien y abrígate. El dinero no te lo mando, pero quien quiera ser mi hijo tiene que venir a fregar los platos el domingo. Trae pan. Besos, mamá",
+    "checklist": ["ironia", "ostrożność", "poprawność"],
+    "minWords": 40,
+    "maxWords": 110
+  }
+}

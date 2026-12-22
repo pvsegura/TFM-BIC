@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-gap-cualquier",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: cualquier albo cualquiera.",
+  "explanation": "Spójrz, czy obok stoi rzeczownik.",
+  "configuration": {
+    "text": "En ___ bar te lo dirán. Era un martes ___. ___ puede equivocarse.",
+    "gaps": [
+      {
+        "accepted": ["cualquier"]
+      },
+      {
+        "accepted": ["cualquiera"]
+      },
+      {
+        "accepted": ["Cualquiera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

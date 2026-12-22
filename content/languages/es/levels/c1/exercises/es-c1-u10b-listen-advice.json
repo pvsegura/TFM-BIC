@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10b-listen-advice",
+  "lessonId": "es-c1-unit-10-scam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co radzi Ola?",
+  "explanation": "Bloquéalo y avisa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zablokować numer i ostrzec innych rodziców."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wysłać połowę pieniędzy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Umówić się z oszustem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
