@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-to-precisamente",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Powiedz przez przeczenie z precisamente: El examen fue difícil. (użyj przymiotnika fácil)",
+  "explanation": "No + ser + precisamente.",
+  "configuration": {
+    "acceptedAnswers": [
+      "El examen no fue precisamente fácil.",
+      "El examen no fue fácil precisamente."
+    ],
+    "caseSensitive": false
+  }
+}

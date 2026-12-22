@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-ni-que-meaning",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Co wynika z ¡Ni que tuviera quince años!?",
+  "explanation": "Jakby…, a przecież nie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ta osoba nie ma piętnastu lat."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ta osoba ma piętnaście lat."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wiadomo, ile ta osoba ma lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

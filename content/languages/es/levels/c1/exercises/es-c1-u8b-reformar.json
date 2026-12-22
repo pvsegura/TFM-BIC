@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-reformar",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "W ogłoszeniu jest: piso a reformar. Czego się spodziewasz?",
+  "explanation": "Język ogłoszeń.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mieszkania do remontu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mieszkania zaraz po remoncie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Mieszkania w nowym bloku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

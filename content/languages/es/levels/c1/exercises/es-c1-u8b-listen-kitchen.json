@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-listen-kitchen",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest kuchnia, którą Carlos nazywa „pałacem”?",
+  "explanation": "Contando la nevera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bardzo mała."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ogromna i elegancka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nowa, ale ciemna."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

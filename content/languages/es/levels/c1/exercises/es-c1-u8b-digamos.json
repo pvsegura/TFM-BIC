@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-digamos",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Tylko po przeczeniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El hotel no estaba muy limpio que digamos."
+      },
+      {
+        "id": "opt-b",
+        "text": "El hotel estaba muy sucio que digamos."
+      },
+      {
+        "id": "opt-c",
+        "text": "El hotel que digamos no limpio estaba muy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

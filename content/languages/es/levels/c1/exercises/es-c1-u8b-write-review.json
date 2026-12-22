@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-write-review",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 71,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz ironiczną, ale uprzejmą opinię o hotelu, który nie był taki jak w ogłoszeniu. Użyj menudo albo vaya, no… que digamos, para variar i ni que + subjuntivo. Zakończ jednym szczerym plusem.",
+  "explanation": "Sprawdź: zgoda menudo, tryb po ni que, przeczenie przy que digamos, żartujesz z rzeczy, a nie z ludzi.",
+  "configuration": {
+    "modelAnswer": "«Hotel tranquilo con vistas al mar». ¡Menudas vistas! Si te subes a una silla, ves un trozo azul entre dos edificios. Tranquilo no es muy tranquilo que digamos: debajo hay una discoteca. El ascensor no funcionaba, para variar. Y por una botella de agua nos cobraron seis euros. ¡Ni que fuera champán! Eso sí, la señora del desayuno nos hizo la mejor tortilla del viaje. Solo por ella, volveríamos.",
+    "checklist": ["cztery znaki ironii", "tryb", "uprzejmość"],
+    "minWords": 45,
+    "maxWords": 110
+  }
+}

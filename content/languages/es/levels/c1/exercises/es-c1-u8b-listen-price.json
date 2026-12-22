@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-listen-price",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Carlos sądzi o cenie?",
+  "explanation": "¡Ni que tuviera vistas al mar!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że jest zdecydowanie za wysoka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że to okazja."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że jest normalna jak na widok na morze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

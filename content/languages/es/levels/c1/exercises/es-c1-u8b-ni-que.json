@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-ni-que",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Kolega wydaje na kolację 200 euro. Jak komentujesz?",
+  "explanation": "Subjuntivo jak po como si.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Ni que fuera rico!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Ni que es rico!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Ni que sea rico!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

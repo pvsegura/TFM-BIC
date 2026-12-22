@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-variar",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Ha perdido las llaves, para variar. Co to znaczy?",
+  "explanation": "Ironia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ciągle je gubi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zgubił je pierwszy raz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zgubił inne klucze niż zwykle."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

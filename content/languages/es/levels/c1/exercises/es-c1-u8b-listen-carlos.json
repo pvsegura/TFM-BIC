@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-listen-carlos",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: z czego Ola żartuje, mówiąc „ty tak lubisz windy”?",
+  "explanation": "Przypomnij sobie awarię prądu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z tego, że Carlos kiedyś w windzie utknął."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z tego, że Carlos naprawia windy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z tego, że Carlos nigdy nie chodzi po schodach."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

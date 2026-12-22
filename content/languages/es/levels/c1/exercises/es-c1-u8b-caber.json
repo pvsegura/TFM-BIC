@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-caber",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "„Nie mieszczę się w tych spodniach.” Co wybierasz?",
+  "explanation": "Caber, 1. osoba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No quepo en estos pantalones."
+      },
+      {
+        "id": "opt-b",
+        "text": "No cabo en estos pantalones."
+      },
+      {
+        "id": "opt-c",
+        "text": "No cabe en estos pantalones yo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

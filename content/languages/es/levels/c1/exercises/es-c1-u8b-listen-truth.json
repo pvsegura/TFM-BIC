@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u8b-listen-truth",
+  "lessonId": "es-c1-unit-8-irony",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola naprawdę myśli o mieszkaniu?",
+  "explanation": "Ostatnie pytanie Oli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spodobało jej się i chce negocjować."
+      },
+      {
+        "id": "opt-b",
+        "text": "Uważa je za norę i szuka dalej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Chce je pokazać Amparo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
