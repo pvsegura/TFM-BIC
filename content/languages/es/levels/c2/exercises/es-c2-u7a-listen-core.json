@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-listen-core",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaka jest myśl przewodnia Nurii?",
+  "explanation": "Ni un solo día.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zawsze można było na nich liczyć."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ich chleb jest najtańszy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wojna zniszczyła piekarnię."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

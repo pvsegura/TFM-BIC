@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-listen-flour",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co stanie się z historią o mące?",
+  "explanation": "Una frase.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skróci się do jednego zdania"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zajmie cztery strony"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zniknie całkowicie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

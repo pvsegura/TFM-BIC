@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-match-stage",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Połącz wyrażenie z sytuacją.",
+  "explanation": "Przy mikrofonie.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "tomar la palabra",
+        "right": "zaczynasz mówić"
+      },
+      {
+        "left": "ceder la palabra",
+        "right": "teraz mówi ktoś inny"
+      },
+      {
+        "left": "quedarse en blanco",
+        "right": "zapominasz wszystkiego"
+      },
+      {
+        "left": "ir al grano",
+        "right": "pomijasz wstępy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-sound-three",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak brzmi trójka?",
+  "explanation": "Lądowanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dwa razy w górę, na końcu w dół"
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzy razy w dół"
+      },
+      {
+        "id": "opt-c",
+        "text": "Raz w dół, dwa razy w górę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

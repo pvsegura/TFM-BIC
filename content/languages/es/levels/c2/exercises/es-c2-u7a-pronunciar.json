@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-pronunciar",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "La ministra ___ un discurso breve.",
+  "explanation": "Nie „robić”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pronunció"
+      },
+      {
+        "id": "opt-b",
+        "text": "hizo de"
+      },
+      {
+        "id": "opt-c",
+        "text": "contó"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-gap-subj",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw subjuntivo: quedar, bastar, servir.",
+  "explanation": "Zgoda z podmiotem.",
+  "configuration": {
+    "text": "___ claro que el mérito es del equipo. ___ un dato: cien años. ___ este premio de recuerdo.",
+    "gaps": [
+      {
+        "accepted": ["Quede"]
+      },
+      {
+        "accepted": ["Baste"]
+      },
+      {
+        "accepted": ["Sirva"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

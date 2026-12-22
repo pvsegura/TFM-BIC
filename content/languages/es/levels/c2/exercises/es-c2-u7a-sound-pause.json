@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-sound-pause",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Co daje pauza PRZED ważnym słowem?",
+  "explanation": "Przed i po to nie to samo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Budzi ciekawość"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pozwala mu wybrzmieć"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kończy mowę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

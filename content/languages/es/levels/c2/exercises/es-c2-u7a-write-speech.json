@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-write-speech",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 35,
+    "phase": "express",
+    "lines": 13
+  },
+  "prompt": "Napisz przemówienie na pożegnanie nauczyciela, sąsiada albo kolegi (około minuty mówienia). Cztery części, scena na początku i powrót do niej na końcu, jedna trójka, jedno uroczyste subjuntivo.",
+  "explanation": "Sprawdź: krótkie zdania, konkret zamiast pojęć, przygotowane ostatnie zdanie.",
+  "configuration": {
+    "modelAnswer": "Compañeros: el primer día, don Julián me suspendió. Me devolvió el examen con una sola palabra en rojo: «Mírame». Yo había escrito dos páginas sin levantar la cabeza. // Durante treinta años ha hecho eso con todos. Con los que gritaban, con los que callaban y con los que ya habían decidido marcharse. No enseñaba física. Enseñaba a levantar la cabeza. // Hoy sabemos que un buen profesor se nota tarde, cuando ya no está en clase. Sirvan estas palabras de agradecimiento, aunque lleguen con veinte años de retraso. // Don Julián, aquí tiene mi examen. Esta vez no he escrito nada. Míreme.",
+    "checklist": ["budowa", "rytm", "końcówka"],
+    "minWords": 70,
+    "maxWords": 180
+  }
+}

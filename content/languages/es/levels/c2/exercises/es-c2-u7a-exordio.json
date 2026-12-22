@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-exordio",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Do czego służy exordio?",
+  "explanation": "Pierwsza minuta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zdobywa uwagę i życzliwość"
+      },
+      {
+        "id": "opt-b",
+        "text": "Odpiera zarzuty"
+      },
+      {
+        "id": "opt-c",
+        "text": "Streszcza wnioski"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

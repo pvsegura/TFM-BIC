@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-vaya",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "___ por delante que no soy experta.",
+  "explanation": "Uroczysty wstęp.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vaya"
+      },
+      {
+        "id": "opt-b",
+        "text": "Va"
+      },
+      {
+        "id": "opt-c",
+        "text": "Vayan"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-gap-prep",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw przyimki.",
+  "explanation": "Stałe połączenia.",
+  "configuration": {
+    "text": "Sirvan estas flores ___ homenaje ___ mi maestra. No quisiera terminar ___ nombrarla.",
+    "gaps": [
+      {
+        "accepted": ["de"]
+      },
+      {
+        "accepted": ["a"]
+      },
+      {
+        "accepted": ["sin"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

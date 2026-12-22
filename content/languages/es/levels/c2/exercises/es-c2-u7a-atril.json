@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-atril",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Dejó sus papeles en el atril. Gdzie?",
+  "explanation": "Mebel mówcy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na pulpicie"
+      },
+      {
+        "id": "opt-b",
+        "text": "W szatni"
+      },
+      {
+        "id": "opt-c",
+        "text": "W teczce"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

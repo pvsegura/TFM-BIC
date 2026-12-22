@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-publico",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "El público ___ en silencio.",
+  "explanation": "Liczba pojedyncza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "escuchaba"
+      },
+      {
+        "id": "opt-b",
+        "text": "escuchaban"
+      },
+      {
+        "id": "opt-c",
+        "text": "escuchábamos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

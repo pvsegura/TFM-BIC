@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-listen-start",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kim była pierwsza klientka?",
+  "explanation": "Esto está crudo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przyszłą żoną dziadka"
+      },
+      {
+        "id": "opt-b",
+        "text": "Konkurentką z naprzeciwka"
+      },
+      {
+        "id": "opt-c",
+        "text": "Burmistrzynią"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

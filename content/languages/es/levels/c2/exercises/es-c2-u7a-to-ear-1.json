@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-to-ear-1",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Zapisz dla ucha, w stronie czynnej: La escuela fue construida por mis padres.",
+  "explanation": "Kto działa?",
+  "configuration": {
+    "acceptedAnswers": ["Mis padres construyeron la escuela."],
+    "caseSensitive": false
+  }
+}

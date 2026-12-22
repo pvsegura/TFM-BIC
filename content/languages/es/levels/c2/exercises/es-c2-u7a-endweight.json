@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-endweight",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie kończy się najmocniejszym słowem?",
+  "explanation": "Ostatnie zostaje w uchu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuando no quedaba nada, quedaba ella."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ella quedaba cuando no quedaba nada, por ejemplo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quedaba ella, cuando no quedaba nada, digamos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

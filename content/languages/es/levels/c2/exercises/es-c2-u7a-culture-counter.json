@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-culture-counter",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Przemówienie: dlaczego nagroda stanie na ladzie?",
+  "explanation": "Donde ha pasado todo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo tam toczyło się życie piekarni"
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo ściana jest krzywa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo jest na sprzedaż"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

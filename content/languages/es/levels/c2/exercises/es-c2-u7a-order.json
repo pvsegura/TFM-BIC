@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-order",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Gdzie ukryć najsłabszy argument?",
+  "explanation": "Rada retorów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W środku"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na samym początku"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na samym końcu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

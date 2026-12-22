@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-conste",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "___ que avisé a tiempo.",
+  "explanation": "Zaznaczam dla porządku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Conste"
+      },
+      {
+        "id": "opt-b",
+        "text": "Consta"
+      },
+      {
+        "id": "opt-c",
+        "text": "Consten"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

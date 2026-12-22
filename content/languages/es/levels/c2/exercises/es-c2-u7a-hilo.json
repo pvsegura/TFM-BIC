@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u7a-hilo",
+  "lessonId": "es-c2-unit-7-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Le falta un hilo conductor. Czego brakuje mowie?",
+  "explanation": "Nitka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Myśli przewodniej"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mikrofonu"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zakończenia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
