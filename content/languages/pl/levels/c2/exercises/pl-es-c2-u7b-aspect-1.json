@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-aspect-1",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Godzinę mnie ___, ale nie zmieniłem zdania.",
+  "explanation": "Intento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "przekonywał"
+      },
+      {
+        "id": "opt-b",
+        "text": "przekonał"
+      },
+      {
+        "id": "opt-c",
+        "text": "przekona"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

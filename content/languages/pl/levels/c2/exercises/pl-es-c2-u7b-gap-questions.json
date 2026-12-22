@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-gap-questions",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: czyż, od kiedy, jak długo.",
+  "explanation": "Preguntas que no preguntan.",
+  "configuration": {
+    "text": "___ jeszcze będziemy milczeć? ___ uprzejmość jest słabością? ___ nie stać nas na więcej?",
+    "gaps": [
+      {
+        "accepted": ["Jak długo"]
+      },
+      {
+        "accepted": ["Od kiedy"]
+      },
+      {
+        "accepted": ["Czyż"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

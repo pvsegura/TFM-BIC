@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-lecz",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Nie prosimy o pieniądze, ___ o czas.",
+  "explanation": "Solemne, tras negación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "lecz"
+      },
+      {
+        "id": "opt-b",
+        "text": "albo"
+      },
+      {
+        "id": "opt-c",
+        "text": "więc"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

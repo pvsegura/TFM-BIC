@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-gap-concede",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa: owszem, właśnie.",
+  "explanation": "Cede y devuelve.",
+  "configuration": {
+    "text": "___, jesteśmy mali. Ale ___ dlatego znamy tu każdego.",
+    "gaps": [
+      {
+        "accepted": ["Owszem"]
+      },
+      {
+        "accepted": ["właśnie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

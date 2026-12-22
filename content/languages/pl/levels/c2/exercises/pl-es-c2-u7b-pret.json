@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-pret",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es una preterición?",
+  "explanation": "Dice que no dice.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie wspomnę nawet o twoim spóźnieniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie wiem nic o twoim spóźnieniu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nikt nie mówił o twoim spóźnieniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-listen-credit",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué secreto conoce Kasia?",
+  "explanation": "Na zeszyt.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El dueño comía allí fiado"
+      },
+      {
+        "id": "opt-b",
+        "text": "La señora Halinka debe dinero"
+      },
+      {
+        "id": "opt-c",
+        "text": "Asia robó un cuaderno"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

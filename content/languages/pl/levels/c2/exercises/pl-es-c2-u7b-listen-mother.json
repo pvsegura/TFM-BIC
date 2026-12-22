@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-listen-mother",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué descubren sobre la madre del dueño?",
+  "explanation": "Przy oknie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Come en el bar todos los días"
+      },
+      {
+        "id": "opt-b",
+        "text": "Quiere abrir el salón canino"
+      },
+      {
+        "id": "opt-c",
+        "text": "Trabaja en la cocina"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

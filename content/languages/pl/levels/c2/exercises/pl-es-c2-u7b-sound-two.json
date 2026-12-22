@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-sound-two",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "En Nie o zysk, lecz o ludzi, ¿qué dos palabras llevan el golpe?",
+  "explanation": "La antítesis.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "zysk y ludzi"
+      },
+      {
+        "id": "opt-b",
+        "text": "nie y lecz"
+      },
+      {
+        "id": "opt-c",
+        "text": "o y o"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

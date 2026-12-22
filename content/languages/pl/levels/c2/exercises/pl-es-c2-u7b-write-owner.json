@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-write-owner",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 72,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Eres Robert, el dueño. Contesta en polaco después de comer con tu madre: concede dos puntos, usa una preterición con humor y propón un trato concreto.",
+  "explanation": "Comprueba: tono personal, przyznać rację, propuesta con cifras o fechas.",
+  "configuration": {
+    "modelAnswer": "Szanowni Państwo, byłem, zjadłem, przegrałem. Przyznaję rację w dwóch sprawach: zupa jest lepsza niż kiedyś, a moja mama rzeczywiście mówi o mnie wszystkim. Nie będę wspominać, co mówi o moich fryzurach. Nie jestem jednak instytucją charytatywną i kamienica wymaga nowego dachu. Proponuję umowę na pięć lat, z czynszem niższym o jedną trzecią. W zamian proszę o dwie rzeczy: naleśniki dla mamy i mój zeszyt. Chciałbym go wreszcie zapłacić. Salon dla psów otworzę obok. Psy też będą miały gdzie poczekać. Robert",
+    "checklist": ["concesión", "humor", "propuesta"],
+    "minWords": 50,
+    "maxWords": 140
+  }
+}

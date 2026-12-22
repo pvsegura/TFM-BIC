@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-odwolac",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Mówca odwołał się ___.",
+  "explanation": "Genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "do naszej pamięci"
+      },
+      {
+        "id": "opt-b",
+        "text": "na naszą pamięć"
+      },
+      {
+        "id": "opt-c",
+        "text": "o naszej pamięci"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-listen-shout",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha conseguido Zbyszek en tres años de gritos?",
+  "explanation": "Nie. Ale…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cansar al dueño"
+      },
+      {
+        "id": "opt-b",
+        "text": "Convencerlo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que baje el alquiler"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

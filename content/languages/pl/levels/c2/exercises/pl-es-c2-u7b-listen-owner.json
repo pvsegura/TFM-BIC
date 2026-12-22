@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7b-listen-owner",
+  "lessonId": "pl-es-c2-unit-7-persuasion",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué tiene razón el dueño?",
+  "explanation": "Grosze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El bar da muy poco dinero."
+      },
+      {
+        "id": "opt-b",
+        "text": "La comida es mala."
+      },
+      {
+        "id": "opt-c",
+        "text": "No va nadie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
