@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r13-mood",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Wstaw haber w odpowiedniej formie.",
+  "explanation": "Zaprzeczasz istnieniu.",
+  "configuration": {
+    "text": "No hay actor que me ___ emocionado tanto.",
+    "gaps": [
+      {
+        "accepted": ["haya"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r13-set",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 77,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 1–3. Uzupełnij hiszpańskie obrazy.",
+  "explanation": "Nie tłumacz dosłownie.",
+  "configuration": {
+    "text": "Llueve a ___ y tengo un hambre de ___. Está más claro que el ___: pedimos una pizza.",
+    "gaps": [
+      {
+        "accepted": ["cántaros"]
+      },
+      {
+        "accepted": ["lobo"]
+      },
+      {
+        "accepted": ["agua"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
