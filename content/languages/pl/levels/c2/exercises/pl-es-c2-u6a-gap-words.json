@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-gap-words",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con nawet, wreszcie, znowu.",
+  "explanation": "Cada una cuela algo.",
+  "configuration": {
+    "text": "___ jesteś, czekam od godziny! ___ zapomniałeś zegarka, jak wczoraj? ___ pies stracił cierpliwość.",
+    "gaps": [
+      {
+        "accepted": ["Wreszcie"]
+      },
+      {
+        "accepted": ["Znowu"]
+      },
+      {
+        "accepted": ["Nawet"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

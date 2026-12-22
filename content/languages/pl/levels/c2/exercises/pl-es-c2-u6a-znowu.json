@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-znowu",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Winda znowu nie działa. ¿Qué sabemos?",
+  "explanation": "Presuposición.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que ya había fallado antes"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que es la primera avería"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que la están arreglando"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

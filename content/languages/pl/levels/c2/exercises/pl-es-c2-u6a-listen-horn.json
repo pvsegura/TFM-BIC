@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-listen-horn",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué significa la alusión al cuerno de oro?",
+  "explanation": "Czapka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una oportunidad desperdiciada"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un premio de la empresa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una voz demasiado alta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

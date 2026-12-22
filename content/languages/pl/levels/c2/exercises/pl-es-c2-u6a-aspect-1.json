@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-aspect-1",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "—Naprawiłeś kran? —Naprawiałem. ¿Qué pasa con el grifo?",
+  "explanation": "El aspecto confiesa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Seguramente sigue goteando"
+      },
+      {
+        "id": "opt-b",
+        "text": "Está perfecto"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nunca se estropeó"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

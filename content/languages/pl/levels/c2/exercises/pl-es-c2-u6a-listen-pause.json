@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-listen-pause",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué pregunta la profesora por la pausa?",
+  "explanation": "O, „ciekawe”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque la pausa convierte el elogio en duda"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque corrige la pronunciación"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque la directora es tartamuda"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

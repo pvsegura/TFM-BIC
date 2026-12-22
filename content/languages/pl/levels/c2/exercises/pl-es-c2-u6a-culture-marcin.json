@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-culture-marcin",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Nota: ¿a quién va dirigida?",
+  "explanation": "„Do nikogo konkretnego”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A Marcin, de contabilidad"
+      },
+      {
+        "id": "opt-b",
+        "text": "A nadie, como dice"
+      },
+      {
+        "id": "opt-c",
+        "text": "Al departamento jurídico"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

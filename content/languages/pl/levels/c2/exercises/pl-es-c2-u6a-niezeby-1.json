@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-niezeby-1",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "(una mujer) Nie ___ zazdrosna, ale kim ona jest?",
+  "explanation": "Persona + forma en -ł.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "żebym była"
+      },
+      {
+        "id": "opt-b",
+        "text": "żebym jestem"
+      },
+      {
+        "id": "opt-c",
+        "text": "że bym być"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

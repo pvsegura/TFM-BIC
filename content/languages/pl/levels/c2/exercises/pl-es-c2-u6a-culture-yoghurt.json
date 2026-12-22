@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-culture-yoghurt",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Nota: ¿qué le ha pasado al yogur?",
+  "explanation": "Wyruszył w podróż.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Alguien se lo ha comido"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha caducado"
+      },
+      {
+        "id": "opt-c",
+        "text": "Dorota se lo ha llevado de viaje"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

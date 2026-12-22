@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-pic",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Do mnie pijesz? ¿Qué pregunta?",
+  "explanation": "No hay vasos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si la indirecta va por él"
+      },
+      {
+        "id": "opt-b",
+        "text": "Si brindan por él"
+      },
+      {
+        "id": "opt-c",
+        "text": "Si le invitan a beber"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

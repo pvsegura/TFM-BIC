@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-sound-pause",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué versión es un elogio sincero?",
+  "explanation": "Pausa y tono.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ciekawe! (vivo, sin pausa)"
+      },
+      {
+        "id": "opt-b",
+        "text": "To jest… ciekawe. (plano)"
+      },
+      {
+        "id": "opt-c",
+        "text": "No… ciekawe. (cae)"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

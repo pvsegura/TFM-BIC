@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-listen-hope",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hay de bueno en jak na pierwszy raz?",
+  "explanation": "Przewiduje drugi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que habrá otra ocasión"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que nadie la superó"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que fue corta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

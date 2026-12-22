@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u6a-proverb",
+  "lessonId": "pl-es-c2-unit-6-implied",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Uderz w stół, a ___ się odezwą.",
+  "explanation": "Quien se pica…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "nożyce"
+      },
+      {
+        "id": "opt-b",
+        "text": "talerze"
+      },
+      {
+        "id": "opt-c",
+        "text": "sąsiedzi"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
