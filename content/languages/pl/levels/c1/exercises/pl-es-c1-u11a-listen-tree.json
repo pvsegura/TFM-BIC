@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11a-listen-tree",
+  "lessonId": "pl-es-c1-unit-11-garden",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué el señor Zbyszek defiende el árbol?",
+  "explanation": "Mój ojciec.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo plantó su padre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Da muchas manzanas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vale mucho dinero."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

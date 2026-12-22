@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11a-listen-topic",
+  "lessonId": "pl-es-c1-unit-11-garden",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué se decide en la reunión?",
+  "explanation": "Jeden temat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Qué hacer con el patio"
+      },
+      {
+        "id": "opt-b",
+        "text": "Quién limpia la escalera"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cuánto cuesta el ascensor"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11a-jesli",
+  "lessonId": "pl-es-c1-unit-11-garden",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "___ jutro będzie padać, zostaniemy w domu. (nadie lo sabe aún)",
+  "explanation": "Hipótesis.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli"
+      },
+      {
+        "id": "opt-b",
+        "text": "Skoro"
+      },
+      {
+        "id": "opt-c",
+        "text": "Otóż"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

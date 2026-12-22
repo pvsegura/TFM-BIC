@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11a-for",
+  "lessonId": "pl-es-c1-unit-11-garden",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "«Estoy a favor del jardín.» ¿Qué eliges?",
+  "explanation": "Za + instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem za ogrodem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem za ogród."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem przed ogrodem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

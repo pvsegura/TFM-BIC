@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11a-against",
+  "lessonId": "pl-es-c1-unit-11-garden",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Jestem przeciwko temu pomysłowi. ¿Qué piensa?",
+  "explanation": "Con dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Está en contra de la idea."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está a favor de la idea."
+      },
+      {
+        "id": "opt-c",
+        "text": "No conoce la idea."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
