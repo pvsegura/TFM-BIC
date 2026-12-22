@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-door",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "En una puerta pone Wstęp wzbroniony. ¿Qué significa?",
+  "explanation": "No es un texto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prohibida la entrada"
+      },
+      {
+        "id": "opt-b",
+        "text": "Falta la introducción"
+      },
+      {
+        "id": "opt-c",
+        "text": "Empuje la puerta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

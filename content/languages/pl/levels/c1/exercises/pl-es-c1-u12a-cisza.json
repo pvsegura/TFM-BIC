@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-cisza",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "De noche, en el bosque, no se oye nada. ¿Qué hay?",
+  "explanation": "Ausencia de ruido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cisza"
+      },
+      {
+        "id": "opt-b",
+        "text": "milczenie"
+      },
+      {
+        "id": "opt-c",
+        "text": "przemilczenie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

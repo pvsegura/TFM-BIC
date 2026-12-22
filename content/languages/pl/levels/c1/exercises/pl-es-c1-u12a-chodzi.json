@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-chodzi",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "«En cuanto a la gramática, no hay errores.» ¿Qué eliges?",
+  "explanation": "O + acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jeśli chodzi o gramatykę, nie ma błędów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jeśli chodzi o gramatyce, nie ma błędów."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jeśli chodzi gramatyka, nie ma błędów."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

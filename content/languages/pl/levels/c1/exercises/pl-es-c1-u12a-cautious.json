@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-cautious",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase encaja mejor en un ensayo?",
+  "explanation": "Con medida.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Młodzi ludzie na ogół czytają w telefonie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żaden młody człowiek nigdy nie czyta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wszyscy młodzi są tacy sami."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

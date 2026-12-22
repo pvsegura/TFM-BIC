@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-listen-intro",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: según el profesor, ¿cuándo se escribe la introducción?",
+  "explanation": "Jak wszyscy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al final"
+      },
+      {
+        "id": "opt-b",
+        "text": "Al principio"
+      },
+      {
+        "id": "opt-c",
+        "text": "El día del examen"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

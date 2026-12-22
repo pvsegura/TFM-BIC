@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-culture-reporter",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Quién es famoso por sus reportajes literarios?",
+  "explanation": "Reportero polaco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ryszard Kapuściński"
+      },
+      {
+        "id": "opt-b",
+        "text": "Fryderyk Chopin"
+      },
+      {
+        "id": "opt-c",
+        "text": "Robert Lewandowski"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

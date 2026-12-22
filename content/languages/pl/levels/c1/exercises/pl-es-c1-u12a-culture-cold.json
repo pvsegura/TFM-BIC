@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-culture-cold",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Ensayo de Lucía: ¿cómo se reconoce el silencio frío?",
+  "explanation": "Herbata.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nadie ofrece té."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nadie apaga la tele."
+      },
+      {
+        "id": "opt-c",
+        "text": "Todos miran el reloj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

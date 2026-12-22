@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-match-vocab",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "matching",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Une cada palabra con su traducción.",
+  "explanation": "Las partes y las fases de un texto.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "wstęp",
+        "right": "introducción"
+      },
+      {
+        "left": "rozwinięcie",
+        "right": "desarrollo"
+      },
+      {
+        "left": "akapit",
+        "right": "párrafo"
+      },
+      {
+        "left": "brudnopis",
+        "right": "borrador"
+      }
+    ]
+  }
+}

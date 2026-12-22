@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u12a-order-paragraph",
+  "lessonId": "pl-es-c1-unit-12-essay",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ordena el párrafo: idea, ejemplo, conclusión, matiz.",
+  "explanation": "Jednak anuncia el matiz.",
+  "configuration": {
+    "items": [
+      "Czytanie na głos poprawia tekst.",
+      "Wczoraj znalazłam w ten sposób trzy błędy.",
+      "Ucho zatem widzi więcej niż oko.",
+      "Lepiej jednak nie robić tego w tramwaju."
+    ],
+    "joiner": " "
+  }
+}
