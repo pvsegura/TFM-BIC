@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r46-ear",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Wstaw ghostear (ella, indefinido) i stalkear (tú, rozkaz przeczący).",
+  "explanation": "Regularnie.",
+  "configuration": {
+    "text": "Me ___ en enero. Y tú no me ___ más las fotos.",
+    "gaps": [
+      {
+        "accepted": ["ghosteó"]
+      },
+      {
+        "accepted": ["stalkees"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r46-nopor",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 4–6. Obal uprzedzenie: hablar (bezokolicznik), saber (subjuntivo).",
+  "explanation": "Fałszywy wniosek.",
+  "configuration": {
+    "text": "No por ___ deprisa se piensa menos. Que tenga acento no significa que ___ menos.",
+    "gaps": [
+      {
+        "accepted": ["hablar"]
+      },
+      {
+        "accepted": ["sepa"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
