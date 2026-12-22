@@ -197,6 +197,35 @@ unidades 3, 6, 9 y 12, tarea final en 12A y examen en 12B. Ids y `order` como en
 | 11   | Mediación y traducción     | PL↔ES                                                 |
 | 12   | Proyecto final y examen C2 | Integración                                           |
 
+Desglose por lección (2026-12-22; se puede ajustar al escribir cada unidad):
+
+| Lección | es (para polacos)                                                           | pl-es (para hispanohablantes)                  |
+| ------- | --------------------------------------------------------------------------- | ---------------------------------------------- |
+| 1A      | Quién cuenta: narradores, estilo indirecto libre                            | Narradores, mowa pozornie zależna              |
+| 1B      | Figuras: metáfora, símil, hipérbole, personificación                        | Przenośnia, porównanie, związki frazeologiczne |
+| 2A      | Reseñar una película: valorar con matices                                   | Recenzja filmu: ocenić z niuansem              |
+| 2B      | Tiempos con efecto: -ra con valor de pluscuamperfecto, imperfecto narrativo | Szyk zdania i tempo narracji                   |
+| 3A      | Voseo y español del Río de la Plata                                         | Na dwór / na pole: Małopolska y Mazowsze       |
+| 3B      | México y el Caribe: léxico y cortesía                                       | Śląsk: godka y léxico                          |
+| 4A      | Andalucía y Canarias: rasgos y prejuicios                                   | Poznań y Podhale                               |
+| 4B      | Contacto con otras lenguas; norma y uso                                     | Norma, uso y préstamos                         |
+| 5A      | Habla rápida: reducciones y marcadores                                      | Mowa szybka: skróty i partykuły                |
+| 5B      | Jerga y generaciones                                                        | Slang i pokolenia                              |
+| 6A      | Implícitos: lo que se dice sin decir                                        | Niedopowiedzenia i aluzje                      |
+| 6B      | Cortesía, descortesía y silencios                                           | Grzeczność, formy adresatywne                  |
+| 7A      | Un discurso: estructura y ritmo                                             | Przemówienie: budowa i rytm                    |
+| 7B      | Persuadir: figuras de repetición, preguntas retóricas                       | Perswazja: powtórzenie, pytanie retoryczne     |
+| 8A      | Debate formal: turnos y réplicas                                            | Debata oksfordzka                              |
+| 8B      | Detectar falacias y manipulación                                            | Błędy logiczne i manipulacja                   |
+| 9A      | Informe: claridad y síntesis                                                | Raport: jasność i synteza                      |
+| 9B      | Reseña de un libro                                                          | Recenzja książki                               |
+| 10A     | Columna de opinión con voz propia                                           | Felieton                                       |
+| 10B     | Un mismo hecho en cinco registros                                           | Jedno zdarzenie w pięciu rejestrach            |
+| 11A     | Mediación oral PL→ES                                                        | Mediación oral ES→PL                           |
+| 11B     | Traducir lo intraducible                                                    | Tłumaczenie nieprzetłumaczalnego               |
+| 12A     | Proyecto final                                                              | Proyecto final                                 |
+| 12B     | Examen C2 y repaso 10–12                                                    | Examen C2 y repaso 10–12                       |
+
 ## Vídeos de las lecciones — pendientes
 
 Los cursos es y pl-es no tienen vídeos (2026-12-20). Voz: **Piper en local** (gratis), nunca una API de pago

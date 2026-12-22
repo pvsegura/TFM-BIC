@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-cuentos",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "No me vengas con cuentos. Kiedy to mówisz?",
+  "explanation": "Nie o literaturze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdy nie wierzysz w czyjąś wymówkę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdy dziecko prosi o bajkę"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdy oddajesz książkę do biblioteki"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

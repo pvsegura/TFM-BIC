@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-monologue",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Cerró la puerta. ¿Qué he hecho? ¿Por qué no me callo nunca? Co to za technika?",
+  "explanation": "Pierwsza osoba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "monolog wewnętrzny"
+      },
+      {
+        "id": "opt-b",
+        "text": "estilo indirecto"
+      },
+      {
+        "id": "opt-c",
+        "text": "estilo indirecto libre"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

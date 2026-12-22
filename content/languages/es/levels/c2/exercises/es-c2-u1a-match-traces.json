@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-match-traces",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Połącz ślad w tekście z tym, do kogo należy.",
+  "explanation": "Dwa głosy w jednym zdaniu.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "trzecia osoba",
+        "right": "narrator"
+      },
+      {
+        "left": "potoczne pues",
+        "right": "postać"
+      },
+      {
+        "left": "que i cudzysłów",
+        "right": "żaden z nich, znikają"
+      },
+      {
+        "left": "wiedza o przyszłości",
+        "right": "narrator wszechwiedzący"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-gap-shift",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Przekształć myśli w indirecto libre. Myśl: „¿Dónde está mi paraguas? Lo dejé aquí. Mañana compraré otro”.",
+  "explanation": "Imperfecto, pluscuamperfecto, condicional.",
+  "configuration": {
+    "text": "Miró a su alrededor. ¿Dónde ___ su paraguas? Lo ___ ___ aquí. Mañana ___ otro.",
+    "gaps": [
+      {
+        "accepted": ["estaba"]
+      },
+      {
+        "accepted": ["había"]
+      },
+      {
+        "accepted": ["dejado"]
+      },
+      {
+        "accepted": ["compraría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-order",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Myśl: „¡Que venga él!”. W indirecto libre: ___",
+  "explanation": "Rozkaz też się cofa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Que viniera él!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Que venía él!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Que vendrá él!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

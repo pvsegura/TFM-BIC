@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-personaje",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "O bohaterce powieści: Anna es ___.",
+  "explanation": "Stały rodzaj gramatyczny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "un personaje inolvidable"
+      },
+      {
+        "id": "opt-b",
+        "text": "una personaje inolvidable"
+      },
+      {
+        "id": "opt-c",
+        "text": "una personaja inolvidable"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

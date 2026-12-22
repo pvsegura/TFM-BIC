@@ -61,7 +61,7 @@ describe("the shipped content catalog", () => {
     });
   });
 
-  it("registers Spanish as the active course: A1 and A2 available, B1-C1 planned", () => {
+  it("registers Spanish as the active course: A1 and A2 available, B1-C2 planned", () => {
     expect(catalog.languages.find((l) => l.code === ES)).toEqual({
       code: "es",
       name: "Spanish",
@@ -79,6 +79,7 @@ describe("the shipped content catalog", () => {
       b1: "planned",
       b2: "planned",
       c1: "planned",
+      c2: "planned",
     });
   });
 
@@ -167,7 +168,7 @@ describe("the shipped content through the real use cases", () => {
     expect(languages.map((l) => l.code).sort()).toEqual(["es", "pl"]);
   });
 
-  it("offers Spanish A1 and A2 as selectable and B1-C1 as planned", async () => {
+  it("offers Spanish A1 and A2 as selectable and B1-C2 as planned", async () => {
     const { levels } = await new ListLanguageLevelsUseCase(repository).execute({ languageId: ES });
 
     expect(levels.filter((l) => l.status === "available").map((l) => l.id)).toEqual(["a1", "a2"]);
@@ -175,6 +176,7 @@ describe("the shipped content through the real use cases", () => {
       "b1",
       "b2",
       "c1",
+      "c2",
     ]);
   });
 

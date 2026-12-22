@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-write-unreliable",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 36,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Daj głos niewiarygodnemu narratorowi: w pierwszej osobie zapewnia, że jest kimś (cierpliwym, skromnym, odważnym), a fakty mówią co innego.",
+  "explanation": "Sprawdź: narrator nie wie, że się zdradza; co najmniej trzy fakty przeczą słowom; żadnego komentarza od autora.",
+  "configuration": {
+    "modelAnswer": "Si algo me define, es la paciencia. Ayer, sin ir más lejos, esperé en la cola del banco casi cuatro minutos. Solo suspiré once veces, y muy bajito. A la anciana de delante le expliqué con cariño que las monedas ya se inventaron contadas. No me lo agradeció, pero yo no guardo rencor: apunté su nombre y ya está. Luego el cajero me pidió que bajara la voz. ¡A mí, que nunca la levanto! Por suerte, el guardia fue muy amable y me acompañó hasta la calle.",
+    "checklist": ["głos narratora", "ironia", "poprawność"],
+    "minWords": 55,
+    "maxWords": 150
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-listen-voice",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: do kogo według profesor Vidal należy pues mañana?",
+  "explanation": "Głos się wślizgnął.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do Amelii"
+      },
+      {
+        "id": "opt-b",
+        "text": "Do narratora"
+      },
+      {
+        "id": "opt-c",
+        "text": "Do czytelnika"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

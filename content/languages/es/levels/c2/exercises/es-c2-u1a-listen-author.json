@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-listen-author",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto okazuje się autorką?",
+  "explanation": "Bajó sin hacer ruido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cicha sąsiadka z szóstego piętra"
+      },
+      {
+        "id": "opt-b",
+        "text": "Profesor Vidal"
+      },
+      {
+        "id": "opt-c",
+        "text": "Rosa, żona Carlosa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

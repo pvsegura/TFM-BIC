@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-unreliable",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Dlaczego nie ufamy narratorowi: Soy muy ordenado. Tardé tres días en encontrar la cama?",
+  "explanation": "Fakty przeczą słowom.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo sam sobie zaprzecza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo mówi w trzeciej osobie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo wie za dużo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

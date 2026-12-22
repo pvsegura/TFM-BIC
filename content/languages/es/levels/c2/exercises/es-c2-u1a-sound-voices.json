@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-sound-voices",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak zaznaczysz na głos przejście od narratora do myśli postaci?",
+  "explanation": "Bez dodawania słów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zmienisz tempo i barwę głosu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Powiesz „otworzyć cudzysłów”."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zrobisz długą pauzę na oddech."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

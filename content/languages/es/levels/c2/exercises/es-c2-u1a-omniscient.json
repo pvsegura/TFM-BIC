@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-omniscient",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Który narrator pisze: Nadie sospechaba que Marta mentía, ni siquiera ella misma?",
+  "explanation": "Wie, co kryje się w głowach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "omnisciente"
+      },
+      {
+        "id": "opt-b",
+        "text": "testigo"
+      },
+      {
+        "id": "opt-c",
+        "text": "protagonista"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

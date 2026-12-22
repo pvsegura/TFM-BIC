@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-culture-regenta",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Kto napisał powieść «La Regenta»?",
+  "explanation": "Pseudonim.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Leopoldo Alas „Clarín”"
+      },
+      {
+        "id": "opt-b",
+        "text": "Benito Pérez Galdós"
+      },
+      {
+        "id": "opt-c",
+        "text": "Miguel de Cervantes"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

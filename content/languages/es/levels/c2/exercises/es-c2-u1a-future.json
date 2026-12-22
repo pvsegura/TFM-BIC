@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-future",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Myśl: „Mañana lo llamaré”. W indirecto libre: ___",
+  "explanation": "Czas się cofa, przysłówek nie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mañana lo llamaría."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mañana lo llamaré."
+      },
+      {
+        "id": "opt-c",
+        "text": "Al día siguiente dijo que lo llamaría."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

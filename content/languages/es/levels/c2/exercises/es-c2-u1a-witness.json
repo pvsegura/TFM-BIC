@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-witness",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie napisał narrador testigo?",
+  "explanation": "Zna tylko to, co widać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La vi salir llorando; nunca supe por qué."
+      },
+      {
+        "id": "opt-b",
+        "text": "Salió llorando porque recordaba a su padre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Salí llorando y no me volví."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

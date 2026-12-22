@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1a-gap-styles",
+  "lessonId": "es-c2-unit-1-narrators",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij nazwy stylów: directo, indirecto, libre.",
+  "explanation": "Cudzysłów, spójnik albo nic.",
+  "configuration": {
+    "text": "«Estoy harta», dijo: estilo ___. Dijo que estaba harta: estilo ___. Colgó. Estaba harta, sí, harta: estilo indirecto ___.",
+    "gaps": [
+      {
+        "accepted": ["directo"]
+      },
+      {
+        "accepted": ["indirecto"]
+      },
+      {
+        "accepted": ["libre"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
