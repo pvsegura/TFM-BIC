@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-r1-thesis",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 61,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 1 (czytanie). Tekst 1: o co autor prosi na końcu?",
+  "explanation": "Algo más modesto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby dzieci nadal uczyły się pisać ręcznie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby gazety przyjmowały teksty na serwetkach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby zakazać telefonów w szkole."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

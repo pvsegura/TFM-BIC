@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-reproach",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). —No me ha llegado tu mensaje. —¡Pues ___ el correo!",
+  "explanation": "Wyrzut.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "haber mirado"
+      },
+      {
+        "id": "opt-b",
+        "text": "habiendo mirado"
+      },
+      {
+        "id": "opt-c",
+        "text": "haya mirado"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

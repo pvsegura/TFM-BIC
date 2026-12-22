@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-contrary",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. —¿Te aburre la ópera? —___, me encanta.",
+  "explanation": "Samodzielna odpowiedź.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Todo lo contrario"
+      },
+      {
+        "id": "opt-b",
+        "text": "Por el contrario que"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mientras que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

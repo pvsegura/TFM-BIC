@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-thesis",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 53,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Które zdanie nadaje się na tezę eseju?",
+  "explanation": "Można się o nie spierać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las ciudades sin ruido también enferman."
+      },
+      {
+        "id": "opt-b",
+        "text": "Existen ciudades grandes y pequeñas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Voy a escribir sobre las ciudades."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

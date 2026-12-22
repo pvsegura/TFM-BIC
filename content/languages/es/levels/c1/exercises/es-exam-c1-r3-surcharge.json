@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-r3-surcharge",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 67,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 1 (czytanie). Tekst 3: kiedy nie płaci się dopłaty za spóźnienie?",
+  "explanation": "Avería.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdy rower się zepsuł i od razu to zgłoszono."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdy spóźnienie nie przekracza godziny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdy pada deszcz."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

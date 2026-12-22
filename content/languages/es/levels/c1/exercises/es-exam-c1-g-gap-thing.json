@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-gap-thing",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 91,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Uzupełnij: poder, querer (właściwy tryb).",
+  "explanation": "Rozdzielasz dwie sprawy.",
+  "configuration": {
+    "text": "Una cosa es que no ___ venir porque trabaja y otra que no ___ vernos.",
+    "gaps": [
+      {
+        "accepted": ["pueda"]
+      },
+      {
+        "accepted": ["quiera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

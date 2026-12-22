@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-ello",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 51,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. El coche es viejo, pero no por ello ___.",
+  "explanation": "To nie znaczy, że gorszy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "peor"
+      },
+      {
+        "id": "opt-b",
+        "text": "que peor"
+      },
+      {
+        "id": "opt-c",
+        "text": "peormente"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

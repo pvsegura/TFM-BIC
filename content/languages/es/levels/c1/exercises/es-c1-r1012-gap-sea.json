@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-gap-sea",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 42,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij formami ser: jakikolwiek będzie wynik, jakiekolwiek będą powody.",
+  "explanation": "Liczba pojedyncza i mnoga.",
+  "configuration": {
+    "text": "___ cual ___ el resultado, lo celebraremos. ___ cuales ___ los motivos, debió avisar.",
+    "gaps": [
+      {
+        "accepted": ["Sea"]
+      },
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["Sean"]
+      },
+      {
+        "accepted": ["sean"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

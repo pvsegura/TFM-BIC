@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-noun",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Jak brzmi w stylu nominalnym: los precios suben?",
+  "explanation": "Rzeczownik od czasownika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "la subida de los precios"
+      },
+      {
+        "id": "opt-b",
+        "text": "el subimiento de los precios"
+      },
+      {
+        "id": "opt-c",
+        "text": "la sube de los precios"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-de-inf",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). ___ conocido las condiciones, no habría firmado.",
+  "explanation": "Warunek nierealny bez si.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De haber"
+      },
+      {
+        "id": "opt-b",
+        "text": "De tener"
+      },
+      {
+        "id": "opt-c",
+        "text": "Al haber"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

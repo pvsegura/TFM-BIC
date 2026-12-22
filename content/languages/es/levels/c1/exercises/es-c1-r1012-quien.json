@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-quien",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 40,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Quien ___ este mensaje, que no abra el enlace.",
+  "explanation": "Osoba nieokreślona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "reciba"
+      },
+      {
+        "id": "opt-b",
+        "text": "recibe"
+      },
+      {
+        "id": "opt-c",
+        "text": "recibió"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

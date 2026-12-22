@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-r1-doctor",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 58,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 1 (czytanie). Tekst 1: dlaczego farmaceuta zapytał, czy autor jest lekarzem?",
+  "explanation": "Mi letra es tan mala…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo jego pismo było nieczytelne."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo znał się na lekach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo nosił biały fartuch."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

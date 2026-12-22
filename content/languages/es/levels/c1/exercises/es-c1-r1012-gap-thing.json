@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-gap-thing",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 50,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij: gustar, ser (właściwy tryb).",
+  "explanation": "Dwa razy to samo que.",
+  "configuration": {
+    "text": "Una cosa es que te ___ el chocolate y otra que ___ una verdura.",
+    "gaps": [
+      {
+        "accepted": ["guste"]
+      },
+      {
+        "accepted": ["sea"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

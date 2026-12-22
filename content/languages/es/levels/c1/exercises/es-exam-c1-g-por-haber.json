@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-por-haber",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Lo multaron ___ en doble fila.",
+  "explanation": "Przyczyna kary.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "por haber aparcado"
+      },
+      {
+        "id": "opt-b",
+        "text": "para haber aparcado"
+      },
+      {
+        "id": "opt-c",
+        "text": "por haya aparcado"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

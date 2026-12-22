@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-cual",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Tengo cinco primos, dos de ___ viven en Chile.",
+  "explanation": "Część grupy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "los cuales"
+      },
+      {
+        "id": "opt-b",
+        "text": "cuyos"
+      },
+      {
+        "id": "opt-c",
+        "text": "que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

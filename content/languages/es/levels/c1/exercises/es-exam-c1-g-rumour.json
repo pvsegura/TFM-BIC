@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-rumour",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Informacja niepotwierdzona w prasie: El alcalde ___ su dimisión anoche.",
+  "explanation": "Podobno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "habría presentado"
+      },
+      {
+        "id": "opt-b",
+        "text": "presente"
+      },
+      {
+        "id": "opt-c",
+        "text": "hubiera de presentar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

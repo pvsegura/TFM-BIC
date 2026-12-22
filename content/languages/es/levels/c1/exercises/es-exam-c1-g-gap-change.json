@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-gap-change",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Uzupełnij czasem przeszłym: volverse, hacerse.",
+  "explanation": "Charakter i zawód, trzecia osoba.",
+  "configuration": {
+    "text": "Con los años, mi tío ___ ___ muy desconfiado. Su hija ___ ___ abogada.",
+    "gaps": [
+      {
+        "accepted": ["se"]
+      },
+      {
+        "accepted": ["volvió"]
+      },
+      {
+        "accepted": ["se"]
+      },
+      {
+        "accepted": ["hizo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

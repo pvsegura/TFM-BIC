@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-g-gap-argument",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 3 (gramatyka). Uzupełnij: ser (właściwy tryb), lejos, dicha.",
+  "explanation": "Skutek, odparcie, nawiązanie.",
+  "configuration": {
+    "text": "El barrio está mal comunicado, de ahí que ___ más barato. ___ de mejorar, el transporte ha empeorado. ___ situación preocupa a todos.",
+    "gaps": [
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["Lejos"]
+      },
+      {
+        "accepted": ["Dicha"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

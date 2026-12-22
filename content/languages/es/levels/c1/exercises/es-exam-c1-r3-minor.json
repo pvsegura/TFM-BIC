@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c1-r3-minor",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C1 · Część 1 (czytanie). Tekst 3: czego potrzebuje siedemnastolatek, żeby się zapisać?",
+  "explanation": "Menor de edad.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podpisanej zgody rodzica lub opiekuna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Prawa jazdy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Niczego, wystarczy mieć szesnaście lat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

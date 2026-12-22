@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r1012-cual",
+  "lessonId": "es-c1-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 37,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Compré tres lámparas, una de ___ no funciona.",
+  "explanation": "Rodzaj i liczba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "las cuales"
+      },
+      {
+        "id": "opt-b",
+        "text": "los cuales"
+      },
+      {
+        "id": "opt-c",
+        "text": "la cual"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
