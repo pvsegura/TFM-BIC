@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-sadzac",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "«A juzgar por el acento, es de Galicia.» ¿Qué eliges?",
+  "explanation": "Po + locativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sądząc po akcencie, jest z Galicji."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sądząc po akcent, jest z Galicji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sądząc od akcentu, jest z Galicji."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

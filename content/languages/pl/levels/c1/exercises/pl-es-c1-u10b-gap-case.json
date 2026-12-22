@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-gap-case",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Completa en el caso correcto: koszty, mina, poniedziałek.",
+  "explanation": "Acusativo, locativo, genitivo.",
+  "configuration": {
+    "text": "Biorąc pod uwagę ___, zostaniemy w domu. Sądząc po jego ___, egzamin był trudny. Sklep będzie zamknięty, począwszy od ___.",
+    "gaps": [
+      {
+        "accepted": ["koszty"]
+      },
+      {
+        "accepted": ["minie"]
+      },
+      {
+        "accepted": ["poniedziałku"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

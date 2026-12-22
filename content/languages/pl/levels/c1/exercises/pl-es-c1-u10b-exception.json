@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-exception",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Biorąc pod uwagę pogodę, koncert odwołano. ¿Es correcta?",
+  "explanation": "Conector fijo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sí, porque funciona como conector."
+      },
+      {
+        "id": "opt-b",
+        "text": "No, porque el sujeto cambia."
+      },
+      {
+        "id": "opt-c",
+        "text": "No, porque falta kiedy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

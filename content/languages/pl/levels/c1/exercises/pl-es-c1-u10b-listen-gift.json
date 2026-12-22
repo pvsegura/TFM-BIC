@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-listen-gift",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le ha enviado la señora Nowicka?",
+  "explanation": "Kurierem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un kilo de ciruelas pasas"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un libro de gramática"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un jarabe"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

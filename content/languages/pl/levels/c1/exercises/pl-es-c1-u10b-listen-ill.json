@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-listen-ill",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué tenía Lucía en realidad?",
+  "explanation": "Miała gorączkę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un resfriado"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un dolor de estómago"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una alergia a las ciruelas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

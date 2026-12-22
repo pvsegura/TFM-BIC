@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-culture-umbrella",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Blog: ¿qué quiere decir Lucía con el paraguas?",
+  "explanation": "Nie należy na nim siadać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que el traductor es útil si se usa bien."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que el traductor solo sirve cuando llueve."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que el traductor es demasiado caro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

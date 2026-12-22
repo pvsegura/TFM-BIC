@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-domyslic",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "«¿Cómo has adivinado la verdad?» ¿Qué eliges?",
+  "explanation": "Con genitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jak domyśliłaś się prawdy?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jak domyśliłaś się prawdę?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak pomyślałaś się prawdy?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

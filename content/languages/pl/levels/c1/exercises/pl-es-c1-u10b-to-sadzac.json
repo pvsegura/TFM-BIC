@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10b-to-sadzac",
+  "lessonId": "pl-es-c1-unit-10-translator",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 630,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 63,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Reformula con sądząc po: Ma zmęczony głos, więc źle spał. (empieza por Sądząc)",
+  "explanation": "Głos → locativo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Sądząc po głosie, źle spał.",
+      "Sądząc po jego głosie, źle spał.",
+      "Sądząc po zmęczonym głosie, źle spał."
+    ],
+    "caseSensitive": false
+  }
+}
