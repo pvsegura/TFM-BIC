@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-ra-subj",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "W którym zdaniu -ra jest zwykłym subjuntivo?",
+  "explanation": "Osoba nieznana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Necesitaban a alguien que supiera latín."
+      },
+      {
+        "id": "opt-b",
+        "text": "Regresó a la aldea que lo viera nacer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Habló el que fuera ministro de Hacienda."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

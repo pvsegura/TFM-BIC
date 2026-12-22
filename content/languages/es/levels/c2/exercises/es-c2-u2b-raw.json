@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-raw",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Sin inglés, lo tienes crudo. Co słyszysz?",
+  "explanation": "Nie o jedzeniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bez angielskiego masz marne szanse."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bez angielskiego zjesz na surowo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bez angielskiego masz spokój."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

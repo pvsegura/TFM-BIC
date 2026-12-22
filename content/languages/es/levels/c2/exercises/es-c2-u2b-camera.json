@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-camera",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "En el minuto 90 marcaba Ruiz. Ile goli strzelił w tej minucie?",
+  "explanation": "Zwolnione tempo, nie powtarzanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jednego"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kilka"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żadnego, tylko próbował"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

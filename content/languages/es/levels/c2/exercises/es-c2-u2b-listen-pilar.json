@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-listen-pilar",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak naprawdę poznali się dziadkowie Nurii?",
+  "explanation": "Reklamacja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ona przyszła poskarżyć się na chleb."
+      },
+      {
+        "id": "opt-b",
+        "text": "On sprzedał jej tort weselny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Poznał ich ze sobą poeta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-register",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Gdzie como dijera Cervantes zabrzmi komicznie?",
+  "explanation": "Rejestr.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W wiadomości o liście zakupów"
+      },
+      {
+        "id": "opt-b",
+        "text": "W przemówieniu na jubileuszu"
+      },
+      {
+        "id": "opt-c",
+        "text": "W eseju literackim"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-culture-notebook",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Broszura: co odkryto o zeszycie z długami?",
+  "explanation": "Todos los nombres tachados.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dziadek go schował i darował długi."
+      },
+      {
+        "id": "opt-b",
+        "text": "Naprawdę zginął w 1950 roku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Babcia go sprzedała."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

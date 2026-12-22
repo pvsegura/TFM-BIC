@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-credit",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Hoy no se fía, mañana sí. Na czym polega żart?",
+  "explanation": "Tabliczka wisi codziennie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jutro znów będzie „dziś”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jutro sklep jest zamknięty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jutro wszystko jest droższe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

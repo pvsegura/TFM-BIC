@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-listen-ola",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co dziwi Olę w słowie abría?",
+  "explanation": "Raz czy wiele razy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że opisuje jednorazowe zdarzenie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że jest napisane z błędem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że to słowo potoczne"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

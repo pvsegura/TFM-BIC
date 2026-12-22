@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-historic",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Nace en Cuenca en 1902 y a los veinte años ___ a América. Która forma zachowa punkt widzenia?",
+  "explanation": "Opowieść w czasie teraźniejszym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "emigrará"
+      },
+      {
+        "id": "opt-b",
+        "text": "emigraría"
+      },
+      {
+        "id": "opt-c",
+        "text": "emigrara"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

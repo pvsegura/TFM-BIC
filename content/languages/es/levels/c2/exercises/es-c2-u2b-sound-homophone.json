@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-sound-homophone",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Które dwie formy brzmią identycznie?",
+  "explanation": "Nieme h.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "abría i habría"
+      },
+      {
+        "id": "opt-b",
+        "text": "abría i abriría"
+      },
+      {
+        "id": "opt-c",
+        "text": "abrí i habría"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

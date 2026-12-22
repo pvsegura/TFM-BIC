@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-to-plain",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Obniż styl, użyj había + participio: el teatro que fundara su abuela",
+  "explanation": "Dwa słowa zamiast jednego.",
+  "configuration": {
+    "acceptedAnswers": ["el teatro que había fundado su abuela"],
+    "caseSensitive": false
+  }
+}

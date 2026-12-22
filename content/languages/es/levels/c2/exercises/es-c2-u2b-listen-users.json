@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-listen-users",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto według profesor Vidal używa dziś tej formy?",
+  "explanation": "Żart na trzy głosy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Prasa, politycy i Carlos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko poeci"
+      },
+      {
+        "id": "opt-c",
+        "text": "Młodzież w internecie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

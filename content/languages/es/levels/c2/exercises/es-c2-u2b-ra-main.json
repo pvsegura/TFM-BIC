@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-ra-main",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Tylko w podrzędnym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El puente que construyera su padre sigue en pie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Su padre construyera el puente en 1910."
+      },
+      {
+        "id": "opt-c",
+        "text": "Construyera su padre el puente y murió."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

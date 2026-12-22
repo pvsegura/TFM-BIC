@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-write-bio",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 71,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Napisz krótką biografię kogoś z twojej rodziny lub ulicy w stylu kroniki. Użyj imperfecto narrativo, condicional o późniejszych losach i jednej formy -ra w znaczeniu había, a w zakończeniu zejdź z pomnika.",
+  "explanation": "Sprawdź: dokładne okoliczniki czasu, jedno -ra w podrzędnym, zakończenie w prostym czasie.",
+  "configuration": {
+    "modelAnswer": "El 12 de octubre de 1958 llegaba a la estación de Gdańsk una mujer con una máquina de coser y ningún billete de vuelta. Era mi abuela Irena. En aquel mismo andén conocería al revisor que la multó y que, dos años después, sería su marido. Cosió vestidos de novia para media ciudad y nunca quiso cobrar el suyo. En 1990 cerraba la que fuera la tienda más pequeña del puerto. La multa la guardó siempre. Está enmarcada en el baño.",
+    "checklist": ["czasy i efekt", "forma -ra", "zakończenie"],
+    "minWords": 55,
+    "maxWords": 160
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-sound-stress",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Na którą sylabę pada akcent w moriría?",
+  "explanation": "Akcent zapisany.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na drugie ri, to z akcentem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na mo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na końcowe a"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

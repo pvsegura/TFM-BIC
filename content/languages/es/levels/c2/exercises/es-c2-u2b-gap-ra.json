@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-gap-ra",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw formy na -ra w znaczeniu había + participio: ser, ver, decir.",
+  "explanation": "Trzy razy zdanie podrzędne.",
+  "configuration": {
+    "text": "Volvió a la ciudad que lo ___ crecer, entró en la que ___ su escuela y recordó lo que tantas veces le ___ su maestro.",
+    "gaps": [
+      {
+        "accepted": ["viera"]
+      },
+      {
+        "accepted": ["fuera"]
+      },
+      {
+        "accepted": ["dijera"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

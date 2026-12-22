@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-listen-poet",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Carlos lubi formę dijera?",
+  "explanation": "Con «dijera» nadie pregunta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Brzmi tak poważnie, że nikt nie sprawdza źródła."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jest krótsza od innych."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tak mówiła jego babcia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

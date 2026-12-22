@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-listen-first",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Nuria prostuje już w pierwszym zdaniu?",
+  "explanation": "Pomnik zaczyna się chwiać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Piekarnia nie była pierwsza w dzielnicy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Piekarnia nie nazywała się Ferrer."
+      },
+      {
+        "id": "opt-c",
+        "text": "Otwarto ją w sierpniu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

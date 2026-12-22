@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-gap-bio",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: ser w condicional, abrir w imperfecto, morir w condicional.",
+  "explanation": "Kronika w trzech ruchach.",
+  "configuration": {
+    "text": "El 5 de mayo de 1920 ___ su taller. Allí conoció al que ___ su socio. Cuarenta años después ___ en la misma calle.",
+    "gaps": [
+      {
+        "accepted": ["abría"]
+      },
+      {
+        "accepted": ["sería"]
+      },
+      {
+        "accepted": ["moriría"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

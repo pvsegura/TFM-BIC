@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u2b-culture-fiar",
+  "lessonId": "es-c2-unit-2-biography",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 2,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Co znaczy fiar w sklepie?",
+  "explanation": "Zeszyt pod ladą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sprzedawać na kredyt, na zeszyt"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dawać zniżkę"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pakować na prezent"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
