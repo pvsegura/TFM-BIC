@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-listen-nurse",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo reaccionó la enfermera?",
+  "explanation": "Bez słów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La llevó de la mano"
+      },
+      {
+        "id": "opt-b",
+        "text": "Le corrigió la frase"
+      },
+      {
+        "id": "opt-c",
+        "text": "Llamó a un traductor"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

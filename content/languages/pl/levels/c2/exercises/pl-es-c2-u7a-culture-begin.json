@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-culture-begin",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Discurso: ¿por dónde empieza un idioma, según Lucía?",
+  "explanation": "Nie od gramatyki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por alguien que quiere entender"
+      },
+      {
+        "id": "opt-b",
+        "text": "Por los siete casos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Por el alfabeto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

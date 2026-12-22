@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-sound-train",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo evitas que el discurso suene a tren?",
+  "explanation": "Penúltima fija.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Alternando frases largas y muy cortas"
+      },
+      {
+        "id": "opt-b",
+        "text": "Acentuando la última sílaba"
+      },
+      {
+        "id": "opt-c",
+        "text": "Hablando más deprisa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

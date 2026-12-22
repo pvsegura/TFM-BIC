@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-order-greet",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué orden de saludo es correcto?",
+  "explanation": "De arriba abajo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szanowna Pani Rektor! Szanowni Państwo! Drodzy Koledzy!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Drodzy Koledzy! Szanowni Państwo! Szanowna Pani Rektor!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Szanowni Państwo! Drodzy Koledzy! Szanowna Pani Rektor!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

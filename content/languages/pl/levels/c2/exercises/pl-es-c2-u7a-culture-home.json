@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-culture-home",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Discurso: ¿qué insinúa sobre la palabra dom?",
+  "explanation": "Który to dom.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que Polonia se iba volviendo también su casa"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que no encontraba piso"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que confundía los casos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

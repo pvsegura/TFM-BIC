@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-wolno",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Niech mi będzie wolno ___ kilka słów.",
+  "explanation": "Séame permitido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "powiedzieć"
+      },
+      {
+        "id": "opt-b",
+        "text": "powiem"
+      },
+      {
+        "id": "opt-c",
+        "text": "że powiem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

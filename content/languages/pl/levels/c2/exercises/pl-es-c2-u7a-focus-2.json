@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-focus-2",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase aprovecha mejor el final?",
+  "explanation": "Puesto de honor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zostało nam tylko jedno: nadzieja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nadzieja nam tylko została wtedy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Została nam nadzieja tylko jakoś."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

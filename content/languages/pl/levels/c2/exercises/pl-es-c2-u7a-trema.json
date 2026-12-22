@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-trema",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Mam tremę. ¿Qué te pasa?",
+  "explanation": "Falso amigo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Estás nervioso ante el público"
+      },
+      {
+        "id": "opt-b",
+        "text": "Te falta un signo ortográfico"
+      },
+      {
+        "id": "opt-c",
+        "text": "Tienes fiebre"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

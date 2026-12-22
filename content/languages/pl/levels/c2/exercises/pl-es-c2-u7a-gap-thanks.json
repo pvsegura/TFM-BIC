@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-gap-thanks",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa en dativo: nasi nauczyciele, moja mama; y en acusativo: cierpliwość.",
+  "explanation": "Komu? Za co?",
+  "configuration": {
+    "text": "Dziękuję naszym ___ i mojej ___ za ich ___.",
+    "gaps": [
+      {
+        "accepted": ["nauczycielom"]
+      },
+      {
+        "accepted": ["mamie"]
+      },
+      {
+        "accepted": ["cierpliwość"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-match-stage",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Une la expresión con la situación.",
+  "explanation": "En la tribuna.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "zabrać głos",
+        "right": "empiezas a hablar"
+      },
+      {
+        "left": "oddać głos",
+        "right": "ahora habla otro"
+      },
+      {
+        "left": "mieć tremę",
+        "right": "te tiemblan las manos"
+      },
+      {
+        "left": "przejść do rzeczy",
+        "right": "te saltas los preámbulos"
+      }
+    ]
+  }
+}

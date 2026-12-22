@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-listen-hospital",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué buscaba Lucía en el hospital?",
+  "explanation": "Tylko jedno słowo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A la abuela de una amiga"
+      },
+      {
+        "id": "opt-b",
+        "text": "A su profesora"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una farmacia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

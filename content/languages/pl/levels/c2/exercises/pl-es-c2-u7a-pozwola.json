@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-pozwola",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Pozwolą Państwo, że ___ słynne zdanie.",
+  "explanation": "Anuncia lo que harás.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "zacytuję"
+      },
+      {
+        "id": "opt-b",
+        "text": "cytuję"
+      },
+      {
+        "id": "opt-c",
+        "text": "cytowałam"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

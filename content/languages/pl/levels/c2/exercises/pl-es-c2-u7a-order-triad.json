@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-order-triad",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 34,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Ordena el trío creciente.",
+  "explanation": "El más largo, al final.",
+  "configuration": {
+    "items": ["Dziękuję", "za czas,", "za herbatę", "i za każdy czerwony przecinek."],
+    "joiner": " "
+  }
+}

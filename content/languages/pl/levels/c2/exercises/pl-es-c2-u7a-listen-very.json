@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-listen-very",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué se duerme Kuba?",
+  "explanation": "Prawda ogólna.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La frase es un tópico lleno de „bardzo”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lucía habla demasiado bajo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es muy temprano."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-focus-1",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Quieres subrayar QUIÉN abrió la puerta. ¿Qué orden eliges?",
+  "explanation": "Lo nuevo, al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Drzwi otworzył mi dziadek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dziadek otworzył mi drzwi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Otworzył mi dziadek drzwi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

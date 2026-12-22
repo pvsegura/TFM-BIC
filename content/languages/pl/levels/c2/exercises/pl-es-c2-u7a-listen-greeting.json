@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-listen-greeting",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué falla en el primer saludo?",
+  "explanation": "Najpierw pani rektor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El orden y el tono"
+      },
+      {
+        "id": "opt-b",
+        "text": "La pronunciación de la ż"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que es demasiado corto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

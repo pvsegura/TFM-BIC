@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-gap-solemn",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Completa: pragnąć (yo), niech + być (ellas, palabras).",
+  "explanation": "Tono solemne.",
+  "configuration": {
+    "text": "___ podkreślić jedno. Niech te słowa ___ przeprosinami.",
+    "gaps": [
+      {
+        "accepted": ["Pragnę"]
+      },
+      {
+        "accepted": ["będą"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

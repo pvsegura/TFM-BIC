@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-enclitic",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "¿Dónde suena natural się?",
+  "explanation": "Segunda posición.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bardzo się cieszę z tej nagrody."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bardzo cieszę z tej nagrody się."
+      },
+      {
+        "id": "opt-c",
+        "text": "Się bardzo cieszę z tej nagrody."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

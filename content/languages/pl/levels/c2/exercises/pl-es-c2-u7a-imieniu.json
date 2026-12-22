@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-imieniu",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Przemawiam w ___ całej grupy.",
+  "explanation": "En nombre de.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "imieniu"
+      },
+      {
+        "id": "opt-b",
+        "text": "imię"
+      },
+      {
+        "id": "opt-c",
+        "text": "imienia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

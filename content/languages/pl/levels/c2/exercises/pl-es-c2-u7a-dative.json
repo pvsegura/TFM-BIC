@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-dative",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Dziękuję ___ za wsparcie.",
+  "explanation": "Dziękować komu?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "moim rodzicom"
+      },
+      {
+        "id": "opt-b",
+        "text": "moich rodziców"
+      },
+      {
+        "id": "opt-c",
+        "text": "moimi rodzicami"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

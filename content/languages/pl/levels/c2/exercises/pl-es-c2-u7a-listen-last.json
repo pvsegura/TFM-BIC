@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-listen-last",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué sobra wtedy al final?",
+  "explanation": "Co ma zostać w uchu?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ocupa con una palabra débil el puesto fuerte"
+      },
+      {
+        "id": "opt-b",
+        "text": "Es un error de caso"
+      },
+      {
+        "id": "opt-c",
+        "text": "Es una palabra regional"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

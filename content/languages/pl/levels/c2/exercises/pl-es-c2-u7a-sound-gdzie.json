@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u7a-sound-gdzie",
+  "lessonId": "pl-es-c2-unit-7-speech",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Znałam jedno słowo: gdzie. ¿Dónde va la pausa que intriga?",
+  "explanation": "Antes de la revelación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Antes de gdzie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Después de Znałam"
+      },
+      {
+        "id": "opt-c",
+        "text": "En medio de słowo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
