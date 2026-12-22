@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-proverb",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "A buen entendedor, ___.",
+  "explanation": "Mądrej głowie…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pocas palabras bastan"
+      },
+      {
+        "id": "opt-b",
+        "text": "muchas palabras sobran"
+      },
+      {
+        "id": "opt-c",
+        "text": "todo se le dice"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

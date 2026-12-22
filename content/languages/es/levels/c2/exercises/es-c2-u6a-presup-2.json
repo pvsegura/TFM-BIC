@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-presup-2",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Han vuelto a subir el alquiler. Co wiemy na pewno?",
+  "explanation": "Volver a.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że to nie pierwsza podwyżka"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że to pierwsza podwyżka"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że wrócili właściciele"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

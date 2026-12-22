@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-listen-deny",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Rosa się broni?",
+  "explanation": "Formalnie ma rację.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nigdy nie wymówiła słowa kolczyki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Mówi, że zapomniała."
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyznaje się do wszystkiego."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

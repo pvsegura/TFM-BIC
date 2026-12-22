@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-write-guest",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 36,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Gość siedzi u ciebie od sześciu godzin. Napisz krótki dialog: trzy coraz wyraźniejsze aluzje, których gość nie łapie, i na końcu uprzejme zdanie bez ogródek.",
+  "explanation": "Sprawdź: stopniowanie, gość odpowiada na formę, nie na intencję, koniec jest życzliwy.",
+  "configuration": {
+    "modelAnswer": "—Uf, qué tarde se ha hecho. —¿Tarde? ¡Si en verano a estas horas aún es de día! // —Mañana madrugo, ¿sabes? —Yo no. Qué suerte tengo. // —Bueno, pues nada… Voy a ir recogiendo los vasos. —Perfecto, así hay sitio para el parchís. // —Vicente, me ha encantado que vinieras, de verdad. Pero estoy muerta de sueño y necesito acostarme. ¿Te llamo un taxi? —¡Mujer, haberlo dicho antes!",
+    "checklist": ["stopniowanie", "komizm", "uprzejmość"],
+    "minWords": 45,
+    "maxWords": 140
+  }
+}

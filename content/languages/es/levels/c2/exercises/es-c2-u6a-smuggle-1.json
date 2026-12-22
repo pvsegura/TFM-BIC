@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-smuggle-1",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przemyć przeszłość, z ya no: Antes Carlos fumaba. Ahora no fuma.",
+  "explanation": "Jedno zdanie zamiast dwóch.",
+  "configuration": {
+    "acceptedAnswers": ["Carlos ya no fuma."],
+    "caseSensitive": false
+  }
+}

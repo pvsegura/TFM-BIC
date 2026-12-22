@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-sound-dicho",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Yo no he DICHO eso. Co sugeruje nacisk?",
+  "explanation": "Kontrast czynności.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dałam to tylko do zrozumienia"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ktoś inny to powiedział"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie znam tego słowa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

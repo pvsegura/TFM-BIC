@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-gap-words",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw: hasta, por fin, ya no.",
+  "explanation": "Każde coś przemyca.",
+  "configuration": {
+    "text": "___ has llegado, llevo una hora aquí. ___ el perro se ha dormido. Se ve que ___ usas reloj.",
+    "gaps": [
+      {
+        "accepted": ["Por fin"]
+      },
+      {
+        "accepted": ["Hasta"]
+      },
+      {
+        "accepted": ["ya no"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

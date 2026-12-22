@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-presup-1",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Marta ya no come carne. Co zdanie zakłada?",
+  "explanation": "Przemycona przeszłość.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że dawniej jadła mięso"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że nigdy nie jadła mięsa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że wkrótce zacznie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

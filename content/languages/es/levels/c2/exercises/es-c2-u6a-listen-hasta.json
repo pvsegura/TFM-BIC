@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-listen-hasta",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co „hasta Vicente” mówi o Carlosie?",
+  "explanation": "Kto jest niżej?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że wypada gorzej niż roztargniony szwagier"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że jest lepszy od szwagra"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że przyjaźni się ze szwagrem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

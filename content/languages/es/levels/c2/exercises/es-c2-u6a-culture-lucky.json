@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-culture-lucky",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "List: co znaczy zdanie o szczęściu i płaceniu na czas?",
+  "explanation": "Muy afortunada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że lokator raczej nie płaci w terminie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że lokator płaci z góry"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że właścicielka wygra w loterii"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

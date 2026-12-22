@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-some",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Aprobé algunos exámenes. Co sugeruję?",
+  "explanation": "Gdyby wszystkie, powiedziałbym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie wszystkie zdałem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że wszystkie zdałem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że żadnego nie zdałem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-match-hints",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Połącz wyrażenie z sytuacją.",
+  "explanation": "Kto mówi, kto łapie?",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "soltar una indirecta",
+        "right": "ktoś rzuca aluzję"
+      },
+      {
+        "left": "pillar la indirecta",
+        "right": "ktoś ją rozumie"
+      },
+      {
+        "left": "darse por aludido",
+        "right": "ktoś bierze to do siebie"
+      },
+      {
+        "left": "hacerse el sueco",
+        "right": "ktoś udaje, że nie rozumie"
+      }
+    ]
+  }
+}

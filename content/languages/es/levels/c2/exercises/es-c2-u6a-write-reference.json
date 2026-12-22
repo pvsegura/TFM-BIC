@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-write-reference",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 35,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Napisz list polecający dla fatalnego kucharza, kelnera albo współlokatora. Nie wolno ci napisać nic złego: czytelnik ma się wszystkiego domyślić.",
+  "explanation": "Sprawdź: żadnej wprost krytyki, chwalisz rzeczy nieistotne, jedno zdanie dwuznaczne.",
+  "configuration": {
+    "modelAnswer": "Estimado señor: Con sumo gusto le hablo de Julián, que cocinó en nuestro restaurante durante once días. Su delantal estaba siempre impecable, y le aseguro que en su oficio eso llama la atención. Es un hombre creativo: nunca sirvió dos veces el mismo arroz, por más que los clientes hubieran pedido el mismo. Tiene, además, muy buena relación con los bomberos del barrio, que lo saludan por su nombre. Desde que se fue, la cocina ya no es la misma. No creo que encuentre usted a nadie como él. Atentamente, Nuria Ferrer",
+    "checklist": ["sugestia zamiast krytyki", "ton listu", "precyzja"],
+    "minWords": 60,
+    "maxWords": 160
+  }
+}

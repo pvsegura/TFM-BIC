@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-listen-bread",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dokąd idzie Carlos?",
+  "explanation": "El pan está carísimo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do jubilera"
+      },
+      {
+        "id": "opt-b",
+        "text": "Do piekarni"
+      },
+      {
+        "id": "opt-c",
+        "text": "Do szwagra"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

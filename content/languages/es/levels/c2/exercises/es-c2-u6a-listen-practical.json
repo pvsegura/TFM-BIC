@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-listen-practical",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co naprawdę znaczyło „qué práctica”?",
+  "explanation": "De un paraguas, sí.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Rozczarowanie prezentem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Szczery zachwyt"
+      },
+      {
+        "id": "opt-c",
+        "text": "Prośbę o drugi garnek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

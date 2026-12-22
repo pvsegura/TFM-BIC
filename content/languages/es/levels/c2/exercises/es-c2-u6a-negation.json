@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-negation",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Luis no ha dejado de fumar. Co zostaje mimo zaprzeczenia?",
+  "explanation": "Założenie przetrwa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że Luis palił"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że Luis rzucił palenie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że Luis nigdy nie palił"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

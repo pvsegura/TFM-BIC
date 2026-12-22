@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-trap",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które pytanie jest pułapką?",
+  "explanation": "Każda odpowiedź potwierdza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Ya no engañas en las cartas?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Juegas a las cartas?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Dónde están las cartas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

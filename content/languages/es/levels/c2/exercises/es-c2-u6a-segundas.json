@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-segundas",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Tu comentario iba con segundas. Co zarzucono rozmówcy?",
+  "explanation": "Doble fondo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ukryty podtekst"
+      },
+      {
+        "id": "opt-b",
+        "text": "Powtarzanie się"
+      },
+      {
+        "id": "opt-c",
+        "text": "Spóźnioną odpowiedź"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

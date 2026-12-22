@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-pero",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Es joven, pero responsable. Jakie uprzedzenie przemyca pero?",
+  "explanation": "Kontrast.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Młodzi zwykle nie są odpowiedzialni"
+      },
+      {
+        "id": "opt-b",
+        "text": "Odpowiedzialni są starzy i mądrzy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Młodość zależy od pracy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

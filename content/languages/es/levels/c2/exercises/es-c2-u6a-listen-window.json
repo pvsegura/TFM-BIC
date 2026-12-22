@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-listen-window",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Rosa pochwaliła wystawę jubilera?",
+  "explanation": "Aluzja numer jeden.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby zasugerować prezent"
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo projektuje wystawy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby skrytykować światło"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

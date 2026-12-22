@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-intent",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "—¿Sabes dónde está la estación? Jaka odpowiedź trafia w intencję?",
+  "explanation": "Nie w formę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "—Sí, la segunda a la derecha."
+      },
+      {
+        "id": "opt-b",
+        "text": "—Sí, lo sé."
+      },
+      {
+        "id": "opt-c",
+        "text": "—Sé muchas cosas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

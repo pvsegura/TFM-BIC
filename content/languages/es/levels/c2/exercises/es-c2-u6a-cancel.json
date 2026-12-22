@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6a-cancel",
+  "lessonId": "es-c2-unit-6-implied",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Które dopowiedzenie odwołuje sugestię? La portada es preciosa…",
+  "explanation": "Można się wycofać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "y la historia, todavía mejor."
+      },
+      {
+        "id": "opt-b",
+        "text": "y el papel, suave."
+      },
+      {
+        "id": "opt-c",
+        "text": "y no digo más."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
