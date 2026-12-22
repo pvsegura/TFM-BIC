@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-listen-rent",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Rocío sugeruje zdaniem o czynszu?",
+  "explanation": "Ten sam głos, zwykły dzień.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że jej akcent nie służy do rozweselania innych"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że czynsz jest za wysoki"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że płaci z góry"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

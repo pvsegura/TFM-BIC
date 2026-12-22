@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-listen-brief",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jakiego głosu klient chce dla lekarki?",
+  "explanation": "Pierwsza wskazówka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z „neutralnym” akcentem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z akcentem andaluzyjskim"
+      },
+      {
+        "id": "opt-c",
+        "text": "Z akcentem kanaryjskim"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

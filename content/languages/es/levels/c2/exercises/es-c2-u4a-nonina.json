@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-nonina",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "—¿Te gusta el jamón? —¡No ni ná! Co odpowiada rozmówczyni?",
+  "explanation": "Trzy przeczenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pewnie, że tak!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ani trochę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie znam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

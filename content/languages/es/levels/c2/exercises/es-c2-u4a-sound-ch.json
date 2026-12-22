@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-sound-ch",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Słyszysz [NO-sze]. Jakie to słowo?",
+  "explanation": "Część zachodniej Andaluzji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "noche"
+      },
+      {
+        "id": "opt-b",
+        "text": "nos"
+      },
+      {
+        "id": "opt-c",
+        "text": "nocivo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

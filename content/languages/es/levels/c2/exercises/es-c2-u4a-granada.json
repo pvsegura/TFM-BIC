@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-granada",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Koleżanka z Granady zaprasza parę przyjaciół. Co powie?",
+  "explanation": "Wschód Andaluzji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Venís vosotros?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Venís ustedes?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Vení vos?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

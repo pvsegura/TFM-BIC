@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-gap-logic",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw tener i ser w odpowiednim trybie.",
+  "explanation": "Que… no significa que…",
+  "configuration": {
+    "text": "Que mi hermana ___ acento no significa que ___ peor cirujana.",
+    "gaps": [
+      {
+        "accepted": ["tenga"]
+      },
+      {
+        "accepted": ["sea"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

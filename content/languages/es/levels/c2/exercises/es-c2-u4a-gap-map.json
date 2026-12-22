@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-gap-map",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw estar w odpowiedniej formie: Teneryfa, Kadyks potocznie, Granada.",
+  "explanation": "Trzy razy „jesteście”.",
+  "configuration": {
+    "text": "¿Dónde ___ ustedes? (Tenerife) ¿Dónde ___ ustedes? (Cádiz) ¿Dónde ___ vosotros? (Granada)",
+    "gaps": [
+      {
+        "accepted": ["están"]
+      },
+      {
+        "accepted": ["estáis"]
+      },
+      {
+        "accepted": ["estáis"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

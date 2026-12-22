@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-minino",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Sprzedawca z Las Palmas mówi do ciebie: Dime, mi niño. Co to oznacza?",
+  "explanation": "Do dorosłych też.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwykłą serdeczność"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że wyglądasz na dziecko"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że się niecierpliwi"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

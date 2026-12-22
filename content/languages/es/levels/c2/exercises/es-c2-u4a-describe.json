@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-describe",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie opisuje, a nie ocenia?",
+  "explanation": "Bez etykiety.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aspira las eses al final de sílaba."
+      },
+      {
+        "id": "opt-b",
+        "text": "Habla fatal, no se le entiende nada."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tiene un acento muy basto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

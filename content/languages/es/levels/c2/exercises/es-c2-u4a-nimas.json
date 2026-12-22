@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-nimas",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Tienes acento, ___ que yo.",
+  "explanation": "Zrównanie stron.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ni más ni menos"
+      },
+      {
+        "id": "opt-b",
+        "text": "ni más o menos"
+      },
+      {
+        "id": "opt-c",
+        "text": "más ni menos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

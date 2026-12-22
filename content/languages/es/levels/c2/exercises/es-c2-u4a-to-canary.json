@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-to-canary",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przepisz po kanaryjsku, z ustedes: ¿Habéis visto a Airam hoy? (indefinido)",
+  "explanation": "Inny czas i osoba.",
+  "configuration": {
+    "acceptedAnswers": ["¿Ustedes vieron a Airam hoy?", "¿Vieron ustedes a Airam hoy?"],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-sound-plural",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Po czym w Granadzie poznasz liczbę mnogą, gdy s znika?",
+  "explanation": "Szerokie o.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Po bardziej otwartej samogłosce"
+      },
+      {
+        "id": "opt-b",
+        "text": "Po dłuższej pauzie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Po wyższym tonie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

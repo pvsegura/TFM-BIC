@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-bulla",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "No vayas ahora al mercado, que hay bulla. Dlaczego nie teraz?",
+  "explanation": "Słowo z metra.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo jest ścisk."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jest zamknięte."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo jest drogo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

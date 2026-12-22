@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u4a-listen-sister",
+  "lessonId": "es-c2-unit-4-andalusia-canaries",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 4,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Rocío wspomina o siostrze?",
+  "explanation": "Ironia zamiast wykładu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby pokazać, że lekarka może mówić jak ona"
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby załatwić jej rolę"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby wytłumaczyć spóźnienie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
