@@ -11,10 +11,19 @@
   "title": "Unidad 1A. No i wtedy… — contar una anécdota",
   "description": "Primera lección de C1: cuentas una anécdota como lo hacen los polacos. Combinas el aspecto en el pasado (fondo imperfectivo, hechos perfectivos), el presente narrativo en el clímax —siempre con verbos imperfectivos— y los marcadores del relato: no więc, a tu nagle, po chwili, krótko mówiąc.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Historia z tramwajem" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Historia z tramwajem"
+    },
     {
       "type": "explanation",
       "text": "Octubre, segundo otoño de Lucía en Varsovia. Cena en casa de Kasia. Kasia le pide a Lucía que le cuente a Marek lo que le pasó el viernes. Primera escucha: la historia en sí, cómo Lucía acabó en la cochera de los tranvías y cómo volvió a casa. Segunda: fíjate en cuándo deja de contar en pasado y pasa al presente: siedzę, patrzę, budzę się, słyszę."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u1-tram-pl.png",
+      "alt": "Lucía se despierta desorientada en un tranvía vacío, de noche, en las cocheras; el conductor la alumbra con una linterna y sonríe."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Palabras de una buena anécdota" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Palabras de una buena anécdota"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -196,7 +209,11 @@
       "right": "Po dziesięciu minutach przyjechała taksówka.",
       "explanation": "«A los diez minutos» es po + locativo: po dziesięciu minutach, po chwili, po godzinie. Za dziesięć minut es «dentro de diez minutos» (desde ahora): będę za dziesięć minut."
     },
-    { "type": "section", "phase": "sound", "title": "La melodía de la anécdota" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La melodía de la anécdota"
+    },
     {
       "type": "explanation",
       "text": "Una buena anécdota tiene ritmo. Antes del clímax se hace una pausa breve con la voz suspendida: i nagle… (pausa) zamykają mi się oczy. Los oyentes polacos también reaccionan (Nie mów!, I co dalej?, No coś ty!), aunque algo menos que los españoles. Recuerda que en polaco el acento cae casi siempre en la penúltima sílaba: za-JEZD-nia, mo-tor-NI-czy, KRÓT-ko MÓ-wiąc."
@@ -213,7 +230,11 @@
         ["Krótko mówiąc…", "[KRUT-ko MU-vionts]", "ó = u; ą ante c suena «on»"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La historia en presente" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La historia en presente"
+    },
     {
       "type": "reading",
       "title": "Jak Warszawa wstała z gruzów",
@@ -233,7 +254,11 @@
         "La reconstrucción del casco antiguo de Varsovia es motivo de orgullo nacional. Por eso, cuando un polaco te cuenta la historia de su ciudad, a menudo empieza por 1944 y 1945, y la cuenta en presente."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: tu anécdota" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: tu anécdota"
+    },
     {
       "type": "mission",
       "title": "Cuenta en polaco algo que te pasó",
@@ -269,8 +294,14 @@
           "text": "Popatrzył na mnie i westchnął.",
           "translation": "Me miró y suspiró."
         },
-        { "text": "Nie mów! I co dalej?", "translation": "¡No me digas! ¿Y luego qué?" },
-        { "text": "Gdzie tam!", "translation": "¡Qué va!" },
+        {
+          "text": "Nie mów! I co dalej?",
+          "translation": "¡No me digas! ¿Y luego qué?"
+        },
+        {
+          "text": "Gdzie tam!",
+          "translation": "¡Qué va!"
+        },
         {
           "text": "Krótko mówiąc, wróciłam o drugiej.",
           "translation": "Total, que volví a las dos."

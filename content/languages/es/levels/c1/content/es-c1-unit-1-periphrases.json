@@ -11,10 +11,19 @@
   "title": "Jednostka 1B. Estaba a punto de irme cuando… — peryfrazy w opowiadaniu",
   "description": "Opowiadasz precyzyjniej dzięki peryfrazom: llevaba tres horas esperando, iba a irme, estaba a punto de, acababa de llegar, nos pusimos a buscar, se echó a reír, volví a llamarla, acabamos cenando, sigo sin saber.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Una historia muy de Fallas" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Una historia muy de Fallas"
+    },
     {
       "type": "explanation",
       "text": "Listopad, przerwa obiadowa w biurze. Jutro Carlos i jego żona Rosa obchodzą piętnastą rocznicę ślubu, więc Amparo i Ola pytają, jak się poznali. Za pierwszym razem posłuchaj historii: gdzie, kiedy i dlaczego zgubiona ulica okazała się szczęśliwa. Za drugim wypisz konstrukcje z dwoma czasownikami: llevaba… esperando, estaba a punto de…, acababa de…, nos pusimos a…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u1-fallas.png",
+      "alt": "Noc Fallas w Walencji: chłopak i dziewczyna śmieją się pod markizą baru, pada deszcz, a w głębi płonie ogromna figura."
     },
     {
       "type": "dialogue",
@@ -81,7 +90,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Spotkania, rocznice i święta" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Spotkania, rocznice i święta"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -103,7 +116,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — MUY DE + rzeczownik to „bardzo w stylu…”: una historia muy de Fallas, un plan muy de Carlos. HACER AÑOS to „obchodzić urodziny” (hoy hago treinta años), a HACER QUINCE AÑOS DE CASADOS — rocznicę ślubu. METERSE to „wejść gdzieś, schronić się”: nos metimos en un bar. ECHARSE A REÍR dosłownie „rzucić się do śmiechu”: wybuchnąć śmiechem."
     },
-    { "type": "section", "phase": "structure", "title": "Peryfrazy werbalne w opowiadaniu" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Peryfrazy werbalne w opowiadaniu"
+    },
     {
       "type": "explanation",
       "text": "Peryfraza to połączenie czasownika pomocniczego (llevar, ir, estar, acabar, ponerse, echarse, volver, seguir) z bezokolicznikiem albo gerundio. Polski wyraża te znaczenia przedrostkami, aspektem albo słówkami (właśnie, już, znowu, dopiero co). Hiszpański robi to peryfrazami. Dzięki nim opowiadanie jest precyzyjne: wiadomo, co trwało, co się dopiero zaczęło, co prawie się stało, a co powtórzyło."
@@ -164,7 +181,11 @@
       "type": "explanation",
       "text": "Zaimki przy peryfrazach mogą stać przed czasownikiem pomocniczym albo dołączone do bezokolicznika: la volví a llamar = volví a llamarla; me iba a ir = iba a irme. Oba warianty są poprawne. W mowie Hiszpanie częściej stawiają zaimek z przodu."
     },
-    { "type": "section", "phase": "sound", "title": "Zlewanie samogłosek w peryfrazach" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Zlewanie samogłosek w peryfrazach"
+    },
     {
       "type": "explanation",
       "text": "W peryfrazach często spotykają się dwie samogłoski: iba a hacer, volví a llamarla, estaba a punto. W płynnej mowie zlewają się w jedną sylabę (sinalefa): iba a hacer brzmi jak [I-ba-θER], a dwa identyczne „a” stają się jednym, trochę dłuższym. Nie rób pauzy przed a: to nie osobne słowo, tylko łącznik."
@@ -181,7 +202,11 @@
         ["acababa de llegar", "[a-ka-BA-ba-de-je-GAR]", "spokojnie, sylaba po sylabie"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Las Fallas" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Las Fallas"
+    },
     {
       "type": "reading",
       "title": "Cinco días de fuego y pólvora",
@@ -201,7 +226,11 @@
         "Albacete leży w Kastylii-La Manchy, około dwóch godzin samochodem od Walencji. Wielu mieszkańców Walencji pochodzi z sąsiednich regionów albo z innych krajów: Carlos to tylko jeden przykład."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: jak się poznaliście?" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: jak się poznaliście?"
+    },
     {
       "type": "mission",
       "title": "Opowiedz historię spotkania",
@@ -221,20 +250,38 @@
           "text": "Llevaba tres horas esperando.",
           "translation": "Od trzech godzin czekałem."
         },
-        { "text": "Eso iba a hacer.", "translation": "Właśnie to miałem zrobić." },
+        {
+          "text": "Eso iba a hacer.",
+          "translation": "Właśnie to miałem zrobić."
+        },
         {
           "text": "Estaba a punto de irme cuando…",
           "translation": "Już miałem iść, kiedy…"
         },
-        { "text": "Acababa de llegar.", "translation": "Dopiero co przyjechałem." },
-        { "text": "Nos pusimos a buscarla.", "translation": "Zaczęliśmy jej szukać." },
-        { "text": "Se echó a reír.", "translation": "Wybuchnęła śmiechem." },
-        { "text": "Volví a llamarla.", "translation": "Znowu do niej zadzwoniłem." },
+        {
+          "text": "Acababa de llegar.",
+          "translation": "Dopiero co przyjechałem."
+        },
+        {
+          "text": "Nos pusimos a buscarla.",
+          "translation": "Zaczęliśmy jej szukać."
+        },
+        {
+          "text": "Se echó a reír.",
+          "translation": "Wybuchnęła śmiechem."
+        },
+        {
+          "text": "Volví a llamarla.",
+          "translation": "Znowu do niej zadzwoniłem."
+        },
         {
           "text": "Acabamos cenando juntos.",
           "translation": "Skończyło się na wspólnej kolacji."
         },
-        { "text": "Sigo sin saber dónde está.", "translation": "Nadal nie wiem, gdzie to jest." }
+        {
+          "text": "Sigo sin saber dónde está.",
+          "translation": "Nadal nie wiem, gdzie to jest."
+        }
       ],
       "canDo": [
         "powiedzieć, od jak dawna coś trwało: llevaba + czas + gerundio",

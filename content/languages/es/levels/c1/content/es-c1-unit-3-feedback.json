@@ -11,10 +11,19 @@
   "title": "Jednostka 3B. No es eso, sino… — rozmowa oceniająca",
   "description": "Prowadzisz rozmowę oceniającą i negocjujesz w pracy: pero czy sino, sino que, no solo… sino también, ahora bien, sin embargo, no obstante, en cambio, aun así, de todos modos. Poznajesz hiszpańskie pagas extra i prawo do pracy zdalnej.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La evaluación anual" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La evaluación anual"
+    },
     {
       "type": "explanation",
       "text": "Styczeń. Ola ma coroczną rozmowę oceniającą z Amparo. Za pierwszym razem posłuchaj, co Amparo chwali, co radzi poprawić i o co na koniec prosi Ola. Za drugim wypisz słowa, które wprowadzają kontrast: ahora bien, sino, sin embargo, en cambio, no obstante, aun así, de todos modos."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u3-appraisal.png",
+      "alt": "Rozmowa oceniająca: szefowa w okularach uśmiecha się zachęcająco do młodej kobiety, która robi notatki."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Evaluación y condiciones" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Evaluación y condiciones"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -108,7 +121,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — QUEDARSE CORTO to „nie dociągnąć”: me quedé corta con la comida (zrobiłam za mało jedzenia). ENSAYAR to „robić próbę”, jak w teatrze: ensayo general to próba generalna. YA QUE ESTAMOS otwiera nowy temat przy okazji. SUBIDA to podwyżka pensji albo cen; przeciwieństwo to bajada."
     },
-    { "type": "section", "phase": "structure", "title": "Pero, sino i inne kontrasty" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Pero, sino i inne kontrasty"
+    },
     {
       "type": "explanation",
       "text": "Polskie „ale” ma w hiszpańskim kilka odpowiedników. Pero dodaje drugą informację, która częściowo kłóci się z pierwszą: es caro, pero bueno. Sino poprawia: po przeczeniu zastępuje jedną rzecz drugą (no A, sino B), jak polskie „tylko” albo „lecz”. W rozmowie oceniającej, mailu czy raporcie przydają się też łączniki staranne: ahora bien, sin embargo, no obstante, en cambio."
@@ -173,7 +190,11 @@
       "right": "Mi hermano es alto; en cambio, yo soy bajo. / Es alto; sin embargo, no juega al baloncesto.",
       "explanation": "En cambio zestawia dwie różne rzeczy albo osoby (on — ja, projekty — prezentacje). Jeśli chcesz powiedzieć, że coś przeczy oczekiwaniom, użyj sin embargo albo aun así."
     },
-    { "type": "section", "phase": "sound", "title": "Kontrast w głosie" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Kontrast w głosie"
+    },
     {
       "type": "explanation",
       "text": "W zdaniu z no… sino… akcent pada mocniej na dwie zestawione rzeczy: el problema no es el IDIOMA, sino los NERVIOS. Głos wznosi się na pierwszej i opada na drugiej. Łączniki typu sin embargo albo ahora bien mówi się wolniej, z krótką pauzą po nich: to sygnał, że teraz przyjdzie ważna część."
@@ -194,7 +215,11 @@
         ["sino que", "[SI-no ke]", "akcent na si"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Sueldo y condiciones" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Sueldo y condiciones"
+    },
     {
       "type": "reading",
       "title": "Catorce pagas y un día en casa",
@@ -214,7 +239,11 @@
         "Propozycja Oli (nie więcej pieniędzy, tylko więcej pracy zdalnej) to typowy sposób negocjowania, kiedy podwyżki są ustalone z góry: rozmawia się o warunkach, nie tylko o pensji."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: rozmowa o warunkach" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: rozmowa o warunkach"
+    },
     {
       "type": "mission",
       "title": "Przygotuj się do rozmowy oceniającej",
@@ -258,7 +287,10 @@
           "text": "De todos modos, lo hablo con dirección.",
           "translation": "Tak czy inaczej, porozmawiam z zarządem."
         },
-        { "text": "Ya que estamos…", "translation": "Skoro już o tym mowa…" }
+        {
+          "text": "Ya que estamos…",
+          "translation": "Skoro już o tym mowa…"
+        }
       ],
       "canDo": [
         "odróżnić pero od sino i użyć sino que przed zdaniem",

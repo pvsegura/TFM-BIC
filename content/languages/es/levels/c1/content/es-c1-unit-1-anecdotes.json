@@ -11,10 +11,19 @@
   "title": "Jednostka 1A. Total, que… — opowiadanie anegdot",
   "description": "Pierwsza lekcja C1: opowiadasz anegdotę tak, jak robią to Hiszpanie. Łączysz czasy przeszłe (tło, wydarzenia, to, co było wcześniej) z presente histórico w kulminacji i prowadzisz słuchacza znacznikami: pues nada, de repente, a los diez minutos, total, que…",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Lo del balcón" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Lo del balcón"
+    },
     {
       "type": "explanation",
       "text": "Październik, druga jesień Oli w Walencji. Kolacja u Nurii. Nuria prosi Olę, żeby opowiedziała Carlosowi, co jej się przydarzyło w sobotę. Za pierwszym razem posłuchaj samej historii: jak Ola utknęła na balkonie i jak się z niego wydostała. Za drugim zwróć uwagę, kiedy Ola przestaje mówić w czasie przeszłym i przechodzi na teraźniejszy: se cierra, me quedo, bajo."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u1-balcony.png",
+      "alt": "Młoda kobieta w pluszowej piżamie schodzi z balkonu po czerwonej drabinie strażackiej; na ulicy sąsiedzi biją brawo, a z okna patrzy starsza pani."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa dobrej anegdoty" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa dobrej anegdoty"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -188,7 +201,11 @@
       "right": "Total, que me quedé fuera.",
       "explanation": "Total, que… nie ma nic wspólnego z „totalnie”: to „krótko mówiąc, w rezultacie”. Zapowiada zakończenie historii, zwykle po długim opisie. W mowie que często się zostawia: total, que bajo por la escalera."
     },
-    { "type": "section", "phase": "sound", "title": "Melodia anegdoty" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Melodia anegdoty"
+    },
     {
       "type": "explanation",
       "text": "Dobra anegdota ma rytm. Przed kulminacją robi się krótką pauzę i podnosi głos na ostatnim słowie zawieszonej frazy: la puerta se cierra de golpe… (pauza) y yo, fuera. Słuchacz pomaga: ¡No me digas!, ¿Y qué hiciste?, ¡Qué fuerte! To nie przerywanie, tylko znak, że słucha. Wykrzyknienia wymawia się z mocnym akcentem na jednym słowie: ¡QUÉ va!, ¡no me DI-gas!"
@@ -205,7 +222,11 @@
         ["Total, que…", "[to-TAL ke]", "zwolnij: zaraz będzie puenta"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Historia w czasie teraźniejszym" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Historia w czasie teraźniejszym"
+    },
     {
       "type": "reading",
       "title": "La riada que cambió Valencia",
@@ -225,7 +246,11 @@
         "Wielka powódź Walencji (la riada de 1957) zmieniła miasto: rzekę przeniesiono na południe, a dawne koryto zamieniono w park. Jeśli mieszkasz w Walencji, spacerujesz po rzece, w której od dziesięcioleci nie ma wody."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twoja anegdota" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twoja anegdota"
+    },
     {
       "type": "mission",
       "title": "Opowiedz historię, która ci się przydarzyła",
@@ -241,12 +266,18 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Cuéntale lo del sábado.", "translation": "Opowiedz mu o tej sobocie." },
+        {
+          "text": "Cuéntale lo del sábado.",
+          "translation": "Opowiedz mu o tej sobocie."
+        },
         {
           "text": "Era sábado y hacía un sol precioso.",
           "translation": "Była sobota i świeciło piękne słońce."
         },
-        { "text": "Yo había salido al balcón.", "translation": "Wyszłam (wcześniej) na balkon." },
+        {
+          "text": "Yo había salido al balcón.",
+          "translation": "Wyszłam (wcześniej) na balkon."
+        },
         {
           "text": "De repente, la puerta se cierra de golpe.",
           "translation": "Nagle drzwi się zatrzaskują."
@@ -255,8 +286,14 @@
           "text": "A los diez minutos aparece un camión de bomberos.",
           "translation": "Po dziesięciu minutach pojawia się wóz strażacki."
         },
-        { "text": "¡No me digas! ¿Y qué hiciste?", "translation": "Nie mów! I co zrobiłaś?" },
-        { "text": "¡Qué va!", "translation": "Skąd! Gdzie tam!" },
+        {
+          "text": "¡No me digas! ¿Y qué hiciste?",
+          "translation": "Nie mów! I co zrobiłaś?"
+        },
+        {
+          "text": "¡Qué va!",
+          "translation": "Skąd! Gdzie tam!"
+        },
         {
           "text": "Total, que bajo por la escalera.",
           "translation": "Krótko mówiąc, schodzę po drabinie."

@@ -11,10 +11,19 @@
   "title": "Unidad 3A. Pięć osób przyszło — numerales y concordancia",
   "description": "Presentas cifras en una reunión sin fallar la concordancia: dwie osoby przyszły pero pięć osób przyszło, dwóch kolegów, pięciu programistów, piętnaście procent, połowa zespołu, półtorej godziny, około dwustu osób.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La reunión de los lunes" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La reunión de los lunes"
+    },
     {
       "type": "explanation",
       "text": "Enero, oficina de Varsovia. En la reunión de los lunes, Marek presenta los resultados del trimestre; Ewa y Lucía preguntan. Primera escucha: ¿qué tal ha ido el trimestre y qué novedades hay? Segunda: fíjate en la forma del verbo detrás de cada número: przyszły o przyszło, zapisały o zapisało, przyjdzie o przyjdą."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u3-meeting-pl.png",
+      "alt": "Reunión en una oficina de Varsovia: un hombre señala un gráfico de barras, una compañera toma notas y Lucía pregunta con un café en la mano."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Cifras y resultados" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Cifras y resultados"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — WZROSNĄĆ O + acusativo es «subir en»: wzrosła o piętnaście procent (subió un 15 %), spadła o dwa procent (bajó un 2 %). Sin o, la cifra es el resultado: wzrosła do miliona (subió hasta un millón). ZAPISAĆ SIĘ NA + acusativo es «apuntarse a»: na kurs, na szkolenie. Y BYLE + frase es «con tal de que»: byle nie padało."
     },
-    { "type": "section", "phase": "structure", "title": "Número, sustantivo y verbo" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Número, sustantivo y verbo"
+    },
     {
       "type": "explanation",
       "text": "En español el número no cambia nada: «dos personas vinieron», «cinco personas vinieron». En polaco el número decide el caso del sustantivo y la forma del verbo. Hay tres grupos: el 1; el 2, 3 y 4 (y los compuestos que acaban en 2, 3, 4, salvo 12, 13, 14); y todos los demás, del 5 en adelante, además de kilka, kilkanaście, ile o wiele."
@@ -216,7 +233,11 @@
       "right": "Dwadzieścia jeden osób.",
       "explanation": "En los compuestos jeden no se declina ni concuerda, y el sustantivo va en genitivo plural, como con 5."
     },
-    { "type": "section", "phase": "sound", "title": "Números largos" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Números largos"
+    },
     {
       "type": "explanation",
       "text": "Cada parte de un número compuesto lleva su propio acento en la penúltima sílaba: DWA-dzie-ścia DWIE, STO dwa-DZIE-ścia. En una reunión, di las cifras despacio y con una pequeña pausa antes del sustantivo: dwanaście… osób. Así ganas un segundo para elegir la forma correcta."
@@ -233,7 +254,11 @@
         ["tysięcy", "[ti-SHEN-tsi]", "ę antes de c suena «en»"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El trabajo en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El trabajo en Polonia"
+    },
     {
       "type": "reading",
       "title": "Polska praca w liczbach",
@@ -253,7 +278,11 @@
         "Equivocarse con los numerales es normal, incluso para los nativos. Si dudas, puedes reformular: en vez de pięć osób przyszło, di przyszło pięć osób; con el verbo delante, la concordancia en singular suena más natural."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: presentar resultados" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: presentar resultados"
+    },
     {
       "type": "mission",
       "title": "Presenta las cifras de un proyecto",
@@ -277,15 +306,30 @@
           "text": "Ilu klientów zrezygnowało?",
           "translation": "¿Cuántos clientes se han dado de baja?"
         },
-        { "text": "Około dwustu.", "translation": "Unos doscientos." },
-        { "text": "Zapisało się dwanaście osób.", "translation": "Se han apuntado doce personas." },
-        { "text": "Przyjdą dwie projektantki.", "translation": "Vienen dos diseñadoras." },
+        {
+          "text": "Około dwustu.",
+          "translation": "Unos doscientos."
+        },
+        {
+          "text": "Zapisało się dwanaście osób.",
+          "translation": "Se han apuntado doce personas."
+        },
+        {
+          "text": "Przyjdą dwie projektantki.",
+          "translation": "Vienen dos diseñadoras."
+        },
         {
           "text": "Przyjdzie trzech nowych programistów.",
           "translation": "Vienen tres programadores nuevos."
         },
-        { "text": "Połowa biurek jest wolna.", "translation": "La mitad de las mesas está libre." },
-        { "text": "Półtorej godziny.", "translation": "Hora y media." }
+        {
+          "text": "Połowa biurek jest wolna.",
+          "translation": "La mitad de las mesas está libre."
+        },
+        {
+          "text": "Półtorej godziny.",
+          "translation": "Hora y media."
+        }
       ],
       "canDo": [
         "concordar sustantivo y verbo con 1, con 2–4 y con 5 o más",

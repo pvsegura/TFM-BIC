@@ -11,10 +11,19 @@
   "title": "Jednostka 2B. ¡Haberlo dicho! — wyrzuty i modalność w przeszłości",
   "description": "Mówisz o tym, co powinno było się stać, a się nie stało: tendría que haberlo dicho, podrías haberme preguntado, deberías haber mirado, no tenías por qué, ¡haberlo dicho!, más nos habría valido. Odróżniasz debí (powinienem był) od debí de (pewnie) i przepraszasz po hiszpańsku.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Seis billetes a Madrid" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Seis billetes a Madrid"
+    },
     {
       "type": "explanation",
       "text": "Grudzień, biuro. Ola kupiła dla zespołu bilety na targi w Madrycie, ale termin się zmienił, a Carlos jej o tym nie powiedział. Za pierwszym razem posłuchaj, kto ma do kogo pretensje i jak to się kończy. Za drugim wypisz zdania o tym, co ktoś powinien był albo mógł zrobić: te lo tendría que haber dicho, podrías haberme preguntado, ¡haberlo dicho!…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u2-tickets.png",
+      "alt": "Biuro przed świętami: młoda kobieta pokazuje telefon z biletami, mężczyzna łapie się za głowę, a starsza koleżanka uspokaja ich gestem."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Culpas y disculpas" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Culpas y disculpas"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -108,7 +121,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — CAER to „spaść”, ale no caí (skrót od no caí en la cuenta) to „nie wpadłem na to”. SE ME OLVIDÓ brzmi łagodniej niż lo olvidé: zapomnienie „samo mi się przydarzyło”. ¿CÓMO QUE NO? powtarza słowa rozmówcy i protestuje: ¿cómo que mañana? (jak to jutro?). A VER SI + indicativo to życzenie z nutą przytyku: a ver si lees los correos."
     },
-    { "type": "section", "phase": "structure", "title": "Co powinno było się stać" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Co powinno było się stać"
+    },
     {
       "type": "explanation",
       "text": "Kiedy mówisz o przeszłości, która mogła potoczyć się inaczej, hiszpański używa czasownika modalnego w condicional i bezokolicznika złożonego: haber + participio. Polski mówi powinienem był powiedzieć, mogłaś zapytać. Hiszpański mówi tendría que haber dicho, podrías haber preguntado. To condicional (tendría, podrías, debería) zaznacza, że chodzi o coś niespełnionego."
@@ -179,7 +196,11 @@
       "right": "No tenías por qué comprarlos. / No hacía falta comprarlos.",
       "explanation": "No tenías que comprarlos może brzmieć jak „nie wolno ci było ich kupić”. Brak konieczności to no tenías por qué albo no hacía falta. Pierwsze sugeruje też, że nie było ku temu powodu."
     },
-    { "type": "section", "phase": "sound", "title": "Długie łańcuchy czasowników" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Długie łańcuchy czasowników"
+    },
     {
       "type": "explanation",
       "text": "Te lo tendría que haber dicho to sześć słów, które w mowie brzmią jak jedno. Zaimki i que są nieakcentowane, akcent pada tylko na tendría i dicho. Que haber zlewa się w [kea-BER], a h jest nieme. Ćwicz najpierw powoli, potem coraz szybciej, aż zdanie popłynie."
@@ -200,7 +221,11 @@
         ["más nos habría valido", "[mas nos a-BRI-a ba-LI-do]", "v jak b"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Pedir perdón" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Pedir perdón"
+    },
     {
       "type": "reading",
       "title": "Perdona, culpa mía",
@@ -220,7 +245,11 @@
         "Ostatnie zdanie Oli, a ver si lees los correos, to przytyk z uśmiechem. Między kolegami, którzy się lubią, taki żart zamyka sprawę bez urazy."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: rozmowa o błędzie" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: rozmowa o błędzie"
+    },
     {
       "type": "mission",
       "title": "Wyjaśnij nieporozumienie i znajdź rozwiązanie",
@@ -240,7 +269,10 @@
           "text": "Te lo tendría que haber dicho.",
           "translation": "Powinienem był ci to powiedzieć."
         },
-        { "text": "¡Haberlo dicho!", "translation": "Trzeba było powiedzieć!" },
+        {
+          "text": "¡Haberlo dicho!",
+          "translation": "Trzeba było powiedzieć!"
+        },
         {
           "text": "Podrías haberme preguntado.",
           "translation": "Mogłaś mnie zapytać."
@@ -261,7 +293,10 @@
           "text": "Debí de leer el correo.",
           "translation": "Pewnie przeczytałem maila."
         },
-        { "text": "La culpa es mía.", "translation": "To moja wina." }
+        {
+          "text": "La culpa es mía.",
+          "translation": "To moja wina."
+        }
       ],
       "canDo": [
         "wyrazić żal i wyrzut wobec przeszłości: tendría que haber, debería haber, podría haber",

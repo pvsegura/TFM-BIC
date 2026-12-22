@@ -11,10 +11,19 @@
   "title": "Jednostka 2A. Yo diría que… — łagodzenie opinii",
   "description": "Krytykujesz uprzejmie i szczerze zarazem: yo diría que, me da la impresión de que, igual me equivoco, pero…, un pelín, tampoco es que + subjuntivo, habría que… Uczysz się, jak Hiszpanie łagodzą opinię o cudzej pracy i jak odczytać ich „nie” ukryte w ya veremos.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "El logo de la panadería" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El logo de la panadería"
+    },
     {
       "type": "explanation",
       "text": "Grudzień. Nuria otwiera piekarnię i pokazuje Oli i Carlosowi logo od projektanta. Prosi o szczerość, ale widać, że jest z niego dumna. Za pierwszym razem posłuchaj, co im się nie podoba i co proponują. Za drugim wypisz wszystkie słowa, którymi łagodzą krytykę: yo diría, un pelín, igual me equivoco, a lo mejor, tampoco es que…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u2-logo.png",
+      "alt": "Piekarka w fartuchu pokazuje kartkę z projektem dwojgu przyjaciołom, którzy uśmiechają się uprzejmie, z lekkim wahaniem."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Słowa, które łagodzą" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Słowa, które łagodzą"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -108,7 +121,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PELÍN to „włosek”: un pelín oscuro jest ciemny tylko o włos. ESO SÍ wtrącone w zdanie wprowadza zastrzeżenie: está muy bien, eso sí, un poco caro. NO ES POR NADA, PERO… brzmi skromnie, ale zapowiada coś ważnego, często pretensję. IGUAL w potocznym hiszpańskim to nie tylko „tak samo”: igual me equivoco znaczy „może się mylę”."
     },
-    { "type": "section", "phase": "structure", "title": "Strategie łagodzenia" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Strategie łagodzenia"
+    },
     {
       "type": "explanation",
       "text": "Kiedy oceniasz czyjąś pracę, liczy się nie tylko to, co mówisz, ale też jak. Carlos i Ola mówią Nurii jasno, że logo trzeba zmienić, a mimo to nikt się nie obraża. Używają kilku strategii naraz: zaczynają od pochwały, mówią o swoim wrażeniu zamiast o faktach, zmniejszają problem (un pelín, algo), wyrażają niepewność (igual, a lo mejor) i proponują rozwiązania w condicional."
@@ -175,7 +192,11 @@
       "right": "Igual me equivoco = A lo mejor me equivoco.",
       "explanation": "Na początku zdania igual w mowie potocznej znaczy „może, możliwe, że”. Znaczenie „tak samo” ma w innych miejscach: es igual que el otro, me da igual."
     },
-    { "type": "section", "phase": "sound", "title": "Melodia ostrożności" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Melodia ostrożności"
+    },
     {
       "type": "explanation",
       "text": "Łagodzenie słychać też w głosie. A ver… i pues… się przeciąga, żeby zyskać czas i pokazać namysł. No sé… kończy się zawieszonym głosem. Pochwałę mówi się wyraźnie, a zastrzeżenie ciszej i szybciej. ¿Eh? na końcu (tampoco es que sea fea, ¿eh?) szuka zgody rozmówcy i idzie w górę."
@@ -192,7 +213,11 @@
         ["igual me equivoco", "[i-GUAL me e-ki-BO-ko]", "u w gual jak ł"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Ya veremos" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Ya veremos"
+    },
     {
       "type": "reading",
       "title": "Diccionario de respuestas que no son un sí",
@@ -212,7 +237,11 @@
         "Kiedy Nuria mówi o sea, que no os gusta, Ola od razu zaprzecza: ¡que no, mujer! Szybkie zaprzeczenie i wyjaśnienie (lo que pasa es que…) pomagają uratować relację, kiedy ktoś odebrał krytykę za ostro."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: szczera opinia" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: szczera opinia"
+    },
     {
       "type": "mission",
       "title": "Oceń czyjąś pracę tak, żeby pomóc, a nie zranić",
@@ -244,7 +273,10 @@
           "text": "Me da la impresión de que no se lee bien.",
           "translation": "Mam wrażenie, że jest mało czytelne."
         },
-        { "text": "Tampoco es que sea fea.", "translation": "Nie żeby była brzydka." },
+        {
+          "text": "Tampoco es que sea fea.",
+          "translation": "Nie żeby była brzydka."
+        },
         {
           "text": "Yo probaría con algo más sencillo.",
           "translation": "Ja spróbowałbym czegoś prostszego."
@@ -253,7 +285,10 @@
           "text": "Pero vamos, que es muy buena idea.",
           "translation": "Ale w sumie to bardzo dobry pomysł."
         },
-        { "text": "Ya veremos.", "translation": "Zobaczymy (czyli raczej nie)." }
+        {
+          "text": "Ya veremos.",
+          "translation": "Zobaczymy (czyli raczej nie)."
+        }
       ],
       "canDo": [
         "ocenić czyjąś pracę szczerze, ale uprzejmie",

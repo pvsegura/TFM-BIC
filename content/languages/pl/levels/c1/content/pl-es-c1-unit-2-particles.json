@@ -11,10 +11,19 @@
   "title": "Unidad 2A. Przecież, chyba, w sumie — las partículas de la opinión",
   "description": "Opinas con matices como un polaco: przecież (pero si…), chyba (creo que), raczej (más bien), w sumie (bien pensado), niby (en teoría), właściwie (en realidad), akurat (justo / ¡sí, hombre!), aż (hasta) y bynajmniej (en absoluto), la partícula que muchos polacos usan mal.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "A la salida del cine" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "A la salida del cine"
+    },
     {
       "type": "explanation",
       "text": "Diciembre, Varsovia. Lucía, Kasia y Tomek salen del cine Muranów después de ver una película polaca de autor. Primera escucha: ¿a quién le ha gustado y a quién no tanto? Segunda: apunta las palabritas que no se traducen palabra por palabra: w sumie, chyba, przecież, niby, akurat, właściwie, raczej, bynajmniej, aż."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u2-cinema-pl.png",
+      "alt": "Lucía, Kasia y Tomek comentan una película a la salida del cine, en una calle nevada de Varsovia."
     },
     {
       "type": "dialogue",
@@ -86,7 +95,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Hablar de cine" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Hablar de cine"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -108,7 +121,11 @@
       "type": "explanation",
       "text": "Une y memoriza — ZDJĘCIA son «fotos», pero en el cine son «la fotografía» de la película: autor zdjęć es el director de fotografía. PÓŁTOREJ es «uno y medio» en femenino: półtorej godziny, półtora roku. NIE CHODZI O + acusativo es «no se trata de»: nie chodzi o pieniądze. Y POPŁAKAĆ SIĘ, con po-, es llorar sin quererlo, como «se me saltaron las lágrimas»."
     },
-    { "type": "section", "phase": "structure", "title": "Las partículas modales" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Las partículas modales"
+    },
     {
       "type": "explanation",
       "text": "Las partículas son palabras cortas que no cambian el contenido de la frase, sino la actitud de quien habla: seguridad, duda, sorpresa, ironía. El español hace lo mismo con «pero si», «es que», «vamos», «anda», «sí, hombre». No hay equivalencias exactas: aprende cada partícula con su situación, no con una sola traducción."
@@ -177,7 +194,11 @@
       "right": "No to jaki film oglądamos? / To co oglądamos?",
       "explanation": "Przecież no es un «pues» neutro para empezar a hablar: siempre recuerda algo que el otro debería saber, y puede sonar a reproche. Para enlazar sin reproche usa no to o to."
     },
-    { "type": "section", "phase": "sound", "title": "La melodía de las partículas" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La melodía de las partículas"
+    },
     {
       "type": "explanation",
       "text": "Las partículas llevan buena parte de la emoción. Przecież de protesta se dice con fuerza y la frase sube: PRZE-cież trwał TYL-ko… Niby tak se alarga y queda abierto, esperando el ale. Akurat irónico, solo y con exclamación, baja con decisión: a-KU-rat! W sumie suena tranquilo, casi pensativo."
@@ -194,7 +215,11 @@
         ["Półtorej godziny", "[puł-TO-rei go-DSHI-ni]", "ó = u; ł = u inglesa"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El cine polaco" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El cine polaco"
+    },
     {
       "type": "reading",
       "title": "Od Wajdy do „Idy”",
@@ -214,7 +239,11 @@
         "Akurat! en tono irónico equivale a «¡sí, hombre!» o «¡ya, claro!». Es coloquial y de confianza: entre amigos está bien; en una reunión de trabajo, mejor no."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: comentar una película" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: comentar una película"
+    },
     {
       "type": "mission",
       "title": "Da tu opinión con matices sobre una película o serie",
@@ -230,20 +259,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "No i jak? Podobało ci się?", "translation": "¿Y bien? ¿Te ha gustado?" },
-        { "text": "W sumie tak.", "translation": "Bien pensado, sí." },
+        {
+          "text": "No i jak? Podobało ci się?",
+          "translation": "¿Y bien? ¿Te ha gustado?"
+        },
+        {
+          "text": "W sumie tak.",
+          "translation": "Bien pensado, sí."
+        },
         {
           "text": "Przecież trwał tylko półtorej godziny!",
           "translation": "¡Pero si solo duraba hora y media!"
         },
-        { "text": "Niby tak, ale…", "translation": "En teoría sí, pero…" },
-        { "text": "Raczej się nudziłem.", "translation": "Más bien me aburrí." },
+        {
+          "text": "Niby tak, ale…",
+          "translation": "En teoría sí, pero…"
+        },
+        {
+          "text": "Raczej się nudziłem.",
+          "translation": "Más bien me aburrí."
+        },
         {
           "text": "Bynajmniej nie mówię, że jest zły.",
           "translation": "No digo en absoluto que sea malo."
         },
-        { "text": "Aż się popłakałam.", "translation": "Hasta lloré." },
-        { "text": "Akurat!", "translation": "¡Sí, hombre! / ¡Ya, claro!" }
+        {
+          "text": "Aż się popłakałam.",
+          "translation": "Hasta lloré."
+        },
+        {
+          "text": "Akurat!",
+          "translation": "¡Sí, hombre! / ¡Ya, claro!"
+        }
       ],
       "canDo": [
         "matizar una opinión con chyba, raczej, w sumie y właściwie",

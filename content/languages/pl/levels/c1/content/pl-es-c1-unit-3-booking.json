@@ -11,10 +11,19 @@
   "title": "Unidad 3B. Stolik dla dziesięciu osób — numerales colectivos y declinación",
   "description": "Reservas una cena de empresa y declinas los números: dla dziesięciu osób, z dwoma krzesłami, z dwiema koleżankami, z trzema kolegami; usas los colectivos (nas troje, dwoje dzieci, przyszło nas czworo) y obaj, obie, oboje.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Una mesa para el viernes" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Una mesa para el viernes"
+    },
     {
       "type": "explanation",
       "text": "Febrero. El equipo quiere dar la bienvenida a las personas nuevas con una cena. Ewa le pide a Lucía que reserve mesa, y Lucía llama al restaurante. Primera escucha: ¿para cuántas personas reserva y qué problema hay? Segunda: fíjate en las formas de los números detrás de dla, z y o: dla dziesięciu, z dwoma, z dwiema, z trzema, y en nas troje, nas czworo."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u3-restaurant-pl.png",
+      "alt": "Cena de empresa en un restaurante polaco: un grupo grande comparte pierogi y ensaladas, y Lucía levanta la copa."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En el restaurante" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En el restaurante"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -118,7 +131,11 @@
       "type": "explanation",
       "text": "Une y memoriza — STOLIK es el diminutivo de stół: en un restaurante se reserva stolik aunque la mesa sea grande. DOSTAWIĆ es «poner al lado, añadir»: dostawić krzesło, dostawić łóżko. ZAŁATWIĆ es «resolver, arreglar» un trámite: załatwione, «hecho». Y NIKT NIKOMU NIC NIE POWIEDZIAŁ muestra la negación múltiple polaca: tres negativos y nie, todo correcto."
     },
-    { "type": "section", "phase": "structure", "title": "Los números en todos los casos" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Los números en todos los casos"
+    },
     {
       "type": "explanation",
       "text": "Los números polacos se declinan. Después de dla, bez, około u od (genitivo), z (instrumental) u o (locativo), el número cambia de forma junto con el sustantivo: dla dziesięciu osób, z dwoma krzesłami, o trzech projektach. Hay una buena noticia: del 5 en adelante casi todos los casos acaban en -u, y solo el instrumental tiene una forma propia en -oma."
@@ -186,7 +203,11 @@
       "right": "Pięć osób. / Dwie kobiety. / Dwoje ludzi (un hombre y una mujer).",
       "explanation": "Los colectivos no van con sustantivos femeninos como osoba o kobieta. Para un grupo mixto, usa el colectivo con una palabra que incluya a los dos: dwoje ludzi, troje przyjaciół, czworo studentów."
     },
-    { "type": "section", "phase": "sound", "title": "Formas que se parecen" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Formas que se parecen"
+    },
     {
       "type": "explanation",
       "text": "Dwoma y dwiema solo se distinguen por la vocal del medio: DWO-ma, DWIE-ma. Pronuncia esa vocal con claridad. En los colectivos, el acento va en la penúltima sílaba también cuando se declinan: CZWO-ro, CZWOR-ga, pię-CIO-ro, pię-CIOR-ga."
@@ -203,7 +224,11 @@
         ["obiema", "[o-BYE-ma]", "acento en bie"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Comer fuera en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Comer fuera en Polonia"
+    },
     {
       "type": "reading",
       "title": "Rezerwacja, rachunek i napiwek",
@@ -223,7 +248,11 @@
         "La cena de bienvenida (powitanie) o de despedida (pożegnanie) de un compañero es una costumbre extendida en las oficinas polacas, igual que en España."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: organizar una cena" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: organizar una cena"
+    },
     {
       "type": "mission",
       "title": "Reserva una mesa para un grupo",
@@ -243,8 +272,14 @@
           "text": "Stolik dla dziesięciu osób.",
           "translation": "Una mesa para diez personas."
         },
-        { "text": "Nas troje.", "translation": "Nosotros tres (grupo mixto)." },
-        { "text": "Oboje mówili, że przyjdą.", "translation": "Los dos dijeron que vendrían." },
+        {
+          "text": "Nas troje.",
+          "translation": "Nosotros tres (grupo mixto)."
+        },
+        {
+          "text": "Oboje mówili, że przyjdą.",
+          "translation": "Los dos dijeron que vendrían."
+        },
         {
           "text": "Z dwoma dostawionymi krzesłami.",
           "translation": "Con dos sillas añadidas."
@@ -253,9 +288,18 @@
           "text": "Rozmawiałam z dwiema projektantkami.",
           "translation": "He hablado con las dos diseñadoras."
         },
-        { "text": "Z obiema.", "translation": "Con las dos." },
-        { "text": "Przyszło nas czworo.", "translation": "Fuimos cuatro (grupo mixto)." },
-        { "text": "Czy będą z państwem dzieci?", "translation": "¿Vendrán niños con ustedes?" }
+        {
+          "text": "Z obiema.",
+          "translation": "Con las dos."
+        },
+        {
+          "text": "Przyszło nas czworo.",
+          "translation": "Fuimos cuatro (grupo mixto)."
+        },
+        {
+          "text": "Czy będą z państwem dzieci?",
+          "translation": "¿Vendrán niños con ustedes?"
+        }
       ],
       "canDo": [
         "declinar 2, 3, 4 y 5 detrás de dla, z y o",
