@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-listen-teams",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kto broni tortilli bez cebuli?",
+  "explanation": "Dwie drużyny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Carlos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Amparo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Rosa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

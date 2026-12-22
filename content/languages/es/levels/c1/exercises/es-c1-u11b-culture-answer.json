@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-culture-answer",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Blog: jaka odpowiedź jest zawsze bezpieczna?",
+  "explanation": "La mejor es…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że najlepsza jest tortilla twojej mamy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że najlepsza jest tortilla z baru."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że tortilla jest niezdrowa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

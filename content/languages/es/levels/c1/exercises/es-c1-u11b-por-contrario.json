@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-por-contrario",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "El norte es verde; el sur, ___, es seco.",
+  "explanation": "Dwa różne tematy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "por el contrario"
+      },
+      {
+        "id": "opt-b",
+        "text": "al contrario que"
+      },
+      {
+        "id": "opt-c",
+        "text": "lejos de"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

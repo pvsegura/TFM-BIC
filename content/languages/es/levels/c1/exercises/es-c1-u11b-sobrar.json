@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-sobrar",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "„Zostały trzy kawałki.” Co wybierasz?",
+  "explanation": "Jak gustar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Han sobrado tres trozos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha sobrado tres trozos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Hemos sobrado tres trozos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

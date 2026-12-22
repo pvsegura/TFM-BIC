@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-listen-judge",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kogo naśladuje Amparo, mówiąc „Señoría, no tengo más preguntas”?",
+  "explanation": "Znane z filmów.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Adwokata w sądzie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kelnera w restauracji"
+      },
+      {
+        "id": "opt-c",
+        "text": "Lekarza w szpitalu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-listen-call",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co wyznaje Rosa?",
+  "explanation": "Veinticinco años.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od lat dodaje cebulę do tortilli Carlosa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie umie robić tortilli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kupuje tortillę w sklepie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

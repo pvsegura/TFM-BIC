@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-contrario",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "—¿Te molesto? —___, me ayudas mucho.",
+  "explanation": "Samodzielne zaprzeczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al contrario"
+      },
+      {
+        "id": "opt-b",
+        "text": "Por el contrario"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mientras que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

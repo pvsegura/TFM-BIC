@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-sound-contrario",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Gdzie jest szczyt w ¡Todo lo contrario!?",
+  "explanation": "Jeden akcent zdaniowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "con-TRA-rio"
+      },
+      {
+        "id": "opt-b",
+        "text": "TO-do"
+      },
+      {
+        "id": "opt-c",
+        "text": "lo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

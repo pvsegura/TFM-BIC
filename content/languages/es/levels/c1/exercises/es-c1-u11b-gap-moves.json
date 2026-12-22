@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11b-gap-moves",
+  "lessonId": "es-c1-unit-11-tortilla",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: lejos, ello, todo.",
+  "explanation": "Trzy stałe wyrażenia.",
+  "configuration": {
+    "text": "___ de rendirse, volvió a intentarlo. Es mayor, pero no por ___ débil. Perdimos el partido; con ___, fue un gran día.",
+    "gaps": [
+      {
+        "accepted": ["Lejos"]
+      },
+      {
+        "accepted": ["ello"]
+      },
+      {
+        "accepted": ["todo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
