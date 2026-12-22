@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11b-listen-water",
+  "lessonId": "pl-es-c1-unit-11-mountains",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué inconveniente señala Agnieszka del Báltico?",
+  "explanation": "Szesnaście stopni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El agua está fría."
+      },
+      {
+        "id": "opt-b",
+        "text": "El agua está sucia."
+      },
+      {
+        "id": "opt-c",
+        "text": "No hay olas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

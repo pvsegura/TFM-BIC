@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11b-gap-place",
+  "lessonId": "pl-es-c1-unit-11-mountains",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: morze, jezioro, góry.",
+  "explanation": "Dirección o lugar.",
+  "configuration": {
+    "text": "W lipcu byliśmy nad ___. W sierpniu jedziemy nad ___, na kajaki. Zimą zawsze jeździmy w ___.",
+    "gaps": [
+      {
+        "accepted": ["morzem"]
+      },
+      {
+        "accepted": ["jezioro"]
+      },
+      {
+        "accepted": ["góry"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

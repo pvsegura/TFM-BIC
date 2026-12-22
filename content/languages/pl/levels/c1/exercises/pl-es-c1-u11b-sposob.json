@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11b-sposob",
+  "lessonId": "pl-es-c1-unit-11-mountains",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "«Era imposible dormirse.» ¿Qué eliges?",
+  "explanation": "Pasado con było.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie sposób było zasnąć."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie sposób był zasnąć."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie sposób zasnęło."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

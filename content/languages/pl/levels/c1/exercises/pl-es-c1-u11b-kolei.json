@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11b-kolei",
+  "lessonId": "pl-es-c1-unit-11-mountains",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Dónde encaja bien z kolei?",
+  "explanation": "Cambio de tema.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ewa lubi kawę. Tomek z kolei pije tylko herbatę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Z kolei pada, wezmę parasol."
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy z kolei masz czas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

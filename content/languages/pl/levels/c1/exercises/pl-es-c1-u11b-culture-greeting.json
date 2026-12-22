@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u11b-culture-greeting",
+  "lessonId": "pl-es-c1-unit-11-mountains",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué se dice al cruzarse con alguien en un sendero polaco?",
+  "explanation": "Aunque no lo conozcas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dzień dobry"
+      },
+      {
+        "id": "opt-b",
+        "text": "Smacznego"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nada, se mira al suelo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
