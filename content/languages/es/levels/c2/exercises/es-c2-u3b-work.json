@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-work",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 520,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 34,
+    "phase": "structure"
+  },
+  "prompt": "Lupe pisze: Hoy trabajo hasta las ocho. Co to znaczy?",
+  "explanation": "Czasownik trwania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pracuje do ósmej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaczyna dopiero o ósmej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dziś ma wolne."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

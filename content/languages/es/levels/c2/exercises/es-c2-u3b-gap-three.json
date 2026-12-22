@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-gap-three",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw nazwę autobusu: Meksyk, Kuba, Hiszpania.",
+  "explanation": "Jeden pojazd, trzy przystanki.",
+  "configuration": {
+    "text": "En Puebla tomas el ___, en La Habana coges la ___ y en Valencia, el ___.",
+    "gaps": [
+      {
+        "accepted": ["camión"]
+      },
+      {
+        "accepted": ["guagua"]
+      },
+      {
+        "accepted": ["autobús", "bus"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

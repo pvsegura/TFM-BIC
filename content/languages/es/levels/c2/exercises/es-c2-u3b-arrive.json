@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-arrive",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Lupe pisze: El jefe llega hasta el jueves. Kiedy będzie szef?",
+  "explanation": "Czasownik punktowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dopiero w czwartek"
+      },
+      {
+        "id": "opt-b",
+        "text": "Codziennie aż do czwartku"
+      },
+      {
+        "id": "opt-c",
+        "text": "Najpóźniej w środę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

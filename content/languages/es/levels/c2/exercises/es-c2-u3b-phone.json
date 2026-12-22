@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-phone",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Dzwonisz do Meksyku i słyszysz: ¿Bueno? Co to znaczy?",
+  "explanation": "Nikt nie ocenia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Halo?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy to dobre?"
+      },
+      {
+        "id": "opt-c",
+        "text": "No dobrze, koniec."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

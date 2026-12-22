@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-culture-house",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Está usted en su casa, bez daty. Jak to rozumieć?",
+  "explanation": "Serdeczność, nie termin.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jako ciepły gest, na razie bez konkretu"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jako zaproszenie na dziś wieczór"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jako prośbę o wynajem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

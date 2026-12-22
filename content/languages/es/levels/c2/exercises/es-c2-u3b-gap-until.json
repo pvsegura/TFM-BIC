@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-gap-until",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Przepisz na hiszpański z Hiszpanii, wstawiając no albo zostawiając a.",
+  "explanation": "Dwa sposoby na „dopiero”.",
+  "configuration": {
+    "text": "Abre hasta las once → ___ abre hasta las once. Albo prościej: abre ___ las once.",
+    "gaps": [
+      {
+        "accepted": ["No", "no"]
+      },
+      {
+        "accepted": ["a"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

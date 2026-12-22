@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-neutral",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie zrozumieją tak samo w Madrycie i w Meksyku?",
+  "explanation": "Bez pułapki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La tienda abre a las diez."
+      },
+      {
+        "id": "opt-b",
+        "text": "La tienda abre hasta las diez."
+      },
+      {
+        "id": "opt-c",
+        "text": "La tienda ahorita abre."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

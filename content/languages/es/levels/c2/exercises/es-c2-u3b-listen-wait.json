@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-listen-wait",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Ola rozumie obietnicę ahorita se lo mando?",
+  "explanation": "Czeka na linii.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że plik przyjdzie natychmiast"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że plik przyjdzie nazajutrz"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że Lupe odmawia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

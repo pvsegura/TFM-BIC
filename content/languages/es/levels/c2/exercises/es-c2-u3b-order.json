@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-order",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które pytanie zdradza Karaiby?",
+  "explanation": "Miejsce podmiotu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Dónde tú vives?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Dónde vives tú?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Dónde vivís vosotros?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

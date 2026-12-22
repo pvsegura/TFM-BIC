@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-truck",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Meksykanka mówi: Me vine en camión. Czym przyjechała?",
+  "explanation": "Nie prowadziła ciężarówki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Autobusem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ciężarówką z meblami"
+      },
+      {
+        "id": "opt-c",
+        "text": "Taksówką"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

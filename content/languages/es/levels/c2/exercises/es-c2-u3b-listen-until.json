@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-listen-until",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: kiedy otwiera się biuro Lupe?",
+  "explanation": "Tłumaczy Yoel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dopiero o jedenastej"
+      },
+      {
+        "id": "opt-b",
+        "text": "Rano, i działa do jedenastej"
+      },
+      {
+        "id": "opt-c",
+        "text": "Tego dnia wcale"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

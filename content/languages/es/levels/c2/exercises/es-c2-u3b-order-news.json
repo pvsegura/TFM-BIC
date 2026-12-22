@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3b-order-news",
+  "lessonId": "es-c2-unit-3-mexico-caribbean",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 620,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 44,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż złą wiadomość po meksykańsku: powitanie, zapowiedź, przyczyna, pocieszenie.",
+  "explanation": "Najpierw ciepło, potem kłopot.",
+  "configuration": {
+    "items": [
+      "Buen día, espero que se encuentre muy bien.",
+      "Fíjese que hubo un problemita con su pedido.",
+      "Se nos descompuso el horno.",
+      "Pero no se apure, mañana se lo llevo yo misma."
+    ],
+    "joiner": " "
+  }
+}
