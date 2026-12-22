@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r46-gap-formulas",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9940,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con el caso correcto: badania, brak, analiza.",
+  "explanation": "Na podstawie y dokonać + genitivo; ze względu na + acusativo.",
+  "configuration": {
+    "text": "Na podstawie ___ można stwierdzić, że… Zrezygnowała ze względu na ___ czasu. Dokonano ___ wyników.",
+    "gaps": [
+      {
+        "accepted": ["badań", "badania"]
+      },
+      {
+        "accepted": ["brak"]
+      },
+      {
+        "accepted": ["analizy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r46-zalezy",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. «Nos importa este proyecto.» ¿Qué eliges?",
+  "explanation": "Dativo + na + locativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zależy nam na tym projekcie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zależymy na tym projekcie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zależy nas na tym projekcie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

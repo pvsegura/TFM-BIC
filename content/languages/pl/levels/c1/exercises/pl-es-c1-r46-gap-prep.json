@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-r46-gap-prep",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10070,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con la preposición.",
+  "explanation": "Sustantivos y adjetivos con régimen.",
+  "configuration": {
+    "text": "Mam zaufanie ___ lekarza. Czuję strach ___ egzaminem. Jest zakochany ___ Ani. Jestem dumna ___ córki.",
+    "gaps": [
+      {
+        "accepted": ["do"]
+      },
+      {
+        "accepted": ["przed"]
+      },
+      {
+        "accepted": ["w"]
+      },
+      {
+        "accepted": ["z"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
