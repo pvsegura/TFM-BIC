@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-dormir",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "¿Vos cuántas horas ___?",
+  "explanation": "Jak vosotros w -ir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dormís"
+      },
+      {
+        "id": "opt-b",
+        "text": "duermís"
+      },
+      {
+        "id": "opt-c",
+        "text": "dormés"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-plural",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Flor zwraca się do dwojga przyjaciół. Co powie?",
+  "explanation": "Jest tylko jedno „wy”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Ustedes vienen mañana?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Vosotros venís mañana?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Vos venís mañana los dos?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

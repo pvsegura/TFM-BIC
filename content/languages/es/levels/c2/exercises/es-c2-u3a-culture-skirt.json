@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-culture-skirt",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Wiadomość Flor: dlaczego odesłano ją do mięsnego?",
+  "explanation": "Pollera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Poprosiła o spódnicę słowem, które skojarzono z kurczakiem."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szukała mięsa na asado."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pomyliła adres sklepu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-imperative",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Rozkaz do vos: ___ la verdad.",
+  "explanation": "Bezokolicznik bez -r.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Decí"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dices"
+      },
+      {
+        "id": "opt-c",
+        "text": "Decíd"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

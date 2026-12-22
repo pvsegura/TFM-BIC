@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-sound-stress",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Na którą sylabę pada akcent w decime?",
+  "explanation": "Jak w decí.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ci"
+      },
+      {
+        "id": "opt-b",
+        "text": "de"
+      },
+      {
+        "id": "opt-c",
+        "text": "me"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

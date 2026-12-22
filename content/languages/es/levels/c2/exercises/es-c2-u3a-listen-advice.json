@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-listen-advice",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Ola ma mówić do Flor?",
+  "explanation": "Con que me entiendas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tak jak dotychczas"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tylko z vos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Tylko z usted"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

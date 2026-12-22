@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-gap-present",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw formy vos: tener, querer, vivir.",
+  "explanation": "Akcent na ostatniej sylabie.",
+  "configuration": {
+    "text": "Si ___ tiempo y ___ venir, te espero. ¿Todavía ___ en Palermo?",
+    "gaps": [
+      {
+        "accepted": ["tenés"]
+      },
+      {
+        "accepted": ["querés"]
+      },
+      {
+        "accepted": ["vivís"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

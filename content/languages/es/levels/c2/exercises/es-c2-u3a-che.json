@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-che",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Che, ¿me prestás plata? O co prosi znajomy?",
+  "explanation": "Metal, który się wydaje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O pieniądze"
+      },
+      {
+        "id": "opt-b",
+        "text": "O srebrny widelec"
+      },
+      {
+        "id": "opt-c",
+        "text": "O talerz"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

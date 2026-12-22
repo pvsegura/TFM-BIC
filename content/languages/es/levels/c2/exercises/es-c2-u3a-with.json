@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-with",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Quiero hablar ___.",
+  "explanation": "Zaimek po przyimku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "con vos"
+      },
+      {
+        "id": "opt-b",
+        "text": "convos"
+      },
+      {
+        "id": "opt-c",
+        "text": "contivos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

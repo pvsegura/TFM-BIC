@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-listen-thanks",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co przy mate oznacza gracias?",
+  "explanation": "Koniec dolewki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie chcesz już więcej"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że prosisz o następne"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że było za gorące"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

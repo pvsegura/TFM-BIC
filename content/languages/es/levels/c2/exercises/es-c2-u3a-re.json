@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-re",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "La película estuvo re buena. Co robi re?",
+  "explanation": "Mały wzmacniacz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Znaczy tyle co muy"
+      },
+      {
+        "id": "opt-b",
+        "text": "Znaczy „znowu”"
+      },
+      {
+        "id": "opt-c",
+        "text": "Osłabia pochwałę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

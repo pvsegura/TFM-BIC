@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-listen-bus",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Flor usłyszała pierwszego dnia?",
+  "explanation": "Zwykła wskazówka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Radę, by pojechać autobusem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaproszenie na mate"
+      },
+      {
+        "id": "opt-c",
+        "text": "Komplement o akcencie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

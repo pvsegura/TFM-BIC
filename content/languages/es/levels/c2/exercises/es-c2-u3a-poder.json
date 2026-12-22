@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-poder",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "¿___ ayudarme, vos que sabés?",
+  "explanation": "Bez zmiany samogłoski.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podés"
+      },
+      {
+        "id": "opt-b",
+        "text": "Puedés"
+      },
+      {
+        "id": "opt-c",
+        "text": "Puedas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

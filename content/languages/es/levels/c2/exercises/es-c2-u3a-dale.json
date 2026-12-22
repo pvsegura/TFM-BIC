@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-dale",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "—¿Nos vemos a las ocho? —¡Dale! Co odpowiada rozmówca?",
+  "explanation": "Zgoda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dobra, jasne!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Daj mu to!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie ma mowy!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

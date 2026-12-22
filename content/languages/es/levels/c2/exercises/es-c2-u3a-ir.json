@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-ir",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "___ a ver quién es. (rozkaz do vos)",
+  "explanation": "Pożyczony od innego czasownika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Andá"
+      },
+      {
+        "id": "opt-b",
+        "text": "Í"
+      },
+      {
+        "id": "opt-c",
+        "text": "Vaya"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

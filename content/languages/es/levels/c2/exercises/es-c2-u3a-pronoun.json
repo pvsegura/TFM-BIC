@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-pronoun",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne nad La Platą?",
+  "explanation": "System mieszany.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vos te olvidaste tu mochila."
+      },
+      {
+        "id": "opt-b",
+        "text": "Vos os olvidasteis vuestra mochila."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vos vos olvidaste vos mochila."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

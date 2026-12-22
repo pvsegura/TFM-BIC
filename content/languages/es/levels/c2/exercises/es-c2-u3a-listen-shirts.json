@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-listen-shirts",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Ola zrozumiała słowo remeras?",
+  "explanation": "Fałszywy trop sportowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jako kobiety, które wiosłują"
+      },
+      {
+        "id": "opt-b",
+        "text": "Jako rodzaj kawy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jako książki o sztuce"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

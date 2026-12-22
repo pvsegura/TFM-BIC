@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-listen-verb",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Flor prosi Carlosa o inny czasownik?",
+  "explanation": "Jedno słowo, dwa kontynenty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W Argentynie jest wulgarny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie zna go."
+      },
+      {
+        "id": "opt-c",
+        "text": "Uważa go za przestarzały."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

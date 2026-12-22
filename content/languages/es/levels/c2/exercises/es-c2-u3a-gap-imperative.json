@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u3a-gap-imperative",
+  "lessonId": "es-c2-unit-3-rioplatense",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 3,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw rozkaz do vos z zaimkiem: sentar + te, decir + me, agarrar + lo.",
+  "explanation": "Bez znaku akcentu.",
+  "configuration": {
+    "text": "___ acá. ___ qué pasó. ¿El paraguas? ___, que llueve.",
+    "gaps": [
+      {
+        "accepted": ["Sentate"]
+      },
+      {
+        "accepted": ["Decime"]
+      },
+      {
+        "accepted": ["Agarralo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
