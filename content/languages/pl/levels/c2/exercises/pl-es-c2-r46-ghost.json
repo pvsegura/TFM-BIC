@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r46-ghost",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa con el perfectivo de ghostować (él, pasado) y el genitivo de krindż.",
+  "explanation": "El préstamo obedece.",
+  "configuration": {
+    "text": "Najpierw mnie ___, a potem wysłał wiersz. Pełno ___.",
+    "gaps": [
+      {
+        "accepted": ["zghostował"]
+      },
+      {
+        "accepted": ["krindżu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r46-niezeby",
+  "lessonId": "pl-es-c2-unit-6-courtesy",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Repaso 4–6. Completa (habla una mujer): żeby + persona, narzekać.",
+  "explanation": "Falsa negación.",
+  "configuration": {
+    "text": "Nie ___ ___, ale ta kawa jest zimna.",
+    "gaps": [
+      {
+        "accepted": ["żebym"]
+      },
+      {
+        "accepted": ["narzekała"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
