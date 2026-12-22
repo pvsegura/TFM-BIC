@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-listen-weka",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué es la weka?",
+  "explanation": "Z masłem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un pan blanco alargado"
+      },
+      {
+        "id": "opt-b",
+        "text": "Una sopa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un queso ahumado"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-coz",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Cóż, tym razem się nie udało. ¿Qué expresa Cóż?",
+  "explanation": "Un suspiro con pausa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Resignación"
+      },
+      {
+        "id": "opt-b",
+        "text": "Curiosidad"
+      },
+      {
+        "id": "opt-c",
+        "text": "Enfado"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-culture-train",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Diario: ¿por qué se sienten diplomáticas Lucía y la señora del tren?",
+  "explanation": "Ani dwór, ani pole.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque eligen una palabra que no ofende a nadie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque hablan en francés"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque llevan pasaporte"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-culture-potato",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Diario: ¿qué pasaba con cada że de la tía?",
+  "explanation": "Hospitalidad que pesa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Aparecía otra patata en el plato."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se enfadaba un poco más."
+      },
+      {
+        "id": "opt-c",
+        "text": "Corregía el acento de Lucía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

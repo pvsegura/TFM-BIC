@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-listen-berries",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hay dentro de los pierogi?",
+  "explanation": "Brudzą zęby.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Arándanos silvestres"
+      },
+      {
+        "id": "opt-b",
+        "text": "Moras"
+      },
+      {
+        "id": "opt-c",
+        "text": "Arándanos rojos secos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-listen-boots",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué piensa Lucía en botas de agua?",
+  "explanation": "Na pole.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cree que van a ir al campo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Está lloviendo a mares."
+      },
+      {
+        "id": "opt-c",
+        "text": "Van a pescar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

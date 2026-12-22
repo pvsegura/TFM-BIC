@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-who",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "___ mógł to przewidzieć?",
+  "explanation": "Con cambio de vocal.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Któż"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ktoż"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ktoże"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

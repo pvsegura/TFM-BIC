@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-where",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Pies śpi ___. (Varsovia)",
+  "explanation": "¿Dónde? Locativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "na dworze"
+      },
+      {
+        "id": "opt-b",
+        "text": "na dwór"
+      },
+      {
+        "id": "opt-c",
+        "text": "na dworu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

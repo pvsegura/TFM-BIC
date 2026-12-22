@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-neutral",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué expresión no toma partido por ninguna ciudad?",
+  "explanation": "La diplomática del tren.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "na zewnątrz"
+      },
+      {
+        "id": "opt-b",
+        "text": "na dworze"
+      },
+      {
+        "id": "opt-c",
+        "text": "na polu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

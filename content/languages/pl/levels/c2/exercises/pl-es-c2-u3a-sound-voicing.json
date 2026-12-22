@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-sound-voicing",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo suele sonar brat ojca en Cracovia?",
+  "explanation": "Se hace sonora.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con d: brad ojca"
+      },
+      {
+        "id": "opt-b",
+        "text": "Con t: brat ojca"
+      },
+      {
+        "id": "opt-c",
+        "text": "Sin consonante: bra ojca"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

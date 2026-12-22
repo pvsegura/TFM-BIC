@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-whereto",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Wyprowadź psa ___. (Cracovia)",
+  "explanation": "¿Adónde? Acusativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "na pole"
+      },
+      {
+        "id": "opt-b",
+        "text": "na polu"
+      },
+      {
+        "id": "opt-c",
+        "text": "w pole"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

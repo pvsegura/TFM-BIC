@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-comeon",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "—Jestem gruby. —Dajże spokój! ¿Qué te responden?",
+  "explanation": "Cariño e impaciencia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¡Anda ya!"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Dame paz!"
+      },
+      {
+        "id": "opt-c",
+        "text": "¡Tienes razón!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

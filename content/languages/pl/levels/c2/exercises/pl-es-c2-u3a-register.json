@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-register",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "¿A quién NO le dirías Siadajże!?",
+  "explanation": "Confianza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al director en una entrevista"
+      },
+      {
+        "id": "opt-b",
+        "text": "A tu primo"
+      },
+      {
+        "id": "opt-c",
+        "text": "A una amiga que no para quieta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

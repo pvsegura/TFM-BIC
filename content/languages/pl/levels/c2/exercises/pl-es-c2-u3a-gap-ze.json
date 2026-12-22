@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-gap-ze",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Refuerza con la partícula: chodź, weź, co.",
+  "explanation": "Dos imperativos y un suspiro.",
+  "configuration": {
+    "text": "___ tu! ___ parasol! ___, znowu pada.",
+    "gaps": [
+      {
+        "accepted": ["Chodźże"]
+      },
+      {
+        "accepted": ["Weźże"]
+      },
+      {
+        "accepted": ["Cóż"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

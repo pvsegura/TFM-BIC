@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-listen-count",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿con qué chiste defiende Wojtek su palabra?",
+  "explanation": "Hrabia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con que a la «corte» solo salen los condes"
+      },
+      {
+        "id": "opt-b",
+        "text": "Con que en Varsovia no hay campo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Con que él es agricultor"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

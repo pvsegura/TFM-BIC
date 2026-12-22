@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3a-gap-cases",
+  "lessonId": "pl-es-c2-unit-3-krakow",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con dwór o pole en el caso correcto.",
+  "explanation": "Mira si hay movimiento.",
+  "configuration": {
+    "text": "Warszawa: Chodźmy na ___, bo na ___ świeci słońce. Kraków: Chodźmy na ___, bo na ___ świeci słońce.",
+    "gaps": [
+      {
+        "accepted": ["dwór"]
+      },
+      {
+        "accepted": ["dworze"]
+      },
+      {
+        "accepted": ["pole"]
+      },
+      {
+        "accepted": ["polu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
