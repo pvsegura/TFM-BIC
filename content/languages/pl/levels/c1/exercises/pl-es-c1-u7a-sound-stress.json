@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-sound-stress",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 45,
+    "phase": "sound"
+  },
+  "prompt": "¿Dónde va el acento en zastanawiano się?",
+  "explanation": "Się no cuenta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "za-sta-na-WIA-no się"
+      },
+      {
+        "id": "opt-b",
+        "text": "za-sta-na-wia-NO się"
+      },
+      {
+        "id": "opt-c",
+        "text": "za-sta-NA-wia-no się"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

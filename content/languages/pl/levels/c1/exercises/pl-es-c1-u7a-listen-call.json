@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-listen-call",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién avisó a la policía municipal?",
+  "explanation": "To byłaś ty!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lucía"
+      },
+      {
+        "id": "opt-b",
+        "text": "El señor Zbyszek"
+      },
+      {
+        "id": "opt-c",
+        "text": "Tomek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

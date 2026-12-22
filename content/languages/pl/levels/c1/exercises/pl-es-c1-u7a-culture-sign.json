@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-culture-sign",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 52,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué pide el cartel del parque?",
+  "explanation": "Dokarmiać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No dar de comer a los jabalíes ni al señor Zbyszek."
+      },
+      {
+        "id": "opt-b",
+        "text": "No hacer ruido por la noche."
+      },
+      {
+        "id": "opt-c",
+        "text": "Llamar al bosque si aparece un animal."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

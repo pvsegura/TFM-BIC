@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-translate-built",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 62,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Di en polaco con -no: La casa se construyó en 1912. (escribe el año en cifras)",
+  "explanation": "Como en las placas de los edificios.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Dom zbudowano w 1912 roku.",
+      "Dom zbudowano w 1912 r.",
+      "Ten dom zbudowano w 1912 roku."
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-wezwac",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 14,
+    "phase": "connect"
+  },
+  "prompt": "Alguien se ha desmayado. ¿Qué eliges?",
+  "explanation": "Llamar para que vengan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Trzeba wezwać pogotowie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Trzeba zaprosić pogotowie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Trzeba ustalić pogotowie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

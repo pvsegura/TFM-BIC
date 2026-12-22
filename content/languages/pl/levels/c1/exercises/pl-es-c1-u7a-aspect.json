@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-aspect",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "«Estuvieron buscando las llaves toda la tarde.» ¿Qué eliges?",
+  "explanation": "Proceso: imperfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kluczy szukano całe popołudnie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Klucze znaleziono całe popołudnie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Klucze szukano całe popołudnie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

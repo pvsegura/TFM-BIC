@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-listen-sandwich",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué sospecha Ewa?",
+  "explanation": "To nie była twoja kanapka?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que la comida junto a los columpios era de Lucía."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que Lucía se ha inventado la historia."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que el jabalí volverá mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-genitive",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 22,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "Szukać pide genitivo también aquí.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szukano świadków wypadku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szukano świadkowie wypadku."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szukano świadkom wypadku."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

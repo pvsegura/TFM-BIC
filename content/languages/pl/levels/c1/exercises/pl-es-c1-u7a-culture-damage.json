@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-culture-damage",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 51,
+    "phase": "culture"
+  },
+  "prompt": "Texto: ¿qué consecuencias tuvo la visita?",
+  "explanation": "Nikomu nic się nie stało.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ninguna: ni heridos ni daños."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un vecino herido leve."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dos columpios rotos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

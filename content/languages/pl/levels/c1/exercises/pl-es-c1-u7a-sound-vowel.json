@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-sound-vowel",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 46,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué distingue al oído znaleziono de znalezione?",
+  "explanation": "Escucha el final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Solo la última vocal."
+      },
+      {
+        "id": "opt-b",
+        "text": "El lugar del acento."
+      },
+      {
+        "id": "opt-c",
+        "text": "La consonante inicial."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

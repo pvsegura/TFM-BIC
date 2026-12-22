@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-ustalic",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 15,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué significa Policja ustaliła przyczynę wypadku?",
+  "explanation": "Ustalić en las noticias.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La policía averiguó la causa del accidente."
+      },
+      {
+        "id": "opt-b",
+        "text": "La policía provocó el accidente."
+      },
+      {
+        "id": "opt-c",
+        "text": "La policía acordó una cita por el accidente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

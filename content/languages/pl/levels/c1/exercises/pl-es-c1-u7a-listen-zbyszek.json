@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u7a-listen-zbyszek",
+  "lessonId": "pl-es-c1-unit-7-boar",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 7,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hacía el señor Zbyszek?",
+  "explanation": "W piżamie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Buscaba al jabalí con una escoba."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hacía fotos desde la ventana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Daba de comer al jabalí."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
