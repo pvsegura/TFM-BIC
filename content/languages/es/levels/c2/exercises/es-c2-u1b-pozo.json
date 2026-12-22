@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-pozo",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Este coche es un pozo sin fondo. Skarga czy pochwała?",
+  "explanation": "Zależy od rzeczy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skarga: ciągle trzeba płacić."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pochwała: dużo się w nim mieści."
+      },
+      {
+        "id": "opt-c",
+        "text": "Skarga: ma dziurę w podłodze."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

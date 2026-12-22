@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-listen-problem",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co profesor Vidal zarzuca tekstowi Oli?",
+  "explanation": "Martwe metafory.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Obrazy są oklepane."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zdania są za długie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest w nim za dużo dialogu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

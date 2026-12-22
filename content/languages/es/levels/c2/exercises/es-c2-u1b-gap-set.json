@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-gap-set",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij utarte porównania.",
+  "explanation": "Hiszpańskie obrazy, nie kalki.",
+  "configuration": {
+    "text": "Está más claro que el ___. La reunión fue más larga que un día sin ___. Afuera llueve a ___.",
+    "gaps": [
+      {
+        "accepted": ["agua"]
+      },
+      {
+        "accepted": ["pan"]
+      },
+      {
+        "accepted": ["cántaros"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-sound-cantaros",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Na którą sylabę pada akcent w cántaros?",
+  "explanation": "Trzecia od końca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cán"
+      },
+      {
+        "id": "opt-b",
+        "text": "ta"
+      },
+      {
+        "id": "opt-c",
+        "text": "ros"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

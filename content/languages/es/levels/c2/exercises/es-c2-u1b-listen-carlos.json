@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-listen-carlos",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co naprawdę mówi Carlos słowami De todo, en realidad?",
+  "explanation": "Pod uprzejmością kryje się krytyka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że wszystko to już słyszał."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że niczego nie zrozumiał."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że tekst jest o wszystkim."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

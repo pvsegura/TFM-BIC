@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-mixed",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Która metafora jest spójna?",
+  "explanation": "Jeden obraz do końca.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La empresa hacía agua y el capitán fue el primero en saltar."
+      },
+      {
+        "id": "opt-b",
+        "text": "La empresa hacía agua y perdió la última página."
+      },
+      {
+        "id": "opt-c",
+        "text": "La empresa echó raíces y despegó hacia el puerto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

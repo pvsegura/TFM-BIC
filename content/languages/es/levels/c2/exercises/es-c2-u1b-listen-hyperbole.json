@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-listen-hyperbole",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: które słowa Oli profesor nazywa hiperbolą?",
+  "explanation": "Przesada w czasie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llevo siglos mirándola."
+      },
+      {
+        "id": "opt-b",
+        "text": "Estaba gris."
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cómo se llama?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

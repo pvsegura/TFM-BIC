@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-gap-de",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij obrazami: mar, hielo, birria, lobo.",
+  "explanation": "Każdy rzeczownik przed de albo po de.",
+  "configuration": {
+    "text": "Tenía un hambre de ___ y las manos de ___. El menú era una ___ de menú y yo, un ___ de dudas.",
+    "gaps": [
+      {
+        "accepted": ["lobo"]
+      },
+      {
+        "accepted": ["hielo"]
+      },
+      {
+        "accepted": ["birria"]
+      },
+      {
+        "accepted": ["mar"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

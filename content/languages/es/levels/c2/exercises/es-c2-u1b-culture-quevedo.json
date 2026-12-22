@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-culture-quevedo",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Co jest hiperbolą w wersie Quevedo o nosie?",
+  "explanation": "Odwrócone proporcje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To człowiek jest dodatkiem do nosa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nos należy do dwóch ludzi."
+      },
+      {
+        "id": "opt-c",
+        "text": "Człowiek udaje, że nie ma nosa."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

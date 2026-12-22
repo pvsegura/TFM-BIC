@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-listen-moon",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: do czego zostaje porównany księżyc w nowej wersji?",
+  "explanation": "Obraz z klatki schodowej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Do światła, którego nikt nie zgasił"
+      },
+      {
+        "id": "opt-b",
+        "text": "Do królowej na tronie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Do srebrnej monety"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

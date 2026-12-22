@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u1b-hecho",
+  "lessonId": "es-c2-unit-1-figures",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 1,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Después de la mudanza estoy hecho polvo. Co to znaczy?",
+  "explanation": "Stan, nie sprzątanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jestem wykończony."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jestem cały w kurzu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jestem zachwycony."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
