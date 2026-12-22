@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-culture-status",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "A comienzos de 2026, ¿qué lengua regional estaba reconocida por ley en Polonia?",
+  "explanation": "Norte del país.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El casubio"
+      },
+      {
+        "id": "opt-b",
+        "text": "El silesio"
+      },
+      {
+        "id": "opt-c",
+        "text": "El gorali de Podhale"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

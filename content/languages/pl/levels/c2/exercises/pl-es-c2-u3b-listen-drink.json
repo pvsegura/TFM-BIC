@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-listen-drink",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué manda ofrecer el abuelo a Lucía?",
+  "explanation": "Szolka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una taza de té"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un vaso de cerveza"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un plato de sopa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-third",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Trato cariñoso en tercera persona: Niech dziadek ___.",
+  "explanation": "Niech + 3.ª del singular.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "odpocznie"
+      },
+      {
+        "id": "opt-b",
+        "text": "odpocznijcie"
+      },
+      {
+        "id": "opt-c",
+        "text": "odpoczniesz"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

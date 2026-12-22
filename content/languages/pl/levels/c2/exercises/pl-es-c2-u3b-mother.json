@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-mother",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Con el wy de respeto, a tu abuela: Babciu, ___ dobrze?",
+  "explanation": "Vale para hombre y mujer.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "spaliście"
+      },
+      {
+        "id": "opt-b",
+        "text": "spałyście"
+      },
+      {
+        "id": "opt-c",
+        "text": "spałaście"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

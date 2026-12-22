@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-comrade",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Towarzyszu, przeczytaliście raport? ¿A qué suena hoy?",
+  "explanation": "Otra época.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A parodia de la época comunista"
+      },
+      {
+        "id": "opt-b",
+        "text": "A cortesía de oficina actual"
+      },
+      {
+        "id": "opt-c",
+        "text": "A habla de montaña"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

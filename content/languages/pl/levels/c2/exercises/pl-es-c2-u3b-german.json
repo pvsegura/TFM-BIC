@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-german",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué palabra polaca NO viene del alemán?",
+  "explanation": "Fíjate en las otras dos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "miasto"
+      },
+      {
+        "id": "opt-b",
+        "text": "ratusz"
+      },
+      {
+        "id": "opt-c",
+        "text": "szlafrok"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-somewhere",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "Klucze gdzieś były, tylko nie pamiętam gdzie. ¿Qué es aquí gdzieś?",
+  "explanation": "No es una pregunta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "«En algún sitio»"
+      },
+      {
+        "id": "opt-b",
+        "text": "«Dónde» + segunda persona"
+      },
+      {
+        "id": "opt-c",
+        "text": "«Nunca»"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

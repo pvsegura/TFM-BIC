@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-fajrant",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Koledzy, fajrant! ¿Qué anuncia el jefe?",
+  "explanation": "Se dice en todo el país.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El final de la jornada"
+      },
+      {
+        "id": "opt-b",
+        "text": "Un incendio"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una reunión urgente"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

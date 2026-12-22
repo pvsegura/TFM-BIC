@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-listen-spain",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué recuerda el abuelo de España?",
+  "explanation": "Wczasy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El calor y la comida"
+      },
+      {
+        "id": "opt-b",
+        "text": "Las minas de Asturias"
+      },
+      {
+        "id": "opt-c",
+        "text": "El mar frío"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

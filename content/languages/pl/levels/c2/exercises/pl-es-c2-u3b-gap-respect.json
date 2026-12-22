@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-gap-respect",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Trata de wy a la abuela: usiąść, zjeść (imperativo), wziąć (pasado).",
+  "explanation": "Segunda persona del plural.",
+  "configuration": {
+    "text": "Babciu, ___ przy oknie i ___ coś. ___ już lekarstwo?",
+    "gaps": [
+      {
+        "accepted": ["usiądźcie", "siądźcie"]
+      },
+      {
+        "accepted": ["zjedzcie"]
+      },
+      {
+        "accepted": ["Wzięliście"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

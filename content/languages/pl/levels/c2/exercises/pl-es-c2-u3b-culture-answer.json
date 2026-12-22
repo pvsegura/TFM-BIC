@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-culture-answer",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Carta: ¿cómo resuelve el abuelo la pregunta «¿lengua o dialecto?»?",
+  "explanation": "Mama śpiewała.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con lo que esa habla significa para él"
+      },
+      {
+        "id": "opt-b",
+        "text": "Con datos del censo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Con el veto del presidente"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

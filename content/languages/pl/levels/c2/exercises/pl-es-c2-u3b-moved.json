@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-moved",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase equivale a Kiedy wróciłeś?",
+  "explanation": "Una sola terminación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kiedyś wrócił?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Kiedyś wróciłeś?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kiedy wrócił?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

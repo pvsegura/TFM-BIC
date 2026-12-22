@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-gap-moved",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Mueve la terminación a la primera palabra.",
+  "explanation": "El verbo se queda desnudo.",
+  "configuration": {
+    "text": "Dlaczego płakałaś? → Dlaczegoś ___? Kiedy skończyliście? → ___ skończyli? Co kupiłeś? → ___ kupił?",
+    "gaps": [
+      {
+        "accepted": ["płakała"]
+      },
+      {
+        "accepted": ["Kiedyście"]
+      },
+      {
+        "accepted": ["Coś"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

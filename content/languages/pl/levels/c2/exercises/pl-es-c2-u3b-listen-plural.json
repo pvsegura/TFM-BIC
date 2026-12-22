@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-listen-plural",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué dice Tomek mówcie a una sola persona?",
+  "explanation": "Z szacunku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por respeto hacia los mayores"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque habla también con Lucía"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque se equivoca"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

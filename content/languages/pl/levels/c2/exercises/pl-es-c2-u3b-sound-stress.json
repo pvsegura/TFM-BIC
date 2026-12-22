@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-sound-stress",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "En Coś ty zrobił?, dicho con susto, ¿qué palabra recibe el golpe?",
+  "explanation": "La más corta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "ty"
+      },
+      {
+        "id": "opt-b",
+        "text": "coś"
+      },
+      {
+        "id": "opt-c",
+        "text": "zrobił"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

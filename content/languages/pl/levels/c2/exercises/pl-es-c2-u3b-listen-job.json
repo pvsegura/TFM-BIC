@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u3b-listen-job",
+  "lessonId": "pl-es-c2-unit-3-silesia",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 3,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde trabajó el abuelo?",
+  "explanation": "Na grubie, na dole.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En una mina"
+      },
+      {
+        "id": "opt-b",
+        "text": "En el ferrocarril"
+      },
+      {
+        "id": "opt-c",
+        "text": "En una panadería"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
