@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-gap-le",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij zaimkiem: le albo les.",
+  "explanation": "Powtórzony celownik.",
+  "configuration": {
+    "text": "Es una vecina a la que ___ cuento todo. Son unos niños a los que ___ encantan los robots.",
+    "gaps": [
+      {
+        "accepted": ["le"]
+      },
+      {
+        "accepted": ["les"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

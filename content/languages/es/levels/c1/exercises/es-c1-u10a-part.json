@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-part",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "„Kupiłem pięć książek, z których dwie są po polsku.”",
+  "explanation": "Liczba na początku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Compré cinco libros, dos de los cuales están en polaco."
+      },
+      {
+        "id": "opt-b",
+        "text": "Compré cinco libros, dos de los que cuales están en polaco."
+      },
+      {
+        "id": "opt-c",
+        "text": "Compré cinco libros, dos de cuales están en polaco."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-listen-score",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na ile pytań z tysiąca system odpowiedział dobrze?",
+  "explanation": "Acertó…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na sześćset"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na dwieście"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na dziewięćset"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

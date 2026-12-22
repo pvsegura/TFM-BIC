@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-dato",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "„Jaka jest data egzaminu?” Co wybierasz?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Cuál es la fecha del examen?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cuál es el dato del examen?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cuál es la data del examen?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-only-que",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Bez przecinka i bez przyimka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El móvil que me regalaste no funciona."
+      },
+      {
+        "id": "opt-b",
+        "text": "El móvil el cual me regalaste no funciona."
+      },
+      {
+        "id": "opt-c",
+        "text": "El móvil lo cual me regalaste no funciona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

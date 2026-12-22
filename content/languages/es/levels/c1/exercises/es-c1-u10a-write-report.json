@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-write-report",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 35,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Napisz krótki raport z badania, w którym dwadzieścia osób przez tydzień żyło bez telefonu. Użyj ilości + de los / las cuales, gracias al cual albo a la cual i motivo por el cual.",
+  "explanation": "Sprawdź: zgodę rodzaju i liczby, przecinki, bezosobowy styl, jeden zaskakujący wynik.",
+  "configuration": {
+    "modelAnswer": "En el estudio participaron veinte personas, cinco de las cuales abandonaron la prueba el primer día. Las demás recibieron un reloj, gracias al cual pudieron llegar puntuales al trabajo. Durante la semana leyeron más y durmieron una hora más por noche. La mayoría, sin embargo, se perdió al menos una vez en su propia ciudad, motivo por el cual se recomienda repetir el estudio con un mapa. Diez voluntarios no quisieron recuperar el móvil.",
+    "checklist": ["zdania względne", "styl raportu", "zgoda"],
+    "minWords": 45,
+    "maxWords": 120
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-listen-recipe",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zrobił robot, gdy Amparo poprosiła o przepis?",
+  "explanation": "Una canción…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Puścił smutną piosenkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Podał przepis na inne danie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wyłączył kuchenkę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

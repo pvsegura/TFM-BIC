@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-cause",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie znaczy: „Padał śnieg, z tego powodu odwołano lot”?",
+  "explanation": "Formalny skutek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nevaba, motivo por el cual cancelaron el vuelo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nevaba, motivo para el cual cancelaron el vuelo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nevaba, motivo el cual cancelaron el vuelo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

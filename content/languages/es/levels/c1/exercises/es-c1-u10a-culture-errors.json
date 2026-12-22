@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-culture-errors",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Raport: skąd brała się większość błędów?",
+  "explanation": "La mayoría de los cuales…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z hałasu telewizora"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z wieku uczestników"
+      },
+      {
+        "id": "opt-c",
+        "text": "Z braku prądu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

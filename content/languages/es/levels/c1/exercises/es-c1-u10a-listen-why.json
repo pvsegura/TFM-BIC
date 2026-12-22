@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-listen-why",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: za co Amparo ceni robota?",
+  "explanation": "Discutir de política.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie wstaje od stołu podczas kłótni."
+      },
+      {
+        "id": "opt-b",
+        "text": "Że świetnie gotuje."
+      },
+      {
+        "id": "opt-c",
+        "text": "Że zna wszystkie imiona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

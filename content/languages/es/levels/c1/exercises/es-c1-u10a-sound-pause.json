@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-sound-pause",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Los robots, que fallaron, volvieron. Jak to przeczytasz?",
+  "explanation": "Wtrącenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z dwiema pauzami i niższym głosem w środku."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jednym tchem, bez pauz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Z jedną pauzą na samym końcu."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-sound-cual",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Które słowo jest akcentowane w gracias a la cual, poza gracias?",
+  "explanation": "Inaczej niż que.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cual"
+      },
+      {
+        "id": "opt-b",
+        "text": "la"
+      },
+      {
+        "id": "opt-c",
+        "text": "a"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

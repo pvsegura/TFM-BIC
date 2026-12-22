@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-join-ask",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Połącz z al que: Es un robot. Le pedí ayuda.",
+  "explanation": "Le zostaje.",
+  "configuration": {
+    "acceptedAnswers": ["Es un robot al que le pedí ayuda.", "Es un robot al que pedí ayuda."],
+    "caseSensitive": false
+  }
+}

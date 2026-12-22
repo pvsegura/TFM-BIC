@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-prueba",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Abandonó la prueba el primer día. O czym mowa w raporcie?",
+  "explanation": "Kontekst naukowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O rezygnacji z testu"
+      },
+      {
+        "id": "opt-b",
+        "text": "O zgubieniu dowodu"
+      },
+      {
+        "id": "opt-c",
+        "text": "O opuszczeniu miasta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-contraction",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "El método gracias ___ curaron a miles de personas fue casual.",
+  "explanation": "Zlewka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "al cual"
+      },
+      {
+        "id": "opt-b",
+        "text": "a el cual"
+      },
+      {
+        "id": "opt-c",
+        "text": "a la cual"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

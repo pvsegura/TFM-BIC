@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-listen-cousin",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego kuzynka Amparo zrezygnowała?",
+  "explanation": "A las seis.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Robot budził ją, żeby pogratulować jej snu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Robot zepsuł jej telewizor."
+      },
+      {
+        "id": "opt-c",
+        "text": "Robot kłócił się z nią o politykę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

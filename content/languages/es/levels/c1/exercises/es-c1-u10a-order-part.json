@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u10a-order-part",
+  "lessonId": "es-c1-unit-10-robot",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "ordering",
+  "status": "draft",
+  "order": 220,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 22,
+    "phase": "structure",
+    "lines": 1
+  },
+  "prompt": "Ułóż: Przebadano sto telefonów, z których większość była stara.",
+  "explanation": "Ilość + de los cuales.",
+  "configuration": {
+    "items": ["Se analizaron cien móviles,", "la mayoría", "de los cuales", "eran viejos."],
+    "joiner": " "
+  }
+}
