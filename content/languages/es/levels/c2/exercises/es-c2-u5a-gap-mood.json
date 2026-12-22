@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-gap-mood",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw contar (yo) i llegar (él) w odpowiedniej formie.",
+  "explanation": "Urwane zdania mają swoje tryby.",
+  "configuration": {
+    "text": "Si yo te ___… Y como ___ tarde otra vez…",
+    "gaps": [
+      {
+        "accepted": ["contara", "contase"]
+      },
+      {
+        "accepted": ["llegue"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

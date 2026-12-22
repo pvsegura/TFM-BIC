@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-que",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "¡Ven, que se enfría la sopa! Co robi que?",
+  "explanation": "Nie „że”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podaje powód ponaglenia"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wprowadza cytat"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porównuje dwie zupy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

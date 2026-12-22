@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-topic",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie rzuca temat na początek tak jak w szybkiej mowie?",
+  "explanation": "Pauza zamiast składni.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Yo, bailar, como que no."
+      },
+      {
+        "id": "opt-b",
+        "text": "A mí no me gusta bailar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bailar no es lo mío, la verdad."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

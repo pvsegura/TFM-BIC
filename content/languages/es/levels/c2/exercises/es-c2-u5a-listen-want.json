@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-listen-want",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czego naprawdę chce Amparo?",
+  "explanation": "Siedem minut w jednym zdaniu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pomocy przy lampkach na choince"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pożyczyć drabinę"
+      },
+      {
+        "id": "opt-c",
+        "text": "Poskarżyć się na Carlosa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

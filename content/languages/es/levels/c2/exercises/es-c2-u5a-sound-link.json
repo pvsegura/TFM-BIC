@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-sound-link",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak zabrzmi el hombre?",
+  "explanation": "H nie blokuje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "[e-LOM-bre]"
+      },
+      {
+        "id": "opt-b",
+        "text": "[el | HOM-bre]"
+      },
+      {
+        "id": "opt-c",
+        "text": "[el-KOM-bre]"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

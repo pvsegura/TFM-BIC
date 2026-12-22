@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-sound-wings",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Z czym w potoku mowy brzmi identycznie las alas?",
+  "explanation": "S przeskakuje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "la sala"
+      },
+      {
+        "id": "opt-b",
+        "text": "la salsa"
+      },
+      {
+        "id": "opt-c",
+        "text": "las salas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

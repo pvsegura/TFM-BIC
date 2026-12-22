@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-listen-alone",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co przekazuje przeciągnięte Sola?",
+  "explanation": "Trzy sekundy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wyrzut udający zgodę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Radość z samotności"
+      },
+      {
+        "id": "opt-c",
+        "text": "Brak czasu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

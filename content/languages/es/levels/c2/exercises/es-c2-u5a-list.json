@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-list",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Mi madre todo el día: ___ el abrigo, ___ la bufanda…",
+  "explanation": "Znużona wyliczanka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "que si"
+      },
+      {
+        "id": "opt-b",
+        "text": "si que"
+      },
+      {
+        "id": "opt-c",
+        "text": "como si"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

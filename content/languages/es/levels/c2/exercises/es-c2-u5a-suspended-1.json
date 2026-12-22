@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-suspended-1",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Como no me llame hoy… Jaki koniec pasuje?",
+  "explanation": "Groźba.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "se va a enterar"
+      },
+      {
+        "id": "opt-b",
+        "text": "me alegraré mucho"
+      },
+      {
+        "id": "opt-c",
+        "text": "ya me llamó ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

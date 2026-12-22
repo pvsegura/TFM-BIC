@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-listen-correct",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Amparo poprawia na samym początku?",
+  "explanation": "Llamar no.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie dzwoni, tylko nagrywa"
+      },
+      {
+        "id": "opt-b",
+        "text": "Imię Pabla"
+      },
+      {
+        "id": "opt-c",
+        "text": "Godzinę spotkania"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

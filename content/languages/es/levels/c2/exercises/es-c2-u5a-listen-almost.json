@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-listen-almost",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Pablo radzi reagować na casi me…?",
+  "explanation": "Bez dopytywania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zrobić odpowiednią minę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zapytać o szczegóły"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zadzwonić po lekarza"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

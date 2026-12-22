@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-react",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "—Si yo te contara… Jaka reakcja jest najbardziej naturalna?",
+  "explanation": "Współczucie przed pytaniem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Me lo imagino."
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Contar qué, exactamente?"
+      },
+      {
+        "id": "opt-c",
+        "text": "No, gracias."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-write-summary",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Teraz ta sama prośba na piśmie: przerób swoją wiadomość głosową na krótki, uprzejmy i uporządkowany e-mail do osoby, którą słabo znasz.",
+  "explanation": "Sprawdź: prośba w pierwszych zdaniach, pełne zdania, żadnych wypełniaczy.",
+  "configuration": {
+    "modelAnswer": "Hola, Marta: Te escribo para pedirte un favor. Este fin de semana viene mi madre a casa y es alérgica a los gatos. ¿Podrías quedarte con el mío el sábado y el domingo por la noche? Es tranquilo, come dos veces al día y yo te llevaría todo lo necesario. Lo recogería el lunes por la mañana. Entiendo perfectamente que no te venga bien; en ese caso, buscaré otra solución. Muchas gracias por pensarlo. Un saludo, Ola",
+    "checklist": ["porządek", "uprzejmość", "poprawność"],
+    "minWords": 45,
+    "maxWords": 130
+  }
+}

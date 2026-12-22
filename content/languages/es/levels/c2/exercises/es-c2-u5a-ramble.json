@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-ramble",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Perdona, que me enrollo. Za co przeprasza?",
+  "explanation": "Za długo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za gadulstwo"
+      },
+      {
+        "id": "opt-b",
+        "text": "Za spóźnienie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Za bałagan"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

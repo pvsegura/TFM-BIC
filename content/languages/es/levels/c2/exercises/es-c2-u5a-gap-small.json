@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-gap-small",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw: lo de, digo, digo yo.",
+  "explanation": "Temat, poprawka, złagodzenie.",
+  "configuration": {
+    "text": "Oye, por ___ la cena: somos seis, ___, siete. Con dos tortillas bastará, ___.",
+    "gaps": [
+      {
+        "accepted": ["lo de"]
+      },
+      {
+        "accepted": ["digo"]
+      },
+      {
+        "accepted": ["digo yo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

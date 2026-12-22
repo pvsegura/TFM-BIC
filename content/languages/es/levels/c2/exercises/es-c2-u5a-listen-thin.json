@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-listen-thin",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Pablo miał przemilczeć?",
+  "explanation": "Tajemnica nagrana na głos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Uwagę o tym, że Ola jest chuda"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że będzie turrón"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że drabina jest stara"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

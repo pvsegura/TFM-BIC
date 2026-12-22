@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-repair",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Nos vemos en junio, ___, en julio.",
+  "explanation": "Pomyłka naprawiona w locie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "digo"
+      },
+      {
+        "id": "opt-b",
+        "text": "dígame"
+      },
+      {
+        "id": "opt-c",
+        "text": "dicho"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u5a-manage",
+  "lessonId": "es-c2-unit-5-fast-speech",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 5,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "No te preocupes, ya me apaño. Co mówi rozmówca?",
+  "explanation": "Bez pomocy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że sobie poradzi"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że się obraził"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że się przebiera"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
