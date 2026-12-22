@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-lode",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Acabo de enterarme. ___ tu padre.",
+  "explanation": "Omija trudne słowo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Siento mucho lo de"
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo siento que"
+      },
+      {
+        "id": "opt-c",
+        "text": "Siento mucho que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

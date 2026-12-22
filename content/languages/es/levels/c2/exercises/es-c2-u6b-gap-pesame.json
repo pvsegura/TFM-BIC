@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-gap-pesame",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij kondolencje.",
+  "explanation": "Formuły stałe.",
+  "configuration": {
+    "text": "Le acompaño en el ___. Reciba mi más ___ pésame y un abrazo para todos los ___.",
+    "gaps": [
+      {
+        "accepted": ["sentimiento"]
+      },
+      {
+        "accepted": ["sentido"]
+      },
+      {
+        "accepted": ["allegados"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

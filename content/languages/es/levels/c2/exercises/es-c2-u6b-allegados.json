@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-allegados",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Los allegados del difunto. O kim mowa?",
+  "explanation": "Nie tylko rodzina.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O bliskich zmarłego"
+      },
+      {
+        "id": "opt-b",
+        "text": "O pracownikach zakładu"
+      },
+      {
+        "id": "opt-c",
+        "text": "O spóźnionych gościach"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

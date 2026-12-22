@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-listen-rain",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co Carlos chce sprawdzić, czy pada?",
+  "explanation": "En un sótano.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby wyprowadzić Vicentego"
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo zapomniał parasola"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby zapalić"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-listen-question",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co w pytaniu Oli jest taktowne?",
+  "explanation": "Si le apetece.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zostawia Amparo wybór"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zmienia temat na pogodę"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pociesza ją na siłę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

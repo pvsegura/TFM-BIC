@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-usted-dira",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Klient siada naprzeciw adwokatki. Usted dirá. Co to znaczy?",
+  "explanation": "Otwarcie rozmowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Słucham pana"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pan to mówi"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jak pan uważa, nie moja sprawa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

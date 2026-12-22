@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-listen-usted",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Amparo przechodzi na usted?",
+  "explanation": "Po pytaniu o mieszkanie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby postawić mur"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z szacunku dla wieku"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo go nie poznała"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

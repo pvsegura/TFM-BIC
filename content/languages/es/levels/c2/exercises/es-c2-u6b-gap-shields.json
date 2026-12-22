@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-gap-shields",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij tarcze.",
+  "explanation": "Cios jest tuż za rogiem.",
+  "configuration": {
+    "text": "Con todo el ___, tu sopa sabe a jabón. No te lo tomes a ___, pero prefiero el pan.",
+    "gaps": [
+      {
+        "accepted": ["respeto"]
+      },
+      {
+        "accepted": ["mal"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

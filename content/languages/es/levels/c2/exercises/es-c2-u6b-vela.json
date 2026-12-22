@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u6b-vela",
+  "lessonId": "es-c2-unit-6-courtesy",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Kiedy powiesz A ti nadie te ha dado vela en este entierro?",
+  "explanation": "Nie tylko przy trumnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Gdy ktoś wtrąca się w cudzą rozmowę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Gdy zgasło światło"
+      },
+      {
+        "id": "opt-c",
+        "text": "Gdy ktoś spóźnił się na mszę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
