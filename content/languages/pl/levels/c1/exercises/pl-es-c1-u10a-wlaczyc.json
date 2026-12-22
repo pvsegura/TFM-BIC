@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10a-wlaczyc",
+  "lessonId": "pl-es-c1-unit-10-vacuum",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Przed snem proszę wyłączyć telefon. ¿Qué te piden?",
+  "explanation": "Wy-, no w-.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que apagues el teléfono."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que enciendas el teléfono."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que cargues el teléfono."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

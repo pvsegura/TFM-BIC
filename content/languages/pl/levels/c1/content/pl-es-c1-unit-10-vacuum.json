@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-unit-10-vacuum",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "lesson",
+  "status": "draft",
+  "order": 1100,
+  "unit": 10,
+  "instructionLanguage": "es",
+  "title": "Unidad 10A. Wyjechawszy na korytarz… — ciencia y participios",
+  "description": "Un robot aspirador se escapa del piso y Lucía sigue su rastro. Dominas las construcciones con -ąc y -wszy / -łszy: qué acción va antes, quién es el sujeto, la causa (nie mając, będąc) y el error clásico: Wracając do domu, zaczął padać deszcz.",
+  "blocks": [
+    { "type": "section", "phase": "perceive", "title": "Uciekł odkurzacz" },
+    {
+      "type": "explanation",
+      "text": "Diciembre. Tomek ha comprado un robot aspirador «inteligente» y esta mañana ha desaparecido. Lucía y Ewa reconstruyen la fuga con los datos de la aplicación. Primera escucha: ¿dónde acaba el robot? Segunda: apunta las formas en -ąc y en -wszy / -łszy: nie znalazłszy, wyjechawszy, mijając…"
+    },
+    {
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Tomek",
+          "text": "Zniknął. Wychodząc rano do pracy, włączyłem go, a teraz go nie ma.",
+          "translation": "Ha desaparecido. Al salir esta mañana a trabajar lo encendí, y ahora no está."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Kto zniknął? Kot? Przecież nie masz kota.",
+          "translation": "¿Quién ha desaparecido? ¿El gato? Si no tienes gato."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Odkurzacz! Najnowszy model, ze sztuczną inteligencją.",
+          "translation": "¡La aspiradora! El último modelo, con inteligencia artificial."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Widać inteligentny, skoro uciekł. Masz aplikację? Sprawdźmy trasę.",
+          "translation": "Se ve que es inteligente, si se ha escapado. ¿Tienes la aplicación? Miremos la ruta."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Jest raport: „Nie znalazłszy brudu w salonie, urządzenie przeszło do przedpokoju”.",
+          "translation": "Hay un informe: «No habiendo encontrado suciedad en el salón, el dispositivo pasó al recibidor»."
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Bo rano sam posprzątałem. Nie chciałem, żeby źle o mnie pomyślał.",
+          "translation": "Porque limpié yo por la mañana. No quería que pensara mal de mí."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Czytaj dalej: „Wyjechawszy na korytarz przez otwarte drzwi, kontynuowało pracę”.",
+          "translation": "Sigue leyendo: «Habiendo salido al pasillo por la puerta abierta, continuó su trabajo»."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Zostawiłeś otwarte drzwi?! Tomek!",
+          "translation": "¡¿Dejaste la puerta abierta?! ¡Tomek!"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Spieszyłem się. Nie mając czasu, człowiek nie myśli o odkurzaczach.",
+          "translation": "Tenía prisa. Cuando uno no tiene tiempo, no piensa en aspiradoras."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "Tu jest najlepsze: „Mijając mieszkanie numer pięć, urządzenie wykryło silne zabrudzenie”.",
+          "translation": "Aquí viene lo mejor: «Al pasar por el piso número cinco, el dispositivo detectó suciedad intensa»."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Numer pięć to pan Zbyszek! Czyli wjechał do niego?",
+          "translation": "¡El número cinco es el señor Zbyszek! ¿O sea que se metió en su casa?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Dzwoni. „Panie Tomku, przyszedł do mnie jakiś talerz i sprząta. Dałem mu na imię Franek”.",
+          "translation": "Está llamando. «Don Tomek, ha venido a mi casa una especie de plato y está limpiando. Le he puesto Franek»."
+        },
+        {
+          "speaker": "Ewa",
+          "text": "I co, odda go?",
+          "translation": "¿Y qué, lo va a devolver?"
+        },
+        {
+          "speaker": "Tomek",
+          "text": "Mówi, że dopiero po obiedzie. Podobno Franek jeszcze nie skończył kuchni.",
+          "translation": "Dice que después de comer. Parece que Franek aún no ha terminado la cocina."
+        }
+      ]
+    },
+    { "type": "section", "phase": "connect", "title": "Máquinas con ideas propias" },
+    {
+      "type": "table",
+      "caption": "Vocabulario de la conversación",
+      "columns": ["Polaco", "Español"],
+      "rows": [
+        ["odkurzacz", "aspiradora"],
+        ["urządzenie", "aparato, dispositivo"],
+        ["sztuczna inteligencja", "inteligencia artificial"],
+        ["włączyć / wyłączyć", "encender / apagar"],
+        ["zniknąć", "desaparecer"],
+        ["brud, zabrudzenie", "suciedad"],
+        ["wykryć", "detectar"],
+        ["przedpokój", "recibidor"],
+        ["korytarz", "pasillo, corredor"],
+        ["mijać", "pasar por delante de"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "Une y memoriza — ODKURZACZ viene de kurz (polvo): el que quita el polvo. URZĄDZENIE sirve para casi cualquier máquina y es la palabra de los manuales. WYKRYĆ es descubrir algo oculto (detectar), ODKRYĆ es descubrir algo nuevo para la ciencia: Skłodowska-Curie odkryła polon. En español las dos pueden ser «descubrir». TALERZ, por cierto, es un plato."
+    },
+    { "type": "section", "phase": "structure", "title": "Dos acciones, un solo sujeto" },
+    {
+      "type": "explanation",
+      "text": "Ya conoces las dos piezas. -ĄC sale de verbos IMPERFECTIVOS: dos acciones a la vez: Mijając drzwi, zwolnił. -WSZY sale de verbos PERFECTIVOS: una acción anterior: Wyjechawszy na korytarz, skręcił. Tras vocal en el pasado, -wszy (otworzył → otworzywszy); tras consonante, -ŁSZY (znalazł → znalazłszy, wszedł → wszedłszy). Ambas son invariables y llevan coma."
+    },
+    {
+      "type": "table",
+      "caption": "Formar -ąc y -wszy / -łszy",
+      "columns": ["Verbo", "Forma", "Español"],
+      "rows": [
+        ["szukać (oni szukają)", "szukając", "buscando"],
+        ["być (irregular)", "będąc", "siendo, estando"],
+        ["wrócić (wrócił)", "wróciwszy", "habiendo vuelto"],
+        ["usłyszeć (usłyszał)", "usłyszawszy", "habiendo oído"],
+        ["zjeść (zjadł)", "zjadłszy", "habiendo comido"],
+        ["wyjść (wyszedł)", "wyszedłszy", "habiendo salido"]
+      ]
+    },
+    {
+      "type": "explanation",
+      "text": "La regla de oro: EL MISMO SUJETO en las dos partes. Wracając do domu, spotkałam Ewę: vuelvo yo, me encuentro yo. Pero *Wracając do domu, zaczął padać deszcz significa que la lluvia volvía a casa. Se arregla con kiedy o gdy: Kiedy wracałam do domu, zaczął padać deszcz. Sí se acepta con należy, trzeba, można: Wychodząc, należy zamknąć drzwi."
+    },
+    {
+      "type": "table",
+      "caption": "Qué puede expresar",
+      "columns": ["Sentido", "Ejemplo", "Equivale a"],
+      "rows": [
+        ["a la vez", "Czekając na windę, czytała.", "kiedy czekała"],
+        ["antes", "Zamknąwszy drzwi, zadzwonił.", "kiedy już zamknął"],
+        ["causa", "Nie mając klucza, czekał.", "ponieważ nie miał"],
+        ["modo", "Uczył się, słuchając radia.", "w ten sposób, że słuchał"],
+        ["condición", "Płacąc kartą, oszczędzasz.", "jeśli płacisz"]
+      ]
+    },
+    {
+      "type": "comparison",
+      "source": "Al salir, lo encendí. Habiendo salido al pasillo, giró. Como no tenía llave, esperó. Cuando volvía a casa, empezó a llover.",
+      "target": "Wychodząc, włączyłem go. Wyjechawszy na korytarz, skręcił. Nie mając klucza, czekał. Kiedy wracałem do domu, zaczął padać deszcz.",
+      "note": "El español admite otro sujeto si lo nombra («volviendo yo a casa…»); el polaco no. En la conversación, -ąc es normal, pero -wszy suena a libro: hablando se dice kiedy albo po + sustantivo: po wyjściu."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Otwierając okno, wleciał ptak.",
+      "right": "Kiedy otwierałam okno, wleciał ptak.",
+      "explanation": "Quien abre soy yo; quien entra, el pájaro. Dos sujetos: hace falta una frase con kiedy."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Przeczytając list, zadzwoniła. / Czytawszy list, zadzwoniła.",
+      "right": "Przeczytawszy list, zadzwoniła. / Czytając list, płakała.",
+      "explanation": "Perfectivo → -wszy; imperfectivo → -ąc. No se pueden intercambiar."
+    },
+    {
+      "type": "pitfall",
+      "wrong": "Nie mający czasu, wziął taksówkę.",
+      "right": "Nie mając czasu, wziął taksówkę.",
+      "explanation": "-ący es un adjetivo y acompaña a un nombre (człowiek mający czas). Para «no teniendo», la forma invariable -ąc."
+    },
+    { "type": "section", "phase": "sound", "title": "Decir -ąc y -łszy" },
+    {
+      "type": "explanation",
+      "text": "En -ĄC, la ą ante c suena [on]: mijając [mi-YA-yonts], con ts final. En -WSZY, la w ante sz se ensordece: [fshy]: wróciwszy [vru-CHIF-shy]. En -ŁSZY, la ł entre consonantes casi desaparece: znalazłszy [zna-LAS-shy], zjadłszy suena cerca de [ZYAT-shy]. El acento va en la penúltima y la coma se oye: haz una pausa corta tras el participio."
+    },
+    {
+      "type": "table",
+      "caption": "Lee en voz alta",
+      "columns": ["Frase", "Suena (aprox.)", "Fíjate en"],
+      "rows": [
+        ["Nie mając czasu, …", "[ñe MA-yonts CHA-su]", "ąc = onts"],
+        ["Wróciwszy do domu, …", "[vru-CHIF-shy do DO-mu]", "wsz = fsh"],
+        ["Nie znalazłszy brudu, …", "[ñe zna-LAS-shy BRU-du]", "ł casi muda"],
+        ["Będąc w pracy, …", "[BEN-donts FPRA-tsy]", "w + p = fp"],
+        ["Wyszedłszy z windy, …", "[vy-SHET-shy ZVIN-dy]", "dł casi como t"]
+      ]
+    },
+    { "type": "section", "phase": "culture", "title": "El informe de Franek" },
+    {
+      "type": "reading",
+      "title": "Raport z testu urządzenia (wersja Lucíi)",
+      "paragraphs": [
+        "Badane urządzenie, włączone o godzinie 7:40, zakończyło pracę w salonie po sześciu minutach. Nie znalazłszy tam brudu, przejechało do przedpokoju, a następnie, korzystając z nieuwagi właściciela, opuściło mieszkanie.",
+        "Zjechawszy windą na parter (nie wiadomo, kto nacisnął guzik), urządzenie wróciło na trzecie piętro. Mijając mieszkanie numer pięć, wykryło zapach bigosu i silne zabrudzenie podłogi.",
+        "Zostawszy na obiedzie, pracowało bez przerwy cztery godziny. Pan Zbyszek, będąc człowiekiem uprzejmym, trzykrotnie proponował mu kompot.",
+        "Wnioski: urządzenie nie jest zepsute. Szuka po prostu miejsca, w którym jest potrzebne. Uzgodniono, że Franek będzie spędzał wtorki i czwartki pod numerem piątym."
+      ]
+    },
+    {
+      "type": "culture",
+      "title": "Lo que conviene saber",
+      "paragraphs": [
+        "Los participios en -wszy están retrocediendo en la lengua hablada, pero siguen vivos en novelas, crónicas e informes. Reconócelos siempre; úsalos al escribir, y con humor en la conversación: Zjadłszy obiad, idę spać.",
+        "El error Wracając do domu, zaczął padać deszcz es tan frecuente entre los propios polacos que los profesores lo ponen como ejemplo clásico. Evitarlo te hará quedar muy bien por escrito.",
+        "Maria Skłodowska-Curie, nacida en Varsovia, llamó POLON (polonio) a uno de los elementos que descubrió en 1898, en honor a su país, que entonces no existía como Estado independiente."
+      ]
+    },
+    { "type": "section", "phase": "express", "title": "Misión: informe de una fuga" },
+    {
+      "type": "mission",
+      "title": "Escribe el informe de un objeto que se escapa",
+      "steps": [
+        "Elige el objeto: un robot, un paraguas, un calcetín.",
+        "Apunta cinco acciones con su hora.",
+        "Une dos acciones simultáneas con -ąc.",
+        "Une dos acciones sucesivas con -wszy o -łszy.",
+        "Da una causa con nie mając o będąc.",
+        "Comprueba en cada frase quién hace las dos cosas. Si son dos, usa kiedy."
+      ]
+    },
+    {
+      "type": "summary",
+      "phrases": [
+        {
+          "text": "Wychodząc z domu, włączyłem go.",
+          "translation": "Al salir de casa, lo encendí."
+        },
+        { "text": "Wróciwszy do domu, zadzwonił.", "translation": "Tras volver a casa, llamó." },
+        { "text": "Nie znalazłszy klucza, …", "translation": "No habiendo encontrado la llave, …" },
+        { "text": "Nie mając czasu, …", "translation": "Al no tener tiempo, …" },
+        { "text": "Będąc w Krakowie, …", "translation": "Estando en Cracovia, …" },
+        {
+          "text": "Kiedy wracałam, zaczął padać deszcz.",
+          "translation": "Cuando volvía, empezó a llover."
+        },
+        {
+          "text": "Wychodząc, należy zamknąć drzwi.",
+          "translation": "Al salir, hay que cerrar la puerta."
+        },
+        { "text": "sztuczna inteligencja", "translation": "inteligencia artificial" }
+      ],
+      "canDo": [
+        "elegir entre -ąc y -wszy según el aspecto",
+        "formar -łszy: znalazłszy, wszedłszy, zjadłszy",
+        "comprobar que las dos acciones tienen el mismo sujeto",
+        "expresar causa con nie mając y będąc",
+        "corregir el error de la lluvia que vuelve a casa",
+        "entender y escribir un informe técnico breve"
+      ]
+    }
+  ]
+}

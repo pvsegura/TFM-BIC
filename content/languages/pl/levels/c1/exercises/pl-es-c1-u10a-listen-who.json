@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10a-listen-who",
+  "lessonId": "pl-es-c1-unit-10-vacuum",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ha desaparecido?",
+  "explanation": "Najnowszy model.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La aspiradora de Tomek"
+      },
+      {
+        "id": "opt-b",
+        "text": "El gato de Tomek"
+      },
+      {
+        "id": "opt-c",
+        "text": "El teléfono de Ewa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

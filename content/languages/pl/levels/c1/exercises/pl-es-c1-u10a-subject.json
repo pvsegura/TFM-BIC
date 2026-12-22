@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10a-subject",
+  "lessonId": "pl-es-c1-unit-10-vacuum",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase es correcta?",
+  "explanation": "¿Quién hace las dos cosas?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jadąc tramwajem, zgubiłam rękawiczkę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Jadąc tramwajem, zginęła mi rękawiczka."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jadąc tramwajem, rękawiczka spadła mi na podłogę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

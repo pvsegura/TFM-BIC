@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10a-culture-deal",
+  "lessonId": "pl-es-c1-unit-10-vacuum",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Informe: ¿a qué acuerdo llegan?",
+  "explanation": "Wtorki i czwartki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El robot pasará dos días a la semana con el señor Zbyszek."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tomek venderá el robot."
+      },
+      {
+        "id": "opt-c",
+        "text": "El señor Zbyszek comprará otro igual."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

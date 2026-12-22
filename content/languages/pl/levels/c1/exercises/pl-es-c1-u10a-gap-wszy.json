@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u10a-gap-wszy",
+  "lessonId": "pl-es-c1-unit-10-vacuum",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa con -wszy o -łszy: zamknąć, zjeść, usłyszeć.",
+  "explanation": "Vocal o consonante en el pasado.",
+  "configuration": {
+    "text": "___ drzwi, wyszedł. ___ śniadanie, zasnął znowu. ___ hałas, wstała z łóżka.",
+    "gaps": [
+      {
+        "accepted": ["Zamknąwszy"]
+      },
+      {
+        "accepted": ["Zjadłszy"]
+      },
+      {
+        "accepted": ["Usłyszawszy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
