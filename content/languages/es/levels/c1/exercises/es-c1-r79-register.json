@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r79-register",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 92,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Które zdanie pasuje do pisma urzędowego?",
+  "explanation": "Styl formalny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Al no haber recibido respuesta, solicito que se revise dicha decisión."
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Vaya respuesta! Llevo un mes esperando, para variar."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que digo yo que a ver si contestáis de una vez."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

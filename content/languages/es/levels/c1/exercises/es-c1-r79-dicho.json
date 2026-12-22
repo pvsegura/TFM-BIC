@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r79-dicho",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Które zdanie jest poprawne?",
+  "explanation": "Bez rodzajnika.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dichos documentos se entregarán mañana."
+      },
+      {
+        "id": "opt-b",
+        "text": "Los dichos documentos se entregarán mañana."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dicho documentos se entregarán mañana."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

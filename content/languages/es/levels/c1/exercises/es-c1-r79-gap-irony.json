@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r79-gap-irony",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: menudo (w odpowiedniej formie), digamos, variar.",
+  "explanation": "Trzy znaki ironii.",
+  "configuration": {
+    "text": "¡___ semana llevo! El jefe no está muy contento que ___. Y el ordenador se ha roto, para ___.",
+    "gaps": [
+      {
+        "accepted": ["Menuda"]
+      },
+      {
+        "accepted": ["digamos"]
+      },
+      {
+        "accepted": ["variar"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

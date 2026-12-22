@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r79-colmo",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Które zdanie jest poprawne?",
+  "explanation": "Ocena + subjuntivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El colmo es que encima se enfade."
+      },
+      {
+        "id": "opt-b",
+        "text": "El colmo es que encima se enfadar."
+      },
+      {
+        "id": "opt-c",
+        "text": "El colmo es encima se enfade que."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

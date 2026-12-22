@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r79-rumour",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 73,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Nagłówek: El alcalde dimitiría mañana. Co wiemy?",
+  "explanation": "Tryb plotki prasowej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To niepotwierdzona informacja."
+      },
+      {
+        "id": "opt-b",
+        "text": "Burmistrz na pewno odejdzie."
+      },
+      {
+        "id": "opt-c",
+        "text": "Burmistrz odszedłby, gdyby mógł."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

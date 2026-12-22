@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-r79-gap-press",
+  "lessonId": "es-c1-unit-9-fine",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: ir (subjuntivo), haber (indefinido).",
+  "explanation": "Desmentir przeczy, admitir potwierdza.",
+  "configuration": {
+    "text": "La actriz desmiente que ___ a retirarse. El ministro admite que ___ errores en 2020.",
+    "gaps": [
+      {
+        "accepted": ["vaya"]
+      },
+      {
+        "accepted": ["hubo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
