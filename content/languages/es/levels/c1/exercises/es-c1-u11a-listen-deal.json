@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-listen-deal",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki kompromis proponuje Amparo?",
+  "explanation": "De siete a nueve.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Furgonetki tylko od siódmej do dziewiątej"
+      },
+      {
+        "id": "opt-b",
+        "text": "Furgonetki tylko w nocy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zakaz wjazdu bez wyjątków"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

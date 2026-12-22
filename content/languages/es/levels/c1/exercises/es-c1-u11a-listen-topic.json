@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-listen-topic",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o czym decydują sąsiedzi?",
+  "explanation": "La pregunta es sencilla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy zamknąć ulicę dla samochodów"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy zamknąć piekarnię"
+      },
+      {
+        "id": "opt-c",
+        "text": "Czy kupić nową windę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-asi-pues",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie jest poprawne?",
+  "explanation": "Wniosek w indicativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No hay quórum; así pues, no podemos votar."
+      },
+      {
+        "id": "opt-b",
+        "text": "No hay quórum; así pues, no podamos votar."
+      },
+      {
+        "id": "opt-c",
+        "text": "No hay quórum; así pues que no podemos votar."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

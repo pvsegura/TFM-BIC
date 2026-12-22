@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-es-mas",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "No me molesta el ruido. ___, me ayuda a dormir.",
+  "explanation": "Mocniejszy argument.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es más"
+      },
+      {
+        "id": "opt-b",
+        "text": "Es más que"
+      },
+      {
+        "id": "opt-c",
+        "text": "Máxime"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

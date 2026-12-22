@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-listen-vote",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 60,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 6,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak kończy się głosowanie?",
+  "explanation": "Aprobado…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wszyscy są za."
+      },
+      {
+        "id": "opt-b",
+        "text": "Carlos jest przeciw."
+      },
+      {
+        "id": "opt-c",
+        "text": "Jest remis."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

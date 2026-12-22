@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-voto",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "„Każdy ma jeden głos.” (w głosowaniu) Co wybierasz?",
+  "explanation": "Nie ten, którym mówisz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cada uno tiene un voto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cada uno tiene una voz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cada uno tiene una palabra."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

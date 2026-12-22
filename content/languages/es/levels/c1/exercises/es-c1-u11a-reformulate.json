@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-reformulate",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Czemu służy dicho de otro modo?",
+  "explanation": "Funkcja w tekście.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Powtarza myśl innymi słowami."
+      },
+      {
+        "id": "opt-b",
+        "text": "Wprowadza przeciwny argument."
+      },
+      {
+        "id": "opt-c",
+        "text": "Kończy rozmowę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-listen-carlos",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Carlos nie nastawia budzika?",
+  "explanation": "El camión de la basura.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Budzi go śmieciarka."
+      },
+      {
+        "id": "opt-b",
+        "text": "Budzi go Rosa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie musi rano wstawać."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

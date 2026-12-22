@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-de-hecho",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Po czym dobrze pasuje De hecho, ayer lo vi en el mercado?",
+  "explanation": "Fakt jako dowód.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Marcos ya ha vuelto de viaje."
+      },
+      {
+        "id": "opt-b",
+        "text": "Marcos vive en otro planeta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Marcos quizá venga algún día."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-sound-pause",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Po którym spójniku robisz wyraźną pauzę?",
+  "explanation": "Przecinek w piśmie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es más, …"
+      },
+      {
+        "id": "opt-b",
+        "text": "de ahí que …"
+      },
+      {
+        "id": "opt-c",
+        "text": "tanto es así que …"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-write-family",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "express",
+    "lines": 9
+  },
+  "prompt": "Przekonaj rodzinę do psa, kota albo żółwia. Napisz krótką, zabawną mowę w stylu poważnej debaty z co najmniej czterema wyrażeniami z lekcji.",
+  "explanation": "Sprawdź: poważny ton, śmieszna treść, pauzy zaznaczone przecinkami, jasny wniosek.",
+  "configuration": {
+    "modelAnswer": "Querida familia, pido la palabra. Esta casa está demasiado limpia. De hecho, ayer nadie encontró nada debajo del sofá. Necesitamos un perro. Un perro despierta a los niños, saluda a la abuela y se come lo que cocina papá; es más, lo hace sin protestar. Papá trabaja en casa y está solo, de ahí que hable con la nevera. Así pues, propongo que votemos. En todo caso, el perro ya está en la cocina.",
+    "checklist": ["humor", "spójniki", "poprawność"],
+    "minWords": 45,
+    "maxWords": 120
+  }
+}

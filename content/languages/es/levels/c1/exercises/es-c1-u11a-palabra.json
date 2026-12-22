@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-palabra",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Pido la palabra. Co robisz?",
+  "explanation": "Prawo głosu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Proszę o głos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Proszę o słownik."
+      },
+      {
+        "id": "opt-c",
+        "text": "Proszę o ciszę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

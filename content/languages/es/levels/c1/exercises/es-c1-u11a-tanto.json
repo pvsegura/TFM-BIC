@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c1-u11a-tanto",
+  "lessonId": "es-c1-unit-11-assembly",
+  "languageId": "es",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Le gusta mucho el café, ___ tiene tres cafeteras.",
+  "explanation": "Dowód, że to nie przesada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "tanto es así que"
+      },
+      {
+        "id": "opt-b",
+        "text": "de ahí que"
+      },
+      {
+        "id": "opt-c",
+        "text": "en todo caso"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
