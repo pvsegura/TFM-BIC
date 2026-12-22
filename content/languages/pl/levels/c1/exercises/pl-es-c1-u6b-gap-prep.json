@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u6b-gap-prep",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Completa con la preposición: do, na, o, z.",
+  "explanation": "Cada adjetivo o sustantivo, la suya.",
+  "configuration": {
+    "text": "Jest zazdrosna ___ męża. Jestem ___ ciebie zła! Rodzice są dumni ___ syna. To była miłość ___ muzyki.",
+    "gaps": [
+      {
+        "accepted": ["o"]
+      },
+      {
+        "accepted": ["na"]
+      },
+      {
+        "accepted": ["z", "ze"]
+      },
+      {
+        "accepted": ["do"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

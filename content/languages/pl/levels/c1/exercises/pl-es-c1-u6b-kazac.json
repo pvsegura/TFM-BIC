@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u6b-kazac",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "«El jefe me mandó esperar.» ¿Qué eliges?",
+  "explanation": "Kazać + dativo + infinitivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Szef kazał mi czekać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Szef kazał mnie czekać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Szef kazał mi, że czekam."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

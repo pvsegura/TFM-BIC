@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u6b-listen-job",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿en qué trabajaba el abuelo?",
+  "explanation": "Pływał na statkach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Era mecánico en barcos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Era poeta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Era soldado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

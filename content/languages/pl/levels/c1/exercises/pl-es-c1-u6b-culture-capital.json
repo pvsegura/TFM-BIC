@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u6b-culture-capital",
+  "lessonId": "pl-es-c1-unit-6-letters",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 6,
+    "number": 53,
+    "phase": "culture"
+  },
+  "prompt": "¿Por qué escribe Staszek «Ciebie» y «Twój» con mayúscula?",
+  "explanation": "Convención de las cartas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Por respeto y cariño hacia quien lee la carta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque en polaco siempre se escriben así."
+      },
+      {
+        "id": "opt-c",
+        "text": "Por un error de ortografía."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
