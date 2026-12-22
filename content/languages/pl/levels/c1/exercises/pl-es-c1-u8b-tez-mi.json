@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-tez-mi",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "«¡Menudo especialista!» (no sabe nada) ¿Qué eliges?",
+  "explanation": "Mi + nominativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Też mi specjalista!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Też mnie specjalista!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Też mi specjalistę!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

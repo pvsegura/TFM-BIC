@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-listen-jars",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué pesa tanto la maleta?",
+  "explanation": "Od babci.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lleva doce tarros de comida."
+      },
+      {
+        "id": "opt-b",
+        "text": "Lleva libros para Kuba."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lleva herramientas de Tomek."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

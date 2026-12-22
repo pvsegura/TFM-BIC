@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-translate-late",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Di en polaco: El autobús llega tarde, para variar. (usa spóźniać się)",
+  "explanation": "Dla + genitivo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Autobus się spóźnia, dla odmiany.",
+      "Autobus spóźnia się, dla odmiany.",
+      "Autobus się spóźnia dla odmiany."
+    ],
+    "caseSensitive": false
+  }
+}

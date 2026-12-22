@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-sound-mi",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué pasa con mi en Wielki mi problem!?",
+  "explanation": "Palabra átona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se pega a la anterior y no lleva fuerza."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es la palabra más fuerte."
+      },
+      {
+        "id": "opt-c",
+        "text": "Va separada por dos pausas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

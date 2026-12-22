@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-wielki-meaning",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "—Spóźniłam się dwie minuty! —Wielki mi problem! ¿Qué piensa la otra persona?",
+  "explanation": "Quita importancia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no es para tanto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que es gravísimo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que ella también llega tarde."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

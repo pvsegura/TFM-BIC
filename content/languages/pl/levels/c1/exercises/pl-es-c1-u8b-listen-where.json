@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-listen-where",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿adónde va Kasia y a quién visita?",
+  "explanation": "Primera vez desde agosto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A Berlín, a ver a Kuba."
+      },
+      {
+        "id": "opt-b",
+        "text": "A Cracovia, a ver a su abuela."
+      },
+      {
+        "id": "opt-c",
+        "text": "A Berlín, por trabajo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

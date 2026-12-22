@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-grzeszyc",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "«No peca de paciente.» ¿Qué eliges?",
+  "explanation": "Instrumental.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie grzeszy cierpliwością."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie grzeszy cierpliwości."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie grzeszy z cierpliwości."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

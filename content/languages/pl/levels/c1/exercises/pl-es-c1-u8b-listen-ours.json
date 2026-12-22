@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c1-u8b-listen-ours",
+  "lessonId": "pl-es-c1-unit-8-train",
+  "languageId": "pl",
+  "levelId": "c1",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 460,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué dice Tomek que Lucía «ya es nuestra»?",
+  "explanation": "Punktualnością to on nie grzeszy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque ha hecho una ironía a la polaca."
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque ha pagado el billete."
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque se va a vivir con ellos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
