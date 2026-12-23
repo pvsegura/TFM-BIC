@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-kombinuje",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Rodzic patrzy na podejrzanie cichego syna: „Co ty znowu kombinujesz?”",
+  "explanation": "Kontekst!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Qué estás tramando ahora?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Cómo te las apañas?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Qué gestión haces?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

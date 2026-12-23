@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-culture-santo",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "List: dlaczego ciocia woli imieniny od urodzin?",
+  "explanation": "Nadie pregunta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo nikt nie pyta o wiek"
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo wypadają latem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo dostaje dwa prezenty"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-sound-hasta",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Na co pada nacisk w No me enteré hasta ayer?",
+  "explanation": "Granica.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na ayer"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na me"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na hasta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

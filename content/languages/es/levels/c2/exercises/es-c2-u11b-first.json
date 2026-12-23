@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-first",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Od jakiego pytania zaczyna tłumacz?",
+  "explanation": "Funkcja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Co to słowo robi w tym miejscu?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ile ma liter?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Jaka jest jego etymologia?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

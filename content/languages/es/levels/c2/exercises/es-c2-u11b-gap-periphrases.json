@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-gap-periphrases",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: hasta, harté, tiempo.",
+  "explanation": "Zamiast przedrostków.",
+  "configuration": {
+    "text": "Me ___ de llamar. No contestó ___ las diez y no me dio ___ a explicárselo.",
+    "gaps": [
+      {
+        "accepted": ["harté"]
+      },
+      {
+        "accepted": ["hasta"]
+      },
+      {
+        "accepted": ["tiempo"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

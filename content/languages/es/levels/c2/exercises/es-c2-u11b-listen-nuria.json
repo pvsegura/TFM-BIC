@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-listen-nuria",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co radzi Nuria?",
+  "explanation": "Lo que nos acabas de decir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wpisać do listu ustne wyjaśnienie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostawić polskie słowo z przypisem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Opuścić ten fragment"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

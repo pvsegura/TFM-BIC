@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-tiempo-person",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "A los niños no ___ dio tiempo a terminar.",
+  "explanation": "Komu?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "les"
+      },
+      {
+        "id": "opt-b",
+        "text": "los"
+      },
+      {
+        "id": "opt-c",
+        "text": "se"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-hasta",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Dopiero w poniedziałek przyjdę.",
+  "explanation": "Granica czasu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No vendré hasta el lunes."
+      },
+      {
+        "id": "opt-b",
+        "text": "Vendré solo el lunes."
+      },
+      {
+        "id": "opt-c",
+        "text": "Vendré hasta el lunes."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

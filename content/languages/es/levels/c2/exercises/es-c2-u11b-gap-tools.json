@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-gap-tools",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: falta, parecido.",
+  "explanation": "Zawahanie tłumacza.",
+  "configuration": {
+    "text": "Es, a ___ de una palabra mejor, nostalgia. Lo más ___ sería «morriña».",
+    "gaps": [
+      {
+        "accepted": ["falta"]
+      },
+      {
+        "accepted": ["parecido"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-apanar",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "No hay horno, pero ya me las apañaré. Co mówię?",
+  "explanation": "Bez pomocy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że sobie poradzę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że rezygnuję"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że kupię piec"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

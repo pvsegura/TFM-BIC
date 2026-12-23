@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-gloss",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie najzgrabniej objaśnia słowo w liście?",
+  "explanation": "Bez gwiazdki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El sábado es mi santo, que aquí se celebra más que el cumpleaños."
+      },
+      {
+        "id": "opt-b",
+        "text": "El sábado es mi imieniny (N. del T.: fiesta onomástica)."
+      },
+      {
+        "id": "opt-c",
+        "text": "El sábado es mi imieniny."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

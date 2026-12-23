@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-listen-feeling",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co ciocia czuła na lotnisku?",
+  "explanation": "Tres letras.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mieszankę smutku, zazdrości i chęci powrotu"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czystą złość"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ulgę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

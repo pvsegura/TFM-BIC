@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-sound-loan",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jak wymówić pierogi w hiszpańskim zdaniu?",
+  "explanation": "Bez zatrzymania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Płynnie, z hiszpańskim rytmem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z długą pauzą przed i po"
+      },
+      {
+        "id": "opt-c",
+        "text": "Szeptem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

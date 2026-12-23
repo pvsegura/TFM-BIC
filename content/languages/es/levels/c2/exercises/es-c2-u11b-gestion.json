@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-gestion",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "Muszę coś załatwić w urzędzie. Co powiesz?",
+  "explanation": "Urzędowo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tengo que hacer una gestión."
+      },
+      {
+        "id": "opt-b",
+        "text": "Tengo que apañármelas."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tengo que tramar algo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

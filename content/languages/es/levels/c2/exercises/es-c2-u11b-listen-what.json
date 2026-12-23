@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11b-listen-what",
+  "lessonId": "es-c2-unit-11-untranslatable",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co robi Ola?",
+  "explanation": "Léemela.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tłumaczy na hiszpański list cioci"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pisze list do cioci"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zamawia bilet do Polski"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
