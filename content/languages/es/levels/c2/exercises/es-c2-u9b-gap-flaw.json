@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-gap-flaw",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: reprochar, huelga.",
+  "explanation": "Wada i oczywistość.",
+  "configuration": {
+    "text": "Si algo se le puede ___ es el título. ___ decir que lo recomiendo.",
+    "gaps": [
+      {
+        "accepted": ["reprochar"]
+      },
+      {
+        "accepted": ["Huelga"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

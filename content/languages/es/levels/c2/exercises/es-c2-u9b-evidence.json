@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-evidence",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie podaje dowód?",
+  "explanation": "Nie przymiotnik.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cierra cada capítulo con una puerta que alguien no abre."
+      },
+      {
+        "id": "opt-b",
+        "text": "Es una obra maestra absoluta."
+      },
+      {
+        "id": "opt-c",
+        "text": "Los personajes son increíblemente humanos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

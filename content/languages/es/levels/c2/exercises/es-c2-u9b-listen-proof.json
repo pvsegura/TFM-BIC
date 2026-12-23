@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-listen-proof",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co zdradza, że Carlos nie czytał książki?",
+  "explanation": "Un relojero, un reloj.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Chwali tempo, choć książka jest bardzo powolna."
+      },
+      {
+        "id": "opt-b",
+        "text": "Myli imię bohatera."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pyta, ile ma stron."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

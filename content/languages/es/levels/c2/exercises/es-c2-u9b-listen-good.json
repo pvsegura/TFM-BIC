@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-listen-good",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola uważa za zaletę?",
+  "explanation": "Una colección de tardes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że to raczej zbiór popołudni niż powieść"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że akcja pędzi"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że jest dużo plotek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

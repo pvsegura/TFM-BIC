@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-argumento",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "El argumento de la película es sencillo. O czym mowa?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O fabule"
+      },
+      {
+        "id": "opt-b",
+        "text": "O dowodzie w sporze"
+      },
+      {
+        "id": "opt-c",
+        "text": "O kłótni aktorów"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

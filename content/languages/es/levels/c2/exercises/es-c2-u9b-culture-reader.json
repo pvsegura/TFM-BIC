@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-culture-reader",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Recenzja: komu Ola poleca książkę?",
+  "explanation": "Un tío que arreglaba cosas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Temu, kto pamięta milczących, zaradnych krewnych"
+      },
+      {
+        "id": "opt-b",
+        "text": "Miłośnikom pościgów"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kolekcjonerom zegarów"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

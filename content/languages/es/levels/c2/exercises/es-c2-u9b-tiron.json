@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-tiron",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Me leí el libro de un tirón. Jak czytałem?",
+  "explanation": "Bez odkładania.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za jednym razem"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z trudem"
+      },
+      {
+        "id": "opt-c",
+        "text": "Od końca"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-culture-orange",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Recenzja: co mówi porównanie z obieraniem pomarańczy?",
+  "explanation": "Sin romper la piel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że autorka pisze cierpliwie i precyzyjnie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że książka pachnie owocami"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że fabuła się rozpada"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

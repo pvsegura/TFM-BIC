@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-write-author",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 72,
+    "phase": "express",
+    "lines": 11
+  },
+  "prompt": "Znajoma dała ci swoją pierwszą powieść i czeka na opinię. Napisz do niej prywatnie: prawda bez okrucieństwa, jedna konkretna zaleta, jedna wada, którą da się poprawić, i pytanie.",
+  "explanation": "Sprawdź: żadnego obra imprescindible, przykład ze strony, ciepły koniec.",
+  "configuration": {
+    "modelAnswer": "Querida Amparo: la he leído dos veces, la segunda con lápiz. La escena del café con sal es la mejor: no explica nada y se entiende todo. Ahí Eusebio respira. En cambio, entre la página 120 y la 160 las vecinas hablan tanto que me olvidé del reloj, y creo que él también. ¿Y si se quedara solo la del tercero, que es la que hace gracia? Falta el último capítulo, pero eso ya lo sabe usted. Dígame una cosa: ¿el reloj existe? Si existe, me gustaría oírlo. Un abrazo de su lectora y vecina, Ola",
+    "checklist": ["szczerość", "konkret", "takt"],
+    "minWords": 60,
+    "maxWords": 160
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-que",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Quien tenga prisa, que ___ otro.",
+  "explanation": "Życzenie lub nakaz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "elija"
+      },
+      {
+        "id": "opt-b",
+        "text": "elige"
+      },
+      {
+        "id": "opt-c",
+        "text": "eligiera"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

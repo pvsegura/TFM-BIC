@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-lejos",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "Lejos de ___, el humor hace más triste la escena.",
+  "explanation": "Po przyimku.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "aliviar"
+      },
+      {
+        "id": "opt-b",
+        "text": "alivie"
+      },
+      {
+        "id": "opt-c",
+        "text": "aliviando"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

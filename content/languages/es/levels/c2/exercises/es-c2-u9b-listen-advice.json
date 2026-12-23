@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-listen-advice",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola radzi poprawić?",
+  "explanation": "Con la mitad…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skrócić plotki i dodać zakończenie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Usunąć zegarmistrza"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zmienić tytuł"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

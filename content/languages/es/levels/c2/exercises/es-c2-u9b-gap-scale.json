@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-gap-scale",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: dista, tanto, caballo.",
+  "explanation": "Waga aptekarska.",
+  "configuration": {
+    "text": "No es ___ un manual como un diario. Está a ___ entre dos géneros y ___ de ser fácil.",
+    "gaps": [
+      {
+        "accepted": ["tanto"]
+      },
+      {
+        "accepted": ["caballo"]
+      },
+      {
+        "accepted": ["dista"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

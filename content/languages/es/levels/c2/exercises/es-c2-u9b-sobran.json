@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-sobran",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Sobran cien páginas. Co myśli krytyk?",
+  "explanation": "Para do faltar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Książka jest za długa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostało mu sto stron."
+      },
+      {
+        "id": "opt-c",
+        "text": "Brakuje stu stron."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

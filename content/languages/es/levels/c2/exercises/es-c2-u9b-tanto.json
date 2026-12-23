@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-tanto",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "No es tanto un ensayo ___ una confesión.",
+  "explanation": "Para do tanto.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "como"
+      },
+      {
+        "id": "opt-b",
+        "text": "que"
+      },
+      {
+        "id": "opt-c",
+        "text": "de"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

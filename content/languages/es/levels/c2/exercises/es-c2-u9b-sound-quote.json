@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-sound-quote",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jak dać usłyszeć cudzysłów?",
+  "explanation": "Bez słowa „cytuję”.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zwolnić i zrobić pauzę przed cytatem i po nim"
+      },
+      {
+        "id": "opt-b",
+        "text": "Podnieść głos do krzyku"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przeczytać cytat dwa razy szybciej"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

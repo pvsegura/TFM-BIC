@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-listen-end",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego zakończenie jest „nieoczekiwane”?",
+  "explanation": "Se me olvidó.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ostatni rozdział nie został wydrukowany."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zegarmistrz okazuje się szpiegiem."
+      },
+      {
+        "id": "opt-c",
+        "text": "Carlos zgubił ostatnie strony."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

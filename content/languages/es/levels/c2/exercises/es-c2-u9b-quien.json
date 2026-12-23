@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-quien",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Quien ___ emociones fuertes, que no abra este libro.",
+  "explanation": "Ktokolwiek to jest.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "quiera"
+      },
+      {
+        "id": "opt-b",
+        "text": "quiere"
+      },
+      {
+        "id": "opt-c",
+        "text": "querrá"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

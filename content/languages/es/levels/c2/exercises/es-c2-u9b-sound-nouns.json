@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-sound-nouns",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Na co pada nacisk w No es tanto una novela como un retrato?",
+  "explanation": "To, co porównujesz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na novela i retrato"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na es i un"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na tanto i como"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

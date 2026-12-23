@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9b-write-review",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 71,
+    "phase": "express",
+    "lines": 14
+  },
+  "prompt": "Napisz recenzję książki, którą przeczytałeś: przedstawienie, fabuła do połowy, ocena z jednym cytatem lub sceną (cytat własnymi słowami też się liczy), wada i polecenie. Użyj no es tanto… como… oraz quien…, que…",
+  "explanation": "Sprawdź: czas teraźniejszy, brak zakończenia, zero pustych przymiotników.",
+  "configuration": {
+    "modelAnswer": "En un pueblo sin estación, una mujer vende billetes de tren. Con esa mentira amable arranca una novela breve, ambientada en los años sesenta, que no es tanto una historia de amor como una historia de horarios. // Cada viajero compra un destino y cuenta por qué. La taquillera apunta las razones en una libreta y, una mañana, alguien pide un billete de vuelta. Hasta ahí puedo contar. // La autora confía en los silencios: nadie dice nunca «estoy solo», pero todos compran asiento de ventanilla. Si algo se le puede reprochar es un cura que filosofa más de la cuenta. Dista de ser redonda, y no le hace falta. // Quien busque un final feliz, que lleve pañuelos. Quien busque compañía, que suba.",
+    "checklist": ["budowa", "dowód", "polecenie"],
+    "minWords": 80,
+    "maxWords": 200
+  }
+}
