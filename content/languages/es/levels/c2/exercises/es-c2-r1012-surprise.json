@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r1012-surprise",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1040,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 40,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. ¡Cuál no sería mi sorpresa cuando ___ la puerta y vi una cabra!",
+  "explanation": "Zdarzenie już się stało.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "abrí"
+      },
+      {
+        "id": "opt-b",
+        "text": "abriera"
+      },
+      {
+        "id": "opt-c",
+        "text": "abriré"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r1012-hasta",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 49,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Dopiero w domu to zauważyłem.",
+  "explanation": "Przeczenie i granica.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No me di cuenta hasta llegar a casa."
+      },
+      {
+        "id": "opt-b",
+        "text": "Me di cuenta hasta llegar a casa."
+      },
+      {
+        "id": "opt-c",
+        "text": "Solo en casa no me di cuenta."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

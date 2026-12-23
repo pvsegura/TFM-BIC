@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r1012-glosses",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij: algo, rasgos, decir.",
+  "explanation": "Trzy narzędzia tłumacza.",
+  "configuration": {
+    "text": "Es ___ así como una sopa fría. A grandes ___, le ha gustado. Viene a ___ que volverá.",
+    "gaps": [
+      {
+        "accepted": ["algo"]
+      },
+      {
+        "accepted": ["rasgos"]
+      },
+      {
+        "accepted": ["decir"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

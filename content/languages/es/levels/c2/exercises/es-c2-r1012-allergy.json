@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r1012-allergy",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 47,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Ciocia: „Mam alergię na orzechy”. Jak przekażesz?",
+  "explanation": "Tu nie wolno łagodzić.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Es alérgica a los frutos secos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dice que no le apetecen mucho las nueces."
+      },
+      {
+        "id": "opt-c",
+        "text": "Viene a decir que ya ha comido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

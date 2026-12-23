@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r1012-verbs",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 54,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Uzupełnij: zanja, admite, bromea.",
+  "explanation": "Jak to zostało powiedziane?",
+  "configuration": {
+    "text": "«Fui yo», ___ en voz baja. «No se hable más», ___ su madre. «Pues me ascenderán», ___ él.",
+    "gaps": [
+      {
+        "accepted": ["admite"]
+      },
+      {
+        "accepted": ["zanja"]
+      },
+      {
+        "accepted": ["bromea"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

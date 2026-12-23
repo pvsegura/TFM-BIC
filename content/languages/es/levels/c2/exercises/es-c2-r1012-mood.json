@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r1012-mood",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 45,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 10–12. Ciocia prosi, żebyś usiadł: Dice que te ___.",
+  "explanation": "Prośba, nie informacja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sientes"
+      },
+      {
+        "id": "opt-b",
+        "text": "sientas"
+      },
+      {
+        "id": "opt-c",
+        "text": "sentarás"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
