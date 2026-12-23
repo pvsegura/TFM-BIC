@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-wniosek",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Złożyłam wniosek o urlop. ¿Qué hice?",
+  "explanation": "Depende del verbo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Presentar una solicitud"
+      },
+      {
+        "id": "opt-b",
+        "text": "Sacar una conclusión"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cancelar las vacaciones"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

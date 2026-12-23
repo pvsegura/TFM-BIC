@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-odsetki",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Bank nalicza odsetki. ¿Qué cobra?",
+  "explanation": "En plural cambia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Intereses"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porcentajes de voto"
+      },
+      {
+        "id": "opt-c",
+        "text": "Billetes"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

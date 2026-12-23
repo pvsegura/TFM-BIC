@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-write-lift",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Resume en polaco, en 50 palabras como máximo, un informe larguísimo para alguien que solo tiene lo que tarda en enfriarse un té. Después añade una frase: qué has quitado y por qué.",
+  "explanation": "Comprueba: decisión en la primera frase, máximo tres cifras.",
+  "configuration": {
+    "modelAnswer": "Trzeba wymienić windę do końca września. W tym roku stanęła jedenaście razy, a naprawy kosztowały już 18 tysięcy złotych. Nowa kosztuje 90 tysięcy, z czego połowę można spłacać. Potrzebujemy zgody do piątku. // Usunęłam wspomnienia lokatorów z zacięć, choć dwie pary poznały się właśnie w tej windzie. To świetna historia, ale nie argument.",
+    "checklist": ["síntesis", "decisión", "selección"],
+    "minWords": 30,
+    "maxWords": 90
+  }
+}

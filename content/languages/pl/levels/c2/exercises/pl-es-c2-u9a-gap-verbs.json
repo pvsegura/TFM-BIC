@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-gap-verbs",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: wynosi, stanowią, waha się.",
+  "explanation": "Verbos para cifras.",
+  "configuration": {
+    "text": "Średnia ___ 12. Liczba osób ___ od 8 do 15. Kobiety ___ połowę zespołu.",
+    "gaps": [
+      {
+        "accepted": ["wynosi"]
+      },
+      {
+        "accepted": ["waha się"]
+      },
+      {
+        "accepted": ["stanowią"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

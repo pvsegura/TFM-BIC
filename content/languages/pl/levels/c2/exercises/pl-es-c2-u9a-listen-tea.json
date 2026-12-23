@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-listen-tea",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué habla Tomek del té?",
+  "explanation": "Ile stygnie herbata.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para decir que la directora lee poco rato"
+      },
+      {
+        "id": "opt-b",
+        "text": "Para proponer una pausa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque la nevera no enfría"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

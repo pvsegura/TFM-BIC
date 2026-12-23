@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-points",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "De 20% a 30%. ¿Qué frase es correcta?",
+  "explanation": "Diferencia entre porcentajes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wzrost o 10 punktów procentowych"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wzrost o 10%"
+      },
+      {
+        "id": "opt-c",
+        "text": "Wzrost do 10 punktów procentowych"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

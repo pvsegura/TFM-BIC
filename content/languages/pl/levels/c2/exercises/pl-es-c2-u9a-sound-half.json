@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-sound-half",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se puede leer 3,5?",
+  "explanation": "Con «i».",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "trzy i pół"
+      },
+      {
+        "id": "opt-b",
+        "text": "trzy kropka pół"
+      },
+      {
+        "id": "opt-c",
+        "text": "pół trzy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

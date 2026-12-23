@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-culture-labels",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Informe: ¿sirvió de algo etiquetar más los productos?",
+  "explanation": "Lecz…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No, las pérdidas no bajaron"
+      },
+      {
+        "id": "opt-b",
+        "text": "Sí, el problema desapareció"
+      },
+      {
+        "id": "opt-c",
+        "text": "No se midió"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

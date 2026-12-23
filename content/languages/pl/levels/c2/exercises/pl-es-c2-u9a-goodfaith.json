@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-goodfaith",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Zrobił to w dobrej wierze. ¿Cómo actuó?",
+  "explanation": "Sin malicia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Creyendo que hacía bien"
+      },
+      {
+        "id": "opt-b",
+        "text": "Por motivos religiosos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Con mucha prisa"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

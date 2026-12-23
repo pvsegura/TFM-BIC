@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-gap-frame",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Completa: celem, na podstawie, wynika.",
+  "explanation": "Esqueleto del informe.",
+  "configuration": {
+    "text": "___ raportu jest ocena kuchni. Powstał ___ ankiety. Z danych ___, że brakuje kubków.",
+    "gaps": [
+      {
+        "accepted": ["Celem"]
+      },
+      {
+        "accepted": ["na podstawie"]
+      },
+      {
+        "accepted": ["wynika"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

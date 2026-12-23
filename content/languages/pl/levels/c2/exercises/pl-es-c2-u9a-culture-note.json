@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-culture-note",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Informe: ¿qué revela la nota a mano?",
+  "explanation": "Wiśniowe.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que la directora admite haberlos comido"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que rechaza la propuesta"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que sospecha de Lucía"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

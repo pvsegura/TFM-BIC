@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-listen-monday",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ocurre los lunes?",
+  "explanation": "O dziewiątej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se reúne la dirección"
+      },
+      {
+        "id": "opt-b",
+        "text": "Se limpia la nevera"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se reparten yogures"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

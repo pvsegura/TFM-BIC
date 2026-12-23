@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-match-kind",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "¿Dato, conclusión, recomendación o limitación?",
+  "explanation": "No los mezcles.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Średnia wynosi trzy sztuki.",
+        "right": "dato"
+      },
+      {
+        "left": "Z tego wynika, że problem narasta.",
+        "right": "conclusión"
+      },
+      {
+        "left": "Zaleca się zakup drugiej lodówki.",
+        "right": "recomendación"
+      },
+      {
+        "left": "Nie zapytano gości.",
+        "right": "limitación"
+      }
+    ]
+  }
+}

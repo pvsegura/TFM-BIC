@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-listen-clue",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué frase delata a la directora?",
+  "explanation": "Wczoraj powiedziała…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que la empresa tiene yogures estupendos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que ella no desayuna nunca"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que hay que comprar otra nevera"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

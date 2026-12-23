@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9a-listen-marcin",
+  "lessonId": "pl-es-c2-unit-9-report",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo se defiende pan Marcin?",
+  "explanation": "Laktoza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dice que no puede tomar lácteos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Dice que los lunes no trabaja"
+      },
+      {
+        "id": "opt-c",
+        "text": "Dice que prefiere el queso"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
