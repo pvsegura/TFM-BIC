@@ -11,10 +11,19 @@
   "title": "Unidad 9B. Wnoszę o anulowanie… — recurrir por escrito",
   "description": "El revisor pilla a Lucía sin su abono: la tarjeta viaja por Berlín en el abrigo que le prestó a Kasia. Aprendes a dar causas con precisión (z powodu, wskutek, przez, dzięki, z braku), a recurrir (odwołać się od… do…) y a pedir por escrito: wnoszę o anulowanie.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Karta w Berlinie" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Karta w Berlinie"
+    },
     {
       "type": "explanation",
       "text": "Finales de noviembre. Lucía llega a casa con un papel del revisor: requerimiento de pago por viajar sin billete. Pero ella tiene un abono mensual en vigor. Primera escucha: ¿dónde está la tarjeta y por qué? Segunda: apunta las causas, buenas y malas: przez tę pogodę, z powodu…, dzięki tobie…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u9-coat-pl.png",
+      "alt": "En el recibidor, Lucía vuelve del revés los bolsillos vacíos del abrigo; Tomek señala el perchero y una amiga sostiene un papel."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Sin billete" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Sin billete"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — WAŻNY significa «importante» y también «válido»: ważny bilet no es un billete importante. ODWOŁAĆ sin się es «cancelar» (odwołać spotkanie); ODWOŁAĆ SIĘ es «recurrir». POMYŁKA es un despiste, algo que confundes; BŁĄD es cualquier error. En la calle todos dicen MANDAT, pero el papel del revisor se llama WEZWANIE DO ZAPŁATY."
     },
-    { "type": "section", "phase": "structure", "title": "¿Por qué? Seis maneras de decirlo" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "¿Por qué? Seis maneras de decirlo"
+    },
     {
       "type": "explanation",
       "text": "En español «por» sirve para casi todo; el polaco elige según quién sale perdiendo. PRZEZ + acusativo culpa a alguien o algo: przez ciebie, przez deszcz. DZIĘKI + dativo agradece: dzięki tobie. Z POWODU + genitivo es neutro: z powodu awarii. WSKUTEK / NA SKUTEK + genitivo es formal y habla de una consecuencia: wskutek pomyłki. Z BRAKU + genitivo: por falta de."
@@ -171,7 +188,11 @@
       "right": "Odwołuję się od decyzji.",
       "explanation": "Sin się, odwołuję significa «anulo, cancelo»: eso solo lo puede hacer quien tomó la decisión."
     },
-    { "type": "section", "phase": "sound", "title": "Causas que suenan bien" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Causas que suenan bien"
+    },
     {
       "type": "explanation",
       "text": "PRZEZ suena [pshes] a final de frase o ante consonante sorda (przez korki), pero [pshez] ante vocal, sonora o l, m, n, r según la zona. WSKUTEK empieza con f: [FSKU-tek]. En z powodu, la z ante p se ensordece: [spo-VO-du]; en z braku se queda sonora: [ZBRA-ku]. Y dzięki, con ę ante k, suena [DYEN-ki], con la n de «tango»."
@@ -188,7 +209,11 @@
         ["Wnoszę o anulowanie.", "[VNO-she o a-nu-lo-VA-ñe]", "wn seguidas"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El recurso de Lucía" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El recurso de Lucía"
+    },
     {
       "type": "reading",
       "title": "Odwołanie i odpowiedź",
@@ -208,7 +233,11 @@
         "Un dicho que oirás a menudo: NIEZNAJOMOŚĆ PRAWA SZKODZI, «el desconocimiento de la ley perjudica», es decir, no saberla no te libra de cumplirla. La carta de esta lección es inventada."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: recurso con motivo" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: recurso con motivo"
+    },
     {
       "type": "mission",
       "title": "Recurre una decisión injusta de tu vida diaria",
@@ -228,12 +257,30 @@
           "text": "Odwołuję się od wezwania do zapłaty.",
           "translation": "Recurro el requerimiento de pago."
         },
-        { "text": "Wnoszę o anulowanie opłaty.", "translation": "Solicito que se anule el cargo." },
-        { "text": "wskutek pomyłki", "translation": "debido a un error" },
-        { "text": "z powodu awarii", "translation": "a causa de una avería" },
-        { "text": "To przez ciebie!", "translation": "¡Es culpa tuya!" },
-        { "text": "Zdążyłam dzięki tobie.", "translation": "Llegué a tiempo gracias a ti." },
-        { "text": "z braku czasu", "translation": "por falta de tiempo" },
+        {
+          "text": "Wnoszę o anulowanie opłaty.",
+          "translation": "Solicito que se anule el cargo."
+        },
+        {
+          "text": "wskutek pomyłki",
+          "translation": "debido a un error"
+        },
+        {
+          "text": "z powodu awarii",
+          "translation": "a causa de una avería"
+        },
+        {
+          "text": "To przez ciebie!",
+          "translation": "¡Es culpa tuya!"
+        },
+        {
+          "text": "Zdążyłam dzięki tobie.",
+          "translation": "Llegué a tiempo gracias a ti."
+        },
+        {
+          "text": "z braku czasu",
+          "translation": "por falta de tiempo"
+        },
         {
           "text": "W załączeniu przesyłam kopię karty.",
           "translation": "Adjunto copia de la tarjeta."

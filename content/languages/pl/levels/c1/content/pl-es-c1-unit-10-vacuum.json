@@ -11,10 +11,19 @@
   "title": "Unidad 10A. Wyjechawszy na korytarz… — ciencia y participios",
   "description": "Un robot aspirador se escapa del piso y Lucía sigue su rastro. Dominas las construcciones con -ąc y -wszy / -łszy: qué acción va antes, quién es el sujeto, la causa (nie mając, będąc) y el error clásico: Wracając do domu, zaczął padać deszcz.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Uciekł odkurzacz" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Uciekł odkurzacz"
+    },
     {
       "type": "explanation",
       "text": "Diciembre. Tomek ha comprado un robot aspirador «inteligente» y esta mañana ha desaparecido. Lucía y Ewa reconstruyen la fuga con los datos de la aplicación. Primera escucha: ¿dónde acaba el robot? Segunda: apunta las formas en -ąc y en -wszy / -łszy: nie znalazłszy, wyjechawszy, mijając…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u10-vacuum-pl.png",
+      "alt": "Un robot aspirador sale al rellano y un vecino mayor con delantal lo recibe con un vaso de compota; tres amigos se ríen desde la puerta."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Máquinas con ideas propias" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Máquinas con ideas propias"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — ODKURZACZ viene de kurz (polvo): el que quita el polvo. URZĄDZENIE sirve para casi cualquier máquina y es la palabra de los manuales. WYKRYĆ es descubrir algo oculto (detectar), ODKRYĆ es descubrir algo nuevo para la ciencia: Skłodowska-Curie odkryła polon. En español las dos pueden ser «descubrir». TALERZ, por cierto, es un plato."
     },
-    { "type": "section", "phase": "structure", "title": "Dos acciones, un solo sujeto" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Dos acciones, un solo sujeto"
+    },
     {
       "type": "explanation",
       "text": "Ya conoces las dos piezas. -ĄC sale de verbos IMPERFECTIVOS: dos acciones a la vez: Mijając drzwi, zwolnił. -WSZY sale de verbos PERFECTIVOS: una acción anterior: Wyjechawszy na korytarz, skręcił. Tras vocal en el pasado, -wszy (otworzył → otworzywszy); tras consonante, -ŁSZY (znalazł → znalazłszy, wszedł → wszedłszy). Ambas son invariables y llevan coma."
@@ -171,7 +188,11 @@
       "right": "Nie mając czasu, wziął taksówkę.",
       "explanation": "-ący es un adjetivo y acompaña a un nombre (człowiek mający czas). Para «no teniendo», la forma invariable -ąc."
     },
-    { "type": "section", "phase": "sound", "title": "Decir -ąc y -łszy" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Decir -ąc y -łszy"
+    },
     {
       "type": "explanation",
       "text": "En -ĄC, la ą ante c suena [on]: mijając [mi-YA-yonts], con ts final. En -WSZY, la w ante sz se ensordece: [fshy]: wróciwszy [vru-CHIF-shy]. En -ŁSZY, la ł entre consonantes casi desaparece: znalazłszy [zna-LAS-shy], zjadłszy suena cerca de [ZYAT-shy]. El acento va en la penúltima y la coma se oye: haz una pausa corta tras el participio."
@@ -188,7 +209,11 @@
         ["Wyszedłszy z windy, …", "[vy-SHET-shy ZVIN-dy]", "dł casi como t"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El informe de Franek" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El informe de Franek"
+    },
     {
       "type": "reading",
       "title": "Raport z testu urządzenia (wersja Lucíi)",
@@ -208,7 +233,11 @@
         "Maria Skłodowska-Curie, nacida en Varsovia, llamó POLON (polonio) a uno de los elementos que descubrió en 1898, en honor a su país, que entonces no existía como Estado independiente."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: informe de una fuga" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: informe de una fuga"
+    },
     {
       "type": "mission",
       "title": "Escribe el informe de un objeto que se escapa",
@@ -228,10 +257,22 @@
           "text": "Wychodząc z domu, włączyłem go.",
           "translation": "Al salir de casa, lo encendí."
         },
-        { "text": "Wróciwszy do domu, zadzwonił.", "translation": "Tras volver a casa, llamó." },
-        { "text": "Nie znalazłszy klucza, …", "translation": "No habiendo encontrado la llave, …" },
-        { "text": "Nie mając czasu, …", "translation": "Al no tener tiempo, …" },
-        { "text": "Będąc w Krakowie, …", "translation": "Estando en Cracovia, …" },
+        {
+          "text": "Wróciwszy do domu, zadzwonił.",
+          "translation": "Tras volver a casa, llamó."
+        },
+        {
+          "text": "Nie znalazłszy klucza, …",
+          "translation": "No habiendo encontrado la llave, …"
+        },
+        {
+          "text": "Nie mając czasu, …",
+          "translation": "Al no tener tiempo, …"
+        },
+        {
+          "text": "Będąc w Krakowie, …",
+          "translation": "Estando en Cracovia, …"
+        },
         {
           "text": "Kiedy wracałam, zaczął padać deszcz.",
           "translation": "Cuando volvía, empezó a llover."
@@ -240,7 +281,10 @@
           "text": "Wychodząc, należy zamknąć drzwi.",
           "translation": "Al salir, hay que cerrar la puerta."
         },
-        { "text": "sztuczna inteligencja", "translation": "inteligencia artificial" }
+        {
+          "text": "sztuczna inteligencja",
+          "translation": "inteligencia artificial"
+        }
       ],
       "canDo": [
         "elegir entre -ąc y -wszy según el aspecto",

@@ -11,10 +11,19 @@
   "title": "Jednostka 11B. ¡Todo lo contrario! — odpierać argumenty",
   "description": "Radiowa debata o najważniejszym pytaniu Hiszpanii: tortilla z cebulą czy bez? Uczysz się odpowiadać na argumenty: reconozco que…, pero, una cosa es que… y otra que…, lejos de + bezokolicznik, no por ello, con todo, mientras que, al contrario i por el contrario.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Con cebolla o sin cebolla" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Con cebolla o sin cebolla"
+    },
     {
       "type": "explanation",
       "text": "Luty. Radio dzielnicowe zaprosiło Amparo i Carlosa do debaty: tortilla z ziemniaków z cebulą czy bez? Ola prowadzi program. Za pierwszym razem posłuchaj, kto jest w której drużynie i kto w końcu się zdradza. Za drugim zapisz, jak odpierają argumenty: reconozco que…, lejos de…, una cosa es que…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u11-tortilla.png",
+      "alt": "W studiu radiowym starsza pani i mężczyzna spierają się nad talerzami z tortillą; między nimi, pod szklanym kloszem, leży przekrojona cebula."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En la cocina y en el debate" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En la cocina y en el debate"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — TENER RAZÓN to „mieć rację”, DAR LA RAZÓN „przyznać rację”, LLEVAR LA CONTRARIA „sprzeciwiać się dla zasady”. SOBRAR działa jak gustar: ha sobrado tortilla, me sobran dos euros. PICADITA to zdrobnienie od picada: w kuchni zdrobnienia oznaczają staranność, nie rozmiar. TE TOCA nie potrzebuje podmiotu: „twoja kolej”."
     },
-    { "type": "section", "phase": "structure", "title": "Przyznać, odwrócić, rozdzielić" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Przyznać, odwrócić, rozdzielić"
+    },
     {
       "type": "explanation",
       "text": "Dobra odpowiedź ma dwa ruchy. Najpierw PRZYZNAJESZ część racji: Reconozco que…, Te doy la razón en que…, Es cierto que… (wszystkie z indicativo). Potem ODWRACASZ: pero, ahora bien, sin embargo. NO POR ELLO znaczy „to nie znaczy, że”: Es sencillo, pero no por ello aburrido. CON TODO zamyka: „mimo to wszystko, a jednak” i nie potrzebuje niczego więcej."
@@ -184,7 +201,11 @@
       "right": "Lejos de ayudar, molesta.",
       "explanation": "Po lejos de najprościej użyć bezokolicznika; podmiot jest ten sam w obu częściach."
     },
-    { "type": "section", "phase": "sound", "title": "Kłócić się z uśmiechem" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Kłócić się z uśmiechem"
+    },
     {
       "type": "explanation",
       "text": "W debacie przyznanie racji mówi się wyżej i zawiesza głos: Reconozco que está rica ↗ | pero… Kontra spada mocno: esconde el sabor ↘. W una cosa es… y otra… wyraźnie podkreśl parę słów, które przeciwstawiasz: que te GUSTE | que la NECESITE. ¡Todo lo contrario! ma jeden szczyt, na -tra-: [to-do-lo-kon-TRA-rio]."
@@ -201,7 +222,11 @@
         ["Con todo, …", "[kon-TO-do ‖]", "pauza"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La gran pregunta" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La gran pregunta"
+    },
     {
       "type": "reading",
       "title": "La cebolla de la discordia (blog de Ola)",
@@ -221,7 +246,11 @@
         "W debacie formalnej, na egzaminie czy w radiu wystarczą trzy ruchy: przyznaję, odpieram, podsumowuję. Kto niczego nie przyznaje, brzmi mniej przekonująco."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: wielka debata o drobiazgu" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: wielka debata o drobiazgu"
+    },
     {
       "type": "mission",
       "title": "Broń śmiertelnie poważnie zupełnie błahej sprawy",
@@ -241,8 +270,14 @@
           "text": "Reconozco que está rica, pero…",
           "translation": "Przyznaję, że jest smaczna, ale…"
         },
-        { "text": "Te doy la razón en eso.", "translation": "W tym przyznaję ci rację." },
-        { "text": "¡Todo lo contrario!", "translation": "Wręcz przeciwnie!" },
+        {
+          "text": "Te doy la razón en eso.",
+          "translation": "W tym przyznaję ci rację."
+        },
+        {
+          "text": "¡Todo lo contrario!",
+          "translation": "Wręcz przeciwnie!"
+        },
         {
           "text": "Lejos de ayudar, molesta.",
           "translation": "Zamiast pomagać, przeszkadza."
@@ -259,7 +294,10 @@
           "text": "Con todo, no cambio de opinión.",
           "translation": "Mimo wszystko nie zmieniam zdania."
         },
-        { "text": "Te toca.", "translation": "Twoja kolej." }
+        {
+          "text": "Te toca.",
+          "translation": "Twoja kolej."
+        }
       ],
       "canDo": [
         "przyznać część racji i odwrócić argument",

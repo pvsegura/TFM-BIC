@@ -11,10 +11,19 @@
   "title": "Unidad 9A. Wzywa się Panią do… — leer una carta oficial",
   "description": "Lucía recibe un requerimiento de la oficina y no sabe si la van a detener o si falta un papel. Descifras el estilo oficial: wzywa się do + genitivo, w terminie 7 dni od doręczenia, pod rygorem, przysługuje Pani, podlega opłacie, y lo traduces a un polaco normal.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "List polecony" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "List polecony"
+    },
     {
       "type": "explanation",
       "text": "Noviembre. Lucía presentó hace un mes una solicitud para registrar su residencia y hoy ha recogido una carta certificada en correos. Se la enseña, asustada, a Ewa y a Tomek. Primera escucha: ¿qué le piden en realidad? Segunda: apunta las fórmulas del escrito: wzywa się Panią do…, w terminie siedmiu dni, pod rygorem…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u9-letter-pl.png",
+      "alt": "En la cocina de la oficina, Lucía mira horrorizada una carta oficial; una compañera le señala una línea y Tomek le ofrece un bolígrafo."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En la oficina" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En la oficina"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — WEZWAĆ ya lo conoces de la 7A (llamar a la policía); de ahí WEZWANIE, el papel que te «llama» a hacer algo. AKTA solo existe en plural: w aktach, wgląd do akt. BRAK + genitivo es «falta de»: brak podpisu, brak czasu. Y en las cartas verás PARAGRAF (§), que en polaco es un apartado de la ley, no un párrafo de texto: ese es AKAPIT."
     },
-    { "type": "section", "phase": "structure", "title": "Verbos que solo viven en los escritos" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Verbos que solo viven en los escritos"
+    },
     {
       "type": "explanation",
       "text": "La autoridad no dice «yo»: usa WZYWA SIĘ + acusativo + do + genitivo: Wzywa się Panią do złożenia podpisu; INFORMUJE SIĘ, że…; ZOBOWIĄZUJE SIĘ. Tras do va un sustantivo verbal: do usunięcia, do przedłożenia, do stawienia się. La consecuencia se anuncia con POD RYGOREM + genitivo. Suena a amenaza, pero en un procedimiento normal solo avisa de lo que pasará si no contestas."
@@ -182,7 +199,11 @@
       "right": "Termin uległ zmianie. / Wniosek podlega opłacie.",
       "explanation": "Ulec y podlegać piden dativo: zmianie, opłacie, zwrotowi, karze."
     },
-    { "type": "section", "phase": "sound", "title": "Leer oficial sin tropezar" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Leer oficial sin tropezar"
+    },
     {
       "type": "explanation",
       "text": "Los sustantivos verbales largos llevan el acento en la penúltima, como siempre: usu-NIĘ-cia, dorę-CZE-nia, rozpo-ZNA-nia. En wzywa się, la primera w es sonora y va pegada: [VZY-va shie]. En przysługuje, prz suena como sh tras p: [pshi-suu-GU-ye]. Lee por grupos: Wzywa się Panią | do usunięcia braków | w terminie siedmiu dni."
@@ -199,7 +220,11 @@
         ["Przysługuje Pani odwołanie.", "[pshi-suu-GU-ye PA-ni od-vo-UA-ñe]", "ł = u breve"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La carta" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La carta"
+    },
     {
       "type": "reading",
       "title": "Wezwanie",
@@ -219,7 +244,11 @@
         "En Polonia hay un movimiento a favor del PROSTY JĘZYK («lenguaje claro»), con expertos que enseñan a las oficinas a escribir cartas que se entiendan. Esta carta es inventada: en un caso real, lee la tuya con atención y pregunta en la propia oficina."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: traductor de oficina" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: traductor de oficina"
+    },
     {
       "type": "mission",
       "title": "Traduce una carta oficial a polaco normal, y al revés",
@@ -243,7 +272,10 @@
           "text": "w terminie siedmiu dni od doręczenia",
           "translation": "en el plazo de siete días desde la entrega"
         },
-        { "text": "pod rygorem odrzucenia", "translation": "so pena de rechazo" },
+        {
+          "text": "pod rygorem odrzucenia",
+          "translation": "so pena de rechazo"
+        },
         {
           "text": "Stwierdzono brak podpisu.",
           "translation": "Se ha constatado que falta la firma."
@@ -252,9 +284,18 @@
           "text": "Przysługuje Pani prawo do odwołania.",
           "translation": "Tiene usted derecho a recurso."
         },
-        { "text": "Termin uległ zmianie.", "translation": "La fecha ha cambiado." },
-        { "text": "Nie podlega zwrotowi.", "translation": "No admite devolución." },
-        { "text": "Czego brakuje?", "translation": "¿Qué falta?" }
+        {
+          "text": "Termin uległ zmianie.",
+          "translation": "La fecha ha cambiado."
+        },
+        {
+          "text": "Nie podlega zwrotowi.",
+          "translation": "No admite devolución."
+        },
+        {
+          "text": "Czego brakuje?",
+          "translation": "¿Qué falta?"
+        }
       ],
       "canDo": [
         "localizar en una carta oficial qué piden, el plazo y la consecuencia",

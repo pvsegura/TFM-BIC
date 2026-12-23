@@ -11,10 +11,19 @@
   "title": "Jednostka 10A. Un robot al que nadie entiende — nauka i zdania względne",
   "description": "Amparo testuje w domu robota do towarzystwa, a Ola tłumaczy raport z badania. Uczysz się rozbudowanych zdań względnych: tres de los cuales, gracias a la cual, a través del cual, motivo por el cual, al que le pedí — i przecinka, który zmienia sens.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Paco, el robot" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Paco, el robot"
+    },
     {
       "type": "explanation",
       "text": "Grudzień. Uniwersytet szuka starszych osób, które przez miesiąc przetestują robota do towarzystwa. Amparo się zgłosiła, a Ola tłumaczy raport na polski. Za pierwszym razem posłuchaj, co robot robi źle i dlaczego Amparo nie chce go oddać. Za drugim zapisz zdania z cual: tres de los cuales, gracias al cual…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u10-robot.png",
+      "alt": "Starsza pani dyskutuje przy stole z małym białym robotem; młody mężczyzna pochyla się nad nim, a młoda kobieta śmieje się z raportem w ręku."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Hablar de ciencia" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Hablar de ciencia"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — DATO to pojedyncza informacja, DATOS to „dane”; „data w kalendarzu” to FECHA. PRUEBA poznałeś jako „dowód”, w laboratorium to „test, próba”. INFORME jest rodzaju męskiego i znaczy „raport”, a INFORMACIÓN to „informacja”. ACERTAR łączy się bez przyimka: acertar la respuesta; przeciwieństwo to fallar."
     },
-    { "type": "section", "phase": "structure", "title": "Zdania w zdaniach" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Zdania w zdaniach"
+    },
     {
       "type": "explanation",
       "text": "W B2 poznałeś en el que i sin el cual. Teraz trzy kroki dalej. Krok 1: CZĘŚĆ CAŁOŚCI. Liczba albo ilość + DE LOS CUALES / DE LAS CUALES: veinte voluntarios, tres de los cuales…; muchas preguntas, la mayoría de las cuales…; dos ideas, ninguna de las cuales… Mówiąc o ludziach, możesz użyć też de quienes. Zdanie zawsze stoi po przecinku."
@@ -189,7 +206,11 @@
       "right": "El robot que habla es caro.",
       "explanation": "W zdaniu wybierającym, bez przecinka i bez przyimka, możliwe jest tylko que."
     },
-    { "type": "section", "phase": "sound", "title": "Usłyszeć przecinek" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Usłyszeć przecinek"
+    },
     {
       "type": "explanation",
       "text": "Przecinek słychać. W zdaniu z przecinkami robisz pauzę, a wtrącenie mówisz niżej: Los robots ‖ que fallaron ‖ volvieron. Bez przecinków płyniesz bez zatrzymania: Los robots que fallaron | volvieron. CUAL w el cual jest akcentowane, w przeciwieństwie do que: gracias al CUAL, tres de los CUAles."
@@ -206,7 +227,11 @@
         ["Los robots, que fallaron, …", "[los-rro-BOTS ‖ ke-fa-YA-ron ‖]", "pauzy"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El informe y la nota" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El informe y la nota"
+    },
     {
       "type": "reading",
       "title": "Informe final (con una nota de la participante 14)",
@@ -226,7 +251,11 @@
         "Badanie i robot z tej lekcji są wymyślone. Prawdziwy raport podaje zawsze autorów, liczbę uczestników i metodę: to pierwsze trzy rzeczy, których warto szukać."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: raport z domu" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: raport z domu"
+    },
     {
       "type": "mission",
       "title": "Opisz domowe urządzenie jak naukowiec",

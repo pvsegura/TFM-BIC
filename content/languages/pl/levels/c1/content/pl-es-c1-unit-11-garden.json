@@ -11,10 +11,19 @@
   "title": "Unidad 11A. Otóż nie! — construir un argumento",
   "description": "Reunión de vecinos en la escalera: ¿aparcamiento o jardín en el patio? Aprendes a encadenar razones: otóż, mianowicie, bowiem, skoro, zatem, toteż, co więcej, tym bardziej że e innymi słowy, cada una en su sitio de la frase.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Parking czy ogród?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Parking czy ogród?"
+    },
     {
       "type": "explanation",
       "text": "Enero. La comunidad de vecinos de Tomek se reúne en la escalera para decidir qué hacer con el patio: ¿tres plazas de aparcamiento o un jardín? Lucía ha venido de oyente. Primera escucha: ¿qué quiere cada uno y qué ofrece el señor Zbyszek? Segunda: apunta los conectores: otóż, bowiem, skoro, zatem, co więcej…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u11-yard-pl.png",
+      "alt": "Reunión de vecinos en la escalera de un edificio antiguo: un hombre mayor sostiene una pala, una mujer toma notas y Lucía pide la palabra."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En la reunión" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En la reunión"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — Estar A FAVOR es być ZA + instrumental (za ogrodem); estar EN CONTRA, być PRZECIWKO + dativo (przeciwko parkingowi). GŁOSOWAĆ viene de głos, que es voz y también voto. JABŁOŃ es el árbol, JABŁKO la fruta; igual GRUSZA y GRUSZKA. ZAŁOŻYĆ vale para un jardín, una empresa, una familia y unas gafas."
     },
-    { "type": "section", "phase": "structure", "title": "Cada conector en su sitio" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cada conector en su sitio"
+    },
     {
       "type": "explanation",
       "text": "Para PRESENTAR: OTÓŻ anuncia una explicación («pues bien») y con nie contradice con fuerza: Otóż nie! MIANOWICIE («a saber») concreta lo anunciado: jeden temat, mianowicie podwórko. INNYMI SŁOWY lo repite más claro. Para dar la CAUSA: SKORO («ya que, si resulta que») parte de algo que el otro ya sabe o acaba de decir: Skoro pada, zostańmy. No significa «si» de hipótesis: eso es jeśli."
@@ -170,7 +187,11 @@
       "right": "Zostańmy, tym bardziej że pada.",
       "explanation": "Tym bardziej że funciona como un solo conector: la coma va delante del conjunto, no antes de że."
     },
-    { "type": "section", "phase": "sound", "title": "Otóż, con intención" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Otóż, con intención"
+    },
     {
       "type": "explanation",
       "text": "OTÓŻ se dice con un pequeño salto y a veces una pausa que crea expectación: Otóż ↗ | nie! ↘ La ż final suena [sh]: [O-tush]. TOTEŻ también acaba en [sh]: [TO-tesh]. BOWIEM es átona de sentido: se dice rápido y sin subrayar. En skoro, la fuerza va en la primera sílaba: [SKO-ro]. Y en co więcej la ę ante c suena [en]: [tso VYEN-tsey]."
@@ -187,7 +208,11 @@
         ["mianowicie", "[mia-no-VI-chie]", "acento en vi"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El acta" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El acta"
+    },
     {
       "type": "reading",
       "title": "Protokół z zebrania (pisała Ewa)",
@@ -207,7 +232,11 @@
         "Otóż, bowiem y toteż son propios de la escritura y del discurso cuidado. Entre amigos suenan a broma culta, y por eso los polacos los usan así: Otóż zjadłem ostatni kawałek."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: un minuto de asamblea" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: un minuto de asamblea"
+    },
     {
       "type": "mission",
       "title": "Defiende una propuesta para tu edificio",
@@ -223,23 +252,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Otóż nie!", "translation": "¡Pues no!" },
+        {
+          "text": "Otóż nie!",
+          "translation": "¡Pues no!"
+        },
         {
           "text": "Skoro już jesteś, pomóż mi.",
           "translation": "Ya que estás, ayúdame."
         },
-        { "text": "Jest bowiem późno.", "translation": "Pues es tarde." },
-        { "text": "Głosujmy zatem.", "translation": "Votemos, por tanto." },
+        {
+          "text": "Jest bowiem późno.",
+          "translation": "Pues es tarde."
+        },
+        {
+          "text": "Głosujmy zatem.",
+          "translation": "Votemos, por tanto."
+        },
         {
           "text": "Padało, toteż zostaliśmy.",
           "translation": "Llovía, por lo que nos quedamos."
         },
-        { "text": "Co więcej, to nic nie kosztuje.", "translation": "Es más, no cuesta nada." },
+        {
+          "text": "Co więcej, to nic nie kosztuje.",
+          "translation": "Es más, no cuesta nada."
+        },
         {
           "text": "tym bardziej że pada",
           "translation": "tanto más cuanto que llueve"
         },
-        { "text": "Innymi słowy, …", "translation": "En otras palabras, …" }
+        {
+          "text": "Innymi słowy, …",
+          "translation": "En otras palabras, …"
+        }
       ],
       "canDo": [
         "presentar un tema con otóż y mianowicie",

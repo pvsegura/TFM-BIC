@@ -11,10 +11,19 @@
   "title": "Unidad 5B. Na wszelki wypadek — la reclamación",
   "description": "Reclamas el portátil que se ha estropeado y usas condiciones del día a día: na wszelki wypadek, w razie czego, w takim razie, zakładając, że, byleby + pasado y dopóki nie. Conoces el plazo de 14 días que tiene la tienda para responder a una reclamación.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Punkt reklamacji" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Punkt reklamacji"
+    },
     {
       "type": "explanation",
       "text": "Abril. Al mes de comprarlo, el portátil de Lucía ha dejado de cargar. Vuelve a la tienda, al mostrador de reclamaciones, donde la atiende la señora Ewa. Primera escucha: ¿qué ofrece la tienda, cuánto tardará y qué decide Lucía? Segunda: apunta las expresiones de condición: na wszelki wypadek, w razie czego, w takim razie, zakładając, że, byleby, dopóki nie…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u5-complaint-pl.png",
+      "alt": "Lucía entrega un portátil en el mostrador de atención al cliente de una tienda, y la empleada rellena un formulario; al lado está el recibo."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Reclamar" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Reclamar"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -118,7 +131,11 @@
       "type": "explanation",
       "text": "Une y memoriza — ZŁOŻYĆ se usa con documentos oficiales: złożyć reklamację, wniosek, podanie, rezygnację. USTERKA es una avería pequeña; AWARIA, una más seria. OD RĘKI significa «inmediatamente, sin esperar»: załatwić coś od ręki. Y SERWIS en polaco no es el baño: es el servicio técnico."
     },
-    { "type": "section", "phase": "structure", "title": "Condiciones del día a día" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Condiciones del día a día"
+    },
     {
       "type": "explanation",
       "text": "En la lección 5A viste conectores como jak, wystarczy, że, o ile o w razie. Ahora vienen las expresiones que se oyen en tiendas, oficinas y conversaciones. Varias son fijas: na wszelki wypadek y w razie czego no cambian nunca. Otras tienen una gramática especial: byleby va con la forma del pasado."
@@ -164,7 +181,11 @@
       "right": "W takim razie biorę.",
       "explanation": "«En ese caso» es w takim razie o w takim przypadku, nunca w tym razie. Ojo: razem (juntos) es otra palabra: wszystko razem."
     },
-    { "type": "section", "phase": "sound", "title": "En el mostrador" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "En el mostrador"
+    },
     {
       "type": "explanation",
       "text": "Las expresiones fijas se pronuncian de un tirón, con el acento en la penúltima sílaba de la última palabra: na wszelki WY-padek, w razie CZE-go, w takim RA-zie. Recuerda que la w delante de consonante sorda suena f: [f TA-kim]. En byleby el acento cae en la penúltima: by-LE-by."
@@ -181,7 +202,11 @@
         ["usterka", "[us-TER-ka]", "acento en ter"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La reclamación en Polonia" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La reclamación en Polonia"
+    },
     {
       "type": "reading",
       "title": "Czternaście dni na odpowiedź",
@@ -201,7 +226,11 @@
         "Byle do piątku («a aguantar hasta el viernes») es una frase que oirás en muchas oficinas polacas a partir del lunes por la tarde."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: reclamar" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: reclamar"
+    },
     {
       "type": "mission",
       "title": "Reclama un producto defectuoso en polaco",
@@ -217,12 +246,18 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Chciałabym złożyć reklamację.", "translation": "Quería poner una reclamación." },
+        {
+          "text": "Chciałabym złożyć reklamację.",
+          "translation": "Quería poner una reclamación."
+        },
         {
           "text": "Na wszelki wypadek wydrukowałam potwierdzenie.",
           "translation": "Por si acaso he imprimido el justificante."
         },
-        { "text": "Byleby nie trwała miesiąc.", "translation": "Con tal de que no tarde un mes." },
+        {
+          "text": "Byleby nie trwała miesiąc.",
+          "translation": "Con tal de que no tarde un mes."
+        },
         {
           "text": "Zakładając, że to wada fabryczna…",
           "translation": "Suponiendo que sea un defecto de fábrica…"
@@ -235,8 +270,14 @@
           "text": "Dopóki nie odpowiecie, nie mam komputera?",
           "translation": "¿Mientras no respondan, no tengo ordenador?"
         },
-        { "text": "W takim razie biorę.", "translation": "Entonces me lo llevo." },
-        { "text": "Zrób kopię, w razie czego.", "translation": "Haz una copia, por si acaso." }
+        {
+          "text": "W takim razie biorę.",
+          "translation": "Entonces me lo llevo."
+        },
+        {
+          "text": "Zrób kopię, w razie czego.",
+          "translation": "Haz una copia, por si acaso."
+        }
       ],
       "canDo": [
         "poner una reclamación en una tienda polaca",

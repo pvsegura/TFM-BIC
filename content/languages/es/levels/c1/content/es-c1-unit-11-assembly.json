@@ -11,10 +11,19 @@
   "title": "Jednostka 11A. De ahí que… — budować argument krok po kroku",
   "description": "Zebranie sąsiadów: czy zamknąć ulicę dla samochodów? Uczysz się łączyć argumenty: de ahí que + subjuntivo, tanto es así que, así pues, es más, de hecho, máxime cuando, dicho de otro modo — tak, żeby każdy krok wynikał z poprzedniego.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Una calle sin coches" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Una calle sin coches"
+    },
     {
       "type": "explanation",
       "text": "Styczeń. Urząd miasta pyta mieszkańców, czy zamknąć calle del Horno dla samochodów. Sąsiedzi zebrali się w piekarni Nurii, a Ola prowadzi zebranie. Za pierwszym razem posłuchaj, kto jest za, a kto przeciw. Za drugim zapisz słowa, które łączą argumenty: de hecho, es más, de ahí que, así pues…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u11-assembly.png",
+      "alt": "Zebranie sąsiadów w piekarni: starsza pani przemawia, ludzie podnoszą ręce, piekarka słucha zza lady, a młoda kobieta notuje."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Palabras de asamblea" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Palabras de asamblea"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PALABRA to nie tylko słowo, ale i prawo głosu: pedir la palabra (prosić o głos), dar la palabra (udzielić głosu). VOTO to głos w głosowaniu, VOZ to głos, którym mówisz. APROBAR znasz z egzaminu („zdać”); na zebraniu znaczy „przyjąć”. EN CONTRA łączy się z DE: en contra de la propuesta."
     },
-    { "type": "section", "phase": "structure", "title": "Od przyczyny do wniosku" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Od przyczyny do wniosku"
+    },
     {
       "type": "explanation",
       "text": "Przyczyna już padła, teraz skutek. DE AHÍ QUE + SUBJUNTIVO („stąd”, „dlatego właśnie”) wyjaśnia fakt, który rozmówca już zna, i jako jedyne z tej grupy wymaga subjuntivo: La harina pesa, de ahí que necesite una furgoneta. ASÍ PUES i POR TANTO wprowadzają wniosek i mają indicativo. TANTO ES ASÍ QUE („do tego stopnia, że”) + indicativo podaje dowód, że to nie przesada."
@@ -170,7 +187,11 @@
       "right": "Es más, vendería más pan.",
       "explanation": "W znaczeniu „co więcej” po es más stoi przecinek, bez que. Es más que… to porównanie: „to więcej niż…”."
     },
-    { "type": "section", "phase": "sound", "title": "Spójnik ma swoją melodię" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Spójnik ma swoją melodię"
+    },
     {
       "type": "explanation",
       "text": "Spójnik na początku zdania wznosi się i kończy pauzą: Así pues ↗ | votamos ↘. Es más wypowiadasz mocno i wolniej, bo zapowiada najlepszy argument: es MÁS ‖. De ahí que płynie bez pauzy: ahí ma akcent na i, a h jest nieme: [de-a-I-ke]. W máxime akcent pada na pierwszą sylabę, a x brzmi [ks]: [MAK-si-me]."
@@ -187,7 +208,11 @@
         ["máxime cuando", "[MAK-si-me-KUAN-do]", "akcent na má"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La carta al ayuntamiento" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La carta al ayuntamiento"
+    },
     {
       "type": "reading",
       "title": "Los vecinos de la calle del Horno opinan",
@@ -207,7 +232,11 @@
         "W piśmie do urzędu de ahí que i así pues brzmią naturalnie. Przy stole usłyszysz raczej por eso i así que: znaczą prawie to samo, a biorą indicativo."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: trzy kroki do wniosku" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: trzy kroki do wniosku"
+    },
     {
       "type": "mission",
       "title": "Przekonaj sąsiadów do małej zmiany",
@@ -231,8 +260,14 @@
           "text": "Tanto es así que no duermo.",
           "translation": "Do tego stopnia, że nie śpię."
         },
-        { "text": "Así pues, votamos a favor.", "translation": "A zatem głosujemy za." },
-        { "text": "Es más, es gratis.", "translation": "Co więcej, to za darmo." },
+        {
+          "text": "Así pues, votamos a favor.",
+          "translation": "A zatem głosujemy za."
+        },
+        {
+          "text": "Es más, es gratis.",
+          "translation": "Co więcej, to za darmo."
+        },
         {
           "text": "De hecho, ya funciona.",
           "translation": "Zresztą to już działa."
@@ -241,8 +276,14 @@
           "text": "máxime cuando no hay sitio",
           "translation": "tym bardziej że nie ma miejsca"
         },
-        { "text": "Dicho de otro modo, …", "translation": "Innymi słowy, …" },
-        { "text": "Tienes la palabra.", "translation": "Masz głos." }
+        {
+          "text": "Dicho de otro modo, …",
+          "translation": "Innymi słowy, …"
+        },
+        {
+          "text": "Tienes la palabra.",
+          "translation": "Masz głos."
+        }
       ],
       "canDo": [
         "wyprowadzić skutek: de ahí que + subjuntivo",

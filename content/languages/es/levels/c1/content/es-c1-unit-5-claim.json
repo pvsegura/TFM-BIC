@@ -11,10 +11,19 @@
   "title": "Jednostka 5B. Por si acaso — reklamacja i warunki potoczne",
   "description": "Reklamujesz uszkodzoną pralkę z internetu: por si + indicativo, por si acaso, mientras + subjuntivo, aun en el caso de que, a cambio de que, de no ser por, potoczne si llego a saberlo, no lo compro i en ese caso. Poznajesz prawa konsumenta w Hiszpanii.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Atención al cliente" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Atención al cliente"
+    },
     {
       "type": "explanation",
       "text": "Kwiecień. Ola kupiła przez internet pralkę. Przyszła z wgnieceniem i nie odprowadza wody. Ola dzwoni do działu obsługi klienta, gdzie odbiera Javier. Za pierwszym razem posłuchaj, co proponuje sklep i co wybiera Ola. Za drugim wypisz warunki: por si, mientras, aun en el caso de que, a cambio de que, de no ser por, si llego a saberlo…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u5-washing-machine.png",
+      "alt": "Młoda kobieta klęczy w kuchni przy nowej pralce i fotografuje jej drzwi telefonem; na podłodze leży podarty karton, a z progu patrzy sąsiad."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Reclamar" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Reclamar"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -118,7 +131,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — GOLPE to tu nie „cios”, tylko ślad uderzenia na rzeczy: la puerta tiene un golpe. EL CAMBIO w sklepie to „wymiana”, ale w banku „reszta” albo „kurs”: ¿tiene cambio? DESISTIR to termin prawny: derecho de desistimiento = prawo do odstąpienia od umowy. POR SI LAS MOSCAS to żartobliwa wersja por si acaso; dosłownie „na wypadek much”."
     },
-    { "type": "section", "phase": "structure", "title": "Warunki codzienne" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Warunki codzienne"
+    },
     {
       "type": "explanation",
       "text": "W lekcji 5A poznałeś formalne spójniki warunkowe. W tej lekcji są konstrukcje, które Hiszpanie słyszą codziennie: w sklepie, przez telefon, w rozmowie. Najważniejsza pułapka: POR SI łączy się zwykle z indicativo (por si se corta), a MIENTRAS zmienia znaczenie zależnie od trybu."
@@ -190,7 +207,11 @@
       "right": "Si llego a saberlo, no lo acepto. / Si lo hubiera sabido, no lo habría aceptado.",
       "explanation": "Nie mieszaj dwóch systemów. Potoczna forma ma presente w obu częściach, a pełna forma ma hubiera i habría. Mieszanka brzmi niezręcznie."
     },
-    { "type": "section", "phase": "sound", "title": "Al teléfono" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Al teléfono"
+    },
     {
       "type": "explanation",
       "text": "Przez telefon mów wolniej i wyraźniej niż na żywo, zwłaszcza numery i nazwy. Por si acaso wymawiasz jednym ciągiem, z akcentem na ca: por-si-a-CA-so. W si llego a saberlo Hiszpanie łączą llego i a: [ʝe-goa]. W zwrotach grzecznościowych głos opada spokojnie: disculpe las molestias ↘."
@@ -207,7 +228,11 @@
         ["disculpe las molestias", "[dis-KUL-pe las mo-LES-tias ↘]", "spokojny spadek"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El consumidor en España" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El consumidor en España"
+    },
     {
       "type": "reading",
       "title": "Catorce días, tres años y una hoja",
@@ -227,7 +252,11 @@
         "Hiszpańskie ¡Menos mal! to „całe szczęście”, „dobrze, że…”. Usłyszysz je wszędzie, gdy coś mogło pójść gorzej."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: reclamar" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: reclamar"
+    },
     {
       "type": "mission",
       "title": "Zareklamuj wadliwy produkt przez telefon",
@@ -255,12 +284,18 @@
           "text": "Prefiero el cambio, mientras no tenga que esperar.",
           "translation": "Wolę wymianę, byle nie trzeba było czekać."
         },
-        { "text": "A cambio de que esté vacía", "translation": "Pod warunkiem że będzie pusta" },
+        {
+          "text": "A cambio de que esté vacía",
+          "translation": "Pod warunkiem że będzie pusta"
+        },
         {
           "text": "Aun en el caso de que la haya instalado…",
           "translation": "Nawet jeśli ją pani zainstaluje…"
         },
-        { "text": "De no ser por mi vecino…", "translation": "Gdyby nie mój sąsiad…" },
+        {
+          "text": "De no ser por mi vecino…",
+          "translation": "Gdyby nie mój sąsiad…"
+        },
         {
           "text": "Si llego a saberlo, no la acepto.",
           "translation": "Gdybym wiedziała, nie przyjęłabym jej."

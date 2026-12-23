@@ -11,10 +11,19 @@
   "title": "Jednostka 10B. Quien reciba este mensaje… — oszustwa w sieci",
   "description": "Carlos dostaje wiadomość od „syna”, który siedzi obok niego. Uczysz się mówić o kimkolwiek i czymkolwiek: quien reciba, todo aquel que, sea cual sea, cualquier i cualquiera, el que llama albo el que llame — i ostrzegać innych przed oszustwem.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Hola, papá" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Hola, papá"
+    },
     {
       "type": "explanation",
       "text": "Grudzień, niedzielny obiad u Carlosa i Rosy. Carlos dostaje wiadomość: „Cześć, tato, zepsuł mi się telefon”. Pablo, jego syn, przyjechał na święta z Krakowa i właśnie nakłada sobie paellę. Za pierwszym razem posłuchaj, jak rodzina odpowiada oszustowi. Za drugim zapisz zdania o „kimkolwiek”: quien lo escriba, sea quien sea, a todo aquel que…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u10-scam.png",
+      "alt": "Rodzinny obiad przy paelli: ojciec ze zdumieniem patrzy na telefon, syn obok trzyma swój, żona krzyżuje ręce, a młoda kobieta się śmieje."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Seguridad en la red" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Seguridad en la red"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy i z sieci",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — Cała rodzina słów: ESTAFAR (oszukać na pieniądze), ESTAFA, ESTAFADOR. HACERSE PASAR POR łączy się z osobą: se hizo pasar por mi hijo. FIARSE wymaga DE: no te fíes de los enlaces. ENLACE to link, CONTRASEÑA to hasło, a CLAVE bywa i hasłem, i kodem: la clave del banco."
     },
-    { "type": "section", "phase": "structure", "title": "Ktokolwiek, cokolwiek, jakikolwiek" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Ktokolwiek, cokolwiek, jakikolwiek"
+    },
     {
       "type": "explanation",
       "text": "O nieokreślonej osobie mówisz QUIEN albo EL QUE. Tryb decyduje, czy masz kogoś na myśli. Indicativo: ogólna prawda albo znana osoba: Quien llama siempre a esta hora es mi tía. Subjuntivo: ktokolwiek to będzie: Quien reciba este mensaje, que lo borre. TODO AQUEL QUE to to samo, ale uroczyściej: todo aquel que tenga dudas. O kobietach: toda aquella que; o grupie: todos aquellos que."
@@ -179,7 +196,11 @@
       "right": "Avisa a quien tenga problemas.",
       "explanation": "Indicativo wskazuje kogoś konkretnego. Jeśli mówisz „komukolwiek, kto by miał problemy”, potrzebny jest subjuntivo. Przed osobą pamiętaj o a."
     },
-    { "type": "section", "phase": "sound", "title": "Rytm powtórzenia" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Rytm powtórzenia"
+    },
     {
       "type": "explanation",
       "text": "Powtórzone formy mają dwa równe uderzenia: SEA quien SEA, SEAN cuales SEAN. Środek jest szybki i słaby. CUALQUIERA ma akcent na -quie-: [kual-KIE-ra], a cualquier na końcu: [kual-KIER]. W estafa i estafador słychać wyraźne e na początku, nigdy „stafa”. W contraseña ñ brzmi jak polskie ń: [kon-tra-SE-nia]."
@@ -196,7 +217,11 @@
         ["la contraseña", "[la-kon-tra-SE-nia]", "ñ jak ń"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Aviso a los vecinos" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Aviso a los vecinos"
+    },
     {
       "type": "reading",
       "title": "Nota de Carlos en el portal",
@@ -216,7 +241,11 @@
         "Ogłoszenie na klatce schodowej to żywy gatunek hiszpańskiej literatury: grzeczny początek, konkretna prośba i dopiski sąsiadów. Dobre miejsce, żeby poćwiczyć subjuntivo w naturze."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: ogłoszenie na klatce" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: ogłoszenie na klatce"
+    },
     {
       "type": "mission",
       "title": "Ostrzeż sąsiadów przed wymyślonym niebezpieczeństwem",
@@ -256,8 +285,14 @@
           "text": "Se hizo pasar por mi hijo.",
           "translation": "Podał się za mojego syna."
         },
-        { "text": "No te fíes de los enlaces.", "translation": "Nie ufaj linkom." },
-        { "text": "Es una estafa.", "translation": "To oszustwo." }
+        {
+          "text": "No te fíes de los enlaces.",
+          "translation": "Nie ufaj linkom."
+        },
+        {
+          "text": "Es una estafa.",
+          "translation": "To oszustwo."
+        }
       ],
       "canDo": [
         "mówić o kimkolwiek: quien i todo aquel que + subjuntivo",
