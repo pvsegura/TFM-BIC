@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-listen-choc",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué desconfía Kasia de la gente?",
+  "explanation": "Myślałam, że to czekolada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Confundió una pasa con chocolate"
+      },
+      {
+        "id": "opt-b",
+        "text": "Le robaron un sernik"
+      },
+      {
+        "id": "opt-c",
+        "text": "Le mintieron sobre el queso"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

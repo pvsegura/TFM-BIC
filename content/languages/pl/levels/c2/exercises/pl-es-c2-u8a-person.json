@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-person",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase derriba el argumento y no a la persona?",
+  "explanation": "Elegancia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te dane dotyczą tylko jednego miasta."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pani się na tym nie zna."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pan zawsze tak mówi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

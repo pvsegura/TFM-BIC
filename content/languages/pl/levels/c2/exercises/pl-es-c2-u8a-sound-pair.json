@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-sound-pair",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué distingue de oído propozycja de opozycja?",
+  "explanation": "No te lo comas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El comienzo"
+      },
+      {
+        "id": "opt-b",
+        "text": "La sílaba tónica"
+      },
+      {
+        "id": "opt-c",
+        "text": "El final"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

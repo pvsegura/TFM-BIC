@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-advocem",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Cuándo se dice Ad vocem?",
+  "explanation": "Latín con toga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para responder a lo que acaban de decir"
+      },
+      {
+        "id": "opt-b",
+        "text": "Para brindar"
+      },
+      {
+        "id": "opt-c",
+        "text": "Para pedir silencio"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-zabronic",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Lekarz zabronił ___ kawy.",
+  "explanation": "Komu? Czego?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dziadkowi"
+      },
+      {
+        "id": "opt-b",
+        "text": "dziadka"
+      },
+      {
+        "id": "opt-c",
+        "text": "dziadkiem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

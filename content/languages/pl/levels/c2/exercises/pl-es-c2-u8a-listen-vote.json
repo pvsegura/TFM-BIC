@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-listen-vote",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿a quién apoya Kuba al final?",
+  "explanation": "Głosuję na Hiszpanię.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "A Lucía"
+      },
+      {
+        "id": "opt-b",
+        "text": "A Kasia"
+      },
+      {
+        "id": "opt-c",
+        "text": "A nadie"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

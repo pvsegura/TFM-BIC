@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-udzielic",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Udzielam głosu ___.",
+  "explanation": "Dativo del turno.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "opozycji"
+      },
+      {
+        "id": "opt-b",
+        "text": "opozycję"
+      },
+      {
+        "id": "opt-c",
+        "text": "opozycja"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

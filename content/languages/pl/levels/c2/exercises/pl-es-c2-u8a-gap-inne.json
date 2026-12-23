@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-gap-inne",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Completa la contraposición con infinitivos: znać, stosować.",
+  "explanation": "Una cosa y otra.",
+  "configuration": {
+    "text": "Co ___ znać zasady, a co innego je ___.",
+    "gaps": [
+      {
+        "accepted": ["innego"]
+      },
+      {
+        "accepted": ["stosować"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

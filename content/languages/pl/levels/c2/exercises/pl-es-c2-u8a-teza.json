@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-teza",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se dice «tesis doctoral»?",
+  "explanation": "Falso amigo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "praca doktorska"
+      },
+      {
+        "id": "opt-b",
+        "text": "teza doktorska"
+      },
+      {
+        "id": "opt-c",
+        "text": "teza doktora"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

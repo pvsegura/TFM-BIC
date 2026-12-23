@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-gap-moves",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: twierdzi, załóżmy, wynika.",
+  "explanation": "Resumen, concesión, grieta.",
+  "configuration": {
+    "text": "Opozycja ___, że to tradycja. ___, że tak. Z tego nie ___, że nie wolno niczego zmienić.",
+    "gaps": [
+      {
+        "accepted": ["twierdzi"]
+      },
+      {
+        "accepted": ["Załóżmy"]
+      },
+      {
+        "accepted": ["wynika"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

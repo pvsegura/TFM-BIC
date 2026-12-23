@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-zakazac",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Miasto zakazało ___ w centrum.",
+  "explanation": "Zakazać czegoś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "hulajnóg"
+      },
+      {
+        "id": "opt-b",
+        "text": "hulajnogi"
+      },
+      {
+        "id": "opt-c",
+        "text": "hulajnogom"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

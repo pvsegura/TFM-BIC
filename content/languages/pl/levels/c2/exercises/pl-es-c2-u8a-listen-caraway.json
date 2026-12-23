@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-listen-caraway",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿para qué menciona Lucía la alcaravea?",
+  "explanation": "Więzienie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para mostrar que no gustar no justifica prohibir"
+      },
+      {
+        "id": "opt-b",
+        "text": "Para criticar la cocina de Zofia"
+      },
+      {
+        "id": "opt-c",
+        "text": "Para cambiar de tema"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-pochopny",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Pochopny wniosek. ¿Cómo es la conclusión?",
+  "explanation": "Palabra elegante.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Precipitada"
+      },
+      {
+        "id": "opt-b",
+        "text": "Brillante"
+      },
+      {
+        "id": "opt-c",
+        "text": "Divertida"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

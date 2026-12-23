@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-match-roles",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 70,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "connect"
+  },
+  "prompt": "Une cada papel con su tarea.",
+  "explanation": "Kto jest kim.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "marszałek",
+        "right": "dirige el debate"
+      },
+      {
+        "left": "sekretarz",
+        "right": "mide el tiempo"
+      },
+      {
+        "left": "propozycja",
+        "right": "defiende la tesis"
+      },
+      {
+        "left": "opozycja",
+        "right": "ataca la tesis"
+      }
+    ]
+  }
+}

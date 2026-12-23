@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-culture-cake",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Acta: ¿qué pasó con el sernik?",
+  "explanation": "Stan końcowy: zero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se lo comieron durante los discursos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Lo tiró el gato"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se quemó"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

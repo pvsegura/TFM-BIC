@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-listen-side",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué defiende Kasia?",
+  "explanation": "Propozycja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que se prohíban las pasas"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que cada uno haga lo que quiera"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que se prohíba la alcaravea"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

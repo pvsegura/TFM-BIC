@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8a-culture-plate",
+  "lessonId": "pl-es-c2-unit-8-debate",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Acta: ¿qué prueban las 23 pasas?",
+  "explanation": "Na talerzyku propozycji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que los contrarios comieron tarta apartando las pasas"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que el sernik estaba malo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que Kuba hizo trampas al votar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
