@@ -254,7 +254,7 @@ b.write(
 b.write(
   "es-c2-u7a-write-cut",
   "express",
-  "Skróć do około sześćdziesięciu słów i przerób dla ucha: «Es para mí un inmenso honor dirigirme a ustedes con motivo del vigésimo aniversario de nuestra biblioteca, institución que ha contribuido de manera decisiva al desarrollo cultural del barrio y que fue fundada por un grupo de vecinos que carecían de recursos económicos».",
+  "Skróć do około sześćdziesięciu słów i przerób dla ucha: «Es para mí un honor dirigirme a ustedes con motivo del vigésimo aniversario de nuestra biblioteca, institución que ha contribuido de manera decisiva al desarrollo cultural del barrio y que fue fundada por vecinos que carecían de recursos».",
   "Sprawdź: strona czynna, obraz, liczba, ostatnie słowo mocne.",
   "Hace veinte años, once vecinos juntaron sus libros en un garaje. Eran doscientos doce. Faltaba dinero, faltaban estanterías y sobraba humedad. El primer lector tenía ocho años y preguntó si podía quedarse hasta que volviera su madre. Se quedó cuatro horas. Se quedó toda la infancia. Hoy es nuestro bibliotecario. Esto no lo fundó una institución. Lo fundó un garaje abierto.",
   ["zwięzłość", "obrazowość", "rytm"],
