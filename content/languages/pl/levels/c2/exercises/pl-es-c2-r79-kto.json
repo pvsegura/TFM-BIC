@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-kto",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9930,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Kto z nas nie szukał kiedyś ___?",
+  "explanation": "Szukać y negación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "okularów"
+      },
+      {
+        "id": "opt-b",
+        "text": "okulary"
+      },
+      {
+        "id": "opt-c",
+        "text": "okularom"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

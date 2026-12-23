@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-focus",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9920,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 74,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. ¿Qué frase destaca que fue el vecino?",
+  "explanation": "Lo nuevo, al final.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Klucze oddał mi sąsiad."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sąsiad oddał mi klucze."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sąsiad klucze mi oddał."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

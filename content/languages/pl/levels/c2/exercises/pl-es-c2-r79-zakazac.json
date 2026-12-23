@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-zakazac",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 9970,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 79,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Należy zakazać ___ w windzie.",
+  "explanation": "Régimen del verbo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "śpiewania"
+      },
+      {
+        "id": "opt-b",
+        "text": "śpiewanie"
+      },
+      {
+        "id": "opt-c",
+        "text": "śpiewaniem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

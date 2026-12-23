@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-turn",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9990,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa: głos, pytanie, odrzucenie.",
+  "explanation": "Protocolo del debate.",
+  "configuration": {
+    "text": "Proszę o ___. Czy mówca przyjmie ___? Proszę o ___ tezy.",
+    "gaps": [
+      {
+        "accepted": ["głos"]
+      },
+      {
+        "accepted": ["pytanie"]
+      },
+      {
+        "accepted": ["odrzucenie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

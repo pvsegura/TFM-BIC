@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-points",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10040,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. De 30% a 45%. ¿Qué escribes?",
+  "explanation": "Dos medidas distintas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "wzrost o 15 punktów procentowych"
+      },
+      {
+        "id": "opt-b",
+        "text": "wzrost o 15%"
+      },
+      {
+        "id": "opt-c",
+        "text": "wzrost do 15 punktów procentowych"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

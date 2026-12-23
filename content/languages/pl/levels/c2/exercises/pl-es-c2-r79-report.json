@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-report",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Completa: wynosi, wynika, zaleca się.",
+  "explanation": "Dato, conclusión, consejo.",
+  "configuration": {
+    "text": "Średnia ___ osiem osób. Z tego ___, że sala jest za duża. ___ zmianę sali.",
+    "gaps": [
+      {
+        "accepted": ["wynosi"]
+      },
+      {
+        "accepted": ["wynika"]
+      },
+      {
+        "accepted": ["Zaleca się"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

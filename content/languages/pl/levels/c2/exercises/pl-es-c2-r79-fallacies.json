@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-fallacies",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Une la frase con el truco.",
+  "explanation": "Detector.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Albo podpisujesz, albo nie kochasz tej ulicy.",
+        "right": "fałszywa alternatywa"
+      },
+      {
+        "left": "Co ty możesz wiedzieć, nie masz dzieci.",
+        "right": "atak osobisty"
+      },
+      {
+        "left": "Dziś ławka, jutro cały park, pojutrze miasto.",
+        "right": "równia pochyła"
+      },
+      {
+        "left": "Wziąłem parasol i nie padało. Działa!",
+        "right": "po tym, więc przez to"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-dative",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. Dobrze ___ się tu mieszkało.",
+  "explanation": "Dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "im"
+      },
+      {
+        "id": "opt-b",
+        "text": "ich"
+      },
+      {
+        "id": "opt-c",
+        "text": "oni"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r79-agree",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Repaso 7–9. 22 osoby ___ ankietę.",
+  "explanation": "Acaba en dos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "wypełniły"
+      },
+      {
+        "id": "opt-b",
+        "text": "wypełniło"
+      },
+      {
+        "id": "opt-c",
+        "text": "wypełnili"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
