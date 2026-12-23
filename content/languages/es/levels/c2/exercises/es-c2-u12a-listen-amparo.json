@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-listen-amparo",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola chciała zrobić z „ehhh” Amparo?",
+  "explanation": "Limpiar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wyciąć je, żeby brzmiało gładko"
+      },
+      {
+        "id": "opt-b",
+        "text": "Podgłośnić je"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przetłumaczyć je"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

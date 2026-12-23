@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-to-written",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 32,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Oczyść transkrypcję, zachowując głos: «Pues, eh, yo es que nací, eh, nací aquí». (zacznij od Yo)",
+  "explanation": "Bez wahań i powtórzeń.",
+  "configuration": {
+    "acceptedAnswers": ["Yo nací aquí.", "Yo es que nací aquí."],
+    "caseSensitive": false
+  }
+}

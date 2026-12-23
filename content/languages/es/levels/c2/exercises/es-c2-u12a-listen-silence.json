@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-listen-silence",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Yoel broni ciszy?",
+  "explanation": "Ahí es donde lo dice.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo cisza mówi więcej niż zdanie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo jest tańsza"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo sam nic nie powiedział"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

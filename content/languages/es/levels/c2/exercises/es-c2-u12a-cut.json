@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-cut",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Które cięcie jest nieuczciwe?",
+  "explanation": "Sens bohatera.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wyciąć „no” ze zdania „no estoy de acuerdo”"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wyciąć kaszel"
+      },
+      {
+        "id": "opt-c",
+        "text": "Skrócić pauzę o sekundę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-gap-edit",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: sobran, corta, guion.",
+  "explanation": "Przy stole montażowym.",
+  "configuration": {
+    "text": "Según el ___, aquí ___ dos minutos. ___ la anécdota del gato.",
+    "gaps": [
+      {
+        "accepted": ["guion"]
+      },
+      {
+        "accepted": ["sobran"]
+      },
+      {
+        "accepted": ["Corta"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

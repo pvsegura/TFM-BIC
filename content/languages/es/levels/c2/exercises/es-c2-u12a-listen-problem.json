@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-listen-problem",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jaki ma kłopot?",
+  "explanation": "Doce minutos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za dużo nagrań na dwanaście minut"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nikt nie chciał mówić"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zepsuł się mikrofon"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-culture-off",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Lektura: co Ola robi z tym, co usłyszała po wyłączeniu nagrania?",
+  "explanation": "Permiso.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Pyta o zgodę, zanim to wykorzysta"
+      },
+      {
+        "id": "opt-b",
+        "text": "Publikuje bez pytania"
+      },
+      {
+        "id": "opt-c",
+        "text": "Udaje, że nie słyszała"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

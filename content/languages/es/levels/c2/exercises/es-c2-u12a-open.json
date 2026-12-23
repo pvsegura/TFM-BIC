@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-open",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które otwarcie odcinka wciąga najbardziej?",
+  "explanation": "Dźwięk, nie wstęp.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Persiana, cinco de la mañana, y una voz: «Buenos días, tarde»."
+      },
+      {
+        "id": "opt-b",
+        "text": "Hola, en este episodio hablaremos de una calle."
+      },
+      {
+        "id": "opt-c",
+        "text": "La historia de la calle es larga y compleja."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

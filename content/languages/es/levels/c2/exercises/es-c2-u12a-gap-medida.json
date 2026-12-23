@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-gap-medida",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: a, en, que.",
+  "explanation": "Dwie miary.",
+  "configuration": {
+    "text": "___ medida que hablaba, bajaba la voz. Publicaré ___ la medida en ___ me den permiso.",
+    "gaps": [
+      {
+        "accepted": ["A"]
+      },
+      {
+        "accepted": ["en"]
+      },
+      {
+        "accepted": ["que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

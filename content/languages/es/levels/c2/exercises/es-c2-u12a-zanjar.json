@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-zanjar",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "«No y no», zanja Amparo. Co robi?",
+  "explanation": "Koniec tematu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ucina dyskusję"
+      },
+      {
+        "id": "opt-b",
+        "text": "Zaczyna opowieść"
+      },
+      {
+        "id": "opt-c",
+        "text": "Prosi o radę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

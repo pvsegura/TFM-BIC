@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-order",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Aquí nací», ___.",
+  "explanation": "Szyk po cytacie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "recuerda Amparo"
+      },
+      {
+        "id": "opt-b",
+        "text": "Amparo que recuerda"
+      },
+      {
+        "id": "opt-c",
+        "text": "recordando de Amparo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

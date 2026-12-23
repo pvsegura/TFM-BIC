@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-medida-limit",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Os ayudaré ___ pueda.",
+  "explanation": "Stopień, granica.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "en la medida en que"
+      },
+      {
+        "id": "opt-b",
+        "text": "a medida que"
+      },
+      {
+        "id": "opt-c",
+        "text": "a la medida de"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

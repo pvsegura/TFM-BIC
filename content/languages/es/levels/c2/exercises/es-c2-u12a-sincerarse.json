@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-sincerarse",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Quien se sincera, ___.",
+  "explanation": "Szczerze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cuenta lo que callaba"
+      },
+      {
+        "id": "opt-b",
+        "text": "se enfada con todos"
+      },
+      {
+        "id": "opt-c",
+        "text": "repite lo que oyó"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

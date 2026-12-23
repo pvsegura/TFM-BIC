@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-listen-permission",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: o co Ola musi jeszcze zapytać?",
+  "explanation": "Antes de publicar.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czy bohaterowie zgadzają się na publikację"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ile kosztuje chleb"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kto zaprojektuje okładkę"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

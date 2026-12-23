@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-sound-room",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Po co nagrać minutę ciszy w pustej piekarni?",
+  "explanation": "Tło.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby łączyć cięcia bez słyszalnych dziur"
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby sprawdzić baterię"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby wydłużyć odcinek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

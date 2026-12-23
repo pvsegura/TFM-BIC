@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u12a-listen-what",
+  "lessonId": "es-c2-unit-12-project",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: nad czym pracuje Ola?",
+  "explanation": "Cuatro horas de voces.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nad dźwiękowym dokumentem o ulicy"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nad książką kucharską"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nad reklamą piekarni"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
