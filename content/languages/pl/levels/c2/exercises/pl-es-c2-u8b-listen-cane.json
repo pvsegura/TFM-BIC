@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-listen-cane",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué objeta Lucía al caso de Jadzia?",
+  "explanation": "Po zakupie, nie dzięki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que después no significa a causa de"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que Jadzia no existe"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que Radom está lejos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

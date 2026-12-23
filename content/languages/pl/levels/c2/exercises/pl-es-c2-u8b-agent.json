@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-agent",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase esconde al responsable?",
+  "explanation": "Kto?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zgubiono dokumenty."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zgubiłam dokumenty."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dyrektor zgubił dokumenty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-kit",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Nie wciskaj mi kitu! ¿Qué te están pidiendo?",
+  "explanation": "Masilla.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no cuentes cuentos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que no empujes"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no pintes la ventana"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

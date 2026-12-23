@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-listen-from",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo responde el vendedor a Lucía?",
+  "explanation": "A pani skąd jest?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Atacando su origen"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mostrando un estudio"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ofreciéndole un descuento"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

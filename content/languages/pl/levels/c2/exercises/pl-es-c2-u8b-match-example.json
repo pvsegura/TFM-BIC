@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-match-example",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Une la frase con el truco.",
+  "explanation": "Detector.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Mówi to ktoś, kto nie umie gotować?",
+        "right": "atak osobisty"
+      },
+      {
+        "left": "Czyli chcesz, żebyśmy głodowali!",
+        "right": "chochoł"
+      },
+      {
+        "left": "Albo dziś, albo nigdy.",
+        "right": "fałszywa alternatywa"
+      },
+      {
+        "left": "Kogut zapiał i wzeszło słońce. Dziękujmy kogutowi!",
+        "right": "po tym, więc przez to"
+      }
+    ]
+  }
+}

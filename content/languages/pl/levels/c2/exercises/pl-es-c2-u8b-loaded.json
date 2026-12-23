@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-loaded",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué pregunta lleva trampa?",
+  "explanation": "Ya da algo por hecho.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Dlaczego przestał pan mówić prawdę?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Czy mówi pan prawdę?"
+      },
+      {
+        "id": "opt-c",
+        "text": "Komu pan to powiedział?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

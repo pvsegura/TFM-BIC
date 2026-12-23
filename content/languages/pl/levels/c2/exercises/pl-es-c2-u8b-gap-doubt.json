@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-gap-doubt",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa con dos marcas de duda: rzekomo, jakoby.",
+  "explanation": "Una va ante el adjetivo.",
+  "configuration": {
+    "text": "Krem ___ naturalny kosztuje fortunę. Firma twierdzi, ___ działał po jednym dniu.",
+    "gaps": [
+      {
+        "accepted": ["rzekomo"]
+      },
+      {
+        "accepted": ["jakoby"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

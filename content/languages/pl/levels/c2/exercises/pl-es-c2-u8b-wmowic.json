@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-wmowic",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Wmówił jej, że jest chora. ¿Lo consiguió?",
+  "explanation": "Aspecto perfectivo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sí, ella se lo creyó"
+      },
+      {
+        "id": "opt-b",
+        "text": "No, solo lo intentó"
+      },
+      {
+        "id": "opt-c",
+        "text": "No se sabe"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

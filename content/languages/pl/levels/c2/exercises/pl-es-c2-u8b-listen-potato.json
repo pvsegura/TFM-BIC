@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-listen-potato",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hace el vendedor con la frase de las patatas?",
+  "explanation": "Tego nie powiedziała.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La tergiversa"
+      },
+      {
+        "id": "opt-b",
+        "text": "La apunta"
+      },
+      {
+        "id": "opt-c",
+        "text": "La acepta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

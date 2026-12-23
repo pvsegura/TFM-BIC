@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-listen-who",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué pide Zofia al oír „naukowcy udowodnili”?",
+  "explanation": "Z nazwiska.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que diga quiénes son"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que enseñe la olla"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que baje el precio"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

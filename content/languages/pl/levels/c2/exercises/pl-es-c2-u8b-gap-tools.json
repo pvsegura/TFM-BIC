@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-gap-tools",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: według, w porównaniu, na piśmie.",
+  "explanation": "Preguntas que desarman.",
+  "configuration": {
+    "text": "___ kogo? ___ z czym? Ma pani to ___?",
+    "gaps": [
+      {
+        "accepted": ["Według"]
+      },
+      {
+        "accepted": ["W porównaniu"]
+      },
+      {
+        "accepted": ["na piśmie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

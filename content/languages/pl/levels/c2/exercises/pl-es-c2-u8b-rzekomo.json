@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u8b-rzekomo",
+  "lessonId": "pl-es-c2-unit-8-fallacies",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 530,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 8,
+    "number": 35,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase muestra más incredulidad?",
+  "explanation": "De la certeza a la sospecha.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "On rzekomo jest lekarzem."
+      },
+      {
+        "id": "opt-b",
+        "text": "On podobno jest lekarzem."
+      },
+      {
+        "id": "opt-c",
+        "text": "On jest lekarzem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
