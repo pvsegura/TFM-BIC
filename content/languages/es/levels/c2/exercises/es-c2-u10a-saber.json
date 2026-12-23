@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-saber",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "¿Quién dejó aquí este zapato? — Vaya usted a saber. Co to znaczy?",
+  "explanation": "Ramiona w górę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie mam pojęcia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Proszę iść i zapytać."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wiem, ale nie powiem."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

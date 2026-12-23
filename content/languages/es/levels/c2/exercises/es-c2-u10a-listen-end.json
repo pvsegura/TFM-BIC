@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-listen-end",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak radzi zakończyć?",
+  "explanation": "Volviendo a él.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wrócić do początku, ale odmienionego"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wypisać wnioski"
+      },
+      {
+        "id": "opt-c",
+        "text": "Podziękować czytelnikom"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-paso",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "A este paso, me jubilaré en la sala de espera. Co robi autor?",
+  "explanation": "Trend i absurd.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przesadza, żeby wyśmiać powolność"
+      },
+      {
+        "id": "opt-b",
+        "text": "Podaje datę emerytury"
+      },
+      {
+        "id": "opt-c",
+        "text": "Chwali przychodnię"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

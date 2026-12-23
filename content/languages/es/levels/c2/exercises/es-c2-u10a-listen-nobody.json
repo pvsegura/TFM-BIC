@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-listen-nobody",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co znaczy „aquí no hay nadie”?",
+  "explanation": "¿Quién está hablando?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "W tekście nie słychać autorki."
+      },
+      {
+        "id": "opt-b",
+        "text": "Gazetki nikt nie czyta."
+      },
+      {
+        "id": "opt-c",
+        "text": "W piekarni jest pusto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

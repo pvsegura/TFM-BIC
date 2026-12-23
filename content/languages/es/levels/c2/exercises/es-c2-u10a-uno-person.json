@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-uno-person",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Uno ___ que lo sabe todo hasta que tiene hijos.",
+  "explanation": "Która osoba?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cree"
+      },
+      {
+        "id": "opt-b",
+        "text": "creo"
+      },
+      {
+        "id": "opt-c",
+        "text": "creemos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

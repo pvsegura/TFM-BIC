@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-mira-reproach",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "¡Mira que eres despistado! Co to jest?",
+  "explanation": "Samo, bez pero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czuły lub zirytowany wyrzut"
+      },
+      {
+        "id": "opt-b",
+        "text": "Prośba o spojrzenie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pytanie o charakter"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-opening",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Które zdanie najlepiej otwiera felieton?",
+  "explanation": "Scena.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ayer discutí con una puerta automática. Ganó ella."
+      },
+      {
+        "id": "opt-b",
+        "text": "La automatización es un proceso complejo."
+      },
+      {
+        "id": "opt-c",
+        "text": "En este texto hablaré de las puertas."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

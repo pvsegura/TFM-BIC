@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-cual",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "___ mi sorpresa cuando abrió la puerta mi jefe.",
+  "explanation": "Stały szyk.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cuál no sería"
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuál sería no"
+      },
+      {
+        "id": "opt-c",
+        "text": "Qué no sería"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

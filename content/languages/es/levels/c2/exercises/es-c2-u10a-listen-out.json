@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-listen-out",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: z czym Ola wyszła pierwszego dnia z piekarni?",
+  "explanation": "Nie tylko pan.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Z chlebem, przepisami i adresem dentysty"
+      },
+      {
+        "id": "opt-b",
+        "text": "Z numerkiem i ulotką"
+      },
+      {
+        "id": "opt-c",
+        "text": "Z ofertą pracy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

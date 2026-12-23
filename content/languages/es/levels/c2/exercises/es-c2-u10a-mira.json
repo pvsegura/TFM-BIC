@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-mira",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Mira que te lo ___, y no me hiciste caso.",
+  "explanation": "Fakt, nie życzenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "dije"
+      },
+      {
+        "id": "opt-b",
+        "text": "dijera"
+      },
+      {
+        "id": "opt-c",
+        "text": "diga"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-uno",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Con los años, ___ de las cosas importantes.",
+  "explanation": "Czasownik zwrotny.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "uno se da cuenta"
+      },
+      {
+        "id": "opt-b",
+        "text": "se uno da cuenta"
+      },
+      {
+        "id": "opt-c",
+        "text": "se se da cuenta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-una",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "Amparo: «Una ya no tiene edad para eso». O kim mówi?",
+  "explanation": "Zasłona z zaimka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przede wszystkim o sobie"
+      },
+      {
+        "id": "opt-b",
+        "text": "O nieznajomej"
+      },
+      {
+        "id": "opt-c",
+        "text": "O swojej córce"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

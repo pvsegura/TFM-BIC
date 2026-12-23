@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-gap-asides",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: colmo, paso, saber.",
+  "explanation": "Trzy wtrącenia.",
+  "configuration": {
+    "text": "El jefe, dicho sea de ___, llegó tarde y, para ___, enfadado, vaya usted a ___ por qué.",
+    "gaps": [
+      {
+        "accepted": ["paso"]
+      },
+      {
+        "accepted": ["colmo"]
+      },
+      {
+        "accepted": ["saber"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

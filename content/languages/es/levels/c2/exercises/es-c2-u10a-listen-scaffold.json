@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-listen-scaffold",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: czym jest „andamio” w słowach profesor?",
+  "explanation": "Obraz z budowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Suchą konstrukcją, która została po wykreśleniu życia"
+      },
+      {
+        "id": "opt-b",
+        "text": "Remontem redakcji"
+      },
+      {
+        "id": "opt-c",
+        "text": "Najlepszym akapitem"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

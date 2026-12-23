@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-colmo",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Perdí el tren y, para colmo, ___.",
+  "explanation": "Będzie gorzej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "me robaron el paraguas"
+      },
+      {
+        "id": "opt-b",
+        "text": "llegó el siguiente enseguida"
+      },
+      {
+        "id": "opt-c",
+        "text": "encontré veinte euros"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

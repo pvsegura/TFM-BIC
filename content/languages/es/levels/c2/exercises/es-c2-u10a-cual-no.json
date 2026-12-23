@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-cual-no",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Cuál no sería mi alegría cuando llamaste. Czy byłem zadowolony?",
+  "explanation": "Pozorne przeczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tak, i to bardzo"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie, wcale"
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wiadomo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

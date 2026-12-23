@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10a-gap-decir",
+  "lessonId": "es-c2-unit-10-column",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: decir, este.",
+  "explanation": "Oczywistość i trend.",
+  "configuration": {
+    "text": "Ni que ___ tiene que nadie dimitió. A ___ paso, dimitirá el edificio.",
+    "gaps": [
+      {
+        "accepted": ["decir"]
+      },
+      {
+        "accepted": ["este"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
