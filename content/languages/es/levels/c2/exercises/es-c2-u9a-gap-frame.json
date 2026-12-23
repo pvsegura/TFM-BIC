@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-gap-frame",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: objeto, a la vista, se desprende.",
+  "explanation": "Szkielet raportu.",
+  "configuration": {
+    "text": "El ___ de este informe es evaluar la línea. ___ de los datos, el servicio funciona. De ello ___ que conviene mantenerlo.",
+    "gaps": [
+      {
+        "accepted": ["objeto"]
+      },
+      {
+        "accepted": ["A la vista"]
+      },
+      {
+        "accepted": ["se desprende"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

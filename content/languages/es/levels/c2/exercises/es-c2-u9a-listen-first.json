@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-listen-first",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co ma być pierwszym zdaniem?",
+  "explanation": "Hay que mantener la línea.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wniosek"
+      },
+      {
+        "id": "opt-b",
+        "text": "Opis metody"
+      },
+      {
+        "id": "opt-c",
+        "text": "Historia transportu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

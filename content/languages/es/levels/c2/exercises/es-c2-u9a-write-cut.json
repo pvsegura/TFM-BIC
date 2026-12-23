@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-write-cut",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Streść dla kogoś w windzie, w najwyżej 60 słowach, długi i chaotyczny raport o dowolnej sprawie (wymyśl go). Potem dopisz jedno zdanie po polsku lub hiszpańsku: co wyrzuciłeś i dlaczego.",
+  "explanation": "Sprawdź: decyzja w pierwszym zdaniu, najwyżej trzy liczby.",
+  "configuration": {
+    "modelAnswer": "Hay que cambiar la caldera antes de octubre. La actual tiene 28 años, se averió siete veces el invierno pasado y reparar cuesta ya más que comprar. El presupuesto asciende a 9.000 euros; la mitad puede pagarse en enero. Se necesita la firma antes del viernes. // He quitado la historia de la calefacción central y la biografía del técnico, que era interesantísima, porque ninguna de las dos calienta.",
+    "checklist": ["synteza", "decyzja", "wybór danych"],
+    "minWords": 35,
+    "maxWords": 100
+  }
+}

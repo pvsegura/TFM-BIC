@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-points",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Poparcie wzrosło z 40 % do 50 %. Które zdanie jest prawdziwe?",
+  "explanation": "Procent od procentu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ha subido diez puntos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ha subido un 10 %."
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha subido un 50 %."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

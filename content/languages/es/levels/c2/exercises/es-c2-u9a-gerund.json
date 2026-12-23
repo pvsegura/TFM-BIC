@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-gerund",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Llovió mucho, ___ el acto.",
+  "explanation": "Skutek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "por lo que se suspendió"
+      },
+      {
+        "id": "opt-b",
+        "text": "suspendiéndose"
+      },
+      {
+        "id": "opt-c",
+        "text": "siendo suspendido"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

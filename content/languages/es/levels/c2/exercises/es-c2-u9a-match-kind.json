@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-match-kind",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 190,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "structure"
+  },
+  "prompt": "Fakt, wniosek, rekomendacja czy ograniczenie?",
+  "explanation": "Nie mieszaj ich.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "La media asciende a 26 viajeros.",
+        "right": "fakt"
+      },
+      {
+        "left": "De ello se desprende que es útil.",
+        "right": "wniosek"
+      },
+      {
+        "left": "Se recomienda repetir el recuento.",
+        "right": "rekomendacja"
+      },
+      {
+        "left": "La muestra no incluye a los turistas.",
+        "right": "ograniczenie"
+      }
+    ]
+  }
+}

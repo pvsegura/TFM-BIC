@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-gap-figures",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: asciende, pasa, se sitúa.",
+  "explanation": "Trzy przyimki podpowiadają.",
+  "configuration": {
+    "text": "El total ___ a 900 euros. La media ___ en 30. La cifra ___ de 11 a 26.",
+    "gaps": [
+      {
+        "accepted": ["asciende"]
+      },
+      {
+        "accepted": ["se sitúa"]
+      },
+      {
+        "accepted": ["pasa"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

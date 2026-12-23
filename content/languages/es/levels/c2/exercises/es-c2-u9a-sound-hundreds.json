@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-sound-hundreds",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Jak przeczytasz 300 personas?",
+  "explanation": "Rodzaj żeński.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "trescientas personas"
+      },
+      {
+        "id": "opt-b",
+        "text": "trescientos personas"
+      },
+      {
+        "id": "opt-c",
+        "text": "tres cientas de personas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

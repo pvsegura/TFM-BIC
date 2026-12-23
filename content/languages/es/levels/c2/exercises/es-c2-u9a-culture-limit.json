@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-culture-limit",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Raport: do czego przyznają się autorzy?",
+  "explanation": "Limitación.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że nie zapytali tych, którzy zrezygnowali wcześniej"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że zgubili część danych"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że zmyślili procent"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

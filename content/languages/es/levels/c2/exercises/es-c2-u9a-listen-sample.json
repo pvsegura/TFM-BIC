@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-listen-sample",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: dlaczego Ola pyta o liczbę ankietowanych?",
+  "explanation": "Parece que lo escondes.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bez niej procent budzi podejrzenia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chce im podziękować."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie wierzy Yoelowi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

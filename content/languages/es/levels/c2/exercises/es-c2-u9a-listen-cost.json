@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-listen-cost",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: która liczba spadła?",
+  "explanation": "De catorce a seis.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Koszt na osobę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Koszt za noc"
+      },
+      {
+        "id": "opt-c",
+        "text": "Liczba pasażerów"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-ascender",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Las pérdidas ascienden a cien euros. Co to znaczy?",
+  "explanation": "Nie zawsze w górę.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Straty wynoszą sto euro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Straty wzrosły o sto euro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Straty przekraczają sto euro."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

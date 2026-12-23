@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-procede",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "A la vista de lo anterior, procede ___ el contrato.",
+  "explanation": "Styl urzędowy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "renovar"
+      },
+      {
+        "id": "opt-b",
+        "text": "renueve"
+      },
+      {
+        "id": "opt-c",
+        "text": "renovando"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

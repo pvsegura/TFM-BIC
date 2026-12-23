@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-useful",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Która rekomendacja nadaje się do raportu?",
+  "explanation": "Co, kto, do kiedy.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que la empresa instale dos farolas antes de marzo."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que se haga algo con la luz."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que todos seamos más responsables."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

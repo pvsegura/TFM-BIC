@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-sound-percent",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "Jak przeczytasz 45 %?",
+  "explanation": "Nie mylić z setką.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "cuarenta y cinco por ciento"
+      },
+      {
+        "id": "opt-b",
+        "text": "cuarenta y cinco por cien"
+      },
+      {
+        "id": "opt-c",
+        "text": "cuarenta y cinco de cien"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

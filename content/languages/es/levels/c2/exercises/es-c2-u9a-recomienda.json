@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-recomienda",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Se recomienda que el ayuntamiento ___ el horario.",
+  "explanation": "Zalecenie dla kogoś.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "amplíe"
+      },
+      {
+        "id": "opt-b",
+        "text": "amplía"
+      },
+      {
+        "id": "opt-c",
+        "text": "ampliará"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

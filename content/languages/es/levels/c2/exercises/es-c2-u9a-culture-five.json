@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-culture-five",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "Raport: po co przesunąć odjazd o pięć minut?",
+  "explanation": "Enlace.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby pasował do zmiany w szpitalu"
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby kierowca zdążył na kolację"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby oszczędzić paliwo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

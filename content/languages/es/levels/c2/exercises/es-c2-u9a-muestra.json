@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-muestra",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "La muestra es de 210 personas. Co to jest muestra?",
+  "explanation": "W badaniach.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Grupa zbadanych osób"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wystawa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Darmowa próbka kremu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

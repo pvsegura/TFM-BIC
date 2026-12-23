@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u9a-desprende",
+  "lessonId": "es-c2-unit-9-report",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "De la encuesta se desprende que la gente ___ satisfecha.",
+  "explanation": "Stwierdzasz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "está"
+      },
+      {
+        "id": "opt-b",
+        "text": "esté"
+      },
+      {
+        "id": "opt-c",
+        "text": "estuviera"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
