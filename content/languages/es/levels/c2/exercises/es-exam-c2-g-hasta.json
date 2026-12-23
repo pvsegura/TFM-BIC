@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-hasta",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2260,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 81,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). Meksyk: „La doctora llega hasta las cuatro”. Kiedy ją zastaniesz?",
+  "explanation": "Dopiero.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Od czwartej."
+      },
+      {
+        "id": "opt-b",
+        "text": "Do czwartej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cały dzień."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

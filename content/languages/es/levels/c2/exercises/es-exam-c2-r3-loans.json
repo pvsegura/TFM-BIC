@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-r3-loans",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2090,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 64,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 1 (czytanie). Tekst 3: jak zmieniła się liczba wypożyczeń?",
+  "explanation": "Porównaj 640 i 320.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podwoiła się."
+      },
+      {
+        "id": "opt-b",
+        "text": "Spadła o połowę."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wzrosła o połowę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

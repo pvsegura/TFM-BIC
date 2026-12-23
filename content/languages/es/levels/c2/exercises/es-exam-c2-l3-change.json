@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-l3-change",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 75,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 2 (słuchanie). Nagranie 3: dlaczego sąsiadka zmienia zdanie?",
+  "explanation": "Era suya.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bo trąbka należała do zmarłego ojca sąsiada."
+      },
+      {
+        "id": "opt-b",
+        "text": "Bo i tak wstaje o siódmej."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bo sąsiad się obraził."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

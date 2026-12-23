@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-gap-hypothesis",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2310,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). Uzupełnij: ser, bastar (właściwy tryb), así.",
+  "explanation": "Trzy kroki hipotezy.",
+  "configuration": {
+    "text": "Supongamos que ___ verdad. Aun suponiendo que el dinero ___, falta tiempo. De ser ___, conviene esperar.",
+    "gaps": [
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["baste", "bastara"]
+      },
+      {
+        "accepted": ["así"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

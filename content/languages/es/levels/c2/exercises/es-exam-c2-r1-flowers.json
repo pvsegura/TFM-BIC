@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-r1-flowers",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2030,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 58,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 1 (czytanie). Tekst 1: co naprawdę wnosi odpowiedź „Al menos huelen”?",
+  "explanation": "No olían a nada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Daje do zrozumienia, że prezent jest skromny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Chwali piękny zapach."
+      },
+      {
+        "id": "opt-c",
+        "text": "Prosi o inne kwiaty."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

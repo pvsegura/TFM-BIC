@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-gap-que",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 2270,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). Uzupełnij: que, de que, en que.",
+  "explanation": "Podstaw eso i zobacz, co zostaje.",
+  "configuration": {
+    "text": "Opino ___ es tarde. Me di cuenta ___ faltabas. Confío ___ vuelvas.",
+    "gaps": [
+      {
+        "accepted": ["que"]
+      },
+      {
+        "accepted": ["de que"]
+      },
+      {
+        "accepted": ["en que"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

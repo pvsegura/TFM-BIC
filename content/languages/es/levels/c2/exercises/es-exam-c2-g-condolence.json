@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-condolence",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2290,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). Co napiszesz koledze z pracy po śmierci jego matki?",
+  "explanation": "Pisemnie i z umiarem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Recibe mi más sentido pésame."
+      },
+      {
+        "id": "opt-b",
+        "text": "Al menos ya no sufre."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tienes que ser fuerte."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

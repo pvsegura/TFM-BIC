@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-acaso",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). ¿___ no hemos esperado bastante?",
+  "explanation": "Pytanie, które samo odpowiada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Acaso"
+      },
+      {
+        "id": "opt-b",
+        "text": "Quizás"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ojalá"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-r2-punctual",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 61,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 1 (czytanie). Tekst 2: jaki zarzut stawia autor punktualnym?",
+  "explanation": "Mirando una puerta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Czekając, mają czas oceniać innych."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zawsze przychodzą spoceni."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie noszą zegarka."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

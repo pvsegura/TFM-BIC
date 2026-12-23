@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-register",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2340,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 89,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). Które zdanie pasuje do protokołu policyjnego?",
+  "explanation": "Skala czasowników.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sobre las 23:00 horas se personó una patrulla."
+      },
+      {
+        "id": "opt-b",
+        "text": "A las once o así vino la poli."
+      },
+      {
+        "id": "opt-c",
+        "text": "Érase una vez una patrulla muy valiente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

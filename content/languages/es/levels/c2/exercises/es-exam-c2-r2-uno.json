@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-r2-uno",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2050,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 60,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 1 (czytanie). Tekst 2: kim jest „uno” z pierwszego zdania?",
+  "explanation": "Maska felietonisty.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To sam autor, ukryty za uogólnieniem."
+      },
+      {
+        "id": "opt-b",
+        "text": "To jego hydraulik."
+      },
+      {
+        "id": "opt-c",
+        "text": "To konkretny znajomy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

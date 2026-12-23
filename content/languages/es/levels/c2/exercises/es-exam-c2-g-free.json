@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-g-free",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 3 (gramatyka i styl). Które zdanie jest mową pozornie zależną?",
+  "explanation": "Ella + aquí, mañana.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Miró el reloj. ¿Qué hacía ella aquí? Mañana se iba."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pensó: «Mañana me voy»."
+      },
+      {
+        "id": "opt-c",
+        "text": "Pensó que se iría al día siguiente."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-exam-c2-r1-voice",
+  "lessonId": "es-c2-unit-12-exam",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 2010,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 12,
+    "number": 56,
+    "phase": "review"
+  },
+  "prompt": "Egzamin C2 · Część 1 (czytanie). Tekst 1: czyje są słowa „¡Un gimnasio!”?",
+  "explanation": "Bez cudzysłowu.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To myśl Remedios, wpleciona w narrację."
+      },
+      {
+        "id": "opt-b",
+        "text": "To opinia autora artykułu."
+      },
+      {
+        "id": "opt-c",
+        "text": "To okrzyk don Julia."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
