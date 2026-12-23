@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-gap-moves",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij trzy ruchy: sostiene, admitamos, ahora bien.",
+  "explanation": "Streszczenie, ustępstwo, zawias.",
+  "configuration": {
+    "text": "El equipo contrario ___ que es barato. ___ que lo sea. ___, lo barato puede salir caro.",
+    "gaps": [
+      {
+        "accepted": ["sostiene"]
+      },
+      {
+        "accepted": ["Admitamos"]
+      },
+      {
+        "accepted": ["Ahora bien"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

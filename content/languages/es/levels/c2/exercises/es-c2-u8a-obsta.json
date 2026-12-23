@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-obsta",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "Ello no obsta ___ busquemos otra solución.",
+  "explanation": "Stała konstrukcja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "para que"
+      },
+      {
+        "id": "opt-b",
+        "text": "por que"
+      },
+      {
+        "id": "opt-c",
+        "text": "a que no"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

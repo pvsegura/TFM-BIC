@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-gap-subj",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw subjuntivo: querer (nosotros), poder (nosotros), funcionar.",
+  "explanation": "Trzy myśli na wadze.",
+  "configuration": {
+    "text": "Una cosa es que ___ y otra que ___. Y aun suponiendo que ___, falta tiempo.",
+    "gaps": [
+      {
+        "accepted": ["queramos"]
+      },
+      {
+        "accepted": ["podamos"]
+      },
+      {
+        "accepted": ["funcione"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-sound-hinge",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Po którym wyrażeniu robisz pauzę-zawias?",
+  "explanation": "Między ustępstwem a ciosem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ahora bien"
+      },
+      {
+        "id": "opt-b",
+        "text": "El equipo"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se nos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

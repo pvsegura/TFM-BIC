@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-precise",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Przeciwnik użył mglistego słowa „calidad”. Co powiesz?",
+  "explanation": "Najpierw definicja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Podría precisar qué entiende por calidad?"
+      },
+      {
+        "id": "opt-b",
+        "text": "Usted no sabe qué es la calidad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Eso ya lo hemos oído."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

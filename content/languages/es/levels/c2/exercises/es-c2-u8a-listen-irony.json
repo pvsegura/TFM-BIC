@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-listen-irony",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co jest zabawnego w stanowisku Pabla?",
+  "explanation": "Debajo de la almohada.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ma bronić zakazu, choć jest uzależniony od telefonu."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie ma telefonu i nie zna tematu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sam wymyślił ten temat."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

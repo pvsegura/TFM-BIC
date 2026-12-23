@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-listen-draw",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 50,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 5,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: po co, według Vidal, losuje się stanowisko?",
+  "explanation": "Me estoy convenciendo yo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Żeby zrozumieć drugą stronę"
+      },
+      {
+        "id": "opt-b",
+        "text": "Żeby było szybciej"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żeby ukarać leniwych"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

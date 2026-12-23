@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-listen-red",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: za co Pablo dostaje „czerwoną kartkę”?",
+  "explanation": "Vídeos de gatos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Za atak na osobę zamiast na argument"
+      },
+      {
+        "id": "opt-b",
+        "text": "Za przekroczenie czasu"
+      },
+      {
+        "id": "opt-c",
+        "text": "Za używanie telefonu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

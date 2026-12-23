@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-interrupt",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Ktoś ci przerywa. Która reakcja jest najlepsza?",
+  "explanation": "Spokój.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Si me permite terminar…"
+      },
+      {
+        "id": "opt-b",
+        "text": "¡Cállese de una vez!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bueno, pues nada, siga usted."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

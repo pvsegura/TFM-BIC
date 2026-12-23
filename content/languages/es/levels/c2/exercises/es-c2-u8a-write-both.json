@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-write-both",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "express",
+    "lines": 11
+  },
+  "prompt": "Napisz dwie krótkie konkluzje debaty „Vivir sin coche en la ciudad”: jedną za, drugą przeciw. Obie mają być równie przekonujące, a czytelnik nie może zgadnąć, która jest twoja.",
+  "explanation": "Sprawdź: równa długość, ważenie racji, brak nowych argumentów na końcu.",
+  "configuration": {
+    "modelAnswer": "A favor: En la balanza quedan veinte minutos y una calle. Los minutos que ganamos al volante se los quitamos a quien cruza, a quien duerme y a quien respira. No pedimos que nadie llegue tarde. Pedimos que la ciudad llegue antes. // En contra: En la balanza quedan una idea hermosa y una rodilla enferma. Quien vive junto al metro puede permitirse la idea. Quien cuida de su madre en el otro extremo, a las seis de la mañana, no. No defendemos el coche. Defendemos a quien todavía no tiene otra cosa.",
+    "checklist": ["równowaga", "obrazowość", "zwięzłość"],
+    "minWords": 60,
+    "maxWords": 160
+  }
+}

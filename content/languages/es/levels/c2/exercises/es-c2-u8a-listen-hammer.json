@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-listen-hammer",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co pokazuje przykład z młotkiem?",
+  "explanation": "Abrir nueces.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Możliwe użycie to nie rzeczywiste użycie."
+      },
+      {
+        "id": "opt-b",
+        "text": "Telefon jest twardy jak młotek."
+      },
+      {
+        "id": "opt-c",
+        "text": "Na zajęciach wolno jeść orzechy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

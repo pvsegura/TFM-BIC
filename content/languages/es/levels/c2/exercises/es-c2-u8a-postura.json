@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-postura",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Su postura sobre el tema es clara. O czym mowa?",
+  "explanation": "Nie o kręgosłupie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O stanowisku"
+      },
+      {
+        "id": "opt-b",
+        "text": "O sylwetce"
+      },
+      {
+        "id": "opt-c",
+        "text": "O ubraniu"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

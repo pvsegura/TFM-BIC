@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-culture-second",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Finał: jakiej wolności broni Pablo?",
+  "explanation": "La que nadie anuncia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wolności od patrzenia w ekran"
+      },
+      {
+        "id": "opt-b",
+        "text": "Wolności filmowania zajęć"
+      },
+      {
+        "id": "opt-c",
+        "text": "Wolności wychodzenia z sali"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

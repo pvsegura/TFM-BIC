@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-discrepar",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Discrepo ___ usted ___ ese punto.",
+  "explanation": "Dwa przyimki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "de … en"
+      },
+      {
+        "id": "opt-b",
+        "text": "con … de"
+      },
+      {
+        "id": "opt-c",
+        "text": "a … por"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

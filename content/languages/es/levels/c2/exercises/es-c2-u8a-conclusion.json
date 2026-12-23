@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-conclusion",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Czego NIE robi się w konkluzji?",
+  "explanation": "Przeciwnik nie może odpowiedzieć.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nie wprowadza się nowych argumentów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie waży się racji."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie prosi się o głos."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

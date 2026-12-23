@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-replica",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Compré una réplica del barco. Co kupiłem?",
+  "explanation": "Drugie znaczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Wierną kopię"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ciętą odpowiedź"
+      },
+      {
+        "id": "opt-c",
+        "text": "Bilet powrotny"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

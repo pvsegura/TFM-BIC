@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8a-unacosa",
+  "lessonId": "es-c2-unit-8-debate",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Una cosa es que lo ___ y otra que lo hagas.",
+  "explanation": "Ważysz myśli.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "prometas"
+      },
+      {
+        "id": "opt-b",
+        "text": "prometes"
+      },
+      {
+        "id": "opt-c",
+        "text": "prometerás"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
