@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-gloss",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase explica mejor la palabra en una carta?",
+  "explanation": "Sin asterisco.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zrobiłem gazpacho, czyli zimną zupę z pomidorów."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zrobiłem gazpacho (przyp. tłum.: potrawa hiszpańska)."
+      },
+      {
+        "id": "opt-c",
+        "text": "Zrobiłem coś, czego się nie da opisać."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

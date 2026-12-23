@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-listen-ps",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué dice la posdata?",
+  "explanation": "Dopisek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que está deseando comer más pierogi"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que ha perdido la bufanda"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no volverá"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

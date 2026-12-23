@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-first",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué se pregunta primero quien traduce?",
+  "explanation": "Función.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Qué hace la palabra en ese lugar"
+      },
+      {
+        "id": "opt-b",
+        "text": "Cuántas letras tiene"
+      },
+      {
+        "id": "opt-c",
+        "text": "De qué siglo es"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

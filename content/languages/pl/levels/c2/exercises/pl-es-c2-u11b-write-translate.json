@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-write-translate",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 71,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Traduce al polaco sin notas y sin ir palabra por palabra: «Queridos: no hubo manera de llamaros, y mira que insistí. Ayer estrenamos la mesa y la sobremesa duró hasta las siete. El flan de Marta, rico, pero empalagaba un poco. ¡Qué ganas de veros! Un abrazo.»",
+  "explanation": "Comprueba: dodzwonić się, doczekać się, sobremesa sin castigo, despedida polaca.",
+  "configuration": {
+    "modelAnswer": "Kochani! Dzwoniłam i dzwoniłam, ale nie mogłam się do Was dodzwonić. Nasz nowy stół ma już za sobą premierę: zjedliśmy o drugiej, a wstaliśmy o siódmej, bo nikomu się nie chciało. Flan Marty był pyszny, choć po trzeciej łyżce prosiło się o ogórka. Nie mogę się doczekać, kiedy Was zobaczę. Ściskam mocno!",
+    "checklist": ["sentido", "do-… się", "tono"],
+    "minWords": 30,
+    "maxWords": 90
+  }
+}

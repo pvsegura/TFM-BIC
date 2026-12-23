@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-gap-tools",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: braku, sens.",
+  "explanation": "Dudas de traductora.",
+  "configuration": {
+    "text": "To, z ___ lepszego słowa, nostalgia. Nie oddaje to wszystkiego, ale oddaje ___.",
+    "gaps": [
+      {
+        "accepted": ["braku"]
+      },
+      {
+        "accepted": ["sens"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

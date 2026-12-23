@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-doczekal",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Dziadek doczekał się wnuków. ¿Qué significa?",
+  "explanation": "Espera cumplida.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vivió para verlos llegar"
+      },
+      {
+        "id": "opt-b",
+        "text": "Los esperó en vano"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se cansó de ellos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

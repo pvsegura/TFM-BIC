@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-listen-what",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué hacen en la cocina?",
+  "explanation": "Czytaj!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Traducir la carta del padre"
+      },
+      {
+        "id": "opt-b",
+        "text": "Escribir una receta"
+      },
+      {
+        "id": "opt-c",
+        "text": "Preparar una maleta"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

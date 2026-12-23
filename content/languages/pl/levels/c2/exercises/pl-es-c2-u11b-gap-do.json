@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-gap-do",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa en pasado (kobieta): dodzwonić, doczekać.",
+  "explanation": "Insistencia y resultado.",
+  "configuration": {
+    "text": "Dzwoniłam cały dzień i się nie ___. Na odpowiedź też czekałam i się nie ___.",
+    "gaps": [
+      {
+        "accepted": ["dodzwoniłam"]
+      },
+      {
+        "accepted": ["doczekałam"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

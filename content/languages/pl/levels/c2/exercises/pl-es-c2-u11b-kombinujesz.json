@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-kombinujesz",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Una madre ve al niño demasiado callado: „Co ty kombinujesz?” ¿Qué pregunta?",
+  "explanation": "Tono.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Qué está tramando"
+      },
+      {
+        "id": "opt-b",
+        "text": "Qué está calculando"
+      },
+      {
+        "id": "opt-c",
+        "text": "Qué quiere cenar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

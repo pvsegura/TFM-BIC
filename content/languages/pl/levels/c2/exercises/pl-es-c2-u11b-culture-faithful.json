@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-culture-faithful",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Carta: ¿cuál es, según el padre, la traducción más fiel?",
+  "explanation": "Nie wstaje.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quedarse un rato en la mesa en silencio"
+      },
+      {
+        "id": "opt-b",
+        "text": "La del diccionario"
+      },
+      {
+        "id": "opt-c",
+        "text": "La que hizo su hija"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-listen-word",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿quién encuentra la palabra exacta para «friolero»?",
+  "explanation": "Dziecko…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La abuela"
+      },
+      {
+        "id": "opt-b",
+        "text": "Asia"
+      },
+      {
+        "id": "opt-c",
+        "text": "Un diccionario"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

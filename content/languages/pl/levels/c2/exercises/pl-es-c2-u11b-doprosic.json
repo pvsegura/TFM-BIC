@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11b-doprosic",
+  "lessonId": "pl-es-c2-unit-11-untranslatable",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "Nie mogę się doprosić ___.",
+  "explanation": "Pido y pido.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "odpowiedzi"
+      },
+      {
+        "id": "opt-b",
+        "text": "odpowiedź"
+      },
+      {
+        "id": "opt-c",
+        "text": "odpowiedzią"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
