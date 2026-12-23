@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-gap-story",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Completa: temu, sobie.",
+  "explanation": "Cuento.",
+  "configuration": {
+    "text": "Dawno, dawno ___ żył ___ karp, który nie lubił barszczu.",
+    "gaps": [
+      {
+        "accepted": ["temu"]
+      },
+      {
+        "accepted": ["sobie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

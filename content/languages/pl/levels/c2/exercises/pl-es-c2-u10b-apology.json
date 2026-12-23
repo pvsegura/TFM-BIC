@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-apology",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué disculpa aceptará la vecina?",
+  "explanation": "¿Quién fue?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zalałem Pani łazienkę i jutro ją pomaluję."
+      },
+      {
+        "id": "opt-b",
+        "text": "Doszło do zalania łazienki."
+      },
+      {
+        "id": "opt-c",
+        "text": "Łazienki czasem przeciekają, wiadomo."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

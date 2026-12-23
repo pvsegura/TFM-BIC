@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-udac",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Patrol udał się na miejsce. ¿Qué hizo?",
+  "explanation": "Falso amigo con udać się de éxito.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se dirigió allí"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tuvo suerte"
+      },
+      {
+        "id": "opt-c",
+        "text": "Fingió ir"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-gap-report",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Completa: dniu, udał, stwierdzono.",
+  "explanation": "Nota de servicio.",
+  "configuration": {
+    "text": "W ___ 22 grudnia patrol ___ się pod wskazany adres, gdzie ___ obecność karpia.",
+    "gaps": [
+      {
+        "accepted": ["dniu"]
+      },
+      {
+        "accepted": ["udał"]
+      },
+      {
+        "accepted": ["stwierdzono"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

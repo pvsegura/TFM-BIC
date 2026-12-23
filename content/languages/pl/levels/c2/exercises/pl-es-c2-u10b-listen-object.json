@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-listen-object",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cómo llama el guardia a la carpa en su nota?",
+  "explanation": "Sin nombre.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Animal acuático"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pasajero"
+      },
+      {
+        "id": "opt-c",
+        "text": "Cena"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

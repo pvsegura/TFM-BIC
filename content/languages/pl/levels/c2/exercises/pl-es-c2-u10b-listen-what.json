@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-listen-what",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 410,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 7,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué ocurrió?",
+  "explanation": "Winda.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una carpa subió sola en el ascensor."
+      },
+      {
+        "id": "opt-b",
+        "text": "Alguien robó una carpa."
+      },
+      {
+        "id": "opt-c",
+        "text": "El ascensor se quedó parado."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

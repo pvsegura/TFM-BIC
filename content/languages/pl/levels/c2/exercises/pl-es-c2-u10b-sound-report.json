@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-sound-report",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "¿Qué melodía pide una nota de servicio?",
+  "explanation": "Sin emoción.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Llana, con finales que caen"
+      },
+      {
+        "id": "opt-b",
+        "text": "A saltos, con vocales largas"
+      },
+      {
+        "id": "opt-c",
+        "text": "Mecida, con repeticiones"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

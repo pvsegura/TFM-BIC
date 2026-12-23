@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-listen-same",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué aconseja Lucía al final?",
+  "explanation": "Każdemu inaczej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Contar los mismos hechos de distinta manera"
+      },
+      {
+        "id": "opt-b",
+        "text": "Mentir a la abuela"
+      },
+      {
+        "id": "opt-c",
+        "text": "No contar nada"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-to-colloquial",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 660,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 66,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "A coloquial, con mi y zwiać: Straciłem kontrolę nad psem.",
+  "explanation": "El sujeto es el perro.",
+  "configuration": {
+    "acceptedAnswers": ["Pies mi zwiał.", "Zwiał mi pies."],
+    "caseSensitive": false
+  }
+}

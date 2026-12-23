@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-intruder",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué palabra desentona? „Patrol udał się na miejsce i pogadał ze zgłaszającą”.",
+  "explanation": "De otro mundo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pogadał"
+      },
+      {
+        "id": "opt-b",
+        "text": "patrol"
+      },
+      {
+        "id": "opt-c",
+        "text": "zgłaszającą"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

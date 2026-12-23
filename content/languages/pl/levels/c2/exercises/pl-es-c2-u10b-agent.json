@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-agent",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 560,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 38,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase esconde por completo al responsable?",
+  "explanation": "Busca la persona.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Doszło do pozostawienia wiadra."
+      },
+      {
+        "id": "opt-b",
+        "text": "Zostawiłem wiadro."
+      },
+      {
+        "id": "opt-c",
+        "text": "Wiadro mi zostało w windzie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-culture-queneau",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "¿Qué hizo Raymond Queneau en 1947?",
+  "explanation": "Autobús.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Contar una misma escena de 99 maneras"
+      },
+      {
+        "id": "opt-b",
+        "text": "Escribir 99 recetas de carpa"
+      },
+      {
+        "id": "opt-c",
+        "text": "Reunir partes policiales"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

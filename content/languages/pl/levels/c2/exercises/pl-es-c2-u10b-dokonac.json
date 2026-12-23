@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10b-dokonac",
+  "lessonId": "pl-es-c2-unit-10-registers",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Dokonano zakupu ryby. ¿Cómo se dice en la calle?",
+  "explanation": "Un verbo basta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Kupili rybę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ryba się skończyła."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sprzedali rybę."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
