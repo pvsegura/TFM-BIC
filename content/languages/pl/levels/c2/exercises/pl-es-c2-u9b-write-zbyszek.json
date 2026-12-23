@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-write-zbyszek",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 760,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 72,
+    "phase": "express",
+    "lines": 11
+  },
+  "prompt": "Escribe en polaco, como bibliotecaria, una nota amable pero firme a pan Zbyszek sobre sus anotaciones a lápiz. Que se ría, que deje de hacerlo y que tenga una alternativa.",
+  "explanation": "Comprueba: Szanowny Panie Zbigniewie, un ejemplo cómico, propuesta concreta.",
+  "configuration": {
+    "modelAnswer": "Szanowny Panie Zbigniewie! Dziękujemy za wieloletnią współpracę przy naszych kryminałach. Niestety, w ostatnim miesiącu ogrodnik zabił również w atlasie grzybów i w podręczniku do matematyki. Czytelnicy zaczynają się bać parków. Uprzejmie prosimy, by odłożył Pan ołówek. W zamian proponujemy Panu własną tablicę przy wejściu: raz w tygodniu może Pan na niej wskazać podejrzanego, a my nagrodzimy każdego, kto udowodni, że nie miał Pan racji. Gumka do ścierania czeka na Pana przy ladzie. Z poważaniem, Biblioteka. PS Na stronie dwunastej tego listu nic nie ma. Sprawdziliśmy.",
+    "checklist": ["tono", "humor", "propuesta"],
+    "minWords": 45,
+    "maxWords": 140
+  }
+}

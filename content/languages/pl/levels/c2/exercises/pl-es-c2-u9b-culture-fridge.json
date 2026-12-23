@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-culture-fridge",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 730,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 55,
+    "phase": "culture"
+  },
+  "prompt": "Reseña: ¿qué hizo Lucía para no perderse?",
+  "explanation": "Jaworski, Jaworowski…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Una lista de personajes en la nevera"
+      },
+      {
+        "id": "opt-b",
+        "text": "Saltarse los capítulos largos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Leer antes la traducción"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

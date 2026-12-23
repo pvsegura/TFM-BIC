@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-listen-truth",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿decía la verdad la nota?",
+  "explanation": "Ktoś nakłamał!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No, era falsa"
+      },
+      {
+        "id": "opt-b",
+        "text": "Sí, era verdad"
+      },
+      {
+        "id": "opt-c",
+        "text": "Lucía aún no lo sabe"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

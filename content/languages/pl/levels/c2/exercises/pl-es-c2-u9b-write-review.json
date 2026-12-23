@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-write-review",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 750,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 71,
+    "phase": "express",
+    "lines": 13
+  },
+  "prompt": "Reseña en polaco un libro que hayas leído: presentación, trama en presente hasta la mitad, juicio con una prueba, un defecto y recomendación con kto…, ten… Incluye czytało mi się y dos fórmulas con caso (zasługuje na, wart, godny, daleko do).",
+  "explanation": "Comprueba: sin final, sin adjetivos vacíos, casos correctos.",
+  "configuration": {
+    "modelAnswer": "W miasteczku bez dworca pewna kobieta sprzedaje bilety na pociąg. Każdy podróżny kupuje cel i opowiada, dlaczego jedzie. Pewnego ranka ktoś prosi o bilet powrotny. Więcej nie zdradzę. // To raczej książka o czekaniu niż o miłości. Autorka ufa ciszy: nikt nie mówi „jestem sam”, za to wszyscy proszą o miejsce przy oknie. Początek czytało mi się powoli, potem jednym tchem. Jedyne, co można jej zarzucić, to ksiądz, który filozofuje przez cały rozdział. Daleko jej do arcydzieła, ale zasługuje na długi wieczór. // Kto szuka szczęśliwego zakończenia, ten niech weźmie chusteczki.",
+    "checklist": ["estructura", "pruebas", "casos"],
+    "minWords": 60,
+    "maxWords": 170
+  }
+}

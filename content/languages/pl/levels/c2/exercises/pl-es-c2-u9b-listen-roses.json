@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-listen-roses",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 420,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 8,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué le parecía sospechoso el jardinero?",
+  "explanation": "W grudniu!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Regaba las rosas en pleno invierno"
+      },
+      {
+        "id": "opt-b",
+        "text": "Llevaba guantes distintos"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se apellidaba Jaworski"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

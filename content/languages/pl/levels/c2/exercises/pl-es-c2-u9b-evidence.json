@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-evidence",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué frase aporta una prueba?",
+  "explanation": "Nada de adjetivos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Każdy rozdział kończy się pukaniem do drzwi."
+      },
+      {
+        "id": "opt-b",
+        "text": "To absolutne arcydzieło."
+      },
+      {
+        "id": "opt-c",
+        "text": "Bohaterowie są niesamowicie prawdziwi."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

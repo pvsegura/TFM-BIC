@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-sound-tchem",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se pronuncia el inicio de tchem?",
+  "explanation": "Un solo aliento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "t + j, sin vocal en medio"
+      },
+      {
+        "id": "opt-b",
+        "text": "te-che"
+      },
+      {
+        "id": "opt-c",
+        "text": "ch española"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

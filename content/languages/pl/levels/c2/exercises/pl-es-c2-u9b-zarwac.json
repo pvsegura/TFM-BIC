@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-zarwac",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "Zarwałam noc przez tę książkę. ¿Qué me pasó?",
+  "explanation": "Un trozo menos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No dormí por leerla"
+      },
+      {
+        "id": "opt-b",
+        "text": "Tuve pesadillas"
+      },
+      {
+        "id": "opt-c",
+        "text": "Se me rompió"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-fabula",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 490,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 19,
+    "phase": "connect"
+  },
+  "prompt": "¿Cómo se llama en polaco una fábula de animales?",
+  "explanation": "Falso amigo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "bajka"
+      },
+      {
+        "id": "opt-b",
+        "text": "fabuła"
+      },
+      {
+        "id": "opt-c",
+        "text": "akcja"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

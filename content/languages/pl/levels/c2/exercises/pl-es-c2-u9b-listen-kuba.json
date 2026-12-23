@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-listen-kuba",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 450,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 11,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué protesta Kuba al final?",
+  "explanation": "Jestem na jedenastej!",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Le han descartado a un sospechoso"
+      },
+      {
+        "id": "opt-b",
+        "text": "No encuentra su libro"
+      },
+      {
+        "id": "opt-c",
+        "text": "Quería escribir él la reseña"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

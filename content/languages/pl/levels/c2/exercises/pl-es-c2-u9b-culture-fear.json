@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u9b-culture-fear",
+  "lessonId": "pl-es-c2-unit-9-book-review",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 720,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 9,
+    "number": 54,
+    "phase": "culture"
+  },
+  "prompt": "Reseña: según Lucía, ¿dónde hay más miedo?",
+  "explanation": "Rękawiczki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En lo que nadie dice"
+      },
+      {
+        "id": "opt-b",
+        "text": "En las persecuciones"
+      },
+      {
+        "id": "opt-c",
+        "text": "En los apellidos"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
