@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-gap-subj",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Wstaw subjuntivo: ser, funcionar.",
+  "explanation": "Podmiot i zaprzeczenie.",
+  "configuration": {
+    "text": "Que ___ natural no significa que ___.",
+    "gaps": [
+      {
+        "accepted": ["sea"]
+      },
+      {
+        "accepted": ["funcione"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

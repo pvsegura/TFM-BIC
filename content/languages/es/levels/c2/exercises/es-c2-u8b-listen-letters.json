@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-listen-letters",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: jak Vicente odpowiada na argument Oli?",
+  "explanation": "Tú eres de letras.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Podważa jej kompetencje"
+      },
+      {
+        "id": "opt-b",
+        "text": "Podaje wyniki badań"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przyznaje jej rację"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

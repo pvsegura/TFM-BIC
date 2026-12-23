@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-loaded",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 550,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 37,
+    "phase": "structure"
+  },
+  "prompt": "Które pytanie zawiera ukryte założenie?",
+  "explanation": "Kto powiedział, że…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Por qué ya no me quieres?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Me quieres?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿A quién quieres?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

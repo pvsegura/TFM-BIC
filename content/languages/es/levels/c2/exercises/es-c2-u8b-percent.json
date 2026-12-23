@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-percent",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "„Limpia un 40 % más”. Jakie pytanie zadasz?",
+  "explanation": "Brakuje punktu odniesienia.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "¿Más que qué?"
+      },
+      {
+        "id": "opt-b",
+        "text": "¿Más o menos?"
+      },
+      {
+        "id": "opt-c",
+        "text": "¿Cuánto más pagas?"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

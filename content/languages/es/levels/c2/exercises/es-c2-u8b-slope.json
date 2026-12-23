@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-slope",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "„Si hoy llegas tarde, mañana dejarás el trabajo y acabarás en la calle”. Co to?",
+  "explanation": "Krok za krokiem.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pendiente resbaladiza"
+      },
+      {
+        "id": "opt-b",
+        "text": "hombre de paja"
+      },
+      {
+        "id": "opt-c",
+        "text": "ataque personal"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

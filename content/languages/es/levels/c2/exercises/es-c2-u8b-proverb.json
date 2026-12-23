@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-proverb",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 540,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 36,
+    "phase": "structure"
+  },
+  "prompt": "No por mucho madrugar ___.",
+  "explanation": "Przysłowie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "amanece más temprano"
+      },
+      {
+        "id": "opt-b",
+        "text": "se duerme mejor"
+      },
+      {
+        "id": "opt-c",
+        "text": "llega antes el tren"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

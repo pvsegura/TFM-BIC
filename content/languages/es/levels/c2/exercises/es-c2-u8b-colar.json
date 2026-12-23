@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-colar",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Se la han colado otra vez. Co się stało?",
+  "explanation": "Potocznie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Znowu dał się nabrać."
+      },
+      {
+        "id": "opt-b",
+        "text": "Znowu stał w kolejce."
+      },
+      {
+        "id": "opt-c",
+        "text": "Znowu się przeziębił."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

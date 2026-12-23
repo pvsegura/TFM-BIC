@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-listen-carlos",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co naprawdę powiedział Carlos?",
+  "explanation": "Noventa euros.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że to dużo pieniędzy"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że zdrowie żony go nie obchodzi"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że magnesy są szkodliwe"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

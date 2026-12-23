@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u8b-gap-calm",
+  "lessonId": "es-c2-unit-8-fallacies",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 8,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij odpowiedzi: según, no he dicho, opciones.",
+  "explanation": "Trzy spokojne zdania.",
+  "configuration": {
+    "text": "¿___ quién? ___ eso. Hay más ___.",
+    "gaps": [
+      {
+        "accepted": ["Según"]
+      },
+      {
+        "accepted": ["No he dicho"]
+      },
+      {
+        "accepted": ["opciones"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
