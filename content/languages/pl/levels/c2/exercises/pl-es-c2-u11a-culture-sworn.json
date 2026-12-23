@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-culture-sworn",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 27,
+    "phase": "culture"
+  },
+  "prompt": "¿Quién traduce documentos oficiales en Polonia?",
+  "explanation": "Przysięga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El tłumacz przysięgły"
+      },
+      {
+        "id": "opt-b",
+        "text": "Cualquier vecino"
+      },
+      {
+        "id": "opt-c",
+        "text": "El médico de familia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-tense",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Me duele», dijo ayer. → Wczoraj powiedział, że go ___.",
+  "explanation": "Respeta sus palabras.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "boli"
+      },
+      {
+        "id": "opt-b",
+        "text": "bolałoby"
+      },
+      {
+        "id": "opt-c",
+        "text": "zaboli"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

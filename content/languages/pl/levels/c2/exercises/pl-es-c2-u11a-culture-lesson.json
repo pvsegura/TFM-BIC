@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-culture-lesson",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "Lectura: ¿qué descubre Lucía?",
+  "explanation": "Ściszałam.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que siempre ha suavizado a su padre"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que no sabe polaco"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que su padre finge"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

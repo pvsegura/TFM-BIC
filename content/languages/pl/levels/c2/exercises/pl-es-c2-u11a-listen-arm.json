@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-listen-arm",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué menciona Lucía el brazo roto?",
+  "explanation": "Tyle że…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para mostrar que su padre minimiza el dolor"
+      },
+      {
+        "id": "opt-b",
+        "text": "Para pedir otra cita"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque se lo rompió ayer"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

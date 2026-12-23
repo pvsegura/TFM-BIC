@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-gap-cases",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Completa con él en el caso correcto: go, mu.",
+  "explanation": "Dos verbos, dos casos.",
+  "configuration": {
+    "text": "Boli ___ żołądek i jest ___ niedobrze.",
+    "gaps": [
+      {
+        "accepted": ["go"]
+      },
+      {
+        "accepted": ["mu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

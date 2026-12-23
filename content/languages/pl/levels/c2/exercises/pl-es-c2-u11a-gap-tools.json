@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-gap-tools",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: skrócie, dosłownie, siebie.",
+  "explanation": "Tres herramientas.",
+  "configuration": {
+    "text": "W ___: jest zdrowy. ___ powiedział „jak koń”. A to już mówię od ___: niech odpocznie.",
+    "gaps": [
+      {
+        "accepted": ["skrócie"]
+      },
+      {
+        "accepted": ["Dosłownie"]
+      },
+      {
+        "accepted": ["siebie"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

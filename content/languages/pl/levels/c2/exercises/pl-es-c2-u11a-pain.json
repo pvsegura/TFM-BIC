@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-pain",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Es un dolor como de aguja. ¿Qué verbo eliges?",
+  "explanation": "Igła.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "kłuje"
+      },
+      {
+        "id": "opt-b",
+        "text": "piecze"
+      },
+      {
+        "id": "opt-c",
+        "text": "uciska"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

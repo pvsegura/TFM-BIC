@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-tortilla",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Cómo explicas «sobremesa»?",
+  "explanation": "Nie ma jednego słowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "To coś w rodzaju długiej rozmowy przy stole po jedzeniu."
+      },
+      {
+        "id": "opt-b",
+        "text": "To taki obrus na stół."
+      },
+      {
+        "id": "opt-c",
+        "text": "Tego się nie da powiedzieć."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

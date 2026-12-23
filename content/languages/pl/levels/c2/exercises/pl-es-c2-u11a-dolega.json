@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-dolega",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 120,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 12,
+    "phase": "structure"
+  },
+  "prompt": "Co ___ dolega?",
+  "explanation": "Dativo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "pani"
+      },
+      {
+        "id": "opt-b",
+        "text": "panią"
+      },
+      {
+        "id": "opt-c",
+        "text": "pan"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

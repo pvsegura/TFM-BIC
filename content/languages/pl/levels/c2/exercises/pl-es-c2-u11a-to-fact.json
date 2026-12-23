@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-to-fact",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 230,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 29,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Transmite en polaco con Mówi, że (tu padre): «Me duele la cabeza».",
+  "explanation": "Acusativo.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Mówi, że boli go głowa.",
+      "Mówi, że go boli głowa.",
+      "Mówi, że głowa go boli."
+    ],
+    "caseSensitive": false
+  }
+}

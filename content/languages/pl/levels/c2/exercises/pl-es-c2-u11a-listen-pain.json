@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-listen-pain",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde y desde cuándo le duele?",
+  "explanation": "Od wczoraj…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "En el lado derecho, desde anoche"
+      },
+      {
+        "id": "opt-b",
+        "text": "En el pecho, desde hace una semana"
+      },
+      {
+        "id": "opt-c",
+        "text": "En el brazo, desde hoy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

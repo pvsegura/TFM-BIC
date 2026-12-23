@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-listen-stop",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué frena el médico a Lucía?",
+  "explanation": "Dużo dłużej.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque ha resumido demasiado"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque habla muy alto"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque usa palabras españolas"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

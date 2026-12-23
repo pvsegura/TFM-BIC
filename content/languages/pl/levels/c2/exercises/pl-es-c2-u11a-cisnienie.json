@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u11a-cisnienie",
+  "lessonId": "pl-es-c2-unit-11-mediation",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Qué trata un lek na ciśnienie?",
+  "explanation": "Przyciskać.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La tensión arterial"
+      },
+      {
+        "id": "opt-b",
+        "text": "La ansiedad"
+      },
+      {
+        "id": "opt-c",
+        "text": "La digestión"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
