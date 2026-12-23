@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-listen-report",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué le reprocha pani Nowicka al borrador?",
+  "explanation": "To raport.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que no se oye a quien escribe"
+      },
+      {
+        "id": "opt-b",
+        "text": "Que tiene faltas"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que es demasiado corto"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

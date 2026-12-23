@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-domiar",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Spóźniłam się, a na domiar złego ___.",
+  "explanation": "Va a peor.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "zgubiłam klucze"
+      },
+      {
+        "id": "opt-b",
+        "text": "dostałam kwiaty"
+      },
+      {
+        "id": "opt-c",
+        "text": "świeciło słońce"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

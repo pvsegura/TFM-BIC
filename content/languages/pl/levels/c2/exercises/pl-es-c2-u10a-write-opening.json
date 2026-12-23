@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-write-opening",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 360,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 36,
+    "phase": "express",
+    "lines": 8
+  },
+  "prompt": "Convierte esta frase de informe en el arranque de un felieton en polaco: „Korzystanie z telefonów w komunikacji miejskiej bywa uciążliwe”. Escena, persona concreta, tu presencia y un guiño.",
+  "explanation": "Comprueba: ningún sustantivo abstracto en la primera frase.",
+  "configuration": {
+    "modelAnswer": "Cały tramwaj numer siedem wie już, że pani Tereska w czwartek ma operację kolana. Wie motorniczy, wiem ja i wie pan z Radomia, który jechał tylko dwa przystanki. Pani Tereska rozmawia na głośniku, więc znamy też opinię jej siostry, która, nawiasem mówiąc, wolałaby innego lekarza. Ja też.",
+    "checklist": ["escena", "voz", "humor"],
+    "minWords": 35,
+    "maxWords": 100
+  }
+}

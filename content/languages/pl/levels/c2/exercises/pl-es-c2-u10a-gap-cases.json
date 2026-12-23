@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-gap-cases",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Declina człowiek (dos formas distintas).",
+  "explanation": "Acusativo y dativo.",
+  "configuration": {
+    "text": "Taka pogoda męczy ___. ___ się wtedy nic nie chce.",
+    "gaps": [
+      {
+        "accepted": ["człowieka"]
+      },
+      {
+        "accepted": ["Człowiekowi"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

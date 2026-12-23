@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-czlowiek",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "Lucía: „Człowiek się wczoraj ___”.",
+  "explanation": "¿Qué género manda?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "namęczył"
+      },
+      {
+        "id": "opt-b",
+        "text": "namęczyła"
+      },
+      {
+        "id": "opt-c",
+        "text": "namęczyło"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-listen-where",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿dónde descubrió Lucía las bolsas?",
+  "explanation": "U babci.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Bajo el fregadero de Zofia"
+      },
+      {
+        "id": "opt-b",
+        "text": "En la escuela"
+      },
+      {
+        "id": "opt-c",
+        "text": "En el sótano"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

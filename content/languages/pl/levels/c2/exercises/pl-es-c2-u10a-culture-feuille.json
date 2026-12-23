@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-culture-feuille",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 26,
+    "phase": "culture"
+  },
+  "prompt": "¿De qué palabra francesa procede felieton?",
+  "explanation": "Papel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De la que significa hoja"
+      },
+      {
+        "id": "opt-b",
+        "text": "De la que significa risa"
+      },
+      {
+        "id": "opt-c",
+        "text": "De la que significa hijo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

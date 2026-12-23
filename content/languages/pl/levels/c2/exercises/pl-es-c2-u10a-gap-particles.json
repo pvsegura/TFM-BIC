@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-gap-particles",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Completa: nawiasem, domiar, nuż.",
+  "explanation": "Tres partículas.",
+  "configuration": {
+    "text": "Szef, ___ mówiąc, znów się spóźnił, na ___ złego bez kluczy. Czekaliśmy: a ___ przyjdzie.",
+    "gaps": [
+      {
+        "accepted": ["nawiasem"]
+      },
+      {
+        "accepted": ["domiar"]
+      },
+      {
+        "accepted": ["nuż"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

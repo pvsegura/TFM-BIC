@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-oko",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Napisał to z przymrużeniem oka. ¿Cómo hay que leerlo?",
+  "explanation": "Un párpado.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Como una broma"
+      },
+      {
+        "id": "opt-b",
+        "text": "Con gafas"
+      },
+      {
+        "id": "opt-c",
+        "text": "Como una amenaza"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

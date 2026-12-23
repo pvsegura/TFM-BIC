@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u10a-listen-title",
+  "lessonId": "pl-es-c2-unit-10-column",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 10,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿de quién es la frase que da título al texto?",
+  "explanation": "Dziecko…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "De la abuela"
+      },
+      {
+        "id": "opt-b",
+        "text": "De Asia"
+      },
+      {
+        "id": "opt-c",
+        "text": "De la profesora"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
