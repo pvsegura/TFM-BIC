@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-gap-report",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 600,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 42,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: sobre, personó, procedió.",
+  "explanation": "Protokół.",
+  "configuration": {
+    "text": "___ las 9:15 horas se ___ una patrulla y se ___ a abrir la puerta.",
+    "gaps": [
+      {
+        "accepted": ["Sobre"]
+      },
+      {
+        "accepted": ["personó"]
+      },
+      {
+        "accepted": ["procedió"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

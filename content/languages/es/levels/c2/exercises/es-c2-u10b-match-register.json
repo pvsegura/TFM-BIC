@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-match-register",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "matching",
+  "status": "draft",
+  "order": 590,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 41,
+    "phase": "structure"
+  },
+  "prompt": "Połącz zdanie z rejestrem.",
+  "explanation": "Pięć głosów.",
+  "configuration": {
+    "pairs": [
+      {
+        "left": "Flipas: el perro se me comió la tarta.",
+        "right": "rozmowa ze znajomym"
+      },
+      {
+        "left": "El animal ingirió el alimento en su totalidad.",
+        "right": "protokół"
+      },
+      {
+        "left": "Un perro devora la tarta nupcial en plena boda.",
+        "right": "nagłówek"
+      },
+      {
+        "left": "Había una vez un perro que soñaba con merengue.",
+        "right": "bajka"
+      }
+    ]
+  }
+}

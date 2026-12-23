@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-to-colloquial",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 650,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 65,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Na potoczne, z se me i escapar: Perdí el control del perro.",
+  "explanation": "Podmiotem jest pies.",
+  "configuration": {
+    "acceptedAnswers": ["Se me escapó el perro.", "El perro se me escapó."],
+    "caseSensitive": false
+  }
+}

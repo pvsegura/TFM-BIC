@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-listen-box",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 440,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 10,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: na co „no tiene casilla” notatka?",
+  "explanation": "Formularz.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na urażoną godność Carlosa"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na godzinę zdarzenia"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na nazwisko świadka"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

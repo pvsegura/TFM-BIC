@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-gap-story",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 610,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 43,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: érase, echó.",
+  "explanation": "Bajka.",
+  "configuration": {
+    "text": "___ una vez un queso muy redondo que un día ___ a rodar.",
+    "gaps": [
+      {
+        "accepted": ["Érase"]
+      },
+      {
+        "accepted": ["echó"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

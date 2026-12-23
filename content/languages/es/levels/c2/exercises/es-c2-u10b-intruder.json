@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-intruder",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 580,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 40,
+    "phase": "structure"
+  },
+  "prompt": "Które słowo nie pasuje? „La patrulla se personó en el lugar y habló con el chaval”.",
+  "explanation": "Obcy świat.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "chaval"
+      },
+      {
+        "id": "opt-b",
+        "text": "patrulla"
+      },
+      {
+        "id": "opt-c",
+        "text": "lugar"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

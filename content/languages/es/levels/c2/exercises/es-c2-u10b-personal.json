@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-personal",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 500,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 20,
+    "phase": "connect"
+  },
+  "prompt": "Sin daños personales. Co to znaczy?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Nikt nie został ranny."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nikt się nie obraził."
+      },
+      {
+        "id": "opt-c",
+        "text": "Nie zginęły rzeczy osobiste."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

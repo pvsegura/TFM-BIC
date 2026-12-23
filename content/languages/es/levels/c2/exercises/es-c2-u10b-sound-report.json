@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-sound-report",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 690,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 48,
+    "phase": "sound"
+  },
+  "prompt": "Jaka melodia pasuje do protokołu?",
+  "explanation": "Bez emocji.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Równa, z opadającymi końcami grup"
+      },
+      {
+        "id": "opt-b",
+        "text": "Skacząca, z długimi samogłoskami"
+      },
+      {
+        "id": "opt-c",
+        "text": "Kołysząca, z powtórzeniami"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

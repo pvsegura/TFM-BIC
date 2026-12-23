@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-proceder",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 510,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 33,
+    "phase": "structure"
+  },
+  "prompt": "Se procedió ___ la zona.",
+  "explanation": "Czasownik i jego przyimek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "a cortar"
+      },
+      {
+        "id": "opt-b",
+        "text": "de cortar"
+      },
+      {
+        "id": "opt-c",
+        "text": "cortando"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

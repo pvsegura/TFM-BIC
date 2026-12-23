@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-listen-damage",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 430,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 9,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co naprawdę ucierpiało?",
+  "explanation": "Panadería.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Markiza piekarni"
+      },
+      {
+        "id": "opt-b",
+        "text": "Samochód policji"
+      },
+      {
+        "id": "opt-c",
+        "text": "Noga szwagra"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

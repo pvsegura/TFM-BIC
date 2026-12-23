@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-manifestar",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 480,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 18,
+    "phase": "connect"
+  },
+  "prompt": "La vecina manifiesta que no oyó nada. Co robi?",
+  "explanation": "W protokole.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Oświadcza"
+      },
+      {
+        "id": "opt-b",
+        "text": "Demonstruje na ulicy"
+      },
+      {
+        "id": "opt-c",
+        "text": "Zaprzecza faktom"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

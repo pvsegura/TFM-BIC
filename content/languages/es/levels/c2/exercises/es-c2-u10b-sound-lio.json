@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-sound-lio",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 700,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 49,
+    "phase": "sound"
+  },
+  "prompt": "Którą samogłoskę przeciąga się w La que se lió?",
+  "explanation": "Akcent.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Końcowe ó"
+      },
+      {
+        "id": "opt-b",
+        "text": "Pierwsze a"
+      },
+      {
+        "id": "opt-c",
+        "text": "e w que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

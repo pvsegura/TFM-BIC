@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-apology",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 570,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 39,
+    "phase": "structure"
+  },
+  "prompt": "Które przeprosiny przyjmie sąsiadka?",
+  "explanation": "Kto to zrobił?",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Te he manchado la pared y mañana la pinto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Se ha producido una mancha en su pared."
+      },
+      {
+        "id": "opt-c",
+        "text": "Las paredes, ya se sabe, se manchan."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u10b-to-agent",
+  "lessonId": "es-c2-unit-10-registers",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 670,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 10,
+    "number": 67,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Ujawnij sprawcę (yo, pretérito perfecto, do przyjaciela, tu): Se ha roto el jarrón.",
+  "explanation": "Bez se.",
+  "configuration": {
+    "acceptedAnswers": ["He roto el jarrón.", "He roto tu jarrón.", "Yo he roto el jarrón."],
+    "caseSensitive": false
+  }
+}
