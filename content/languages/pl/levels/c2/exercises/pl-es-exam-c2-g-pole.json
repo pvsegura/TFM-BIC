@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-pole",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14250,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). En Cracovia te dicen «Chodźmy na pole». ¿Adónde vais?",
+  "explanation": "En Varsovia, na dwór.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Afuera, a la calle."
+      },
+      {
+        "id": "opt-b",
+        "text": "A un campo de cultivo."
+      },
+      {
+        "id": "opt-c",
+        "text": "A un partido."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

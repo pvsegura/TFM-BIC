@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-gap-data",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 14320,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 87,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). Completa: wynosi, stanowią, o.",
+  "explanation": "Cifra, parte del todo, diferencia.",
+  "configuration": {
+    "text": "Średnia ___ trzy sztuki. Kobiety ___ większość. Liczba wzrosła ___ pięć, do dziesięciu.",
+    "gaps": [
+      {
+        "accepted": ["wynosi"]
+      },
+      {
+        "accepted": ["stanowią"]
+      },
+      {
+        "accepted": ["o"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

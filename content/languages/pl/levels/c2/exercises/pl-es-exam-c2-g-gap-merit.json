@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-gap-merit",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 14330,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 88,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). Completa en el caso correcto: uwaga, polecenie.",
+  "explanation": "Acusativo tras na; genitivo tras godny.",
+  "configuration": {
+    "text": "Ta książka zasługuje na ___. To debiut godny ___.",
+    "gaps": [
+      {
+        "accepted": ["uwagę"]
+      },
+      {
+        "accepted": ["polecenia"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

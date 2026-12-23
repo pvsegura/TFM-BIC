@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-register",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 90,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). ¿Qué frase encaja en una nota de servicio?",
+  "explanation": "Escala de verbos.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "O godz. 23.00 patrol udał się na miejsce zdarzenia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Koło jedenastej przyjechały gliny."
+      },
+      {
+        "id": "opt-c",
+        "text": "Dawno, dawno temu był sobie dzielny patrol."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r3-delays",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 65,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 3: ¿cuánto subieron los retrasos?",
+  "explanation": "Resta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Cinco puntos porcentuales."
+      },
+      {
+        "id": "opt-b",
+        "text": "Un cinco por ciento."
+      },
+      {
+        "id": "opt-c",
+        "text": "Quince puntos porcentuales."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

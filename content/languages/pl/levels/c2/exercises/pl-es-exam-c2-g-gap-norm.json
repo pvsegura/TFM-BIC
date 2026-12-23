@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-gap-norm",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 14270,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 82,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). Completa en la norma cuidada: ta (acusativo), el infinitivo de «wezmę», deadline (instrumental).",
+  "explanation": "Tres pruebas de norma.",
+  "configuration": {
+    "text": "Daj mi ___ książkę, muszę ją ___ do domu przed ___.",
+    "gaps": [
+      {
+        "accepted": ["tę"]
+      },
+      {
+        "accepted": ["wziąć"]
+      },
+      {
+        "accepted": ["deadline'em", "deadline’em"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

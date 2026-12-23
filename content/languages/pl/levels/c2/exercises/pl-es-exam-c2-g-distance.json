@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-distance",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14310,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 86,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). ¿Quién duda más de la olla?",
+  "explanation": "Tres distancias.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Garnek rzekomo leczy."
+      },
+      {
+        "id": "opt-b",
+        "text": "Garnek podobno leczy."
+      },
+      {
+        "id": "opt-c",
+        "text": "Garnek leczy."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

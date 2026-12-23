@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r1-flowers",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14030,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 58,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 1: ¿qué da a entender «Przynajmniej pachną»?",
+  "explanation": "Nie pachniały niczym.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que el regalo se queda corto."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que el perfume es maravilloso."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que prefiere otras flores."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

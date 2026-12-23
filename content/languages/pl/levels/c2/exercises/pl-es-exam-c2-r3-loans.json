@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r3-loans",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14090,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 64,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 3: ¿cómo cambió el número de préstamos?",
+  "explanation": "Compara 640 y 320.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Se duplicó."
+      },
+      {
+        "id": "opt-b",
+        "text": "Cayó a la mitad."
+      },
+      {
+        "id": "opt-c",
+        "text": "Creció un 50 %."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

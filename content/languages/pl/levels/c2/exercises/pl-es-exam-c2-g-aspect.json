@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-aspect",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14280,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). — Zdałaś egzamin? — Zdawałam. ¿Qué entiendes?",
+  "explanation": "Proceso sin meta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que se presentó, pero no aprobó."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que aprobó con nota."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no fue al examen."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

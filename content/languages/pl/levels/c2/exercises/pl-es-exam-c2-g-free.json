@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-g-free",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 76,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 3 (gramática y estilo). ¿Qué frase es mowa pozornie zależna?",
+  "explanation": "Tercera persona con tu, jutro.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Spojrzała na zegarek. Co ona tu robi? Jutro wyjeżdża."
+      },
+      {
+        "id": "opt-b",
+        "text": "Pomyślała: „Jutro wyjeżdżam”."
+      },
+      {
+        "id": "opt-c",
+        "text": "Postanowiła, że nazajutrz wyjedzie."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

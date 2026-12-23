@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r2-punctual",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14060,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 61,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 2: ¿qué les reprocha el autor a los puntuales?",
+  "explanation": "Patrzy na drzwi.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Que mientras esperan juzgan a los demás."
+      },
+      {
+        "id": "opt-b",
+        "text": "Que siempre llegan sudando."
+      },
+      {
+        "id": "opt-c",
+        "text": "Que no llevan reloj."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

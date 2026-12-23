@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r1-narrator",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 57,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 1: ¿cuánto sabe el narrador?",
+  "explanation": "Dziewięć miesięcy później…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Conoce los pensamientos de ambos y el futuro."
+      },
+      {
+        "id": "opt-b",
+        "text": "Solo lo que se ve desde la calle."
+      },
+      {
+        "id": "opt-c",
+        "text": "Lo mismo que Renata."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

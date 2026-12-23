@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r1-voice",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 56,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 1: ¿de quién son las palabras «Siłownia!»?",
+  "explanation": "Sin comillas.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Son un pensamiento de Renata dentro de la narración."
+      },
+      {
+        "id": "opt-b",
+        "text": "Son la opinión del autor de un artículo."
+      },
+      {
+        "id": "opt-c",
+        "text": "Son un grito de pan Julian."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

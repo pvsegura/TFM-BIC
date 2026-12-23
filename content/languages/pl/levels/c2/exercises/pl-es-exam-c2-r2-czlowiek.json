@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r2-czlowiek",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14050,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 60,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 2: ¿quién es el «człowiek» de la primera frase?",
+  "explanation": "Máscara.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El propio autor, escondido en una generalización."
+      },
+      {
+        "id": "opt-b",
+        "text": "El fontanero."
+      },
+      {
+        "id": "opt-c",
+        "text": "Un conocido concreto."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

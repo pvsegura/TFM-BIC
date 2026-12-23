@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-exam-c2-r3-fallacy",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 14110,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 66,
+    "phase": "review"
+  },
+  "prompt": "Examen C2 · Parte 1 (lectura). Texto 3: ¿qué error comete el miembro de la junta?",
+  "explanation": "A więc…",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Toma lo que ocurrió después por una consecuencia."
+      },
+      {
+        "id": "opt-b",
+        "text": "Ataca personalmente a la coordinadora."
+      },
+      {
+        "id": "opt-c",
+        "text": "Cita a un experto falso."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
