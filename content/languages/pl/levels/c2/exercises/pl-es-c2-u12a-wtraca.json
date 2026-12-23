@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-wtraca",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "¿Quién wtrąca algo?",
+  "explanation": "Meter en medio.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Quien lo dice en medio de lo que cuenta otro"
+      },
+      {
+        "id": "opt-b",
+        "text": "Quien habla el primero"
+      },
+      {
+        "id": "opt-c",
+        "text": "Quien se calla"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

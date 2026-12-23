@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-listen-problem",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿cuál es el problema?",
+  "explanation": "Dwanaście minut.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tiene demasiadas grabaciones"
+      },
+      {
+        "id": "opt-b",
+        "text": "Nadie quiso hablar"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ha perdido la grabadora"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

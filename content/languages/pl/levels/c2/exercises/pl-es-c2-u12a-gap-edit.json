@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-gap-edit",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Completa: zgodę, nagrania, scenariusza.",
+  "explanation": "Mesa de montaje.",
+  "configuration": {
+    "text": "Najpierw poproś o ___. Potem przesłuchaj ___ i trzymaj się ___.",
+    "gaps": [
+      {
+        "accepted": ["zgodę"]
+      },
+      {
+        "accepted": ["nagrania"]
+      },
+      {
+        "accepted": ["scenariusza"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

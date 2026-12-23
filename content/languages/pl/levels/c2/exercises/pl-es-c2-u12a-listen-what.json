@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-listen-what",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 1,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿qué prepara Lucía?",
+  "explanation": "Głosy z klatki.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Un documental sonoro sobre su edificio"
+      },
+      {
+        "id": "opt-b",
+        "text": "Una guía de Varsovia"
+      },
+      {
+        "id": "opt-c",
+        "text": "Una obra de teatro"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

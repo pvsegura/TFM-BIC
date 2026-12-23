@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-sound-room",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "¿Para qué se graba un minuto de escalera vacía?",
+  "explanation": "Fondo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Para unir cortes sin que se noten huecos"
+      },
+      {
+        "id": "opt-b",
+        "text": "Para probar la pila"
+      },
+      {
+        "id": "opt-c",
+        "text": "Para alargar el episodio"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-sound-narrator",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 290,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 23,
+    "phase": "sound"
+  },
+  "prompt": "¿Cómo se lee la narración de un documental?",
+  "explanation": "Sin competir.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Con calma, como a una sola persona"
+      },
+      {
+        "id": "opt-b",
+        "text": "A gritos, como en un mitin"
+      },
+      {
+        "id": "opt-c",
+        "text": "Lo más deprisa posible"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

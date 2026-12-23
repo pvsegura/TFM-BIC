@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-write-script",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 35,
+    "phase": "express",
+    "lines": 16
+  },
+  "prompt": "Escribe en polaco el guion de los dos primeros minutos de tu documental: un sonido, dos voces de mundos distintos (edad, región o registro), tres frases breves de narración y una pregunta que retenga. Marca DŹWIĘK, GŁOS, NARRATORKA.",
+  "explanation": "Comprueba: escena y no introducción, voces distintas, w miarę jak o w miarę + genitivo.",
+  "configuration": {
+    "modelAnswer": "DŹWIĘK: skrzypienie schodów, dyszenie. // GŁOS (pan Zbyszek): Trzeci stopień od góry, proszę uważać. On skrzypi od wojny, ale nas przeżyje. // NARRATORKA: Pan Zbyszek mieszka tu siedemdziesiąt osiem lat. Czyli całe życie i jeszcze trochę. // GŁOS (Kuba): Ja to jestem nowy, no nie, bo dopiero osiem. Siema, pani Zosiu! // DŹWIĘK: trzaśnięcie drzwi, radio, ktoś smaży cebulę. // NARRATORKA: W miarę jak wchodzę wyżej, pachnie coraz bardziej niedzielą. Na każdym piętrze ktoś mówi mi „proszę wejść”. // GŁOS (Zofia): Tylko niech pani nie nagrywa bałaganu. // NARRATORKA: Bałaganu nie ma. Są dwa nakrycia. A mieszka tu jedna osoba.",
+    "checklist": ["sonido y escena", "voces distintas", "narración"],
+    "minWords": 70,
+    "maxWords": 190
+  }
+}

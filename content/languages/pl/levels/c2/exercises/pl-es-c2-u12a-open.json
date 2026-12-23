@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-open",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "¿Qué comienzo engancha más?",
+  "explanation": "Sonido, no introducción.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Skrzypią schody. „Trzeci stopień od góry, proszę uważać”."
+      },
+      {
+        "id": "opt-b",
+        "text": "Dzień dobry, w tym odcinku opowiem o domu."
+      },
+      {
+        "id": "opt-c",
+        "text": "Historia kamienicy jest długa i złożona."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

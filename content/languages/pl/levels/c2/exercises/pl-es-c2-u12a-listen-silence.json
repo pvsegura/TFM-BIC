@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-u12a-listen-silence",
+  "lessonId": "pl-es-c2-unit-12-project",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Diálogo: ¿por qué defiende Asia el silencio?",
+  "explanation": "Siedem sekund.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Porque dice más que las palabras"
+      },
+      {
+        "id": "opt-b",
+        "text": "Porque la grabación es mala"
+      },
+      {
+        "id": "opt-c",
+        "text": "Porque ahorra tiempo"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}
