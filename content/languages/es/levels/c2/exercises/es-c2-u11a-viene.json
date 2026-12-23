@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-viene",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 140,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 14,
+    "phase": "structure"
+  },
+  "prompt": "Ha hablado diez minutos, pero ___ decir que está cansado.",
+  "explanation": "Streszczenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "viene a"
+      },
+      {
+        "id": "opt-b",
+        "text": "va de"
+      },
+      {
+        "id": "opt-c",
+        "text": "llega en"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

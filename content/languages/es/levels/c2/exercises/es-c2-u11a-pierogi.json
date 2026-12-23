@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-pierogi",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 180,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 18,
+    "phase": "structure"
+  },
+  "prompt": "Jak przekazać „ruskie”?",
+  "explanation": "No hay una palabra exacta.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Son algo así como raviolis de patata y queso."
+      },
+      {
+        "id": "opt-b",
+        "text": "Son rusos."
+      },
+      {
+        "id": "opt-c",
+        "text": "Es una comida que no existe."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

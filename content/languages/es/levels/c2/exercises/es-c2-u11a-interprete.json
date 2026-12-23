@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-interprete",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 100,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 10,
+    "phase": "connect"
+  },
+  "prompt": "Mi hermana hizo de intérprete en la boda. Co robiła?",
+  "explanation": "Ustnie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Tłumaczyła rozmowy"
+      },
+      {
+        "id": "opt-b",
+        "text": "Śpiewała"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przepisywała zaproszenia"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

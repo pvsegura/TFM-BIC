@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-frutos",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 80,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 8,
+    "phase": "connect"
+  },
+  "prompt": "Es alérgico a los frutos secos. Czego nie podasz?",
+  "explanation": "Fałszywy przyjaciel.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Orzechów"
+      },
+      {
+        "id": "opt-b",
+        "text": "Rodzynek"
+      },
+      {
+        "id": "opt-c",
+        "text": "Suszonych śliwek"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

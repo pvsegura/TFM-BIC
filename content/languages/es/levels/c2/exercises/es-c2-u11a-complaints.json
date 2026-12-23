@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-complaints",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 160,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 16,
+    "phase": "structure"
+  },
+  "prompt": "Siempre se queja: ___ la comida, que si el precio.",
+  "explanation": "Wyliczanka.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "que si"
+      },
+      {
+        "id": "opt-b",
+        "text": "si es"
+      },
+      {
+        "id": "opt-c",
+        "text": "que por"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

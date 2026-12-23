@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-quesi",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 13,
+    "phase": "structure"
+  },
+  "prompt": "«Boli?» → El médico pregunta ___ le duele.",
+  "explanation": "Potoczne podwójne wejście.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "que si"
+      },
+      {
+        "id": "opt-b",
+        "text": "si que"
+      },
+      {
+        "id": "opt-c",
+        "text": "que cuando si"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

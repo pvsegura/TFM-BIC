@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-listen-literal",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 40,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 4,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co Ola przekazuje słowo w słowo?",
+  "explanation": "Un momento.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Informację o alergii"
+      },
+      {
+        "id": "opt-b",
+        "text": "Opinię o zupie"
+      },
+      {
+        "id": "opt-c",
+        "text": "Żart o słowniku"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

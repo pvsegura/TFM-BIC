@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-sound-look",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 300,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 24,
+    "phase": "sound"
+  },
+  "prompt": "Na kogo patrzy mediator, mówiąc?",
+  "explanation": "Niech rozmawiają ze sobą.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Na osobę, do której mówi"
+      },
+      {
+        "id": "opt-b",
+        "text": "Na podłogę"
+      },
+      {
+        "id": "opt-c",
+        "text": "Na osobę, którą tłumaczy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

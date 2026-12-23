@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-listen-no",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 30,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 3,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co naprawdę znaczyła odmowa cioci?",
+  "explanation": "La primera vez.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Że gospodyni ma nalegać"
+      },
+      {
+        "id": "opt-b",
+        "text": "Że zupa jej nie smakuje"
+      },
+      {
+        "id": "opt-c",
+        "text": "Że się śpieszy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

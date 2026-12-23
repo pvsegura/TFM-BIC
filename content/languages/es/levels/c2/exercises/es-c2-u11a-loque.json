@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-loque",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 150,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 15,
+    "phase": "structure"
+  },
+  "prompt": "___ quiere decir es que le da vergüenza.",
+  "explanation": "Intencja.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Lo que"
+      },
+      {
+        "id": "opt-b",
+        "text": "El que"
+      },
+      {
+        "id": "opt-c",
+        "text": "Que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

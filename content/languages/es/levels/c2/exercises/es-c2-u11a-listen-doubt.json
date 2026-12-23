@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-listen-doubt",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 20,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 2,
+    "phase": "perceive"
+  },
+  "prompt": "Dialog: co wzbudza podejrzenie Amparo?",
+  "explanation": "Un rato largo.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Ciocia mówiła dużo dłużej niż Ola"
+      },
+      {
+        "id": "opt-b",
+        "text": "Ola się zaczerwieniła"
+      },
+      {
+        "id": "opt-c",
+        "text": "Ciocia nie tknęła zupy"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

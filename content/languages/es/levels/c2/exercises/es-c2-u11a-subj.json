@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-subj",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 11,
+    "phase": "structure"
+  },
+  "prompt": "«Siadaj!» → Mi abuela dice que te ___.",
+  "explanation": "Polecenie.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "sientes"
+      },
+      {
+        "id": "opt-b",
+        "text": "sientas"
+      },
+      {
+        "id": "opt-c",
+        "text": "sentarás"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

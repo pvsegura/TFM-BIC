@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-write-relay",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "open-writing",
+  "status": "draft",
+  "order": 350,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 35,
+    "phase": "express",
+    "lines": 10
+  },
+  "prompt": "Wujek mówi po polsku do hiszpańskiego gospodarza: „Pokój ładny, nie powiem, ale kran kapie całą noc, oka nie zmrużyłem. Niech pan to dziś naprawi, bo inaczej się wyprowadzam. A, i żona ma astmę, więc żadnych psów”. Przekaż to po hiszpańsku tak, by gospodarz naprawił kran i nikt się nie obraził.",
+  "explanation": "Sprawdź: astma i termin wiernie, ton złagodzony, wiadomo, kto mówi.",
+  "configuration": {
+    "modelAnswer": "Mi tío dice que la habitación le parece muy bonita. Hay un problema con el grifo: gotea y no ha podido dormir en toda la noche. Pide que se lo arreglen hoy mismo; si no es posible, tendrán que buscar otro sitio, y se lo digo tal cual porque habla en serio. Otra cosa importante: su mujer tiene asma, así que en la habitación no puede entrar ningún perro. Y esto ya lo digo yo: con el grifo arreglado, le aseguro que será el huésped más simpático de la casa.",
+    "checklist": ["wierność faktów", "ton", "głosy"],
+    "minWords": 50,
+    "maxWords": 130
+  }
+}

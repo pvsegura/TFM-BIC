@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-gap-tools",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 200,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 20,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij: rasgos, cual, así.",
+  "explanation": "Trzy narzędzia.",
+  "configuration": {
+    "text": "A grandes ___, está de acuerdo. Lo de la fecha te lo digo tal ___. Es algo ___ como un sí.",
+    "gaps": [
+      {
+        "accepted": ["rasgos"]
+      },
+      {
+        "accepted": ["cual"]
+      },
+      {
+        "accepted": ["así"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

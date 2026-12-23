@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-huesos",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 90,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 9,
+    "phase": "connect"
+  },
+  "prompt": "Estás en los huesos. Co radzi babcia?",
+  "explanation": "Waga.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Zjedz coś!"
+      },
+      {
+        "id": "opt-b",
+        "text": "Idź do ortopedy!"
+      },
+      {
+        "id": "opt-c",
+        "text": "Przestań kłamać!"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

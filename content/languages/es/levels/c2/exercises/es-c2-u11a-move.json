@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-move",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 170,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 17,
+    "phase": "structure"
+  },
+  "prompt": "Szef Polaka: „Nie podpiszę tego bez prawnika”. Co robisz?",
+  "explanation": "Umowa i odmowa.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Przekazuję wiernie"
+      },
+      {
+        "id": "opt-b",
+        "text": "Łagodzę: dice que quizá"
+      },
+      {
+        "id": "opt-c",
+        "text": "Pomijam, bo to niezręczne"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

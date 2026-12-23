@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-to-question",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 240,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 30,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przekaż z Pregunta que si (usted, vivir, aquí): „Mieszka pani tutaj?”",
+  "explanation": "Bez znaku zapytania.",
+  "configuration": {
+    "acceptedAnswers": [
+      "Pregunta que si vive aquí.",
+      "Pregunta que si vive usted aquí.",
+      "Pregunta que si usted vive aquí."
+    ],
+    "caseSensitive": false
+  }
+}

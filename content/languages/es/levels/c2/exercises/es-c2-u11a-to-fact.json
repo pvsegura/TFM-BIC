@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-to-fact",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 250,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 31,
+    "phase": "transform",
+    "lines": 1
+  },
+  "prompt": "Przekaż wiernie z Dice que (tener, fiebre, desde ayer): „Mam gorączkę od wczoraj”.",
+  "explanation": "Trzecia osoba.",
+  "configuration": {
+    "acceptedAnswers": ["Dice que tiene fiebre desde ayer."],
+    "caseSensitive": false
+  }
+}

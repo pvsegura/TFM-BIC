@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-u11a-gap-commands",
+  "lessonId": "es-c2-unit-11-mediation",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 210,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 11,
+    "number": 21,
+    "phase": "structure"
+  },
+  "prompt": "Uzupełnij formami: esperar (usted), tener (él).",
+  "explanation": "Prośba i fakt.",
+  "configuration": {
+    "text": "Dice que ___ usted un momento, que él ___ una llamada.",
+    "gaps": [
+      {
+        "accepted": ["espere"]
+      },
+      {
+        "accepted": ["tiene"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
