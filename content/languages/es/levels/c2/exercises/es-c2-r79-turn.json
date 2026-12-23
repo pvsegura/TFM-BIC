@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r79-turn",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1080,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 80,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: palabra, turno, terminar.",
+  "explanation": "Ruch głosu.",
+  "configuration": {
+    "text": "Pido la ___. Si me permite ___… Cedo el ___ a mi compañero.",
+    "gaps": [
+      {
+        "accepted": ["palabra"]
+      },
+      {
+        "accepted": ["terminar"]
+      },
+      {
+        "accepted": ["turno"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

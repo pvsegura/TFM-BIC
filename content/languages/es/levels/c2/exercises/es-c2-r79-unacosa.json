@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r79-unacosa",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1060,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 78,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Una cosa es que te ___ y otra que te crea.",
+  "explanation": "Myśl na wadze.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "escuche"
+      },
+      {
+        "id": "opt-b",
+        "text": "escucha"
+      },
+      {
+        "id": "opt-c",
+        "text": "escuchará"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

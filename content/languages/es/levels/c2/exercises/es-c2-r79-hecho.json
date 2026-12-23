@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r79-hecho",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1110,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 83,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Das por hecho ___ me gusta el café.",
+  "explanation": "Uwaga na zbędny przyimek.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "que"
+      },
+      {
+        "id": "opt-b",
+        "text": "de que"
+      },
+      {
+        "id": "opt-c",
+        "text": "en que"
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

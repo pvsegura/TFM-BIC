@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r79-parts",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "ordering",
+  "status": "draft",
+  "order": 1020,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 74,
+    "phase": "review",
+    "lines": 1
+  },
+  "prompt": "Powtórka 7–9. Ułóż części przemówienia.",
+  "explanation": "Od zaciekawienia do wzruszenia.",
+  "configuration": {
+    "items": ["exordio", "narración", "argumentación", "peroración"],
+    "joiner": " "
+  }
+}

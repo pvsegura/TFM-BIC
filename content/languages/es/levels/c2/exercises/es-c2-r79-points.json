@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r79-points",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 1120,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 84,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Z 20 % na 30 %. Co napiszesz w raporcie?",
+  "explanation": "Dwie różne miary.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Sube diez puntos."
+      },
+      {
+        "id": "opt-b",
+        "text": "Sube un 10 %."
+      },
+      {
+        "id": "opt-c",
+        "text": "Sube un 30 %."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

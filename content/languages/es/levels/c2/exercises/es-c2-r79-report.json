@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "es-c2-r79-report",
+  "lessonId": "es-c2-unit-9-book-review",
+  "languageId": "es",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 1130,
+  "instructionLanguage": "pl",
+  "book": {
+    "unit": 9,
+    "number": 85,
+    "phase": "review"
+  },
+  "prompt": "Powtórka 7–9. Uzupełnij: asciende, se desprende, procede.",
+  "explanation": "Dane, wniosek, zalecenie.",
+  "configuration": {
+    "text": "El gasto ___ a 90 euros. De ello ___ que es barato. ___ mantenerlo.",
+    "gaps": [
+      {
+        "accepted": ["asciende"]
+      },
+      {
+        "accepted": ["se desprende"]
+      },
+      {
+        "accepted": ["Procede"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
