@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r1012-tense",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "text-answer",
+  "status": "draft",
+  "order": 10000,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 46,
+    "phase": "review",
+    "lines": 1
+  },
+  "prompt": "Repaso 10–12. Pasa al polaco: Dijo que le dolía la rodilla. (él; Powiedział, że boli)",
+  "explanation": "El tiempo no retrocede y la persona va en acusativo.",
+  "configuration": {
+    "acceptedAnswers": ["Powiedział, że boli go kolano.", "Powiedział, że go boli kolano."],
+    "caseSensitive": false
+  }
+}

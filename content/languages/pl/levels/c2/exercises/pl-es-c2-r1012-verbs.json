@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r1012-verbs",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10080,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 54,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa: ucina, przyznaje, żartuje.",
+  "explanation": "¿Cómo se dijo?",
+  "configuration": {
+    "text": "— To ja — ___ cicho. — Koniec dyskusji — ___ matka. — No to dostanę awans — ___ on.",
+    "gaps": [
+      {
+        "accepted": ["przyznaje"]
+      },
+      {
+        "accepted": ["ucina"]
+      },
+      {
+        "accepted": ["żartuje"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

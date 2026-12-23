@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r1012-glosses",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 10020,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 48,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa: rodzaju, skrócie, znaczy.",
+  "explanation": "Tres herramientas de intérprete.",
+  "configuration": {
+    "text": "To coś w ___ zimnej zupy. W ___: smakowało mu. To ___, że wróci.",
+    "gaps": [
+      {
+        "accepted": ["rodzaju"]
+      },
+      {
+        "accepted": ["skrócie"]
+      },
+      {
+        "accepted": ["znaczy"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r1012-faithful",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "multiple-choice",
+  "status": "draft",
+  "order": 10010,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 47,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Tu padre dice al médico que es alérgico a la penicilina. ¿Cómo lo transmites?",
+  "explanation": "Aquí no se suaviza.",
+  "configuration": {
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Jest uczulony na penicylinę."
+      },
+      {
+        "id": "opt-b",
+        "text": "Nie przepada za penicyliną."
+      },
+      {
+        "id": "opt-c",
+        "text": "W skrócie: woli zioła."
+      }
+    ],
+    "correctOptionId": "opt-a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-c2-r1012-official",
+  "lessonId": "pl-es-c2-unit-12-exam",
+  "languageId": "pl",
+  "levelId": "c2",
+  "type": "gap-fill",
+  "status": "draft",
+  "order": 9960,
+  "instructionLanguage": "es",
+  "book": {
+    "unit": 12,
+    "number": 42,
+    "phase": "review"
+  },
+  "prompt": "Repaso 10–12. Completa en genitivo: kradzież, zakup.",
+  "explanation": "Doszło do; dokonano.",
+  "configuration": {
+    "text": "Doszło do ___ roweru. Dokonano ___ zamka.",
+    "gaps": [
+      {
+        "accepted": ["kradzieży"]
+      },
+      {
+        "accepted": ["zakupu"]
+      }
+    ],
+    "caseSensitive": false
+  }
+}
