@@ -28,8 +28,9 @@ if (only === undefined) {
     }),
   );
   const pages = Object.assign({}, ...parts.map((part) => part.pages));
+  const faqs = Object.assign({}, ...parts.map((part) => part.faqs));
   const { guides } = parts[0];
-  writeFileSync(path.join(web, "dist/prerendered.json"), JSON.stringify({ pages, guides }));
+  writeFileSync(path.join(web, "dist/prerendered.json"), JSON.stringify({ pages, guides, faqs }));
   console.log(`Prerendered ${Object.keys(pages).length} pages.`);
 } else {
   const fixed = JSON.parse(readFileSync(path.join(web, "prerender-paths.json"), "utf8"));
@@ -38,11 +39,11 @@ if (only === undefined) {
     only === "" ? !others.some((p) => isPrefixed(pagePath, p)) : isPrefixed(pagePath, only);
   // The app reads its course from the address when its modules load.
   globalThis.location = { pathname: only === "" ? "/" : only, search: "", hash: "" };
-  const { guidePages, renderPage } = await import(bundle);
+  const { guidePages, pageFaqs, renderPage } = await import(bundle);
   const guides = guidePages();
   const pages = {};
   for (const pagePath of [...fixed, ...guides.map((guide) => guide.path)].filter(mine)) {
     pages[pagePath] = await renderPage(pagePath);
   }
-  process.stdout.write(JSON.stringify({ pages, guides }));
+  process.stdout.write(JSON.stringify({ pages, guides, faqs: pageFaqs() }));
 }

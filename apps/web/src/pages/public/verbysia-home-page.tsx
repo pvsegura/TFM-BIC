@@ -7,6 +7,7 @@ import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { useCurrentUser } from "../../hooks/use-current-user.js";
 import { formatPrice, m } from "../../i18n/index.js";
 import { fetchProducts } from "../../services/commerce-api.js";
+import { GuideLinks } from "./guide-links.js";
 import { PhasesGrid } from "./phases-grid.js";
 import { Card, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
 
@@ -130,6 +131,8 @@ export function VerbysiaHomePage() {
       <Section id="home-courses" title={t.coursesTitle}>
         <CourseLevels />
       </Section>
+
+      <GuideLinks />
 
       <Section id="home-faq" title={m.marketing.faq.title}>
         <dl className="space-y-4">

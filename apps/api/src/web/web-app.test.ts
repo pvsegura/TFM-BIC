@@ -300,6 +300,7 @@ describe("prerendered pages", () => {
     writeFileSync(
       path.join(dir, "prerendered.json"),
       JSON.stringify({
+        faqs: { "/faq": [{ question: "Ile?", answer: "Tyle." }] },
         pages: { "/faq": "<h1>FAQ</h1>", "/poradnik/x": "<h1>Guide X</h1>" },
         guides: [
           {
@@ -318,6 +319,10 @@ describe("prerendered pages", () => {
     const get = (url: string) => web.inject({ method: "GET", url, headers: NAVIGATION });
 
     expect((await get("/faq")).body).toContain('<div id="root"><h1>FAQ</h1></div>');
+    expect((await get("/faq")).body).toContain('"@type":"FAQPage"');
+    const llms = await get("/llms.txt");
+    expect(llms.headers["content-type"]).toBe("text/plain; charset=utf-8");
+    expect(llms.body).toContain("- [X](https://www.verbysia.com/poradnik/x): About X");
     const guide = await get("/poradnik/x");
     expect(guide.statusCode).toBe(200);
     expect(guide.body).toContain("<title>X | Verbysia</title>");

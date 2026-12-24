@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 
 import {
+  buildLlmsTxt,
   buildSitemap,
   classifySpaPath,
   guideSeoPages,
@@ -160,6 +161,28 @@ describe("the page's content", () => {
     ) as string[];
 
     expect([...paths].sort()).toEqual(SEO_PAGES.map((p) => p.path).sort());
+  });
+});
+
+describe("answers for AI assistants and search engines", () => {
+  it("repeats the page's questions as FAQPage data, only when it has some", () => {
+    const faq = [{ question: "Ile to kosztuje?", answer: "0 zł </script>" }];
+    const blocks = jsonLdBlocks(seoHeadTags({ ...page("/faq"), faq }));
+
+    expect(blocks[0]).toMatchObject({
+      "@type": "FAQPage",
+      mainEntity: [{ name: "Ile to kosztuje?", acceptedAnswer: { text: "0 zł </script>" } }],
+    });
+    expect(seoHeadTags(page("/faq"))).not.toContain("FAQPage");
+  });
+
+  it("lists every page but the chooser once in llms.txt, legal pages last", () => {
+    const text = buildLlmsTxt();
+    for (const p of SEO_PAGES.filter((p) => p.path !== "/")) {
+      expect(text.split(`](https://www.verbysia.com${p.path})`), p.path).toHaveLength(2);
+    }
+    expect(text.indexOf("## Optional")).toBeLessThan(text.indexOf("/regulamin)"));
+    expect(text.indexOf("/kurs-a1)")).toBeLessThan(text.indexOf("## Optional"));
   });
 });
 

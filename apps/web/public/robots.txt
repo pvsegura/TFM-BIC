@@ -1,33 +1,10 @@
-# Verbysia. Public pages (home, method, course, challenge, pricing, FAQ) may be crawled; signed-in
-# areas and pages reached through e-mailed tokens are not useful to a search engine.
+# Verbysia. Every page may be crawled: the ones that are not for search engines (the student's own
+# pages, the study sections) say so themselves with a noindex tag, which a crawler can only read if
+# it may open the page. Only addresses that carry an e-mailed token are closed.
 User-agent: *
 Allow: /
-Disallow: /dashboard
-Disallow: /profile
-Disallow: /settings
-Disallow: /progress
-Disallow: /achievements
-Disallow: /teacher
-Disallow: /admin
-Disallow: /learn/lessons
-Disallow: /learn/exercises
-Disallow: /learn/vocabulary
-Disallow: /learn/phonetics
-Disallow: /learn/videos
-Disallow: /learn/memory
-Disallow: /learn/coach
-Disallow: /learn/verbs
-Disallow: /es/aprender/lessons
-Disallow: /es/aprender/exercises
-Disallow: /es/aprender/vocabulary
-Disallow: /es/aprender/phonetics
-Disallow: /es/aprender/videos
-Disallow: /es/aprender/memory
-Disallow: /es/aprender/coach
-Disallow: /es/aprender/verbs
 Disallow: /verify-email
 Disallow: /reset-password
 Disallow: /newsletter/
-Disallow: /account-deleted
 
 Sitemap: https://www.verbysia.com/sitemap.xml

@@ -1,30 +1,12 @@
-import { useEffect } from "react";
-
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { m } from "../../i18n/index.js";
 import { PageHero } from "./public-parts.js";
 
 const t = m.marketing.faq;
 
-/** FAQ with schema.org FAQPage structured data (the same answers, verbatim). */
+/** The server adds the same answers to the page's head as FAQPage data (src/prerender.tsx). */
 export function FaqPage() {
   useDocumentMeta(t.metaTitle, t.metaDescription);
-
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.type = "application/ld+json";
-    script.textContent = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: t.items.map((item) => ({
-        "@type": "Question",
-        name: item.q,
-        acceptedAnswer: { "@type": "Answer", text: item.a },
-      })),
-    });
-    document.head.append(script);
-    return () => script.remove();
-  }, []);
 
   return (
     <div>

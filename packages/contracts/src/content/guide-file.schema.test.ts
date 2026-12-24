@@ -33,6 +33,7 @@ const file = (guides: unknown[]) => ({
     faq: "f",
     related: "r",
     all: "a",
+    updated: "u",
     ctaTitle: "t",
     ctaText: "t",
     ctaPrimary: "p",

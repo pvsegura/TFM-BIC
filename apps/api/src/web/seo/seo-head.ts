@@ -54,7 +54,7 @@ function courseSchema(
     url: absolute(page.path),
     inLanguage: course.inLanguage,
     teaches: course.teaches,
-    educationalLevel: "A1",
+    educationalLevel: page.levels ?? [],
     provider: ORGANIZATION,
     // Both courses have a free part and are sold in full; the prices live in the database.
     isAccessibleForFree: false,
@@ -66,7 +66,11 @@ function structuredData(page: SeoPage): unknown[] {
   const items: unknown[] = [];
   if (page.schema === "home") {
     items.push(
-      { "@context": "https://schema.org", ...ORGANIZATION },
+      {
+        "@context": "https://schema.org",
+        ...ORGANIZATION,
+        description: page.description,
+      },
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
@@ -80,16 +84,16 @@ function structuredData(page: SeoPage): unknown[] {
   } else if (page.schema === "course-es-for-pl") {
     items.push(
       courseSchema(page, {
-        name: "Hiszpański dla Polaków — kurs A1",
-        teaches: "Język hiszpański (A1)",
+        name: `Hiszpański dla Polaków — ${(page.levels ?? []).join(", ")}`,
+        teaches: "Język hiszpański",
         inLanguage: "pl",
       }),
     );
   } else if (page.schema === "course-pl-for-es") {
     items.push(
       courseSchema(page, {
-        name: "Polaco para hispanohablantes — curso A1",
-        teaches: "Lengua polaca (A1)",
+        name: `Polaco para hispanohablantes — ${(page.levels ?? []).join(", ")}`,
+        teaches: "Lengua polaca",
         inLanguage: "es",
       }),
     );
@@ -106,6 +110,18 @@ function structuredData(page: SeoPage): unknown[] {
       ...(page.updated ? { dateModified: page.updated } : {}),
       author: ORGANIZATION,
       publisher: ORGANIZATION,
+    });
+  }
+  if (page.faq && page.faq.length > 0) {
+    items.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      inLanguage: page.language,
+      mainEntity: page.faq.map(({ question, answer }) => ({
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
     });
   }
   if (page.breadcrumb) {
@@ -234,6 +250,30 @@ export function classifySpaPath(pathname: string): SpaPathKind {
     return SPANISH_SPA_SEGMENTS.has(pathname.split("/")[2] ?? "") ? "noindex" : "not-found";
   }
   return SPA_ROUTE_SEGMENTS.has(segment) ? "noindex" : "not-found";
+}
+
+/**
+ * /llms.txt (llmstxt.org): what the site is and its indexable pages, in Markdown, for AI
+ * assistants. The rarely needed pages (contact, legal) come last, as the format suggests.
+ */
+export function buildLlmsTxt(pages: readonly SeoPage[] = SEO_PAGES): string {
+  const link = (page: SeoPage) =>
+    `- [${page.title.replace(/ [|—] Verbysia$/, "")}](${absolute(page.path)}): ${page.description}`;
+  const main = pages.filter((page) => page.path !== "/" && page.sitemap.priority >= 0.5);
+  const optional = pages.filter((page) => page.sitemap.priority < 0.5);
+  const markets = (Object.keys(MARKET_HOME) as SeoLanguage[]).map((language) => {
+    const links = main.filter((page) => page.language === language).map(link);
+    return `## ${MARKET_HOME[language].name}\n\n${links.join("\n")}`;
+  });
+  return (
+    [
+      `# ${SITE_NAME}`,
+      `> ${pages.find((page) => page.path === "/")?.description ?? SITE_NAME}`,
+      "Online courses for self-study, without live teachers. The guides are free and need no account.",
+      ...markets,
+      `## Optional\n\n${optional.map(link).join("\n")}`,
+    ].join("\n\n") + "\n"
+  );
 }
 
 /** /sitemap.xml with hreflang alternates, built from the page list. */

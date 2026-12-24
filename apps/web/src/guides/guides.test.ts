@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 
+import { es } from "../i18n/es/index.js";
+import { pl } from "../i18n/pl/index.js";
 import { COURSES } from "../course/courses.js";
 import { routes } from "../router.js";
 import { GUIDE_FILES, guidePages, sectionsOf } from "./guides.js";
@@ -20,6 +22,15 @@ describe("the public guides (content/guides)", () => {
       expect(owned, file.basePath).toBe(true);
       expect(routePaths.has(file.basePath.slice(1))).toBe(true);
       expect(routePaths.has(`${file.basePath.slice(1)}/:slug`)).toBe(true);
+    }
+  });
+
+  it("are what the home pages and footers link to", () => {
+    const pages = new Set(guidePages().map((page) => page.path));
+    for (const { marketing } of [pl, es]) {
+      for (const to of [marketing.guides.allTo, ...marketing.guides.links.map((l) => l.to)]) {
+        expect(pages.has(to), to).toBe(true);
+      }
     }
   });
 

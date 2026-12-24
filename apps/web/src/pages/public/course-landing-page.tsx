@@ -1,6 +1,7 @@
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import type { CourseLanding } from "../../i18n/course-landings.js";
 import { POLISH_FOR_SPANISH_SPEAKERS } from "../../i18n/course-landings.js";
+import { GuideLinks } from "./guide-links.js";
 import { Card, CheckList, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
 import { learnPath } from "../../course/courses.js";
 
@@ -43,7 +44,7 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
       </Section>
 
       <Section id="landing-levels" title={landing.levelsTitle}>
-        <dl className="grid gap-3 sm:grid-cols-3">
+        <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {landing.levels.map((level) => (
             <Card key={level.level}>
               <dt className="font-display text-2xl font-bold">{level.level}</dt>
@@ -56,6 +57,8 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
       <Section id="landing-audience" title={landing.audienceTitle}>
         <CheckList items={landing.audience} />
       </Section>
+
+      <GuideLinks />
 
       <Section id="landing-faq" title={landing.faqTitle}>
         <div className="space-y-3">

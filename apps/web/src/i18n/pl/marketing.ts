@@ -101,6 +101,20 @@ export const marketing = {
     groupTitle: "Napisz do nas",
     floatingLabel: "Napisz na WhatsApp",
   },
+  guides: {
+    title: "Darmowe poradniki do hiszpańskiego",
+    lead: "Gramatyka i zwroty wyjaśnione po polsku, z tabelami i przykładami. Bez konta.",
+    links: [
+      { to: "/poradnik/ser-czy-estar", label: "Ser czy estar?" },
+      { to: "/poradnik/czas-terazniejszy-hiszpanski", label: "Czas teraźniejszy (presente)" },
+      { to: "/poradnik/podstawowe-zwroty-po-hiszpansku", label: "Podstawowe zwroty" },
+      { to: "/poradnik/liczby-po-hiszpansku", label: "Liczby po hiszpańsku" },
+      { to: "/poradnik/wymowa-hiszpanska", label: "Wymowa hiszpańska" },
+      { to: "/poradnik/rodzajniki-hiszpanskie", label: "Rodzajniki: el, la, un, una" },
+    ],
+    all: "Zobacz wszystkie poradniki",
+    allTo: "/poradnik",
+  },
   home: {
     metaTitle: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     metaDescription:

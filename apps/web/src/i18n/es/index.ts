@@ -149,6 +149,20 @@ export const es: Messages = {
     fixFields: "Corrige los campos marcados.",
   },
   marketing: {
+    guides: {
+      title: "Guías gratuitas de polaco",
+      lead: "Gramática y frases explicadas en español, con tablas y ejemplos. Sin cuenta.",
+      links: [
+        { to: "/es/guia/es-dificil-el-polaco", label: "¿Es difícil aprender polaco?" },
+        { to: "/es/guia/casos-del-polaco", label: "Los siete casos del polaco" },
+        { to: "/es/guia/pronunciacion-polaca", label: "Pronunciación polaca" },
+        { to: "/es/guia/frases-basicas-en-polaco", label: "Frases básicas en polaco" },
+        { to: "/es/guia/numeros-en-polaco", label: "Los números en polaco" },
+        { to: "/es/guia/aspecto-verbal-polaco", label: "El aspecto verbal" },
+      ],
+      all: "Ver todas las guías",
+      allTo: "/es/guia",
+    },
     payments: {
       consentTitle: "Antes de ir al pago",
       consentTermsBefore: "Acepto el ",
@@ -591,7 +605,7 @@ export const es: Messages = {
       comingSoon: "Próximamente",
       comingSoonBody: "En preparación: todavía no se puede comprar.",
       premiumFeatures: [
-        "todo el curso de polaco disponible (hoy A1; A2 y B1 cuando se publiquen)",
+        "todo el curso de polaco disponible (niveles A1, A2, B1 y B2)",
         "el entrenador de memoria completo",
         "todos los ejercicios y grabaciones",
         "estadísticas y plan de repasos",

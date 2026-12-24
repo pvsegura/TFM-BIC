@@ -36,6 +36,10 @@ export interface SeoPage {
   /** The day the content was last revised (YYYY-MM-DD). */
   updated?: string;
   schema: SeoSchema;
+  /** The levels a course page covers (CEFR). */
+  levels?: readonly string[];
+  /** The questions and answers the page shows (FAQPage structured data). */
+  faq?: readonly { question: string; answer: string }[];
   /** True translations of this page, by language (hreflang). The page itself is added. */
   alternates?: Partial<Record<SeoLanguage, string>>;
   /** The page hreflang `x-default` points to, for visitors whose language has no version. */
@@ -72,6 +76,7 @@ export const SEO_PAGES: readonly SeoPage[] = [
     description:
       "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, kurs A1 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
     schema: "course-es-for-pl",
+    levels: ["A1", "A2"],
     sitemap: { priority: 1, changefreq: "weekly" },
   },
   {
@@ -92,6 +97,7 @@ export const SEO_PAGES: readonly SeoPage[] = [
       "Hiszpański A1 od podstaw metodą PUENTE: lekcje z wyjaśnieniami po polsku, ćwiczenia, trener pamięci i nagrania. Zacznij od darmowego wyzwania 7 dni.",
     breadcrumb: "Kurs A1",
     schema: "course-es-for-pl",
+    levels: ["A1"],
     sitemap: { priority: 0.8, changefreq: "monthly" },
   },
   {
@@ -179,8 +185,9 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "es",
     title: "Curso de polaco online desde cero, empieza gratis | Verbysia",
     description:
-      "Aprende polaco con explicaciones en español: empieza gratis con el reto de 7 días; curso A1 completo con 12 unidades, más de 1000 ejercicios, audio y examen.",
+      "Aprende polaco con explicaciones en español: niveles A1 a B2, más de 3900 ejercicios corregidos, audio y exámenes. Empieza gratis con el reto de 7 días.",
     schema: "course-pl-for-es",
+    levels: ["A1", "A2", "B1", "B2"],
     sitemap: { priority: 0.9, changefreq: "weekly" },
   },
   // Keep in step with the Spanish catalog (apps/web/src/i18n/es/index.ts, marketing.pricing/faq/contact).

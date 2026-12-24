@@ -41,7 +41,7 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   instruction: "es",
   metaTitle: "Curso de polaco online desde cero, empieza gratis | Verbysia",
   metaDescription:
-    "Aprende polaco con explicaciones en español: empieza gratis con el reto de 7 días; curso A1 completo con 12 unidades, más de 1000 ejercicios, audio y examen.",
+    "Aprende polaco con explicaciones en español: niveles A1 a B2, más de 3900 ejercicios corregidos, audio y exámenes. Empieza gratis con el reto de 7 días.",
   eyebrow: "Polaco para hispanohablantes",
   title: "Aprende polaco desde cero, con explicaciones en español",
   lead: "Un curso de polaco online, que empiezas gratis, pensado para quien habla español: cada regla se explica en español y comparándola con lo que ya conoces, con ejercicios corregidos al momento y audio de los diálogos. A tu ritmo, sin horarios ni profesor.",
@@ -52,10 +52,10 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   includes: [
     "Un reto de 7 días para arrancar: saludar, construir frases, preguntar, pedir en una cafetería, hablar de ti y tu primera conversación.",
     "El nivel A1 completo: 12 unidades con situaciones reales en Polonia, del hotel al tranvía de Cracovia, el tren a Varsovia, la farmacia o un fin de semana en Gdańsk.",
-    "Más de 1000 ejercicios corregidos al instante, con la respuesta correcta explicada, y repasos periódicos.",
-    "Un examen final de nivel A1 para comprobar lo que has aprendido.",
+    "Más de 3900 ejercicios corregidos al instante, con la respuesta correcta explicada, y repasos periódicos.",
+    "Un examen final en cada nivel para comprobar lo que has aprendido.",
     "Referencia gramatical y vocabulario por niveles, para consultar cuando lo necesites.",
-    "Niveles A2 y B1 en preparación, con lecciones nuevas cada semana.",
+    "Los niveles A2, B1 y B2 completos, con 12 unidades cada uno, para seguir después del A1.",
   ],
   hardPartsTitle: "Lo difícil del polaco, explicado para hispanohablantes",
   hardPartsLead:
@@ -80,9 +80,10 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   ],
   levelsTitle: "Niveles",
   levels: [
-    { level: "A1", status: "Disponible y gratuito: 12 unidades, repasos y examen final." },
-    { level: "A2", status: "En preparación: nuevas unidades cada semana." },
-    { level: "B1", status: "En preparación: primeras unidades publicadas." },
+    { level: "A1", status: "Desde cero: 12 unidades, repasos y examen final." },
+    { level: "A2", status: "Vida diaria, pasado y futuro: 12 unidades y examen final." },
+    { level: "B1", status: "Opinar, contar y argumentar: 12 unidades y examen final." },
+    { level: "B2", status: "Matices, registro y textos largos: 12 unidades y examen final." },
   ],
   audienceTitle: "¿Para quién es?",
   audience: [
@@ -96,7 +97,7 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
     {
       question: "¿El curso de polaco es gratis?",
       answer:
-        "Sí. Hoy todas las lecciones y ejercicios del curso de polaco para hispanohablantes son gratuitos. Solo necesitas una cuenta para guardar tu progreso.",
+        "Puedes empezar gratis: el reto de 7 días y las primeras lecciones no cuestan nada y solo necesitas una cuenta para guardar tu progreso. Los precios del curso completo están en la página de precios.",
     },
     {
       question: "¿Necesito saber algo de polaco para empezar?",
@@ -117,3 +118,5 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   finalTitle: "Empieza hoy con el reto de 7 días",
   finalLead: "Crea tu cuenta gratuita y empieza por el día 1: «Cześć! Dzień dobry».",
 };
+
+export const COURSE_LANDINGS: readonly CourseLanding[] = [POLISH_FOR_SPANISH_SPEAKERS];

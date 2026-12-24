@@ -68,6 +68,7 @@ export const guideFileSchema = z
       faq: plainText(60),
       related: plainText(60),
       all: plainText(60),
+      updated: plainText(30),
       ctaTitle: plainText(90),
       ctaText: plainText(400),
       ctaPrimary: plainText(60),
@@ -103,6 +104,11 @@ export type Guide = GuideFile["guides"][number];
  */
 export const prerenderedSiteSchema = z.strictObject({
   pages: z.record(z.string().startsWith("/"), z.string()),
+  /** The questions and answers each page shows, by path (FAQPage structured data). */
+  faqs: z.record(
+    z.string().startsWith("/"),
+    z.array(z.strictObject({ question: z.string(), answer: z.string() })),
+  ),
   guides: z.array(
     z.strictObject({
       path: sitePath,

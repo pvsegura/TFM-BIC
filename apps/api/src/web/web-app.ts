@@ -6,6 +6,7 @@ import { prerenderedSiteSchema, WEB_SECURITY_HEADERS } from "@verbysia/contracts
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 
 import {
+  buildLlmsTxt,
   buildSitemap,
   classifySpaPath,
   guideSeoPages,
@@ -77,7 +78,7 @@ function loadPrerendered(distDir: string) {
   const file = path.join(distDir, PRERENDERED_FILE);
   return existsSync(file)
     ? prerenderedSiteSchema.parse(JSON.parse(readFileSync(file, "utf8")))
-    : { pages: {}, guides: [] };
+    : { pages: {}, guides: [], faqs: {} };
 }
 
 /** Never served even if present: source maps, dotfiles and the prerendered pages' source. */
@@ -148,13 +149,24 @@ export function loadWebApp(distDir: string): WebApp {
     throw new Error("WEB_DIST_DIR index.html could not be loaded.");
   }
   const prerendered = loadPrerendered(distDir);
-  const seoPages = [...SEO_PAGES, ...guideSeoPages(prerendered.guides)];
+  const seoPages = [...SEO_PAGES, ...guideSeoPages(prerendered.guides)].map((page) => {
+    const faq = prerendered.faqs[page.path];
+    return faq ? { ...page, faq } : page;
+  });
   // SEO: the sitemap is built from the indexable page list, never taken from the build.
   files.set(
     "/sitemap.xml",
     webFile(
       Buffer.from(buildSitemap(seoPages)),
       "application/xml; charset=utf-8",
+      "public, max-age=3600",
+    ),
+  );
+  files.set(
+    "/llms.txt",
+    webFile(
+      Buffer.from(buildLlmsTxt(seoPages)),
+      "text/plain; charset=utf-8",
       "public, max-age=3600",
     ),
   );

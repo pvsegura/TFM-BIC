@@ -9,14 +9,22 @@ import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { NotFoundPage } from "../not-found-page.js";
 import { Card, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
 
-function GuideCard({ file, guide }: { file: GuideFile; guide: Guide }) {
+function GuideCard({
+  file,
+  guide,
+  heading: Heading = "h3",
+}: {
+  file: GuideFile;
+  guide: Guide;
+  heading?: "h2" | "h3";
+}) {
   return (
     <Card className="h-full">
-      <h3 className="font-display text-lg font-bold">
+      <Heading className="font-display text-lg font-bold">
         <Link to={`${file.basePath}/${guide.slug}`} className="hover:underline">
           {guide.title}
         </Link>
-      </h3>
+      </Heading>
       <p className="mt-2 text-sm text-primary/80 dark:text-surface/80">{guide.metaDescription}</p>
     </Card>
   );
@@ -44,7 +52,7 @@ export function GuideIndexPage() {
       <ul className="grid gap-4 pb-10 md:grid-cols-2">
         {file.guides.map((guide) => (
           <li key={guide.slug}>
-            <GuideCard file={file} guide={guide} />
+            <GuideCard file={file} guide={guide} heading="h2" />
           </li>
         ))}
       </ul>
@@ -56,7 +64,8 @@ export function GuideIndexPage() {
 function GuideArticle({ file, guide }: { file: GuideFile; guide: Guide }) {
   useDocumentMeta(guide.metaTitle, guide.metaDescription);
   const { labels } = file;
-  const { taught } = guideLanguages(file);
+  const { taught, instruction } = guideLanguages(file);
+  const updated = new Intl.DateTimeFormat(instruction, { dateStyle: "long", timeZone: "UTC" });
   const related = guide.related.flatMap((slug) => file.guides.filter((g) => g.slug === slug));
   return (
     <article className="pb-10">
@@ -67,6 +76,10 @@ function GuideArticle({ file, guide }: { file: GuideFile; guide: Guide }) {
         <h1 className="mt-4 max-w-3xl font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
           {guide.title}
         </h1>
+        <p className="mt-3 text-sm text-primary/70 dark:text-surface/70">
+          {labels.updated}:{" "}
+          <time dateTime={file.updated}>{updated.format(new Date(file.updated))}</time>
+        </p>
         {guide.intro.map((paragraph) => (
           <p key={paragraph} className="mt-4 max-w-3xl text-lg leading-relaxed">
             {paragraph}
