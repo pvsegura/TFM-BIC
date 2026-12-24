@@ -11,10 +11,19 @@
   "title": "Unidad 1A. Kto to opowiada? — las voces del narrador",
   "description": "Primera lección de C2: un club de lectura discute un cuento policíaco cuyo narrador oculta algo. Distingues tipos de narrador, oyes los pensamientos ajenos en la mowa pozornie zależna y descubres por qué el polaco, al contrario que el español, no retrasa los tiempos.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Kto zjadł sernik?" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Kto zjadł sernik?"
+    },
     {
       "type": "explanation",
       "text": "Octubre. En la biblioteca del barrio empieza un club de lectura. Esta semana toca un cuento breve: «Kto zjadł sernik?». Lucía sospecha del narrador. Primera escucha: ¿qué pistas da y quién es en realidad? Segunda: fíjate en las citas del cuento. ¿Son palabras del narrador o pensamientos de un personaje? ¿En qué tiempo están?"
+    },
+    {
+      "type": "image",
+      "asset": "c2-u1-cheesecake-pl.png",
+      "alt": "Un perro con migas en el hocico mira con cara de inocente; detrás, junto a un plato vacío, una mujer con las manos en las caderas mira con sospecha a un hombre que abre los brazos."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En el club de lectura" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En el club de lectura"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — TŁUMACZYĆ es traducir y explicar; TŁUMACZYĆ SIĘ, justificarse. BOHATER es héroe y también, sin más, personaje principal: un bohater puede ser un cobarde. CUDZYSŁÓW lleva dentro cudze słowo, «palabra ajena». PATRZEĆ Z GÓRY tiene un sentido literal y otro figurado, y en ese doble sentido se esconde la pista del cuento."
     },
-    { "type": "section", "phase": "structure", "title": "Quién mira, quién habla" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Quién mira, quién habla"
+    },
     {
       "type": "explanation",
       "text": "Hazle dos preguntas al texto: QUIÉN HABLA y CUÁNTO SABE. Narrator WSZECHWIEDZĄCY lo sabe todo, incluso lo que los personajes callan. Narrator PIERWSZOOSOBOWY dice ja y solo conoce lo suyo. Narrator-ŚWIADEK cuenta la historia de otro. Narrator NIEWIARYGODNY se equivoca o miente, y el lector ve más que él: Nigdy nie jem słodyczy. Drugi sernik był lepszy."
@@ -175,7 +192,11 @@
       "right": "Narrator zjadł sernik. Autor świetnie się bawi.",
       "explanation": "Autor, narrador y personaje son tres instancias distintas. Al hablar de un libro, no atribuyas al autor lo que dice su criatura."
     },
-    { "type": "section", "phase": "sound", "title": "Leer a dos voces" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Leer a dos voces"
+    },
     {
       "type": "explanation",
       "text": "Al leer en voz alta, cambia de color: el narrador, parejo y tranquilo; el personaje, más rápido y con su melodía. Pani Halina weszła do kuchni ↘ | Gdzie jest ten sernik? ↘ Ojo: las preguntas con gdzie, kto o co suelen BAJAR al final en polaco. PRZECIEŻ sube y protesta: [PSHE-chesh]. NO NIC se dice suspirando, con la voz en caída: [no ÑITS]."
@@ -196,7 +217,11 @@
         ["niewiarygodny narrator", "[ñe-via-ri-GOD-ni na-RRA-tor]", "sin prisa"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El cuento" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El cuento"
+    },
     {
       "type": "reading",
       "title": "Kto zjadł sernik? (opowiadanie)",
@@ -216,7 +241,11 @@
         "Muchas bibliotecas públicas polacas organizan un DKK, Dyskusyjny Klub Książki, abierto a los vecinos y gratuito. Con un nivel C2 es una de las mejores maneras de discutir en polaco sin que nadie te corrija las terminaciones."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: entra en una cabeza ajena" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: entra en una cabeza ajena"
+    },
     {
       "type": "mission",
       "title": "Escribe una escena a dos voces",
@@ -236,15 +265,30 @@
           "text": "Gdzie są te klucze?",
           "translation": "¿Dónde estaban esas llaves? (pensamiento)"
         },
-        { "text": "Jutro ich poszuka.", "translation": "Mañana las buscaría. (pensamiento)" },
-        { "text": "Przecież wczoraj tu stał!", "translation": "¡Si ayer estaba aquí!" },
-        { "text": "Niech kto inny sprząta!", "translation": "¡Que limpiara otro!" },
-        { "text": "niewiarygodny narrator", "translation": "narrador poco fiable" },
+        {
+          "text": "Jutro ich poszuka.",
+          "translation": "Mañana las buscaría. (pensamiento)"
+        },
+        {
+          "text": "Przecież wczoraj tu stał!",
+          "translation": "¡Si ayer estaba aquí!"
+        },
+        {
+          "text": "Niech kto inny sprząta!",
+          "translation": "¡Que limpiara otro!"
+        },
+        {
+          "text": "niewiarygodny narrator",
+          "translation": "narrador poco fiable"
+        },
         {
           "text": "Narrator wie więcej niż bohater.",
           "translation": "El narrador sabe más que el personaje."
         },
-        { "text": "No nic, trudno.", "translation": "Bueno, qué se le va a hacer." },
+        {
+          "text": "No nic, trudno.",
+          "translation": "Bueno, qué se le va a hacer."
+        },
         {
           "text": "Sprawiedliwości stało się zadość.",
           "translation": "Se hizo justicia."

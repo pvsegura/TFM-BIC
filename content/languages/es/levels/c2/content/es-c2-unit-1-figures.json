@@ -11,10 +11,19 @@
   "title": "Jednostka 1B. Un mar de dudas — figury stylistyczne",
   "description": "Ola pisze opowiadanie dla klubu czytelniczego i tonie w perłach, zwierciadłach i jedwabiu. Uczysz się budować porównania i metafory (un mar de dudas, un encanto de mujer), przesadzać po hiszpańsku i odróżniać żywy obraz od oklepanego.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Demasiadas perlas" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Demasiadas perlas"
+    },
     {
       "type": "explanation",
       "text": "Tydzień po odkryciu autorki „El sexto” Ola przynosi do klubu własny tekst. Czyta go profesor Vidal, Carlos i pani z szóstego, która pierwszy raz zabiera głos. Za pierwszym razem posłuchaj, co jest nie tak z tekstem Oli i kto ją ratuje. Za drugim wypisz wszystkie obrazy: które z nich już gdzieś słyszałeś, a które są nowe?"
+    },
+    {
+      "type": "image",
+      "asset": "c2-u1-sea.png",
+      "alt": "O zmierzchu młoda blondynka w płaszczu opiera się o balustradę nad szarym morzem, z kubkiem kawy i otwartym notesem; za nią mężczyzna spaceruje z małym psem."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El taller de Ola" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El taller de Ola"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — ME SUENA DE ALGO: skądś to znam. ESTAR HECHO + rzeczownik opisuje stan, do którego ktoś się doprowadził: está hecho un lío (ma mętlik), está hecho polvo (jest wykończony). UN POZO SIN FONDO bywa pochwałą (wiedza) albo skargą (wydatki). LUNA jest po hiszpańsku rodzaju żeńskiego, dlatego w poezji bywa królową, a nie królem."
     },
-    { "type": "section", "phase": "structure", "title": "Z czego zrobiony jest obraz" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Z czego zrobiony jest obraz"
+    },
     {
       "type": "explanation",
       "text": "SÍMIL porównuje jawnie: Roncaba como un motor. Parecía un motor. METÁFORA utożsamia: Aquel hombre era un motor. PERSONIFICACIÓN daje rzeczom ludzkie czasowniki: El mar roncaba. HIPÉRBOLE przesadza: Llevo siglos esperando. CUAL zamiast como jest książkowe i stoi bez rodzajnika: cual estatua. W zwykłej rozmowie brzmi żartobliwie."
@@ -172,7 +189,11 @@
       "right": "La ola de protestas creció y luego rompió sin fuerza.",
       "explanation": "Metafora pomieszana: fala nie gaśnie i nie zapuszcza korzeni. Jeśli zaczynasz od wody, zostań przy wodzie albo przestań w porę."
     },
-    { "type": "section", "phase": "sound", "title": "Dać obrazowi wybrzmieć" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Dać obrazowi wybrzmieć"
+    },
     {
       "type": "explanation",
       "text": "Obrazu nie wolno zagadać. Krótka pauza przed nim budzi ciekawość, a po nim daje czas, by go zobaczyć: El mar | roncaba ↘ | . Hiperbola działa odwrotnie: rozciągasz przesadzone słowo: Llevo SIIIGLOS esperando. W un encanto de mujer główny akcent pada na -can- i -jer: [un-en-KAN-to-de-mu-CHER]; de jest prawie niesłyszalne."
@@ -189,7 +210,11 @@
         ["cual estatua", "[kual-es-TA-tua]", "podniośle lub żartem"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La luz del rellano" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La luz del rellano"
+    },
     {
       "type": "reading",
       "title": "La luz del rellano (segunda versión de Ola)",
@@ -209,7 +234,11 @@
         "W XX wieku Ramón Gómez de la Serna wymyślił greguería, jednozdaniowy żart poetycki. Opisywał ją wzorem: humor plus metafora. Spróbuj sam, na przykład tak: El paraguas es un murciélago con trabajo fijo (Parasol to nietoperz na etacie)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: ani jednej perły" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: ani jednej perły"
+    },
     {
       "type": "mission",
       "title": "Opisz miejsce własnym obrazem",
@@ -225,13 +254,34 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Estoy hecha un mar de dudas.", "translation": "Tonę w wątpliwościach." },
-        { "text": "Es un encanto de mujer.", "translation": "To przeurocza kobieta." },
-        { "text": "El mar roncaba.", "translation": "Morze chrapało." },
-        { "text": "Llevo siglos esperando.", "translation": "Czekam od wieków." },
-        { "text": "Tengo un hambre de lobo.", "translation": "Jestem głodny jak wilk." },
-        { "text": "Está más claro que el agua.", "translation": "To jasne jak słońce." },
-        { "text": "Me suena de algo.", "translation": "Skądś to znam." },
+        {
+          "text": "Estoy hecha un mar de dudas.",
+          "translation": "Tonę w wątpliwościach."
+        },
+        {
+          "text": "Es un encanto de mujer.",
+          "translation": "To przeurocza kobieta."
+        },
+        {
+          "text": "El mar roncaba.",
+          "translation": "Morze chrapało."
+        },
+        {
+          "text": "Llevo siglos esperando.",
+          "translation": "Czekam od wieków."
+        },
+        {
+          "text": "Tengo un hambre de lobo.",
+          "translation": "Jestem głodny jak wilk."
+        },
+        {
+          "text": "Está más claro que el agua.",
+          "translation": "To jasne jak słońce."
+        },
+        {
+          "text": "Me suena de algo.",
+          "translation": "Skądś to znam."
+        },
         {
           "text": "Me trata como si fuera un niño.",
           "translation": "Traktuje mnie, jakbym był dzieckiem."

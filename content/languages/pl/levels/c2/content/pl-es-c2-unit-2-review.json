@@ -11,10 +11,19 @@
   "title": "Unidad 2A. Jeden z lepszych — reseñar una película con matices",
   "description": "El vecino del quinto sale cuatro segundos en una película y todo el edificio opina. Aprendes a graduar una valoración: jak na debiut, przydługi, nudnawy, jeden z lepszych frente a jeden z najlepszych, trąci myszką, tyle że y o tyle ciekawy, że…",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Cztery sekundy sławy" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Cztery sekundy sławy"
+    },
     {
       "type": "explanation",
       "text": "Pan Zbyszek ha trabajado de figurante en «Zajezdnia», una película policíaca rodada en el barrio. Los vecinos han ido juntos al estreno y Lucía tiene que escribir la reseña para el boletín de la comunidad. Primera escucha: ¿qué le ha parecido a cada uno? Segunda: anota las palabras que suavizan la crítica o rebajan el elogio."
+    },
+    {
+      "type": "image",
+      "asset": "c2-u2-umbrella-pl.png",
+      "alt": "En el vestíbulo de un cine antiguo, un señor mayor levanta orgulloso su paraguas negro; Lucía se ríe con una libreta en la mano, una chica se tapa la boca y un chico se rasca la cabeza."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Vocabulario de cine" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Vocabulario de cine"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — ZDJĘCIA son fotos y también la fotografía de una película y el rodaje: na zdjęciach, en el rodaje. SCENARIUSZ es guion, no escenario (SCENA). REŻYSER dirige una película; DYREKTOR, un colegio o una empresa. TRĄCIĆ MYSZKĄ es literalmente «oler a ratoncillo»: se dice de lo pasado de moda, a veces con cariño."
     },
-    { "type": "section", "phase": "structure", "title": "Graduar el elogio" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Graduar el elogio"
+    },
     {
       "type": "explanation",
       "text": "El polaco afina el adjetivo por dentro. El sufijo -AWY rebaja: nudny → nudnawy, długi → długawy, słodki → słodkawy. El prefijo PRZY- indica un exceso leve: przydługi, przyciężki, przykrótki. PRZE- sube al máximo: przepiękny, prześmieszny. El español necesita fuera lo que el polaco pone dentro: «un pelín», «algo», «-illo», «-ísimo»."
@@ -172,7 +189,11 @@
       "right": "Film jest o tyle ciekawy, że pokazuje miasto.",
       "explanation": "Para dar la razón, o tyle…, że. La pareja o tyle…, o ile significa «en la medida en que»: Pomogę o tyle, o ile zdołam."
     },
-    { "type": "section", "phase": "sound", "title": "El tono que salva una amistad" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "El tono que salva una amistad"
+    },
     {
       "type": "explanation",
       "text": "Una valoración con matices se apoya en las pausas. No… | środek jest nudnawy ↘ Ese NO no es negación, sino «bueno…», y alargado anuncia una crítica. En JEDEN Z LEPSZYCH la z se pega a la l: [YE-den zLEP-shij]. Practica también PRZYDŁUGI: la prz se convierte en [psh], sin vocal intermedia, y el acento cae en DŁU."
@@ -189,7 +210,11 @@
         ["Scena, jakich mało.", "[STSE-na YA-kij MA-uo]", "sc = s + ts"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La reseña de Lucía" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La reseña de Lucía"
+    },
     {
       "type": "reading",
       "title": "Zajezdnia: deszcz, tramwaj i jeden parasol",
@@ -209,7 +234,11 @@
         "Hay películas que se citan más que se ven. Las comedias de Stanisław Bareja, como „Miś”, se burlaban del absurdo de la Polonia comunista, y sus frases siguen apareciendo en conversaciones y titulares. Si no entiendes un chiste sobre una oficina, puede que venga de ahí."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: la reseña del boletín" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: la reseña del boletín"
+    },
     {
       "type": "mission",
       "title": "Puntúa sin números",
@@ -233,18 +262,30 @@
           "text": "Świetny film, tyle że przydługi.",
           "translation": "Una gran película, solo que algo larga."
         },
-        { "text": "Środek jest nudnawy.", "translation": "La parte central aburre un poco." },
+        {
+          "text": "Środek jest nudnawy.",
+          "translation": "La parte central aburre un poco."
+        },
         {
           "text": "To jeden z lepszych filmów roku.",
           "translation": "Es de las buenas películas del año."
         },
-        { "text": "Trąci myszką.", "translation": "Huele a naftalina." },
-        { "text": "Scena, jakich mało.", "translation": "Una escena como hay pocas." },
+        {
+          "text": "Trąci myszką.",
+          "translation": "Huele a naftalina."
+        },
+        {
+          "text": "Scena, jakich mało.",
+          "translation": "Una escena como hay pocas."
+        },
         {
           "text": "Jest o tyle ciekawy, że…",
           "translation": "Tiene de interesante que…"
         },
-        { "text": "Da się obejrzeć.", "translation": "Se deja ver." }
+        {
+          "text": "Da się obejrzeć.",
+          "translation": "Se deja ver."
+        }
       ],
       "canDo": [
         "graduar un adjetivo con -awy, przy- y prze-",

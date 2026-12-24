@@ -11,10 +11,19 @@
   "title": "Jednostka 3A. ¿Vos de dónde sos? — hiszpański znad La Platy",
   "description": "Do kamienicy wprowadza się Flor z Buenos Aires i nagle połowa słów Oli przestaje działać. Uczysz się rozumieć voseo (vos tenés, vení, decime), wymowę calle jako „kasze”, argentyńskie słowa codzienne i unikać czasownika, od którego Argentyńczycy się rumienią.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "La vecina nueva" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "La vecina nueva"
+    },
     {
       "type": "explanation",
       "text": "Na trzecie piętro wprowadziła się Florencia, dla przyjaciół Flor, graficzka z Buenos Aires. Ola i Carlos pomagają jej wnieść pudła. Za pierwszym razem posłuchaj, jakie dwa nieporozumienia się zdarzają. Za drugim wypisz czasowniki, których używa Flor, mówiąc do jednej osoby: czym różnią się od form, które znasz?"
+    },
+    {
+      "type": "image",
+      "asset": "c2-u3-mate.png",
+      "alt": "Podczas przeprowadzki kobieta z kręconymi włosami, siedząca na kartonie, podaje mate młodej blondynce, która krzywi się przy pierwszym łyku; w drzwiach mężczyzna mocuje się z kanapą."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Dos palabras para cada cosa" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Dos palabras para cada cosa"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy i spoza niej",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — CHE zwraca uwagę rozmówcy: hej, słuchaj. DALE to zgoda: dobra, jasne. RE wzmacnia: está re lindo, bardzo ładnie. LABURO pochodzi z włoskiego lavoro, bo miliony Argentyńczyków mają włoskich przodków. PIBE to chłopak. W Hiszpanii pollera to raczej sprzedawczyni drobiu, a remera wiosłuje, stąd pytanie Oli."
     },
-    { "type": "section", "phase": "structure", "title": "Vos: osobny system" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Vos: osobny system"
+    },
     {
       "type": "explanation",
       "text": "VOS zastępuje tú, a forma czasownika bierze się z vosotros bez i: habláis → hablás, tenéis → tenés. W -ir forma jest ta sama: vivís. Akcent zawsze na końcu, więc samogłoska w rdzeniu się nie zmienia: podés, querés, dormís. Ser jest wyjątkiem: vos SOS. Pozostałe czasy są takie jak przy tú: viniste, venías, vendrás."
@@ -171,7 +188,11 @@
       "right": "Decime, sentate, agarralo.",
       "explanation": "Akcent zostaje tam, gdzie był w decí, sentá, agarrá: [de-SI-me]. Po dodaniu zaimka jest to druga sylaba od końca, więc znak nie jest potrzebny."
     },
-    { "type": "section", "phase": "sound", "title": "La lluvia en la calle" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "La lluvia en la calle"
+    },
     {
       "type": "explanation",
       "text": "Ll oraz y brzmią w Buenos Aires jak miękkie „sz”, u części mówiących „ż”: calle [KA-sze], yo [szo], lluvia [SZU-wja]. C przed e, i oraz z to zawsze [s]: gracias [GRA-sjas]. S przed spółgłoską słabnie do lekkiego h: ¿cómo estás? [ko-moeh-TAS]. Melodia faluje szeroko, trochę jak włoska. Nie musisz jej naśladować: ucz się ją rozumieć."
@@ -188,7 +209,11 @@
         ["Está lloviendo.", "[eh-TA-szo-BJEN-do]", "s jak lekkie h"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Un mensaje de Flor" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Un mensaje de Flor"
+    },
     {
       "type": "reading",
       "title": "Audio transcrito para una amiga de Buenos Aires",
@@ -208,7 +233,11 @@
         "Jeśli chcesz oswoić się z vos, sięgnij po komiksy o Mafaldzie, których autorem jest Quino, albo po powieść „Gra w klasy” (Rayuela) Julia Cortázara. W obu bohaterowie mówią tak, jak mówi się w Buenos Aires."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: tłumacz między sąsiadami" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: tłumacz między sąsiadami"
+    },
     {
       "type": "mission",
       "title": "Przetłumacz z hiszpańskiego na hiszpański",
@@ -224,13 +253,34 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¿Vos de dónde sos?", "translation": "Skąd jesteś?" },
-        { "text": "Vení, sentate.", "translation": "Chodź, siadaj." },
-        { "text": "Decime qué querés.", "translation": "Powiedz mi, czego chcesz." },
-        { "text": "Voy con vos.", "translation": "Idę z tobą." },
-        { "text": "Está re lindo.", "translation": "Jest bardzo ładnie." },
-        { "text": "Dale, tomamos el colectivo.", "translation": "Dobra, jedziemy autobusem." },
-        { "text": "Hoy comí tarde.", "translation": "Dziś jadłem późno." },
+        {
+          "text": "¿Vos de dónde sos?",
+          "translation": "Skąd jesteś?"
+        },
+        {
+          "text": "Vení, sentate.",
+          "translation": "Chodź, siadaj."
+        },
+        {
+          "text": "Decime qué querés.",
+          "translation": "Powiedz mi, czego chcesz."
+        },
+        {
+          "text": "Voy con vos.",
+          "translation": "Idę z tobą."
+        },
+        {
+          "text": "Está re lindo.",
+          "translation": "Jest bardzo ładnie."
+        },
+        {
+          "text": "Dale, tomamos el colectivo.",
+          "translation": "Dobra, jedziemy autobusem."
+        },
+        {
+          "text": "Hoy comí tarde.",
+          "translation": "Dziś jadłem późno."
+        },
         {
           "text": "Con que me entiendas, ya está.",
           "translation": "Wystarczy, że mnie zrozumiesz."

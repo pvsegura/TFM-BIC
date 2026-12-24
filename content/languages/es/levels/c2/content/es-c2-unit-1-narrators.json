@@ -11,10 +11,19 @@
   "title": "Jednostka 1A. ¿Quién lo cuenta? — głosy narratora",
   "description": "Pierwsza lekcja C2: klub czytelniczy dostaje anonimowe opowiadanie, w którym sąsiedzi rozpoznają siebie. Uczysz się rozróżniać narratorów, słyszeć myśli postaci w estilo indirecto libre i samemu pisać zdania, w których nikt nie mówi „pomyślał”.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Un cuento sin firma" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Un cuento sin firma"
+    },
     {
       "type": "explanation",
       "text": "Październik. W bibliotece dzielnicowej rusza klub czytelniczy. Na pierwsze spotkanie ktoś podrzucił anonimowe opowiadanie „El sexto”, a Amparo coraz mniej się ono podoba. Za pierwszym razem posłuchaj, dlaczego. Za drugim zwróć uwagę na cytaty z opowiadania: czyje to myśli, narratora czy bohaterki, i po czym to poznajesz?"
+    },
+    {
+      "type": "image",
+      "asset": "c2-u1-club.png",
+      "alt": "Klub czytelniczy w bibliotece: oburzona kobieta stoi z plikiem kartek w ręku, mężczyzna się śmieje, młoda blondynka zasłania usta, a w kącie starsza pani uśmiecha się nad niebieskim zeszytem."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En el club de lectura" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En el club de lectura"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — PERSONAJE jest rodzaju męskiego, nawet gdy to kobieta: Amparo es un gran personaje. COTILLA ma jedną formę dla obu płci: un cotilla, una cotilla. CUENTO to opowiadanie, bajka i wymówka: No me vengas con cuentos. FALTARÍA MÁS ma dwa odcienie: oburzenie („też coś!”) albo serdeczną zgodę („ależ oczywiście!”); rozstrzyga ton."
     },
-    { "type": "section", "phase": "structure", "title": "Kto patrzy, kto mówi" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Kto patrzy, kto mówi"
+    },
     {
       "type": "explanation",
       "text": "Zadaj tekstowi dwa pytania: KTO MÓWI i ILE WIE. Narrador omnisciente wie wszystko, także to, co postaci ukrywają. Narrador testigo opowiada o cudzej historii i zna tylko to, co widział. Narrador protagonista mówi „yo” o sobie. Narrador no fiable myli się albo kłamie, a czytelnik widzi więcej niż on: Yo nunca bebo. La segunda botella me sentó peor."
@@ -176,7 +193,11 @@
       "right": "El personaje es una cotilla. El narrador se lo pasa en grande.",
       "explanation": "Autor, narrator i postać to trzy różne instancje. W dyskusji o książce nie przypisuj autorowi poglądów bohatera."
     },
-    { "type": "section", "phase": "sound", "title": "Czytać na dwa głosy" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Czytać na dwa głosy"
+    },
     {
       "type": "explanation",
       "text": "Czytając na głos, zmieniaj barwę: narrator mówi równo i spokojnie, postać szybciej i z własną melodią. Doña Amelia pegó la oreja a la pared ↘ | ¿Otra vez discutían los del cuarto? ↗ Nie rób przerwy na „pomyślała”, bo jej tam nie ma: zmianę głosu ma zdradzić sam ton. ¡Faltaría más! ma szczyt na -rí-: [fal-ta-RI-a-MAS]."
@@ -197,7 +218,11 @@
         ["¿Qué culpa tenía ella?", "[ke-KUL-pa-te-NI-a-E-ja]", "pytanie bez odpowiedzi"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El sexto" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El sexto"
+    },
     {
       "type": "reading",
       "title": "El sexto (cuento anónimo)",
@@ -217,7 +242,11 @@
         "W wielu hiszpańskich bibliotekach działają clubes de lectura: grupa czyta tę samą książkę i spotyka się, żeby o niej porozmawiać. Dla osoby na poziomie C2 to świetne ćwiczenie, i to zwykle bezpłatne."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: wejdź komuś do głowy" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: wejdź komuś do głowy"
+    },
     {
       "type": "mission",
       "title": "Napisz scenę na dwa głosy",
@@ -237,8 +266,14 @@
           "text": "¿Dónde habría dejado las llaves?",
           "translation": "Gdzież ona położyła te klucze?"
         },
-        { "text": "Mañana se iba.", "translation": "Jutro wyjeżdża (myśl postaci)." },
-        { "text": "¡Que limpiara otro!", "translation": "Niech kto inny sprząta!" },
+        {
+          "text": "Mañana se iba.",
+          "translation": "Jutro wyjeżdża (myśl postaci)."
+        },
+        {
+          "text": "¡Que limpiara otro!",
+          "translation": "Niech kto inny sprząta!"
+        },
         {
           "text": "Ella no espiaba, faltaría más.",
           "translation": "Ona nie szpiegowała, też coś."
@@ -255,7 +290,10 @@
           "text": "La voz del personaje se cuela.",
           "translation": "Wślizguje się głos postaci."
         },
-        { "text": "No me vengas con cuentos.", "translation": "Nie opowiadaj mi bajek." }
+        {
+          "text": "No me vengas con cuentos.",
+          "translation": "Nie opowiadaj mi bajek."
+        }
       ],
       "canDo": [
         "rozpoznać typ narratora i to, ile wie",

@@ -11,10 +11,19 @@
   "title": "Unidad 1B. Morze wątpliwości — las figuras retóricas",
   "description": "Marek escribe una canción para Agnieszka y una sola terminación casi le cuesta el matrimonio. Construyes comparaciones con el caso correcto (jak wariat / jak wariata), metáforas con genitivo e instrumental (morze wątpliwości, patrzeć wilkiem) y distingues una imagen viva de un tópico.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Piosenka dla Agnieszki" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Piosenka dla Agnieszki"
+    },
     {
       "type": "explanation",
       "text": "Marek y Agnieszka cumplen quince años de casados y él, que toca el saxofón, ha decidido escribirle una canción. Se la enseña a Lucía, Kasia y Tomek. Primera escucha: ¿qué dos problemas tiene la letra? Segunda: fíjate en las palabras que van después de jak. ¿En qué caso están y qué cambia si cambias la terminación?"
+    },
+    {
+      "type": "image",
+      "asset": "c2-u1-song-pl.png",
+      "alt": "De noche, en una cocina, un hombre con un saxofón en las rodillas lee avergonzado un papel arrugado; Lucía lo señala divertida, una chica se tapa la cara de risa y un chico pone los ojos en blanco."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En el taller de Marek" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En el taller de Marek"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — WERS es una línea del poema; WIERSZ, el poema entero, no el verso. ROCZNICA es de boda o de un suceso; el cumpleaños es URODZINY. SAMA JEDNA refuerza: ella sola, completamente sola. En NUDNY JAK FLAKI Z OLEJEM las flaki son callos: a muchos polacos les encantan en sopa, pero en el dicho son la imagen misma del aburrimiento."
     },
-    { "type": "section", "phase": "structure", "title": "De qué está hecha una imagen" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "De qué está hecha una imagen"
+    },
     {
       "type": "explanation",
       "text": "JAK compara, y la palabra que sigue va en el MISMO CASO que aquello con lo que se compara. Kocham cię jak wariat: el loco soy yo (sujeto, nominativo). Kocham cię jak wariata: el loco eres tú (objeto, acusativo). El español lo resuelve con la preposición a: como un loco / como a un loco. NICZYM es la versión literaria de jak y sigue la misma regla."
@@ -172,7 +189,11 @@
       "right": "Leje jak z cebra.",
       "explanation": "Las comparaciones fijas no se traducen palabra por palabra. Un ceber era un barreño de madera; hoy la palabra vive casi solo en esta frase."
     },
-    { "type": "section", "phase": "sound", "title": "Dejar que la imagen respire" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Dejar que la imagen respire"
+    },
     {
       "type": "explanation",
       "text": "La terminación decide el sentido, así que no te la comas: jak WA-riat / jak wa-RIA-ta. Al añadir una sílaba, el acento se mueve. En las expresiones con instrumental, el golpe va en la imagen: stała za mną MU-rem. Antes de una imagen nueva haz una pausa breve; antes de una fija, ninguna, porque nadie la espera: leje jak z CE-bra."
@@ -189,7 +210,11 @@
         ["nudne jak flaki z olejem", "[NUD-ne yak FLA-ki zo-LE-yem]", "z unida a olejem"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "La canción" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "La canción"
+    },
     {
       "type": "reading",
       "title": "Dopiero po kawie (słowa: Marek)",
@@ -209,7 +234,11 @@
         "A las citas que todo el mundo usa sin recordar de dónde salen se las llama skrzydlate słowa, «palabras aladas», expresión que viene de Homero. Si un polaco dice algo extrañamente solemne en medio de una charla normal, quizá esté citando."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: ni una frambuesa" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: ni una frambuesa"
+    },
     {
       "type": "mission",
       "title": "Retrata a alguien con imágenes tuyas",
@@ -225,13 +254,34 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Kocham cię jak wariat.", "translation": "Te quiero como un loco." },
-        { "text": "Mam morze wątpliwości.", "translation": "Tengo un mar de dudas." },
-        { "text": "Patrzy na mnie wilkiem.", "translation": "Me mira con cara de lobo." },
-        { "text": "Stała za mną murem.", "translation": "Me apoyó sin fisuras." },
-        { "text": "Leje jak z cebra.", "translation": "Llueve a cántaros." },
-        { "text": "Anioł, nie kobieta.", "translation": "Un ángel de mujer." },
-        { "text": "To jasne jak słońce.", "translation": "Está más claro que el agua." },
+        {
+          "text": "Kocham cię jak wariat.",
+          "translation": "Te quiero como un loco."
+        },
+        {
+          "text": "Mam morze wątpliwości.",
+          "translation": "Tengo un mar de dudas."
+        },
+        {
+          "text": "Patrzy na mnie wilkiem.",
+          "translation": "Me mira con cara de lobo."
+        },
+        {
+          "text": "Stała za mną murem.",
+          "translation": "Me apoyó sin fisuras."
+        },
+        {
+          "text": "Leje jak z cebra.",
+          "translation": "Llueve a cántaros."
+        },
+        {
+          "text": "Anioł, nie kobieta.",
+          "translation": "Un ángel de mujer."
+        },
+        {
+          "text": "To jasne jak słońce.",
+          "translation": "Está más claro que el agua."
+        },
         {
           "text": "Chciałem zapaść się pod ziemię.",
           "translation": "Quería que me tragara la tierra."

@@ -11,10 +11,19 @@
   "title": "Unidad 3A. Na dwór czy na pole? — Varsovia y Cracovia",
   "description": "Lucía pasa un fin de semana en Cracovia y descubre que allí se sale «al campo» en plena ciudad. Aprendes las palabras que separan Mazovia de la Pequeña Polonia, la partícula -że (chodźże!, któż?) y por qué brat ojca no suena igual en las dos ciudades.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Weekend w Krakowie" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Weekend w Krakowie"
+    },
     {
       "type": "explanation",
       "text": "Kasia y Lucía visitan a Wojtek, el primo cracoviano de Kasia. Antes de llegar al desayuno ya han discutido por tres palabras. Primera escucha: ¿qué palabras provocan los malentendidos? Segunda: fíjate en los imperativos de Wojtek. ¿Qué les añade al final y qué tono les da?"
+    },
+    {
+      "type": "image",
+      "asset": "c2-u3-krakow-pl.png",
+      "alt": "En una cocina de Cracovia, un hombre señala contento hacia la ventana, una chica rubia corta pan y sonríe con ironía, y Lucía mira confundida un pierogi relleno de arándanos."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Dos palabras para cada cosa" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Dos palabras para cada cosa"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación y alguno más",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — NA DWÓR indica dirección (acusativo) y NA DWORZE, lugar (locativo); lo mismo NA POLE y NA POLU. DWÓR es también corte y casa señorial, de ahí el chiste del conde. BORÓWKI en Varsovia suelen ser los arándanos grandes de cultivo, borówki amerykańskie. Casi todos entienden las dos variantes; discutir por ellas es un deporte nacional."
     },
-    { "type": "section", "phase": "structure", "title": "La partícula -że" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "La partícula -że"
+    },
     {
       "type": "explanation",
       "text": "-ŻE se pega al final y refuerza. Con IMPERATIVOS expresa insistencia, impaciencia o cariño: chodźże!, dajże!, weźże!, «¡venga, hombre!». Se entiende en toda Polonia, pero en Cracovia es una seña de identidad. Tras consonante se usa -że: siadajże. Tras vocal, -ż: siądźcież, más raro. El tono decide si empujas o abrazas."
@@ -169,7 +186,11 @@
       "right": "Któż to powiedział? Cóż robić?",
       "explanation": "Al añadir -ż, la o se escribe ó. Suena [u]: [ktush], [tsush]."
     },
-    { "type": "section", "phase": "sound", "title": "Dos músicas" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Dos músicas"
+    },
     {
       "type": "explanation",
       "text": "Escucha el encuentro entre palabras. Antes de vocal o de m, n, r, l, j, en Cracovia y en Poznań la consonante final suele hacerse SONORA: brat ojca [brad OI-tsa]. En Varsovia se queda SORDA: [brat OI-tsa]. Además, en Cracovia trzy se acerca mucho a czy. Las dos pronunciaciones son cultas y correctas; delatan de dónde eres, no cuánto has estudiado."
@@ -186,7 +207,11 @@
         ["na dworze", "[na DVO-zhe]", "na polu: [na PO-lu]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El diario de Lucía" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El diario de Lucía"
+    },
     {
       "type": "reading",
       "title": "Słownik podręczny na dwa dni w Krakowie",
@@ -206,7 +231,11 @@
         "Los polacos llaman regionalizmy a estas palabras: las usa gente culta de una región dentro del polaco común. Un dialecto es otra cosa, con gramática y sonidos propios, y suele oírse en el campo. Lo verás de cerca con Silesia y con los montañeses de Podhale."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: diplomática en Cracovia" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: diplomática en Cracovia"
+    },
     {
       "type": "mission",
       "title": "Sobrevive a una cena entre dos ciudades",
@@ -222,14 +251,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Wychodzimy na dwór.", "translation": "Salimos a la calle. (Varsovia)" },
-        { "text": "Wychodzimy na pole.", "translation": "Salimos a la calle. (Cracovia)" },
-        { "text": "Na dworze pada.", "translation": "Fuera está lloviendo." },
-        { "text": "Chodźże wreszcie!", "translation": "¡Ven de una vez, hombre!" },
-        { "text": "Dajże spokój!", "translation": "¡Anda ya!" },
-        { "text": "Któż to wie?", "translation": "¡Vete tú a saber!" },
-        { "text": "Cóż, trzeba iść.", "translation": "En fin, hay que irse." },
-        { "text": "Na zewnątrz jest zimno.", "translation": "En el exterior hace frío. (neutral)" }
+        {
+          "text": "Wychodzimy na dwór.",
+          "translation": "Salimos a la calle. (Varsovia)"
+        },
+        {
+          "text": "Wychodzimy na pole.",
+          "translation": "Salimos a la calle. (Cracovia)"
+        },
+        {
+          "text": "Na dworze pada.",
+          "translation": "Fuera está lloviendo."
+        },
+        {
+          "text": "Chodźże wreszcie!",
+          "translation": "¡Ven de una vez, hombre!"
+        },
+        {
+          "text": "Dajże spokój!",
+          "translation": "¡Anda ya!"
+        },
+        {
+          "text": "Któż to wie?",
+          "translation": "¡Vete tú a saber!"
+        },
+        {
+          "text": "Cóż, trzeba iść.",
+          "translation": "En fin, hay que irse."
+        },
+        {
+          "text": "Na zewnątrz jest zimno.",
+          "translation": "En el exterior hace frío. (neutral)"
+        }
       ],
       "canDo": [
         "entender las palabras que separan Cracovia de Varsovia",
