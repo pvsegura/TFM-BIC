@@ -11,10 +11,19 @@
   "title": "Jednostka 7A. «Cerraría en otoño» — język prasy i niepotwierdzone wieści",
   "description": "Portal pisze, że piekarnia Nurii „miałaby” zostać zamknięta. Uczysz się trybu plotki prasowej (condicional de rumor: cerraría, habría vendido), słowa presunto i czasowników, którymi prasa ocenia cudze słowa: asegurar, admitir, advertir, desmentir.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Una noticia sin confirmar" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Una noticia sin confirmar"
+    },
     {
       "type": "explanation",
       "text": "Lipiec. Ola i Carlos wchodzą rano do piekarni Nurii i trafiają na kolejkę aż na ulicę. Za pierwszym razem posłuchaj, skąd ta kolejka i co w artykule jest prawdą. Za drugim zapisz formy, które sygnalizują: „tego nie potwierdziliśmy”: cerraría, habría vendido, estaría negociando."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u7-bakery.png",
+      "alt": "W piekarni z długą kolejką przed drzwiami piekarka z bukietem kwiatów śmieje się i rozkłada rękę, a blondynka pokazuje jej telefon; obok śmieje się klient."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En la redacción" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En la redacción"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — RUMOR może okazać się prawdą, a BULO jest fałszywy i zwykle ktoś puścił go celowo. FUENTE to i „źródło” informacji, i „fontanna”. LA DEL TERCERO to skrót od la vecina del tercero (piso): tak mówi się o sąsiadach: el del quinto, los del primero. CADENA to „łańcuch”, ale też „sieć” sklepów i „kanał” telewizyjny."
     },
-    { "type": "section", "phase": "structure", "title": "Kto za to ręczy?" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Kto za to ręczy?"
+    },
     {
       "type": "explanation",
       "text": "Prasa ma formę na wiadomości niepotwierdzone: CONDICIONAL DE RUMOR. Autor nie mówi, że coś jest prawdą, tylko że ktoś tak twierdzi. O teraźniejszości i przyszłości mówi condicional simple: cerraría en otoño, estaría negociando. O przeszłości condicional compuesto: habría vendido el local. Po polsku oddasz to przez „podobno”, „ma / miał” + bezokolicznik: miała sprzedać lokal."
@@ -178,7 +195,11 @@
       "right": "El ladrón fue condenado ayer a dos años.",
       "explanation": "Po wyroku skazującym nie ma już domniemania. Presunto znika razem z wątpliwością."
     },
-    { "type": "section", "phase": "sound", "title": "Condicional czy imperfecto?" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Condicional czy imperfecto?"
+    },
     {
       "type": "explanation",
       "text": "O tym, czy to fakt, czy pogłoska, decyduje czasem jedna sylaba: cerraba („zamykał”) i cerraría („miałby zamknąć”), vendía („sprzedawał”) i vendería („sprzedałby”). W condicional akcent zawsze pada na í: ce-rra-RÍ-a, es-ta-RÍ-a. W habría h jest nieme, a wymawiasz trzy sylaby: [a-BRI-a]. Lektorzy często robią po takim czasowniku krótką pauzę."
@@ -195,7 +216,11 @@
         ["el presunto autor", "[el pre-SUN-toau-TOR]", "o + au zlewają się"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Rectificación" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Rectificación"
+    },
     {
       "type": "reading",
       "title": "La panadería de Nuria no cierra",
@@ -215,7 +240,11 @@
         "Sprostowanie w prasie to rectificación, a jego formuła to często pedimos disculpas a los lectores. Osoba, o której napisano nieprawdę, może się domagać sprostowania."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: od plotki do sprostowania" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: od plotki do sprostowania"
+    },
     {
       "type": "mission",
       "title": "Napisz wiadomość z pogłoską, a potem jej sprostowanie",
@@ -235,16 +264,34 @@
           "text": "La panadería cerraría en otoño.",
           "translation": "Piekarnia ma podobno zostać zamknięta jesienią."
         },
-        { "text": "Habría vendido el local.", "translation": "Miała podobno sprzedać lokal." },
-        { "text": "Estaría negociando.", "translation": "Ma podobno prowadzić negocjacje." },
-        { "text": "Es un bulo.", "translation": "To fałszywka." },
+        {
+          "text": "Habría vendido el local.",
+          "translation": "Miała podobno sprzedać lokal."
+        },
+        {
+          "text": "Estaría negociando.",
+          "translation": "Ma podobno prowadzić negocjacje."
+        },
+        {
+          "text": "Es un bulo.",
+          "translation": "To fałszywka."
+        },
         {
           "text": "Desmiente que vaya a cerrar.",
           "translation": "Zaprzecza, że zamierza zamknąć."
         },
-        { "text": "Admite que hubo errores.", "translation": "Przyznaje, że były błędy." },
-        { "text": "el presunto ladrón", "translation": "domniemany złodziej" },
-        { "text": "¿Cuál es la fuente?", "translation": "Jakie jest źródło?" }
+        {
+          "text": "Admite que hubo errores.",
+          "translation": "Przyznaje, że były błędy."
+        },
+        {
+          "text": "el presunto ladrón",
+          "translation": "domniemany złodziej"
+        },
+        {
+          "text": "¿Cuál es la fuente?",
+          "translation": "Jakie jest źródło?"
+        }
       ],
       "canDo": [
         "rozpoznać w prasie niepotwierdzoną wiadomość po condicional",

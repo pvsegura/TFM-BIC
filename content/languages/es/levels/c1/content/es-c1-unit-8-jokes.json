@@ -11,10 +11,19 @@
   "title": "Jednostka 8A. ¿Lo pillas? — żarty i podwójne znaczenia",
   "description": "Carlos ćwiczy żarty przed wieczorem otwartego mikrofonu, a Ola nie zawsze się śmieje. Rozbierasz hiszpański dowcip na części: słowa o dwóch znaczeniach (nada, agotado, plantar), dwa słowa brzmiące jak jedno (expreso), el colmo es que + subjuntivo i ¿en qué se parecen?",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Micrófono abierto" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Micrófono abierto"
+    },
     {
       "type": "explanation",
       "text": "Wrzesień. Bar w Benimaclet organizuje wieczór otwartego mikrofonu i Carlos zgłosił się z żartami. Ola i Amparo są jego próbną publicznością. Za pierwszym razem posłuchaj, które żarty Ola rozumie od razu. Za drugim zapisz słowa, które mają dwa znaczenia: nada, agotados, plantado, corriente…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u8-stage.png",
+      "alt": "Wieczór komediowy w barze: zdenerwowany mężczyzna stoi na małej scenie z mikrofonem, publiczność się śmieje, a kobieta z torebką wstaje od stolika."
     },
     {
       "type": "dialogue",
@@ -29,7 +38,11 @@
           "text": "No sé. ¿Qué hace?",
           "translation": "Nie wiem. Co robi?"
         },
-        { "speaker": "Carlos", "text": "Nada.", "translation": "Nic. / Pływa." },
+        {
+          "speaker": "Carlos",
+          "text": "Nada.",
+          "translation": "Nic. / Pływa."
+        },
         {
           "speaker": "Ola",
           "text": "¡Ah, nada de nadar! Ese lo he pillado.",
@@ -87,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Hablar de chistes" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Hablar de chistes"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -109,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — HACER GRACIA działa jak gustar: me hace gracia tu acento, no le hizo gracia („nie spodobało mu się, nie było mu do śmiechu”). PILLAR to dosłownie „złapać”: pillar un resfriado, pillar un taxi, pillar un chiste, tak jak polskie „załapać”. ¡ES EL COLMO! mówi ktoś oburzony: „to już szczyt wszystkiego!”."
     },
-    { "type": "section", "phase": "structure", "title": "Jak zbudowany jest dowcip" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Jak zbudowany jest dowcip"
+    },
     {
       "type": "explanation",
       "text": "Hiszpańska gra słów (juego de palabras) korzysta z trzech mechanizmów. Pierwszy: jedno słowo, dwa znaczenia: agotado, banco, corriente. Drugi: dwie formy, które wyglądają tak samo: nada („nic”) i nada („pływa”), vino („wino”) i vino („przyszedł”). Trzeci: dwa wyrazy brzmiące jak jeden: ex preso i expreso, ha sido i ácido. Żart działa, gdy publiczność najpierw wybierze złe znaczenie."
@@ -167,7 +188,11 @@
       "right": "Me han dejado plantado. / Mi novia me ha dejado plantado.",
       "explanation": "Plantado w znaczeniu „wystawiony” występuje z dejar, a nie z ser: dejar plantado a alguien. Imiesłów zgadza się z osobą, która czeka: la dejaron plantada."
     },
-    { "type": "section", "phase": "sound", "title": "Gdzie kończy się słowo" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Gdzie kończy się słowo"
+    },
     {
       "type": "explanation",
       "text": "Żarty dźwiękowe żyją z tego, że w mowie nie słychać granic słów: ex preso i expreso brzmią tak samo. Ácido i ha sido różnią się w Hiszpanii tylko głoską [θ] / [s], a w Andaluzji i Ameryce Łacińskiej często wcale. Puentę mówi się po krótkiej pauzie, wolniej i bez śmiechu: ¿Qué hace un pez? | Nada."
@@ -184,7 +209,11 @@
         ["Lo dejó plantado.", "[lo-de-CHO plan-TA-do]", "j jak polskie ch"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "En el escenario" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "En el escenario"
+    },
     {
       "type": "reading",
       "title": "Rosa, en primera fila",
@@ -204,7 +233,11 @@
         "El monólogo, czyli występ jednej osoby z mikrofonem (stand-up), jest w Hiszpanii bardzo popularny. Śmieje się w nim głównie z siebie i z codzienności: rodziny, sąsiadów, wakacji."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: twój pierwszy chiste" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: twój pierwszy chiste"
+    },
     {
       "type": "mission",
       "title": "Zbuduj i opowiedz dowcip z grą słów",
@@ -220,17 +253,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¿Lo pillas?", "translation": "Łapiesz?" },
-        { "text": "No lo he pillado.", "translation": "Nie załapałem." },
-        { "text": "No le hizo gracia.", "translation": "Nie było mu do śmiechu." },
-        { "text": "¡Es el colmo!", "translation": "To już szczyt wszystkiego!" },
-        { "text": "Me dejó plantado.", "translation": "Wystawiła mnie." },
+        {
+          "text": "¿Lo pillas?",
+          "translation": "Łapiesz?"
+        },
+        {
+          "text": "No lo he pillado.",
+          "translation": "Nie załapałem."
+        },
+        {
+          "text": "No le hizo gracia.",
+          "translation": "Nie było mu do śmiechu."
+        },
+        {
+          "text": "¡Es el colmo!",
+          "translation": "To już szczyt wszystkiego!"
+        },
+        {
+          "text": "Me dejó plantado.",
+          "translation": "Wystawiła mnie."
+        },
         {
           "text": "Le sigo la corriente.",
           "translation": "Przytakuję mu dla świętego spokoju."
         },
-        { "text": "Están agotados.", "translation": "Są wyczerpane." },
-        { "text": "¿En qué se parecen?", "translation": "W czym są podobni?" }
+        {
+          "text": "Están agotados.",
+          "translation": "Są wyczerpane."
+        },
+        {
+          "text": "¿En qué se parecen?",
+          "translation": "W czym są podobni?"
+        }
       ],
       "canDo": [
         "wskazać dwa znaczenia słowa, na których opiera się żart",

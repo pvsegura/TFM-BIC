@@ -11,10 +11,19 @@
   "title": "Unidad 8B. No pięknie! — la ironía polaca",
   "description": "El tren de Kasia a Berlín no llega y la espera saca lo mejor del sarcasmo polaco. Aprendes a leerlo y a usarlo: też mi ekspres!, wielki mi problem!, dla odmiany, raczył przyjechać, nie grzeszy punktualnością, niczego sobie, y a preguntar mówisz serio?",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Opóźniony o osiemdziesiąt minut" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Opóźniony o osiemdziesiąt minut"
+    },
     {
       "type": "explanation",
       "text": "Octubre. Kasia va a Berlín a ver a Kuba por primera vez desde agosto. Lucía y Tomek la acompañan a la estación, pero el tren lleva retraso. Primera escucha: ¿cuánto retraso acumula y qué lleva Kasia en la maleta? Segunda: marca las frases que dicen lo contrario de lo que significan: też mi ekspres!, dla odmiany, raczył przyjechać…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u8-platform-pl.png",
+      "alt": "En un andén mojado, una chica rubia espera sentada en una maleta junto a una bolsa llena de tarros, un hombre muy serio está de pie y Lucía contiene la risa."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "En el andén" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "En el andén"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — MINA es la cara que uno pone: robić miny (hacer muecas), kwaśna mina (cara de vinagre). SŁOIK es más que un tarro: los de la abuela, llenos de sopa, pepinillos o mermelada, viajan por toda Polonia con hijos y nietos. POZNAĆ PO pide locativo: poznałam go po głosie (lo reconocí por la voz). Y MÓWISZ SERIO? es la pregunta que te salvará cuando no sepas si es broma."
     },
-    { "type": "section", "phase": "structure", "title": "Decir lo contrario con gramática" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Decir lo contrario con gramática"
+    },
     {
       "type": "explanation",
       "text": "TEŻ MI + nominativo desprecia lo que otro presenta como importante: Też mi ekspres! («¡menudo expreso!»). WIELKI MI + nominativo quita importancia o se burla, y concuerda en género: Wielki mi problem!, Wielka mi sprawa!, Wielkie mi rzeczy! Ese MI no significa «a mí»: es un dativo que solo añade actitud. Ninguna de las dos lleva verbo, y ambas van con exclamación."
@@ -171,7 +188,11 @@
       "right": "Cieszymy się, że pan dyrektor przyszedł.",
       "explanation": "Hoy raczyć suena irónico: insinúa que el otro se cree superior. Como cortesía sincera solo aparece en frases fijas y muy formales, del tipo proszę raczyć…"
     },
-    { "type": "section", "phase": "sound", "title": "Cara de póquer" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Cara de póquer"
+    },
     {
       "type": "explanation",
       "text": "La ironía polaca baja el volumen, no lo sube. La frase va lenta, plana y termina hacia abajo: No pięk-nie. ↘ El acento de fuerza cae en la primera palabra: TEŻ mi ekspres!, WIELki mi problem! Ese mi es átono y se pega a la palabra anterior: [TESH-mi]. Fíjate en że / ż: ante m se oye a menudo sonora, [TEZH-mi]; las dos pronunciaciones existen."
@@ -188,7 +209,11 @@
         ["Nie grzeszy punktualnością.", "[ñe GZHE-shy punk-tu-al-NOSH-chon]", "grz = gzh"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Desde el tren" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Desde el tren"
+    },
     {
       "type": "reading",
       "title": "Wiadomości z pociągu",
@@ -208,7 +233,11 @@
         "Con desconocidos, con jefes o por correo electrónico, la ironía es arriesgada también en polaco. Entre amigos, en cambio, que se metan un poco contigo suele ser buena señal: ya eres del grupo."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: crónica de una espera" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: crónica de una espera"
+    },
     {
       "type": "mission",
       "title": "Escribe cuatro mensajes irónicos durante una espera",
@@ -224,17 +253,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "No pięknie!", "translation": "¡Pues qué bien!" },
-        { "text": "Też mi przyjaciel!", "translation": "¡Menudo amigo!" },
-        { "text": "Wielka mi sprawa!", "translation": "¡Vaya cosa! ¡No es para tanto!" },
-        { "text": "Pada, dla odmiany.", "translation": "Llueve, para variar." },
-        { "text": "Raczył odpisać.", "translation": "Se ha dignado contestar." },
+        {
+          "text": "No pięknie!",
+          "translation": "¡Pues qué bien!"
+        },
+        {
+          "text": "Też mi przyjaciel!",
+          "translation": "¡Menudo amigo!"
+        },
+        {
+          "text": "Wielka mi sprawa!",
+          "translation": "¡Vaya cosa! ¡No es para tanto!"
+        },
+        {
+          "text": "Pada, dla odmiany.",
+          "translation": "Llueve, para variar."
+        },
+        {
+          "text": "Raczył odpisać.",
+          "translation": "Se ha dignado contestar."
+        },
         {
           "text": "Nie grzeszy punktualnością.",
           "translation": "No peca de puntual."
         },
-        { "text": "Niczego sobie!", "translation": "¡No está nada mal!" },
-        { "text": "Mówisz serio?", "translation": "¿Lo dices en serio?" }
+        {
+          "text": "Niczego sobie!",
+          "translation": "¡No está nada mal!"
+        },
+        {
+          "text": "Mówisz serio?",
+          "translation": "¿Lo dices en serio?"
+        }
       ],
       "canDo": [
         "reconocer el sarcasmo dicho con cara seria",

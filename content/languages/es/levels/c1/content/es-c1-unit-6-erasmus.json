@@ -11,10 +11,19 @@
   "title": "Jednostka 6A. Se ha enamorado de una polaca — czasowniki zmiany i przyimki",
   "description": "Rosa opowiada o synu na Erasmusie w Krakowie. Poznajesz czasowniki zmiany bez ponerse: entristecerse, envejecer, enloquecer, enmudecer, adelgazar, i rekcję czasowników uczuć: enamorarse de, soñar con, preocuparse por, enfadarse con, arrepentirse de, empeñarse en.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Una noticia de Cracovia" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Una noticia de Cracovia"
+    },
     {
       "type": "explanation",
       "text": "Maj. Ola spotyka na targu Rosę, żonę Carlosa. Ich syn Pablo jest od września na Erasmusie w Krakowie i właśnie zadzwonił z wiadomością. Za pierwszym razem posłuchaj, co się stało i jak reagują Rosa i Carlos. Za drugim wypisz czasowniki z przyimkami: enamorarse de, preocuparse por, soñar con, empeñarse en…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u6-market.png",
+      "alt": "Na Targu Centralnym w Walencji uśmiechnięta kobieta z koszem pełnym warzyw pokazuje coś w telefonie młodej blondynce."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Sentimientos y cambios" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Sentimientos y cambios"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -118,7 +131,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — SE LE PASARÁ to bardzo częsta pociecha: już mu przejdzie (złość, smutek, ból). ILUSIONARSE nie ma nic wspólnego z iluzją: to radosne oczekiwanie, me hace ilusión = cieszę się na to. CONTAR CON ALGUIEN to „liczyć na kogoś”, a NO ES DE LOS QUE… to „nie należy do tych, którzy…”, z czasownikiem w liczbie mnogiej."
     },
-    { "type": "section", "phase": "structure", "title": "Cambios sin ponerse" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cambios sin ponerse"
+    },
     {
       "type": "explanation",
       "text": "W B2 poznałeś ponerse, volverse, hacerse, quedarse i convertirse en. Na C1 dochodzą czasowniki, które same wyrażają zmianę. Najczęściej mają budowę en- / a- + przymiotnik + -ecer albo -ar: triste → entristecerse, viejo → envejecer, delgado → adelgazar. Brzmią zwięźlej i bardziej literacko niż ponerse + przymiotnik."
@@ -185,7 +202,11 @@
       "right": "Se ha enfadado con él.",
       "explanation": "Na kogoś = con: enfadarse con alguien. O coś = por: enfadarse por una tontería. Tak samo molestarse con / por."
     },
-    { "type": "section", "phase": "sound", "title": "Verbos largos" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Verbos largos"
+    },
     {
       "type": "explanation",
       "text": "Czasowniki na -ecer mają w 1. osobie lp. -zco: envejezco, enloquezco, enmudezco. Wymawiasz je [θk]: en-be-HEθ-ko. W pozostałych formach akcent pada zwykle na -ce-: envejece [em-be-HE-θe]. Uważaj też na n przed b/v: envejecer brzmi [em-be-he-θER]."
@@ -202,7 +223,11 @@
         ["arrepentirse", "[a-rre-pen-TIR-se]", "rr wibrujące"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Erasmus a la española" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Erasmus a la española"
+    },
     {
       "type": "reading",
       "title": "Un año que cambia vidas",
@@ -222,7 +247,11 @@
         "Słowo suegra bywa w Hiszpanii tematem żartów, jak polska „teściowa”. Carlos żartuje więc z Rosy w bardzo hiszpański sposób."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: zmiana" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: zmiana"
+    },
     {
       "type": "mission",
       "title": "Opowiedz o kimś, kto się zmienił",
@@ -242,9 +271,18 @@
           "text": "Se ha enamorado de una chica de Cracovia.",
           "translation": "Zakochał się w dziewczynie z Krakowa."
         },
-        { "text": "Al principio enmudeció.", "translation": "Na początku oniemiał." },
-        { "text": "Se preocupa por todo.", "translation": "Martwi się o wszystko." },
-        { "text": "Ha envejecido diez años.", "translation": "Postarzał się o dziesięć lat." },
+        {
+          "text": "Al principio enmudeció.",
+          "translation": "Na początku oniemiał."
+        },
+        {
+          "text": "Se preocupa por todo.",
+          "translation": "Martwi się o wszystko."
+        },
+        {
+          "text": "Ha envejecido diez años.",
+          "translation": "Postarzał się o dziesięć lat."
+        },
         {
           "text": "Siempre soñaba con vivir fuera.",
           "translation": "Zawsze marzył o życiu za granicą."
@@ -253,8 +291,14 @@
           "text": "Se ha empeñado en aprender polaco.",
           "translation": "Uparł się, żeby nauczyć się polskiego."
         },
-        { "text": "Se ha enfadado con él.", "translation": "Obraził się na niego." },
-        { "text": "Se le pasará.", "translation": "Przejdzie mu." }
+        {
+          "text": "Se ha enfadado con él.",
+          "translation": "Obraził się na niego."
+        },
+        {
+          "text": "Se le pasará.",
+          "translation": "Przejdzie mu."
+        }
       ],
       "canDo": [
         "wyrazić zmianę jednym czasownikiem: envejecer, adelgazar, entristecerse",

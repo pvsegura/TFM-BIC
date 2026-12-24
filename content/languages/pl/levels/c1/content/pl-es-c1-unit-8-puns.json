@@ -11,10 +11,19 @@
   "title": "Unidad 8A. Kot, który leci — los juegos de palabras",
   "description": "Tomek colecciona chistes malos (suchary) y Lucía quiere entenderlos. Desmontas el humor polaco: palabras con dos sentidos (zamek, pobierać), formas que coinciden (piła, damy, bez), palabras escondidas (kotlecik) y los moldes: Przychodzi baba…, Czym się różni…? Tym, że…",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "El rey de los suchary" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "El rey de los suchary"
+    },
     {
       "type": "explanation",
       "text": "Septiembre. En la cocina de la oficina, Tomek cuenta suchary, chistes tan malos que hacen gracia. Ewa se tapa los oídos; Lucía toma notas. Primera escucha: ¿qué chistes entiende Lucía y cuál inventa ella? Segunda: apunta las palabras con dos sentidos: kot leci / kotlecik, warkocze, pobieranie, zamek…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u8-kitchen-pl.png",
+      "alt": "En la cocina de una oficina, un hombre cuenta un chiste con los brazos abiertos, Lucía se ríe mientras escribe en una libreta y una compañera se tapa los oídos."
     },
     {
       "type": "dialogue",
@@ -96,7 +105,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Reírse en polaco" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Reírse en polaco"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -118,7 +131,11 @@
       "type": "explanation",
       "text": "Une y memoriza — SUCHAR viene de suchy («seco»): es pan tostado y seco, y también el chiste sin gracia que hace gracia. OPOWIADAĆ KAWAŁY es contar chistes; ZROBIĆ KOMUŚ KAWAŁ, gastarle una broma. POBRALI SIĘ solo se dice en plural, de la pareja; él solo «się ożenił», ella «wyszła za mąż». Y ZACIĄĆ SIĘ vale para puertas, cremalleras y para quien se queda en blanco al hablar."
     },
-    { "type": "section", "phase": "structure", "title": "Cómo se fabrica un juego de palabras" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cómo se fabrica un juego de palabras"
+    },
     {
       "type": "explanation",
       "text": "Tres mecanismos. Uno, una palabra con varios sentidos: zamek, pilot (piloto / mando a distancia), babka (bizcocho / mujer, coloquial). Dos, formas que COINCIDEN por casualidad gracias a la declinación y la conjugación: piła es «sierra» y «ella bebía»; damy, «señoras» y «daremos». Tres, palabras escondidas dentro de otras: kotlecik. El polaco, con tantas terminaciones, es una mina del segundo tipo."
@@ -180,7 +197,11 @@
       "right": "Tomek ożenił się w maju. / Tomek i Ola pobrali się w maju.",
       "explanation": "Pobrać się es recíproco: necesita a los dos. De una sola persona se dice ożenić się (él) o wyjść za mąż (ella)."
     },
-    { "type": "section", "phase": "sound", "title": "Cortar por otro sitio" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Cortar por otro sitio"
+    },
     {
       "type": "explanation",
       "text": "El acento fijo en la penúltima ayuda a esconder palabras: kot-LE-cik lleva el acento donde lo lleva LE-ci en kot LE-ci. Al contar el chiste no marques la frontera; al explicarlo, sí. La clave es el ritmo: pregunta con tono ascendente, pausa de un segundo y respuesta seca, sin reírte. Y si el público gime (oooj…), has triunfado."
@@ -197,7 +218,11 @@
         ["Przychodzi baba do lekarza.", "[pshi-JO-dyi BA-ba do le-KA-zha]", "ch = j suave"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El concurso" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El concurso"
+    },
     {
       "type": "reading",
       "title": "Suchar miesiąca",
@@ -217,7 +242,11 @@
         "El humor polaco tiene una larga tradición de KABARET: grupos que actúan en teatros y en televisión con escenas cómicas sobre la vida diaria. Es una buena escuela de oído, porque el público te avisa de dónde está el chiste."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: tu primer suchar" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: tu primer suchar"
+    },
     {
       "type": "mission",
       "title": "Inventa un chiste malo en polaco",
@@ -233,12 +262,30 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Opowiedz jakiś kawał!", "translation": "¡Cuenta un chiste!" },
-        { "text": "Ale suchar!", "translation": "¡Qué chiste tan malo!" },
-        { "text": "Nie załapałam.", "translation": "No lo he pillado." },
-        { "text": "Zamek się zaciął.", "translation": "Se ha atascado la cerradura." },
-        { "text": "Pobrali się w maju.", "translation": "Se casaron en mayo." },
-        { "text": "klucz do zamka", "translation": "la llave de la cerradura" },
+        {
+          "text": "Opowiedz jakiś kawał!",
+          "translation": "¡Cuenta un chiste!"
+        },
+        {
+          "text": "Ale suchar!",
+          "translation": "¡Qué chiste tan malo!"
+        },
+        {
+          "text": "Nie załapałam.",
+          "translation": "No lo he pillado."
+        },
+        {
+          "text": "Zamek się zaciął.",
+          "translation": "Se ha atascado la cerradura."
+        },
+        {
+          "text": "Pobrali się w maju.",
+          "translation": "Se casaron en mayo."
+        },
+        {
+          "text": "klucz do zamka",
+          "translation": "la llave de la cerradura"
+        },
         {
           "text": "Czym się różni kot od psa?",
           "translation": "¿En qué se diferencia un gato de un perro?"
