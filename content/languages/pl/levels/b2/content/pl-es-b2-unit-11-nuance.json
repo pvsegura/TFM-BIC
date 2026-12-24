@@ -12,10 +12,19 @@
   "title": "Unidad 11A. Nie chodzi o to, że… — matizar",
   "description": "Aclaras malentendidos y matizas opiniones: nie chodzi o to, że…, to nie tak, że…, tylko…, sprawa z…, raczej, w gruncie rzeczy. Lucía explica a Kasia por qué no fue a la cena.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Lo de la cena" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Lo de la cena"
+    },
     {
       "type": "explanation",
       "text": "Marzo. Lucía no fue a la cena de Ewa y Kasia cree que se ha enfadado. Lucía quiere aclararlo sin herir a nadie. Primera escucha: ¿cuál fue el motivo real? Segunda: apunta las frases que corrigen una idea: nie chodzi o to, że…, tylko…"
+    },
+    {
+      "type": "image",
+      "asset": "b2-u11-terrace-pl.png",
+      "alt": "Dos amigas en una cafetería junto a la ventana: la rubia escucha con cara de preocupación y la morena le explica algo con las manos abiertas."
     },
     {
       "type": "dialogue",
@@ -72,7 +81,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Para matizar" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Para matizar"
+    },
     {
       "type": "table",
       "caption": "Expresiones útiles",
@@ -88,7 +101,11 @@
         ["ukryć", "ocultar"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Nie chodzi o to, że…" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Nie chodzi o to, że…"
+    },
     {
       "type": "table",
       "caption": "Cómo corregir",
@@ -123,7 +140,11 @@
       "right": "Nie chodzi o to, że nie chcę, tylko jestem zmęczona.",
       "explanation": "Tras «że» va un verbo conjugado, y la corrección se une con «tylko»."
     },
-    { "type": "section", "phase": "sound", "title": "Entonar la aclaración" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Entonar la aclaración"
+    },
     {
       "type": "explanation",
       "text": "La voz sube al final de la primera parte para anunciar que sigue, y baja en la segunda: Nie chodzi o to, że nie chcę ↗, tylko nie mogę ↘. Chodzi suena [XO-dʑi], con dź muy suave."
@@ -138,7 +159,11 @@
         ["To nic wielkiego.", "↘"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Disculparse sin ofender" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Disculparse sin ofender"
+    },
     {
       "type": "reading",
       "title": "Mensaje de Lucía",
@@ -157,7 +182,11 @@
         "Cuando te invitan a cenar en casa, suele agradecerse llevar un detalle: flores, un postre o una botella."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: aclara y discúlpate" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: aclara y discúlpate"
+    },
     {
       "type": "mission",
       "title": "Un malentendido",
@@ -176,11 +205,26 @@
           "text": "Nie chodzi o to, że nie chcę, tylko nie mogę.",
           "translation": "No es que no quiera, es que no puedo."
         },
-        { "text": "To nie tak, że się gniewam.", "translation": "No es que esté enfadada." },
-        { "text": "Ta sprawa z kolacją…", "translation": "Lo de la cena…" },
-        { "text": "Raczej…", "translation": "Más bien…" },
-        { "text": "W gruncie rzeczy…", "translation": "En el fondo…" },
-        { "text": "To nic wielkiego.", "translation": "Tampoco es para tanto." }
+        {
+          "text": "To nie tak, że się gniewam.",
+          "translation": "No es que esté enfadada."
+        },
+        {
+          "text": "Ta sprawa z kolacją…",
+          "translation": "Lo de la cena…"
+        },
+        {
+          "text": "Raczej…",
+          "translation": "Más bien…"
+        },
+        {
+          "text": "W gruncie rzeczy…",
+          "translation": "En el fondo…"
+        },
+        {
+          "text": "To nic wielkiego.",
+          "translation": "Tampoco es para tanto."
+        }
       ],
       "canDo": [
         "corregir una idea: nie chodzi o to, że…",

@@ -12,10 +12,19 @@
   "title": "Unidad 8A. Bułka z masłem — modismos polacos",
   "description": "Entiendes y usas frazeologizmy con el cuerpo, los colores y los animales: robić kogoś w konia, strzelić gafę, mieć dwie lewe ręce, nie mieć zielonego pojęcia, kupić kota w worku. La comida en la oficina y el fin de semana de Marek.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Lunes a la hora de comer" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Lunes a la hora de comer"
+    },
     {
       "type": "explanation",
       "text": "Septiembre, lunes, pausa para comer. Marek cuenta su fin de semana en casa de su cuñado y Lucía no entiende la mitad, aunque conoce todas las palabras. Primera escucha: ¿qué pasó? Segunda: apunta las expresiones que no se pueden traducir palabra por palabra y adivina su sentido por el contexto."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u8-lunch-pl.png",
+      "alt": "Comida en la cocina de una oficina: un hombre cuenta algo con grandes gestos, una compañera rubia se ríe y una chica morena sonríe mientras escribe en una libreta."
     },
     {
       "type": "dialogue",
@@ -77,7 +86,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "Imágenes detrás de las palabras" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "Imágenes detrás de las palabras"
+    },
     {
       "type": "table",
       "caption": "Expresiones de la conversación",
@@ -101,7 +114,11 @@
       "type": "explanation",
       "text": "Relaciona y recuerda: muchas imágenes son parecidas (narices, pan) y otras distintas: el español toma el pelo y el polaco convierte a la víctima en caballo. No traduzcas palabra por palabra: aprende la expresión entera con su situación. Casi todas son coloquiales."
     },
-    { "type": "section", "phase": "structure", "title": "Cuerpo, colores y animales" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Cuerpo, colores y animales"
+    },
     {
       "type": "table",
       "caption": "Cuerpo y colores",
@@ -149,7 +166,11 @@
       "right": "Panie dyrektorze, ten projekt nie powinien sprawić trudności.",
       "explanation": "Las expresiones coloquiales no van en contextos formales (jefe, cliente, administración). Allí usa palabras neutras: nie sprawi trudności, popełnić błąd en lugar de strzelić gafę."
     },
-    { "type": "section", "phase": "sound", "title": "Expresiones de un tirón" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Expresiones de un tirón"
+    },
     {
       "type": "explanation",
       "text": "Cada expresión se dice como un bloque. El acento polaco sigue en la penúltima sílaba de cada palabra: ro-BISZ mnie w KO-nia, BUŁ-ka z MA-słem. La preposición z se pega a la palabra siguiente: z masłem [zma-swem]. La ł suena como la u de «huevo»."
@@ -164,7 +185,11 @@
         ["czerwony jak burak", "[cher-VO-ny yak BU-rak]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Kciuki y otros gestos" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Kciuki y otros gestos"
+    },
     {
       "type": "reading",
       "title": "Zeszyt Lucíi",
@@ -183,7 +208,11 @@
         "Si no entiendes una, pregunta sin miedo: Co to znaczy? Los polacos suelen explicarlo con gusto."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: cuenta una metedura de pata" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: cuenta una metedura de pata"
+    },
     {
       "type": "mission",
       "title": "Anécdota con modismos",
@@ -198,14 +227,38 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Robisz mnie w konia.", "translation": "Me estás tomando el pelo." },
-        { "text": "Strzeliłem gafę.", "translation": "He metido la pata." },
-        { "text": "Nie mam zielonego pojęcia.", "translation": "No tengo ni idea." },
-        { "text": "Kupić kota w worku.", "translation": "Comprar a ciegas." },
-        { "text": "To bułka z masłem.", "translation": "Es pan comido." },
-        { "text": "Mam dwie lewe ręce.", "translation": "Soy un manazas." },
-        { "text": "Trzymam kciuki!", "translation": "¡Cruzo los dedos!" },
-        { "text": "Mam tego po dziurki w nosie.", "translation": "Estoy hasta las narices." }
+        {
+          "text": "Robisz mnie w konia.",
+          "translation": "Me estás tomando el pelo."
+        },
+        {
+          "text": "Strzeliłem gafę.",
+          "translation": "He metido la pata."
+        },
+        {
+          "text": "Nie mam zielonego pojęcia.",
+          "translation": "No tengo ni idea."
+        },
+        {
+          "text": "Kupić kota w worku.",
+          "translation": "Comprar a ciegas."
+        },
+        {
+          "text": "To bułka z masłem.",
+          "translation": "Es pan comido."
+        },
+        {
+          "text": "Mam dwie lewe ręce.",
+          "translation": "Soy un manazas."
+        },
+        {
+          "text": "Trzymam kciuki!",
+          "translation": "¡Cruzo los dedos!"
+        },
+        {
+          "text": "Mam tego po dziurki w nosie.",
+          "translation": "Estoy hasta las narices."
+        }
       ],
       "canDo": [
         "entender expresiones con el cuerpo: trzymać kciuki, nie zmrużyć oka, mieć na głowie",

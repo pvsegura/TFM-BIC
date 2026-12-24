@@ -12,10 +12,19 @@
   "title": "Unidad 9B. Podobno… — informar con distancia",
   "description": "Cuentas noticias sin hacerte responsable: podobno, rzekomo, mówi się, że, według, z tego co słyszałem. Usas się impersonal (mówi się, buduje się). En la oficina corren rumores de una mudanza.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Rumores en la oficina" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Rumores en la oficina"
+    },
     {
       "type": "explanation",
       "text": "Diciembre. En la oficina se dice que la empresa se va a mudar. Nadie sabe nada seguro y cada uno cita a otra persona. Primera escucha: ¿qué ha oído cada uno? Segunda: apunta todas las expresiones con las que el hablante indica que no es algo que él pueda asegurar."
+    },
+    {
+      "type": "image",
+      "asset": "b2-u9-rumour-pl.png",
+      "alt": "Junto a la cafetera de una oficina, con nieve en la ventana, un hombre cuenta un rumor tapándose la boca con la mano; una compañera rubia escucha con curiosidad y una chica morena, con una taza, duda."
     },
     {
       "type": "dialogue",
@@ -72,7 +81,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "De dónde se sabe" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "De dónde se sabe"
+    },
     {
       "type": "table",
       "caption": "Expresiones de distancia",
@@ -86,7 +99,11 @@
         ["z tego, co słyszałem", "por lo que he oído", "coloquial"]
       ]
     },
-    { "type": "section", "phase": "structure", "title": "Się impersonal y según" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Się impersonal y según"
+    },
     {
       "type": "table",
       "caption": "Usos",
@@ -120,7 +137,11 @@
       "right": "Szuka się biur.",
       "explanation": "En la impersonal el verbo queda en singular y szukać pide genitivo: szuka się biur."
     },
-    { "type": "section", "phase": "sound", "title": "Entonar la duda" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Entonar la duda"
+    },
     {
       "type": "explanation",
       "text": "Podobno lleva el acento en DOB: po-DOB-no. Rzekomo: rze-KO-mo, con rz como [zh]. Para mostrar escepticismo, los polacos alargan rzekomo y hacen una pausa detrás: rzekomo… będzie praca zdalna. Ponoć acaba en ć, muy suave."
@@ -135,7 +156,11 @@
         ["według", "[VE-dwuk]"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Plotki w pracy" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Plotki w pracy"
+    },
     {
       "type": "reading",
       "title": "Notatka Lucíi",
@@ -154,7 +179,11 @@
         "Al hablar de alguien ausente conviene indicar la fuente, para no atribuirle lo que no dijo."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión: cuenta una noticia" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión: cuenta una noticia"
+    },
     {
       "type": "mission",
       "title": "Rumor o noticia",
@@ -169,12 +198,30 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Według Ewy…", "translation": "Según Ewa…" },
-        { "text": "Podobno…", "translation": "Al parecer…" },
-        { "text": "Mówi się, że…", "translation": "Se dice que…" },
-        { "text": "Szuka się biur.", "translation": "Se buscan oficinas." },
-        { "text": "Rzekomo…", "translation": "Supuestamente…" },
-        { "text": "Kto to mówi?", "translation": "¿Quién lo dice?" }
+        {
+          "text": "Według Ewy…",
+          "translation": "Según Ewa…"
+        },
+        {
+          "text": "Podobno…",
+          "translation": "Al parecer…"
+        },
+        {
+          "text": "Mówi się, że…",
+          "translation": "Se dice que…"
+        },
+        {
+          "text": "Szuka się biur.",
+          "translation": "Se buscan oficinas."
+        },
+        {
+          "text": "Rzekomo…",
+          "translation": "Supuestamente…"
+        },
+        {
+          "text": "Kto to mówi?",
+          "translation": "¿Quién lo dice?"
+        }
       ],
       "canDo": [
         "citar la fuente con według + genitivo",
