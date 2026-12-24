@@ -176,7 +176,8 @@ export function ProfileForm({ profile }: ProfileFormProps) {
           <p role="status" className="text-sm text-green-700 dark:text-green-400">
             {showSaved ? (
               <>
-                <span aria-hidden="true">✓ </span>Profile saved.
+                <span aria-hidden="true">✓ </span>
+                {m.account.profile.saved}
               </>
             ) : null}
           </p>

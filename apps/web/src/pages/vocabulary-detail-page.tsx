@@ -81,7 +81,7 @@ export function VocabularyDetailPage() {
         to={`${VOCABULARY_HREF}/${enc(next.id)}`}
         className="font-medium underline underline-offset-2"
       >
-        Next word: <span lang={next.languageId}>{next.lemma}</span> →
+        {m.vocabulary.nextWord} <span lang={next.languageId}>{next.lemma}</span> →
       </Link>
     ) : (
       <Link to={`${VOCABULARY_HREF}/mine`} className="font-medium underline underline-offset-2">

@@ -173,7 +173,7 @@ function DeleteAccountConfirmation({ onCancel }: { onCancel: () => void }) {
             }
           />
           <label htmlFor={ids.acknowledgement} className="text-sm">
-            I understand that my account and its data will be permanently deleted.
+            {m.account.data.ackLabel}
           </label>
         </div>
         {errors.acknowledgement !== undefined ? (

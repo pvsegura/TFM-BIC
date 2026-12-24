@@ -208,7 +208,7 @@ describe("ProfilePage — editing and saving", () => {
     await user.click(screen.getByRole("radio", { name: "Otter" }));
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    expect(await screen.findByRole("status")).toHaveTextContent(/profile saved/i);
+    expect(await screen.findByRole("status")).toHaveTextContent(/profil zapisany/i);
     expect(saveSpy.mock.calls[0]?.[0]).toEqual({
       firstName: "Anna",
       lastName: "Serrano",
@@ -229,7 +229,7 @@ describe("ProfilePage — editing and saving", () => {
     await user.type(screen.getByLabelText("Pseudonim"), "ani");
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    await screen.findByText(/profile saved/i);
+    await screen.findByText(/profil zapisany/i);
     expect(screen.getByRole("button", { name: "Zapisz zmiany" })).toBeDisabled();
   });
 
@@ -252,11 +252,11 @@ describe("ProfilePage — editing and saving", () => {
     await user.clear(screen.getByLabelText("Pseudonim"));
     await user.type(screen.getByLabelText("Pseudonim"), "ani");
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
-    await screen.findByText(/profile saved/i);
+    await screen.findByText(/profil zapisany/i);
 
     await user.type(screen.getByLabelText("Pseudonim"), "x");
 
-    expect(screen.queryByText(/profile saved/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/profil zapisany/i)).not.toBeInTheDocument();
   });
 
   it("sends null for a field the user blanked, so it is cleared", async () => {
@@ -269,7 +269,7 @@ describe("ProfilePage — editing and saving", () => {
     await user.clear(screen.getByLabelText("Pseudonim"));
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    await screen.findByText(/profile saved/i);
+    await screen.findByText(/profil zapisany/i);
     expect(saveSpy.mock.calls[0]?.[0]).toMatchObject({ nickname: null });
     expect(screen.getByLabelText("Pseudonim")).toHaveValue("");
   });
@@ -285,7 +285,7 @@ describe("ProfilePage — editing and saving", () => {
     await user.type(screen.getByLabelText("Nazwisko"), "    ");
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    await screen.findByText(/profile saved/i);
+    await screen.findByText(/profil zapisany/i);
     expect(saveSpy.mock.calls[0]?.[0]).toMatchObject({ lastName: null });
   });
 
@@ -299,7 +299,7 @@ describe("ProfilePage — editing and saving", () => {
     await user.type(screen.getByLabelText("Imię"), "Ana");
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    await screen.findByText(/profile saved/i);
+    await screen.findByText(/profil zapisany/i);
     expect(saveSpy.mock.calls[0]?.[0]).not.toHaveProperty("avatarId");
   });
 
@@ -313,7 +313,7 @@ describe("ProfilePage — editing and saving", () => {
     await user.type(screen.getByLabelText("Pseudonim"), "李小龙");
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    await screen.findByText(/profile saved/i);
+    await screen.findByText(/profil zapisany/i);
     expect(saveSpy.mock.calls[0]?.[0]).toMatchObject({
       firstName: "Łukasz",
       lastName: "Dvořák",
@@ -338,7 +338,7 @@ describe("ProfilePage — submitting state", () => {
     expect(saveSpy).toHaveBeenCalledTimes(1);
 
     pending.resolve({ ...SAVED, firstName: "Anax" });
-    expect(await screen.findByText(/profile saved/i)).toBeInTheDocument();
+    expect(await screen.findByText(/profil zapisany/i)).toBeInTheDocument();
   });
 });
 
@@ -441,7 +441,7 @@ describe("ProfilePage — save failures", () => {
 
     await user.click(screen.getByRole("button", { name: "Zapisz zmiany" }));
 
-    expect(await screen.findByText(/profile saved/i)).toBeInTheDocument();
+    expect(await screen.findByText(/profil zapisany/i)).toBeInTheDocument();
     expect(
       screen.queryByText("Wystąpił błąd serwera. Spróbuj ponownie za chwilę."),
     ).not.toBeInTheDocument();

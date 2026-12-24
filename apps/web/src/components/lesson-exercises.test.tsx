@@ -61,7 +61,7 @@ describe("LessonExercises", () => {
     renderSection();
 
     expect(await screen.findByRole("heading", { level: 2, name: "Ćwiczenia" })).toBeInTheDocument();
-    expect(screen.getByText("1 of 3 exercises answered")).toBeInTheDocument();
+    expect(screen.getByText("Rozwiązane ćwiczenia: 1 z 3")).toBeInTheDocument();
     expect(screen.getAllByRole("listitem")).toHaveLength(3);
   });
 

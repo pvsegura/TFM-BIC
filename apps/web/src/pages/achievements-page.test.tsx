@@ -73,7 +73,7 @@ describe("AchievementsPage", () => {
     renderPage();
 
     expect(screen.getByRole("heading", { level: 1, name: "Osiągnięcia" })).toBeVisible();
-    expect(await screen.findByText("1 of 2 unlocked")).toBeVisible();
+    expect(await screen.findByText("Zdobyte: 1 z 2")).toBeVisible();
     expect(screen.getByRole("heading", { name: "First exercise" })).toBeVisible();
     expect(screen.getByRole("heading", { name: "Ten exercises" })).toBeVisible();
     expect(screen.getByText("Do zdobycia")).toBeVisible();
@@ -85,7 +85,7 @@ describe("AchievementsPage", () => {
     const api = mockApi();
 
     renderPage();
-    await screen.findByText("1 of 2 unlocked");
+    await screen.findByText("Zdobyte: 1 z 2");
 
     expect(api.achievements).toHaveBeenCalledTimes(1);
   });
@@ -165,7 +165,7 @@ describe("AchievementsPage", () => {
     expect(alert).toBeVisible();
     expect(document.body).not.toHaveTextContent("secret-host");
     await user.click(screen.getAllByRole("button", { name: "Spróbuj ponownie" })[0]!);
-    expect(await screen.findByText("1 of 2 unlocked")).toBeVisible();
+    expect(await screen.findByText("Zdobyte: 1 z 2")).toBeVisible();
   });
 
   it("keeps the achievements when only the history fails, and says so", async () => {
@@ -174,7 +174,7 @@ describe("AchievementsPage", () => {
 
     renderPage();
 
-    expect(await screen.findByText("1 of 2 unlocked")).toBeVisible();
+    expect(await screen.findByText("Zdobyte: 1 z 2")).toBeVisible();
     expect(
       await screen.findByText("Nie udało się wczytać historii punktów. Spróbuj ponownie."),
     ).toBeVisible();

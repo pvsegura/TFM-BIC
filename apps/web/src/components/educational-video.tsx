@@ -3,6 +3,9 @@ import { Button } from "@verbysia/ui";
 import { useId, useRef, useState, type ReactNode } from "react";
 
 import { formatDuration } from "./format-duration.js";
+import { m } from "../i18n/index.js";
+
+const t = m.learn.video;
 
 export interface EducationalVideoProps {
   /** `null` once loaded means no video is published yet; `undefined` while loading. */
@@ -10,10 +13,8 @@ export interface EducationalVideoProps {
   isLoading: boolean;
   loadFailed: boolean;
   onRetryLoad: () => void;
-  /** What the video explains, for its accessible name ("Video: Introducing yourself"). */
+  /** What the video explains, for its accessible name. */
   title: string;
-  /** What "coming soon" is about, e.g. "this lesson" / "this word". */
-  subject: string;
   /** Shown once the video has ended — the next step in the learning flow. */
   afterVideo?: ReactNode;
 }
@@ -37,7 +38,6 @@ export function EducationalVideo({
   loadFailed,
   onRetryLoad,
   title,
-  subject,
   afterVideo,
 }: EducationalVideoProps) {
   const [attempt, setAttempt] = useState(0);
@@ -49,9 +49,7 @@ export function EducationalVideo({
   if (isLoading) {
     return (
       <div className={`${FRAME} aspect-video`} aria-busy="true">
-        <p className="absolute inset-0 grid place-items-center text-sm opacity-70">
-          Loading video…
-        </p>
+        <p className="absolute inset-0 grid place-items-center text-sm opacity-70">{t.loading}</p>
       </div>
     );
   }
@@ -60,9 +58,9 @@ export function EducationalVideo({
     return (
       <div className={`${FRAME} grid aspect-video place-items-center p-6 text-center`}>
         <div>
-          <p role="alert">We couldn't load the video information.</p>
+          <p role="alert">{t.loadError}</p>
           <Button variant="secondary" className="mt-3" onClick={onRetryLoad}>
-            Try again
+            {m.learn.notices.tryAgain}
           </Button>
         </div>
       </div>
@@ -76,11 +74,8 @@ export function EducationalVideo({
         data-testid="video-coming-soon"
       >
         <div className="max-w-md">
-          <p className="font-display text-xl font-semibold">Video coming soon</p>
-          <p className="mt-2 text-sm text-primary/75 dark:text-surface/75">
-            The explainer video for {subject} is not published yet. Everything you need is on this
-            page below.
-          </p>
+          <p className="font-display text-xl font-semibold">{t.soonTitle}</p>
+          <p className="mt-2 text-sm text-primary/75 dark:text-surface/75">{t.soonBody}</p>
         </div>
       </div>
     );
@@ -90,7 +85,7 @@ export function EducationalVideo({
     <figure className="m-0">
       {video.objective ? (
         <p className="mb-2 text-sm">
-          <span className="font-semibold text-accent-ink dark:text-accent">In this video: </span>
+          <span className="font-semibold text-accent-ink dark:text-accent">{t.objective} </span>
           {video.objective}
         </p>
       ) : null}
@@ -101,7 +96,7 @@ export function EducationalVideo({
         {playbackFailed ? (
           <div className="absolute inset-0 grid place-items-center p-6 text-center">
             <div>
-              <p role="alert">The video could not be played.</p>
+              <p role="alert">{t.playError}</p>
               <Button
                 variant="secondary"
                 className="mt-3"
@@ -110,7 +105,7 @@ export function EducationalVideo({
                   setAttempt((a) => a + 1);
                 }}
               >
-                Try again
+                {m.learn.notices.tryAgain}
               </Button>
             </div>
           </div>
@@ -123,7 +118,7 @@ export function EducationalVideo({
             playsInline
             preload="metadata"
             poster={video.posterUrl}
-            aria-label={`Video: ${title}`}
+            aria-label={t.name(title)}
             onError={() => setPlaybackFailed(true)}
             onEnded={() => setEnded(true)}
             onPlay={() => setEnded(false)}
@@ -133,7 +128,7 @@ export function EducationalVideo({
               kind="captions"
               src={video.captionsUrl}
               srcLang={video.captionsLanguage}
-              label="Captions"
+              label={t.captions}
               default
             />
           </video>
@@ -142,9 +137,9 @@ export function EducationalVideo({
       <figcaption className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-primary/70 dark:text-surface/70">
         <span>{formatDuration(video.durationSeconds)}</span>
         <span aria-hidden="true">·</span>
-        <span>Narrated by {video.narrator}</span>
+        <span>{m.study.videos.narratedBy(video.narrator)}</span>
         <span aria-hidden="true">·</span>
-        <span>Captions and transcript</span>
+        <span>{t.captionsNote}</span>
       </figcaption>
 
       {ended ? (
@@ -162,14 +157,14 @@ export function EducationalVideo({
               void element.play().catch(() => undefined);
             }}
           >
-            Watch again
+            {t.watchAgain}
           </Button>
         </div>
       ) : null}
 
       <details className="mt-3 rounded-lg border border-primary/15 px-4 py-2 dark:border-surface/15">
-        <summary className="cursor-pointer text-sm font-medium">Transcript</summary>
-        <ol id={transcriptId} aria-label="Transcript" className="mt-2 space-y-1.5 pb-2 text-sm">
+        <summary className="cursor-pointer text-sm font-medium">{t.transcript}</summary>
+        <ol id={transcriptId} aria-label={t.transcript} className="mt-2 space-y-1.5 pb-2 text-sm">
           {video.transcript.map((line, i) => (
             <li key={i}>
               {line.speaker ? (

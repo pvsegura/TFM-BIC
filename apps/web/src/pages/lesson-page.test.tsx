@@ -462,7 +462,7 @@ describe("LessonPage: practice (M7)", () => {
     renderAt("/learn/lessons/pl-greetings");
 
     expect(await screen.findByRole("heading", { level: 2, name: "Ćwiczenia" })).toBeInTheDocument();
-    expect(screen.getByText("1 of 2 exercises answered")).toBeInTheDocument();
+    expect(screen.getByText("Rozwiązane ćwiczenia: 1 z 2")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Ćwicz ponownie: ćwiczenie 1" })).toHaveAttribute(
       "href",
       "/learn/exercises/pl-greetings-polite-hello",

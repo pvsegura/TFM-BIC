@@ -199,14 +199,14 @@ describe("ExercisePage: answering", () => {
     renderAt("/learn/exercises/pl-greetings-polite-hello");
 
     expect(
-      await screen.findByRole("heading", { level: 1, name: "Exercise 1 of 2" }),
+      await screen.findByRole("heading", { level: 1, name: "Ćwiczenie 1 z 2" }),
     ).toBeInTheDocument();
   });
 
   it("requests the exercise's own lesson's list, and only that", async () => {
     const api = mockApi();
     renderAt("/learn/exercises/pl-greetings-polite-hello");
-    await screen.findByRole("heading", { level: 1, name: "Exercise 1 of 2" });
+    await screen.findByRole("heading", { level: 1, name: "Ćwiczenie 1 z 2" });
 
     expect(api.list).toHaveBeenCalledExactlyOnceWith("pl-greetings");
   });

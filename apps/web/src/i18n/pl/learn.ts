@@ -1,5 +1,20 @@
 /** The learner area: dashboard, lessons, exercises, progress and rewards. */
 export const learn = {
+  video: {
+    loading: "Wczytywanie filmu…",
+    loadError: "Nie udało się wczytać informacji o filmie.",
+    soonTitle: "Film wkrótce",
+    soonBody:
+      "Film do tego materiału nie jest jeszcze opublikowany. Wszystko, czego potrzebujesz, znajdziesz niżej na tej stronie.",
+    objective: "W tym filmie:",
+    playError: "Nie udało się odtworzyć filmu.",
+    name: (title: string) => `Film: ${title}`,
+    badge: "Film",
+    captions: "Napisy",
+    captionsNote: "Napisy i transkrypcja",
+    watchAgain: "Obejrzyj ponownie",
+    transcript: "Transkrypcja",
+  },
   books: {
     textbookPage: (page: string) => `Podręcznik s. ${page}`,
     workbookPage: (page: string) => `Zeszyt ćwiczeń s. ${page}`,
@@ -52,6 +67,10 @@ export const learn = {
     tryAgain: "Spróbuj ponownie",
   },
   catalog: {
+    contentNotFound: "Nie znaleziono materiału",
+    contentNotAvailable: "Ten materiał nie jest dostępny.",
+    readingView: "To widok do czytania: pokazuje tylko treść.",
+    backToContent: "Wróć do listy materiałów",
     title: "Program kursu",
     loadingLanguages: "Wczytywanie kursów…",
     languagesError: "Nie udało się wczytać kursów. Spróbuj ponownie.",
@@ -100,6 +119,9 @@ export const learn = {
     canDo: "Potrafię…",
   },
   lessons: {
+    number: (n: string) => `Lekcja ${n}`,
+    nextLesson: (title: string) => `Następna lekcja: ${title}`,
+    exercisesAnswered: (done: string, total: string) => `Rozwiązane ćwiczenia: ${done} z ${total}`,
     title: "Lekcje",
     loading: "Wczytywanie lekcji…",
     error: "Nie udało się wczytać lekcji. Spróbuj ponownie.",
@@ -138,6 +160,9 @@ export const learn = {
     allAnswered: "Odpowiedziałeś na wszystkie ćwiczenia.",
   },
   exercises: {
+    positionOf: (n: string, total: string) => `Ćwiczenie ${n} z ${total}`,
+    lastAttempt: (correct: boolean, attempts: string) =>
+      `Ostatnia próba: ${correct ? "dobrze" : "źle"} (liczba prób: ${attempts}).`,
     heading: "Ćwiczenie",
     loading: "Wczytywanie ćwiczenia…",
     notFoundTitle: "Nie znaleziono ćwiczenia",
@@ -220,6 +245,7 @@ export const learn = {
     historyLabel: "Historia punktów",
   },
   achievements: {
+    unlockedOf: (done: string, total: string) => `Zdobyte: ${done} z ${total}`,
     title: "Osiągnięcia",
     yours: "Twoje osiągnięcia",
     history: "Historia punktów",
@@ -232,6 +258,13 @@ export const learn = {
     listLabel: "Osiągnięcia",
   },
   audio: {
+    heading: "Wymowa",
+    playWord: "Odtwórz słowo",
+    playExample: "Odtwórz przykład",
+    slow: "Wolno",
+    synthesized: (narrator: string | undefined) =>
+      `Głos syntetyczny${narrator ? ` (${narrator})` : ""}, wygenerowany z tekstu kursu.`,
+    playError: "Nie udało się odtworzyć nagrania. Spróbuj ponownie.",
     play: (word: string) => `Odtwórz wymowę: ${word}`,
     failed: (word: string) => `Nie udało się odtworzyć „${word}”. Spróbuj ponownie`,
     playTitle: "Odtwórz wymowę",

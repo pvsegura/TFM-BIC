@@ -46,8 +46,8 @@ describe("LessonList", () => {
     renderList([lesson("xx-b"), lesson("xx-a")]);
 
     const items = screen.getAllByRole("listitem");
-    expect(items[0]).toHaveTextContent("Lesson 1");
-    expect(items[1]).toHaveTextContent("Lesson 2");
+    expect(items[0]).toHaveTextContent("Lekcja 1");
+    expect(items[1]).toHaveTextContent("Lekcja 2");
   });
 
   it("links every lesson to the address the caller chose", () => {

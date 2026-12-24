@@ -30,7 +30,8 @@ export function MediaBadge({
       <svg viewBox="0 0 12 12" aria-hidden="true" className="h-2.5 w-2.5 fill-current">
         <path d="M2 1.5v9l8-4.5z" />
       </svg>
-      Video{entry.durationSeconds ? ` ${formatDuration(entry.durationSeconds)}` : ""}
+      {m.learn.video.badge}
+      {entry.durationSeconds ? ` ${formatDuration(entry.durationSeconds)}` : ""}
       {entry.hasAudio ? <span className="font-normal">{m.learn.catalog.audio}</span> : null}
     </span>
   );

@@ -105,7 +105,9 @@ describe("DataManagementSection — account deletion", () => {
     expect(screen.getByText(/Tego nie można cofnąć/i)).toBeInTheDocument();
     expect(screen.getByText(/tylko zrezygnować z newslettera/i)).toBeInTheDocument();
     expect(screen.getByLabelText("Obecne hasło")).toHaveAttribute("type", "password");
-    expect(screen.getByRole("checkbox", { name: /permanently deleted/i })).not.toBeChecked();
+    expect(
+      screen.getByRole("checkbox", { name: /usunięcie konta jest trwałe/i }),
+    ).not.toBeChecked();
   });
 
   it("requires the acknowledgement and the password before calling the API", async () => {
@@ -128,7 +130,7 @@ describe("DataManagementSection — account deletion", () => {
     await openDeletion(user);
 
     await user.type(screen.getByLabelText("Obecne hasło"), "wrong");
-    await user.click(screen.getByRole("checkbox", { name: /permanently deleted/i }));
+    await user.click(screen.getByRole("checkbox", { name: /usunięcie konta jest trwałe/i }));
     await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent("Nieprawidłowe hasło.");
@@ -143,7 +145,7 @@ describe("DataManagementSection — account deletion", () => {
     await openDeletion(user);
 
     await user.type(screen.getByLabelText("Obecne hasło"), "right-password");
-    await user.click(screen.getByRole("checkbox", { name: /permanently deleted/i }));
+    await user.click(screen.getByRole("checkbox", { name: /usunięcie konta jest trwałe/i }));
     await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
     await waitFor(() => {
@@ -174,7 +176,7 @@ describe("DataManagementSection — account deletion", () => {
     await user.click(await screen.findByRole("button", { name: "Usuń moje konto…" }));
 
     await user.type(screen.getByLabelText("Obecne hasło"), "right-password");
-    await user.click(screen.getByRole("checkbox", { name: /permanently deleted/i }));
+    await user.click(screen.getByRole("checkbox", { name: /usunięcie konta jest trwałe/i }));
     await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
 
     await waitFor(() => {

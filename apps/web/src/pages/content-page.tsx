@@ -12,7 +12,10 @@ import { isLockedError, isNotFoundError } from "../services/api-error.js";
 import { learnPath } from "../course/courses.js";
 
 const NOT_FOUND = (
-  <NotFoundNotice title="Content not found" message="That content is not available." />
+  <NotFoundNotice
+    title={m.learn.catalog.contentNotFound}
+    message={m.learn.catalog.contentNotAvailable}
+  />
 );
 
 /**
@@ -44,7 +47,7 @@ export function ContentPage() {
       NOT_FOUND
     ) : (
       <LoadError
-        message="We couldn't load this content. Please try again."
+        message={m.learn.catalog.contentError}
         onRetry={() => void contentQuery.refetch()}
       />
     );
@@ -67,7 +70,7 @@ export function ContentPage() {
         <h1 className="text-2xl font-semibold">{item.title}</h1>
         <p className="mt-1 text-primary/70 dark:text-surface/70">{item.description}</p>
         <p className="mt-2 text-xs text-primary/60 dark:text-surface/60">
-          This is a reading view: it shows the content only.
+          {m.learn.catalog.readingView}
         </p>
         <div className="mt-6">
           <EducationalVideo
@@ -76,7 +79,6 @@ export function ContentPage() {
             loadFailed={mediaQuery.isError}
             onRetryLoad={() => void mediaQuery.refetch()}
             title={item.title}
-            subject="this topic"
           />
         </div>
         <div className="mt-8">
@@ -96,7 +98,7 @@ export function ContentPage() {
         to={`${learnPath()}/${encodeURIComponent(languageCode ?? "")}/${encodeURIComponent(levelId ?? "")}`}
         className="text-sm underline underline-offset-2"
       >
-        Back to the content list
+        {m.learn.catalog.backToContent}
       </Link>
       {body}
     </div>

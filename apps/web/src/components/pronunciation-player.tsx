@@ -2,9 +2,13 @@ import type { AudioAssetResponse } from "@verbysia/contracts";
 import { Button } from "@verbysia/ui";
 import { useId, useRef, useState } from "react";
 
+import { m } from "../i18n/index.js";
+
+const t = m.learn.audio;
+
 const LABELS: Record<AudioAssetResponse["purpose"], string> = {
-  pronunciation: "Play the word",
-  "example-pronunciation": "Play the example",
+  pronunciation: t.playWord,
+  "example-pronunciation": t.playExample,
 };
 
 /** Browsers keep the pitch when slowing playback down, so this is the same clip, just slower. */
@@ -33,7 +37,7 @@ export function PronunciationPlayer({ clips }: { clips: AudioAssetResponse[] }) 
 
   return (
     <fieldset className="rounded-md border border-primary/20 p-4 dark:border-surface/20">
-      <legend className="px-1 text-sm font-medium">Pronunciation</legend>
+      <legend className="px-1 text-sm font-medium">{t.heading}</legend>
       <div className="flex flex-wrap items-center gap-2">
         {clips.map((clip) => (
           <Button key={clip.url} variant="secondary" onClick={() => play(clip)}>
@@ -48,15 +52,15 @@ export function PronunciationPlayer({ clips }: { clips: AudioAssetResponse[] }) 
             checked={slow}
             onChange={(e) => setSlow(e.target.checked)}
           />
-          Slow
+          {t.slow}
         </label>
       </div>
       <p className="mt-2 text-xs text-primary/65 dark:text-surface/65">
-        Synthesized voice ({clips[0]?.narrator ?? "narrator"}), generated from the course text.
+        {t.synthesized(clips[0]?.narrator ?? undefined)}
       </p>
       {failed ? (
         <p role="alert" className="mt-2 text-sm text-red-600 dark:text-red-400">
-          The audio could not be played. Please try again.
+          {t.playError}
         </p>
       ) : null}
       {/* One element for all clips: preload nothing until asked. */}

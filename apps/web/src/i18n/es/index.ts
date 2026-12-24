@@ -876,6 +876,21 @@ export const es: Messages = {
     },
   },
   learn: {
+    video: {
+      loading: "Cargando el vídeo…",
+      loadError: "No hemos podido cargar la información del vídeo.",
+      soonTitle: "Vídeo próximamente",
+      soonBody:
+        "El vídeo de este material todavía no está publicado. Todo lo que necesitas está más abajo en esta página.",
+      objective: "En este vídeo:",
+      playError: "No se ha podido reproducir el vídeo.",
+      name: (title: string) => `Vídeo: ${title}`,
+      badge: "Vídeo",
+      captions: "Subtítulos",
+      captionsNote: "Subtítulos y transcripción",
+      watchAgain: "Ver otra vez",
+      transcript: "Transcripción",
+    },
     books: {
       textbookPage: (page) => `Libro del alumno p. ${page}`,
       workbookPage: (page) => `Cuaderno p. ${page}`,
@@ -928,6 +943,10 @@ export const es: Messages = {
     },
     notices: { tryAgain: "Reintentar" },
     catalog: {
+      contentNotFound: "Contenido no encontrado",
+      contentNotAvailable: "Este contenido no está disponible.",
+      readingView: "Esta es una vista de lectura: solo muestra el contenido.",
+      backToContent: "Volver a la lista de contenidos",
       title: "Temario del curso",
       loadingLanguages: "Cargando cursos…",
       languagesError: "No hemos podido cargar los cursos. Inténtalo de nuevo.",
@@ -976,6 +995,10 @@ export const es: Messages = {
       canDo: "Sé…",
     },
     lessons: {
+      number: (n: string) => `Lección ${n}`,
+      nextLesson: (title: string) => `Siguiente lección: ${title}`,
+      exercisesAnswered: (done: string, total: string) =>
+        `Ejercicios respondidos: ${done} de ${total}`,
       title: "Lecciones",
       loading: "Cargando lecciones…",
       error: "No hemos podido cargar las lecciones. Inténtalo de nuevo.",
@@ -1014,6 +1037,9 @@ export const es: Messages = {
       allAnswered: "Has respondido todos los ejercicios.",
     },
     exercises: {
+      positionOf: (n: string, total: string) => `Ejercicio ${n} de ${total}`,
+      lastAttempt: (correct: boolean, attempts: string) =>
+        `Último intento: ${correct ? "correcto" : "incorrecto"} (intentos: ${attempts}).`,
       heading: "Ejercicio",
       loading: "Cargando el ejercicio…",
       notFoundTitle: "Ejercicio no encontrado",
@@ -1086,6 +1112,7 @@ export const es: Messages = {
       historyLabel: "Historial de puntos",
     },
     achievements: {
+      unlockedOf: (done: string, total: string) => `Conseguidos: ${done} de ${total}`,
       title: "Logros",
       yours: "Tus logros",
       history: "Historial de puntos",
@@ -1098,6 +1125,13 @@ export const es: Messages = {
       listLabel: "Logros",
     },
     audio: {
+      heading: "Pronunciación",
+      playWord: "Escuchar la palabra",
+      playExample: "Escuchar el ejemplo",
+      slow: "Despacio",
+      synthesized: (narrator: string | undefined) =>
+        `Voz sintética${narrator ? ` (${narrator})` : ""}, generada a partir del texto del curso.`,
+      playError: "No se ha podido reproducir el audio. Inténtalo de nuevo.",
       play: (word: string) => `Escuchar la pronunciación: ${word}`,
       failed: (word: string) => `No se ha podido reproducir «${word}». Inténtalo de nuevo`,
       playTitle: "Escuchar la pronunciación",
@@ -1112,6 +1146,7 @@ export const es: Messages = {
   },
   account: {
     profile: {
+      saved: "Perfil guardado.",
       title: "Tu perfil",
       loading: "Cargando tu perfil…",
       error: "No hemos podido cargar tu perfil. Inténtalo de nuevo.",
@@ -1170,6 +1205,7 @@ export const es: Messages = {
       wrongPassword: "Contraseña incorrecta.",
     },
     email: {
+      subscribedSince: (date: string) => `Suscripción activa desde el ${date}.`,
       heading: "Preferencias de email",
       loading: "Cargando las preferencias de email…",
       error: "No hemos podido cargar tus preferencias de email.",
@@ -1221,6 +1257,9 @@ export const es: Messages = {
     },
   },
   vocabulary: {
+    learnedOf: (done: string, total: string) => `Aprendidas: ${done} de ${total}`,
+    nextWord: "Siguiente palabra:",
+    seeInLesson: (title: string) => `Verla en una lección: ${title}`,
     title: "Vocabulario",
     mine: "Mi vocabulario",
     browse: "Explorar el vocabulario",

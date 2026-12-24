@@ -37,7 +37,10 @@ export function VocabularyCategoryList({
               >
                 <span className="font-medium">{category.title}</span>
                 <span className="text-sm text-primary/70 dark:text-surface/70">
-                  {category.progress.learned} of {category.progress.itemCount} learned
+                  {m.vocabulary.learnedOf(
+                    String(category.progress.learned),
+                    String(category.progress.itemCount),
+                  )}
                 </span>
               </button>
             </li>

@@ -33,7 +33,7 @@ export function LessonCard({ lesson, position, href }: LessonCardProps) {
     <li className="rounded-lg border border-primary/20 px-4 py-4 dark:border-surface/20">
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
         <p className="text-xs font-medium uppercase tracking-wide text-primary/70 dark:text-surface/70">
-          Lesson {position}
+          {m.learn.lessons.number(String(position))}
         </p>
         <span className="flex flex-wrap items-center gap-2">
           <MediaBadge contentType="lesson" contentId={lesson.id} />

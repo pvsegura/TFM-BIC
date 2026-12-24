@@ -115,7 +115,7 @@ describe("ExercisePlayer", () => {
   it("names the exercise by its place in the lesson, and its kind", () => {
     renderPlayer();
 
-    expect(screen.getByRole("heading", { level: 1, name: "Exercise 2 of 3" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "Ćwiczenie 2 z 3" })).toBeInTheDocument();
     expect(screen.getByText("Wybór odpowiedzi")).toBeInTheDocument();
   });
 
@@ -177,13 +177,13 @@ describe("ExercisePlayer", () => {
       } as unknown as ExerciseResponse,
     });
 
-    expect(screen.getByText(/Your last attempt was not correct/)).toHaveTextContent("2 attempts");
+    expect(screen.getByText(/Ostatnia próba: źle/)).toHaveTextContent("liczba prób: 2");
   });
 
   it("says nothing about earlier attempts to a student who has none", () => {
     renderPlayer();
 
-    expect(screen.queryByText(/last attempt/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Ostatnia próba/)).not.toBeInTheDocument();
   });
 
   it("drops that reminder once a verdict is showing, so the two never disagree", () => {
@@ -196,7 +196,7 @@ describe("ExercisePlayer", () => {
       evaluation: INCORRECT,
     });
 
-    expect(screen.queryByText(/last attempt/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Ostatnia próba/)).not.toBeInTheDocument();
   });
 
   describe("with a verdict", () => {

@@ -95,7 +95,7 @@ export function ExercisePlayer({
 
   const heading =
     position !== null && total !== null
-      ? `Exercise ${String(position)} of ${String(total)}`
+      ? m.learn.exercises.positionOf(String(position), String(total))
       : m.learn.exercises.typeFallback;
   const last = exercise.result;
   const showsLastAttempt = last.status !== "unanswered" && !evaluation;
@@ -117,8 +117,7 @@ export function ExercisePlayer({
         </p>
         {showsLastAttempt ? (
           <p className="mt-2 text-sm">
-            Your last attempt was {last.status === "correct" ? "correct" : "not correct"} (
-            {last.attemptCount} {last.attemptCount === 1 ? "attempt" : "attempts"} so far).
+            {m.learn.exercises.lastAttempt(last.status === "correct", String(last.attemptCount))}
           </p>
         ) : null}
       </header>

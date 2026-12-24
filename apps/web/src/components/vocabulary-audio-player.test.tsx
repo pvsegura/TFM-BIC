@@ -7,6 +7,7 @@ import { ApiError } from "../services/api-error.js";
 import * as audioApi from "../services/audio-generations-api.js";
 import * as authApi from "../services/auth-api.js";
 import { VocabularyAudioPlayer } from "./vocabulary-audio-player.js";
+import { m } from "../i18n/index.js";
 
 const AUDIO = new Blob([new Uint8Array([1])], { type: "audio/wav" });
 
@@ -89,7 +90,7 @@ describe("VocabularyAudioPlayer", () => {
     expect(revokeObjectURL).toHaveBeenCalledWith("blob:clip-2");
   });
 
-  it("shows the server's fixed message on failure, and lets the student try again", async () => {
+  it("says in the interface language what went wrong, and lets the student try again", async () => {
     const spy = vi
       .spyOn(audioApi, "requestVocabularyAudio")
       .mockRejectedValueOnce(new ApiError("Audio generation is temporarily unavailable.", 503))
@@ -98,9 +99,7 @@ describe("VocabularyAudioPlayer", () => {
 
     await userEvent.click(screen.getByRole("button", { name: "Posłuchaj słowa" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(
-      "Audio generation is temporarily unavailable.",
-    );
+    expect(await screen.findByRole("alert")).toHaveTextContent(m.errors.byStatus[503] ?? "?");
     expect(document.querySelector("audio")).toBeNull();
 
     await userEvent.click(screen.getByRole("button", { name: "Posłuchaj słowa" }));
@@ -109,15 +108,13 @@ describe("VocabularyAudioPlayer", () => {
     expect(spy).toHaveBeenCalledTimes(2);
   });
 
-  it("shows a generic message for an unexpected failure", async () => {
+  it("says the server could not be reached when the request never got there", async () => {
     vi.spyOn(audioApi, "requestVocabularyAudio").mockRejectedValue(new TypeError("network"));
     renderPlayer();
 
     await userEvent.click(screen.getByRole("button", { name: "Posłuchaj słowa" }));
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(
-      "We couldn't generate audio. Please try again.",
-    );
+    expect(await screen.findByRole("alert")).toHaveTextContent(m.errors.network);
   });
 
   it("is operable by keyboard alone", async () => {

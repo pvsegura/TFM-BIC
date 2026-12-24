@@ -38,7 +38,7 @@ export function LessonExercises({ lessonId }: { lessonId: string }) {
         {m.learn.lessons.practiceHeading}
       </h2>
       <p className="mt-1 text-sm text-primary/70 dark:text-surface/70">
-        {progress.answered} of {progress.total} exercises answered
+        {m.learn.lessons.exercisesAnswered(String(progress.answered), String(progress.total))}
       </p>
       {progress.total > 0 && progress.answered === progress.total ? (
         <p className="mt-1 text-sm font-medium">{m.learn.lessons.allAnswered}</p>

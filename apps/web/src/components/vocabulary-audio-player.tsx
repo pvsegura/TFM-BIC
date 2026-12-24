@@ -2,7 +2,7 @@ import { Button } from "@verbysia/ui";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { useVocabularyAudio } from "../hooks/use-audio-generation.js";
-import { ApiError } from "../services/api-error.js";
+import { errorMessage } from "../services/api-error.js";
 import type { VocabularyAudioRequest } from "../services/audio-generations-api.js";
 import { m } from "../i18n/index.js";
 
@@ -70,11 +70,6 @@ export function VocabularyAudioPlayer({ vocabularyId, hasExample }: VocabularyAu
     });
   };
 
-  const errorMessage =
-    mutation.error instanceof ApiError
-      ? mutation.error.message
-      : "We couldn't generate audio. Please try again.";
-
   return (
     <fieldset className="rounded-md border border-primary/20 p-4 dark:border-surface/20">
       <legend className="px-1 text-sm font-medium">{m.vocabulary.listen}</legend>
@@ -114,7 +109,7 @@ export function VocabularyAudioPlayer({ vocabularyId, hasExample }: VocabularyAu
       </p>
       {mutation.isError ? (
         <p role="alert" className="text-sm text-red-600 dark:text-red-400">
-          {errorMessage}
+          {errorMessage(mutation.error)}
         </p>
       ) : null}
 

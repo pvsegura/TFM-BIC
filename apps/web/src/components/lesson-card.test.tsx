@@ -42,7 +42,7 @@ describe("LessonCard", () => {
 
     expect(screen.getByRole("heading", { level: 3, name: "First lesson" })).toBeInTheDocument();
     expect(screen.getByText("About the first lesson.")).toBeInTheDocument();
-    expect(screen.getByText("Lesson 3")).toBeInTheDocument();
+    expect(screen.getByText("Lekcja 3")).toBeInTheDocument();
   });
 
   it("is one list item, so a screen reader announces it as part of the ordered list", () => {

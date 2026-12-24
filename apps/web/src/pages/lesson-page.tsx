@@ -106,7 +106,6 @@ export function LessonPage() {
               loadFailed={mediaQuery.isError}
               onRetryLoad={() => void mediaQuery.refetch()}
               title={lesson.title}
-              subject="this lesson"
               afterVideo={
                 <>
                   <p className="flex flex-wrap gap-x-5 gap-y-1">
@@ -151,7 +150,7 @@ export function LessonPage() {
                       to={`${LESSONS_HREF}/${enc(next.id)}`}
                       className="font-medium underline underline-offset-2"
                     >
-                      Next lesson: {next.title} →
+                      {m.learn.lessons.nextLesson(next.title)} →
                     </Link>
                   </li>
                 ) : null}

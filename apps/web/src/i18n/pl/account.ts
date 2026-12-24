@@ -1,6 +1,7 @@
 /** Profile, personal data (GDPR), email preferences and newsletter pages. */
 export const account = {
   profile: {
+    saved: "Profil zapisany.",
     title: "Twój profil",
     loading: "Wczytywanie profilu…",
     error: "Nie udało się wczytać profilu. Spróbuj ponownie.",
@@ -58,6 +59,7 @@ export const account = {
     wrongPassword: "Nieprawidłowe hasło.",
   },
   email: {
+    subscribedSince: (date: string) => `Subskrypcja aktywna od ${date}.`,
     heading: "Preferencje e-mail",
     loading: "Wczytywanie preferencji e-mail…",
     error: "Nie udało się wczytać preferencji e-mail.",

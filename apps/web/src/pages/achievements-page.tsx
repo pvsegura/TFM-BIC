@@ -20,7 +20,7 @@ function AchievementsSection() {
   return (
     <>
       <p className="text-primary/80 dark:text-surface/80">
-        {unlockedCount} of {totalCount} unlocked
+        {m.learn.achievements.unlockedOf(String(unlockedCount), String(totalCount))}
       </p>
       <div className="mt-4">
         <AchievementList achievements={achievements} />

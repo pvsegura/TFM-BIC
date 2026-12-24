@@ -8,13 +8,7 @@ import {
   useUnsubscribeFromNewsletter,
 } from "../hooks/use-email-preferences.js";
 import { errorMessage } from "../services/api-error.js";
-import { LOCALE, m } from "../i18n/index.js";
-
-const DATE_FORMAT = new Intl.DateTimeFormat(LOCALE, { dateStyle: "long" });
-
-function formatSince(since: string | null): string {
-  return since ? ` since ${DATE_FORMAT.format(new Date(since))}` : "";
-}
+import { formatDate, m } from "../i18n/index.js";
 
 /**
  * Email preferences (M14, ADR-025). Two categories that are deliberately not presented alike:
@@ -104,9 +98,7 @@ function NewsletterPreference({ newsletter }: { newsletter: NewsletterPreference
     unsubscribe.mutate(undefined, {
       onSuccess: () => {
         setConsentGiven(false);
-        setNotice(
-          "You have unsubscribed from the newsletter. You will still receive essential account emails.",
-        );
+        setNotice(m.account.newsletter.unsubscribeDone);
       },
     });
   }
@@ -115,7 +107,11 @@ function NewsletterPreference({ newsletter }: { newsletter: NewsletterPreference
   if (newsletter.status === "subscribed") {
     content = (
       <>
-        <p className="text-sm">{`Subscribed${formatSince(newsletter.since)}.`}</p>
+        <p className="text-sm">
+          {newsletter.since
+            ? m.account.email.subscribedSince(formatDate(newsletter.since))
+            : m.account.email.subscribed}
+        </p>
         <Button className="mt-3" variant="secondary" disabled={busy} onClick={onUnsubscribe}>
           {m.account.email.unsubscribe}
         </Button>

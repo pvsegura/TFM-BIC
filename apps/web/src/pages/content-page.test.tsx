@@ -80,7 +80,7 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     mockApi();
     renderAt("/learn/pl/a1/pl-greetings");
 
-    expect(await screen.findByText(/reading view/i)).toBeInTheDocument();
+    expect(await screen.findByText(/widok do czytania/i)).toBeInTheDocument();
     expect(screen.queryByRole("button", { name: /complete|start|submit|check/i })).toBeNull();
   });
 
@@ -88,7 +88,7 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     mockApi();
     renderAt("/learn/pl/a1/pl-greetings");
 
-    expect(await screen.findByRole("link", { name: /back to the content list/i })).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: /Wróć do listy materiałów/i })).toHaveAttribute(
       "href",
       "/learn/pl/a1",
     );
@@ -119,7 +119,9 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     vi.spyOn(catalogApi, "fetchContent").mockRejectedValue(new ApiError("nope", status));
     renderAt("/learn/pl/a1/pl-draft");
 
-    expect(await screen.findByRole("heading", { name: /content not found/i })).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { name: /Nie znaleziono materiału/i }),
+    ).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Wybierz kurs/i })).toHaveAttribute("href", "/learn");
   });
 
@@ -127,7 +129,9 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     mockApi();
     renderAt("/learn/pl/b2/pl-greetings");
 
-    expect(await screen.findByRole("heading", { name: /content not found/i })).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { name: /Nie znaleziono materiału/i }),
+    ).toBeInTheDocument();
     expect(screen.queryByText("Say hello.")).not.toBeInTheDocument();
   });
 
@@ -140,7 +144,7 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
       .mockResolvedValue(ITEM);
     renderAt("/learn/pl/a1/pl-greetings");
 
-    expect(await screen.findByRole("alert")).toHaveTextContent(/couldn.t load this content/i);
+    expect(await screen.findByRole("alert")).toHaveTextContent(/nie udało się wczytać treści/i);
     await user.click(screen.getByRole("button", { name: "Spróbuj ponownie" }));
 
     expect(await screen.findByRole("heading", { level: 1 })).toBeInTheDocument();

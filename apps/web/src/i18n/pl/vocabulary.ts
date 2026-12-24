@@ -1,4 +1,7 @@
 export const vocabulary = {
+  learnedOf: (done: string, total: string) => `Opanowane: ${done} z ${total}`,
+  nextWord: "Następne słowo:",
+  seeInLesson: (title: string) => `Zobacz w lekcji: ${title}`,
   title: "Słownictwo",
   mine: "Moje słownictwo",
   browse: "Przeglądaj słownictwo",

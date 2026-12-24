@@ -125,10 +125,10 @@ describe("EmailPreferencesSection", () => {
     const user = userEvent.setup();
     renderWithProviders(<EmailPreferencesSection />);
 
-    expect(await screen.findByText(/^Subscribed/)).toBeInTheDocument();
+    expect(await screen.findByText(/^Subskrypcja aktywna od 26 września 2026/)).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Wypisz się" }));
 
-    expect(await screen.findByRole("status")).toHaveTextContent(/unsubscribed/i);
+    expect(await screen.findByRole("status")).toHaveTextContent(/Wypisałeś się/i);
     expect(screen.getByRole("checkbox", { name: /Chcę otrzymywać newsletter/i })).not.toBeChecked();
   });
 
