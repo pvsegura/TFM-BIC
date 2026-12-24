@@ -1,6 +1,8 @@
+import type { PrerenderedSite } from "@verbysia/contracts";
+
 import {
   MARKET_HOME,
-  NOINDEX_SEGMENTS,
+  OG_IMAGES,
   OG_LOCALES,
   SEO_PAGES,
   SITE_NAME,
@@ -42,7 +44,7 @@ const ORGANIZATION = {
 
 function courseSchema(
   page: SeoPage,
-  course: { name: string; teaches: string; inLanguage: SeoLanguage; free: boolean },
+  course: { name: string; teaches: string; inLanguage: SeoLanguage },
 ) {
   return {
     "@context": "https://schema.org",
@@ -54,11 +56,9 @@ function courseSchema(
     teaches: course.teaches,
     educationalLevel: "A1",
     provider: ORGANIZATION,
-    isAccessibleForFree: course.free,
+    // Both courses have a free part and are sold in full; the prices live in the database.
+    isAccessibleForFree: false,
     hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online" },
-    ...(course.free
-      ? { offers: { "@type": "Offer", category: "Free", price: 0, priceCurrency: "EUR" } }
-      : {}),
   };
 }
 
@@ -83,7 +83,6 @@ function structuredData(page: SeoPage): unknown[] {
         name: "Hiszpański dla Polaków — kurs A1",
         teaches: "Język hiszpański (A1)",
         inLanguage: "pl",
-        free: false,
       }),
     );
   } else if (page.schema === "course-pl-for-es") {
@@ -92,19 +91,38 @@ function structuredData(page: SeoPage): unknown[] {
         name: "Polaco para hispanohablantes — curso A1",
         teaches: "Lengua polaca (A1)",
         inLanguage: "es",
-        free: true,
       }),
     );
+  } else if (page.schema === "article") {
+    items.push({
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: page.title.replace(/ \| [^|]*$/, ""),
+      description: page.description,
+      mainEntityOfPage: absolute(page.path),
+      image: absolute(OG_IMAGES[page.language]),
+      inLanguage: page.language,
+      isAccessibleForFree: true,
+      ...(page.updated ? { dateModified: page.updated } : {}),
+      author: ORGANIZATION,
+      publisher: ORGANIZATION,
+    });
   }
   if (page.breadcrumb) {
-    const home = MARKET_HOME[page.language];
+    const trail = [
+      MARKET_HOME[page.language],
+      ...(page.parent ? [page.parent] : []),
+      { name: page.breadcrumb, path: page.path },
+    ];
     items.push({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: home.name, item: absolute(home.path) },
-        { "@type": "ListItem", position: 2, name: page.breadcrumb, item: absolute(page.path) },
-      ],
+      itemListElement: trail.map((step, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: step.name,
+        item: absolute(step.path),
+      })),
     });
   }
   return items;
@@ -125,13 +143,16 @@ export function seoHeadTags(page: SeoPage): string {
     ...alternates.map(
       ([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${absolute(path)}" />`,
     ),
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${page.schema === "article" ? "article" : "website"}" />`,
     `<meta property="og:site_name" content="${SITE_NAME}" />`,
     `<meta property="og:locale" content="${OG_LOCALES[page.language]}" />`,
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:title" content="${escapeHtml(page.title)}" />`,
     `<meta property="og:description" content="${escapeHtml(page.description)}" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    `<meta property="og:image" content="${absolute(OG_IMAGES[page.language])}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
     ...structuredData(page).map(jsonLd),
   ];
   return tags.join("\n    ");
@@ -157,9 +178,31 @@ function withHead(shell: string, lang: string, headTags: string): string {
   return html.replace("</head>", `    ${headTags}\n  </head>`);
 }
 
-/** The shell for one indexable page. */
-export function shellForPage(shell: string, page: SeoPage): string {
-  return withHead(shell, page.language, seoHeadTags(page));
+const EMPTY_ROOT = '<div id="root"></div>';
+
+/**
+ * The shell for one indexable page. `content` is the page's prerendered HTML (our own build's
+ * output, already escaped by React); the SPA replaces it when it starts.
+ */
+export function shellForPage(shell: string, page: SeoPage, content = ""): string {
+  const html = withHead(shell, page.language, seoHeadTags(page));
+  if (content === "") return html;
+  if (!html.includes(EMPTY_ROOT)) throw new Error("The SPA shell has no empty #root.");
+  return html.replace(EMPTY_ROOT, () => `<div id="root">${content}</div>`);
+}
+
+/** The guides (content/guides), as the web build described them, as indexable pages. */
+export function guideSeoPages(guides: PrerenderedSite["guides"]): SeoPage[] {
+  return guides.map(({ language, parent, ...guide }) => {
+    if (!(language in MARKET_HOME)) throw new Error(`No market for the guide ${guide.path}.`);
+    return {
+      ...guide,
+      language: language as SeoLanguage,
+      ...(parent ? { parent } : {}),
+      schema: parent ? "article" : "none",
+      sitemap: { priority: 0.8, changefreq: "monthly" },
+    };
+  });
 }
 
 /** The shell for a page search engines should not index (utility pages, the 404 page). */
@@ -174,20 +217,23 @@ export function noindexShell(shell: string, title: string): string {
   );
 }
 
-export type SpaPathKind = "seo-page" | "spa" | "noindex" | "not-found";
+export type SpaPathKind = "seo-page" | "noindex" | "not-found";
 
 const SEO_PATHS = new Set(SEO_PAGES.map((page) => page.path));
 
-/** How the server should answer a page navigation to `pathname`. */
+/**
+ * How the server should answer a page navigation to `pathname`. Every page the SPA routes but the
+ * list does not name is `noindex`: the study sections would otherwise all reach a search engine
+ * with the same title and no text of their own.
+ */
 export function classifySpaPath(pathname: string): SpaPathKind {
   if (SEO_PATHS.has(pathname)) return "seo-page";
   const segment = pathname.split("/")[1] ?? "";
   // /es/… holds only the listed Spanish pages and the Polish course's study sections.
   if (segment === "es") {
-    return SPANISH_SPA_SEGMENTS.has(pathname.split("/")[2] ?? "") ? "spa" : "not-found";
+    return SPANISH_SPA_SEGMENTS.has(pathname.split("/")[2] ?? "") ? "noindex" : "not-found";
   }
-  if (!SPA_ROUTE_SEGMENTS.has(segment)) return "not-found";
-  return NOINDEX_SEGMENTS.has(segment) ? "noindex" : "spa";
+  return SPA_ROUTE_SEGMENTS.has(segment) ? "noindex" : "not-found";
 }
 
 /** /sitemap.xml with hreflang alternates, built from the page list. */
@@ -205,7 +251,8 @@ export function buildSitemap(pages: readonly SeoPage[] = SEO_PAGES): string {
                 `\n    <xhtml:link rel="alternate" hreflang="${lang}" href="${absolute(path ?? "")}"/>`,
             )
             .join("");
-    return `  <url>\n    <loc>${absolute(page.path)}</loc>${links}\n    <changefreq>${page.sitemap.changefreq}</changefreq>\n    <priority>${page.sitemap.priority.toFixed(1)}</priority>\n  </url>`;
+    const lastmod = page.updated ? `\n    <lastmod>${page.updated}</lastmod>` : "";
+    return `  <url>\n    <loc>${absolute(page.path)}</loc>${links}${lastmod}\n    <changefreq>${page.sitemap.changefreq}</changefreq>\n    <priority>${page.sitemap.priority.toFixed(1)}</priority>\n  </url>`;
   });
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`;
 }

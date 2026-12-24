@@ -38,7 +38,7 @@ const grammarExampleSchema = z.strictObject({
   note: plainText(300).optional(),
 });
 
-const grammarSectionSchema = z
+export const grammarSectionSchema = z
   .strictObject({
     heading: plainText(120).optional(),
     text: plainText(1000).optional(),

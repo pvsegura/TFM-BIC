@@ -4,8 +4,10 @@ import { defineConfig } from "vite";
 
 import { WEB_SECURITY_HEADERS } from "./src/security/security-headers.js";
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), tailwindcss()],
+  // The prerender bundle (package.json build) needs no copy of the public files.
+  build: { copyPublicDir: isSsrBuild !== true },
   // The production build is served with its security headers (M16, ADR-027) — the same values a
   // production host must send. Not applied to the dev server: its hot-reload client needs inline
   // scripts. `preview.proxy` defaults to `server.proxy` below.
@@ -89,4 +91,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

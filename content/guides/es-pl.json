@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "courseId": "es-pl",
+  "basePath": "/poradnik",
+  "updated": "2026-12-22",
+  "index": {
+    "metaTitle": "Gramatyka hiszpańska po polsku — poradnik | Verbysia",
+    "metaDescription": "Gramatyka hiszpańska wyjaśniona po polsku: ser czy estar, odmiana czasowników, rodzajniki, gustar, liczby i wymowa. Tabele, przykłady i typowe błędy Polaków.",
+    "breadcrumb": "Poradnik",
+    "title": "Gramatyka hiszpańska wyjaśniona po polsku",
+    "lead": "Krótkie poradniki z tabelami, przykładami i błędami, które najczęściej popełniają Polacy. Bez konta i za darmo."
+  },
+  "labels": {
+    "mistakes": "Typowe błędy Polaków",
+    "wrong": "Źle",
+    "right": "Dobrze",
+    "faq": "Najczęstsze pytania",
+    "related": "Zobacz też",
+    "all": "Wszystkie poradniki",
+    "ctaTitle": "Przećwicz to w praktyce",
+    "ctaText": "Przeczytanie tabeli to dopiero początek. W darmowym wyzwaniu 7 dni użyjesz tych form w dialogach i ćwiczeniach, z wyjaśnieniami po polsku.",
+    "ctaPrimary": "Zacznij darmowe wyzwanie",
+    "ctaPrimaryTo": "/wyzwanie-7-dni",
+    "ctaSecondary": "Zobacz kurs A1",
+    "ctaSecondaryTo": "/kurs-a1"
+  },
+  "guides": [
+    {
+      "slug": "ser-czy-estar",
+      "topicId": "es-ref-key-irregulars",
+      "breadcrumb": "Ser czy estar",
+      "metaTitle": "Ser czy estar? Różnica, odmiana i przykłady | Verbysia",
+      "metaDescription": "Kiedy ser, a kiedy estar? Prosta zasada po polsku, tabela odmiany, przykłady i błędy, które najczęściej popełniają Polacy uczący się hiszpańskiego.",
+      "title": "Ser czy estar? Różnica wyjaśniona po polsku",
+      "intro": [
+        "Po polsku mamy jedno „być”, a po hiszpańsku dwa czasowniki: ser i estar. Nie da się ich używać zamiennie, bo mówią o czymś innym. Ser odpowiada na pytanie, kim lub czym ktoś albo coś jest. Estar mówi, gdzie się znajduje i w jakim jest stanie.",
+        "Popularna reguła „ser na stałe, estar na chwilę” często zawodzi: Madrid está en España, choć Madryt się nie przeprowadzi. Lepiej zapytać: czy opisuję tożsamość i cechy (ser), czy miejsce i stan (estar)?"
+      ],
+      "sections": [
+        {
+          "heading": "Przymiotniki, które zmieniają znaczenie",
+          "text": "Niektóre przymiotniki łączą się z oboma czasownikami, ale znaczą wtedy co innego. Tu wybór między ser i estar zmienia sens całego zdania.",
+          "table": {
+            "columns": ["Przymiotnik", "z ser", "z estar"],
+            "rows": [
+              ["aburrido", "es aburrido — jest nudny", "está aburrido — nudzi się"],
+              ["listo", "es listo — jest bystry", "está listo — jest gotowy"],
+              [
+                "malo",
+                "es malo — jest zły, niedobry",
+                "está malo — jest chory; o jedzeniu: zepsute"
+              ],
+              ["rico", "es rico — jest bogaty", "está rico — jest smaczny"]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Soy en casa.",
+          "right": "Estoy en casa.",
+          "why": "Miejsce, w którym ktoś się znajduje, to zawsze estar."
+        },
+        {
+          "wrong": "Estoy médico.",
+          "right": "Soy médico.",
+          "why": "Zawód należy do tożsamości, więc ser. Bez rodzajnika."
+        },
+        {
+          "wrong": "Soy cansado.",
+          "right": "Estoy cansado.",
+          "why": "Zmęczenie to stan, a nie cecha."
+        },
+        {
+          "wrong": "La fiesta está en mi casa.",
+          "right": "La fiesta es en mi casa.",
+          "why": "Wyjątek: o miejscu wydarzeń (impreza, koncert, lekcja) mówimy z ser."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak powiedzieć „jestem z Polski”?",
+          "answer": "Soy de Polonia. Pochodzenie to część tożsamości, dlatego używamy ser."
+        },
+        {
+          "question": "Dlaczego mówi się está casado, a nie es casado?",
+          "answer": "Stan cywilny zwykle traktuje się jak stan, dlatego najczęściej usłyszysz está casado i está soltera. Forma z ser też istnieje, ale jest rzadsza."
+        }
+      ],
+      "related": [
+        "hay-czy-esta",
+        "czas-terazniejszy-hiszpanski",
+        "czasowniki-nieregularne-hiszpanski"
+      ]
+    },
+    {
+      "slug": "czas-terazniejszy-hiszpanski",
+      "topicId": "es-ref-present-regular",
+      "breadcrumb": "Czas teraźniejszy",
+      "metaTitle": "Czas teraźniejszy w hiszpańskim — odmiana | Verbysia",
+      "metaDescription": "Presente po polsku: końcówki czasowników na -ar, -er i -ir, tabela odmiany, lista najczęstszych czasowników regularnych, przykłady i typowe błędy.",
+      "title": "Czas teraźniejszy w hiszpańskim (presente)",
+      "intro": [
+        "Czas teraźniejszy, czyli presente de indicativo, to pierwszy czas, którego potrzebujesz po hiszpańsku. Działa podobnie jak po polsku: czasownik ma inną końcówkę dla każdej osoby, więc zaimek „ja”, „ty” zwykle pomijamy.",
+        "Wystarczą trzy wzory. Patrzysz na końcówkę bezokolicznika (-ar, -er lub -ir), odcinasz ją i dodajesz końcówkę osoby."
+      ],
+      "sections": [
+        {
+          "heading": "Kiedy używamy presente?",
+          "text": "Presente opisuje to, co dzieje się teraz, to, co robimy regularnie, i fakty. Można nim też mówić o bliskiej przyszłości, tak jak po polsku „jutro pracuję”.",
+          "examples": [
+            {
+              "text": "Trabajo en una oficina.",
+              "translation": "Pracuję w biurze."
+            },
+            {
+              "text": "Los lunes como en casa.",
+              "translation": "W poniedziałki jem w domu."
+            },
+            { "text": "Mañana trabajo.", "translation": "Jutro pracuję." }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Nosotros vivemos en Varsovia.",
+          "right": "Vivimos en Varsovia.",
+          "why": "Czasowniki na -ir mają w pierwszej osobie liczby mnogiej końcówkę -imos, nie -emos."
+        },
+        {
+          "wrong": "¿Usted hablas español?",
+          "right": "¿Usted habla español?",
+          "why": "Usted (Pan, Pani) łączy się z formą trzeciej osoby, tak jak po polsku „Pan mówi”."
+        },
+        {
+          "wrong": "Yo trabajo, yo estudio y yo cocino.",
+          "right": "Trabajo, estudio y cocino.",
+          "why": "Gramatycznie poprawne, ale nienaturalne: końcówka -o już mówi, że chodzi o „ja”."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ile jest koniugacji w hiszpańskim?",
+          "answer": "Trzy: czasowniki na -ar (hablar), na -er (comer) i na -ir (vivir). Najwięcej jest tych na -ar."
+        },
+        {
+          "question": "Czym różni się hablo od estoy hablando?",
+          "answer": "Hablo to zwykłe „mówię”, także regularnie. Estoy hablando podkreśla, że czynność trwa dokładnie w tej chwili. Po polsku oba tłumaczymy jako „mówię”."
+        }
+      ],
+      "related": ["czasowniki-nieregularne-hiszpanski", "ser-czy-estar", "zaimki-hiszpanskie"]
+    },
+    {
+      "slug": "czasowniki-nieregularne-hiszpanski",
+      "topicId": "es-ref-present-irregular",
+      "breadcrumb": "Czasowniki nieregularne",
+      "metaTitle": "Czasowniki nieregularne w hiszpańskim — tabela | Verbysia",
+      "metaDescription": "Hiszpańskie czasowniki nieregularne w czasie teraźniejszym: querer, poder, pedir, hacer, saber, decir i inne. Tabele odmiany i wyjaśnienia po polsku.",
+      "title": "Hiszpańskie czasowniki nieregularne w czasie teraźniejszym",
+      "intro": [
+        "Najczęstsze hiszpańskie czasowniki są nieregularne, ale rzadko w sposób przypadkowy. Większość pasuje do kilku grup, więc zamiast uczyć się każdego osobno, zapamiętaj grupę i jeden wzór.",
+        "Pierwsza grupa zmienia samogłoskę w środku (querer → quiero), druga ma nietypową tylko formę „ja” (hacer → hago), a naprawdę nieprzewidywalnych czasowników jest niewiele."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo podo ayudarte.",
+          "right": "Puedo ayudarte.",
+          "why": "Poder zmienia o na ue wszędzie tam, gdzie pada akcent."
+        },
+        {
+          "wrong": "Quieremos un café.",
+          "right": "Queremos un café.",
+          "why": "W formach nosotros i vosotros samogłoska się nie zmienia."
+        },
+        {
+          "wrong": "Yo sabo la respuesta.",
+          "right": "Sé la respuesta.",
+          "why": "Saber ma nieregularną pierwszą osobę: sé, z akcentem."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Których czasowników nieregularnych nauczyć się najpierw?",
+          "answer": "Ser, estar, tener, ir, hacer, querer, poder, saber, decir i venir. Pojawiają się niemal w każdej rozmowie."
+        },
+        {
+          "question": "Czym różni się saber od conocer?",
+          "answer": "Saber to wiedzieć coś lub umieć (Sé nadar — umiem pływać). Conocer to znać osobę albo miejsce (Conozco Madrid — znam Madryt)."
+        }
+      ],
+      "related": ["czas-terazniejszy-hiszpanski", "ser-czy-estar", "gustar-odmiana"]
+    },
+    {
+      "slug": "rodzajniki-hiszpanskie",
+      "topicId": "es-ref-articles-gender",
+      "breadcrumb": "Rodzajniki",
+      "metaTitle": "Rodzajniki w hiszpańskim: el, la, un, una | Verbysia",
+      "metaDescription": "Rodzajniki hiszpańskie po polsku: kiedy el i la, a kiedy un i una, jak rozpoznać rodzaj rzeczownika, wyjątki (el problema, la mano) i liczba mnoga.",
+      "title": "Rodzajniki hiszpańskie: el, la, un, una",
+      "intro": [
+        "W polskim nie ma rodzajników, więc na początku łatwo o nich zapomnieć. Po hiszpańsku stoją prawie przed każdym rzeczownikiem i mówią dwie rzeczy: jaki jest jego rodzaj i czy chodzi o coś konkretnego.",
+        "Rodzajnik nieokreślony (un, una) wprowadza coś nowego: „jakiś”, „pewien”. Określony (el, la) wskazuje coś, co rozmówca już zna: „ten, o którym mówimy”. Są też tylko dwa rodzaje, męski i żeński: nijakiego nie ma."
+      ],
+      "sections": [
+        {
+          "heading": "Un czy el? Porównaj",
+          "examples": [
+            {
+              "text": "Hay un perro en la calle.",
+              "translation": "Na ulicy jest (jakiś) pies.",
+              "note": "Pierwszy raz mówimy o tym psie."
+            },
+            {
+              "text": "El perro es de mi vecina.",
+              "translation": "(Ten) pies jest mojej sąsiadki.",
+              "note": "Już wiadomo, o którego psa chodzi."
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "la problema",
+          "right": "el problema",
+          "why": "Wiele słów pochodzenia greckiego na -ma jest rodzaju męskiego: el problema, el tema, el idioma."
+        },
+        {
+          "wrong": "el mano",
+          "right": "la mano",
+          "why": "Mano kończy się na -o, ale jest rodzaju żeńskiego."
+        },
+        {
+          "wrong": "Voy a el cine.",
+          "right": "Voy al cine.",
+          "why": "A + el zawsze łączy się w al, a de + el w del."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dlaczego mówi się el agua, skoro to rodzaj żeński?",
+          "answer": "Przed rzeczownikami żeńskimi, które zaczynają się od akcentowanego a, stawia się el, żeby dwa a się nie zlały. Słowo pozostaje żeńskie: el agua fría, las aguas."
+        },
+        {
+          "question": "Czy rodzaj hiszpański zgadza się z polskim?",
+          "answer": "Często nie. Książka jest żeńska, a el libro męski; stół jest męski, a la mesa żeńska. Dlatego ucz się słowa od razu z rodzajnikiem."
+        }
+      ],
+      "related": ["hay-czy-esta", "liczby-po-hiszpansku", "ser-czy-estar"]
+    },
+    {
+      "slug": "gustar-odmiana",
+      "topicId": "es-ref-gustar",
+      "breadcrumb": "Gustar",
+      "metaTitle": "Gustar — odmiana i użycie: me gusta, me gustan | Verbysia",
+      "metaDescription": "Jak działa gustar po hiszpańsku? Me gusta czy me gustan, zaimki me, te, le, różnica między gustar a encantar, przykłady i błędy Polaków.",
+      "title": "Gustar: jak powiedzieć „lubię” po hiszpańsku",
+      "intro": [
+        "Hiszpańskie „lubię kawę” to Me gusta el café, dosłownie „podoba mi się kawa”. Dla Polaka to dobra wiadomość: mamy identyczną konstrukcję. „Podoba mi się ten film” i Me gusta esta película są zbudowane tak samo.",
+        "Trzeba tylko przestać tłumaczyć „lubię” słowo w słowo i zacząć od „podoba mi się”."
+      ],
+      "sections": [
+        {
+          "heading": "Gustar, encantar, interesar",
+          "text": "Tak samo działają inne częste czasowniki. Encantar jest mocniejsze niż gustar, dlatego nie dodajemy do niego mucho.",
+          "table": {
+            "columns": ["Hiszpański", "Polski"],
+            "rows": [
+              ["Me gusta mucho la playa.", "Bardzo lubię plażę."],
+              ["Me encanta la playa.", "Uwielbiam plażę."],
+              ["Me interesa la historia.", "Interesuje mnie historia."],
+              ["Me duele la cabeza.", "Boli mnie głowa."]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo gusto el café.",
+          "right": "Me gusta el café.",
+          "why": "Podmiotem jest kawa, nie „ja”."
+        },
+        {
+          "wrong": "Me gusta los gatos.",
+          "right": "Me gustan los gatos.",
+          "why": "Lubimy wiele rzeczy, więc czasownik jest w liczbie mnogiej: gustan."
+        },
+        {
+          "wrong": "A mí gusta bailar.",
+          "right": "A mí me gusta bailar.",
+          "why": "A mí tylko podkreśla. Zaimka me nie można pominąć."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak powiedzieć „lubię cię” po hiszpańsku?",
+          "answer": "Me gustas znaczy „podobasz mi się” i ma odcień romantyczny. O sympatii do znajomego powiesz raczej Me caes bien."
+        },
+        {
+          "question": "Jak odpowiedzieć „ja też” i „ja też nie”?",
+          "answer": "Na Me gusta odpowiadasz A mí también (mnie też), a na No me gusta — A mí tampoco (mnie też nie)."
+        }
+      ],
+      "related": [
+        "zaimki-hiszpanskie",
+        "czasowniki-nieregularne-hiszpanski",
+        "podstawowe-zwroty-po-hiszpansku"
+      ]
+    },
+    {
+      "slug": "liczby-po-hiszpansku",
+      "topicId": "es-ref-numbers",
+      "breadcrumb": "Liczby",
+      "metaTitle": "Liczby po hiszpańsku od 0 do 1000 i godziny | Verbysia",
+      "metaDescription": "Liczby po hiszpańsku od 0 do 1000 w tabelach, liczebniki porządkowe, godziny i wiek. Zasady pisowni wyjaśnione po polsku i najczęstsze błędy.",
+      "title": "Liczby po hiszpańsku: od 0 do 1000, godziny i wiek",
+      "intro": [
+        "Liczby od 0 do 15 trzeba zapamiętać, a dalej wszystko układa się w logiczny system. Do 29 piszemy je jednym słowem (veintidós), a od 31 osobno, z y w środku (treinta y dos).",
+        "W porównaniu z polskim jest łatwo: po liczbie rzeczownik stoi po prostu w liczbie mnogiej. Nie ma różnicy jak „dwa lata” i „pięć lat”: dos años, cinco años."
+      ],
+      "sections": [
+        {
+          "heading": "Wiek po hiszpańsku",
+          "text": "Lata się „ma”, tak jak po polsku, więc używamy tener, a nie ser.",
+          "examples": [
+            {
+              "text": "¿Cuántos años tienes? — Tengo treinta y dos años.",
+              "translation": "Ile masz lat? — Mam trzydzieści dwa lata."
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Tengo veinte y un años.",
+          "right": "Tengo veintiún años.",
+          "why": "Liczby 21–29 to jedno słowo, a uno skraca się przed rzeczownikiem męskim."
+        },
+        {
+          "wrong": "doscientos personas",
+          "right": "doscientas personas",
+          "why": "Setki od 200 do 900 mają rodzaj: persona jest żeńska."
+        },
+        {
+          "wrong": "ciento euros",
+          "right": "cien euros",
+          "why": "Samo „sto” to cien. Ciento pojawia się dopiero od 101: ciento un euros."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak zapytać o godzinę po hiszpańsku?",
+          "answer": "¿Qué hora es? Odpowiedź zaczyna się od Es la una (pierwsza) albo Son las… przy wszystkich pozostałych godzinach."
+        },
+        {
+          "question": "Jak powiedzieć „o ósmej”?",
+          "answer": "A las ocho. Son las ocho znaczy „jest ósma”, a A las ocho — „o ósmej”."
+        }
+      ],
+      "related": ["podstawowe-zwroty-po-hiszpansku", "wymowa-hiszpanska", "rodzajniki-hiszpanskie"]
+    },
+    {
+      "slug": "hay-czy-esta",
+      "topicId": "es-ref-ir-a-hay",
+      "breadcrumb": "Hay czy está",
+      "metaTitle": "Hay czy está? Różnica i przykłady po polsku | Verbysia",
+      "metaDescription": "Kiedy hay, a kiedy está lub están? Prosta zasada po polsku, tabela porównawcza, przykłady oraz konstrukcja ir a + bezokolicznik do mówienia o planach.",
+      "title": "Hay czy está? Jak powiedzieć „jest” i „są”",
+      "intro": [
+        "Po polsku powiesz „w pobliżu jest apteka” i „apteka jest w pobliżu”. Hiszpański używa tu dwóch różnych czasowników: hay, gdy informujesz, że coś w ogóle istnieje, i está, gdy mówisz, gdzie jest coś znanego.",
+        "Najprostszy test to rodzajnik. Un, una, liczba albo brak rodzajnika — hay. El, la, mi, imię — está."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Está una farmacia cerca.",
+          "right": "Hay una farmacia cerca.",
+          "why": "Mówimy o istnieniu jakiejś apteki, stąd una i hay."
+        },
+        {
+          "wrong": "¿Dónde hay el baño?",
+          "right": "¿Dónde está el baño?",
+          "why": "Rodzajnik el oznacza konkretną, znaną rzecz: está."
+        },
+        {
+          "wrong": "Son dos bancos en la calle.",
+          "right": "Hay dos bancos en la calle.",
+          "why": "Polskie „są” kusi, żeby powiedzieć son. Hay ma jedną formę dla „jest” i dla „są”."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak powiedzieć „nie ma”?",
+          "answer": "No hay: No hay leche (nie ma mleka). O osobie, której nie ma w danym miejscu, powiesz No está: Marta no está."
+        },
+        {
+          "question": "Jak wymawia się hay?",
+          "answer": "Jak polskie „aj”. Litera h jest niema. Tak samo brzmi okrzyk ¡ay!, więc nie pomyl ich w piśmie."
+        }
+      ],
+      "related": ["ser-czy-estar", "rodzajniki-hiszpanskie", "czas-terazniejszy-hiszpanski"]
+    },
+    {
+      "slug": "zaimki-hiszpanskie",
+      "topicId": "es-ref-pronouns",
+      "breadcrumb": "Zaimki",
+      "metaTitle": "Zaimki hiszpańskie: osobowe i dzierżawcze | Verbysia",
+      "metaDescription": "Zaimki hiszpańskie w jednej tabeli: yo, tú, usted, me, te, mi, tu, su, conmigo. Wyjaśnienia po polsku, przykłady i różnica między tú a usted.",
+      "title": "Zaimki hiszpańskie: osobowe, zwrotne i dzierżawcze",
+      "intro": [
+        "Hiszpański ma kilka zestawów zaimków, ale każdy z nich ma odpowiednik po polsku: yo to „ja”, me to „się” lub „mnie”, mi to „mój”, a conmigo to „ze mną”.",
+        "Najwięcej uwagi wymagają dwie rzeczy: zaimek zwrotny zmienia się z osobą (me, te, se), choć po polsku zawsze jest „się”, a su może znaczyć „jego”, „jej”, „ich” i „Pana”."
+      ],
+      "mistakes": [
+        {
+          "wrong": "¿Vienes con mí?",
+          "right": "¿Vienes conmigo?",
+          "why": "Z przyimkiem con są osobne formy: conmigo, contigo."
+        },
+        {
+          "wrong": "Es para yo.",
+          "right": "Es para mí.",
+          "why": "Po przyimkach używamy mí i ti."
+        },
+        {
+          "wrong": "Yo se llamo Ana.",
+          "right": "Me llamo Ana.",
+          "why": "Zaimek zwrotny musi pasować do osoby: yo — me, tú — te."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kiedy tú, a kiedy usted?",
+          "answer": "W Hiszpanii na „ty” przechodzi się szybciej niż w Polsce, także w sklepie czy w pracy. Usted zostaw na sytuacje formalne, urzędy i starsze osoby, których nie znasz."
+        },
+        {
+          "question": "Czym różni się tu od tú?",
+          "answer": "Tú z akcentem to „ty”, a tu bez akcentu to „twój, twoja”: Tú tienes tu libro — ty masz swoją książkę."
+        }
+      ],
+      "related": [
+        "gustar-odmiana",
+        "czas-terazniejszy-hiszpanski",
+        "podstawowe-zwroty-po-hiszpansku"
+      ]
+    },
+    {
+      "slug": "wymowa-hiszpanska",
+      "breadcrumb": "Wymowa",
+      "metaTitle": "Wymowa hiszpańska dla Polaków — zasady czytania | Verbysia",
+      "metaDescription": "Jak czytać po hiszpańsku? Litery c, z, g, j, ll, ñ, h i qu wyjaśnione polskimi dźwiękami, zasady akcentu i błędy w wymowie typowe dla Polaków.",
+      "title": "Wymowa hiszpańska: jak czytać po hiszpańsku",
+      "intro": [
+        "Polak ma w hiszpańskim dużą przewagę: pięć samogłosek a, e, i, o, u brzmi prawie tak samo jak po polsku, a słowa czyta się tak, jak się je pisze. Wystarczy poznać kilka liter, które mylą.",
+        "Poniższe zasady opisują wymowę z Hiszpanii. W Ameryce Łacińskiej główna różnica polega na tym, że z oraz c przed e i i brzmią jak zwykłe „s”."
+      ],
+      "sections": [
+        {
+          "heading": "Litery, które czyta się inaczej niż po polsku",
+          "table": {
+            "columns": ["Litera", "Jak brzmi", "Przykład"],
+            "rows": [
+              [
+                "c przed e, i oraz z",
+                "jak angielskie th w „think”",
+                "cena (kolacja), zapato (but)"
+              ],
+              ["c przed a, o, u", "k", "casa (dom)"],
+              ["qu", "k (u jest nieme)", "queso (ser)"],
+              ["g przed e, i oraz j", "mocne polskie „ch”", "gente (ludzie), jamón (szynka)"],
+              ["gu przed e, i", "g (u jest nieme)", "guitarra (gitara)"],
+              ["h", "nieme", "hola (cześć)"],
+              ["ch", "„cz”", "chico (chłopak)"],
+              ["ll oraz y", "zbliżone do „j”", "calle (ulica), yo (ja)"],
+              ["ñ", "„ń”", "España (Hiszpania)"],
+              ["v", "tak samo jak b", "vino (wino)"]
+            ]
+          }
+        },
+        {
+          "heading": "Gdzie pada akcent?",
+          "text": "Jeśli słowo kończy się na samogłoskę, n lub s, akcentujemy przedostatnią sylabę, tak jak po polsku: casa, hablan. Jeśli kończy się na inną spółgłoskę, akcent pada na ostatnią: hotel, ciudad. Każde odstępstwo zaznacza kreska nad samogłoską: café, teléfono.",
+          "examples": [
+            {
+              "text": "Papa / papá",
+              "translation": "ziemniak (Ameryka Łacińska) lub papież / tata",
+              "note": "Sam akcent zmienia znaczenie słowa."
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "vino czytane przez „w”",
+          "right": "vino czytane przez „b”",
+          "why": "W hiszpańskim v i b to ten sam dźwięk. Polskiego „w” w ogóle nie ma."
+        },
+        {
+          "wrong": "hola z wyraźnym „h”",
+          "right": "„ola”",
+          "why": "Litera h jest zawsze niema."
+        },
+        {
+          "wrong": "pero i perro wymawiane jednakowo",
+          "right": "pero z krótkim r, perro z długim, drżącym r",
+          "why": "Pero to „ale”, a perro to „pies”. Polskie „r” wystarczy lekko wydłużyć."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy wymowa hiszpańska jest trudna dla Polaka?",
+          "answer": "Nie. Prawie wszystkie dźwięki istnieją po polsku. Nowe jest głównie „th” z Hiszpanii, ale jeśli zastąpisz je „s”, każdy cię zrozumie, bo tak mówi cała Ameryka Łacińska."
+        },
+        {
+          "question": "Jak czyta się podwójne ll?",
+          "answer": "Najczęściej jak „j”: calle brzmi mniej więcej „kaje”. W Argentynie i Urugwaju usłyszysz „sz” lub „ż”."
+        }
+      ],
+      "related": [
+        "podstawowe-zwroty-po-hiszpansku",
+        "liczby-po-hiszpansku",
+        "rodzajniki-hiszpanskie"
+      ]
+    },
+    {
+      "slug": "podstawowe-zwroty-po-hiszpansku",
+      "breadcrumb": "Podstawowe zwroty",
+      "metaTitle": "Podstawowe zwroty po hiszpańsku z tłumaczeniem | Verbysia",
+      "metaDescription": "Najważniejsze zwroty po hiszpańsku na wyjazd i na start: powitania, w restauracji, pytanie o drogę, zakupy i pomoc. Z polskim tłumaczeniem i wskazówkami.",
+      "title": "Podstawowe zwroty po hiszpańsku na start i na wyjazd",
+      "intro": [
+        "Te zwroty wystarczą, żeby przywitać się, zamówić jedzenie, zapytać o drogę i poprosić o pomoc. Naucz się ich na głos, całymi zdaniami: tak łatwiej przywołać je w rozmowie.",
+        "Hiszpanie doceniają każdą próbę mówienia w ich języku. Pamiętaj o odwróconych znakach ¿ i ¡ na początku pytania i wykrzyknienia."
+      ],
+      "sections": [
+        {
+          "heading": "Powitania i grzeczność",
+          "table": {
+            "columns": ["Po hiszpańsku", "Po polsku"],
+            "rows": [
+              ["¡Hola!", "Cześć! / Dzień dobry!"],
+              ["Buenos días.", "Dzień dobry (przed południem)."],
+              ["Buenas tardes.", "Dzień dobry (po południu)."],
+              ["Buenas noches.", "Dobry wieczór. / Dobranoc."],
+              ["¿Qué tal?", "Co słychać?"],
+              ["Por favor. / Gracias.", "Proszę. / Dziękuję."],
+              ["De nada.", "Nie ma za co."],
+              ["Perdona. / Perdone.", "Przepraszam (na „ty” / na „Pan, Pani”)."],
+              ["¡Hasta luego!", "Do widzenia!"]
+            ]
+          }
+        },
+        {
+          "heading": "W barze i restauracji",
+          "table": {
+            "columns": ["Po hiszpańsku", "Po polsku"],
+            "rows": [
+              ["Una mesa para dos, por favor.", "Stolik dla dwóch osób, proszę."],
+              ["Quiero un café con leche.", "Poproszę kawę z mlekiem."],
+              ["¿Qué me recomienda?", "Co Pan / Pani poleca?"],
+              ["Soy vegetariano. / Soy vegetariana.", "Jestem wegetarianinem / wegetarianką."],
+              ["La cuenta, por favor.", "Poproszę rachunek."]
+            ]
+          }
+        },
+        {
+          "heading": "Droga, zakupy, pomoc",
+          "table": {
+            "columns": ["Po hiszpańsku", "Po polsku"],
+            "rows": [
+              ["¿Dónde está el baño?", "Gdzie jest toaleta?"],
+              ["¿Cuánto cuesta?", "Ile to kosztuje?"],
+              ["¿Puedo pagar con tarjeta?", "Czy mogę zapłacić kartą?"],
+              ["No entiendo.", "Nie rozumiem."],
+              ["¿Puede hablar más despacio?", "Czy może Pan / Pani mówić wolniej?"],
+              ["Necesito un médico.", "Potrzebuję lekarza."],
+              ["¡Ayuda!", "Pomocy!"]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Buenos noches.",
+          "right": "Buenas noches.",
+          "why": "Noche i tarde są rodzaju żeńskiego, a día męskiego: buenos días, buenas noches."
+        },
+        {
+          "wrong": "Por favor jako „proszę” przy podawaniu",
+          "right": "Aquí tiene.",
+          "why": "Por favor to tylko prośba. Podając coś, powiedz Aquí tienes albo grzecznie Aquí tiene."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Od której godziny mówi się buenas tardes?",
+          "answer": "W Hiszpanii mniej więcej od obiadu, czyli od około 14:00, aż do zmroku. Potem buenas noches, które jest i powitaniem, i pożegnaniem."
+        },
+        {
+          "question": "Czy w Hiszpanii dogadam się po angielsku?",
+          "answer": "W hotelach i miejscach turystycznych zwykle tak. W małych miejscowościach, urzędach i przychodniach hiszpański bardzo się przydaje."
+        }
+      ],
+      "related": ["wymowa-hiszpanska", "liczby-po-hiszpansku", "ser-czy-estar"]
+    }
+  ]
+}

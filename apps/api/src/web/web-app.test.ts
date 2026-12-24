@@ -77,7 +77,8 @@ describe("the SPA shell", () => {
       const response = await server().inject({ method: "GET", url, headers: NAVIGATION });
 
       expect(response.statusCode).toBe(200);
-      expect(response.body).toBe(INDEX_HTML);
+      expect(response.body).toContain('src="/assets/index-AbC123.js"');
+      expect(response.body).toContain('<meta name="robots" content="noindex, follow" />');
       expect(response.headers["content-security-policy"]).toBe(CONTENT_SECURITY_POLICY);
     },
   );
@@ -165,7 +166,7 @@ describe("/profile — one path, a page and an API (like the Vite dev proxy)", (
     const response = await server().inject({ method: "GET", url: "/profile", headers: NAVIGATION });
 
     expect(response.statusCode).toBe(200);
-    expect(response.body).toBe(INDEX_HTML);
+    expect(response.body).toContain('<meta name="robots" content="noindex, follow" />');
   });
 
   it("routes the app's own JSON request to the API (401 without a session)", async () => {
@@ -291,7 +292,50 @@ describe("configuration", () => {
   });
 });
 
+describe("prerendered pages", () => {
+  it("serves each page's content and the guides, but never the file they come from", async () => {
+    const dir = path.join(root, "prerendered");
+    mkdirSync(dir);
+    writeFileSync(path.join(dir, "index.html"), INDEX_HTML);
+    writeFileSync(
+      path.join(dir, "prerendered.json"),
+      JSON.stringify({
+        pages: { "/faq": "<h1>FAQ</h1>", "/poradnik/x": "<h1>Guide X</h1>" },
+        guides: [
+          {
+            path: "/poradnik/x",
+            language: "pl",
+            title: "X | Verbysia",
+            description: "About X",
+            breadcrumb: "X",
+            parent: { path: "/poradnik", name: "Poradnik" },
+            updated: "2026-12-22",
+          },
+        ],
+      }),
+    );
+    const web = server({ WEB_DIST_DIR: dir });
+    const get = (url: string) => web.inject({ method: "GET", url, headers: NAVIGATION });
+
+    expect((await get("/faq")).body).toContain('<div id="root"><h1>FAQ</h1></div>');
+    const guide = await get("/poradnik/x");
+    expect(guide.statusCode).toBe(200);
+    expect(guide.body).toContain("<title>X | Verbysia</title>");
+    expect(guide.body).toContain("<h1>Guide X</h1>");
+    expect((await get("/poradnik/unknown")).statusCode).toBe(404);
+    expect((await get("/sitemap.xml")).body).toContain("https://www.verbysia.com/poradnik/x");
+    expect((await get("/prerendered.json")).statusCode).toBe(404);
+  });
+});
+
 describe("the course chooser and moved pages", () => {
+  it("sends /es permanently to the Spanish market's home page", async () => {
+    const response = await server().inject({ method: "GET", url: "/es", headers: NAVIGATION });
+
+    expect(response.statusCode).toBe(301);
+    expect(response.headers.location).toBe("/es/curso-de-polaco");
+  });
+
   it("serves the course chooser at / with a head in both courses' languages", async () => {
     const response = await server().inject({ method: "GET", url: "/", headers: NAVIGATION });
 

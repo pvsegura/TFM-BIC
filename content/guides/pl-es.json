@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "courseId": "pl-es",
+  "basePath": "/es/guia",
+  "updated": "2026-12-22",
+  "index": {
+    "metaTitle": "Gramática polaca en español: guía gratis | Verbysia",
+    "metaDescription": "Gramática polaca explicada en español: casos, aspecto verbal, género, números, la hora y pronunciación. Tablas, ejemplos y errores típicos de hispanohablantes.",
+    "breadcrumb": "Guía de polaco",
+    "title": "Gramática polaca explicada en español",
+    "lead": "Guías breves con tablas, ejemplos y los errores que más cometemos los hispanohablantes. Gratis y sin cuenta."
+  },
+  "labels": {
+    "mistakes": "Errores típicos de hispanohablantes",
+    "wrong": "Mal",
+    "right": "Bien",
+    "faq": "Preguntas frecuentes",
+    "related": "Sigue leyendo",
+    "all": "Todas las guías",
+    "ctaTitle": "Ponlo en práctica",
+    "ctaText": "Leer la tabla es solo el principio. En el curso usarás estas formas en diálogos y ejercicios, con las explicaciones en español. Puedes empezar gratis.",
+    "ctaPrimary": "Empieza gratis",
+    "ctaPrimaryTo": "/register",
+    "ctaSecondary": "Ver el curso de polaco",
+    "ctaSecondaryTo": "/es/curso-de-polaco"
+  },
+  "guides": [
+    {
+      "slug": "casos-del-polaco",
+      "breadcrumb": "Los casos",
+      "metaTitle": "Los 7 casos del polaco explicados en español | Verbysia",
+      "metaDescription": "Los siete casos del polaco explicados en español: para qué sirve cada uno, tabla de declinación, preposiciones, ejemplos y por dónde empezar.",
+      "title": "Los siete casos del polaco, explicados en español",
+      "intro": [
+        "En polaco los sustantivos cambian de terminación según lo que hacen en la frase: eso son los casos. En español ya hacemos algo parecido con los pronombres: decimos «yo», pero «me» y «mí». El polaco lo hace con todos los nombres.",
+        "Hay siete casos, aunque no todos pesan igual. Con el nominativo, el acusativo y el genitivo ya puedes decir muchísimo; los demás se aprenden poco a poco, pegados a expresiones de uso diario."
+      ],
+      "sections": [
+        {
+          "heading": "Para qué sirve cada caso",
+          "table": {
+            "caption": "Las preguntas entre paréntesis son las que usan los polacos para reconocer el caso.",
+            "columns": ["Caso", "Se usa para", "Ejemplo"],
+            "rows": [
+              [
+                "nominativo (kto? co?)",
+                "el sujeto; la forma del diccionario",
+                "To jest kawa. (Esto es café.)"
+              ],
+              [
+                "genitivo (kogo? czego?)",
+                "negación, posesión, cantidades; do, z, od, bez",
+                "Nie mam kawy. (No tengo café.)"
+              ],
+              [
+                "dativo (komu? czemu?)",
+                "el destinatario, «a quién»",
+                "Pomagam bratu. (Ayudo a mi hermano.)"
+              ],
+              ["acusativo (kogo? co?)", "el complemento directo", "Piję kawę. (Bebo café.)"],
+              [
+                "instrumental (kim? czym?)",
+                "con quién, con qué; profesión",
+                "Jadę z bratem. (Voy con mi hermano.)"
+              ],
+              [
+                "locativo (o kim? o czym?)",
+                "dónde y sobre qué, siempre con preposición",
+                "Mieszkam w Krakowie. (Vivo en Cracovia.)"
+              ],
+              ["vocativo", "llamar a alguien", "Kasiu! (¡Kasia!)"]
+            ]
+          }
+        },
+        {
+          "heading": "Un ejemplo completo: kawa y brat",
+          "text": "Así cambian en singular una palabra femenina (kawa, café) y una masculina de persona (brat, hermano). Fíjate en que varias formas se repiten: hay menos que memorizar de lo que parece.",
+          "table": {
+            "columns": ["Caso", "kawa (f)", "brat (m)"],
+            "rows": [
+              ["nominativo", "kawa", "brat"],
+              ["genitivo", "kawy", "brata"],
+              ["dativo", "kawie", "bratu"],
+              ["acusativo", "kawę", "brata"],
+              ["instrumental", "kawą", "bratem"],
+              ["locativo", "kawie", "bracie"],
+              ["vocativo", "kawo", "bracie"]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Piję kawa.",
+          "right": "Piję kawę.",
+          "why": "El complemento directo va en acusativo: los femeninos en -a pasan a -ę."
+        },
+        {
+          "wrong": "Nie mam brat.",
+          "right": "Nie mam brata.",
+          "why": "Al negar el verbo, el complemento directo pasa a genitivo."
+        },
+        {
+          "wrong": "Mieszkam w Kraków.",
+          "right": "Mieszkam w Krakowie.",
+          "why": "Para decir dónde, w pide locativo."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿En qué orden conviene aprender los casos?",
+          "answer": "Nominativo, acusativo y genitivo primero, porque aparecen en casi cualquier frase. Después instrumental y locativo, para hablar de compañía, profesión y lugar. El dativo y el vocativo pueden esperar."
+        },
+        {
+          "question": "¿Me entenderán si me equivoco de caso?",
+          "answer": "Casi siempre sí. El contexto ayuda mucho, y los polacos suelen valorar el esfuerzo de quien aprende su idioma."
+        }
+      ],
+      "related": ["genitivo-en-polaco", "genero-en-polaco", "es-dificil-el-polaco"]
+    },
+    {
+      "slug": "pronunciacion-polaca",
+      "breadcrumb": "Pronunciación",
+      "metaTitle": "Pronunciación polaca: sz, cz, rz, ł, ą y ę | Verbysia",
+      "metaDescription": "Cómo se pronuncia el polaco: sz, cz, rz, ś, ć, ł, w, ą y ę explicados con sonidos del español, reglas de acento y ejemplos para hispanohablantes.",
+      "title": "Pronunciación polaca para hispanohablantes",
+      "intro": [
+        "El polaco asusta por escrito, pero es muy regular: cada letra o grupo de letras se lee casi siempre igual. Cuando conoces las equivalencias, puedes leer en voz alta cualquier palabra, incluso sin entenderla.",
+        "El truco está en ver los grupos como un solo sonido. Sz, cz y rz no son dos consonantes seguidas, igual que nuestra ch no es «c» más «h»."
+      ],
+      "sections": [
+        {
+          "heading": "Letras que engañan",
+          "table": {
+            "columns": ["Letra", "Suena como", "Ejemplo"],
+            "rows": [
+              ["w", "v inglesa o francesa (labios y dientes)", "woda (agua)"],
+              ["ł", "la u de «hueso»", "mały (pequeño)"],
+              ["j", "la i de «hielo»", "ja (yo)"],
+              ["c", "ts, en un solo sonido", "noc (noche)"],
+              ["ch y h", "j suave", "chleb (pan)"],
+              ["ó", "igual que u", "góra (montaña)"],
+              ["y", "entre la i y la e", "syn (hijo)"],
+              ["ą", "como «on» nasal", "są (son, están)"],
+              ["ę", "como «en» nasal; al final, casi e", "ręka (mano)"]
+            ]
+          }
+        },
+        {
+          "heading": "Los sonidos sz, cz, ż y sus parejas suaves",
+          "text": "Hay dos series parecidas. La primera es dura, con la punta de la lengua hacia arriba; la segunda es suave, con la lengua plana, casi sonriendo. Al principio cuesta distinguirlas; empieza por reconocerlas al oído.",
+          "table": {
+            "columns": ["Dura", "Suave", "Pista"],
+            "rows": [
+              [
+                "sz: szkoła (escuela)",
+                "ś, si: środa (miércoles)",
+                "como «sh», más oscura / más clara"
+              ],
+              [
+                "cz: czas (tiempo)",
+                "ć, ci: ciasto (pastel)",
+                "como nuestra ch, más dura / más fina"
+              ],
+              ["ż, rz: rzeka (río)", "ź, zi: zima (invierno)", "como la j francesa, dura / suave"],
+              ["dż: dżem (mermelada)", "dź, dzi: dzień (día)", "como la j inglesa, dura / suave"]
+            ]
+          }
+        },
+        {
+          "heading": "El acento",
+          "text": "Es la mejor noticia: casi siempre recae en la penúltima sílaba, y no se escribe tilde. Las marcas de ó, ś o ń cambian el sonido de la letra; no indican acento.",
+          "examples": [
+            {
+              "text": "dziękuję",
+              "translation": "gracias",
+              "note": "Suena aproximadamente «dyenkúye»."
+            },
+            { "text": "Warszawa", "translation": "Varsovia", "note": "Suena «varsháva»." }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "woda leído «guoda»",
+          "right": "«voda», con v de verdad",
+          "why": "La w polaca es una v labiodental, distinta de la b española."
+        },
+        {
+          "wrong": "Łódź leído «lods»",
+          "right": "«wuch», con la w de «web» y una ch muy suave",
+          "why": "Ł suena como u semiconsonante, ó como u, y dź se ensordece al final de palabra."
+        },
+        {
+          "wrong": "Kraków acentuado en la ó",
+          "right": "KRA-kuf",
+          "why": "La marca de ó no es un acento: solo indica que se lee «u». La fuerza va en la penúltima sílaba."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Rz y ż suenan igual?",
+          "answer": "Sí. La diferencia es solo ortográfica: morze (mar) y może (quizá) se pronuncian exactamente igual."
+        },
+        {
+          "question": "¿Por qué chleb suena «jlep»?",
+          "answer": "Porque las consonantes sonoras se ensordecen al final de palabra: b suena p, d suena t y w suena f."
+        }
+      ],
+      "related": ["frases-basicas-en-polaco", "es-dificil-el-polaco", "numeros-en-polaco"]
+    },
+    {
+      "slug": "frases-basicas-en-polaco",
+      "breadcrumb": "Frases básicas",
+      "metaTitle": "Frases básicas en polaco con traducción | Verbysia",
+      "metaDescription": "Frases básicas en polaco para viajar o empezar: saludos, restaurante, compras, direcciones y emergencias, con traducción al español y consejos de uso.",
+      "title": "Frases básicas en polaco para viajar y empezar a hablar",
+      "intro": [
+        "Con estas frases puedes saludar, pedir comida, comprar y preguntar por un sitio. Apréndelas enteras, en voz alta, sin analizar cada palabra: la gramática vendrá después.",
+        "Una regla de cortesía importante: en Polonia no se tutea a desconocidos. Con adultos usa pan (señor) o pani (señora), que equivalen a nuestro «usted»."
+      ],
+      "sections": [
+        {
+          "heading": "Saludos y cortesía",
+          "table": {
+            "columns": ["Polaco", "Español"],
+            "rows": [
+              ["Cześć!", "¡Hola! / ¡Adiós! (informal)"],
+              ["Dzień dobry.", "Buenos días. / Buenas tardes."],
+              ["Dobry wieczór.", "Buenas noches (al llegar)."],
+              ["Dobranoc.", "Buenas noches (al irse a dormir)."],
+              ["Do widzenia.", "Adiós (formal)."],
+              ["Proszę.", "Por favor. / Aquí tiene. / De nada."],
+              ["Dziękuję.", "Gracias."],
+              ["Przepraszam.", "Perdón. / Disculpe."],
+              ["Tak. / Nie.", "Sí. / No."]
+            ]
+          }
+        },
+        {
+          "heading": "En el bar y el restaurante",
+          "table": {
+            "columns": ["Polaco", "Español"],
+            "rows": [
+              ["Poproszę kawę z mlekiem.", "Un café con leche, por favor."],
+              ["Poproszę wodę niegazowaną.", "Agua sin gas, por favor."],
+              [
+                "Co pan poleca? / Co pani poleca?",
+                "¿Qué me recomienda? (a un hombre / a una mujer)"
+              ],
+              [
+                "Jestem wegetarianinem. / Jestem wegetarianką.",
+                "Soy vegetariano. / Soy vegetariana."
+              ],
+              ["Poproszę rachunek.", "La cuenta, por favor."]
+            ]
+          }
+        },
+        {
+          "heading": "Compras, direcciones y ayuda",
+          "table": {
+            "columns": ["Polaco", "Español"],
+            "rows": [
+              ["Ile to kosztuje?", "¿Cuánto cuesta?"],
+              ["Czy mogę zapłacić kartą?", "¿Puedo pagar con tarjeta?"],
+              ["Gdzie jest toaleta?", "¿Dónde está el baño?"],
+              ["Nie rozumiem.", "No entiendo."],
+              ["Nie mówię po polsku.", "No hablo polaco."],
+              [
+                "Czy mówi pan po angielsku? / Czy mówi pani po angielsku?",
+                "¿Habla usted inglés? (a un hombre / a una mujer)"
+              ],
+              ["Potrzebuję lekarza.", "Necesito un médico."],
+              ["Pomocy!", "¡Socorro!"]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Cześć a un dependiente mayor",
+          "right": "Dzień dobry.",
+          "why": "Cześć es solo para amigos y gente joven. Con desconocidos, Dzień dobry."
+        },
+        {
+          "wrong": "Chcę kawę.",
+          "right": "Poproszę kawę.",
+          "why": "«Quiero» suena brusco en polaco. Para pedir se usa poproszę."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo se dice «salud» al brindar en polaco?",
+          "answer": "Na zdrowie! La misma expresión se dice cuando alguien estornuda."
+        },
+        {
+          "question": "¿Me puedo mover por Polonia solo con inglés?",
+          "answer": "En las grandes ciudades y con gente joven, normalmente sí. Fuera de ellas, en oficinas públicas o con personas mayores, unas frases en polaco abren muchas puertas."
+        }
+      ],
+      "related": ["pronunciacion-polaca", "numeros-en-polaco", "verbo-ser-y-estar-en-polaco"]
+    },
+    {
+      "slug": "es-dificil-el-polaco",
+      "breadcrumb": "¿Es difícil el polaco?",
+      "metaTitle": "¿Es difícil el polaco para un hispanohablante? | Verbysia",
+      "metaDescription": "Qué es difícil y qué es fácil del polaco si hablas español: casos, aspecto y pronunciación, frente a la falta de artículos y solo tres tiempos verbales.",
+      "title": "¿Es difícil aprender polaco si hablas español?",
+      "intro": [
+        "Es un idioma exigente, sí, pero no imposible, y tiene partes sorprendentemente sencillas. El polaco es una lengua eslava: comparte poco vocabulario con el español y organiza la frase con terminaciones en lugar de preposiciones.",
+        "A cambio, no tiene artículos, se lee como se escribe y su sistema de tiempos es mucho más pequeño que el nuestro. Saber qué es difícil y qué no te ayuda a repartir el esfuerzo."
+      ],
+      "sections": [
+        {
+          "heading": "Lo difícil y lo fácil",
+          "table": {
+            "columns": ["Cuesta más", "Es más fácil de lo que parece"],
+            "rows": [
+              [
+                "Siete casos con sus terminaciones",
+                "No hay artículos: dom es «casa», «la casa» y «una casa»"
+              ],
+              ["Pares de verbos (aspecto)", "Solo tres tiempos: pasado, presente y futuro"],
+              ["Vocabulario poco familiar", "Internacionalismos: telefon, muzeum, kawa, problem"],
+              [
+                "Grupos de consonantes: szcz, prz",
+                "El acento cae casi siempre en la penúltima sílaba"
+              ],
+              ["Los números cambian el sustantivo", "Un solo verbo para «ser» y «estar»: być"]
+            ]
+          }
+        },
+        {
+          "heading": "¿Cuánto se tarda?",
+          "text": "Depende de las horas y de la constancia más que del talento. Como referencia, el Foreign Service Institute de Estados Unidos calcula unas 1100 horas de clase para que un angloparlante alcance un nivel profesional en polaco, bastantes más que para el español. Para un nivel A1, que te permite presentarte, comprar y hacer preguntas sencillas, basta una pequeña parte de ese tiempo."
+        },
+        {
+          "heading": "Por dónde empezar",
+          "text": "Primero la pronunciación, porque todo lo demás se apoya en ella. Luego frases completas de uso diario. Los casos conviene aprenderlos dentro de esas frases, uno a uno, y no de una tabla con siete columnas."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Memorizar las tablas de los siete casos antes de hablar",
+          "right": "Aprender frases como Poproszę kawę y sacar de ellas la regla",
+          "why": "Las terminaciones se fijan con el uso, no con la lista."
+        },
+        {
+          "wrong": "Buscar «el» o «la» en polaco",
+          "right": "Decir solo el sustantivo: Kot śpi. (El gato duerme.)",
+          "why": "El contexto y el orden de palabras hacen el trabajo del artículo."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿El polaco es más difícil que el ruso?",
+          "answer": "Son de dificultad parecida. El polaco usa el alfabeto latino y tiene acento fijo; el ruso exige aprender el cirílico y su acento es móvil. A cambio, el polaco tiene una ortografía más cargada y un caso más, el vocativo."
+        },
+        {
+          "question": "¿Merece la pena aprender polaco?",
+          "answer": "Lo hablan unos 40 millones de personas. Es muy útil si vas a estudiar o trabajar en Polonia o si tienes pareja o familia polaca, y te abre la puerta al checo y al eslovaco, que se le parecen mucho."
+        }
+      ],
+      "related": ["casos-del-polaco", "pronunciacion-polaca", "aspecto-verbal-polaco"]
+    },
+    {
+      "slug": "aspecto-verbal-polaco",
+      "topicId": "pl-es-ref-aspect",
+      "breadcrumb": "El aspecto verbal",
+      "metaTitle": "El aspecto verbal en polaco: robić y zrobić | Verbysia",
+      "metaDescription": "Perfectivo e imperfectivo en polaco explicados en español: por qué hay dos verbos para cada acción, tabla de parejas, ejemplos y errores típicos.",
+      "title": "El aspecto verbal en polaco: perfectivo e imperfectivo",
+      "intro": [
+        "Cada acción suele tener dos verbos en polaco. Robić y zrobić significan «hacer», pero el primero mira la acción en marcha o repetida, y el segundo, el resultado terminado.",
+        "Si hablas español tienes ventaja, porque ya distingues «leía» de «leí». Esa diferencia, que nosotros hacemos con el tiempo verbal, el polaco la hace cambiando de verbo: czytałem (leía, estuve leyendo) y przeczytałem (leí entero)."
+      ],
+      "sections": [
+        {
+          "heading": "El aspecto en pasado y en futuro",
+          "table": {
+            "caption": "Formas de un hombre que habla de sí mismo. Una mujer diría czytałam, przeczytałam.",
+            "columns": ["Tiempo", "Imperfectivo: czytać", "Perfectivo: przeczytać"],
+            "rows": [
+              ["pasado", "czytałem — leía, estuve leyendo", "przeczytałem — leí (hasta el final)"],
+              ["presente", "czytam — leo", "no existe"],
+              ["futuro", "będę czytać — estaré leyendo, leeré", "przeczytam — leeré (y terminaré)"]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Będę zrobić obiad.",
+          "right": "Zrobię obiad. / Będę robić obiad.",
+          "why": "Będę solo se combina con el imperfectivo. El perfectivo ya es futuro por sí mismo."
+        },
+        {
+          "wrong": "Zawsze zapłacę kartą. (por «siempre pago»)",
+          "right": "Zawsze płacę kartą.",
+          "why": "Las costumbres van en imperfectivo."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Hay una regla para formar el perfectivo?",
+          "answer": "Hay patrones: añadir un prefijo (robić → zrobić, czytać → przeczytać) o cambiar el sufijo (kupować → kupić). Como no se puede adivinar cuál toca, lo mejor es aprender los dos verbos juntos."
+        },
+        {
+          "question": "¿Qué verbo pongo si tengo dudas?",
+          "answer": "Si piensas en el resultado de una acción única, perfectivo. Si piensas en el proceso, la duración o la costumbre, imperfectivo."
+        }
+      ],
+      "related": ["presente-en-polaco", "es-dificil-el-polaco", "casos-del-polaco"]
+    },
+    {
+      "slug": "genero-en-polaco",
+      "topicId": "pl-es-ref-gender",
+      "breadcrumb": "El género",
+      "metaTitle": "El género en polaco: masculino, femenino, neutro | Verbysia",
+      "metaDescription": "Cómo saber el género de una palabra en polaco por su terminación: masculino, femenino y neutro, con tabla, excepciones y ejemplos en español.",
+      "title": "El género de los sustantivos en polaco",
+      "intro": [
+        "El polaco tiene tres géneros: masculino, femenino y neutro. La buena noticia es que la última letra lo delata casi siempre.",
+        "Importa desde el primer día, porque del género dependen el adjetivo, «mi», «este» y las terminaciones de los casos."
+      ],
+      "sections": [
+        {
+          "heading": "Mi, este y nuevo en los tres géneros",
+          "table": {
+            "columns": ["En español", "masculino", "femenino", "neutro"],
+            "rows": [
+              ["este / esta", "ten dom", "ta kawa", "to piwo"],
+              ["mi", "mój dom", "moja kawa", "moje piwo"],
+              ["nuevo / nueva", "nowy dom", "nowa kawa", "nowe piwo"]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "moja tata",
+          "right": "mój tata",
+          "why": "Los nombres de hombre en -a (tata, kolega) son masculinos."
+        },
+        {
+          "wrong": "ten noc",
+          "right": "ta noc",
+          "why": "Noc acaba en consonante, pero es femenino, como «la noche»."
+        },
+        {
+          "wrong": "nowa muzeum",
+          "right": "nowe muzeum",
+          "why": "Las palabras en -um son neutras."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Coincide el género con el del español?",
+          "answer": "Solo por casualidad. Książka (libro) es femenino y stół (mesa) es masculino. Hay que guiarse por la terminación polaca."
+        },
+        {
+          "question": "¿El polaco tiene artículos?",
+          "answer": "No. Dom puede ser «casa», «la casa» o «una casa». El género se ve en los adjetivos y en palabras como ten, ta, to."
+        }
+      ],
+      "related": ["casos-del-polaco", "genitivo-en-polaco", "numeros-en-polaco"]
+    },
+    {
+      "slug": "presente-en-polaco",
+      "breadcrumb": "El presente",
+      "metaTitle": "El presente en polaco: conjugación de los verbos | Verbysia",
+      "metaDescription": "Cómo se conjugan los verbos polacos en presente: los tres modelos (-am, -ę/-isz, -uję) en tabla, verbos frecuentes, ejemplos y errores típicos.",
+      "title": "El presente en polaco: los tres modelos de conjugación",
+      "intro": [
+        "El polaco solo tiene un presente: pracuję vale para «trabajo» y para «estoy trabajando». Como en español, cada persona tiene su terminación, así que el pronombre casi siempre sobra.",
+        "La mayoría de los verbos sigue uno de tres modelos. El infinitivo no siempre dice cuál, por eso conviene aprender cada verbo con dos formas: la de ja (yo) y la de ty (tú)."
+      ],
+      "sections": [
+        {
+          "heading": "Tabla de conjugación",
+          "table": {
+            "columns": ["Persona", "mieszkać (vivir)", "mówić (hablar)", "pracować (trabajar)"],
+            "rows": [
+              ["ja (yo)", "mieszkam", "mówię", "pracuję"],
+              ["ty (tú)", "mieszkasz", "mówisz", "pracujesz"],
+              ["on / ona (él / ella)", "mieszka", "mówi", "pracuje"],
+              ["my (nosotros)", "mieszkamy", "mówimy", "pracujemy"],
+              ["wy (vosotros)", "mieszkacie", "mówicie", "pracujecie"],
+              ["oni / one (ellos / ellas)", "mieszkają", "mówią", "pracują"]
+            ]
+          }
+        },
+        {
+          "heading": "Qué verbos siguen cada modelo",
+          "table": {
+            "columns": ["Modelo", "Verbos frecuentes"],
+            "rows": [
+              ["-am, -asz", "czytać (leer), mieć (tener), oglądać (ver), wracać (volver)"],
+              [
+                "-ę, -isz / -ysz",
+                "lubić (gustar), robić (hacer), kończyć (terminar), uczyć się (estudiar)"
+              ],
+              ["-uję, -ujesz", "gotować (cocinar), kupować (comprar), podróżować (viajar)"]
+            ]
+          },
+          "examples": [
+            {
+              "text": "Mieszkam w Krakowie i pracuję w szkole.",
+              "translation": "Vivo en Cracovia y trabajo en una escuela."
+            },
+            { "text": "Uczę się polskiego.", "translation": "Estudio polaco." }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ja pracowam.",
+          "right": "Pracuję.",
+          "why": "Los verbos en -ować cambian -owa- por -uj-."
+        },
+        {
+          "wrong": "Pani mówisz po polsku?",
+          "right": "Czy pani mówi po polsku?",
+          "why": "Pan y pani van con tercera persona, como «usted»."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo se dice «estoy haciendo» en polaco?",
+          "answer": "Igual que «hago»: robię. Si quieres subrayar que es ahora mismo, añade teraz: Teraz pracuję."
+        },
+        {
+          "question": "¿Cómo se niega un verbo?",
+          "answer": "Con nie delante: Nie pracuję. Recuerda que el complemento directo pasa entonces a genitivo: Nie mam czasu (no tengo tiempo)."
+        }
+      ],
+      "related": ["verbo-ser-y-estar-en-polaco", "aspecto-verbal-polaco", "genitivo-en-polaco"]
+    },
+    {
+      "slug": "numeros-en-polaco",
+      "topicId": "pl-es-ref-numbers",
+      "breadcrumb": "Los números",
+      "metaTitle": "Los números en polaco del 1 al 1000 | Verbysia",
+      "metaDescription": "Los números en polaco del 1 al 1000 en tabla, cómo decir la edad y los precios, y por qué se dice dwa lata pero pięć lat. Explicado en español.",
+      "title": "Los números en polaco: del 1 al 1000",
+      "intro": [
+        "Los diez primeros números hay que memorizarlos; del 11 al 19 se añade -naście, y las decenas acaban en -dzieścia, -dzieści o -dziesiąt. Los compuestos se dicen seguidos, sin «y»: dwadzieścia pięć, veinticinco.",
+        "Lo peculiar es lo que viene detrás: el sustantivo cambia según el número. Por eso oirás dwa złote, pero pięć złotych."
+      ],
+      "sections": [
+        {
+          "heading": "Decir la edad",
+          "text": "Los años se «tienen», igual que en español.",
+          "examples": [
+            { "text": "Ile masz lat?", "translation": "¿Cuántos años tienes?" },
+            { "text": "Mam trzydzieści dwa lata.", "translation": "Tengo treinta y dos años." },
+            { "text": "Mam trzydzieści pięć lat.", "translation": "Tengo treinta y cinco años." }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "pięć lata",
+          "right": "pięć lat",
+          "why": "A partir de cinco, el sustantivo va en genitivo plural."
+        },
+        {
+          "wrong": "dwa siostry",
+          "right": "dwie siostry",
+          "why": "Con sustantivos femeninos, «dos» es dwie."
+        },
+        {
+          "wrong": "dwadzieścia jeden lata",
+          "right": "dwadzieścia jeden lat",
+          "why": "Los compuestos con jeden también piden genitivo plural."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo se cuenta del 1 al 10 en polaco?",
+          "answer": "Jeden, dwa, trzy, cztery, pięć, sześć, siedem, osiem, dziewięć, dziesięć."
+        },
+        {
+          "question": "¿Cómo se pregunta un precio?",
+          "answer": "Ile to kosztuje? La respuesta llevará złoty, złote o złotych según el número."
+        }
+      ],
+      "related": ["la-hora-en-polaco", "frases-basicas-en-polaco", "genitivo-en-polaco"]
+    },
+    {
+      "slug": "la-hora-en-polaco",
+      "topicId": "pl-es-ref-time-dates",
+      "breadcrumb": "La hora y la fecha",
+      "metaTitle": "La hora y la fecha en polaco, paso a paso | Verbysia",
+      "metaDescription": "Cómo decir la hora y la fecha en polaco: która godzina, o ósmej, wpół do dziewiątej y los días del mes, con tabla y ejemplos en español.",
+      "title": "Cómo decir la hora y la fecha en polaco",
+      "intro": [
+        "Para preguntar la hora se dice Która godzina?, algo así como «¿la hora número cuántas?». Por eso la respuesta es un ordinal: ósma es «la octava», es decir, las ocho.",
+        "Lo que más confunde es la media hora. En polaco se cuenta hacia la hora siguiente: wpół do dziewiątej, «a medio camino de las nueve», son las ocho y media."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Spotkamy się o ósma.",
+          "right": "Spotkamy się o ósmej.",
+          "why": "«A las…» es o más locativo, que termina en -ej."
+        },
+        {
+          "wrong": "wpół do dziewiątej entendido como las 9:30",
+          "right": "wpół do dziewiątej = las 8:30",
+          "why": "Falta media hora para las nueve."
+        },
+        {
+          "wrong": "Dziś jest piąty maj.",
+          "right": "Dziś jest piąty maja.",
+          "why": "El mes va en genitivo: «el quinto (día) de mayo»."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿En Polonia se usan 12 o 24 horas?",
+          "answer": "Las dos. En horarios, trabajo y citas se usan las 24 horas: o osiemnastej, a las 18:00. Entre amigos también se dice o szóstej, a las seis."
+        },
+        {
+          "question": "¿Cómo se pregunta a qué hora es algo?",
+          "answer": "O której? Por ejemplo: O której zaczyna się film? (¿A qué hora empieza la película?)"
+        }
+      ],
+      "related": ["numeros-en-polaco", "frases-basicas-en-polaco", "casos-del-polaco"]
+    },
+    {
+      "slug": "verbo-ser-y-estar-en-polaco",
+      "topicId": "pl-es-ref-pronouns-byc",
+      "breadcrumb": "Ser y estar: być",
+      "metaTitle": "Ser y estar en polaco: el verbo być y pan, pani | Verbysia",
+      "metaDescription": "El verbo być (ser y estar) en polaco: conjugación, pronombres personales, cómo tratar de usted con pan y pani, profesiones, ejemplos y errores.",
+      "title": "Ser y estar en polaco: el verbo być",
+      "intro": [
+        "Por una vez, el polaco es más sencillo que el español: ser y estar son un solo verbo, być. Jestem Ana, jestem w domu y jestem zmęczona se dicen con la misma forma.",
+        "Es irregular, pero son solo seis formas y las vas a usar desde la primera conversación."
+      ],
+      "sections": [
+        {
+          "heading": "Ser + profesión o nacionalidad",
+          "text": "Después de być, los nombres de profesión y nacionalidad van en instrumental: -em en masculino y -ą en femenino.",
+          "examples": [
+            { "text": "Jestem lekarzem.", "translation": "Soy médico." },
+            { "text": "Jestem lekarką.", "translation": "Soy médica." },
+            {
+              "text": "Jestem Hiszpanem. / Jestem Hiszpanką.",
+              "translation": "Soy español. / Soy española."
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Jestem student.",
+          "right": "Jestem studentem.",
+          "why": "La profesión va en instrumental."
+        },
+        {
+          "wrong": "Jestem trzydzieści lat.",
+          "right": "Mam trzydzieści lat.",
+          "why": "La edad se expresa con mieć (tener), como en español."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuándo se usa to jest?",
+          "answer": "Para presentar o identificar: To jest Marta (esta es Marta), To jest kawa (esto es café). Detrás va nominativo."
+        },
+        {
+          "question": "¿Cómo se dice «no hay» o «no está»?",
+          "answer": "Nie ma, con genitivo: Nie ma kawy (no hay café), Nie ma Marty (Marta no está)."
+        }
+      ],
+      "related": ["presente-en-polaco", "frases-basicas-en-polaco", "genitivo-en-polaco"]
+    },
+    {
+      "slug": "genitivo-en-polaco",
+      "topicId": "pl-es-ref-genitive",
+      "breadcrumb": "El genitivo",
+      "metaTitle": "El genitivo en polaco: usos y terminaciones | Verbysia",
+      "metaDescription": "El genitivo polaco explicado en español: cuándo se usa, terminaciones por género, preposiciones que lo piden, ejemplos y errores típicos.",
+      "title": "El genitivo en polaco: cuándo se usa y cómo se forma",
+      "intro": [
+        "Si tuvieras que dominar un solo caso además del nominativo, que fuera el genitivo. Aparece al negar, al hablar de cantidades, de posesión y de procedencia, y tras muchas preposiciones.",
+        "Una pista útil: muchas veces corresponde a nuestro «de». Szklanka wody es un vaso de agua, y brat mamy, el hermano de mamá."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Nie mam czas.",
+          "right": "Nie mam czasu.",
+          "why": "El complemento directo de un verbo negado va en genitivo."
+        },
+        {
+          "wrong": "Idę do bank.",
+          "right": "Idę do banku.",
+          "why": "Do siempre pide genitivo."
+        },
+        {
+          "wrong": "Jestem z Polska.",
+          "right": "Jestem z Polski.",
+          "why": "Z, cuando indica procedencia, pide genitivo."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo sé si un masculino hace -a o -u?",
+          "answer": "Las personas y los animales hacen -a: brata, kota. Las cosas pueden hacer -a o -u, y no hay regla segura: los objetos abstractos y muchos préstamos prefieren -u (czasu, parku). Se aprende con cada palabra."
+        },
+        {
+          "question": "¿Qué preposiciones piden genitivo?",
+          "answer": "Entre las más frecuentes, do (a, hasta), od (desde), z (de), bez (sin), dla (para), u (en casa de), obok (al lado de) y koło (cerca de)."
+        }
+      ],
+      "related": ["casos-del-polaco", "genero-en-polaco", "numeros-en-polaco"]
+    }
+  ]
+}

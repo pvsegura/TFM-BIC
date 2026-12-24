@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate, type RouteObject } from "react-router";
+import { Navigate, type RouteObject } from "react-router";
 
 import { ProtectedRoute } from "./components/protected-route.js";
 import { RouteErrorFallback } from "./components/route-error-fallback.js";
@@ -162,6 +162,22 @@ const MARKETING_ROUTES: RouteObject[] = [
       import("./pages/public/faq-page.js").then(({ FaqPage }) => ({ Component: FaqPage })),
   },
 ];
+
+/** The public guides (content/guides), at each file's `basePath`. */
+const GUIDE_ROUTES: RouteObject[] = ["poradnik", "es/guia"].flatMap((base) => [
+  {
+    path: base,
+    lazy: () =>
+      import("./pages/public/guide-page.js").then(({ GuideIndexPage }) => ({
+        Component: GuideIndexPage,
+      })),
+  },
+  {
+    path: `${base}/:slug`,
+    lazy: () =>
+      import("./pages/public/guide-page.js").then(({ GuidePage }) => ({ Component: GuidePage })),
+  },
+]);
 
 const LEARN_ROUTES = [
   { path: "learn/:languageCode?/:levelId?", element: <LearnPage /> },
@@ -369,6 +385,7 @@ export const routes: RouteObject[] = [
           })),
       },
       ...MARKETING_ROUTES,
+      ...GUIDE_ROUTES,
       ...PUBLIC_ROUTES,
       ...STUDY_ROUTES,
       {
@@ -379,5 +396,3 @@ export const routes: RouteObject[] = [
     ],
   },
 ];
-
-export const router = createBrowserRouter(routes);

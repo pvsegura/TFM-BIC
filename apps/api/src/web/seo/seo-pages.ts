@@ -22,7 +22,7 @@ export const SITE_NAME = "Verbysia";
 export type SeoLanguage = "pl" | "es";
 
 /** Which structured data (schema.org JSON-LD) the page carries besides its breadcrumb. */
-export type SeoSchema = "home" | "course-es-for-pl" | "course-pl-for-es" | "none";
+export type SeoSchema = "home" | "course-es-for-pl" | "course-pl-for-es" | "article" | "none";
 
 export interface SeoPage {
   path: string;
@@ -31,6 +31,10 @@ export interface SeoPage {
   description: string;
   /** Short name for the breadcrumb trail (the home page has none). */
   breadcrumb?: string;
+  /** The page between the market's home and this one in the breadcrumb trail. */
+  parent?: { path: string; name: string };
+  /** The day the content was last revised (YYYY-MM-DD). */
+  updated?: string;
   schema: SeoSchema;
   /** True translations of this page, by language (hreflang). The page itself is added. */
   alternates?: Partial<Record<SeoLanguage, string>>;
@@ -218,7 +222,17 @@ export const SEO_PAGES: readonly SeoPage[] = [
  * not-found page as a real page (no "soft 404"). Keep in step with the router.
  */
 /** Pages that moved: a permanent redirect keeps their links and ranking. */
-export const MOVED_PAGES: ReadonlyMap<string, string> = new Map([["/inne-kursy", "/"]]);
+export const MOVED_PAGES: ReadonlyMap<string, string> = new Map([
+  ["/inne-kursy", "/"],
+  // Spanish speakers type or shorten the address to this.
+  ["/es", "/es/curso-de-polaco"],
+]);
+
+/** The picture link previews show (1200×630, apps/web/public/og), per market. */
+export const OG_IMAGES: Readonly<Record<SeoLanguage, string>> = {
+  pl: "/og/verbysia-pl.png",
+  es: "/og/verbysia-es.png",
+};
 
 export const SPA_ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
   // public
@@ -255,22 +269,7 @@ export const SPA_ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
 ]);
 
 /**
- * Public SPA paths that are useful to people but not as search results; their shell carries
- * `noindex`. Signed-in areas are already kept out by robots.txt.
- */
-/**
  * Under /es/, besides the listed Spanish pages: the Polish course's study sections (courses.json
  * `studyBase` `/es/aprender`), served like /learn.
  */
 export const SPANISH_SPA_SEGMENTS: ReadonlySet<string> = new Set(["aprender"]);
-
-export const NOINDEX_SEGMENTS: ReadonlySet<string> = new Set([
-  "login",
-  "register",
-  "verify-email",
-  "forgot-password",
-  "reset-password",
-  "newsletter",
-  "account-deleted",
-  "zakup",
-]);

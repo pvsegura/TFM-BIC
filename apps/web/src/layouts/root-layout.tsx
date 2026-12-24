@@ -221,7 +221,7 @@ export function RootLayout() {
         className={`border-t border-primary/10 bg-paper-shade/40 dark:border-surface/10 dark:bg-night-paper/40 ${fullBleed ? "" : "mt-12"}`}
       >
         <div className={`mx-auto ${frameWidth} px-4 py-8 font-display text-[0.95rem]`}>
-          <nav aria-label={t.footerNavLabel} className="grid gap-6 sm:grid-cols-3">
+          <nav aria-label={t.footerNavLabel} className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {t.footerGroups
               .filter((group) => !(courseless && "course" in group && group.course))
               .map((group) => (

@@ -45,6 +45,13 @@ export {
   type CourseFile,
 } from "./content/course-file.schema.js";
 export {
+  guideFileSchema,
+  prerenderedSiteSchema,
+  type Guide,
+  type GuideFile,
+  type PrerenderedSite,
+} from "./content/guide-file.schema.js";
+export {
   catalogErrorResponseSchema,
   contentIdParamSchema,
   contentListQuerySchema,

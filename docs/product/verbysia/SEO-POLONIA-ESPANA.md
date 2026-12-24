@@ -57,19 +57,34 @@ otro. Si algún día se traduce una página (p. ej. el método PUENTE en españo
 > (Google renderiza la SPA y lee también el título del cliente). Si se añade una ruta pública nueva, añadirla a
 > `seo-pages.ts` y, si su primer segmento es nuevo, a `SPA_ROUTE_SEGMENTS` (si no, responderá 404).
 
+## 3 bis. Segunda fase (2026-12-22)
+
+- **Contenido en el HTML servido.** El build de la web renderiza cada página indexable (`apps/web/src/prerender.tsx`,
+  `infrastructure/web/prerender.mjs` → `dist/prerendered.json`) y la API lo mete en el `#root`. Antes el HTML sólo
+  llevaba el `<head>`; ahora los rastreadores sin JavaScript (Bing en parte, asistentes de IA, redes) leen el texto.
+- **21 guías públicas** + 2 índices: `/poradnik/…` (10, español para polacos) y `/es/guia/…` (11, polaco para
+  hispanohablantes). Contenido en `content/guides/<curso>.json` (esquema `guide-file.schema.ts`): introducción, tablas
+  (reutiliza un tema de `grammar` con `topicId` y/o secciones propias), errores típicos, preguntas, guías relacionadas y
+  CTA. Datos estructurados `Article` + migas de pan de tres niveles, `lastmod` en el sitemap, enlaces en el pie.
+- **`noindex` en todo lo que no está en la lista** (`/learn/…`, `/es/aprender/…`, panel…): antes salían todas con el
+  mismo título y sin texto propio.
+- **Imágenes para redes** `apps/web/public/og/verbysia-{pl,es}.png`, dibujadas con HTML
+  (`node infrastructure/web/og-images.mjs`), sin API de imágenes.
+- `/es` → 301 a `/es/curso-de-polaco` (antes 404). `robots.txt` cubre también `/es/aprender/…`.
+- Corregido el `Course` del polaco: decía «gratis, precio 0» y el curso ya es de pago.
+
+**Añadir una guía:** una entrada más en `content/guides/*.json`; ruta, sitemap, `<head>` y HTML salen solos. Actualizar
+`updated`. **Añadir una página fija:** `seo-pages.ts` + `apps/web/prerender-paths.json` (un test comprueba que coinciden).
+
 ## 4. Acciones que tienes que hacer tú (no puedo: necesitan tus cuentas)
 
 1. **Google Search Console** (ya está el fichero de verificación `googlea53f7c6145a78fde.html`):
    - Enviar `https://www.verbysia.com/sitemap.xml`.
-   - Inspeccionar e «solicitar indexación» de `/`, `/kurs-a1`, `/wyzwanie-7-dni` y `/es/curso-de-polaco`.
+   - Inspeccionar e «solicitar indexación» de `/`, `/kurs-a1`, `/wyzwanie-7-dni`, `/es/curso-de-polaco`,
+     `/poradnik` y `/es/guia`. Volver a enviar el sitemap tras desplegar las guías.
    - Revisar en 2–4 semanas el informe de páginas (los 404 nuevos son esperados y buenos).
 2. **Bing Webmaster Tools**: importar la propiedad desde Search Console (Bing alimenta también a varios asistentes de IA).
-3. **Imagen para redes (`og:image`)** — no genero imágenes con API de pago; prepárala tú y la conecto:
-   - Ficheros: `apps/web/public/og/verbysia-pl.png` y `apps/web/public/og/verbysia-es.png`, **1200×630 px**, < 300 KB.
-   - Prompt sugerido (PL): «Ilustración plana estilo cartoon, fondo morado Verbysia, un puente que une una bandera
-     polaca y una española, texto grande "Hiszpański dla Polaków" y debajo "metodą PUENTE", logotipo Verbysia
-     arriba a la izquierda, mucho espacio libre, sin texto pequeño».
-   - Prompt sugerido (ES): igual, con el texto «Polaco para hispanohablantes» y «Curso gratis desde cero».
+3. **Imagen para redes (`og:image`)** — hecha (§3 bis). Si prefieres un diseño propio, sustituye los dos PNG (1200×630).
 4. **Google Business Profile**: no aplica (no hay local físico); no crearlo.
 
 ## 5. Palabras clave objetivo (a validar con datos)
@@ -88,31 +103,29 @@ haya tráfico, con Search Console. Prioridad = intención comercial × encaje co
 | Test                        | test z hiszpańskiego, test poziomu hiszpański, test słuchu hiszpański            | `/test-sluchu`                |
 | Libro                       | podręcznik do hiszpańskiego, książka do nauki hiszpańskiego                      | `/ksiazka`                    |
 | Polacos en España           | hiszpański dla Polaków w Hiszpanii, praca w Hiszpanii język                      | **por crear** (§6)            |
-| Informacionales (gramática) | ser czy estar, czasy w hiszpańskim, odmiana czasowników hiszpańskich, subjuntivo | **por crear** (§6)            |
+| Informacionales (gramática) | ser czy estar, czasy w hiszpańskim, odmiana czasowników hiszpańskich, subjuntivo | `/poradnik/…` (parcial)       |
 
 ### España (google.es, español)
 
-| Cluster         | Keywords semilla                                                       | Página                |
-| --------------- | ---------------------------------------------------------------------- | --------------------- |
-| Curso           | curso de polaco online, curso de polaco gratis, aprender polaco online | `/es/curso-de-polaco` |
-| Desde cero      | aprender polaco desde cero, polaco para principiantes                  | `/es/curso-de-polaco` |
-| Dificultad      | es difícil el polaco, casos en polaco, declinaciones polaco            | **por crear** (§6)    |
-| Pronunciación   | pronunciación polaca, cómo se pronuncia sz cz rz                       | **por crear**         |
-| Frases          | frases básicas en polaco, saludos en polaco, números en polaco         | **por crear**         |
-| Erasmus / vivir | Erasmus Polonia idioma, vivir en Polonia idioma                        | **por crear**         |
+| Cluster         | Keywords semilla                                                       | Página                                                            |
+| --------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Curso           | curso de polaco online, curso de polaco gratis, aprender polaco online | `/es/curso-de-polaco`                                             |
+| Desde cero      | aprender polaco desde cero, polaco para principiantes                  | `/es/curso-de-polaco`                                             |
+| Dificultad      | es difícil el polaco, casos en polaco, declinaciones polaco            | `/es/guia/es-dificil-el-polaco`, `/es/guia/casos-del-polaco`      |
+| Pronunciación   | pronunciación polaca, cómo se pronuncia sz cz rz                       | `/es/guia/pronunciacion-polaca`                                   |
+| Frases          | frases básicas en polaco, saludos en polaco, números en polaco         | `/es/guia/frases-basicas-en-polaco`, `/es/guia/numeros-en-polaco` |
+| Erasmus / vivir | Erasmus Polonia idioma, vivir en Polonia idioma                        | **por crear**                                                     |
 
 ## 6. Plan de contenidos (siguiente fase)
 
 El mayor potencial de tráfico está en búsquedas informativas (gramática, frases). Tenemos material de sobra en
 `content/languages/*/grammar` y en las lecciones; hay que **publicarlo como páginas indexables** sin regalar el curso:
 
-1. **Guías públicas de gramática** (una URL por tema, texto explicativo + 3–5 ejemplos + CTA al curso):
-   - PL: `/poradnik/ser-czy-estar`, `/poradnik/czasy-w-hiszpanskim`, `/poradnik/subjuntivo`, `/poradnik/por-czy-para`…
-   - ES: `/es/guia/casos-del-polaco`, `/es/guia/pronunciacion-polaca`, `/es/guia/aspecto-verbal-polaco`,
-     `/es/guia/frases-basicas-en-polaco`, `/es/guia/numeros-en-polaco`…
-   - Requisito técnico: estas páginas deben llevar su contenido en el HTML servido (prerender en build o render
-     en servidor), no sólo en JS. Propuesta: generar HTML estático en build desde los JSON de gramática, igual que
-     el sitemap, reutilizando la misma lista de `seo-pages.ts`.
+1. **Guías públicas**: 21 publicadas (§3 bis). Siguientes candidatas:
+   - PL: czasy przeszłe (indefinido / perfecto / imperfecto), subjuntivo, por czy para, tryb rozkazujący, dni tygodnia i
+     miesiące, hiszpański w pracy.
+   - ES: acusativo, locativo e instrumental, verbos de movimiento, días y meses, declinación del adjetivo, polaco para
+     el trabajo.
 2. **Landing «Hiszpański dla Polaków w Hiszpanii»** (Polacos residentes en España: trabajo, papeleo, médico).
 3. **Landing «Polaco para Erasmus»** en España.
 4. Ritmo: 2 guías/semana alternando mercados; cada guía enlaza a la lección correspondiente y a la landing.
@@ -136,9 +149,6 @@ El mayor potencial de tráfico está en búsquedas informativas (gramática, fra
 
 ## 9. Pendiente técnico conocido
 
-- `og:image` (§4.3).
-- Prerender/HTML servido para las guías (§6.1). Las páginas `/learn/…` (catálogo público) siguen con el shell
-  genérico: decidir si se indexan (necesitan título propio y contenido en HTML) o se marcan `noindex`.
 - El pie y la cabecera en interfaz española siguen hablando de «Español para polacos» (catálogo `es` traduce el
   producto polaco). En `/es/curso-de-polaco` conviene un pie neutro o específico del mercado español.
 - FAQ con `FAQPage` en JSON-LD: Google sólo muestra ese resultado enriquecido a sitios gubernamentales/sanitarios

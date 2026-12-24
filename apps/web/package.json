@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node ../../infrastructure/web/copy-content-images.mjs && vite",
     "typecheck": "tsc --noEmit",
-    "build": "node ../../infrastructure/web/copy-content-images.mjs && tsc --noEmit && vite build",
+    "build": "node ../../infrastructure/web/copy-content-images.mjs && tsc --noEmit && vite build && vite build --ssr src/prerender.tsx --outDir node_modules/.prerender --logLevel warn && node ../../infrastructure/web/prerender.mjs",
     "test": "vitest run",
     "preview": "vite preview"
   },

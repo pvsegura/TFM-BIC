@@ -54,6 +54,17 @@ export const layout = {
       ],
     },
     {
+      course: true,
+      title: "Poradnik",
+      links: [
+        { to: "/poradnik/ser-czy-estar", label: "Ser czy estar" },
+        { to: "/poradnik/podstawowe-zwroty-po-hiszpansku", label: "Podstawowe zwroty" },
+        { to: "/poradnik/liczby-po-hiszpansku", label: "Liczby po hiszpańsku" },
+        { to: "/poradnik/wymowa-hiszpanska", label: "Wymowa hiszpańska" },
+        { to: "/poradnik", label: "Cała gramatyka po polsku" },
+      ],
+    },
+    {
       title: "Regulamin i prywatność",
       links: [
         { to: "/regulamin", label: "Regulamin" },

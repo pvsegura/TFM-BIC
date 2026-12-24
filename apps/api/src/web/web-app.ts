@@ -2,10 +2,16 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { brotliCompressSync, constants as zlib, gzipSync } from "node:zlib";
 
-import { WEB_SECURITY_HEADERS } from "@verbysia/contracts";
+import { prerenderedSiteSchema, WEB_SECURITY_HEADERS } from "@verbysia/contracts";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 
-import { buildSitemap, classifySpaPath, noindexShell, shellForPage } from "./seo/seo-head.js";
+import {
+  buildSitemap,
+  classifySpaPath,
+  guideSeoPages,
+  noindexShell,
+  shellForPage,
+} from "./seo/seo-head.js";
 import { MOVED_PAGES, SEO_PAGES } from "./seo/seo-pages.js";
 
 /**
@@ -64,10 +70,22 @@ const CONTENT_TYPES: Readonly<Record<string, string>> = {
   ".mp3": "audio/mpeg",
 };
 
-/** Never served even if present: source maps and dotfiles are not part of the public app. */
+/** The pages' content as HTML, written by the web build (infrastructure/web/prerender.mjs). */
+const PRERENDERED_FILE = "prerendered.json";
+
+function loadPrerendered(distDir: string) {
+  const file = path.join(distDir, PRERENDERED_FILE);
+  return existsSync(file)
+    ? prerenderedSiteSchema.parse(JSON.parse(readFileSync(file, "utf8")))
+    : { pages: {}, guides: [] };
+}
+
+/** Never served even if present: source maps, dotfiles and the prerendered pages' source. */
 function isExcluded(relativePath: string): boolean {
   return (
-    relativePath.endsWith(".map") || relativePath.split("/").some((part) => part.startsWith("."))
+    relativePath === PRERENDERED_FILE ||
+    relativePath.endsWith(".map") ||
+    relativePath.split("/").some((part) => part.startsWith("."))
   );
 }
 
@@ -129,16 +147,26 @@ export function loadWebApp(distDir: string): WebApp {
   if (!shell) {
     throw new Error("WEB_DIST_DIR index.html could not be loaded.");
   }
+  const prerendered = loadPrerendered(distDir);
+  const seoPages = [...SEO_PAGES, ...guideSeoPages(prerendered.guides)];
   // SEO: the sitemap is built from the indexable page list, never taken from the build.
   files.set(
     "/sitemap.xml",
-    webFile(Buffer.from(buildSitemap()), "application/xml; charset=utf-8", "public, max-age=3600"),
+    webFile(
+      Buffer.from(buildSitemap(seoPages)),
+      "application/xml; charset=utf-8",
+      "public, max-age=3600",
+    ),
   );
   const html = shell.body.toString("utf8");
   const pages = new Map(
-    SEO_PAGES.map((page) => [
+    seoPages.map((page) => [
       page.path,
-      webFile(Buffer.from(shellForPage(html, page)), HTML, "no-cache"),
+      webFile(
+        Buffer.from(shellForPage(html, page, prerendered.pages[page.path])),
+        HTML,
+        "no-cache",
+      ),
     ]),
   );
   return {
@@ -232,7 +260,7 @@ export function registerWebApp(app: FastifyInstance, webApp: WebApp): void {
       PAGES_SHARING_AN_API_PATH.has(pathname) &&
       isPageNavigation(request)
     ) {
-      void sendWebFile(request, reply, webApp.shell);
+      void sendWebFile(request, reply, webApp.noindex);
       return;
     }
     done();

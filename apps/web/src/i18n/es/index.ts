@@ -91,6 +91,17 @@ export const es: Messages = {
         ],
       },
       {
+        course: true,
+        title: "Guía de polaco",
+        links: [
+          { to: "/es/guia/casos-del-polaco", label: "Los casos del polaco" },
+          { to: "/es/guia/pronunciacion-polaca", label: "Pronunciación polaca" },
+          { to: "/es/guia/frases-basicas-en-polaco", label: "Frases básicas en polaco" },
+          { to: "/es/guia/numeros-en-polaco", label: "Los números en polaco" },
+          { to: "/es/guia", label: "Toda la gramática en español" },
+        ],
+      },
+      {
         title: "Condiciones y privacidad",
         links: [
           { to: "/regulamin", label: "Reglamento (condiciones de venta)" },

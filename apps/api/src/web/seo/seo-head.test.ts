@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 
+import { readFileSync } from "node:fs";
+
 import {
   buildSitemap,
   classifySpaPath,
+  guideSeoPages,
   noindexShell,
   seoHeadTags,
   shellForPage,
@@ -112,7 +115,7 @@ describe("structured data", () => {
     expect(types).toEqual(["Organization", "WebSite"]);
   });
 
-  it("describes the paid Spanish course and the free Polish course as online courses", () => {
+  it("describes both courses, which are sold in full, as online courses that are not free", () => {
     const [spanish] = jsonLdBlocks(seoHeadTags(page("/kurs-a1")));
     const [polish] = jsonLdBlocks(seoHeadTags(page("/es/curso-de-polaco")));
 
@@ -125,8 +128,7 @@ describe("structured data", () => {
     expect(polish).toMatchObject({
       "@type": "Course",
       inLanguage: "es",
-      isAccessibleForFree: true,
-      offers: { price: 0 },
+      isAccessibleForFree: false,
       hasCourseInstance: { courseMode: "Online" },
     });
   });
@@ -140,6 +142,84 @@ describe("structured data", () => {
         { position: 2, name: "Metoda PUENTE", item: "https://www.verbysia.com/metoda-puente" },
       ],
     });
+  });
+});
+
+describe("the page's content", () => {
+  it("is put into the shell's root, untouched", () => {
+    const content = "<main><h1>$& Ser czy estar?</h1></main>";
+    const html = shellForPage(SHELL, page("/faq"), content);
+
+    expect(html).toContain(`<div id="root">${content}</div>`);
+    expect(shellForPage(SHELL, page("/faq"))).toContain('<div id="root"></div>');
+  });
+
+  it("is prerendered by the web build for exactly the listed pages", () => {
+    const paths = JSON.parse(
+      readFileSync(new URL("../../../../web/prerender-paths.json", import.meta.url), "utf8"),
+    ) as string[];
+
+    expect([...paths].sort()).toEqual(SEO_PAGES.map((p) => p.path).sort());
+  });
+});
+
+describe("guides", () => {
+  const [index, guide] = guideSeoPages([
+    {
+      path: "/poradnik",
+      language: "pl",
+      title: "Poradnik | Verbysia",
+      description: "Opis",
+      breadcrumb: "Poradnik",
+      updated: "2026-12-22",
+    },
+    {
+      path: "/poradnik/ser-czy-estar",
+      language: "pl",
+      title: "Ser czy estar? | Verbysia",
+      description: "Opis",
+      breadcrumb: "Ser czy estar",
+      parent: { path: "/poradnik", name: "Poradnik" },
+      updated: "2026-12-22",
+    },
+  ]);
+
+  it("are articles, with a breadcrumb through the guide index", () => {
+    if (!index || !guide) throw new Error("no guides");
+    const html = seoHeadTags(guide);
+    const [article, trail] = jsonLdBlocks(html);
+
+    expect(article).toMatchObject({
+      "@type": "Article",
+      headline: "Ser czy estar?",
+      dateModified: "2026-12-22",
+      inLanguage: "pl",
+    });
+    expect(trail).toMatchObject({
+      itemListElement: [
+        { position: 1, item: "https://www.verbysia.com/hiszpanski" },
+        { position: 2, item: "https://www.verbysia.com/poradnik" },
+        { position: 3, item: "https://www.verbysia.com/poradnik/ser-czy-estar" },
+      ],
+    });
+    expect(html).toContain('<meta property="og:type" content="article" />');
+    expect(jsonLdBlocks(seoHeadTags(index)).map((b) => b["@type"])).toEqual(["BreadcrumbList"]);
+    expect(buildSitemap([guide])).toContain("<lastmod>2026-12-22</lastmod>");
+  });
+
+  it("refuse a language no market speaks", () => {
+    expect(() =>
+      guideSeoPages([
+        {
+          path: "/x",
+          language: "xx",
+          title: "x",
+          description: "x",
+          breadcrumb: "x",
+          updated: "2026-12-22",
+        },
+      ]),
+    ).toThrow(/market/);
   });
 });
 
@@ -157,15 +237,16 @@ describe("classifySpaPath", () => {
   it.each([
     ["/", "seo-page"],
     ["/es/curso-de-polaco", "seo-page"],
-    ["/learn/pl/a1", "spa"],
-    ["/dashboard", "spa"],
-    ["/wyzwanie-7-dni/demo/x", "spa"],
+    ["/learn/pl/a1", "noindex"],
+    ["/es/aprender/lessons", "noindex"],
+    ["/dashboard", "noindex"],
+    ["/wyzwanie-7-dni/demo/x", "noindex"],
     ["/login", "noindex"],
     ["/zakup/sukces", "noindex"],
     ["/es", "not-found"],
     ["/es/otra", "not-found"],
-    ["/es/aprender", "spa"],
-    ["/es/aprender/lessons/pl-a1-01", "spa"],
+    ["/es/aprender", "noindex"],
+    ["/es/aprender/lessons/pl-a1-01", "noindex"],
     ["/es/aprenderx", "not-found"],
     ["/nope", "not-found"],
     ["/.env", "not-found"],
