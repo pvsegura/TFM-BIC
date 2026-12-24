@@ -1,5 +1,5 @@
 import { isValidElement } from "react";
-import { matchRoutes, type RouteObject } from "react-router";
+import { matchRoutes, Navigate, type RouteObject } from "react-router";
 import { describe, expect, it } from "vitest";
 
 import { ProtectedRoute } from "./components/protected-route.js";
@@ -156,6 +156,22 @@ describe("public homepage (M20A)", () => {
     const loaded = typeof lazy === "function" ? await lazy() : undefined;
     expect(loaded?.Component?.name).toBe("CourseChooserPage");
   });
+});
+
+describe("page chunks", () => {
+  const leaves = (list: readonly RouteObject[]): RouteObject[] =>
+    list.flatMap((route) => (route.children ? leaves(route.children) : [route]));
+
+  it("loads every page on demand, so a first visit does not download the study pages", async () => {
+    for (const route of leaves(routes)) {
+      if (route.path === "*") continue;
+      const isRedirect = isValidElement(route.element) && route.element.type === Navigate;
+      expect(isRedirect || typeof route.lazy === "function", route.path).toBe(true);
+      if (typeof route.lazy !== "function") continue;
+      const loaded = await route.lazy();
+      expect(typeof loaded.Component, route.path).toBe("function");
+    }
+  }, 60_000);
 });
 
 describe("initial load of a lazy route (M20A)", () => {

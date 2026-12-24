@@ -1,7 +1,7 @@
 import { Button } from "@verbysia/ui";
 import { Link } from "./app-link.js";
 import { m } from "../i18n/index.js";
-import { learnPath } from "../course/courses.js";
+import { ACTIVE_COURSE, learnPath } from "../course/courses.js";
 
 export interface NotFoundNoticeProps {
   title: string;
@@ -27,6 +27,18 @@ export function NotFoundNotice({
         {backLabel}
       </Link>
     </div>
+  );
+}
+
+/** Paid content without a licence: says so and leads to the course's prices, not to a retry. */
+export function LockedNotice() {
+  return (
+    <NotFoundNotice
+      title={m.common.lockedTitle}
+      message={m.common.lockedBody}
+      backTo={ACTIVE_COURSE.pricing}
+      backLabel={m.common.lockedCta}
+    />
   );
 }
 

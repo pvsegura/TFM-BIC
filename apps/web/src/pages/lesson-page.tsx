@@ -3,7 +3,7 @@ import { useParams } from "react-router";
 import { Link } from "../components/app-link.js";
 
 import { AskCoachLink } from "../components/ask-coach-link.js";
-import { LoadError, NotFoundNotice } from "../components/catalog-notices.js";
+import { LoadError, LockedNotice, NotFoundNotice } from "../components/catalog-notices.js";
 import type { LearningLanguage } from "../components/content-blocks.js";
 import { EducationalVideo } from "../components/educational-video.js";
 import { LessonExercises } from "../components/lesson-exercises.js";
@@ -18,7 +18,7 @@ import {
   useStartLessonOnOpen,
 } from "../hooks/use-lessons.js";
 import { useLessonMedia } from "../hooks/use-media.js";
-import { isNotFoundError } from "../services/api-error.js";
+import { isLockedError, isNotFoundError } from "../services/api-error.js";
 import { m } from "../i18n/index.js";
 import { learnPath } from "../course/courses.js";
 
@@ -54,6 +54,8 @@ export function LessonPage() {
         {m.learn.lessons.loadingLesson}
       </p>
     );
+  } else if (isLockedError(lessonQuery.error)) {
+    body = <LockedNotice />;
   } else if (lessonQuery.isError) {
     body = isNotFoundError(lessonQuery.error) ? (
       <NotFoundNotice

@@ -1,12 +1,12 @@
 import type { ReactNode } from "react";
 import { useParams } from "react-router";
 
-import { LoadError, NotFoundNotice } from "../components/catalog-notices.js";
+import { LoadError, LockedNotice, NotFoundNotice } from "../components/catalog-notices.js";
 import type { LearningLanguage } from "../components/content-blocks.js";
 import { ExercisePlayer } from "../components/exercise-player.js";
 import { useLanguages } from "../hooks/use-catalog.js";
 import { useExercise, useLessonExercises, useSubmitAnswer } from "../hooks/use-exercises.js";
-import { isNotFoundError } from "../services/api-error.js";
+import { isLockedError, isNotFoundError } from "../services/api-error.js";
 import { m } from "../i18n/index.js";
 import { learnPath } from "../course/courses.js";
 
@@ -90,6 +90,8 @@ function ExerciseScreen({ exerciseId }: { exerciseId: string | undefined }) {
         {m.learn.exercises.loading}
       </p>
     );
+  } else if (isLockedError(exerciseQuery.error)) {
+    body = <LockedNotice />;
   } else if (isNotFoundError(exerciseQuery.error)) {
     body = (
       <NotFoundNotice

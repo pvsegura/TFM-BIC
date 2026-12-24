@@ -22,6 +22,11 @@ export function isNotFoundError(error: unknown): boolean {
   return error instanceof ApiError && (error.status === 404 || error.status === 400);
 }
 
+/** The API refuses paid content the person holds no licence for (403) — retrying cannot help. */
+export function isLockedError(error: unknown): boolean {
+  return error instanceof ApiError && error.status === 403;
+}
+
 /** What a person is told when the API gave no message of its own (network failure, bad body). */
 export const GENERIC_ERROR_MESSAGE = m.common.genericError;
 

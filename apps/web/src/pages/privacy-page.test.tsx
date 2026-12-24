@@ -3,7 +3,7 @@ import { screen } from "@testing-library/react";
 import { createRoutesStub } from "react-router";
 import { describe, expect, it } from "vitest";
 
-import { legal } from "../i18n/index.js";
+import { legal } from "../i18n/legal/index.js";
 import { PrivacyPage } from "./privacy-page.js";
 
 function renderPage() {

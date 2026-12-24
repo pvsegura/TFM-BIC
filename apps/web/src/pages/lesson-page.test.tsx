@@ -387,6 +387,18 @@ describe("LessonPage: completing", () => {
 });
 
 describe("LessonPage: not found and errors", () => {
+  it("says paid content is locked and leads to the prices, with no retry", async () => {
+    vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
+    vi.spyOn(lessonsApi, "fetchLesson").mockRejectedValue(new ApiError("Locked.", 403));
+    renderAt("/learn/lessons/pl-greetings");
+
+    expect(
+      await screen.findByRole("heading", { name: "Ta lekcja jest częścią płatnego kursu" }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Zobacz cennik" })).toHaveAttribute("href", "/cennik");
+    expect(screen.queryByRole("alert")).not.toBeInTheDocument();
+  });
+
   it.each([
     ["not found", 404],
     ["a malformed id", 400],

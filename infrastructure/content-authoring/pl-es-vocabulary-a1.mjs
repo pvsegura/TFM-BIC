@@ -6,6 +6,13 @@
 //   node infrastructure/content-authoring/pl-es-vocabulary-a1.mjs
 import fs from "node:fs";
 
+const FREE_CATEGORIES = new Set([
+  "es-basics",
+  "es-countries",
+  "es-numbers",
+  "es-family",
+  "es-cafe",
+]);
 const DIR = "content/languages/pl/vocabulary";
 const POS = {
   n: "noun",
@@ -537,7 +544,8 @@ for (const c of NEW) {
     status: "published",
     order: c.order,
     instructionLanguage: "es",
-    access: "free",
+    // Free: the words of the 7-day challenge and unit 1; the rest need the course.
+    ...(FREE_CATEGORIES.has(c.id) ? { access: "free" } : {}),
     title: c.title,
     description: c.description,
     items,

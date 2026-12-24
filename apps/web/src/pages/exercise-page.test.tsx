@@ -133,6 +133,18 @@ describe("ExercisePage: loading and errors (/learn/exercises/:exerciseId)", () =
     expect(screen.getByRole("status")).toHaveTextContent("Wczytywanie ćwiczenia…");
   });
 
+  it("says paid content is locked and leads to the prices, with no retry", async () => {
+    vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
+    vi.spyOn(exercisesApi, "fetchExercise").mockRejectedValue(new ApiError("Locked.", 403));
+    renderAt("/learn/exercises/some-exercise");
+
+    expect(
+      await screen.findByRole("heading", { name: "Ta lekcja jest częścią płatnego kursu" }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Zobacz cennik" })).toHaveAttribute("href", "/cennik");
+    expect(screen.queryByRole("alert")).not.toBeInTheDocument();
+  });
+
   it("shows a safe not-found, never echoing the id, when the exercise is not available", async () => {
     vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
     vi.spyOn(exercisesApi, "fetchExercise").mockRejectedValue(

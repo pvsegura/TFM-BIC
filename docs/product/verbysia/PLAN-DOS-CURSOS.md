@@ -53,7 +53,7 @@ Un único concepto nuevo en el código: **curso** = (idioma que se aprende, idio
 
 ```
 course "es-pl"  Español para polacos         interfaz pl   rutas en la raíz   producto de pago
-course "pl-es"  Polaco para hispanohablantes interfaz es   rutas bajo /es/    gratuito por ahora
+course "pl-es"  Polaco para hispanohablantes interfaz es   rutas bajo /es/    gratis: reto de 7 días y unidad 1
 ```
 
 - Se declara como dato (un fichero de cursos en `content/`), no con `if` por idioma: el test

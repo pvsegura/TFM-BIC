@@ -102,6 +102,18 @@ describe("ContentPage (/learn/:languageCode/:levelId/:contentId)", () => {
     expect(await screen.findByRole("status")).toHaveTextContent(/Wczytywanie/i);
   });
 
+  it("says paid content is locked and leads to the prices, with no retry", async () => {
+    vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
+    vi.spyOn(catalogApi, "fetchContent").mockRejectedValue(new ApiError("Locked.", 403));
+    renderAt("/learn/pl/a1/pl-greetings");
+
+    expect(
+      await screen.findByRole("heading", { name: "Ta lekcja jest częścią płatnego kursu" }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Zobacz cennik" })).toHaveAttribute("href", "/cennik");
+    expect(screen.queryByRole("alert")).not.toBeInTheDocument();
+  });
+
   it.each([404, 400])("shows a safe not-found state when the API says %i", async (status) => {
     vi.spyOn(catalogApi, "fetchLanguages").mockResolvedValue(LANGUAGES);
     vi.spyOn(catalogApi, "fetchContent").mockRejectedValue(new ApiError("nope", status));

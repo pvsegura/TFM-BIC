@@ -91,8 +91,9 @@ GEO = que los asistentes de IA (ChatGPT, Perplexity, Gemini, Copilot…) encuent
   cerradas las direcciones con token de correo.
 - Comprobado y correcto: acceso de GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot y bingbot; compresión y caché; un `h1` por
   página; sin saltos de diseño al cargar (CLS ≈ 0).
-- **Pendiente técnico**: la primera visita descarga unos 250 KB de JavaScript comprimido porque las páginas de estudio van en el
-  paquete principal; cargarlas aparte aceleraría el móvil.
+- **Menos JavaScript en la primera visita**: de unos 250 a unos 200 KB comprimidos (JS + CSS). Cada página se descarga al abrirla
+  (`router.tsx`, con un test que lo exige) y los textos legales sólo viajan con sus dos páginas. Lo que queda es React, el
+  enrutador, Zod y los textos de interfaz de los dos idiomas.
 
 ## 4. Acciones que tienes que hacer tú (no puedo: necesitan tus cuentas)
 

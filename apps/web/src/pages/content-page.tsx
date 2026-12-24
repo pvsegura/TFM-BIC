@@ -2,13 +2,13 @@ import type { ReactNode } from "react";
 import { useParams } from "react-router";
 import { Link } from "../components/app-link.js";
 
-import { LoadError, NotFoundNotice } from "../components/catalog-notices.js";
+import { LoadError, LockedNotice, NotFoundNotice } from "../components/catalog-notices.js";
 import { ContentBlocks, type LearningLanguage } from "../components/content-blocks.js";
 import { EducationalVideo } from "../components/educational-video.js";
 import { useLessonMedia } from "../hooks/use-media.js";
 import { useContentItem, useLanguages } from "../hooks/use-catalog.js";
 import { m } from "../i18n/index.js";
-import { isNotFoundError } from "../services/api-error.js";
+import { isLockedError, isNotFoundError } from "../services/api-error.js";
 import { learnPath } from "../course/courses.js";
 
 const NOT_FOUND = (
@@ -37,6 +37,8 @@ export function ContentPage() {
         {m.learn.catalog.loadingContent}
       </p>
     );
+  } else if (isLockedError(contentQuery.error)) {
+    body = <LockedNotice />;
   } else if (contentQuery.isError) {
     body = isNotFoundError(contentQuery.error) ? (
       NOT_FOUND

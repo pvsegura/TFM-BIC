@@ -1,3 +1,4 @@
+import type { ComponentType } from "react";
 import { Navigate, type RouteObject } from "react-router";
 
 import { ProtectedRoute } from "./components/protected-route.js";
@@ -7,49 +8,46 @@ import { COURSES } from "./course/courses.js";
 import { AdminRoute } from "./components/admin-route.js";
 import { TeacherRoute } from "./components/teacher-route.js";
 import { RootLayout } from "./layouts/root-layout.js";
-import { AccountDeletedPage } from "./pages/account-deleted-page.js";
-import { AchievementsPage } from "./pages/achievements-page.js";
-import { DashboardPage } from "./pages/dashboard-page.js";
-import { ExercisePage } from "./pages/exercise-page.js";
-import { ForgotPasswordPage } from "./pages/forgot-password-page.js";
-import { ContentPage } from "./pages/content-page.js";
-import { LearnPage } from "./pages/learn-page.js";
-import { LessonPage } from "./pages/lesson-page.js";
-import { LessonsPage } from "./pages/lessons-page.js";
-import { LoginPage } from "./pages/login-page.js";
-import { MyVocabularyPage } from "./pages/my-vocabulary-page.js";
-import { NewsletterConfirmPage } from "./pages/newsletter-confirm-page.js";
-import { NewsletterUnsubscribePage } from "./pages/newsletter-unsubscribe-page.js";
-import { PhoneticDetailPage } from "./pages/phonetic-detail-page.js";
-import { PhoneticsPage } from "./pages/phonetics-page.js";
-import { GrammarPage } from "./pages/grammar-page.js";
-import { GrammarTopicPage } from "./pages/grammar-topic-page.js";
-import { PrivacyPage } from "./pages/privacy-page.js";
-import { ProfilePage } from "./pages/profile-page.js";
-import { RegisterPage } from "./pages/register-page.js";
-import { ResetPasswordPage } from "./pages/reset-password-page.js";
 import { NotFoundPage } from "./pages/not-found-page.js";
-import { VerbsPage } from "./pages/verbs-page.js";
-import { VerifyEmailPage } from "./pages/verify-email-page.js";
-import { VideosPage } from "./pages/videos-page.js";
-import { VocabularyDetailPage } from "./pages/vocabulary-detail-page.js";
-import { VocabularyPage } from "./pages/vocabulary-page.js";
+
+/** A page in its own chunk, so a visitor downloads only the pages they open. */
+function page<Name extends string>(load: () => Promise<Record<Name, ComponentType>>, name: Name) {
+  return async () => ({ Component: (await load())[name] });
+}
 
 /** Public, unauthenticated routes — the M3 Identity & Authentication
  * flows (see docs/adr/adr-006-authentication.md). */
-const PUBLIC_ROUTES = [
-  { path: "login", element: <LoginPage /> },
-  { path: "register", element: <RegisterPage /> },
-  { path: "verify-email", element: <VerifyEmailPage /> },
-  { path: "forgot-password", element: <ForgotPasswordPage /> },
-  { path: "reset-password", element: <ResetPasswordPage /> },
+const PUBLIC_ROUTES: RouteObject[] = [
+  { path: "login", lazy: page(() => import("./pages/login-page.js"), "LoginPage") },
+  { path: "register", lazy: page(() => import("./pages/register-page.js"), "RegisterPage") },
+  {
+    path: "verify-email",
+    lazy: page(() => import("./pages/verify-email-page.js"), "VerifyEmailPage"),
+  },
+  {
+    path: "forgot-password",
+    lazy: page(() => import("./pages/forgot-password-page.js"), "ForgotPasswordPage"),
+  },
+  {
+    path: "reset-password",
+    lazy: page(() => import("./pages/reset-password-page.js"), "ResetPasswordPage"),
+  },
   // Newsletter links from emails (M14): public, the token is the credential; each asks for a click.
-  { path: "newsletter/confirm", element: <NewsletterConfirmPage /> },
-  { path: "newsletter/unsubscribe", element: <NewsletterUnsubscribePage /> },
+  {
+    path: "newsletter/confirm",
+    lazy: page(() => import("./pages/newsletter-confirm-page.js"), "NewsletterConfirmPage"),
+  },
+  {
+    path: "newsletter/unsubscribe",
+    lazy: page(() => import("./pages/newsletter-unsubscribe-page.js"), "NewsletterUnsubscribePage"),
+  },
   // Privacy (M15): the notice is public; the deletion confirmation is shown once the session is
   // gone. Not under `/data-management`, which is the API path.
-  { path: "privacy", element: <PrivacyPage /> },
-  { path: "account-deleted", element: <AccountDeletedPage /> },
+  { path: "privacy", lazy: page(() => import("./pages/privacy-page.js"), "PrivacyPage") },
+  {
+    path: "account-deleted",
+    lazy: page(() => import("./pages/account-deleted-page.js"), "AccountDeletedPage"),
+  },
 ];
 
 /** Language, level and content discovery (M5) — public, like the catalog API behind it. One
@@ -179,54 +177,88 @@ const GUIDE_ROUTES: RouteObject[] = ["poradnik", "es/guia"].flatMap((base) => [
   },
 ]);
 
-const LEARN_ROUTES = [
-  { path: "learn/:languageCode?/:levelId?", element: <LearnPage /> },
-  { path: "learn/:languageCode/:levelId/:contentId", element: <ContentPage /> },
+const LEARN_ROUTES: RouteObject[] = [
+  {
+    path: "learn/:languageCode?/:levelId?",
+    lazy: page(() => import("./pages/learn-page.js"), "LearnPage"),
+  },
+  {
+    path: "learn/:languageCode/:levelId/:contentId",
+    lazy: page(() => import("./pages/content-page.js"), "ContentPage"),
+  },
 ];
 
 /** The student lesson experience (M6) — the lessons list and one lesson. Under `/learn` because
  * `/lessons` is the API path (see ADR-019). React Router ranks these static paths above the public
  * `learn/:languageCode?/:levelId?` route, and no language code can be spelled "lessons" (codes are
  * two or three letters), so the two never compete. They sit behind ProtectedRoute like the rest. */
-const LESSON_ROUTES = [
-  { path: "learn/lessons", element: <LessonsPage /> },
-  { path: "learn/lessons/:lessonId", element: <LessonPage /> },
+const LESSON_ROUTES: RouteObject[] = [
+  { path: "learn/lessons", lazy: page(() => import("./pages/lessons-page.js"), "LessonsPage") },
+  {
+    path: "learn/lessons/:lessonId",
+    lazy: page(() => import("./pages/lesson-page.js"), "LessonPage"),
+  },
 ];
 
 /** One exercise (M7). Under `/learn` because `/exercises` is the API path (see ADR-020). Its static
  * `learn/exercises` segment ranks above the public `learn/:languageCode/:levelId` route, and no language
  * code can be spelled "exercises" (codes are two or three letters), so the two never compete. Behind
  * ProtectedRoute like the rest. */
-const EXERCISE_ROUTES = [{ path: "learn/exercises/:exerciseId", element: <ExercisePage /> }];
+const EXERCISE_ROUTES: RouteObject[] = [
+  {
+    path: "learn/exercises/:exerciseId",
+    lazy: page(() => import("./pages/exercise-page.js"), "ExercisePage"),
+  },
+];
 
 /** Vocabulary (M9) — browse, "My Vocabulary" and one entry. Under `/learn` because `/vocabulary`
  * and `/user-vocabulary` are the API paths (see ADR-022). `learn/vocabulary/mine` is a static
  * segment, so React Router ranks it above `learn/vocabulary/:vocabularyId` regardless of
  * registration order — the same technique `learn/lessons` and `learn/exercises` already use. */
-const VOCABULARY_ROUTES = [
-  { path: "learn/vocabulary", element: <VocabularyPage /> },
-  { path: "learn/vocabulary/mine", element: <MyVocabularyPage /> },
-  { path: "learn/vocabulary/:vocabularyId", element: <VocabularyDetailPage /> },
+const VOCABULARY_ROUTES: RouteObject[] = [
+  {
+    path: "learn/vocabulary",
+    lazy: page(() => import("./pages/vocabulary-page.js"), "VocabularyPage"),
+  },
+  {
+    path: "learn/vocabulary/mine",
+    lazy: page(() => import("./pages/my-vocabulary-page.js"), "MyVocabularyPage"),
+  },
+  {
+    path: "learn/vocabulary/:vocabularyId",
+    lazy: page(() => import("./pages/vocabulary-detail-page.js"), "VocabularyDetailPage"),
+  },
 ];
 
 /** Phonetics (M10) — browse and one representation. Under `/learn` because `/phonetics` is the
  * API path, the same reasoning as Vocabulary (ADR-022) and Lessons (ADR-019). Independent of
  * Vocabulary: no shared route, no shared identifier. */
-const PHONETICS_ROUTES = [
-  { path: "learn/phonetics", element: <PhoneticsPage /> },
-  { path: "learn/phonetics/:phoneticId", element: <PhoneticDetailPage /> },
+const PHONETICS_ROUTES: RouteObject[] = [
+  {
+    path: "learn/phonetics",
+    lazy: page(() => import("./pages/phonetics-page.js"), "PhoneticsPage"),
+  },
+  {
+    path: "learn/phonetics/:phoneticId",
+    lazy: page(() => import("./pages/phonetic-detail-page.js"), "PhoneticDetailPage"),
+  },
 ];
 
 /** Grammar reference (M23) — quick-lookup tables per language, and one topic. Under `/learn`
  * because `/grammar` is the API path, the same reasoning as Phonetics. */
-const GRAMMAR_ROUTES = [
-  { path: "learn/grammar", element: <GrammarPage /> },
-  { path: "learn/grammar/:topicId", element: <GrammarTopicPage /> },
+const GRAMMAR_ROUTES: RouteObject[] = [
+  { path: "learn/grammar", lazy: page(() => import("./pages/grammar-page.js"), "GrammarPage") },
+  {
+    path: "learn/grammar/:topicId",
+    lazy: page(() => import("./pages/grammar-topic-page.js"), "GrammarTopicPage"),
+  },
 ];
 
 /** Verb tables: every verb collapsed to one row; a row opens its full conjugation. Under `/learn`
  * because `/verbs` is the API path, the same reasoning as Grammar. */
-const VERB_ROUTES = [{ path: "learn/verbs", element: <VerbsPage /> }];
+const VERB_ROUTES: RouteObject[] = [
+  { path: "learn/verbs", lazy: page(() => import("./pages/verbs-page.js"), "VerbsPage") },
+];
 
 /** The AI Learning Coach (M23, ADR-034) — one page for every language and mode; contextual entry
  * points land on it with a query parameter (`?lesson=`, `?exercise=`, `?vocabulary=`, `?video=`,
@@ -244,7 +276,9 @@ const COACH_ROUTES: RouteObject[] = [
 
 /** The video library (M21, ADR-031) — published explainer videos of lessons and words. Videos are
  * produced offline by the media pipeline; nothing here generates one. */
-const VIDEO_ROUTES = [{ path: "learn/videos", element: <VideosPage /> }];
+const VIDEO_ROUTES: RouteObject[] = [
+  { path: "learn/videos", lazy: page(() => import("./pages/videos-page.js"), "VideosPage") },
+];
 
 /** The PUENTE memory trainer (spaced repetition). The API checks licences on every request. */
 const MEMORY_ROUTES: RouteObject[] = [
@@ -302,15 +336,18 @@ const TEACHER_ROUTES: RouteObject[] = [
 /** Routes requiring an authenticated session — gated by ProtectedRoute, which only hides UI; the
  * backend remains the real authorization boundary on every request. The dashboard and achievements
  * use the API under `/gamification`, so no page-vs-API path clash. */
-const APP_ROUTES = [
-  { path: "dashboard", element: <DashboardPage /> },
+const APP_ROUTES: RouteObject[] = [
+  { path: "dashboard", lazy: page(() => import("./pages/dashboard-page.js"), "DashboardPage") },
   ...TEACHER_ROUTES,
   ...ADMIN_ROUTES,
   // M21: former Milestone-1 placeholders now lead somewhere real — progress lives on the dashboard,
   // account settings on the profile. Still behind login.
   { path: "progress", element: <Navigate to="/dashboard" replace /> },
-  { path: "achievements", element: <AchievementsPage /> },
-  { path: "profile", element: <ProfilePage /> },
+  {
+    path: "achievements",
+    lazy: page(() => import("./pages/achievements-page.js"), "AchievementsPage"),
+  },
+  { path: "profile", lazy: page(() => import("./pages/profile-page.js"), "ProfilePage") },
   // Stripe returns the buyer here; the page only watches /me/access (it grants nothing).
   {
     path: "zakup/sukces",
