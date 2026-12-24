@@ -11,10 +11,19 @@
   "title": "Jednostka 8B. ¡Menudo pisito! — ironia po hiszpańsku",
   "description": "Ola ogląda mieszkanie z ogłoszenia: „przytulne, z charakterem”. Uczysz się rozpoznawać i stosować ironię: menudo i vaya, ni que + subjuntivo, no es precisamente, no… que digamos, para variar, ¡bonito momento has elegido! — i wiesz, kiedy lepiej nie żartować.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Con mucho encanto" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Con mucho encanto"
+    },
     {
       "type": "explanation",
       "text": "Październik. Ola i Carlos wychodzą z oglądania mieszkania w Benimaclet. Ogłoszenie obiecywało „przytulne mieszkanie z charakterem”. Za pierwszym razem posłuchaj, co naprawdę zobaczyli. Za drugim zaznacz zdania, które znaczą coś innego, niż mówią: ¡menudo palacio!, ni que fuéramos millonarios, no es muy luminoso que digamos…"
+    },
+    {
+      "type": "image",
+      "asset": "c1-u8-flat.png",
+      "alt": "W ciasnej, starej kuchni mężczyzna przy lodówce oświetla kąt telefonem, a młoda blondynka stoi w drzwiach balkonu i patrzy na podwórko z suszącym się praniem."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El idioma de los anuncios" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El idioma de los anuncios"
+    },
     {
       "type": "table",
       "caption": "Słownictwo z rozmowy",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Łącz i zapamiętuj — CABER („mieścić się”) ma nieregularną 1. osobę: no quepo. PALACIO to pałac, a CUCHITRIL jego przeciwieństwo: potocznie i z pogardą. PARA VARIAR znaczy dosłownie „dla odmiany”, a w ironii dokładnie odwrotnie: „jak zawsze”, zupełnie jak po polsku. SI NO ME RÍO, LLORO mówi się, gdy sytuacja jest beznadziejna, ale trzymasz humor."
     },
-    { "type": "section", "phase": "structure", "title": "Powiedz odwrotnie" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Powiedz odwrotnie"
+    },
     {
       "type": "explanation",
       "text": "Ironia ma swoje znaki. MENUDO przed rzeczownikiem wzmacnia go, a kontekst mówi, czy na plus, czy na minus: ¡Menuda casa! może być zachwytem albo kpiną. Zgadza się z rzeczownikiem: menuda suerte, menudos amigos. VAYA jest nieodmienne: ¡Vaya amiga tengo! Trzeci wzór to przymiotnik na początku: ¡Bonito momento has elegido! = wybrałeś najgorszy z możliwych."
@@ -170,7 +187,11 @@
       "right": "No es muy simpático que digamos.",
       "explanation": "Que digamos działa tylko po przeczeniu i zwykle z muy: no es muy…, no está muy…, no cocina muy bien que digamos."
     },
-    { "type": "section", "phase": "sound", "title": "Ton, który odwraca sens" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Ton, który odwraca sens"
+    },
     {
       "type": "explanation",
       "text": "Szczere ¡Menuda casa! ma wysoki, żywy ton. Ironiczne jest wolniejsze i niższe, z przeciągniętą samogłoską: menuuuda casa… Podobnie ¡Muy bonito!: wymówione szybko i wysoko chwali, wymówione powoli, z opadającym głosem, gani. W ni que akcent pada mocno na ni, a głos leci w dół do końca: ¡NI que fuera millonaria! ↘"
@@ -187,7 +208,11 @@
         ["Muy graciosa.", "[mui gra-ΘIO-sa ↘]", "płasko"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "Diccionario del comprador" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "Diccionario del comprador"
+    },
     {
       "type": "reading",
       "title": "Diccionario del comprador de pisos",
@@ -207,7 +232,11 @@
         "W ogłoszeniach mieszkaniowych warto znać skróty i formułki: a reformar („do remontu”), para entrar a vivir („gotowe do zamieszkania”), exterior („z oknami na ulicę”), interior („z oknami na podwórze”)."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misja: opinia z uśmiechem" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misja: opinia z uśmiechem"
+    },
     {
       "type": "mission",
       "title": "Napisz ironiczną opinię o czymś, co cię rozczarowało",
@@ -223,14 +252,26 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "¡Menudo lío!", "translation": "Ale bałagan!" },
-        { "text": "¡Vaya amigo tengo!", "translation": "Niezłego mam przyjaciela!" },
-        { "text": "¡Ni que fuera millonaria!", "translation": "Jakbym była milionerką!" },
+        {
+          "text": "¡Menudo lío!",
+          "translation": "Ale bałagan!"
+        },
+        {
+          "text": "¡Vaya amigo tengo!",
+          "translation": "Niezłego mam przyjaciela!"
+        },
+        {
+          "text": "¡Ni que fuera millonaria!",
+          "translation": "Jakbym była milionerką!"
+        },
         {
           "text": "No es muy luminoso que digamos.",
           "translation": "Delikatnie mówiąc, nie jest zbyt jasne."
         },
-        { "text": "No es precisamente barato.", "translation": "Tanie to ono nie jest." },
+        {
+          "text": "No es precisamente barato.",
+          "translation": "Tanie to ono nie jest."
+        },
         {
           "text": "Llega tarde, para variar.",
           "translation": "Spóźnia się, dla odmiany."
@@ -239,7 +280,10 @@
           "text": "¡Bonito momento has elegido!",
           "translation": "Ładny moment sobie wybrałeś!"
         },
-        { "text": "¿Lo dices en serio?", "translation": "Mówisz serio?" }
+        {
+          "text": "¿Lo dices en serio?",
+          "translation": "Mówisz serio?"
+        }
       ],
       "canDo": [
         "rozpoznać, że ktoś mówi odwrotnie, niż myśli",

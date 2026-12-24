@@ -11,10 +11,19 @@
   "title": "Unidad 12A. Tarea final: esej",
   "description": "Tarea final de C1: escribes un ensayo en polaco. Formulas una tesis, construyes párrafos, enlazas sin repetir (ten, taki, ów, powyższy, co), delimitas (jeśli chodzi o, pod względem) y corriges tu borrador. Lucía escribe sobre el silencio en polaco.",
   "blocks": [
-    { "type": "section", "phase": "perceive", "title": "Czerwony długopis" },
+    {
+      "type": "section",
+      "phase": "perceive",
+      "title": "Czerwony długopis"
+    },
     {
       "type": "explanation",
       "text": "Junio. Lucía prepara el examen de C1 y ha escrito un ensayo: «Czego nauczyło mnie milczenie». El doctor Zieliński lo lee con un bolígrafo rojo y Kasia escucha. Primera escucha: ¿qué tacha y por qué? Segunda: apunta cuál es la tesis de Lucía y de dónde sale el ejemplo que le faltaba."
+    },
+    {
+      "type": "image",
+      "asset": "c1-u12-essay-pl.png",
+      "alt": "En un despacho lleno de libros, Lucía aprieta los labios ante una redacción llena de correcciones en rojo; el profesor la mira con amabilidad y una amiga se tapa la boca para no reírse, junto a un plato de pierogi sobre una pila de libros."
     },
     {
       "type": "dialogue",
@@ -91,7 +100,11 @@
         }
       ]
     },
-    { "type": "section", "phase": "connect", "title": "El taller del texto" },
+    {
+      "type": "section",
+      "phase": "connect",
+      "title": "El taller del texto"
+    },
     {
       "type": "table",
       "caption": "Vocabulario de la conversación",
@@ -113,7 +126,11 @@
       "type": "explanation",
       "text": "Une y memoriza — El español tiene un silencio y el polaco, dos: CISZA es que no hay ruido; MILCZENIE es que alguien calla. ZAMILKNĄĆ es dejar de hablar. BRUDNOPIS es lo que se escribe «en sucio» (brudny) y CZYSTOPIS, lo que se pasa a limpio. WSTĘP también está en las puertas: Wstęp wzbroniony, prohibida la entrada. Y PARAGRAF es un artículo legal, no un párrafo."
     },
-    { "type": "section", "phase": "structure", "title": "Tesis, párrafo, cohesión" },
+    {
+      "type": "section",
+      "phase": "structure",
+      "title": "Tesis, párrafo, cohesión"
+    },
     {
       "type": "explanation",
       "text": "Una TEZA es una frase con la que alguien podría no estar de acuerdo. «Języki są ważne» no lo es: nadie protesta. Colócala al final del wstęp. Un AKAPIT es una sola idea en tres pasos: myśl → przykład → wniosek. El ZAKOŃCZENIE no repite la introducción: contesta a «¿y qué?». Y para delimitar: JEŚLI CHODZI O + acusativo («en cuanto a») y POD WZGLĘDEM + genitivo («en el aspecto de»): pod względem gramatyki."
@@ -171,7 +188,11 @@
       "right": "Milczenie nie przerywa rozmowy, lecz ją prowadzi.",
       "explanation": "No anuncies el tema: defiende una idea. El lector quiere saber qué piensas."
     },
-    { "type": "section", "phase": "sound", "title": "Léelo en voz alta" },
+    {
+      "type": "section",
+      "phase": "sound",
+      "title": "Léelo en voz alta"
+    },
     {
       "type": "explanation",
       "text": "Tu voz es tu mejor correctora: donde te falta aire, la frase es larga; donde tropiezas, falta una coma. Fíjate en estas: ów suena [uf]; en milczenie la l y la cz van pegadas: [mil-CHE-ñe]; wstęp empieza con tres consonantes sordas: [fstemp]. En nie ulega wątpliwości el acento cae en [vont-pli-VOSH-chi], y tras jeśli chodzi o… la voz queda en alto."
@@ -188,7 +209,11 @@
         ["…, co mnie zdziwiło", "[tso mñe zdyi-VI-wo]", "pausa antes de co"]
       ]
     },
-    { "type": "section", "phase": "culture", "title": "El texto final" },
+    {
+      "type": "section",
+      "phase": "culture",
+      "title": "El texto final"
+    },
     {
       "type": "reading",
       "title": "Czego nauczyło mnie milczenie (esej Lucíi)",
@@ -208,7 +233,11 @@
         "Aperturas gastadas que cualquier profesor polaco tacha: w dzisiejszych czasach, od zarania dziejów («desde el principio de los tiempos»), jak wiadomo. Una escena concreta, por ejemplo unos pierogi, funciona mejor."
       ]
     },
-    { "type": "section", "phase": "express", "title": "Misión final: tu ensayo" },
+    {
+      "type": "section",
+      "phase": "express",
+      "title": "Misión final: tu ensayo"
+    },
     {
       "type": "mission",
       "title": "Escribe un ensayo de unas 200 palabras",
@@ -224,12 +253,18 @@
     {
       "type": "summary",
       "phrases": [
-        { "text": "Moja teza jest prosta.", "translation": "Mi tesis es sencilla." },
+        {
+          "text": "Moja teza jest prosta.",
+          "translation": "Mi tesis es sencilla."
+        },
         {
           "text": "Milczała, co mnie zdziwiło.",
           "translation": "Calló, lo cual me sorprendió."
         },
-        { "text": "Taka cisza coś znaczy.", "translation": "Tal silencio significa algo." },
+        {
+          "text": "Taka cisza coś znaczy.",
+          "translation": "Tal silencio significa algo."
+        },
         {
           "text": "Jeśli chodzi o przykłady, …",
           "translation": "En cuanto a los ejemplos, …"
@@ -246,7 +281,10 @@
           "text": "Powyższy przykład pokazuje, że…",
           "translation": "El ejemplo anterior muestra que…"
         },
-        { "text": "Zazwyczaj tak bywa.", "translation": "Suele ser así." }
+        {
+          "text": "Zazwyczaj tak bywa.",
+          "translation": "Suele ser así."
+        }
       ],
       "canDo": [
         "formular una tesis discutible",
