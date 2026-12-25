@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 12A (Final project: an audio documentary; reporting verbs such as zanjar,
 // matizar, apostillar, a medida que / en la medida en que, editing other people's voices) exercises.
 //   node infrastructure/content-authoring/c2-unit-12a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u12-recording.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u12-recording.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -269,7 +269,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u12-recording.png",
+    asset: "c2-u12-recording.webp",
     prompt:
       "Before dawn in a small old bakery in Valencia: a young blonde woman with headphones holds a small audio recorder towards an energetic woman in her late sixties who talks with floury gestures, behind them a baker in a white apron takes loaves out of the oven, a young Cuban man smiles while kneading dough, steam in the warm light, blue early morning in the street, intimate documentary mood, photorealistic colour photograph, no readable text, no logos",
   },

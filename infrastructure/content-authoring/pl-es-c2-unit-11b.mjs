@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 11B (Z braku lepszego słowa: translating untranslatable words, verbs with
 // do-… się, zmarzluch, kombinować, letter formulas) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-11b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u11-letter-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u11-letter-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -271,7 +271,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u11-letter-pl.png",
+    asset: "c2-u11-letter-pl.webp",
     prompt:
       "Kitchen of an old Warsaw flat on a winter evening: an elegant woman of about eighty sits at the table with a hand on her heart and an impatient smile, a young dark-haired woman reads a handwritten letter with a pencil in her hair and searches the air for a word, another young woman raises a finger with an idea, empty plates and tea glasses that nobody has cleared, a knitted scarf in a small photo leaning on the sugar bowl, warm lamp, tender mood, photorealistic colour photograph, no readable text, no logos",
   },

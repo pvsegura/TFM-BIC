@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 11A (Tata mówi, że to nic: oral mediation from Spanish, chodzi mu o to, że /
 // żeby, coś w rodzaju + genitive, dosłownie, w skrócie, tense kept in reported speech) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-11a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u11-doctor-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u11-doctor-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -275,7 +275,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u11-doctor-pl.png",
+    asset: "c2-u11-doctor-pl.webp",
     prompt:
       "Doctor's consulting room in Warsaw in winter: a kind doctor in his fifties looks over his glasses at a cheerful Spanish man of about sixty who waves his hand as if it were nothing while holding his right side, between them a young dark-haired woman gestures with two fingers a tiny distance, sceptical and worried, snow outside the window, warm lightly comic mood, photorealistic colour photograph, no readable text, no logos",
   },

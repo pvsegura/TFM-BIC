@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 11B (A falta de una palabra mejor: translating untranslatable words, hartarse
 // de, no… hasta, dar tiempo a, apañárselas, hacer una gestión) exercises.
 //   node infrastructure/content-authoring/c2-unit-11b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u11-letter.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u11-letter.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -267,7 +267,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u11-letter.png",
+    asset: "c2-u11-letter.webp",
     prompt:
       "Small old bakery in Valencia after closing time: a young blonde woman sits at a floury table with a handwritten letter and a pencil, frowning in thought with three fingers raised, an energetic woman in her late sixties leans in impatiently, a baker in a white apron rests her chin on her hands, crumpled paper drafts, a cup of coffee, a postcard with a harbour crane, warm lamp light, tender comic mood, photorealistic colour photograph, no readable text, no logos",
   },
