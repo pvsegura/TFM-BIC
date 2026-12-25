@@ -2,11 +2,10 @@
 
 Plan: [docs/product/verbysia/PLAN-LIBROS.md](../../docs/product/verbysia/PLAN-LIBROS.md).
 
-| Script                    | Qué genera                                                                             |
-| ------------------------- | -------------------------------------------------------------------------------------- |
-| `generate-books.mts`      | **Colección A4**: Podręcznik + Zeszyt ćwiczeń de un nivel, portadas, índice de páginas |
-| `generate-book.mts`       | Libro digital corto A1 (muestra pública en `apps/web/public/ksiazka/`)                 |
-| `generate-print-book.mts` | Edición corta 6×9 in (primera versión, sustituida por la colección A4)                 |
+| Script               | Qué genera                                                                             |
+| -------------------- | -------------------------------------------------------------------------------------- |
+| `generate-books.mts` | **Colección A4**: Podręcznik + Zeszyt ćwiczeń de un nivel, portadas, índice de páginas |
+| `generate-book.mts`  | Libro digital corto A1 (muestra pública en `apps/web/public/ksiazka/`)                 |
 
 ```sh
 packages/data/node_modules/.bin/tsx infrastructure/book/generate-books.mts --level a1

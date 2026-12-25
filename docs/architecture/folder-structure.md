@@ -19,11 +19,13 @@ packages/
 
 content/
   languages/            Per-language content (see content-architecture.md)
-  exercises/            Exercise-type definitions shared across languages
+  images/               Lesson photos (WebP) and their credits
+  media/                Published lesson videos and audio
+  books/                Page index of each printed book
+  guides/, blog/        Public guides and blog articles
 
 infrastructure/
   docker/                Container definitions
-  nginx/                 Reverse-proxy/static-serving config
   jenkins/                Jenkinsfile / pipeline config
   sonarqube/              Quality-gate config
   deployment/             Deploy scripts/manifests (non-AWS target, TBD)
@@ -47,8 +49,6 @@ docs/
 .claude/
   project-context.md, architecture.md, conventions.md, current-state.md
   skills/                 19 Claude skills (see conventions.md)
-  agents/                 Reserved for future custom subagents
-  commands/               Reserved for future custom slash commands
 ```
 
 ## Documented deviation

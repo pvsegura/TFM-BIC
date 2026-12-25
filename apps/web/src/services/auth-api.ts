@@ -7,7 +7,6 @@ import {
   type PasswordResetConfirm,
   type PasswordResetRequest,
   type RegisterRequest,
-  type ResendVerificationRequest,
   type VerifyEmailRequest,
 } from "@verbysia/contracts";
 
@@ -68,10 +67,6 @@ export async function fetchCurrentUser(): Promise<AuthUserResponse | null> {
 
 export function verifyEmail(input: VerifyEmailRequest): Promise<MessageResponse> {
   return postJson("/email-verification/confirm", input, messageResponseSchema);
-}
-
-export function resendVerification(input: ResendVerificationRequest): Promise<MessageResponse> {
-  return postJson("/email-verification/resend", input, messageResponseSchema);
 }
 
 export function requestPasswordReset(input: PasswordResetRequest): Promise<MessageResponse> {
