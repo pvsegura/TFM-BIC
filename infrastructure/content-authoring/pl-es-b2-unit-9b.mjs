@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 9B (Podobno…: podobno, ponoć, rzekomo, mówi się, według, impersonal się)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-9b.mjs
-// No image block until b2-u9-rumour-pl.png (prompt in b2-unit-9b.mjs) arrives at the end of B2.
+// No image block until b2-u9-rumour-pl.webp (prompt in b2-unit-9b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

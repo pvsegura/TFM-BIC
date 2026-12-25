@@ -2,7 +2,7 @@
 // connectors ponadto, jednakże, z uwagi na, w związku z powyższym, w celu; proszę o + accusative; pismo layout)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-7b.mjs
-// No image block until b2-u7-letter-pl.png (prompt in b2-unit-7b.mjs) arrives at the end of B2.
+// No image block until b2-u7-letter-pl.webp (prompt in b2-unit-7b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

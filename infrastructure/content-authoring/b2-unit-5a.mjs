@@ -1,8 +1,8 @@
 // Spanish for Polish speakers — B2 unit 5A (Aunque llueva: concessions; aunque + indicativo / presente / imperfecto de
 // subjuntivo, a pesar de (que), aun así vs aún) exercises.
 //   node infrastructure/content-authoring/b2-unit-5a.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u5-albufera.png arrives
-// (b2-u5-kazimierz.png is the pl-es 5A photo, kept here so all B2 prompts live in plan.json).
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u5-albufera.webp arrives
+// (b2-u5-kazimierz.webp is the pl-es 5A photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -300,12 +300,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u5-albufera.png",
+    asset: "b2-u5-albufera.webp",
     prompt:
       "Late afternoon at the Albufera lagoon near Valencia after the rain, three young women in light raincoats sit in a traditional flat wooden boat on calm water, laughing, while the sun breaks through dramatic clouds and reflects golden light on the lagoon; reeds and distant rice fields, a small white fisherman's cottage with a steep thatched roof on the shore, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u5-kazimierz.png",
+    asset: "b2-u5-kazimierz.webp",
     prompt:
       "The Renaissance market square of Kazimierz Dolny in Poland on a rainy May day, three young women under umbrellas laughing at a small café table, one holding a bread roll shaped like a rooster; old wooden-roofed well in the square, historic tenement houses with ornate facades and a hill with castle ruins in the background, wet cobblestones reflecting light, photorealistic colour photograph, no text, no letters, no readable signs, no logos",
   },

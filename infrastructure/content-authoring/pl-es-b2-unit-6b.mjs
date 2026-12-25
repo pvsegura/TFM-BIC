@@ -2,7 +2,7 @@
 // + instrumental, uchodzić za / uważać za + accusative, być na zwolnieniu / w delegacji, odbywać się vs znajdować się)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-6b.mjs
-// No image block until b2-u6-office-pl.png (prompt in b2-unit-6b.mjs) arrives at the end of B2.
+// No image block until b2-u6-office-pl.webp (prompt in b2-unit-6b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

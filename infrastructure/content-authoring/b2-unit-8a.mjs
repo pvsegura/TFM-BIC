@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 8A (Me estás tomando el pelo: idioms with body, colours and animals) exercises.
 // Proverbs are 8B.
 //   node infrastructure/content-authoring/b2-unit-8a.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u8-lunch-pl.png is the pl-es 8A photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u8-lunch-pl.webp is the pl-es 8A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -264,12 +264,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u8-lunch.png",
+    asset: "b2-u8-lunch.webp",
     prompt:
       "Lunch break in a bright Valencia office kitchen: a middle-aged Spanish man gesturing dramatically while telling a funny story, a woman colleague laughing with disbelief and a young blonde woman writing in a small notebook, lunch boxes and coffee on the table, natural daylight, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u8-lunch-pl.png",
+    asset: "b2-u8-lunch-pl.webp",
     prompt:
       "Lunch break in a modern Warsaw office kitchen: a Polish man telling a funny story with wide hand gestures, a blonde Polish woman laughing and a dark-haired Spanish woman jotting something in a small notebook, soup bowls and mugs on the table, rainy autumn window, photorealistic colour photograph, no text, no letters, no logos",
   },

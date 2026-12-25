@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 1B (Ojalá pudiera: impossible wishes; ojalá + presente / imperfecto de subjuntivo,
 // me gustaría que + imperfecto de subjuntivo, ¡quién pudiera!) exercises.
 //   node infrastructure/content-authoring/b2-unit-1b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u1-monday.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u1-monday.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -311,7 +311,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u1-monday.png",
+    asset: "b2-u1-monday.webp",
     prompt:
       "Monday morning in a small travel agency office in Madrid, rain running down the window; a young blonde woman and a young dark-haired Spanish man stand by the coffee machine holding mugs and daydreaming, he looks out of the window with a longing smile, she looks hopefully at her phone with a black screen; in the doorway an elegant woman in her fifties with a folder raises an eyebrow at them, warm indoor light against grey daylight, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },

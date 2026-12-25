@@ -1,8 +1,8 @@
 // Spanish for Polish speakers — B2 unit 7A (¿Qué pasa, tía?: colloquial Spanish; currar, pasta, flipar, molar, ser un
 // rollo, estar hecho polvo; muletillas o sea, en plan, es que, ¿sabes?, bueno, pues; tú / usted; fast speech) exercises.
 //   node infrastructure/content-authoring/b2-unit-7a.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u7-canas.png arrives
-// (b2-u7-piwko.png is the pl-es 7A photo, kept here so all B2 prompts live in plan.json).
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u7-canas.webp arrives
+// (b2-u7-piwko.webp is the pl-es 7A photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -282,12 +282,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u7-canas.png",
+    asset: "b2-u7-canas.webp",
     prompt:
       "Friday evening on a lively bar terrace in the Ruzafa neighbourhood of Valencia: a young dark-haired Spanish woman, a blonde friend and a young man in his early twenties with curly hair laughing and gesturing as he talks, small glasses of draught beer and little tapas plates on a metal table, string lights and colourful old building facades behind, photorealistic colour photograph, no text, no letters, no readable signs, no logos",
   },
   {
-    asset: "b2-u7-piwko.png",
+    asset: "b2-u7-piwko.webp",
     prompt:
       "Friday evening at a busy beer garden by the Vistula river in Warsaw: a young blonde Polish woman, a dark-haired Spanish woman and a young man in his early twenties with a cap laughing on deck chairs, glasses of beer and a paper tray of zapiekanka on a wooden table, sunset over the river and a bridge in the background, photorealistic colour photograph, no text, no letters, no readable signs, no logos",
   },

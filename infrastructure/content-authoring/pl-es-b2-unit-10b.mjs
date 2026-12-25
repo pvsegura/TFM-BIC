@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 10B (Składam reklamację: complaints, pewnie / chyba / musiał for supposition,
 // participle -wszy, false friends) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-10b.mjs
-// No image block until b2-u10-router-pl.png (prompt in b2-unit-10b.mjs) arrives at the end of B2.
+// No image block until b2-u10-router-pl.webp (prompt in b2-unit-10b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

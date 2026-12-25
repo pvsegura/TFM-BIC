@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 3B (Jak gdyby nigdy nic: appearances; jakby / jak gdyby + past with person endings,
 // wyglądać na + accusative, sprawiać wrażenie, wydaje mi się, widać, że, niby) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-3b.mjs
-// No image block until b2-u3-esmorzaret.png (shared with the es course) arrives at the end of B2.
+// No image block until b2-u3-esmorzaret.webp (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

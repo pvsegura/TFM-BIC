@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 9A (Zespół, którego praca…: participles -ący / -ny / -ty, który with
 // prepositions, którego as cuyo, czyj; science and health) exercises. Reporting with distance and the 7–9 review are 9B.
 //   node infrastructure/content-authoring/pl-es-b2-unit-9a.mjs
-// No image block until b2-u9-lab-pl.png (prompt in b2-unit-9a.mjs) arrives at the end of B2.
+// No image block until b2-u9-lab-pl.webp (prompt in b2-unit-9a.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

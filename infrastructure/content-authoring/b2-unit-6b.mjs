@@ -1,8 +1,8 @@
 // Spanish for Polish speakers — B2 unit 6B (Está negra con la impresora: ser / estar with meaning-changing adjectives,
 // estar for impressions, ser for the place of events, estar de + noun) exercises.
 //   node infrastructure/content-authoring/b2-unit-6b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u6-office.png arrives
-// (b2-u6-office-pl.png is the pl-es 6B photo, kept here so all B2 prompts live in plan.json).
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u6-office.webp arrives
+// (b2-u6-office-pl.webp is the pl-es 6B photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -308,12 +308,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u6-office.png",
+    asset: "b2-u6-office.webp",
     prompt:
       "A bright modern translation agency office in Valencia in summer: a young dark-haired Spanish woman at her desk laughing while a middle-aged colleague glares at a jammed office printer with paper sticking out, a young intern in the background looking at his laptop with a worried face; large windows with sunlight and palm trees outside, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },
   {
-    asset: "b2-u6-office-pl.png",
+    asset: "b2-u6-office-pl.webp",
     prompt:
       "A modern open-plan office in Warsaw in summer: a young blonde Polish woman at her desk smiling as an older male boss in a light shirt pats her on the shoulder, a colleague in the background with headphones and an empty desk, large windows with a view of Warsaw glass towers, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },

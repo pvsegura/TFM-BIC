@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 11A (Nie chodzi o to, że…: nuance, to nie tak, że…, tylko, sprawa z…, raczej)
 // exercises. Im… tym and collective numerals are 11B.
 //   node infrastructure/content-authoring/pl-es-b2-unit-11a.mjs
-// No image block until b2-u11-terrace-pl.png (prompt in b2-unit-11a.mjs) arrives at the end of B2.
+// No image block until b2-u11-terrace-pl.webp (prompt in b2-unit-11a.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

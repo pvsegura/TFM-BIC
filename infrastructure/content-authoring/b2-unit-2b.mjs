@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 2B (Quería que me entendieran: past feelings, expectations, doubt, purpose +
 // imperfecto de subjuntivo; creía que vs no creía que) exercises.
 //   node infrastructure/content-authoring/b2-unit-2b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u2-boxes.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u2-boxes.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -317,7 +317,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u2-boxes.png",
+    asset: "b2-u2-boxes.webp",
     prompt:
       "A sunny flat in Madrid full of half-packed cardboard moving boxes, a young blonde woman and a dark-haired Spanish man in his thirties sit on the floor laughing while he holds up an old small spiral notebook he has just found, books and a rolled rug around them, warm afternoon light through the balcony door, photorealistic colour photograph, no text, no letters, no readable writing on boxes or notebook, no logos",
   },

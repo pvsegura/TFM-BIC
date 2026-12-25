@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 2B (Chciałam, żeby mnie rozumieli: past feelings with że, żeby for wish / purpose /
 // doubt, nie sądziłam, żeby) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-2b.mjs
-// No image block until b2-u2-boxes.png (shared with the es course) arrives at the end of B2.
+// No image block until b2-u2-boxes.webp (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

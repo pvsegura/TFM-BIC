@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 11A (No es que no quiera: nuance, no es que + subjunctive, sino que, lo de,
 // más bien) exercises. "Cuanto más… más" and argumentation are 11B.
 //   node infrastructure/content-authoring/b2-unit-11a.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u11-terrace-pl.png is the pl-es 11A photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u11-terrace-pl.webp is the pl-es 11A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -246,12 +246,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u11-terrace.png",
+    asset: "b2-u11-terrace.webp",
     prompt:
       "Two young women talking earnestly at an outdoor cafe terrace in Valencia in early spring: one with dark hair listening with a slightly worried face, the blonde one explaining with open hands, coffee on the table, soft sunlight, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u11-terrace-pl.png",
+    asset: "b2-u11-terrace-pl.webp",
     prompt:
       "Two young women talking earnestly in a cosy Warsaw cafe by the window in early spring: a blonde Polish woman looking worried, a dark-haired Spanish woman explaining with open hands, mugs on the table, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 8A (Bułka z masłem: idioms with body, colours and animals) exercises.
 // Proverbs are 8B.
 //   node infrastructure/content-authoring/pl-es-b2-unit-8a.mjs
-// No image block until b2-u8-lunch-pl.png (prompt in b2-unit-8a.mjs) arrives at the end of B2.
+// No image block until b2-u8-lunch-pl.webp (prompt in b2-unit-8a.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

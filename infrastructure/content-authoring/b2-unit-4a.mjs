@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 4A (Llevo meses buscando: process periphrases; llevar + gerundio, llevar sin +
 // infinitivo, llevar + participio, ir / andar / acabar + gerundio) exercises.
 //   node infrastructure/content-authoring/b2-unit-4a.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u4-terrace.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u4-terrace.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -312,7 +312,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u4-terrace.png",
+    asset: "b2-u4-terrace.webp",
     prompt:
       "Evening on a small rooftop terrace in Valencia, two young women in their late twenties sit on folding chairs with glasses of horchata and a laptop on a little table: a blonde woman points at the screen enthusiastically while a dark-haired Spanish woman in a sweatshirt looks surprised and hopeful, terracotta pots with plants, orange sunset sky over rooftops and a distant glimpse of the sea, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },

@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B2 unit 8B (Nie ma tego złego: proverbs and their Spanish equivalents) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-8b.mjs
-// No image block until b2-u8-patio-pl.png (prompt in b2-unit-8b.mjs) arrives at the end of B2.
+// No image block until b2-u8-patio-pl.webp (prompt in b2-unit-8b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

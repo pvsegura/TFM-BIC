@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 1B (Gdyby tylko…: impossible wishes; oby for possible wishes, szkoda, że, gdyby tylko /
 // gdyby tak, chciałbym, żeby, marzy mi się + nominative) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-1b.mjs
-// No image block until b2-u1-monday.png
+// No image block until b2-u1-monday.webp
 // (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 

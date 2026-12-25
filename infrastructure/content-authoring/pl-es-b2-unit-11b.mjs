@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 11B (Im więcej czytam, tym mniej wierzę: im… tym, collective numerals
 // dwoje / troje, argumentative text, debate about media) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-11b.mjs
-// No image block until b2-u11-debate-pl.png (prompt in b2-unit-11b.mjs) arrives at the end of B2.
+// No image block until b2-u11-debate-pl.webp (prompt in b2-unit-11b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

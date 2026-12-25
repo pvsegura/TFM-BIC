@@ -2,7 +2,7 @@
 // prze-, do-, pod-, od-, z- and their prepositions, figurative uses, o mało nie / prawie, wybuchnąć śmiechem, mieć +
 // participle) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-4b.mjs
-// No image block until b2-u4-cafe-news.png (shared with the es course) arrives at the end of B2.
+// No image block until b2-u4-cafe-news.webp (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

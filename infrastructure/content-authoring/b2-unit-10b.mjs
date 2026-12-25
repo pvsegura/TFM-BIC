@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 10B (Se habrá caído la línea: complaints, compound future and conditional of
 // probability, me habría gustado que) exercises.
 //   node infrastructure/content-authoring/b2-unit-10b.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u10-router-pl.png is the pl-es 10B photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u10-router-pl.webp is the pl-es 10B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -261,12 +261,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u10-router.png",
+    asset: "b2-u10-router.webp",
     prompt:
       "A young blonde woman on the phone looking frustrated next to a home wifi router with blinking lights in a Valencia living room, laptop on the coffee table, late afternoon light, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u10-router-pl.png",
+    asset: "b2-u10-router-pl.webp",
     prompt:
       "A dark-haired Spanish woman on the phone looking frustrated beside a home wifi router in a Warsaw apartment, laptop on the table, snowy window behind, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 7A (Siema, co tam?: colloquial Polish; spoko, kasa, padnięty, harować, masakra,
 // czad, ochrzan; muletillas no, wiesz, w sensie, generalnie, jakby, kurczę; expressive diminutives; ty / Pan) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-7a.mjs
-// No image block until b2-u7-piwko.png (prompt in b2-unit-7a.mjs) arrives at the end of B2.
+// No image block until b2-u7-piwko.webp (prompt in b2-unit-7a.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

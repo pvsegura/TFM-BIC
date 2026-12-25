@@ -1,8 +1,8 @@
 // Spanish for Polish speakers — B2 unit 6A (Te has vuelto muy valenciana: verbs of change; ponerse, volverse, hacerse,
 // quedarse, convertirse en, llegar a ser) exercises.
 //   node infrastructure/content-authoring/b2-unit-6a.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u6-san-juan.png arrives
-// (b2-u6-wianki.png is the pl-es 6A photo, kept here so all B2 prompts live in plan.json).
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u6-san-juan.webp arrives
+// (b2-u6-wianki.webp is the pl-es 6A photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -318,12 +318,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u6-san-juan.png",
+    asset: "b2-u6-san-juan.webp",
     prompt:
       "Night of San Juan on the Malvarrosa beach in Valencia: three friends in their late twenties (a dark-haired Spanish woman, a blonde woman and a tall man with glasses) laughing as they jump a small wave at the water's edge, trousers rolled up; small bonfires glowing along the sand behind them and groups of people in silhouette, warm firelight and dark blue sky, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u6-wianki.png",
+    asset: "b2-u6-wianki.webp",
     prompt:
       "Wianki midsummer evening on the Vistula riverbank in Warsaw: three friends in their late twenties (a dark-haired Spanish woman, a blonde Polish woman and a bearded man in a hiking jacket) sit on the riverside steps laughing, one holding a wreath of wild flowers with a small candle; colourful fireworks bursting over the river and a bridge in the dusk sky, other wreaths with candles floating on the water, photorealistic colour photograph, no text, no letters, no logos",
   },

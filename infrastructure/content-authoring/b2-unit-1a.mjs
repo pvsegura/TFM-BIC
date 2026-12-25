@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B2 unit 1A (¿Y si pudieras…? hypotheses; imperfecto de subjuntivo, si + imp. subj. + condicional) exercises.
 //   node infrastructure/content-authoring/b2-unit-1a.mjs
-// Images are supplied by the owner (no paid API). The lesson has no image block until b2-u1-sobremesa.png arrives (shared by both courses)
+// Images are supplied by the owner (no paid API). The lesson has no image block until b2-u1-sobremesa.webp arrives (shared by both courses)
 // (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
@@ -307,7 +307,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u1-sobremesa.png",
+    asset: "b2-u1-sobremesa.webp",
     prompt:
       "Three young friends after Sunday lunch at a table in a bright flat, empty plates pushed aside, coffee cups, a small deck of question cards on the table; a young man holds up a card and reads it aloud with a playful face, a young blonde woman in the middle laughs while imagining something, a dark-haired Spanish woman listens with her chin on her hand, warm afternoon light through a balcony door, photorealistic colour photograph, no text, no letters, no readable cards, no logos",
   },

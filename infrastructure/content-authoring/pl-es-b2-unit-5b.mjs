@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 5B (Choćby pan nie wiem jak nalegał: intensive concessions; choćby + nie wiem
 // jak / ile + past, bez względu na to, -kolwiek pronouns, i tak, a przecież) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-5b.mjs
-// No image block until b2-u5-warsaw-flat.png (prompt in b2-unit-5b.mjs) arrives at the end of B2.
+// No image block until b2-u5-warsaw-flat.webp (prompt in b2-unit-5b.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

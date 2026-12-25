@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 9B (Según parece…: según, al parecer, se dice que, supuestamente; impersonal
 // and passive se) exercises.
 //   node infrastructure/content-authoring/b2-unit-9b.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u9-rumour-pl.png is the pl-es 9B photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u9-rumour-pl.webp is the pl-es 9B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -240,12 +240,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u9-rumour.png",
+    asset: "b2-u9-rumour.webp",
     prompt:
       "Office colleagues gossiping by a coffee machine in a Valencia office: a man leaning in to whisper, two women listening with curious and sceptical faces, warm winter light, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u9-rumour-pl.png",
+    asset: "b2-u9-rumour-pl.webp",
     prompt:
       "Office colleagues gossiping by a coffee machine in a Warsaw office in December: a Polish man speaking behind his hand, two women listening with curious and sceptical expressions, a small Christmas decoration in the background, snow outside the window, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 3B (Como si nada: appearances; como si + imperfecto / pluscuamperfecto de
 // subjuntivo, parece que / no parece que, da la impresión de que, se nota que, de + haber + participio) exercises.
 //   node infrastructure/content-authoring/b2-unit-3b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u3-esmorzaret.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u3-esmorzaret.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -331,7 +331,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u3-esmorzaret.png",
+    asset: "b2-u3-esmorzaret.webp",
     prompt:
       "Mid-morning break in a bright modern office in Valencia, three colleagues sit at a small table by a sunny window sharing a traditional almuerzo: big baguette sandwiches wrapped in foil, a bowl of olives, peanuts in their shells and small coffees; a young blonde woman laughs with a dark-haired Spanish woman, while a confident young man in a shirt gestures as if explaining something, Mediterranean light, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },

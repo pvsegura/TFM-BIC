@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 12A (final task: artykuł z opinią; integrates B2: choć, gdyby, nie chodzi o to,
 // że, im… tym, żeby, verbal nouns, formal register) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-12a.mjs
-// No image block until b2-u12-article-pl.png (prompt in b2-unit-12a.mjs) arrives at the end of B2.
+// No image block until b2-u12-article-pl.webp (prompt in b2-unit-12a.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

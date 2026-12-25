@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 1A (Co byś zrobił, gdyby…? hypotheses; gdyby for present and past, gdyby nie + nominative,
 // jeśli / jak versus gdyby) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-1a.mjs
-// Images are supplied by the owner (no paid API). The lesson has no image block until b2-u1-sobremesa.png (shared with the es course) arrives.
+// Images are supplied by the owner (no paid API). The lesson has no image block until b2-u1-sobremesa.webp (shared with the es course) arrives.
 import { kit, renumber } from "./ex-kit.mjs";
 
 // Published since pl B2 reached four lessons (unit 2B); pl b2 is "available" in language.json.

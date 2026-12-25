@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B2 unit 8B (No hay mal que por bien no venga: proverbs and their Polish equivalents).
 //   node infrastructure/content-authoring/b2-unit-8b.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u8-patio-pl.png is the pl-es 8B photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u8-patio-pl.webp is the pl-es 8B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -286,12 +286,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u8-patio.png",
+    asset: "b2-u8-patio.webp",
     prompt:
       "Two women talking on a sunny office terrace in Valencia in autumn: a young blonde woman looking disappointed holding a paper coffee cup and an older dark-haired woman smiling and gesturing reassuringly, orange trees in the background, warm light, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u8-patio-pl.png",
+    asset: "b2-u8-patio-pl.webp",
     prompt:
       "Two women talking by the window of a Warsaw office on a grey autumn afternoon: a dark-haired Spanish woman looking disappointed with a mug of tea and a blonde Polish woman smiling and patting her shoulder, yellow leaves outside, soft indoor light, photorealistic colour photograph, no text, no letters, no logos",
   },

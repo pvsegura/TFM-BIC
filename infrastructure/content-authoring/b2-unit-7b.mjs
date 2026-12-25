@@ -1,8 +1,8 @@
 // Spanish for Polish speakers — B2 unit 7B (Por la presente…: formal writing; nominalisation, formal connectors no
 // obstante, asimismo, dado que, por consiguiente, a fin de que; EXPONE / SOLICITA; solicitar que + subjuntivo) exercises.
 //   node infrastructure/content-authoring/b2-unit-7b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u7-letter.png arrives
-// (b2-u7-letter-pl.png is the pl-es 7B photo, kept here so all B2 prompts live in plan.json).
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u7-letter.webp arrives
+// (b2-u7-letter-pl.webp is the pl-es 7B photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -330,12 +330,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u7-letter.png",
+    asset: "b2-u7-letter.webp",
     prompt:
       "Late evening in a small Valencia flat: a young dark-haired Spanish woman in pyjamas sits at a desk by an open balcony door with a laptop, frowning in concentration, while a blonde friend leans over her shoulder pointing at the screen; through the balcony, the warm lights of a busy bar terrace below with people at tables, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },
   {
-    asset: "b2-u7-letter-pl.png",
+    asset: "b2-u7-letter-pl.webp",
     prompt:
       "Late evening in a flat in an old Warsaw tenement: a dark-haired Spanish woman in a sweatshirt sits at a kitchen table with a laptop and a cup of tea, typing with a determined face, while a blonde Polish friend reads a printed document beside her; through the window, the glowing sign-free entrance of a pub on the ground floor across the courtyard, photorealistic colour photograph, no text, no letters, no readable screens, no logos",
   },

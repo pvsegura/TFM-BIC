@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 3A (Żałuję, że…: regrets; żałuję, że (nie) + past, powinienem był / powinnam była +
 // infinitive, trzeba było, mogłeś + infinitive, gdybym for past with present consequence) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-3a.mjs
-// No image block until b2-u3-night-call.png (shared with the es course) arrives at the end of B2.
+// No image block until b2-u3-night-call.webp (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

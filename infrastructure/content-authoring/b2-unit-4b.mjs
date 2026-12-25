@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 4B (Me eché a reír: reactions; echarse a, romper a, estar a punto de, darle a
 // alguien por, tener + participio, dejar + participio) exercises.
 //   node infrastructure/content-authoring/b2-unit-4b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u4-cafe-news.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u4-cafe-news.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -297,7 +297,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u4-cafe-news.png",
+    asset: "b2-u4-cafe-news.webp",
     prompt:
       "A sunny café terrace on a Valencia avenue, two young women at a small round table: a dark-haired Spanish woman in smart interview clothes, slightly flushed, tells a story with expressive hands while a blonde friend laughs with her hand over her mouth; two coffees and a croissant on the table, palm trees and a city bus in the soft-focus background, photorealistic colour photograph, no text, no letters, no readable signs, no logos",
   },

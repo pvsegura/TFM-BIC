@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 9A (Un equipo cuyo trabajo…: relatives with prepositions, el cual, cuyo,
 // lo que / lo cual; science and health) exercises. Reporting with distance and the 7–9 review are 9B.
 //   node infrastructure/content-authoring/b2-unit-9a.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u9-lab-pl.png is the pl-es 9A photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u9-lab-pl.webp is the pl-es 9A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -256,12 +256,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u9-lab.png",
+    asset: "b2-u9-lab.webp",
     prompt:
       "Two young women working at a desk in a bright flat office: a dark-haired Spanish translator pointing at printed pages of a scientific article with highlighted lines and a blonde friend leaning in to help, laptop and tea on the table, autumn daylight, photorealistic colour photograph, no readable text, no letters, no logos",
   },
   {
-    asset: "b2-u9-lab-pl.png",
+    asset: "b2-u9-lab-pl.webp",
     prompt:
       "Two young women in a Warsaw office at a desk with a printed research article and a laptop: a dark-haired Spanish woman underlining lines with a pencil and a blonde Polish colleague explaining something with a smile, grey November light from the window, photorealistic colour photograph, no readable text, no letters, no logos",
   },

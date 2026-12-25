@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 11B (Cuanto más leo, menos me fío: cuanto más… más / menos, argumentative
 // text, debate about media) exercises.
 //   node infrastructure/content-authoring/b2-unit-11b.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u11-debate-pl.png is the pl-es 11B photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u11-debate-pl.webp is the pl-es 11B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -239,12 +239,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u11-debate.png",
+    asset: "b2-u11-debate.webp",
     prompt:
       "Three office colleagues debating over coffee in a Valencia office kitchen: a man gesturing with a phone in hand, a middle-aged woman holding a folded newspaper, a young blonde woman listening and about to speak, spring light, photorealistic colour photograph, no readable text, no letters, no logos",
   },
   {
-    asset: "b2-u11-debate-pl.png",
+    asset: "b2-u11-debate-pl.webp",
     prompt:
       "Three office colleagues debating over coffee in a Warsaw office kitchen: a man holding up a smartphone, a woman with a folded newspaper, a dark-haired Spanish woman leaning in to speak, bright spring light through the window, photorealistic colour photograph, no readable text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 2A (Me pidió que fuera: reported requests; correlación de tiempos,
 // decir que + indicativo / subjuntivo) exercises.
 //   node infrastructure/content-authoring/b2-unit-2a.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u2-phone.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u2-phone.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -335,7 +335,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u2-phone.png",
+    asset: "b2-u2-phone.webp",
     prompt:
       "Friday evening in a cosy Madrid flat, a young blonde woman sits cross-legged on a sofa with a laptop showing a blank document and a printed contract with a pen beside her, talking excitedly on the phone with a big smile and gesturing with her free hand; a mug of tea on the coffee table, warm lamp light, a city window at dusk, photorealistic colour photograph, no text, no letters, no readable documents or screens, no logos",
   },

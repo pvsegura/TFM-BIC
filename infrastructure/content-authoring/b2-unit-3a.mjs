@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 3A (Si lo hubiera sabido: regrets; pluscuamperfecto de subjuntivo, condicional
 // compuesto, mixed conditionals, ojalá + hubiera, debería haber) exercises.
 //   node infrastructure/content-authoring/b2-unit-3a.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u3-night-call.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u3-night-call.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -330,7 +330,7 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u3-night-call.png",
+    asset: "b2-u3-night-call.webp",
     prompt:
       "Night in a small new flat in Valencia, a young blonde woman in pyjamas sits on the edge of her bed holding a phone to her ear with a tired, frustrated face, hand on her forehead; moving boxes still unopened, the balcony door shows a lively street bar with warm lights and people below, blue night tones inside and warm orange light from the street, photorealistic colour photograph, no text, no letters, no readable signs, no logos",
   },

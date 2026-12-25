@@ -2,7 +2,7 @@
 // instrumental, stać się / zrobić się + adjective, impersonal zrobiło się, zmienić się w, one-word change verbs)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-6a.mjs
-// No image block until b2-u6-wianki.png (prompt in b2-unit-6a.mjs) arrives at the end of B2.
+// No image block until b2-u6-wianki.webp (prompt in b2-unit-6a.mjs) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

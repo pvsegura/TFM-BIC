@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B2 unit 4A (Naszukałam się…: processes and prefixes with nuance; po-, prze-, wy- się,
 // na- się, roz- się, za-, do-; od + genitive with the present) exercises.
 //   node infrastructure/content-authoring/pl-es-b2-unit-4a.mjs
-// No image block until b2-u4-terrace.png (shared with the es course) arrives at the end of B2.
+// No image block until b2-u4-terrace.webp (shared with the es course) arrives at the end of B2.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b2", status: "published" };

@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 12A (final task: un artículo de opinión; integrates B2: aunque, si + imperfect
 // subjunctive, no es que, cuanto más, según, llevar + gerund, convertirse en, formal register) exercises.
 //   node infrastructure/content-authoring/b2-unit-12a.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u12-article-pl.png is the pl-es 12A photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u12-article-pl.webp is the pl-es 12A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -253,12 +253,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u12-article.png",
+    asset: "b2-u12-article.webp",
     prompt:
       "A young blonde woman writing an article on a laptop at a desk by a window in Valencia, a notebook and a coffee beside her, a smartphone lying face down, warm May evening light, photorealistic colour photograph, no readable text, no letters, no logos",
   },
   {
-    asset: "b2-u12-article-pl.png",
+    asset: "b2-u12-article-pl.webp",
     prompt:
       "A dark-haired Spanish woman writing on a laptop at a desk by a window in Warsaw, a cat asleep near the notebook, a smartphone face down, warm May evening light over city rooftops, photorealistic colour photograph, no readable text, no letters, no logos",
   },

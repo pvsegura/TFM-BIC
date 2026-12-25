@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B2 unit 5B (Por mucho que insistas: intensive concessions; por mucho / más que, por muy
 // + adjective + que, por mucho/a + noun + que, reduplicated subjunctive, aun + gerundio, y eso que) exercises.
 //   node infrastructure/content-authoring/b2-unit-5b.mjs
-// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u5-keys.png arrives.
+// Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u5-keys.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -314,12 +314,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u5-keys.png",
+    asset: "b2-u5-keys.webp",
     prompt:
       "Close-up of a young dark-haired Spanish woman's hand holding up a set of new apartment keys with a small key ring, in an empty bright flat with high ceilings, tiled floor with a traditional Valencian hydraulic tile pattern and a small balcony with an iron railing in the background; a blonde friend smiling and clapping softly out of focus behind her, photorealistic colour photograph, no text, no letters, no logos",
   },
   {
-    asset: "b2-u5-warsaw-flat.png",
+    asset: "b2-u5-warsaw-flat.webp",
     prompt:
       "A young blonde Polish woman holding up new apartment keys in an empty, freshly painted flat in an old Warsaw tenement building, wooden parquet floor, tall window with a view of green trees on a Mokotów street, a dark-haired friend smiling beside her holding a cardboard box, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -2,7 +2,7 @@
 // le agradecería que + imperfect subjunctive, siempre que, false friends) exercises. Complaints and the compound
 // future / conditional of probability are 10B.
 //   node infrastructure/content-authoring/b2-unit-10a.mjs
-// Images come from the owner at the end of B2; no image block yet (b2-u10-deal-pl.png is the pl-es 10A photo).
+// Images come from the owner at the end of B2; no image block yet (b2-u10-deal-pl.webp is the pl-es 10A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B2 = { level: "b2", status: "draft" };
@@ -275,12 +275,12 @@ b.write(
 );
 planImages([
   {
-    asset: "b2-u10-deal.png",
+    asset: "b2-u10-deal.webp",
     prompt:
       "A young dark-haired Spanish woman negotiating with a middle-aged businessman across a small meeting table in a bright Valencia office, printed contract and coffee cups between them, both calm and attentive, winter daylight, photorealistic colour photograph, no readable text, no letters, no logos",
   },
   {
-    asset: "b2-u10-deal-pl.png",
+    asset: "b2-u10-deal-pl.webp",
     prompt:
       "A blonde Polish woman negotiating with a middle-aged man in a suit across a meeting table in a modern Warsaw office, documents and tea cups between them, polite concentrated expressions, snow visible through the window, photorealistic colour photograph, no readable text, no letters, no logos",
   },
