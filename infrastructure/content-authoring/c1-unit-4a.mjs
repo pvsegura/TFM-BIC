@@ -2,7 +2,7 @@
 // -miento, -da, -o / -e, -a, -ncia, -dad / -eza; adverb → adjective, de for arguments, el hecho de que, lo + adj)
 // exercises.
 //   node infrastructure/content-authoring/c1-unit-4a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u4-tutor.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u4-tutor.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -310,7 +310,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u4-tutor.png",
+    asset: "c1-u4-tutor.webp",
     prompt:
       "A university professor's office in Valencia: a woman professor in her sixties with grey hair and glasses points with a pen at a printed page full of handwritten red corrections (text not readable), a young blonde woman student sits beside her taking notes and nodding, bookshelves and a window onto a sunny courtyard with orange trees, photorealistic colour photograph, no text, no letters, no logos",
   },

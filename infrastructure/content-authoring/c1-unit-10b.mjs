@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 10B (Quien reciba este mensaje…: free and generalising relatives — quien /
 // todo aquel que + subjunctive, sea cual sea, cualquier / cualquiera, mood by known or unknown referent) exercises.
 //   node infrastructure/content-authoring/c1-unit-10b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u10-scam.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u10-scam.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -296,7 +296,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u10-scam.png",
+    asset: "c1-u10-scam.webp",
     prompt:
       "Sunday family lunch in a Valencia dining room in December: a man in his late forties looks in astonishment at his phone (screen not readable) while his son, about twenty-one, right next to him, spoon in hand over a big paella, holds up his own phone, a woman in her late forties with dark curly hair crosses her arms with a suspicious look, a young blonde woman laughs, warm light, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

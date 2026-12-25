@@ -2,7 +2,7 @@
 // noun, przeprowadzić badanie, dokonać + gen., w celu / w wyniku / na podstawie / podczas + gen., ze względu na + acc.,
 // w związku z + instr., należy podkreślić, nie chodzi o…, lecz o…, podsumowując) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-4b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u4-presentation-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u4-presentation-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -305,7 +305,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u4-presentation-pl.png",
+    asset: "c1-u4-presentation-pl.webp",
     prompt:
       "A small seminar room at the University of Warsaw: a young dark-haired Spanish woman in a smart dark blazer stands presenting next to a projected slide with a simple pie chart (no readable text), a Polish woman professor in her fifties with short grey hair and a man in his forties with glasses sit behind a table with papers and listen, a vase of flowers on the table, tall windows with a green June courtyard outside, photorealistic colour photograph, no text, no letters, no logos",
   },

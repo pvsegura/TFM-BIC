@@ -2,7 +2,7 @@
 // envejecer, enloquecer, enmudecer, adelgazar, enriquecerse — and prepositions of emotion verbs: enamorarse de,
 // soñar con, preocuparse por, enfadarse con / por, arrepentirse de, empeñarse en, ilusionarse con) exercises.
 //   node infrastructure/content-authoring/c1-unit-6a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u6-market.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u6-market.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -289,7 +289,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u6-market.png",
+    asset: "c1-u6-market.webp",
     prompt:
       "Valencia's Central Market in the morning: a young blonde woman and a cheerful Spanish woman in her late forties with short dark hair and a shopping basket full of vegetables talk excitedly next to a fruit stall, the older woman shows a photo on her phone (screen not readable), colourful produce and the market's ironwork and stained glass in the background, photorealistic colour photograph, no text, no letters, no logos",
   },

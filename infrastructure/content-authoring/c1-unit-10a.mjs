@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 10A (Un robot al que nadie entiende: complex relatives — tres de los
 // cuales, long preposition + el cual, motivo por el cual, defining and non-defining commas) exercises.
 //   node infrastructure/content-authoring/c1-unit-10a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u10-robot.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u10-robot.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -308,7 +308,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u10-robot.png",
+    asset: "c1-u10-robot.webp",
     prompt:
       "A cosy Valencia living room in December: an energetic woman in her late sixties argues cheerfully across a dining table with a small white friendly household robot with a round blank screen, a young blonde woman reads a printed report (text not readable) and laughs, a young man bends down to look at the robot with curiosity, a table lamp next to the older woman, warm light, comic and tender mood, photorealistic colour photograph, no readable text, no logos",
   },

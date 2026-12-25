@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 7B (Restablecida la luz: news-chronicle style — resultar herido, quedar
 // atrapado, verse obligado a, participio absoluto, una vez + participle) exercises.
 //   node infrastructure/content-authoring/c1-unit-7b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u7-lift.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u7-lift.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -331,7 +331,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u7-lift.png",
+    asset: "c1-u7-lift.webp",
     prompt:
       "Inside a small stopped lift lit only by a phone torch during a blackout in Spain on a hot summer evening: a man in his late forties holds a melting ice cream cake in its open box, a younger man cuts it with a plastic card, an elderly lady with a rosary and a teenager laugh with ice cream on their faces, a small dog looks up hopefully, warm comic mood, photorealistic colour photograph, no text, no letters, no logos",
   },

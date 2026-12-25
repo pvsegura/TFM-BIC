@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 10A (Wyjechawszy na korytarz…: participle clauses in depth — -ąc and
 // -wszy / -łszy, same-subject rule, cause with nie mając / będąc) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-10a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u10-vacuum-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u10-vacuum-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -303,7 +303,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u10-vacuum-pl.png",
+    asset: "c1-u10-vacuum-pl.webp",
     prompt:
       "Hallway of an old Warsaw apartment building in December: a small round robot vacuum cleaner rolls out through an open flat door towards a neighbour's door where a cheerful man in his seventies with a moustache and an apron greets it with a glass of compote, in the background a man in his thirties, a woman in her forties and a young dark-haired Spanish woman look at a phone and laugh, comic mood, photorealistic colour photograph, no text, no numbers, no logos",
   },

@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 1B (Estaba a punto de irme cuando… verbal periphrases in a story: llevar +
 // gerundio, iba a, estar a punto de, acabar de, ponerse a, echarse a, volver a, acabar + gerundio, seguir sin) exercises.
 //   node infrastructure/content-authoring/c1-unit-1b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u1-fallas.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u1-fallas.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -335,7 +335,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u1-fallas.png",
+    asset: "c1-u1-fallas.webp",
     prompt:
       "Night of the cremà during the Fallas festival in Valencia: a crowded street full of smoke and orange firelight from a huge burning papier-mâché monument in the distance, a young man and a young woman in their twenties laughing together under a bar awning as it starts to rain, people with umbrellas around them, photorealistic colour photograph, no text, no letters, no logos",
   },

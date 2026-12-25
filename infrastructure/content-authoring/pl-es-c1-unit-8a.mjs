@@ -2,7 +2,7 @@
 // coinciding forms piła, damy, bez, stali; hidden words kotlecik; joke formats Przychodzi…, czym się różni… od,
 // różnica między… a… + instrumental) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-8a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u8-kitchen-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u8-kitchen-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -314,7 +314,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u8-kitchen-pl.png",
+    asset: "c1-u8-kitchen-pl.webp",
     prompt:
       "Bright office kitchen in Warsaw in the morning: a cheerful man in his thirties with a mug tells a joke with arms wide open, a young dark-haired Spanish woman writes in a small notebook and laughs, a woman in her forties covers her ears and rolls her eyes with a hidden smile, a blank sheet of paper hangs on the fridge, warm comic mood, photorealistic colour photograph, no text, no letters, no logos",
   },

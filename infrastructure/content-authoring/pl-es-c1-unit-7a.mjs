@@ -2,7 +2,7 @@
 // krzyczano, the verb keeps its case, genitive under negation, się is kept, human agent only, no przez;
 // choice between active, został + participle, -no / -to and się) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-7a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u7-boar-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u7-boar-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -320,7 +320,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u7-boar-pl.png",
+    asset: "c1-u7-boar-pl.webp",
     prompt:
       "Early morning light in the courtyard of a Warsaw housing estate next to a forest: a wild boar calmly eats a sandwich beside the swings of a playground, at a safe distance an older man in striped pyjamas and slippers holds a broom, neighbours on the balconies look down and take photos with their phones, a young dark-haired Spanish woman on the first-floor balcony talks on the phone in amazement, humorous and peaceful mood, photorealistic colour photograph, no text, no letters, no logos",
   },

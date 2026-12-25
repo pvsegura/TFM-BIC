@@ -2,7 +2,7 @@
 // cabe / conviene + infinitive, resulta + adj + que + subjuntivo, en cuanto a, a modo de conclusión,
 // no se trata de… sino de, answering a critical question) exercises.
 //   node infrastructure/content-authoring/c1-unit-4b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u4-defence.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u4-defence.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -310,7 +310,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u4-defence.png",
+    asset: "c1-u4-defence.webp",
     prompt:
       "A thesis defence in a university seminar room in Valencia: a young blonde woman in a smart blazer stands presenting next to a projected slide with a simple bar chart (no readable text), three professors sit behind a long table listening, one older woman with grey hair and glasses smiling, a few relatives sitting in the audience, bright natural light, photorealistic colour photograph, no text, no letters, no logos",
   },

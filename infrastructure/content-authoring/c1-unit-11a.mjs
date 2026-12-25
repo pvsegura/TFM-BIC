@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 11A (De ahí que…: building an argument — de ahí que + subjunctive, así pues,
 // tanto es así que, de hecho, es más, máxime cuando, dicho de otro modo, en todo caso) exercises.
 //   node infrastructure/content-authoring/c1-unit-11a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u11-assembly.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u11-assembly.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -298,7 +298,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u11-assembly.png",
+    asset: "c1-u11-assembly.webp",
     prompt:
       "Evening neighbours' meeting inside a small old bakery in Valencia: a friendly baker in her late fifties in a white apron behind the counter, an energetic woman in her late sixties standing and gesturing, a man in his late forties raising his hand reluctantly with a piece of bread in the other, a young blonde woman counting raised hands with a notebook, folding chairs, bread shelves, warm light, lively comic mood, photorealistic colour photograph, no readable text, no logos",
   },

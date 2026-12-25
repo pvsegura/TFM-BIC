@@ -2,7 +2,7 @@
 // zaufanie do, strach / lęk przed, tęsknota za, wiara w; dumny z, zazdrosny o, zły na, wdzięczny komuś za,
 // zakochany w, wierny + dat., pewny + gen.) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-6b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u6-letters-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u6-letters-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -298,7 +298,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u6-letters-pl.png",
+    asset: "c1-u6-letters-pl.webp",
     prompt:
       "A cosy living room in an old Warsaw flat: an elderly Polish grandmother with white hair in a bun and a cardigan holds a yellowed handwritten letter (text not readable) over an open tin box full of old envelopes tied with a ribbon, a young blonde woman and a young dark-haired Spanish woman sit on either side of her listening, tea in glasses and a black and white photo of a young sailor in a frame on the table, soft afternoon light, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 3B (No es eso, sino…: contrast connectors in an appraisal — pero vs sino,
 // sino que, no solo… sino también, ahora bien, sin embargo, no obstante, en cambio, aun así, de todos modos) exercises.
 //   node infrastructure/content-authoring/c1-unit-3b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u3-appraisal.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u3-appraisal.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -290,7 +290,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u3-appraisal.png",
+    asset: "c1-u3-appraisal.webp",
     prompt:
       "An annual appraisal conversation in a bright small office in Valencia: a woman manager in her fifties with reading glasses smiles encouragingly across a desk at a young blonde woman who listens attentively with a notebook, two coffee cups and a laptop with a blank screen on the desk, plants and a window with winter sun, photorealistic colour photograph, no text, no letters, no logos",
   },

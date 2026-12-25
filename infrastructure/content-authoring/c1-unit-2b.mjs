@@ -2,7 +2,7 @@
 // podría haber + participio, ¡haber + participio!, no tener por qué, más me habría valido, debí vs debí de; apologising)
 // exercises.
 //   node infrastructure/content-authoring/c1-unit-2b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u2-tickets.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u2-tickets.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -304,7 +304,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u2-tickets.png",
+    asset: "c1-u2-tickets.webp",
     prompt:
       "A modern open-plan office in Valencia in December: a young blonde woman holds a smartphone showing train tickets (screen not readable) with an exasperated half-smile, a man in his forties puts a hand on his forehead apologetically, and an older woman manager in a cardigan raises her hands calmly to mediate, a small Christmas plant on the desk, natural light, photorealistic colour photograph, no text, no letters, no logos",
   },

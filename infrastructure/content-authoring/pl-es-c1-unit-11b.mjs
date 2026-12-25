@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 11B (Wręcz przeciwnie!: rebutting — owszem / wprawdzie…, ale, wręcz
 // przeciwnie, nie sposób + inf., podczas gdy, z kolei, tymczasem, nie tyle…, ile…) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-11b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u11-judge-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u11-judge-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -291,7 +291,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u11-judge-pl.png",
+    asset: "c1-u11-judge-pl.webp",
     prompt:
       "Kitchen of a Polish family in February: a man in his forties in a sun hat and sunglasses holding a rolled striped beach windbreak and a woman in her forties with a hiking backpack and boots argue playfully across the table, between them a young dark-haired Spanish woman sits like a judge with a wooden spoon as a gavel, two children under the table write on a sheet of paper (text not readable), snow outside the window, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

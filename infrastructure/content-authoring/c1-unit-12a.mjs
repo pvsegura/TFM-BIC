@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 12A (final task, the essay: thesis, paragraph, cohesion with dicho / tal /
 // ello, cautious claims with tender a / no cabe duda de que, revising a draft) exercises.
 //   node infrastructure/content-authoring/c1-unit-12a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u12-essay.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u12-essay.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -292,7 +292,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u12-essay.png",
+    asset: "c1-u12-essay.webp",
     prompt:
       "Terrace of a small café in Valencia in June: a young blonde Polish woman with a printed essay full of red corrections (text not readable) holds her head in mock despair, a woman professor in her sixties with grey hair and glasses and a red pen smiles calmly, a man in his late forties leans in from the next table with a coffee as if interrupting, a traffic light in the blurred background, warm morning light, gentle comic mood, photorealistic colour photograph, no readable text, no logos",
   },

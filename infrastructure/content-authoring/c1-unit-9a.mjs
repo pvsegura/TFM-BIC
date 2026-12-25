@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 9A (La parte compradora deberá…: reading a contract — future of obligation,
 // comprometerse a, quedar obligado a, correr a cargo de, dicho / el citado / el presente) exercises.
 //   node infrastructure/content-authoring/c1-unit-9a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u9-contract.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u9-contract.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -311,7 +311,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u9-contract.png",
+    asset: "c1-u9-contract.webp",
     prompt:
       "A kitchen table in Valencia in autumn light: a woman in her late forties with dark curly hair and reading glasses points with a pen at a printed contract (text not readable), a young blonde woman next to her holds her head in her hands with a comic worried smile, coffee cups, a set of old keys and a slice of cake on the table, photorealistic colour photograph, no readable text, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 11A (Otóż nie!: building an argument — otóż, mianowicie, skoro, bowiem in
 // second position, zatem, toteż, co więcej, tym bardziej że, innymi słowy) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-11a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u11-yard-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u11-yard-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -298,7 +298,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u11-yard-pl.png",
+    asset: "c1-u11-yard-pl.webp",
     prompt:
       "Neighbours' meeting on the staircase of an old Warsaw apartment building on a January evening: people in coats sit on the steps, a cheerful man in his seventies with a moustache stands holding a garden spade like a flag, a man in his thirties with car keys in his hand looks defeated, a woman in her forties takes notes, a young dark-haired Spanish woman raises her hand, through a window a bare old apple tree in a snowy yard, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

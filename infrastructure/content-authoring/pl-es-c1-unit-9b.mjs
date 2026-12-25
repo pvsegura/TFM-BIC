@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 9B (Wnoszę o anulowanie…: written appeals — causes with przez, dzięki, z
 // powodu, wskutek, z braku; odwołać się od… do…, wnosić o + verbal noun, powołać się na) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-9b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u9-coat-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u9-coat-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -297,7 +297,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u9-coat-pl.png",
+    asset: "c1-u9-coat-pl.webp",
     prompt:
       "Split mood in one realistic scene: in a Warsaw flat hallway on a dark November evening a young dark-haired Spanish woman turns out the empty pockets of her grey coat in despair, a man in his thirties points at an empty coat hook with an ironic smile, a woman in her thirties holds a small official slip of paper (text not readable), warm lamp light, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

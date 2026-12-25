@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 1A (Total, que… telling an anecdote: imperfecto / indefinido / pluscuamperfecto
 // in one story, presente histórico at the climax, narrative markers) exercises.
 //   node infrastructure/content-authoring/c1-unit-1a.mjs
-// Images are supplied by the owner (no paid API) and asked for at the end of C1: no image block until c1-u1-balcony.png
+// Images are supplied by the owner (no paid API) and asked for at the end of C1: no image block until c1-u1-balcony.webp
 // arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
@@ -345,7 +345,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u1-balcony.png",
+    asset: "c1-u1-balcony.webp",
     prompt:
       "A sunny Saturday morning in a Valencia street of old four-storey buildings: a young blonde woman in teddy-bear pyjamas climbs down a red fire-brigade ladder from a small balcony full of potted plants, a fire engine below, neighbours in the street clapping and laughing, an elderly woman watching from a window across the street, photorealistic colour photograph, no text, no letters, no logos",
   },

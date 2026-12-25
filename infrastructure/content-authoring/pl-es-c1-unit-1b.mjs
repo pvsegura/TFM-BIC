@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 1B (Chadzaliśmy na fajfy: frequentative verbs bywać, miewać, widywać, jadać,
 // sypiać, grywać, pisywać, czytywać, chadzać; expressions with bywać; stress of -liśmy) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-1b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u1-pierogi-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u1-pierogi-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -317,7 +317,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u1-pierogi-pl.png",
+    asset: "c1-u1-pierogi-pl.webp",
     prompt:
       "A cosy old-fashioned Warsaw kitchen in late autumn: a smiling Polish grandmother in her eighties with a flowery apron shapes pierogi on a floured wooden table, telling a story with one raised hand, while her blonde granddaughter and a young dark-haired Spanish woman listen and fold dumplings, an old black-and-white photo of a dance hall leaning against a jar, warm lamplight, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 8B (¡Menudo pisito!: irony — menudo / vaya + noun, ni que + imperfect or
 // pluperfect subjunctive, no… que digamos, no… precisamente, para variar, ¡bonito momento…!) exercises.
 //   node infrastructure/content-authoring/c1-unit-8b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u8-flat.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u8-flat.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -313,7 +313,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u8-flat.png",
+    asset: "c1-u8-flat.webp",
     prompt:
       "Interior of a tiny old flat for sale in Valencia: a narrow kitchen where a man in his late forties can barely fit next to an old fridge and lights the dark corner with his phone, while a young blonde woman stands at an open balcony door in the sun, looking out dreamily over old patterned flower floor tiles, laundry hanging across the courtyard, comic and tender mood, photorealistic colour photograph, no text, no letters, no logos",
   },

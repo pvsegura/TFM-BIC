@@ -2,7 +2,7 @@
 // participle and its complements before the noun — -ący, -ny / -ty, -ły — case agreement at a distance and
 // verbless headlines) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-7b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u7-tram-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u7-tram-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -302,7 +302,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u7-tram-pl.png",
+    asset: "c1-u7-tram-pl.webp",
     prompt:
       "Evening in a Polish tram depot: a cheerful tram driver in his late fifties in a plain uniform plays a saxophone standing on the step of a red and yellow tram, a man in his forties with an open empty saxophone case runs towards him smiling with relief, warm lights on the tracks, humorous and tender mood, photorealistic colour photograph, no text, no letters, no numbers, no logos",
   },

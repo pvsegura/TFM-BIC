@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 12A (final task, esej: thesis, paragraph, cohesion with ten / taki / ów /
 // powyższy and sentential co, jeśli chodzi o, pod względem, nie ulega wątpliwości, revising a draft) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-12a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u12-essay-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u12-essay-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -302,7 +302,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u12-essay-pl.png",
+    asset: "c1-u12-essay-pl.webp",
     prompt:
       "University office in Warsaw in June with tall bookshelves and an open window: a young dark-haired Spanish woman with a printed essay full of red corrections (text not readable) presses her lips together in comic silence, a professor in his forties with glasses and a red pen raises an eyebrow kindly, a young woman friend beside her suppresses a laugh, a plate of pierogi stands absurdly on a pile of books, warm light, photorealistic colour photograph, no readable text, no logos",
   },

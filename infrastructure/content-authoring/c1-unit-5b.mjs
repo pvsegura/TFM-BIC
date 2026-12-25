@@ -2,7 +2,7 @@
 // por si acaso, mientras + subjunctive, a cambio de que, aun en el caso de que, de no ser por,
 // colloquial si llego a + infinitive + present, en ese caso) exercises.
 //   node infrastructure/content-authoring/c1-unit-5b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u5-washing-machine.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u5-washing-machine.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -317,7 +317,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u5-washing-machine.png",
+    asset: "c1-u5-washing-machine.webp",
     prompt:
       "A small flat in Valencia: a young blonde woman kneels next to a new white washing machine with a visible dent in its round door, photographing the dent with her phone, torn cardboard packaging on the floor, a middle-aged male neighbour standing in the doorway, sunny kitchen, photorealistic colour photograph, no text, no letters, no logos",
   },

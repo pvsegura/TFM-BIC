@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 9B (Multado por haber usado el móvil: appealing a fine — por haber +
 // participle, causal al + infinitive, conforme a, en virtud de, mediante, ante) exercises.
 //   node infrastructure/content-authoring/c1-unit-9b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u9-fine.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u9-fine.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -313,7 +313,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u9-fine.png",
+    asset: "c1-u9-fine.webp",
     prompt:
       "A sunny Valencia café table in November: a man in his late forties holds an official letter (text not readable) in one hand and a small printed photo of a red car in the other with a triumphant amazed expression, a young blonde woman beside him laughs and points at the photo, an old newspaper and coffee cups on the table, a grey car parked behind them, photorealistic colour photograph, no readable text, no readable licence plates, no logos",
   },

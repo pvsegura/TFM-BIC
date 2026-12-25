@@ -2,7 +2,7 @@
 // with imperfective verbs only, narrative markers, po + locative) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-1a.mjs
 // Images are supplied by the owner (no paid API) and asked for at the end of C1: no image block until
-// c1-u1-tram-pl.png arrives.
+// c1-u1-tram-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -337,7 +337,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u1-tram-pl.png",
+    asset: "c1-u1-tram-pl.webp",
     prompt:
       "Night inside a dark empty Warsaw tram parked in a tram depot among rows of other trams: a young dark-haired Spanish woman in a winter coat wakes up confused on a window seat, an older Polish tram driver in a uniform jacket stands in the aisle holding a torch and smiling patiently, soft blue light through the windows, photorealistic colour photograph, no text, no letters, no logos, no readable signs",
   },

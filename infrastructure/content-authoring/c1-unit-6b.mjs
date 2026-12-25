@@ -2,7 +2,7 @@
 // preposition — acordar / acordarse de, negar / negarse a, parecer / parecerse a, contar / contar con,
 // tratar de / tratarse de, quedar con / quedar en — and emotion adjectives with their preposition) exercises.
 //   node infrastructure/content-authoring/c1-unit-6b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u6-reunion.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u6-reunion.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -324,7 +324,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u6-reunion.png",
+    asset: "c1-u6-reunion.webp",
     prompt:
       "A lively class reunion dinner in a Spanish restaurant at night: two women in their late fifties hug and laugh with tears in their eyes in the foreground, one with short grey hair and glasses, the other with long dark hair, behind them a long table of men and women of the same age with wine glasses and tapas, one bald man smiling at them, warm light, photorealistic colour photograph, no text, no letters, no logos",
   },

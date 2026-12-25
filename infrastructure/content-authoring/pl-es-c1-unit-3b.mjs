@@ -2,7 +2,7 @@
 // z dwoma / z dwiema, z trzema, o pięciu; collective numerals dwoje, troje, czworo, nas troje; obaj / obie / oboje)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-3b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u3-restaurant-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u3-restaurant-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -313,7 +313,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u3-restaurant-pl.png",
+    asset: "c1-u3-restaurant-pl.webp",
     prompt:
       "A cosy Polish restaurant in Warsaw on a winter Friday evening: a group of ten colleagues in their twenties and thirties around a long wooden table with two extra chairs added at the end, a young dark-haired Spanish woman raising a glass, plates of pierogi and salads, warm lamplight and brick walls, photorealistic colour photograph, no text, no letters, no logos",
   },

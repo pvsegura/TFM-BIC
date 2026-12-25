@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 2A (Przecież, chyba, w sumie: modal particles for opinions — przecież, chyba,
 // raczej, w sumie, niby, właściwie, akurat, aż, bynajmniej vs przynajmniej) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-2a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u2-cinema-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u2-cinema-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -311,7 +311,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u2-cinema-pl.png",
+    asset: "c1-u2-cinema-pl.webp",
     prompt:
       "Three friends in their late twenties chatting animatedly on a snowy Warsaw street at night right after leaving a small art-house cinema: a dark-haired Spanish woman gesturing as she gives her opinion, a blonde Polish woman laughing, a Polish man with a scarf shrugging, the warm glow of the cinema entrance behind them with blurred posters, December evening, photorealistic colour photograph, no text, no letters, no logos",
   },

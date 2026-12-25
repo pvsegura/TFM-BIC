@@ -2,7 +2,7 @@
 // w razie czego, w takim razie / w takim przypadku, zakładając, że, byle / byleby + past form, dopóki nie)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-5b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u5-complaint-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u5-complaint-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -280,7 +280,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u5-complaint-pl.png",
+    asset: "c1-u5-complaint-pl.webp",
     prompt:
       "A customer service counter in a large electronics store in Warsaw: a young dark-haired Spanish woman hands a laptop and a printed receipt across the counter to a friendly Polish woman employee in her forties with a ponytail and a store uniform, who is filling in a form, a shelf with repaired devices in plastic bags behind her, photorealistic colour photograph, no text, no letters, no logos",
   },

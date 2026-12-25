@@ -2,7 +2,7 @@
 // participle, aspect (rozumienie / zrozumienie), keeping się, object in genitive, prepositions, nie- written together)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-4a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u4-tutor-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u4-tutor-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -317,7 +317,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u4-tutor-pl.png",
+    asset: "c1-u4-tutor-pl.webp",
     prompt:
       "A classroom at the University of Warsaw in winter: a Polish woman teacher in her fifties with short grey hair and glasses sits next to a young dark-haired Spanish woman, pointing at a handwritten essay full of red corrections (text not readable), an old wooden desk, a tall window with snowy trees and a historic university building outside, photorealistic colour photograph, no text, no letters, no logos",
   },

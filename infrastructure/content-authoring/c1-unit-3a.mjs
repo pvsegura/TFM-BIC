@@ -2,7 +2,7 @@
 // pese a (que), aun cuando, con + infinitivo, con lo + adj + que, así + subjuntivo, aunque sea, mal que me pese)
 // exercises.
 //   node infrastructure/content-authoring/c1-unit-3a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u3-meeting.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u3-meeting.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -301,7 +301,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u3-meeting.png",
+    asset: "c1-u3-meeting.webp",
     prompt:
       "A small meeting room in a design agency in Valencia in January: a confident woman manager in her fifties leads a discussion at a round table, a man in his forties leans forward eagerly with a laptop, a young blonde woman raises a hand with a sceptical expression, coffee cups and a plate of croissants on the table, glass wall and plants, natural light, photorealistic colour photograph, no text, no letters, no logos",
   },

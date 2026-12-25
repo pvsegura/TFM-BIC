@@ -2,7 +2,7 @@
 // corriente, expreso / ex preso; va un hombre…, el colmo es que + subj., ¿en qué se parecen? en que + ind.,
 // hacer gracia, pillar) exercises.
 //   node infrastructure/content-authoring/c1-unit-8a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u8-stage.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u8-stage.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -298,7 +298,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u8-stage.png",
+    asset: "c1-u8-stage.webp",
     prompt:
       "A small crowded bar in Valencia on an open-mic night: on a tiny stage a man in his late forties with a crookedly buttoned shirt holds a microphone and looks nervous, in the front row a smiling woman in her late forties with dark curly hair is standing up with her handbag as if to leave, the audience laughs, a young blonde woman claps, warm stage light, photorealistic colour photograph, no text, no letters, no logos",
   },

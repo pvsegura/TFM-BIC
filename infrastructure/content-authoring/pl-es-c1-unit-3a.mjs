@@ -2,7 +2,7 @@
 // 5+, masculine-personal dwaj / dwóch / pięciu / ilu, procent, połowa, półtora / półtorej, tysiące, około / ponad)
 // exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-3a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u3-meeting-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u3-meeting-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -296,7 +296,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u3-meeting-pl.png",
+    asset: "c1-u3-meeting-pl.webp",
     prompt:
       "A Monday morning team meeting in a modern Warsaw office in January: a Polish man in his thirties points at a bar chart on a large screen (no readable text or numbers), a Polish woman with short dark hair takes notes on a laptop, a young dark-haired Spanish woman holds a coffee mug and asks a question, snowy city view through the window, photorealistic colour photograph, no text, no letters, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 8B (No pięknie!: irony — też mi + nom., wielki / wielka mi + nom., dla
 // odmiany, raczyć + inf., nie grzeszyć + instr., praise by negation niezły / niczego sobie) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-8b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u8-platform-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u8-platform-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -313,7 +313,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u8-platform-pl.png",
+    asset: "c1-u8-platform-pl.webp",
     prompt:
       "A rainy October afternoon on a platform of a big Warsaw railway station: a young blonde woman sits on a huge heavy suitcase next to a bag full of glass jars of home-made preserves, a man in his thirties stands beside her with a completely serious face, a young dark-haired Spanish woman in a scarf tries not to laugh, empty rails behind them, dry comic mood, photorealistic colour photograph, no text, no letters, no numbers, no logos",
   },

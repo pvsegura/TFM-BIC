@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 10B (Sądząc po odpowiedzi…: fixed participle connectors — biorąc pod
 // uwagę, sądząc po, nie licząc, pomijając, nie mówiąc już o, począwszy od, zważywszy, w zależności od) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-10b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u10-plums-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u10-plums-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -301,7 +301,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u10-plums-pl.png",
+    asset: "c1-u10-plums-pl.webp",
     prompt:
       "Living room of a Warsaw flat in December: a young dark-haired Spanish woman wrapped in a blanket with a red nose and a handkerchief stares in horror at an opened parcel full of dried plums on the table, a woman in her forties reads a message on a phone (screen not readable) covering her mouth with laughter, a man in his thirties calmly eats a dried plum, a cup of tea with lemon, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

@@ -2,7 +2,7 @@
 // + dat., przejmować się + instr., zazdrościć komuś czegoś, zależeć komuś na czymś, obrazić się na, przeprosić za,
 // wierzyć komuś / w coś) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-6a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u6-tea-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u6-tea-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -286,7 +286,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u6-tea-pl.png",
+    asset: "c1-u6-tea-pl.webp",
     prompt:
       "A cosy flat in Warsaw in the evening: a young blonde Polish woman sits on a sofa hugging a cushion with a sad face, a dark-haired Spanish friend sits next to her with a comforting hand on her shoulder, two cups of tea on a small table, a phone face down beside them, warm lamp light and bookshelves, photorealistic colour photograph, no text, no letters, no logos",
   },

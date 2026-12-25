@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 2B (Trzeba było powiedzieć!: reproach and regret in the past — powinienem był,
 // mogłeś + infinitive, trzeba było, nie musiałeś + imperfective, miałem + infinitive, lepiej było, musiałem) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-2b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u2-zakopane-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u2-zakopane-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -303,7 +303,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u2-zakopane-pl.png",
+    asset: "c1-u2-zakopane-pl.webp",
     prompt:
       "A cosy Warsaw flat in late December: a young dark-haired Spanish woman holds up her phone with train tickets (screen not readable) with a half-annoyed smile, a Polish man in a knitted jumper scratches his head apologetically, and a blonde Polish woman laughs while packing ski clothes into a suitcase, a small decorated Christmas tree by the window with snow outside, warm light, photorealistic colour photograph, no text, no letters, no logos",
   },

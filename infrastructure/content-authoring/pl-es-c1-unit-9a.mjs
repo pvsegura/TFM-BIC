@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C1 unit 9A (Wzywa się Panią do…: reading an official letter — wzywa się + acc. +
 // do + verbal noun, w terminie, pod rygorem + gen., przysługiwać / podlegać / ulec + dative) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-9a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u9-letter-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u9-letter-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -289,7 +289,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u9-letter-pl.png",
+    asset: "c1-u9-letter-pl.webp",
     prompt:
       "A Warsaw office kitchen on a grey November morning: a young dark-haired Spanish woman holds an opened official envelope and a two-page letter (text not readable) with a horrified comic expression, a calm woman in her forties points to the last line with a finger, a man in his thirties offers her a pen with a grin, mugs on the table, photorealistic colour photograph, no readable text, no logos",
   },

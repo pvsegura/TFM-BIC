@@ -2,7 +2,7 @@
 // cerraría / habría vendido / estaría negociando, presunto, reporting verbs asegurar, señalar, admitir,
 // advertir de, desmentir que + subj.) exercises.
 //   node infrastructure/content-authoring/c1-unit-7a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u7-bakery.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u7-bakery.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -326,7 +326,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u7-bakery.png",
+    asset: "c1-u7-bakery.webp",
     prompt:
       "A small traditional bakery in Valencia on a sunny July morning with a long queue of neighbours stretching down the pavement: at the counter a friendly baker in her late fifties in a white apron holds a bunch of flowers and shrugs, laughing, in front of her a young blonde woman shows her a phone (screen not readable) and a man in his late forties laughs, shelves of golden bread behind, photorealistic colour photograph, no text, no letters, no logos",
   },

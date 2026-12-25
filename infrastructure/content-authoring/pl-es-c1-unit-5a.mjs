@@ -2,7 +2,7 @@
 // imperative / niech + a, wystarczy, że, o ile, w razie / w przypadku + gen., bo inaczej, w przeciwnym razie,
 // the -ąc form with the same subject, bez + gen.) exercises.
 //   node infrastructure/content-authoring/pl-es-c1-unit-5a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u5-shop-pl.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u5-shop-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
@@ -300,7 +300,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u5-shop-pl.png",
+    asset: "c1-u5-shop-pl.webp",
     prompt:
       "An electronics store in Warsaw: a young dark-haired Spanish woman holds a new laptop box while her blonde Polish friend reads the small print on a price tag, a young male shop assistant in a store uniform shows them a payment terminal, shelves of laptops and phones in the background, bright store lighting, photorealistic colour photograph, no text, no letters, no logos",
   },

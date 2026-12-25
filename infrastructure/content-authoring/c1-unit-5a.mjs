@@ -2,7 +2,7 @@
 // con que, con tal de que, siempre que, a no ser que / a menos que / salvo que, en caso de que, como + subjunctive)
 // exercises.
 //   node infrastructure/content-authoring/c1-unit-5a.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u5-bank.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u5-bank.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -317,7 +317,7 @@ a.write(
 );
 planImages([
   {
-    asset: "c1-u5-bank.png",
+    asset: "c1-u5-bank.webp",
     prompt:
       "Inside a modern bank branch in Valencia: a young blonde woman sits at a desk across from a friendly woman bank adviser in her forties with dark hair in a bun, who turns a computer screen towards her showing a simple chart (no readable text), printed documents and a calculator on the desk, glass partitions and a potted plant, warm daylight, photorealistic colour photograph, no text, no letters, no logos",
   },

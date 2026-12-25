@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C1 unit 11B (¡Todo lo contrario!: rebutting — reconozco que… pero, no por ello,
 // lejos de + infinitive, una cosa es que… y otra que… + subjunctive, al / por el contrario, mientras que, con todo).
 //   node infrastructure/content-authoring/c1-unit-11b.mjs
-// Images are supplied by the owner at the end of C1: no image block until c1-u11-tortilla.png arrives.
+// Images are supplied by the owner at the end of C1: no image block until c1-u11-tortilla.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C1 = { level: "c1", status: "draft" };
@@ -293,7 +293,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c1-u11-tortilla.png",
+    asset: "c1-u11-tortilla.webp",
     prompt:
       "Small neighbourhood radio studio in Valencia: an energetic woman in her late sixties and a man in his late forties face each other across a table with microphones, each defending a potato omelette on a plate in front of them, a young blonde presenter with headphones between them tries not to laugh, one cut onion under a glass bell in the middle like evidence, warm light, comic dramatic mood, photorealistic colour photograph, no readable text, no logos",
   },
