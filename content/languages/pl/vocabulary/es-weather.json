@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "id": "es-weather",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1200,
+  "instructionLanguage": "es",
+  "title": "El tiempo y las estaciones",
+  "description": "Qué tiempo hace en Polonia a lo largo del año.",
+  "items": [
+    {
+      "id": "pl-es-pogoda",
+      "status": "published",
+      "order": 10,
+      "lemma": "pogoda",
+      "translation": "el tiempo (meteorológico)",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "note": "El tiempo que pasa es czas."
+    },
+    {
+      "id": "pl-es-wiosna",
+      "status": "published",
+      "order": 20,
+      "lemma": "wiosna",
+      "translation": "la primavera",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "note": "Wiosną: en primavera."
+    },
+    {
+      "id": "pl-es-lato",
+      "status": "published",
+      "order": 30,
+      "lemma": "lato",
+      "translation": "el verano",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "note": "Latem: en verano."
+    },
+    {
+      "id": "pl-es-jesien",
+      "status": "published",
+      "order": 40,
+      "lemma": "jesień",
+      "translation": "el otoño",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "note": "Jesienią: en otoño."
+    },
+    {
+      "id": "pl-es-zima",
+      "status": "published",
+      "order": 50,
+      "lemma": "zima",
+      "translation": "el invierno",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "note": "Zimą: en invierno."
+    },
+    {
+      "id": "pl-es-slonce",
+      "status": "published",
+      "order": 60,
+      "lemma": "słońce",
+      "translation": "el sol",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-deszcz",
+      "status": "published",
+      "order": 70,
+      "lemma": "deszcz",
+      "translation": "la lluvia",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-snieg",
+      "status": "published",
+      "order": 80,
+      "lemma": "śnieg",
+      "translation": "la nieve",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-wiatr",
+      "status": "published",
+      "order": 90,
+      "lemma": "wiatr",
+      "translation": "el viento",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-burza",
+      "status": "published",
+      "order": 100,
+      "lemma": "burza",
+      "translation": "la tormenta",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-mgla",
+      "status": "published",
+      "order": 110,
+      "lemma": "mgła",
+      "translation": "la niebla",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-chmura",
+      "status": "published",
+      "order": 120,
+      "lemma": "chmura",
+      "translation": "la nube",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-mroz",
+      "status": "published",
+      "order": 130,
+      "lemma": "mróz",
+      "translation": "la helada, el frío bajo cero",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-upal",
+      "status": "published",
+      "order": 140,
+      "lemma": "upał",
+      "translation": "el calor fuerte",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-temperatura",
+      "status": "published",
+      "order": 150,
+      "lemma": "temperatura",
+      "translation": "la temperatura",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-stopien",
+      "status": "published",
+      "order": 160,
+      "lemma": "stopień",
+      "translation": "el grado",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "note": "Plural: stopnie; pięć stopni."
+    },
+    {
+      "id": "pl-es-cieplo",
+      "status": "published",
+      "order": 170,
+      "lemma": "ciepło",
+      "translation": "hace calor (agradable)",
+      "levelId": "a1",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "pl-es-zimno",
+      "status": "published",
+      "order": 180,
+      "lemma": "zimno",
+      "translation": "hace frío",
+      "levelId": "a1",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "pl-es-goraco",
+      "status": "published",
+      "order": 190,
+      "lemma": "gorąco",
+      "translation": "hace mucho calor",
+      "levelId": "a1",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "pl-es-slonecznie",
+      "status": "published",
+      "order": 200,
+      "lemma": "słonecznie",
+      "translation": "hace sol",
+      "levelId": "a1",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "pl-es-pada-deszcz",
+      "status": "published",
+      "order": 210,
+      "lemma": "pada deszcz",
+      "translation": "está lloviendo",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-pada-snieg",
+      "status": "published",
+      "order": 220,
+      "lemma": "pada śnieg",
+      "translation": "está nevando",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-swieci-slonce",
+      "status": "published",
+      "order": 230,
+      "lemma": "świeci słońce",
+      "translation": "brilla el sol",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-parasol",
+      "status": "published",
+      "order": 240,
+      "lemma": "parasol",
+      "translation": "el paraguas",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    }
+  ]
+}

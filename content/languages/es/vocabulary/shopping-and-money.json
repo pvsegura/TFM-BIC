@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "shopping-and-money",
+  "languageId": "es",
+  "status": "published",
+  "order": 360,
+  "instructionLanguage": "pl",
+  "title": "Zakupy i pieniądze",
+  "description": "Płacenie, zwroty i reklamacje.",
+  "items": [
+    {
+      "id": "es-dinero",
+      "status": "published",
+      "order": 10,
+      "lemma": "el dinero",
+      "translation": "pieniądze",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-moneda",
+      "status": "published",
+      "order": 20,
+      "lemma": "la moneda",
+      "translation": "moneta; waluta",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-efectivo",
+      "status": "published",
+      "order": 30,
+      "lemma": "el efectivo",
+      "translation": "gotówka",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-cajero-automatico",
+      "status": "published",
+      "order": 40,
+      "lemma": "el cajero automático",
+      "translation": "bankomat",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-cuenta-bancaria",
+      "status": "published",
+      "order": 50,
+      "lemma": "la cuenta bancaria",
+      "translation": "konto bankowe",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-transferencia",
+      "status": "published",
+      "order": 60,
+      "lemma": "la transferencia",
+      "translation": "przelew",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-recibo",
+      "status": "published",
+      "order": 70,
+      "lemma": "el recibo",
+      "translation": "paragon, pokwitowanie",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-factura",
+      "status": "published",
+      "order": 80,
+      "lemma": "la factura",
+      "translation": "faktura; rachunek (za prąd)",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-descuento",
+      "status": "published",
+      "order": 90,
+      "lemma": "el descuento",
+      "translation": "zniżka",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-rebajas",
+      "status": "published",
+      "order": 100,
+      "lemma": "las rebajas",
+      "translation": "wyprzedaże",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-oferta",
+      "status": "published",
+      "order": 110,
+      "lemma": "la oferta",
+      "translation": "oferta, promocja",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-probador",
+      "status": "published",
+      "order": 120,
+      "lemma": "el probador",
+      "translation": "przymierzalnia",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-caja",
+      "status": "published",
+      "order": 130,
+      "lemma": "la caja",
+      "translation": "kasa; pudełko",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-cola",
+      "status": "published",
+      "order": 140,
+      "lemma": "la cola",
+      "translation": "kolejka",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-garantia",
+      "status": "published",
+      "order": 150,
+      "lemma": "la garantía",
+      "translation": "gwarancja",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-devolucion",
+      "status": "published",
+      "order": 160,
+      "lemma": "la devolución",
+      "translation": "zwrot",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-gastar",
+      "status": "published",
+      "order": 170,
+      "lemma": "gastar",
+      "translation": "wydawać (pieniądze)",
+      "levelId": "a2",
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "es-ahorrar",
+      "status": "published",
+      "order": 180,
+      "lemma": "ahorrar",
+      "translation": "oszczędzać",
+      "levelId": "a2",
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "es-pagar-a-plazos",
+      "status": "published",
+      "order": 190,
+      "lemma": "pagar a plazos",
+      "translation": "płacić na raty",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-devolver",
+      "status": "published",
+      "order": 200,
+      "lemma": "devolver",
+      "translation": "zwrócić, oddać",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Zmienia temat: devuelvo."
+    },
+    {
+      "id": "es-cambiar-por-otra-talla",
+      "status": "published",
+      "order": 210,
+      "lemma": "cambiar por otra talla",
+      "translation": "wymienić na inny rozmiar",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-probarse",
+      "status": "published",
+      "order": 220,
+      "lemma": "probarse",
+      "translation": "przymierzyć",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Me pruebo los zapatos."
+    },
+    {
+      "id": "es-quedar-bien",
+      "status": "published",
+      "order": 230,
+      "lemma": "quedar bien",
+      "translation": "dobrze leżeć, pasować",
+      "levelId": "a2",
+      "partOfSpeech": "phrase",
+      "note": "¿Me queda bien?"
+    },
+    {
+      "id": "es-pedir-prestado",
+      "status": "published",
+      "order": 240,
+      "lemma": "pedir prestado",
+      "translation": "pożyczyć od kogoś",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-prestar",
+      "status": "published",
+      "order": 250,
+      "lemma": "prestar",
+      "translation": "pożyczyć komuś",
+      "levelId": "a2",
+      "partOfSpeech": "verb"
+    }
+  ]
+}

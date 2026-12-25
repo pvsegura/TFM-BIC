@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "id": "es-restaurant",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1220,
+  "instructionLanguage": "es",
+  "title": "En el restaurante",
+  "description": "Reservar, pedir y pagar.",
+  "items": [
+    {
+      "id": "pl-es-menu",
+      "status": "published",
+      "order": 10,
+      "lemma": "menu",
+      "translation": "la carta",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "note": "Invariable. También se dice karta."
+    },
+    {
+      "id": "pl-es-stolik",
+      "status": "published",
+      "order": 20,
+      "lemma": "stolik",
+      "translation": "la mesa (de un restaurante)",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-danie",
+      "status": "published",
+      "order": 30,
+      "lemma": "danie",
+      "translation": "el plato (comida)",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-przystawka",
+      "status": "published",
+      "order": 40,
+      "lemma": "przystawka",
+      "translation": "el entrante",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-danie-glowne",
+      "status": "published",
+      "order": 50,
+      "lemma": "danie główne",
+      "translation": "el plato principal",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-deser",
+      "status": "published",
+      "order": 60,
+      "lemma": "deser",
+      "translation": "el postre",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-napoj",
+      "status": "published",
+      "order": 70,
+      "lemma": "napój",
+      "translation": "la bebida",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-talerz",
+      "status": "published",
+      "order": 80,
+      "lemma": "talerz",
+      "translation": "el plato (vajilla)",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-szklanka",
+      "status": "published",
+      "order": 90,
+      "lemma": "szklanka",
+      "translation": "el vaso",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-kieliszek",
+      "status": "published",
+      "order": 100,
+      "lemma": "kieliszek",
+      "translation": "la copa",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-filizanka",
+      "status": "published",
+      "order": 110,
+      "lemma": "filiżanka",
+      "translation": "la taza",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-lyzka",
+      "status": "published",
+      "order": 120,
+      "lemma": "łyżka",
+      "translation": "la cuchara",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-widelec",
+      "status": "published",
+      "order": 130,
+      "lemma": "widelec",
+      "translation": "el tenedor",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-noz",
+      "status": "published",
+      "order": 140,
+      "lemma": "nóż",
+      "translation": "el cuchillo",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-serwetka",
+      "status": "published",
+      "order": 150,
+      "lemma": "serwetka",
+      "translation": "la servilleta",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-sol",
+      "status": "published",
+      "order": 160,
+      "lemma": "sól",
+      "translation": "la sal",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-pieprz",
+      "status": "published",
+      "order": 170,
+      "lemma": "pieprz",
+      "translation": "la pimienta",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-sos",
+      "status": "published",
+      "order": 180,
+      "lemma": "sos",
+      "translation": "la salsa",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-frytki",
+      "status": "published",
+      "order": 190,
+      "lemma": "frytki",
+      "translation": "las patatas fritas",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "note": "Solo plural."
+    },
+    {
+      "id": "pl-es-salatka",
+      "status": "published",
+      "order": 200,
+      "lemma": "sałatka",
+      "translation": "la ensalada",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-makaron",
+      "status": "published",
+      "order": 210,
+      "lemma": "makaron",
+      "translation": "la pasta",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-ryz",
+      "status": "published",
+      "order": 220,
+      "lemma": "ryż",
+      "translation": "el arroz",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-wegetarianski",
+      "status": "published",
+      "order": 230,
+      "lemma": "wegetariański",
+      "translation": "vegetariano",
+      "levelId": "a1",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "pl-es-zamawiac",
+      "status": "published",
+      "order": 240,
+      "lemma": "zamawiać",
+      "translation": "pedir (imperfectivo)",
+      "levelId": "a1",
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "pl-es-zamowic",
+      "status": "published",
+      "order": 250,
+      "lemma": "zamówić",
+      "translation": "pedir (perfectivo)",
+      "levelId": "a1",
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "pl-es-polecac",
+      "status": "published",
+      "order": 260,
+      "lemma": "polecać",
+      "translation": "recomendar",
+      "levelId": "a1",
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "pl-es-czy-moge-prosic-o-rachunek",
+      "status": "published",
+      "order": 270,
+      "lemma": "czy mogę prosić o rachunek?",
+      "translation": "¿me trae la cuenta?",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-co-pan-poleca",
+      "status": "published",
+      "order": 280,
+      "lemma": "co pan poleca?",
+      "translation": "¿qué recomienda? (a un hombre)",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    }
+  ]
+}

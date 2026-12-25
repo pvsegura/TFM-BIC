@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "id": "es-money",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1360,
+  "instructionLanguage": "es",
+  "title": "Compras y dinero",
+  "description": "Pagar, devolver y reclamar.",
+  "items": [
+    {
+      "id": "pl-es-pieniadze",
+      "status": "published",
+      "order": 10,
+      "lemma": "pieniądze",
+      "translation": "el dinero",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "note": "Genitivo: pieniędzy."
+    },
+    {
+      "id": "pl-es-moneta",
+      "status": "published",
+      "order": 20,
+      "lemma": "moneta",
+      "translation": "la moneda",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-banknot",
+      "status": "published",
+      "order": 30,
+      "lemma": "banknot",
+      "translation": "el billete (de dinero)",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-konto",
+      "status": "published",
+      "order": 40,
+      "lemma": "konto",
+      "translation": "la cuenta (bancaria)",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-przelew",
+      "status": "published",
+      "order": 50,
+      "lemma": "przelew",
+      "translation": "la transferencia",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-paragon",
+      "status": "published",
+      "order": 60,
+      "lemma": "paragon",
+      "translation": "el tique de compra",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-faktura",
+      "status": "published",
+      "order": 70,
+      "lemma": "faktura",
+      "translation": "la factura",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-cena",
+      "status": "published",
+      "order": 80,
+      "lemma": "cena",
+      "translation": "el precio",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "note": "No es «la cena»: eso es kolacja."
+    },
+    {
+      "id": "pl-es-znizka",
+      "status": "published",
+      "order": 90,
+      "lemma": "zniżka",
+      "translation": "el descuento",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-promocja",
+      "status": "published",
+      "order": 100,
+      "lemma": "promocja",
+      "translation": "la oferta",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-wyprzedaz",
+      "status": "published",
+      "order": 110,
+      "lemma": "wyprzedaż",
+      "translation": "las rebajas",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-kasa",
+      "status": "published",
+      "order": 120,
+      "lemma": "kasa",
+      "translation": "la caja",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-kolejka",
+      "status": "published",
+      "order": 130,
+      "lemma": "kolejka",
+      "translation": "la cola",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-koszyk",
+      "status": "published",
+      "order": 140,
+      "lemma": "koszyk",
+      "translation": "la cesta",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-torba",
+      "status": "published",
+      "order": 150,
+      "lemma": "torba",
+      "translation": "la bolsa",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-zakupy",
+      "status": "published",
+      "order": 160,
+      "lemma": "zakupy",
+      "translation": "las compras",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "note": "Solo plural: robić zakupy."
+    },
+    {
+      "id": "pl-es-zwrot",
+      "status": "published",
+      "order": 170,
+      "lemma": "zwrot",
+      "translation": "la devolución",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-reklamacja",
+      "status": "published",
+      "order": 180,
+      "lemma": "reklamacja",
+      "translation": "la reclamación",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-gwarancja",
+      "status": "published",
+      "order": 190,
+      "lemma": "gwarancja",
+      "translation": "la garantía",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-wydawac",
+      "status": "published",
+      "order": 200,
+      "lemma": "wydawać",
+      "translation": "gastar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: wydać."
+    },
+    {
+      "id": "pl-es-oszczedzac",
+      "status": "published",
+      "order": 210,
+      "lemma": "oszczędzać",
+      "translation": "ahorrar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: zaoszczędzić."
+    },
+    {
+      "id": "pl-es-pozyczac",
+      "status": "published",
+      "order": 220,
+      "lemma": "pożyczać",
+      "translation": "prestar; pedir prestado",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: pożyczyć."
+    },
+    {
+      "id": "pl-es-oddac",
+      "status": "published",
+      "order": 230,
+      "lemma": "oddać",
+      "translation": "devolver",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo; imperfectivo: oddawać."
+    },
+    {
+      "id": "pl-es-wymienic",
+      "status": "published",
+      "order": 240,
+      "lemma": "wymienić",
+      "translation": "cambiar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo; imperfectivo: wymieniać."
+    },
+    {
+      "id": "pl-es-ile-to-kosztuje",
+      "status": "published",
+      "order": 250,
+      "lemma": "ile to kosztuje?",
+      "translation": "¿cuánto cuesta esto?",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-czy-moge-zaplacic-karta",
+      "status": "published",
+      "order": 260,
+      "lemma": "czy mogę zapłacić kartą?",
+      "translation": "¿puedo pagar con tarjeta?",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    }
+  ]
+}

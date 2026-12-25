@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "es-kitchen",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1350,
+  "instructionLanguage": "es",
+  "title": "Cocinar",
+  "description": "Ingredientes, utensilios y verbos de receta.",
+  "items": [
+    {
+      "id": "pl-es-przepis",
+      "status": "published",
+      "order": 10,
+      "lemma": "przepis",
+      "translation": "la receta de cocina; la norma",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-skladnik",
+      "status": "published",
+      "order": 20,
+      "lemma": "składnik",
+      "translation": "el ingrediente",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-garnek",
+      "status": "published",
+      "order": 30,
+      "lemma": "garnek",
+      "translation": "la olla",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-patelnia",
+      "status": "published",
+      "order": 40,
+      "lemma": "patelnia",
+      "translation": "la sartén",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-miska",
+      "status": "published",
+      "order": 50,
+      "lemma": "miska",
+      "translation": "el bol, el cuenco",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-maka",
+      "status": "published",
+      "order": 60,
+      "lemma": "mąka",
+      "translation": "la harina",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-olej",
+      "status": "published",
+      "order": 70,
+      "lemma": "olej",
+      "translation": "el aceite (de girasol, de colza)",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-oliwa",
+      "status": "published",
+      "order": 80,
+      "lemma": "oliwa",
+      "translation": "el aceite de oliva",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-ocet",
+      "status": "published",
+      "order": 90,
+      "lemma": "ocet",
+      "translation": "el vinagre",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-smietana",
+      "status": "published",
+      "order": 100,
+      "lemma": "śmietana",
+      "translation": "la nata agria",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-twarog",
+      "status": "published",
+      "order": 110,
+      "lemma": "twaróg",
+      "translation": "el queso fresco polaco",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-cebula",
+      "status": "published",
+      "order": 120,
+      "lemma": "cebula",
+      "translation": "la cebolla",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-czosnek",
+      "status": "published",
+      "order": 130,
+      "lemma": "czosnek",
+      "translation": "el ajo",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-marchewka",
+      "status": "published",
+      "order": 140,
+      "lemma": "marchewka",
+      "translation": "la zanahoria",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-ogorek",
+      "status": "published",
+      "order": 150,
+      "lemma": "ogórek",
+      "translation": "el pepino",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-pomidor",
+      "status": "published",
+      "order": 160,
+      "lemma": "pomidor",
+      "translation": "el tomate",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-papryka",
+      "status": "published",
+      "order": 170,
+      "lemma": "papryka",
+      "translation": "el pimiento; el pimentón",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-buraki",
+      "status": "published",
+      "order": 180,
+      "lemma": "buraki",
+      "translation": "la remolacha",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "note": "Singular: burak."
+    },
+    {
+      "id": "pl-es-jablko",
+      "status": "published",
+      "order": 190,
+      "lemma": "jabłko",
+      "translation": "la manzana",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-truskawka",
+      "status": "published",
+      "order": 200,
+      "lemma": "truskawka",
+      "translation": "la fresa",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-kroic",
+      "status": "published",
+      "order": 210,
+      "lemma": "kroić",
+      "translation": "cortar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: pokroić."
+    },
+    {
+      "id": "pl-es-obierac",
+      "status": "published",
+      "order": 220,
+      "lemma": "obierać",
+      "translation": "pelar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: obrać."
+    },
+    {
+      "id": "pl-es-smazyc",
+      "status": "published",
+      "order": 230,
+      "lemma": "smażyć",
+      "translation": "freír",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: usmażyć."
+    },
+    {
+      "id": "pl-es-kitchen-piec",
+      "status": "published",
+      "order": 240,
+      "lemma": "piec",
+      "translation": "hornear, asar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: upiec."
+    },
+    {
+      "id": "pl-es-dodawac",
+      "status": "published",
+      "order": 250,
+      "lemma": "dodawać",
+      "translation": "añadir",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: dodać."
+    },
+    {
+      "id": "pl-es-mieszac",
+      "status": "published",
+      "order": 260,
+      "lemma": "mieszać",
+      "translation": "mezclar, remover",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: wymieszać."
+    },
+    {
+      "id": "pl-es-probowac",
+      "status": "published",
+      "order": 270,
+      "lemma": "próbować",
+      "translation": "probar; intentar",
+      "levelId": "a2",
+      "partOfSpeech": "verb",
+      "note": "Perfectivo: spróbować."
+    },
+    {
+      "id": "pl-es-swiezy",
+      "status": "published",
+      "order": 280,
+      "lemma": "świeży",
+      "translation": "fresco",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    }
+  ]
+}

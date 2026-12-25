@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "emotions",
+  "languageId": "es",
+  "status": "published",
+  "order": 320,
+  "instructionLanguage": "pl",
+  "title": "Emocje i charakter",
+  "description": "Jak się czujesz i jacy są inni.",
+  "items": [
+    {
+      "id": "es-alegre",
+      "status": "published",
+      "order": 10,
+      "lemma": "alegre",
+      "translation": "wesoły, radosny",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-nervioso-nerviosa",
+      "status": "published",
+      "order": 20,
+      "lemma": "nervioso / nerviosa",
+      "translation": "zdenerwowany / zdenerwowana",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-preocupado-preocupada",
+      "status": "published",
+      "order": 30,
+      "lemma": "preocupado / preocupada",
+      "translation": "zmartwiony / zmartwiona",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-enfadado-enfadada",
+      "status": "published",
+      "order": 40,
+      "lemma": "enfadado / enfadada",
+      "translation": "zły / zła, rozgniewany",
+      "levelId": "a2",
+      "partOfSpeech": "adjective",
+      "note": "Z estar: Estoy enfadado contigo."
+    },
+    {
+      "id": "es-sorprendido-sorprendida",
+      "status": "published",
+      "order": 50,
+      "lemma": "sorprendido / sorprendida",
+      "translation": "zaskoczony / zaskoczona",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-orgulloso-orgullosa",
+      "status": "published",
+      "order": 60,
+      "lemma": "orgulloso / orgullosa",
+      "translation": "dumny / dumna",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-avergonzado-avergonzada",
+      "status": "published",
+      "order": 70,
+      "lemma": "avergonzado / avergonzada",
+      "translation": "zawstydzony / zawstydzona",
+      "levelId": "a2",
+      "partOfSpeech": "adjective",
+      "note": "Nie „embarazada”: to znaczy „w ciąży”."
+    },
+    {
+      "id": "es-tranquilo-tranquila",
+      "status": "published",
+      "order": 80,
+      "lemma": "tranquilo / tranquila",
+      "translation": "spokojny / spokojna",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-simpatico-simpatica",
+      "status": "published",
+      "order": 90,
+      "lemma": "simpático / simpática",
+      "translation": "sympatyczny / sympatyczna",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-timido-timida",
+      "status": "published",
+      "order": 100,
+      "lemma": "tímido / tímida",
+      "translation": "nieśmiały / nieśmiała",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-amable",
+      "status": "published",
+      "order": 110,
+      "lemma": "amable",
+      "translation": "uprzejmy, miły",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-generoso-generosa",
+      "status": "published",
+      "order": 120,
+      "lemma": "generoso / generosa",
+      "translation": "hojny / hojna",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-sincero-sincera",
+      "status": "published",
+      "order": 130,
+      "lemma": "sincero / sincera",
+      "translation": "szczery / szczera",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-perezoso-perezosa",
+      "status": "published",
+      "order": 140,
+      "lemma": "perezoso / perezosa",
+      "translation": "leniwy / leniwa",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-trabajador-trabajadora",
+      "status": "published",
+      "order": 150,
+      "lemma": "trabajador / trabajadora",
+      "translation": "pracowity / pracowita",
+      "levelId": "a2",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "es-alegria",
+      "status": "published",
+      "order": 160,
+      "lemma": "la alegría",
+      "translation": "radość",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-miedo",
+      "status": "published",
+      "order": 170,
+      "lemma": "el miedo",
+      "translation": "strach",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "es-verguenza",
+      "status": "published",
+      "order": 180,
+      "lemma": "la vergüenza",
+      "translation": "wstyd",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-confianza",
+      "status": "published",
+      "order": 190,
+      "lemma": "la confianza",
+      "translation": "zaufanie",
+      "levelId": "a2",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "es-tener-miedo-de",
+      "status": "published",
+      "order": 200,
+      "lemma": "tener miedo de",
+      "translation": "bać się czegoś",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-tener-ganas-de",
+      "status": "published",
+      "order": 210,
+      "lemma": "tener ganas de",
+      "translation": "mieć ochotę na",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-echar-de-menos",
+      "status": "published",
+      "order": 220,
+      "lemma": "echar de menos",
+      "translation": "tęsknić za",
+      "levelId": "a2",
+      "partOfSpeech": "phrase",
+      "note": "Te echo de menos: tęsknię za tobą."
+    },
+    {
+      "id": "es-llevarse-bien",
+      "status": "published",
+      "order": 230,
+      "lemma": "llevarse bien",
+      "translation": "dobrze się dogadywać",
+      "levelId": "a2",
+      "partOfSpeech": "phrase",
+      "note": "Me llevo bien con mi hermana."
+    },
+    {
+      "id": "es-ponerse-nervioso",
+      "status": "published",
+      "order": 240,
+      "lemma": "ponerse nervioso",
+      "translation": "zdenerwować się",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-reir",
+      "status": "published",
+      "order": 250,
+      "lemma": "reír",
+      "translation": "śmiać się",
+      "levelId": "a2",
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "es-llorar",
+      "status": "published",
+      "order": 260,
+      "lemma": "llorar",
+      "translation": "płakać",
+      "levelId": "a2",
+      "partOfSpeech": "verb"
+    }
+  ]
+}

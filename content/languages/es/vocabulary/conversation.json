@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "id": "conversation",
+  "languageId": "es",
+  "status": "published",
+  "order": 380,
+  "instructionLanguage": "pl",
+  "title": "Rozmowa bez zacięcia",
+  "description": "Słowa łączące zdania, opinie i reakcje.",
+  "items": [
+    {
+      "id": "es-ademas",
+      "status": "published",
+      "order": 10,
+      "lemma": "además",
+      "translation": "poza tym, ponadto",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-sin-embargo",
+      "status": "published",
+      "order": 20,
+      "lemma": "sin embargo",
+      "translation": "jednak",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-por-eso",
+      "status": "published",
+      "order": 30,
+      "lemma": "por eso",
+      "translation": "dlatego",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-entonces",
+      "status": "published",
+      "order": 40,
+      "lemma": "entonces",
+      "translation": "więc; wtedy",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-aunque",
+      "status": "published",
+      "order": 50,
+      "lemma": "aunque",
+      "translation": "chociaż",
+      "levelId": "a2",
+      "partOfSpeech": "conjunction"
+    },
+    {
+      "id": "es-porque",
+      "status": "published",
+      "order": 60,
+      "lemma": "porque",
+      "translation": "ponieważ",
+      "levelId": "a2",
+      "partOfSpeech": "conjunction"
+    },
+    {
+      "id": "es-mientras",
+      "status": "published",
+      "order": 70,
+      "lemma": "mientras",
+      "translation": "podczas gdy",
+      "levelId": "a2",
+      "partOfSpeech": "conjunction"
+    },
+    {
+      "id": "es-conversation-primero",
+      "status": "published",
+      "order": 80,
+      "lemma": "primero",
+      "translation": "najpierw",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-despues",
+      "status": "published",
+      "order": 90,
+      "lemma": "después",
+      "translation": "potem",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-al-final",
+      "status": "published",
+      "order": 100,
+      "lemma": "al final",
+      "translation": "w końcu, na końcu",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-por-un-lado",
+      "status": "published",
+      "order": 110,
+      "lemma": "por un lado",
+      "translation": "z jednej strony",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-por-otro-lado",
+      "status": "published",
+      "order": 120,
+      "lemma": "por otro lado",
+      "translation": "z drugiej strony",
+      "levelId": "a2",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "id": "es-es-decir",
+      "status": "published",
+      "order": 130,
+      "lemma": "es decir",
+      "translation": "to znaczy, czyli",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-o-sea",
+      "status": "published",
+      "order": 140,
+      "lemma": "o sea",
+      "translation": "czyli (potocznie)",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-en-mi-opinion",
+      "status": "published",
+      "order": 150,
+      "lemma": "en mi opinión",
+      "translation": "moim zdaniem",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-creo-que-si",
+      "status": "published",
+      "order": 160,
+      "lemma": "creo que sí",
+      "translation": "myślę, że tak",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-depende",
+      "status": "published",
+      "order": 170,
+      "lemma": "depende",
+      "translation": "to zależy",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-tienes-razon",
+      "status": "published",
+      "order": 180,
+      "lemma": "tienes razón",
+      "translation": "masz rację",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-no-estoy-de-acuerdo",
+      "status": "published",
+      "order": 190,
+      "lemma": "no estoy de acuerdo",
+      "translation": "nie zgadzam się",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-que-bien",
+      "status": "published",
+      "order": 200,
+      "lemma": "¡Qué bien!",
+      "translation": "Jak dobrze! Świetnie!",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-que-pena",
+      "status": "published",
+      "order": 210,
+      "lemma": "¡Qué pena!",
+      "translation": "Jaka szkoda!",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-en-serio",
+      "status": "published",
+      "order": 220,
+      "lemma": "¿En serio?",
+      "translation": "Naprawdę? Poważnie?",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-no-pasa-nada",
+      "status": "published",
+      "order": 230,
+      "lemma": "no pasa nada",
+      "translation": "nic się nie stało",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-vale",
+      "status": "published",
+      "order": 240,
+      "lemma": "vale",
+      "translation": "okej, dobrze",
+      "levelId": "a2",
+      "partOfSpeech": "phrase",
+      "note": "Bardzo częste w Hiszpanii."
+    },
+    {
+      "id": "es-a-lo-mejor",
+      "status": "published",
+      "order": 250,
+      "lemma": "a lo mejor",
+      "translation": "być może",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-que-significa",
+      "status": "published",
+      "order": 260,
+      "lemma": "¿Qué significa…?",
+      "translation": "Co znaczy…?",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-como-se-dice",
+      "status": "published",
+      "order": 270,
+      "lemma": "¿Cómo se dice…?",
+      "translation": "Jak się mówi…?",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "es-mas-despacio-por-favor",
+      "status": "published",
+      "order": 280,
+      "lemma": "más despacio, por favor",
+      "translation": "wolniej, proszę",
+      "levelId": "a2",
+      "partOfSpeech": "phrase"
+    }
+  ]
+}

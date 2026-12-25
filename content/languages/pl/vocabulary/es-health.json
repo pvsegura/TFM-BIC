@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "id": "es-health",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1170,
+  "instructionLanguage": "es",
+  "title": "La salud y la farmacia",
+  "description": "Explicar qué te pasa y entender al médico.",
+  "items": [
+    {
+      "id": "pl-es-zdrowie",
+      "status": "published",
+      "order": 10,
+      "lemma": "zdrowie",
+      "translation": "la salud",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "note": "Na zdrowie!: ¡salud!"
+    },
+    {
+      "id": "pl-es-chory",
+      "status": "published",
+      "order": 20,
+      "lemma": "chory",
+      "translation": "enfermo",
+      "levelId": "a1",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "pl-es-zdrowy",
+      "status": "published",
+      "order": 30,
+      "lemma": "zdrowy",
+      "translation": "sano",
+      "levelId": "a1",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "pl-es-choroba",
+      "status": "published",
+      "order": 40,
+      "lemma": "choroba",
+      "translation": "la enfermedad",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-bol",
+      "status": "published",
+      "order": 50,
+      "lemma": "ból",
+      "translation": "el dolor",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-boli-mnie",
+      "status": "published",
+      "order": 60,
+      "lemma": "boli mnie",
+      "translation": "me duele",
+      "levelId": "a1",
+      "partOfSpeech": "phrase",
+      "note": "Boli mnie głowa: me duele la cabeza."
+    },
+    {
+      "id": "pl-es-bola-mnie",
+      "status": "published",
+      "order": 70,
+      "lemma": "bolą mnie",
+      "translation": "me duelen",
+      "levelId": "a1",
+      "partOfSpeech": "phrase",
+      "note": "Bolą mnie nogi: me duelen las piernas."
+    },
+    {
+      "id": "pl-es-goraczka",
+      "status": "published",
+      "order": 80,
+      "lemma": "gorączka",
+      "translation": "la fiebre",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-kaszel",
+      "status": "published",
+      "order": 90,
+      "lemma": "kaszel",
+      "translation": "la tos",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-katar",
+      "status": "published",
+      "order": 100,
+      "lemma": "katar",
+      "translation": "el resfriado, los mocos",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-przeziebienie",
+      "status": "published",
+      "order": 110,
+      "lemma": "przeziębienie",
+      "translation": "el catarro, el resfriado",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-grypa",
+      "status": "published",
+      "order": 120,
+      "lemma": "grypa",
+      "translation": "la gripe",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-lek",
+      "status": "published",
+      "order": 130,
+      "lemma": "lek",
+      "translation": "el medicamento",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-tabletka",
+      "status": "published",
+      "order": 140,
+      "lemma": "tabletka",
+      "translation": "la pastilla",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-syrop",
+      "status": "published",
+      "order": 150,
+      "lemma": "syrop",
+      "translation": "el jarabe",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "pl-es-recepta",
+      "status": "published",
+      "order": 160,
+      "lemma": "recepta",
+      "translation": "la receta médica",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-wizyta",
+      "status": "published",
+      "order": 170,
+      "lemma": "wizyta",
+      "translation": "la consulta, la visita",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "pl-es-badanie",
+      "status": "published",
+      "order": 180,
+      "lemma": "badanie",
+      "translation": "la prueba, el examen médico",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-pogotowie",
+      "status": "published",
+      "order": 190,
+      "lemma": "pogotowie",
+      "translation": "la ambulancia, las urgencias",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-ubezpieczenie",
+      "status": "published",
+      "order": 200,
+      "lemma": "ubezpieczenie",
+      "translation": "el seguro",
+      "levelId": "a1",
+      "partOfSpeech": "noun",
+      "gender": "neuter"
+    },
+    {
+      "id": "pl-es-zle-sie-czuje",
+      "status": "published",
+      "order": 210,
+      "lemma": "źle się czuję",
+      "translation": "me siento mal",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-prosze-odpoczywac",
+      "status": "published",
+      "order": 220,
+      "lemma": "proszę odpoczywać",
+      "translation": "descanse, por favor",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "pl-es-na-recepte",
+      "status": "published",
+      "order": 230,
+      "lemma": "na receptę",
+      "translation": "con receta",
+      "levelId": "a1",
+      "partOfSpeech": "phrase"
+    }
+  ]
+}
