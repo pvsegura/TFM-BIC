@@ -84,7 +84,6 @@ export const marketing = {
     },
     cta: "Zacznij darmowe wyzwanie 7 dni",
     restart: "Rozwiąż test od nowa",
-    homeTitle: "Sprawdź, ile rozumiesz ze słuchu.",
     homeLead: "Darmowy test: 4 rozmowy, 40 pytań po polsku, orientacyjny poziom. Bez konta.",
     homeCta: "Rozwiąż test słuchu",
   },
@@ -114,16 +113,19 @@ export const marketing = {
     ],
     all: "Zobacz wszystkie poradniki",
     allTo: "/poradnik",
+    blog: "Czytaj blog",
+    blogTo: "/blog",
   },
   home: {
     metaTitle: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     metaDescription:
-      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, kurs A1 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
+      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, poziomy A1 i A2 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
     eyebrow: "Hiszpański dla Polaków",
     title: "Od myślenia po polsku do mówienia po hiszpańsku",
     lead: "Verbysia to kurs hiszpańskiego online przygotowany od początku z myślą o Polakach. Uczysz się sam, we własnym tempie, z wyjaśnieniami po polsku — bez lektora i bez grafiku zajęć.",
     primaryCta: "Zacznij darmowe wyzwanie 7 dni",
     secondaryCta: "Poznaj metodę PUENTE",
+    heroImageAlt: "Dwoje znajomych na spacerze wśród palm w parku w Walencji",
     trust: "Bez karty płatniczej · Wyjaśnienia po polsku · Nauka w Twoim tempie",
     whyTitle: "Dlaczego kurs tylko dla Polaków?",
     whyLead:
@@ -145,41 +147,8 @@ export const marketing = {
     phasesTitle: "Sześć kroków metody PUENTE",
     phasesLead:
       "Każda lekcja prowadzi Cię tą samą drogą — od pierwszego kontaktu z językiem do samodzielnej wypowiedzi.",
-    howTitle: "Jak to działa",
-    howSteps: [
-      { title: "Załóż darmowe konto", body: "Wystarczy e-mail i hasło. Bez karty płatniczej." },
-      {
-        title: "Przejdź wyzwanie 7 dni",
-        body: "Codziennie około 20–30 minut: lekcja, ćwiczenia, powtórka i mała misja.",
-      },
-      {
-        title: "Powtarzaj z trenerem pamięci",
-        body: "System sam przypomina Ci słowa wtedy, gdy zaczynasz je zapominać.",
-      },
-      {
-        title: "Kontynuuj kurs A1",
-        body: "Rozwijasz każdy temat z wyzwania i budujesz coraz dłuższe zdania.",
-      },
-    ],
-    challengeTitle: "Darmowe wyzwanie: 7 dni, żeby zacząć mówić po hiszpańsku",
-    challengeBody:
-      "W tydzień poznasz podstawy, z których zbudujesz pierwsze rozmowy: powitania, ser i estar, pytania, zamawianie w kawiarni i mówienie o sobie. Na koniec przeprowadzisz prostą, prowadzoną rozmowę. Nie obiecujemy płynności w tydzień — obiecujemy dobry start.",
-    challengeCta: "Zobacz program wyzwania",
-    coursesTitle: "Kursy",
-    exampleTitle: "Tak wygląda ćwiczenie",
-    exampleQuestion: "Jak powiesz: Jestem zmęczony?",
-    exampleOptions: ["Soy cansado.", "Estoy cansado.", "Tengo cansado."],
-    exampleAnswer: "Estoy cansado — zmęczenie to stan w tej chwili, więc używamy estar.",
-    exampleReveal: "Pokaż odpowiedź",
-    pricingTitle: "Zacznij za darmo, zdecyduj później",
-    pricingBody:
-      "Wyzwanie 7 dni i pierwsze materiały są bezpłatne. Kurs A1 i plan Premium opisujemy przejrzyście w cenniku.",
-    pricingCta: "Zobacz cennik",
     finalTitle: "Pierwsze hiszpańskie zdanie powiesz jeszcze dziś",
     finalCta: "Załóż darmowe konto",
-    heroPricesLabel: "Ceny",
-    heroPriceA1: "Kurs A1",
-    heroPricePremium: "Premium",
     useTitle: "Korzystaj tylko z tego, czego potrzebujesz.",
     useLead: "Każdy element działa samodzielnie. Bez rocznych zobowiązań.",
     useCards: [
@@ -233,8 +202,8 @@ export const marketing = {
     demoScore: (score: number, total: number) => `Wynik: ${String(score)} z ${String(total)}.`,
     demoCta: "Kontynuuj w darmowym wyzwaniu",
     demoRestart: "Zacznij od nowa",
-    programTitle: "Program kursu A1.",
-    programCta: "Zobacz kurs A1",
+    programTitle: "Poziomy i program kursu A1.",
+    faqCta: "Wszystkie pytania",
   },
   phases: [
     {
@@ -312,6 +281,8 @@ export const marketing = {
     nameNote: "Nazwa „Metoda PUENTE” jest nazwą roboczą.",
   },
   challenge: {
+    /** Where this course's 7-day challenge starts. */
+    path: "/wyzwanie-7-dni",
     metaTitle: "Darmowe wyzwanie 7 dni — hiszpański od zera | Verbysia",
     metaDescription:
       "Darmowy, 7-dniowy program dla początkujących: powitania, ser i estar, pytania, kawiarnia, mówienie o sobie, słuchanie i pierwsza rozmowa. Wyjaśnienia po polsku.",
@@ -453,7 +424,7 @@ export const marketing = {
     comingSoon: "Wkrótce",
     comingSoonBody: "W przygotowaniu — nie można go jeszcze kupić.",
     premiumFeatures: [
-      "wszystkie dostępne kursy (dziś A1, kolejne poziomy po ich publikacji)",
+      "wszystkie dostępne poziomy hiszpańskiego (dziś A1 i A2, kolejne po publikacji)",
       "pełny trener pamięci",
       "wszystkie ćwiczenia i nagrania",
       "statystyki i plan powtórek",
@@ -476,6 +447,10 @@ export const marketing = {
       {
         q: "Czy muszę znać jakikolwiek hiszpański?",
         a: "Nie. Wyzwanie 7 dni i kurs A1 zaczynają od zera, a wszystkie wyjaśnienia są po polsku.",
+      },
+      {
+        q: "Jakie poziomy są już dostępne?",
+        a: "A1 i A2, każdy z 12 jednostkami. B1 i B2 są w przygotowaniu i do czasu publikacji ich nie sprzedajemy. W aplikacji znajdziesz też tematy gramatyczne wyjaśnione po polsku, tematyczne listy słówek i odmianę 400 czasowników.",
       },
       {
         q: "Czy po 7 dniach będę mówić płynnie?",

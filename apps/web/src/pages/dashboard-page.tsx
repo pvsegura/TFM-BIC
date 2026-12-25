@@ -53,7 +53,7 @@ export function DashboardPage() {
       </div>
 
       <p className="mt-6 flex flex-wrap gap-x-5 gap-y-1">
-        <Link to="/wyzwanie-7-dni" className="underline underline-offset-2">
+        <Link to={m.marketing.challenge.path} className="underline underline-offset-2">
           {t.goChallenge}
         </Link>
         <Link to={learnPath("/lessons")} className="underline underline-offset-2">

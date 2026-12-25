@@ -45,6 +45,37 @@ const file = (guides: unknown[]) => ({
 });
 const accepts = (guides: unknown[]) => guideFileSchema.safeParse(file(guides)).success;
 
+const { mistakes: _mistakes, ...withoutMistakes } = guide("a", "b");
+const article = {
+  ...withoutMistakes,
+  published: "2026-01-30",
+  image: { name: "photo", alt: "A photo" },
+};
+const blog = (first: unknown) => {
+  const base = file([first, { ...article, slug: "b", related: ["a"] }]);
+  return guideFileSchema.safeParse({
+    ...base,
+    kind: "blog",
+    labels: { ...base.labels, published: "p" },
+  }).success;
+};
+
+describe("a blog file", () => {
+  it("needs a date and a picture in each article, not mistakes", () => {
+    expect(blog(article)).toBe(true);
+    expect(blog({ ...article, image: undefined })).toBe(false);
+    expect(blog({ ...article, published: undefined })).toBe(false);
+  });
+
+  it("needs a label for every part its articles show", () => {
+    expect(blog({ ...article, links: [{ to: "/x", label: "X" }] })).toBe(false);
+  });
+
+  it("does not excuse a guide from its mistakes", () => {
+    expect(guideFileSchema.safeParse(file([article, guide("b", "a")])).success).toBe(false);
+  });
+});
+
 describe("guideFileSchema", () => {
   it("accepts guides that point at each other", () => {
     expect(accepts([guide("one", "two"), guide("two", "one")])).toBe(true);

@@ -62,6 +62,12 @@ function courseSchema(
   };
 }
 
+const isArticle = (page: SeoPage): boolean =>
+  page.schema === "article" || page.schema === "blog-post";
+
+/** The picture of a page's link previews (1200×630). */
+const previewImage = (page: SeoPage): string => page.image ?? OG_IMAGES[page.language];
+
 function structuredData(page: SeoPage): unknown[] {
   const items: unknown[] = [];
   if (page.schema === "home") {
@@ -97,16 +103,17 @@ function structuredData(page: SeoPage): unknown[] {
         inLanguage: "es",
       }),
     );
-  } else if (page.schema === "article") {
+  } else if (isArticle(page)) {
     items.push({
       "@context": "https://schema.org",
-      "@type": "Article",
+      "@type": page.schema === "blog-post" ? "BlogPosting" : "Article",
       headline: page.title.replace(/ \| [^|]*$/, ""),
       description: page.description,
       mainEntityOfPage: absolute(page.path),
-      image: absolute(OG_IMAGES[page.language]),
+      image: absolute(previewImage(page)),
       inLanguage: page.language,
       isAccessibleForFree: true,
+      ...(page.published ? { datePublished: page.published } : {}),
       ...(page.updated ? { dateModified: page.updated } : {}),
       author: ORGANIZATION,
       publisher: ORGANIZATION,
@@ -159,15 +166,18 @@ export function seoHeadTags(page: SeoPage): string {
     ...alternates.map(
       ([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${absolute(path)}" />`,
     ),
-    `<meta property="og:type" content="${page.schema === "article" ? "article" : "website"}" />`,
+    `<meta property="og:type" content="${isArticle(page) ? "article" : "website"}" />`,
     `<meta property="og:site_name" content="${SITE_NAME}" />`,
     `<meta property="og:locale" content="${OG_LOCALES[page.language]}" />`,
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:title" content="${escapeHtml(page.title)}" />`,
     `<meta property="og:description" content="${escapeHtml(page.description)}" />`,
-    `<meta property="og:image" content="${absolute(OG_IMAGES[page.language])}" />`,
+    `<meta property="og:image" content="${absolute(previewImage(page))}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
+    ...(page.published
+      ? [`<meta property="article:published_time" content="${page.published}" />`]
+      : []),
     `<meta name="twitter:card" content="summary_large_image" />`,
     ...structuredData(page).map(jsonLd),
   ];
@@ -207,15 +217,17 @@ export function shellForPage(shell: string, page: SeoPage, content = ""): string
   return html.replace(EMPTY_ROOT, () => `<div id="root">${content}</div>`);
 }
 
-/** The guides (content/guides), as the web build described them, as indexable pages. */
+/** The guides and blog articles (content/guides, content/blog), as the web build described them, as indexable pages. */
 export function guideSeoPages(guides: PrerenderedSite["guides"]): SeoPage[] {
-  return guides.map(({ language, parent, ...guide }) => {
+  return guides.map(({ language, parent, published, image, blog, ...guide }) => {
     if (!(language in MARKET_HOME)) throw new Error(`No market for the guide ${guide.path}.`);
     return {
       ...guide,
       language: language as SeoLanguage,
       ...(parent ? { parent } : {}),
-      schema: parent ? "article" : "none",
+      ...(published ? { published } : {}),
+      ...(image ? { image } : {}),
+      schema: parent ? (blog ? "blog-post" : "article") : "none",
       sitemap: { priority: 0.8, changefreq: "monthly" },
     };
   });
@@ -269,7 +281,7 @@ export function buildLlmsTxt(pages: readonly SeoPage[] = SEO_PAGES): string {
     [
       `# ${SITE_NAME}`,
       `> ${pages.find((page) => page.path === "/")?.description ?? SITE_NAME}`,
-      "Online courses for self-study, without live teachers. The guides are free and need no account.",
+      "Online courses for self-study, without live teachers. The guides and the blog are free and need no account.",
       ...markets,
       `## Optional\n\n${optional.map(link).join("\n")}`,
     ].join("\n\n") + "\n"

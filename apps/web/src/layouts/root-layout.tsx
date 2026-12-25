@@ -1,7 +1,7 @@
 import { Button } from "@verbysia/ui";
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { Outlet, useLocation, useMatches } from "react-router";
-import { Link } from "../components/app-link.js";
+import { Link, NavLink } from "../components/app-link.js";
 
 import { ContactButtons, FloatingWhatsApp } from "../components/contact-links.js";
 import { CourseBadge } from "../components/course-badge.js";
@@ -19,6 +19,20 @@ const NAV_LIST_ID = "primary-nav-links";
 
 const supportsViewTransitions =
   typeof document !== "undefined" && "startViewTransition" in document;
+
+/** A menu link; the page being read (and the pages under it) is underlined in the accent colour. */
+function MenuLink({ to, children }: { to: string; children: ReactNode }) {
+  return (
+    <NavLink
+      to={to}
+      className={({ isActive }) =>
+        `text-sm decoration-accent decoration-2 underline-offset-[6px] hover:underline ${isActive ? "font-bold underline" : ""}`
+      }
+    >
+      {children}
+    </NavLink>
+  );
+}
 
 /** A route opts out of the centred column (the public homepage, M20A) with `handle: { fullBleed: true }`. */
 /** The course chooser (/) belongs to no course: `handle: { courseless: true }` hides the course menus. */
@@ -129,30 +143,22 @@ export function RootLayout() {
                 <>
                   {(courseless ? [] : t.signedInLinks).map((link) => (
                     <li key={link.to}>
-                      <Link to={link.to} className="text-sm hover:underline">
-                        {link.label}
-                      </Link>
+                      <MenuLink to={link.to}>{link.label}</MenuLink>
                     </li>
                   ))}
                   {currentUser.role === "TEACHER" ? (
                     <li>
-                      <Link to="/teacher" className="text-sm hover:underline">
-                        {t.teaching}
-                      </Link>
+                      <MenuLink to="/teacher">{t.teaching}</MenuLink>
                     </li>
                   ) : null}
                   {currentUser.role === "ADMIN" ? (
                     <li>
-                      <Link to="/admin" className="text-sm hover:underline">
-                        {t.admin}
-                      </Link>
+                      <MenuLink to="/admin">{t.admin}</MenuLink>
                     </li>
                   ) : null}
                   {/* Account items sit apart from the learning links on wide screens. */}
                   <li className="xl:border-l xl:border-primary/20 xl:pl-4 dark:xl:border-surface/20">
-                    <Link to="/profile" className="text-sm hover:underline">
-                      {t.profile}
-                    </Link>
+                    <MenuLink to="/profile">{t.profile}</MenuLink>
                   </li>
                   <li
                     className="max-w-[16rem] truncate text-sm text-primary/70 xl:max-w-[11rem] dark:text-surface/70"
@@ -174,18 +180,17 @@ export function RootLayout() {
                 <>
                   {(courseless ? [] : t.publicLinks).map((link) => (
                     <li key={link.to}>
-                      <Link to={link.to} className="text-sm hover:underline">
-                        {link.label}
-                      </Link>
+                      <MenuLink to={link.to}>{link.label}</MenuLink>
                     </li>
                   ))}
                   <li>
-                    <Link to="/login" className="text-sm hover:underline">
-                      {t.login}
-                    </Link>
+                    <MenuLink to="/login">{t.login}</MenuLink>
                   </li>
                   <li>
-                    <Link to="/register" className="text-sm hover:underline">
+                    <Link
+                      to="/register"
+                      className="inline-flex rounded-full bg-accent px-4 py-2 text-sm font-bold whitespace-nowrap text-primary hover:brightness-95"
+                    >
                       {t.register}
                     </Link>
                   </li>

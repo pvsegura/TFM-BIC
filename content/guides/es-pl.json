@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "courseId": "es-pl",
   "basePath": "/poradnik",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "index": {
     "metaTitle": "Gramatyka hiszpańska po polsku — poradnik | Verbysia",
     "metaDescription": "Gramatyka hiszpańska po polsku: ser czy estar, odmiana czasowników, rodzajniki, gustar, liczby i wymowa. Tabele, przykłady i typowe błędy.",
@@ -118,7 +118,10 @@
               "text": "Los lunes como en casa.",
               "translation": "W poniedziałki jem w domu."
             },
-            { "text": "Mañana trabajo.", "translation": "Jutro pracuję." }
+            {
+              "text": "Mañana trabajo.",
+              "translation": "Jutro pracuję."
+            }
           ]
         }
       ],
@@ -601,6 +604,127 @@
         }
       ],
       "related": ["wymowa-hiszpanska", "liczby-po-hiszpansku", "ser-czy-estar"]
+    },
+    {
+      "slug": "por-czy-para",
+      "topicId": "es-ref-por-para",
+      "breadcrumb": "Por czy para",
+      "metaTitle": "Por czy para? Różnica z przykładami po polsku | Verbysia",
+      "metaDescription": "Kiedy używać por, a kiedy para? Prosta zasada, tabela użyć, przykłady z tłumaczeniem i błędy, które najczęściej popełniają Polacy.",
+      "title": "Por czy para? Prosta zasada i przykłady",
+      "intro": [
+        "Para patrzy do przodu: wskazuje cel, odbiorcę lub termin. Por patrzy wstecz lub dookoła: wskazuje przyczynę, wymianę, drogę i środek. Dlatego un regalo para ti to prezent dla ciebie, a lo hago por ti znaczy: robię to ze względu na ciebie."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Gracias para todo.",
+          "right": "Gracias por todo.",
+          "why": "Dziękujemy z jakiegoś powodu, więc por."
+        },
+        {
+          "wrong": "Trabajo por ganar dinero.",
+          "right": "Trabajo para ganar dinero.",
+          "why": "„Żeby” z bezokolicznikiem to cel: para."
+        },
+        {
+          "wrong": "Los deberes son por el lunes.",
+          "right": "Los deberes son para el lunes.",
+          "why": "Termin zawsze z para."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak najprościej zapamiętać różnicę?",
+          "answer": "Zapytaj „po co?” lub „dla kogo?”: jeśli to pasuje, wybierz para. Jeśli pasuje „dlaczego?”, „za ile?” albo „którędy?”, wybierz por."
+        },
+        {
+          "question": "Czy por favor i para siempre to wyjątki?",
+          "answer": "To utarte wyrażenia. Najlepiej uczyć się ich w całości, bez analizowania przyimka."
+        }
+      ],
+      "related": ["podstawowe-zwroty-po-hiszpansku", "ser-czy-estar", "hay-czy-esta"]
+    },
+    {
+      "slug": "czasy-przeszle-hiszpanski",
+      "topicId": "es-ref-past-tenses-choice",
+      "breadcrumb": "Czasy przeszłe",
+      "metaTitle": "Czasy przeszłe w hiszpańskim: który wybrać? | Verbysia",
+      "metaDescription": "Pretérito perfecto, indefinido czy imperfecto? Różnice między czasami przeszłymi w hiszpańskim po polsku: tabela, przykłady i typowe błędy.",
+      "title": "Czasy przeszłe w hiszpańskim: który wybrać?",
+      "intro": [
+        "Opis i zwyczaj w przeszłości to imperfecto (vivía), wydarzenie w zamkniętym okresie to indefinido (viví), a wydarzenie w okresie, który jeszcze trwa, to perfecto (he vivido). Polski ma jeden czas przeszły i dwa aspekty, dlatego nie wystarczy tłumaczyć słowo w słowo."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ayer he ido al cine.",
+          "right": "Ayer fui al cine.",
+          "why": "Ayer to okres zamknięty: indefinido."
+        },
+        {
+          "wrong": "Cuando era niño, viví en Gdańsk y jugué mucho.",
+          "right": "Cuando era niño, vivía en Gdańsk y jugaba mucho.",
+          "why": "Opis dzieciństwa i zwyczaje: imperfecto."
+        },
+        {
+          "wrong": "Vivía allí dos años.",
+          "right": "Viví allí dos años.",
+          "why": "Podany czas trwania zamyka okres, choć po polsku mówimy „mieszkałem”."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy imperfecto to polski czas niedokonany?",
+          "answer": "Często, ale nie zawsze. „Mieszkałem tam dwa lata” jest niedokonane, a po hiszpańsku powiesz viví, bo okres jest zamknięty."
+        },
+        {
+          "question": "Czy w Ameryce Łacińskiej używa się pretérito perfecto?",
+          "answer": "Rzadziej niż w Hiszpanii. Tam, gdzie w Madrycie usłyszysz hoy he comido tarde, w wielu krajach Ameryki usłyszysz hoy comí tarde. Obie wersje będą zrozumiane."
+        }
+      ],
+      "related": [
+        "czas-terazniejszy-hiszpanski",
+        "czasowniki-nieregularne-hiszpanski",
+        "por-czy-para"
+      ]
+    },
+    {
+      "slug": "subjuntivo-kiedy-uzywac",
+      "topicId": "es-ref-subjunctive-uses",
+      "breadcrumb": "Subjuntivo",
+      "metaTitle": "Subjuntivo: kiedy używać? Wyjaśnienie po polsku | Verbysia",
+      "metaDescription": "Subjuntivo po polsku: kiedy go używać, czym różni się od indicativo i dlaczego polskie „żeby” pomaga. Tabela, przykłady i typowe błędy.",
+      "title": "Subjuntivo: kiedy go używać",
+      "intro": [
+        "Subjuntivo pojawia się, gdy coś jest życzeniem, oceną, wątpliwością albo przyszłością, która dopiero nastąpi. Polakom pomaga prosta wskazówka: tam, gdzie mówimy „żeby”, hiszpański prawie zawsze ma subjuntivo: quiero que vengas."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quiero que vienes.",
+          "right": "Quiero que vengas.",
+          "why": "Życzenie wobec innej osoby: subjuntivo."
+        },
+        {
+          "wrong": "Cuando llegarás, llámame.",
+          "right": "Cuando llegues, llámame.",
+          "why": "Po cuando o przyszłości nie ma futuro."
+        },
+        {
+          "wrong": "Creo que tenga razón.",
+          "right": "Creo que tiene razón.",
+          "why": "Creo que stwierdza, więc indicativo. Subjuntivo wchodzi po przeczeniu."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy bez subjuntivo można się dogadać?",
+          "answer": "Tak, zostaniesz zrozumiany. Od poziomu B1 subjuntivo pojawia się jednak w wielu codziennych zdaniach, więc warto je poznać."
+        },
+        {
+          "question": "Na jakim poziomie uczy się subjuntivo?",
+          "answer": "Zwykle na poziomie B1. Wcześniej wystarczą gotowe zwroty, na przykład que tengas un buen día."
+        }
+      ],
+      "related": ["czasy-przeszle-hiszpanski", "czasowniki-nieregularne-hiszpanski", "por-czy-para"]
     }
   ]
 }

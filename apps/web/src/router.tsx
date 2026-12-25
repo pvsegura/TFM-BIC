@@ -161,8 +161,8 @@ const MARKETING_ROUTES: RouteObject[] = [
   },
 ];
 
-/** The public guides (content/guides), at each file's `basePath`. */
-const GUIDE_ROUTES: RouteObject[] = ["poradnik", "es/guia"].flatMap((base) => [
+/** The public guides (content/guides) and blogs (content/blog), at each file's `basePath`. */
+const GUIDE_ROUTES: RouteObject[] = ["poradnik", "es/guia", "blog", "es/blog"].flatMap((base) => [
   {
     path: base,
     lazy: () =>

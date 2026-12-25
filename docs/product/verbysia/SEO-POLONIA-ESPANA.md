@@ -95,6 +95,19 @@ GEO = que los asistentes de IA (ChatGPT, Perplexity, Gemini, Copilot…) encuent
   (`router.tsx`, con un test que lo exige) y los textos legales sólo viajan con sus dos páginas. Lo que queda es React, el
   enrutador, Zod y los textos de interfaz de los dos idiomas.
 
+## 3 quater. Blog, guías y contenido nuevos (2026-12-25)
+
+- **Blog** en cada mercado: `/blog` (5 artículos en polaco) y `/es/blog` (5 en español). Contenido en
+  `content/blog/<curso>.json`, con el mismo mecanismo que las guías: HTML prerenderizado, sitemap,
+  `llms.txt`, `BlogPosting` con fechas e imagen, `FAQPage`, migas de pan e imagen propia al compartir.
+- Cada artículo **responde en el primer párrafo**, lleva tablas y preguntas cortas (lo que citan los
+  buscadores con IA), enlaza a guías y páginas del curso y nombra sus fuentes cuando da datos.
+- **6 guías más**: por/para, czasy przeszłe, subjuntivo · verbos de movimiento, pasado, comparativo.
+- La página del curso de polaco pasa a contar lo mismo que la del español: prueba, reto, método,
+  temario y precios.
+- **Añadir un artículo**: un bloque nuevo en el JSON y su imagen en `apps/web/public/img` (`.webp` de
+  960×548 y `.jpg` de 1200×630). Las pruebas comprueban enlaces, imágenes y longitudes.
+
 ## 4. Acciones que tienes que hacer tú (no puedo: necesitan tus cuentas)
 
 1. **Google Search Console** (ya está el fichero de verificación `googlea53f7c6145a78fde.html`):

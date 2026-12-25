@@ -1,9 +1,20 @@
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import type { CourseLanding } from "../../i18n/course-landings.js";
 import { POLISH_FOR_SPANISH_SPEAKERS } from "../../i18n/course-landings.js";
-import { GuideLinks } from "./guide-links.js";
-import { Card, CheckList, PageHero, PrimaryLink, SecondaryLink, Section } from "./public-parts.js";
 import { learnPath } from "../../course/courses.js";
+import { DemoQuiz } from "./demo-quiz.js";
+import { GuideLinks } from "./guide-links.js";
+import { PhasesGrid } from "./phases-grid.js";
+import { ProductCards } from "./product-cards.js";
+import {
+  Card,
+  CheckList,
+  NumberedList,
+  PageHero,
+  PrimaryLink,
+  SecondaryLink,
+  Section,
+} from "./public-parts.js";
 
 /**
  * A course's landing page for its own market (SEO): one page per course, written in its
@@ -15,16 +26,27 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
 
   return (
     <div lang={landing.instruction} className="pb-10">
-      <PageHero eyebrow={landing.eyebrow} title={landing.title} lead={landing.lead}>
+      <PageHero
+        eyebrow={landing.eyebrow}
+        title={landing.title}
+        lead={landing.lead}
+        image={landing.heroImage}
+      >
         {/* The page's /es/ prefix already made this the visitor's course (course/courses.ts). */}
         <PrimaryLink to="/register">{landing.primaryCta}</PrimaryLink>
         <SecondaryLink to={`${learnPath()}/${encodeURIComponent(landing.language)}`}>
           {landing.secondaryCta}
         </SecondaryLink>
+        <p className="basis-full text-sm text-primary/70 dark:text-surface/70">{landing.trust}</p>
       </PageHero>
-      <p className="-mt-6 mb-4 text-sm font-bold text-primary/70 dark:text-surface/70">
-        {landing.trust}
-      </p>
+
+      <Section id="landing-demo" title={landing.demoTitle} lead={landing.demoLead}>
+        <DemoQuiz
+          questions={landing.demoQuestions}
+          answerLanguage={landing.language}
+          ctaTo="/register"
+        />
+      </Section>
 
       <Section id="landing-includes" title={landing.includesTitle}>
         <CheckList items={landing.includes} />
@@ -43,6 +65,14 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
         </ul>
       </Section>
 
+      <Section id="landing-challenge" title={landing.challengeTitle} lead={landing.challengeLead}>
+        <NumberedList items={landing.challengeDays} />
+      </Section>
+
+      <Section id="landing-phases" title={landing.phasesTitle} lead={landing.phasesLead}>
+        <PhasesGrid />
+      </Section>
+
       <Section id="landing-levels" title={landing.levelsTitle}>
         <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {landing.levels.map((level) => (
@@ -52,6 +82,15 @@ export function CourseLandingPage({ landing }: { landing: CourseLanding }) {
             </Card>
           ))}
         </dl>
+        <h3 className="mt-8 mb-3 font-display text-xl font-bold">{landing.unitsTitle}</h3>
+        <NumberedList items={landing.units} />
+      </Section>
+
+      <Section id="landing-prices" title={landing.pricesTitle}>
+        <ProductCards />
+        <div className="mt-4">
+          <SecondaryLink to={landing.pricesTo}>{landing.pricesCta}</SecondaryLink>
+        </div>
       </Section>
 
       <Section id="landing-audience" title={landing.audienceTitle}>

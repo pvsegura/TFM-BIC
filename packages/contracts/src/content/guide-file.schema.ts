@@ -28,15 +28,34 @@ const guideSchema = z
     intro: z.array(plainText(700)).min(1).max(4),
     /** The guide's own sections, after the topic's. */
     sections: z.array(grammarSectionSchema).min(1).max(8).optional(),
+    /** Every guide has them (checked below); a blog article may not. */
     mistakes: z
       .array(z.strictObject({ wrong: plainText(120), right: plainText(120), why: plainText(300) }))
       .min(1)
-      .max(8),
+      .max(8)
+      .optional(),
     faq: z
       .array(z.strictObject({ question: plainText(150), answer: plainText(600) }))
       .min(1)
       .max(8),
     related: z.array(slugSchema).min(1).max(4),
+    /** Blog articles: the day it was published, and last revised when later than that. */
+    published: isoDate.optional(),
+    updated: isoDate.optional(),
+    /** A picture of apps/web/public/img: `<name>.webp` on the page, `<name>.jpg` in link previews. */
+    image: z.strictObject({ name: slugSchema, alt: plainText(150) }).optional(),
+    /** Pages of the site to read next (guides, the course). */
+    links: z
+      .array(z.strictObject({ to: sitePath, label: plainText(80) }))
+      .min(1)
+      .max(6)
+      .optional(),
+    /** Where the facts of the article come from. */
+    sources: z
+      .array(z.strictObject({ label: plainText(120), url: z.url({ protocol: /^https$/ }) }))
+      .min(1)
+      .max(6)
+      .optional(),
   })
   .refine((guide) => guide.topicId !== undefined || guide.sections !== undefined, {
     error: "A guide needs a grammar topic or sections of its own.",
@@ -44,12 +63,14 @@ const guideSchema = z
 
 /**
  * `content/guides/<courseId>.json`: a course's public guides — free, indexable articles for people
- * searching for an answer (SEO). Written in the course's instruction language. The web build
+ * searching for an answer (SEO). `content/blog/<courseId>.json` (`kind: "blog"`) has the same shape:
+ * dated articles with a picture, about learning and using the language. Written in the course's instruction language. The web build
  * bundles and prerenders them; the API takes their search metadata from that build.
  */
 export const guideFileSchema = z
   .strictObject({
     schemaVersion: z.literal(1),
+    kind: z.enum(["guide", "blog"]).default("guide"),
     courseId: courseIdSchema,
     basePath: sitePath,
     /** The day the guides were last revised (sitemap and structured data). */
@@ -69,6 +90,9 @@ export const guideFileSchema = z
       related: plainText(60),
       all: plainText(60),
       updated: plainText(30),
+      published: plainText(30).optional(),
+      links: plainText(60).optional(),
+      sources: plainText(60).optional(),
       ctaTitle: plainText(90),
       ctaText: plainText(400),
       ctaPrimary: plainText(60),
@@ -84,6 +108,21 @@ export const guideFileSchema = z
       context.addIssue({ code: "custom", message: "Two guides share a slug." });
     }
     for (const guide of file.guides) {
+      const complete =
+        file.kind === "blog" ? guide.published && guide.image : guide.mistakes !== undefined;
+      if (!complete) {
+        context.addIssue({
+          code: "custom",
+          message: `${guide.slug}: a guide needs mistakes; a blog article, a date and a picture.`,
+        });
+      }
+      if (
+        (guide.links && !file.labels.links) ||
+        (guide.sources && !file.labels.sources) ||
+        (guide.published && !file.labels.published)
+      ) {
+        context.addIssue({ code: "custom", message: `${guide.slug}: the file lacks a label.` });
+      }
       for (const slug of guide.related) {
         if (!slugs.has(slug) || slug === guide.slug) {
           context.addIssue({
@@ -119,6 +158,11 @@ export const prerenderedSiteSchema = z.strictObject({
       /** The guide index, for the breadcrumb trail of a guide (absent on the index itself). */
       parent: z.strictObject({ path: sitePath, name: z.string() }).optional(),
       updated: isoDate,
+      published: isoDate.optional(),
+      /** A blog article (absent: a guide). */
+      blog: z.boolean().optional(),
+      /** Its own link-preview picture, a path of the site. */
+      image: z.string().startsWith("/").optional(),
     }),
   ),
 });

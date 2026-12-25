@@ -1,20 +1,29 @@
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { POLISH_FOR_SPANISH_SPEAKERS as landing } from "../../i18n/course-landings.js";
 import { SpainLandingPage } from "./course-landing-page.js";
 
 function renderPage() {
+  // The price cards wait for the server; the rest of the page does not.
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(() => new Promise(() => undefined)),
+  );
   return render(
-    <MemoryRouter>
-      <SpainLandingPage />
-    </MemoryRouter>,
+    <QueryClientProvider client={new QueryClient()}>
+      <MemoryRouter>
+        <SpainLandingPage />
+      </MemoryRouter>
+    </QueryClientProvider>,
   );
 }
 
 afterEach(() => {
   localStorage.clear();
+  vi.unstubAllGlobals();
 });
 
 describe("SpainLandingPage (/es/curso-de-polaco)", () => {

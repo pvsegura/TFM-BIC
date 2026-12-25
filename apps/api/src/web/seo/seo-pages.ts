@@ -8,7 +8,7 @@
  *
  * Two markets, two languages:
  * - Poland (`pl`): Polish speakers learning Spanish — the main, paid course, Polish slugs.
- * - Spain (`es`): Spanish speakers learning Polish — the free course, Spanish slugs under /es/.
+ * - Spain (`es`): Spanish speakers learning Polish — the other paid course, Spanish slugs under /es/.
  * The two courses are different products, so their pages are not hreflang alternates of each
  * other; `alternates` lists only true translations of the same page.
  *
@@ -22,7 +22,8 @@ export const SITE_NAME = "Verbysia";
 export type SeoLanguage = "pl" | "es";
 
 /** Which structured data (schema.org JSON-LD) the page carries besides its breadcrumb. */
-export type SeoSchema = "home" | "course-es-for-pl" | "course-pl-for-es" | "article" | "none";
+export type SeoSchema =
+  "home" | "course-es-for-pl" | "course-pl-for-es" | "article" | "blog-post" | "none";
 
 export interface SeoPage {
   path: string;
@@ -35,6 +36,10 @@ export interface SeoPage {
   parent?: { path: string; name: string };
   /** The day the content was last revised (YYYY-MM-DD). */
   updated?: string;
+  /** The day a blog article was published. */
+  published?: string;
+  /** The page's own link-preview picture (a path); otherwise its market's. */
+  image?: string;
   schema: SeoSchema;
   /** The levels a course page covers (CEFR). */
   levels?: readonly string[];
@@ -74,7 +79,7 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "pl",
     title: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     description:
-      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, kurs A1 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
+      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, poziomy A1 i A2 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
     schema: "course-es-for-pl",
     levels: ["A1", "A2"],
     sitemap: { priority: 1, changefreq: "weekly" },

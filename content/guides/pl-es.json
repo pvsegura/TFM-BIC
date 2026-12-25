@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "courseId": "pl-es",
   "basePath": "/es/guia",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "index": {
     "metaTitle": "Gramática polaca en español: guía gratis | Verbysia",
     "metaDescription": "Gramática polaca en español: casos, aspecto verbal, género, números, la hora y pronunciación. Tablas, ejemplos y errores típicos de hispanohablantes.",
@@ -177,7 +177,11 @@
               "translation": "gracias",
               "note": "Suena aproximadamente «dyenkúye»."
             },
-            { "text": "Warszawa", "translation": "Varsovia", "note": "Suena «varsháva»." }
+            {
+              "text": "Warszawa",
+              "translation": "Varsovia",
+              "note": "Suena «varsháva»."
+            }
           ]
         }
       ],
@@ -509,7 +513,10 @@
               "text": "Mieszkam w Krakowie i pracuję w szkole.",
               "translation": "Vivo en Cracovia y trabajo en una escuela."
             },
-            { "text": "Uczę się polskiego.", "translation": "Estudio polaco." }
+            {
+              "text": "Uczę się polskiego.",
+              "translation": "Estudio polaco."
+            }
           ]
         }
       ],
@@ -553,9 +560,18 @@
           "heading": "Decir la edad",
           "text": "Los años se «tienen», igual que en español.",
           "examples": [
-            { "text": "Ile masz lat?", "translation": "¿Cuántos años tienes?" },
-            { "text": "Mam trzydzieści dwa lata.", "translation": "Tengo treinta y dos años." },
-            { "text": "Mam trzydzieści pięć lat.", "translation": "Tengo treinta y cinco años." }
+            {
+              "text": "Ile masz lat?",
+              "translation": "¿Cuántos años tienes?"
+            },
+            {
+              "text": "Mam trzydzieści dwa lata.",
+              "translation": "Tengo treinta y dos años."
+            },
+            {
+              "text": "Mam trzydzieści pięć lat.",
+              "translation": "Tengo treinta y cinco años."
+            }
           ]
         }
       ],
@@ -644,8 +660,14 @@
           "heading": "Ser + profesión o nacionalidad",
           "text": "Después de być, los nombres de profesión y nacionalidad van en instrumental: -em en masculino y -ą en femenino.",
           "examples": [
-            { "text": "Jestem lekarzem.", "translation": "Soy médico." },
-            { "text": "Jestem lekarką.", "translation": "Soy médica." },
+            {
+              "text": "Jestem lekarzem.",
+              "translation": "Soy médico."
+            },
+            {
+              "text": "Jestem lekarką.",
+              "translation": "Soy médica."
+            },
             {
               "text": "Jestem Hiszpanem. / Jestem Hiszpanką.",
               "translation": "Soy español. / Soy española."
@@ -716,6 +738,123 @@
         }
       ],
       "related": ["casos-del-polaco", "genero-en-polaco", "numeros-en-polaco"]
+    },
+    {
+      "slug": "verbos-de-movimiento-polaco",
+      "topicId": "pl-es-ref-verbs-of-motion",
+      "breadcrumb": "Verbos de movimiento",
+      "metaTitle": "Verbos de movimiento en polaco: iść, jechać… | Verbysia",
+      "metaDescription": "Iść, chodzić, jechać o jeździć: cómo elegir el verbo «ir» en polaco. Tabla, conjugación en presente, prefijos y errores de hispanohablantes.",
+      "title": "Verbos de movimiento en polaco: cómo se dice «ir»",
+      "intro": [
+        "En polaco no hay un solo «ir». Iść es ir a pie y jechać, ir en vehículo, en un trayecto concreto; chodzić y jeździć son sus equivalentes para lo habitual. Idę do pracy es «voy (ahora, andando) al trabajo»; Jeżdżę do pracy es «suelo ir al trabajo en coche o en transporte»."
+      ],
+      "mistakes": [
+        {
+          "wrong": "Idę do Madrytu samolotem.",
+          "right": "Lecę do Madrytu.",
+          "why": "En avión se usa lecieć."
+        },
+        {
+          "wrong": "Codziennie idę na siłownię, zawsze pieszo.",
+          "right": "Codziennie chodzę na siłownię.",
+          "why": "Una costumbre pide chodzić."
+        },
+        {
+          "wrong": "Idę do Krakowa pociągiem.",
+          "right": "Jadę do Krakowa pociągiem.",
+          "why": "En tren, coche o autobús: jechać."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo se dice «vamos» en polaco?",
+          "answer": "Para animar a ir a pie, Chodźmy!; si vais en coche o transporte, Jedźmy!"
+        },
+        {
+          "question": "¿Cuál es la diferencia entre iść y pójść?",
+          "answer": "Iść describe el trayecto en curso; pójść es perfectivo y se fija en el hecho de ir: Pójdę jutro (iré mañana), Poszedł do domu (se ha ido a casa)."
+        }
+      ],
+      "related": ["aspecto-verbal-polaco", "presente-en-polaco", "pasado-en-polaco"]
+    },
+    {
+      "slug": "pasado-en-polaco",
+      "topicId": "pl-es-ref-past-tense",
+      "breadcrumb": "El pasado en polaco",
+      "metaTitle": "El pasado en polaco: byłem, byłam, byli | Verbysia",
+      "metaDescription": "Cómo se forma el pasado en polaco y por qué cambia según el género: tablas de robić, formas irregulares, plural masculino personal y errores típicos.",
+      "title": "El pasado en polaco: por qué cambia si eres hombre o mujer",
+      "intro": [
+        "El polaco solo tiene un tiempo pasado, pero el verbo muestra el género: un hombre dice byłem («estuve») y una mujer, byłam. En plural se separan los grupos con algún hombre (byli) de todos los demás (były). La diferencia entre «hacía» e «hice» no la da el tiempo, sino el aspecto."
+      ],
+      "mistakes": [
+        {
+          "wrong": "(una mujer) Byłem zmęczona.",
+          "right": "Byłam zmęczona.",
+          "why": "Quien habla es mujer: -łam."
+        },
+        {
+          "wrong": "Dzieci byli w szkole.",
+          "right": "Dzieci były w szkole.",
+          "why": "Dzieci no es masculino personal: forma en -ły."
+        },
+        {
+          "wrong": "Ja szłem do domu.",
+          "right": "Szedłem do domu.",
+          "why": "Iść es irregular en masculino: szedł, pero szła."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuántos tiempos de pasado tiene el polaco?",
+          "answer": "En el uso actual, uno. Para lo que en español son «leía» y «leí», el polaco usa verbos distintos: czytałem y przeczytałem."
+        },
+        {
+          "question": "¿Qué forma uso si el grupo es mixto?",
+          "answer": "La masculina personal, en -li: Anna i Tomek byli w kinie."
+        }
+      ],
+      "related": ["aspecto-verbal-polaco", "genero-en-polaco", "verbos-de-movimiento-polaco"]
+    },
+    {
+      "slug": "comparativo-en-polaco",
+      "topicId": "pl-es-ref-comparatives",
+      "breadcrumb": "Comparativo y superlativo",
+      "metaTitle": "Comparativo y superlativo en polaco | Verbysia",
+      "metaDescription": "Cómo decir «más grande», «mejor» o «el más bonito» en polaco: terminaciones -szy y -ejszy, prefijo naj-, niż u od, tablas y errores.",
+      "title": "Comparar en polaco: większy, lepszy, najładniejszy",
+      "intro": [
+        "En polaco «más» no va delante del adjetivo corto: se cambia la terminación, młody → młodszy, y para el superlativo se añade naj-: najmłodszy. Bardziej («más») se reserva para adjetivos largos o derivados de verbos."
+      ],
+      "mistakes": [
+        {
+          "wrong": "bardziej dobry",
+          "right": "lepszy",
+          "why": "Dobry tiene comparativo propio, como «mejor»."
+        },
+        {
+          "wrong": "Jestem wyższy że ty.",
+          "right": "Jestem wyższy niż ty.",
+          "why": "El «que» de comparación es niż."
+        },
+        {
+          "wrong": "Jestem starszy od brat.",
+          "right": "Jestem starszy od brata.",
+          "why": "Od pide genitivo."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuál es la diferencia entre niż y od?",
+          "answer": "Ninguna de significado. Tras niż se mantiene el caso (niż Tomek) y tras od va genitivo (od Tomka)."
+        },
+        {
+          "question": "¿Cómo se dice «mayor» y «menor» de edad entre hermanos?",
+          "answer": "Starszy brat (hermano mayor) y młodsza siostra (hermana menor)."
+        }
+      ],
+      "related": ["genero-en-polaco", "genitivo-en-polaco", "casos-del-polaco"]
     }
   ]
 }

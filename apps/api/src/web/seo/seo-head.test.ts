@@ -230,6 +230,33 @@ describe("guides", () => {
     expect(buildSitemap([guide])).toContain("<lastmod>2026-12-22</lastmod>");
   });
 
+  it("a blog article carries its dates and its own picture", () => {
+    const [post] = guideSeoPages([
+      {
+        path: "/blog/x",
+        language: "pl",
+        title: "X | Verbysia",
+        description: "Opis",
+        breadcrumb: "X",
+        parent: { path: "/blog", name: "Blog" },
+        blog: true,
+        published: "2026-12-25",
+        updated: "2026-12-26",
+        image: "/img/x.jpg",
+      },
+    ]);
+    if (!post) throw new Error("no article");
+    const html = seoHeadTags(post);
+    expect(jsonLdBlocks(html)[0]).toMatchObject({
+      "@type": "BlogPosting",
+      datePublished: "2026-12-25",
+      dateModified: "2026-12-26",
+      image: "https://www.verbysia.com/img/x.jpg",
+    });
+    expect(html).toContain('property="og:image" content="https://www.verbysia.com/img/x.jpg"');
+    expect(html).toContain('property="article:published_time" content="2026-12-25"');
+  });
+
   it("refuse a language no market speaks", () => {
     expect(() =>
       guideSeoPages([

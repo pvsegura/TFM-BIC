@@ -9,10 +9,10 @@ import {
 import { COURSES } from "../course/courses.js";
 
 /**
- * The public guides (content/guides), bundled with the grammar topics they show. Only the guide
+ * The public guides (content/guides) and the blog (content/blog), bundled with the grammar topics they show. Only the guide
  * pages import this module, and they are lazy routes, so no other page downloads it.
  */
-const guideFiles = import.meta.glob<unknown>("../../../../content/guides/*.json", {
+const guideFiles = import.meta.glob<unknown>("../../../../content/{guides,blog}/*.json", {
   eager: true,
   import: "default",
 });
@@ -25,9 +25,12 @@ export const GUIDE_FILES: readonly GuideFile[] = Object.values(guideFiles).map((
   guideFileSchema.parse(file),
 );
 
-export function guidesOf(courseId: string): GuideFile {
-  const file = GUIDE_FILES.find((candidate) => candidate.courseId === courseId);
-  if (!file) throw new Error(`content/guides has no file for course ${courseId}.`);
+/** The guides or blog whose pages live at `pathname`. */
+export function guideFileAt(pathname: string): GuideFile {
+  const file = GUIDE_FILES.find(
+    ({ basePath }) => pathname === basePath || pathname.startsWith(`${basePath}/`),
+  );
+  if (!file) throw new Error(`content/guides and content/blog have no file for ${pathname}.`);
   return file;
 }
 
@@ -70,6 +73,11 @@ export function guidePages() {
         description: guide.metaDescription,
         breadcrumb: guide.breadcrumb,
         parent: { path: file.basePath, name: file.index.breadcrumb },
+        ...(file.kind === "blog" ? { blog: true } : {}),
+        ...(guide.published
+          ? { published: guide.published, updated: guide.updated ?? guide.published }
+          : {}),
+        ...(guide.image ? { image: `/img/${guide.image.name}.jpg` } : {}),
       })),
     ];
   });

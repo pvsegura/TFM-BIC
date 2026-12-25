@@ -51,11 +51,11 @@ export const es: Messages = {
     footerNavLabel: "Pie de página",
     menu: "Menú",
     publicLinks: [
-      { to: "/es/curso-de-polaco", label: "Inicio" },
       { to: "/es/aprender/pl", label: "Temario" },
+      { to: "/es/guia", label: "Guía de polaco" },
+      { to: "/es/blog", label: "Blog" },
       { to: "/es/precios", label: "Precios" },
       { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
-      { to: "/es/contacto", label: "Contacto" },
     ],
     login: "Iniciar sesión",
     register: "Empieza gratis",
@@ -92,8 +92,9 @@ export const es: Messages = {
       },
       {
         course: true,
-        title: "Guía de polaco",
+        title: "Lee gratis",
         links: [
+          { to: "/es/blog", label: "Blog para aprender polaco" },
           { to: "/es/guia/casos-del-polaco", label: "Los casos del polaco" },
           { to: "/es/guia/pronunciacion-polaca", label: "Pronunciación polaca" },
           { to: "/es/guia/frases-basicas-en-polaco", label: "Frases básicas en polaco" },
@@ -162,6 +163,8 @@ export const es: Messages = {
       ],
       all: "Ver todas las guías",
       allTo: "/es/guia",
+      blog: "Leer el blog",
+      blogTo: "/es/blog",
     },
     payments: {
       consentTitle: "Antes de ir al pago",
@@ -251,7 +254,6 @@ export const es: Messages = {
       },
       cta: "Empieza el reto gratuito de 7 días",
       restart: "Repetir el test",
-      homeTitle: "Comprueba cuánto entiendes de oído.",
       homeLead: "Test gratuito: 4 conversaciones, 40 preguntas y un nivel orientativo. Sin cuenta.",
       homeCta: "Hacer el test de comprensión",
     },
@@ -270,12 +272,13 @@ export const es: Messages = {
     home: {
       metaTitle: "Verbysia — español desde cero para polacos",
       metaDescription:
-        "Español para hablantes de polaco con el método PUENTE: reto gratuito de 7 días, curso A1 online, entrenador de memoria con repasos y explicaciones en polaco.",
+        "Español para hablantes de polaco con el método PUENTE: reto gratuito de 7 días, niveles A1 y A2 online, entrenador de memoria con repasos y explicaciones en polaco.",
       eyebrow: "Español para polacos",
       title: "De pensar en polaco a expresarte en español",
       lead: "Verbysia es un curso de español online diseñado desde el principio para hablantes de polaco. Aprendes por tu cuenta, a tu ritmo y con explicaciones en polaco, sin profesor ni horarios.",
       primaryCta: "Empieza el reto gratuito de 7 días",
       secondaryCta: "Descubre el método PUENTE",
+      heroImageAlt: "Dos amigos paseando entre palmeras en un parque de Valencia",
       trust: "Sin tarjeta · Explicaciones en polaco · A tu ritmo",
       whyTitle: "¿Por qué un curso solo para polacos?",
       whyLead:
@@ -297,42 +300,8 @@ export const es: Messages = {
       phasesTitle: "Los seis pasos del método PUENTE",
       phasesLead:
         "Cada lección sigue el mismo camino: del primer contacto con el idioma a expresarte por tu cuenta.",
-      howTitle: "Cómo funciona",
-      howSteps: [
-        { title: "Crea una cuenta gratuita", body: "Solo un email y una contraseña. Sin tarjeta." },
-        {
-          title: "Haz el reto de 7 días",
-          body: "Unos 20–30 minutos al día: lección, ejercicios, repaso y una pequeña misión.",
-        },
-        {
-          title: "Repasa con el entrenador de memoria",
-          body: "El sistema te recuerda las palabras justo cuando empiezas a olvidarlas.",
-        },
-        {
-          title: "Sigue con el curso A1",
-          body: "Desarrollas cada tema del reto con frases cada vez más largas.",
-        },
-      ],
-      challengeTitle: "Reto gratuito: 7 días para empezar a hablar español",
-      challengeBody:
-        "En una semana aprendes las bases para tus primeras conversaciones: saludos, ser y estar, preguntas, pedir en una cafetería y hablar de ti. Al final mantienes una conversación sencilla y guiada. No prometemos fluidez en una semana: prometemos un buen comienzo.",
-      challengeCta: "Ver el programa del reto",
-      coursesTitle: "Cursos",
-      exampleTitle: "Así es un ejercicio",
-      exampleQuestion: "¿Cómo se dice: Jestem zmęczony?",
-      exampleOptions: ["Soy cansado.", "Estoy cansado.", "Tengo cansado."],
-      exampleAnswer:
-        "Estoy cansado: el cansancio es un estado en este momento, por eso se usa estar.",
-      exampleReveal: "Ver la respuesta",
-      pricingTitle: "Empieza gratis y decide después",
-      pricingBody:
-        "El reto de 7 días y los primeros materiales son gratuitos. El curso A1 y el plan Premium se explican con claridad en la página de precios.",
-      pricingCta: "Ver precios",
       finalTitle: "Hoy mismo dirás tu primera frase en español",
       finalCta: "Crea una cuenta gratuita",
-      heroPricesLabel: "Precios",
-      heroPriceA1: "Curso A1",
-      heroPricePremium: "Premium",
       useTitle: "Usa solo lo que necesites.",
       useLead: "Cada parte funciona por separado. Sin permanencia anual.",
       useCards: [
@@ -386,8 +355,8 @@ export const es: Messages = {
         `Resultado: ${String(score)} de ${String(total)}.`,
       demoCta: "Sigue con el reto gratuito",
       demoRestart: "Empezar de nuevo",
-      programTitle: "Programa del curso A1.",
-      programCta: "Ver el curso A1",
+      programTitle: "Niveles y programa del curso A1.",
+      faqCta: "Todas las preguntas",
     },
     phases: [
       {
@@ -424,7 +393,7 @@ export const es: Messages = {
         letter: "E",
         name: "Expresar",
         pl: "Expresar",
-        body: "Usas el español en situaciones reales: diálogos, juegos de rol, grabaciones y misiones comunicativas.",
+        body: "Usas el idioma en situaciones reales: diálogos, juegos de rol, grabaciones y misiones comunicativas.",
       },
     ],
     method: {
@@ -465,6 +434,7 @@ export const es: Messages = {
       nameNote: "«Método PUENTE» es un nombre provisional.",
     },
     challenge: {
+      path: "/es/aprender/lessons",
       metaTitle: "Reto gratuito: 7 días para empezar a hablar español | Verbysia",
       metaDescription:
         "Programa gratuito de 7 días para principiantes: saludos, ser y estar, preguntas, cafetería, hablar de ti, comprensión auditiva y primera conversación. Explicaciones en polaco.",
@@ -633,6 +603,10 @@ export const es: Messages = {
         {
           q: "¿No es el polaco demasiado difícil?",
           a: "Tiene fama de difícil por los casos y la pronunciación, pero se aprende paso a paso. El método PUENTE parte de lo que ya sabes en español y te presenta cada caso cuando lo necesitas, con ejemplos de situaciones reales.",
+        },
+        {
+          q: "¿Qué niveles incluye?",
+          a: "A1, A2, B1 y B2, cada uno con 12 unidades y un examen final. Además tienes temas de gramática explicados en español, listas de vocabulario por temas y la conjugación de 400 verbos.",
         },
         {
           q: "¿Cuánto tiempo necesito al día?",

@@ -19,8 +19,9 @@ export function GuideLinks() {
           </li>
         ))}
       </ul>
-      <div className="mt-4">
+      <div className="mt-4 flex flex-wrap gap-3">
         <SecondaryLink to={t.allTo}>{t.all}</SecondaryLink>
+        <SecondaryLink to={t.blogTo}>{t.blog}</SecondaryLink>
       </div>
     </Section>
   );

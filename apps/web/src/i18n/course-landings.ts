@@ -8,6 +8,25 @@
  * Every claim must match the course as it is: no fluency promises, no deadlines.
  */
 export interface CourseLanding {
+  heroImage: { name: string; alt: string };
+  demoTitle: string;
+  demoLead: string;
+  demoQuestions: readonly {
+    q: string;
+    options: readonly string[];
+    correct: number;
+    explain: string;
+  }[];
+  challengeTitle: string;
+  challengeLead: string;
+  challengeDays: readonly string[];
+  phasesTitle: string;
+  phasesLead: string;
+  unitsTitle: string;
+  units: readonly string[];
+  pricesTitle: string;
+  pricesCta: string;
+  pricesTo: string;
   path: string;
   /** The course this page sells: `{language}-{instruction}` as in courses.ts. */
   language: string;
@@ -47,15 +66,76 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   lead: "Un curso de polaco online, que empiezas gratis, pensado para quien habla español: cada regla se explica en español y comparándola con lo que ya conoces, con ejercicios corregidos al momento y audio de los diálogos. A tu ritmo, sin horarios ni profesor.",
   primaryCta: "Crear cuenta gratis",
   secondaryCta: "Ver el temario",
-  trust: "Empieza gratis · Explicaciones en español · A tu ritmo",
+  trust: "Empieza gratis, sin tarjeta · Explicaciones en español · A tu ritmo",
+  heroImage: {
+    name: "b1-u12-krakow",
+    alt: "Dos amigos comen un obwarzanek y hacen fotos en la plaza del Mercado de Cracovia",
+  },
+  demoTitle: "Pruébalo ahora, sin cuenta",
+  demoLead: "Tres preguntas de nivel inicial. Cada respuesta lleva su explicación en español.",
+  demoQuestions: [
+    {
+      q: "Entras en una tienda por la mañana. ¿Qué dices?",
+      options: ["Dobranoc.", "Dzień dobry.", "Na zdrowie."],
+      correct: 1,
+      explain:
+        "Dzień dobry sirve para «buenos días» y «buenas tardes». Dobranoc es «buenas noches» al irse a dormir y na zdrowie, «¡salud!».",
+    },
+    {
+      q: "¿Cómo se dice «Tengo un hermano»?",
+      options: ["Mam brata.", "Mam brat.", "Jestem brata."],
+      correct: 0,
+      explain:
+        "Mieć (tener) pide acusativo, y un ser vivo masculino añade -a en ese caso: brat → brata.",
+    },
+    {
+      q: "Una mujer dice «estuve en casa». ¿Cuál es la forma correcta?",
+      options: ["Byłem w domu.", "Byłam w domu.", "Było w domu."],
+      correct: 1,
+      explain: "En pasado el verbo muestra el género de quien habla: byłam ella, byłem él.",
+    },
+  ],
+  challengeTitle: "El reto gratuito de 7 días, día a día",
+  challengeLead:
+    "Unos 20–30 minutos al día: una lección, ejercicios y un repaso. No prometemos fluidez en una semana, sino un buen comienzo.",
+  challengeDays: [
+    "Cześć! Dzień dobry — saludar y presentarse",
+    "Jestem, mam, chcę — construir frases",
+    "Pytania — preguntar y responder",
+    "W kawiarni — pedir, preguntar el precio y pagar",
+    "O mnie — la familia, el trabajo, los gustos y el día",
+    "Słuchanie — entender polaco de oído",
+    "Pierwsza rozmowa — tu primera conversación",
+  ],
+  phasesTitle: "Cómo se aprende: los seis pasos del método PUENTE",
+  phasesLead:
+    "Cada lección sigue el mismo camino, del primer contacto con el sonido a hablar por tu cuenta.",
+  unitsTitle: "Las 12 unidades del A1",
+  units: [
+    "Cześć! Mam na imię… — presentarse, el alfabeto, países y números",
+    "To moja rodzina — la familia, los posesivos y los cumpleaños",
+    "Co jest w okolicy? — el barrio y las direcciones",
+    "Poproszę kawę — en la cafetería y en el restaurante",
+    "Mój dzień — la rutina, la hora y la semana",
+    "Co lubisz robić? — gustos, tiempo libre y planes",
+    "Ile kosztuje ta kurtka? — ropa, precios y el mercado",
+    "Parapetówka — la casa y la mudanza",
+    "Jaka będzie pogoda? — el tiempo y las vacaciones",
+    "Którym tramwajem dojadę? — el tranvía, el tren y el taxi",
+    "Co panu dolega? — en el médico y en la farmacia",
+    "Weekend w Gdańsku — la tarea final",
+  ],
+  pricesTitle: "Planes y precios",
+  pricesCta: "Comparar los planes",
+  pricesTo: "/es/precios",
   includesTitle: "Qué incluye el curso",
   includes: [
-    "Un reto de 7 días para arrancar: saludar, construir frases, preguntar, pedir en una cafetería, hablar de ti y tu primera conversación.",
-    "El nivel A1 completo: 12 unidades con situaciones reales en Polonia, del hotel al tranvía de Cracovia, el tren a Varsovia, la farmacia o un fin de semana en Gdańsk.",
+    "Los niveles A1, A2, B1 y B2 completos, con 12 unidades cada uno y situaciones reales en Polonia: el tranvía de Cracovia, el tren a Varsovia, la farmacia o un fin de semana en Gdańsk.",
     "Más de 3900 ejercicios corregidos al instante, con la respuesta correcta explicada, y repasos periódicos.",
     "Un examen final en cada nivel para comprobar lo que has aprendido.",
-    "Referencia gramatical y vocabulario por niveles, para consultar cuando lo necesites.",
-    "Los niveles A2, B1 y B2 completos, con 12 unidades cada uno, para seguir después del A1.",
+    "41 temas de gramática explicados en español, con tablas y ejemplos, del género de las palabras a los participios.",
+    "Más de 700 palabras ordenadas por temas y la conjugación de 400 verbos, para consultar cuando lo necesites.",
+    "Un entrenador de memoria que te trae cada palabra cuando empiezas a olvidarla.",
   ],
   hardPartsTitle: "Lo difícil del polaco, explicado para hispanohablantes",
   hardPartsLead:

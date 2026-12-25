@@ -2,17 +2,17 @@ import { render, screen, within } from "@testing-library/react";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { describe, expect, it } from "vitest";
 
-import { ACTIVE_COURSE } from "../../course/courses.js";
-import { guidesOf } from "../../guides/guides.js";
+import { guideFileAt } from "../../guides/guides.js";
 import { GuideIndexPage, GuidePage } from "./guide-page.js";
 
-const file = guidesOf(ACTIVE_COURSE.id);
+const file = guideFileAt("/poradnik");
+const blog = guideFileAt("/es/blog");
 
-function open(path: string) {
+function open(path: string, { basePath } = file) {
   const router = createMemoryRouter(
     [
-      { path: file.basePath, element: <GuideIndexPage /> },
-      { path: `${file.basePath}/:slug`, element: <GuidePage /> },
+      { path: basePath, element: <GuideIndexPage /> },
+      { path: `${basePath}/:slug`, element: <GuidePage /> },
     ],
     { initialEntries: [path] },
   );
@@ -40,9 +40,24 @@ describe("guides", () => {
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(document.title).toBe(guide.metaTitle);
     expect(screen.getAllByRole("table").length).toBeGreaterThan(0);
-    for (const mistake of guide.mistakes) expect(screen.getByText(mistake.why)).toBeVisible();
+    for (const mistake of guide.mistakes ?? []) expect(screen.getByText(mistake.why)).toBeVisible();
     for (const item of guide.faq) expect(screen.getByText(item.answer)).toBeVisible();
     const related = screen.getByRole("region", { name: file.labels.related });
     expect(within(related).getAllByRole("link")).toHaveLength(guide.related.length);
+  });
+
+  it("shows a blog article with its picture, its date and what to read next", () => {
+    const article = blog.guides[0];
+    if (!article?.image || !article.published) throw new Error("no article");
+    open(`${blog.basePath}/${article.slug}`, blog);
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(article.title);
+    expect(screen.getByRole("img", { name: article.image.alt })).toHaveAttribute(
+      "src",
+      `/img/${article.image.name}.webp`,
+    );
+    expect(document.querySelector("time")).toHaveAttribute("datetime", article.published);
+    const next = screen.getByRole("region", { name: blog.labels.links ?? "" });
+    expect(within(next).getAllByRole("link")).toHaveLength(article.links?.length ?? 0);
   });
 });

@@ -72,7 +72,7 @@ function EmptyState() {
       <h2 className="font-display text-xl font-bold">{t.emptyTitle}</h2>
       <p className="mt-1">{t.emptyBody}</p>
       <Link
-        to="/wyzwanie-7-dni"
+        to={m.marketing.challenge.path}
         className="mt-3 inline-block font-bold underline underline-offset-2"
       >
         {t.emptyCta}
