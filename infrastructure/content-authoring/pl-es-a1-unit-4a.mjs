@@ -321,7 +321,7 @@ console.log("saved", k.save(), "unit 4 (pl-es) total", renumber(4, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u4-cafe.png",
+    asset: "a1-pl-u4-cafe.webp",
     prompt:
       "a waitress with a small notepad takes an order from a man and a woman sitting at a small round table in a cosy cafe, a glass display case with cakes in the background, warm evening light, no menus or signs",
   },

@@ -298,17 +298,17 @@ console.log("3B", b.save(), "unit 3 total", renumber(3));
 
 planImages([
   {
-    asset: "a1-u3-street-ask.png",
+    asset: "a1-u3-street-ask.webp",
     prompt:
       "a young female tourist with a backpack asks an older local man for directions on a sunny old-town street with small shops, café tables and balconies, no signs",
   },
   {
-    asset: "a1-u3-plaza.png",
+    asset: "a1-u3-plaza.webp",
     prompt:
       "the main square of a Spanish town with arcades, café terraces with umbrellas, a town hall building with a clock tower and people walking, no signs",
   },
   {
-    asset: "a1-u3-building.png",
+    asset: "a1-u3-building.webp",
     prompt:
       "a woman with a suitcase standing at the entrance door of an old apartment building, pressing an intercom with plain buttons, balconies above",
   },

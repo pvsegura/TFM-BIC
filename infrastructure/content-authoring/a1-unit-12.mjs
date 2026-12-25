@@ -473,7 +473,7 @@ console.log("review 10–12", r.save(), "unit 12 total", renumber(12));
 
 planImages([
   {
-    asset: "a1-u12-valencia.png",
+    asset: "a1-u12-valencia.webp",
     prompt:
       "a young man and a young woman ride bicycles through a sunny park full of palm trees in a former riverbed, futuristic white modern buildings with curved shapes in the background, blue sky, no text, no letters, no numbers, no signs, no logos",
   },

@@ -292,7 +292,7 @@ console.log("saved", k.save(), "unit 3 (pl-es) total", renumber(3, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u3-street.png",
+    asset: "a1-pl-u3-street.webp",
     prompt:
       "an older man wearing a hat points down a street of colourful old townhouses to a young man who listens attentively, a modern tram passes in the background, sunny afternoon",
   },

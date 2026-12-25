@@ -288,12 +288,12 @@ console.log("5B", b.save(), "unit 5 total", renumber(5));
 
 planImages([
   {
-    asset: "a1-u5-morning.png",
+    asset: "a1-u5-morning.webp",
     prompt:
       "a man in a small kitchen in the morning drinking coffee and looking at his wristwatch, an alarm clock and toast on the table, sunlight through the window",
   },
   {
-    asset: "a1-u5-roommates.png",
+    asset: "a1-u5-roommates.webp",
     prompt:
       "two young roommates in a shared kitchen planning the week next to a blank wall calendar on the fridge, one holds a shopping bag, the other a mop",
   },

@@ -321,7 +321,7 @@ console.log("10B", b.save(), "unit 10 total", renumber(10));
 
 planImages([
   {
-    asset: "a1-u10-train.png",
+    asset: "a1-u10-train.webp",
     prompt:
       "a young man with a backpack at a ticket office window in a large modern train station, a friendly ticket clerk behind the glass hands him two tickets, a sleek high-speed train at a platform in the background, palm trees inside the hall, no text, no letters, no numbers, no signs, no maps, no logos",
   },

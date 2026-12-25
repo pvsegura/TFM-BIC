@@ -312,7 +312,7 @@ console.log("10B", k.save(), "unit 10 total", renumber(10, COURSE));
 
 planImages([
   {
-    asset: "a1-pl-u10-train.png",
+    asset: "a1-pl-u10-train.webp",
     prompt:
       "a young man and a young woman with backpacks wait on a railway station platform while a sleek modern high-speed train arrives, a roofed platform with benches, winter morning light, no text, no letters, no numbers, no signs, no maps, no logos",
   },

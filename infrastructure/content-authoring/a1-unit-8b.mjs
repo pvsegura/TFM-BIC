@@ -282,7 +282,7 @@ console.log("8B", b.save(), "unit 8 total", renumber(8));
 
 planImages([
   {
-    asset: "a1-u8-moving.png",
+    asset: "a1-u8-moving.webp",
     prompt:
       "a young man surrounded by cardboard boxes assembles a bookshelf while talking on a video call with a smiling young woman whose face is on a smartphone propped up on a box, in the background another young man cooks in an open kitchen, no text on boxes or screens",
   },

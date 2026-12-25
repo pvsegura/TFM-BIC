@@ -285,7 +285,7 @@ console.log("saved", k.save(), "unit 8 (pl-es) total", renumber(8, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u8-moving.png",
+    asset: "a1-pl-u8-moving.webp",
     prompt:
       "a young woman points and gives directions to two young men carrying cardboard boxes in an apartment, a floor lamp stands by the door and a framed painting leans against the wall, no text on the boxes, no signs",
   },

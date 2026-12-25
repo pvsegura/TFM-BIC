@@ -294,7 +294,7 @@ console.log("9A", a.save(), "unit 9 total", renumber(9));
 
 planImages([
   {
-    asset: "a1-u9-forecast.png",
+    asset: "a1-u9-forecast.webp",
     prompt:
       "two young women sitting on a sofa look together at a smartphone and plan a trip, sunshine through the window, a backpack and a rain jacket on the coffee table, no maps, no text on the phone",
   },

@@ -333,7 +333,7 @@ console.log("saved", k.save(), "unit 2 (pl-es) total", renumber(2, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u2-photos.png",
+    asset: "a1-pl-u2-photos.webp",
     prompt:
       "a young woman showing photos on her smartphone to a male coworker, both sitting at a table in a bright office kitchen during lunch break, smiling, the phone screen faces away from the viewer, lunch boxes and coffee mugs on the table",
   },

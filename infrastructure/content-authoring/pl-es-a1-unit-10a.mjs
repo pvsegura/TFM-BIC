@@ -313,7 +313,7 @@ console.log("10A", k.save(), "unit 10 total", renumber(10, COURSE));
 
 planImages([
   {
-    asset: "a1-pl-u10-tram.png",
+    asset: "a1-pl-u10-tram.webp",
     prompt:
       "a young woman with a small suitcase talks to a friendly elderly man at a city tram stop with a glass shelter, a modern tram approaching in the background, old European buildings, autumn day, no text, no letters, no signs, no numbers, no maps, no logos",
   },

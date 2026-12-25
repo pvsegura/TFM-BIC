@@ -292,7 +292,7 @@ console.log("11B", b.save(), "unit 11 total", renumber(11));
 
 planImages([
   {
-    asset: "a1-u11-pharmacy.png",
+    asset: "a1-u11-pharmacy.webp",
     prompt:
       "a friendly male pharmacist in a white coat behind a pharmacy counter hands a small box of medicine to a young woman, shelves with plain boxes and bottles behind him, bright clean shop, no text, no letters, no numbers, no signs, no labels, no logos",
   },

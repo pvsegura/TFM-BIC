@@ -297,7 +297,7 @@ console.log("8A", a.save(), "unit 8 total", renumber(8));
 
 planImages([
   {
-    asset: "a1-u8-flat.png",
+    asset: "a1-u8-flat.webp",
     prompt:
       "a middle-aged woman shows a bright furnished living room to a young man, a sofa, a dining table with chairs, a tall window with a small balcony and sunlight, tiled floor, no text or signs",
   },

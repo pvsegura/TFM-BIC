@@ -315,7 +315,7 @@ console.log("6A", a.save(), "unit 6 total", renumber(6));
 
 planImages([
   {
-    asset: "a1-u6-intercambio.png",
+    asset: "a1-u6-intercambio.webp",
     prompt:
       "two young women talking and laughing at a small cafe table, cups of coffee and open notebooks in front of them, warm afternoon light",
   },

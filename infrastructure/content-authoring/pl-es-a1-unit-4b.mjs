@@ -295,7 +295,7 @@ console.log("saved", k.save(), "unit 4 (pl-es) total", renumber(4, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u4-restaurant.png",
+    asset: "a1-pl-u4-restaurant.webp",
     prompt:
       "a waiter wearing an apron serves plates of dumplings to a man and a woman sitting at a restaurant table with a checked tablecloth, two bowls of red soup on the table, rustic wooden interior, no menus or signs",
   },

@@ -307,7 +307,7 @@ console.log("saved", k.save(), "unit 3 (pl-es) total", renumber(3, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u3-neighbour.png",
+    asset: "a1-pl-u3-neighbour.webp",
     prompt:
       "an elderly woman and a young man talking on the staircase landing of an old European apartment building with wooden banisters and tall windows, the young man holds a cardboard moving box, the woman smiles and points out of the window",
   },

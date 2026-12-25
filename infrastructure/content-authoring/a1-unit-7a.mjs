@@ -320,7 +320,7 @@ console.log("7A", a.save(), "unit 7 total", renumber(7));
 
 planImages([
   {
-    asset: "a1-u7-shop.png",
+    asset: "a1-u7-shop.webp",
     prompt:
       "a young woman holding a dress on a hanger talks with a friendly shop assistant in a bright clothing store, clothes racks and shelves around, no signs, no price tags with text",
   },

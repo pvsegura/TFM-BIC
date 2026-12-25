@@ -303,7 +303,7 @@ console.log("saved", k.save(), "unit 8 (pl-es) total", renumber(8, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u8-housewarming.png",
+    asset: "a1-pl-u8-housewarming.webp",
     prompt:
       "at the open door of an apartment a young woman hands a young man a round loaf of bread with a small salt cellar on top, both smiling, behind them a living room with a sofa under a window and a painting above it, no text or signs",
   },

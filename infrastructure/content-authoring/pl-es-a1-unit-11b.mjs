@@ -301,7 +301,7 @@ console.log("11B", k.save(), "unit 11 total", renumber(11, COURSE));
 
 planImages([
   {
-    asset: "a1-pl-u11-pharmacy.png",
+    asset: "a1-pl-u11-pharmacy.webp",
     prompt:
       "a friendly female pharmacist behind a pharmacy counter hands a small box to a young man who shows her his smartphone, shelves with plain boxes and bottles behind her, winter coat on the man, no text, no letters, no numbers, no signs, no labels, no logos",
   },

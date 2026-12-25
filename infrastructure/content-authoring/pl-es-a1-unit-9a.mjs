@@ -270,7 +270,7 @@ console.log("saved", k.save(), "unit 9 (pl-es) total", renumber(9, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u9-snow.png",
+    asset: "a1-pl-u9-snow.webp",
     prompt:
       "a young man and a young woman in winter hats and scarves walk along a snowy street of a mountain village with wooden houses, snowy mountain peaks in the background, snowflakes falling, no signs or text",
   },

@@ -479,7 +479,7 @@ console.log("review 10–12", r.save(), "unit 12 total", renumber(12, COURSE));
 
 planImages([
   {
-    asset: "a1-pl-u12-gdansk.png",
+    asset: "a1-pl-u12-gdansk.webp",
     prompt:
       "three young friends walk along a pedestrian street of an old Baltic port city with tall narrow colourful merchant houses with decorated gables, a huge medieval red brick church tower in the background, autumn sunshine, scarves and warm jackets, no text, no letters, no numbers, no signs, no logos",
   },

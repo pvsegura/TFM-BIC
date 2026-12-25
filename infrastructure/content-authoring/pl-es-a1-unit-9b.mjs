@@ -280,7 +280,7 @@ console.log("saved", k.save(), "unit 9 (pl-es) total", renumber(9, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u9-lakes.png",
+    asset: "a1-pl-u9-lakes.webp",
     prompt:
       "a small sailing boat on a calm lake surrounded by pine forest in summer, on the shore a tent and two young people sitting on a wooden jetty with their feet near the water, no text or signs",
   },

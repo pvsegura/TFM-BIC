@@ -304,7 +304,7 @@ console.log("6B", b.save(), "unit 6 total", renumber(6));
 
 planImages([
   {
-    asset: "a1-u6-plans.png",
+    asset: "a1-u6-plans.webp",
     prompt:
       "a man and a woman, office coworkers, chatting next to a coffee machine in a bright modern office, the woman carries a sports bag with a racket handle sticking out over her shoulder, both smiling, morning light",
   },

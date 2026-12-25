@@ -303,7 +303,7 @@ console.log("saved", k.save(), "unit 5 (pl-es) total", renumber(5, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u5-tired.png",
+    asset: "a1-pl-u5-tired.webp",
     prompt:
       "in a bright office a young man yawns widely holding a coffee mug while a female coworker at the next desk laughs, laptops and plants on the desks, morning light, no clocks or screens visible",
   },

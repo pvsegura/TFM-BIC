@@ -306,7 +306,7 @@ console.log("11A", k.save(), "unit 11 total", renumber(11, COURSE));
 
 planImages([
   {
-    asset: "a1-pl-u11-doctor.png",
+    asset: "a1-pl-u11-doctor.webp",
     prompt:
       "a friendly female doctor in a white coat with a stethoscope listens in her clinic office to a young man patient who touches his forehead and looks ill and tired, a cup of tea on the desk, a window with winter trees outside, no text, no letters, no numbers, no signs, no posters, no logos",
   },

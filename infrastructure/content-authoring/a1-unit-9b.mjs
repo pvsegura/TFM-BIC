@@ -277,7 +277,7 @@ console.log("9B", b.save(), "unit 9 total", renumber(9));
 
 planImages([
   {
-    asset: "a1-u9-holidays.png",
+    asset: "a1-u9-holidays.webp",
     prompt:
       "a man and a woman eat lunch at a table in a bright office kitchen, the woman enthusiastically shows something on her phone, a closed travel guidebook without visible text lies on the table, no maps, no text",
   },

@@ -282,7 +282,7 @@ console.log("saved", k.save(), "unit 7 (pl-es) total", renumber(7, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u7-jacket.png",
+    asset: "a1-pl-u7-jacket.webp",
     prompt:
       "a young man tries on a winter jacket in front of a full-length mirror in a clothing store, a smiling female shop assistant holds another jacket on a hanger, racks of coats behind, no signs or price tags with text",
   },

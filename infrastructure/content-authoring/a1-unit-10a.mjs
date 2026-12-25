@@ -341,7 +341,7 @@ console.log("10A", a.save(), "unit 10 total", renumber(10));
 
 planImages([
   {
-    asset: "a1-u10-metro.png",
+    asset: "a1-u10-metro.webp",
     prompt:
       "a young man with a backpack stands at a ticket machine in a modern metro station, a friendly elderly woman points at the machine screen to help him, commuters walking in the background, warm light, no text, no letters, no signs, no maps, no logos",
   },

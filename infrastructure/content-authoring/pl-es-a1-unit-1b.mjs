@@ -294,7 +294,7 @@ console.log("saved", k.save(), "unit 1 (pl-es) total", renumber(1, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u1-office.png",
+    asset: "a1-pl-u1-office.webp",
     prompt:
       "a friendly woman team leader standing at the head of a meeting table in a bright modern office, welcoming three new colleagues of different ages who sit with notebooks and coffee cups, no screens with text or signs",
   },

@@ -295,7 +295,7 @@ console.log("saved", k.save(), "unit 6 (pl-es) total", renumber(6, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u6-tandem.png",
+    asset: "a1-pl-u6-tandem.webp",
     prompt:
       "a young man and a young woman talking and laughing on a park bench in autumn, she holds a closed book, he holds headphones, fallen leaves around, no text or signs",
   },

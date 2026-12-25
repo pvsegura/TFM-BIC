@@ -283,17 +283,17 @@ console.log("4B", b.save(), "unit 4 total", renumber(4));
 
 planImages([
   {
-    asset: "a1-u4-bar.png",
+    asset: "a1-u4-bar.webp",
     prompt:
       "a lively Spanish tapas bar: a waiter behind the counter serves a small beer and a glass of wine with little plates of tapas to two friends, hams hanging, no signs or chalkboards",
   },
   {
-    asset: "a1-u4-restaurant.png",
+    asset: "a1-u4-restaurant.webp",
     prompt:
       "a waiter with a notepad takes the order of two friends sitting at a table with a tablecloth in a small family restaurant, bread basket and water bottle on the table, no menus with writing",
   },
   {
-    asset: "a1-u4-tapas.png",
+    asset: "a1-u4-tapas.webp",
     prompt:
       "top view of a wooden table with several small plates of Spanish tapas: potato omelette slices, croquettes, olives, fried potatoes, bread and two glasses of wine",
   },

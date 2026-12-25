@@ -286,7 +286,7 @@ console.log("saved", k.save(), "unit 7 (pl-es) total", renumber(7, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u7-market.png",
+    asset: "a1-pl-u7-market.webp",
     prompt:
       "a young man buys potatoes and tomatoes at an open-air vegetable stall in an old European market square, a smiling middle-aged saleswoman weighs tomatoes on a scale, crates of apples and cucumbers, no signs or price labels with text",
   },

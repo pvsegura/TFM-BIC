@@ -308,7 +308,7 @@ console.log("saved", k.save(), "unit 6 (pl-es) total", renumber(6, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u6-volleyball.png",
+    asset: "a1-pl-u6-volleyball.webp",
     prompt:
       "two male office coworkers chatting next to a desk, one holds a volleyball under his arm and smiles, the other listens with a coffee mug, bright modern office, no screens with text or signs",
   },

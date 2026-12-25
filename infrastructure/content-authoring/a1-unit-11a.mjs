@@ -324,7 +324,7 @@ console.log("11A", a.save(), "unit 11 total", renumber(11));
 
 planImages([
   {
-    asset: "a1-u11-doctor.png",
+    asset: "a1-u11-doctor.webp",
     prompt:
       "a friendly female doctor in a white coat with a stethoscope sits at a desk in a bright clinic office and listens to a young woman patient who touches her throat and looks unwell, a tissue box on the desk, no text, no letters, no numbers, no signs, no posters, no logos",
   },

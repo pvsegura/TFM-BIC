@@ -284,7 +284,7 @@ console.log("7B", b.save(), "unit 7 total", renumber(7));
 
 planImages([
   {
-    asset: "a1-u7-market.png",
+    asset: "a1-u7-market.webp",
     prompt:
       "a young woman with a wicker basket buys oranges and tomatoes at a fruit and vegetable stall inside a large covered market hall with iron columns and a glass dome, a smiling middle-aged vendor weighs fruit, no signs or price labels with text",
   },

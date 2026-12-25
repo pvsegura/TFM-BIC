@@ -286,7 +286,7 @@ console.log("saved", k.save(), "unit 5 (pl-es) total", renumber(5, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u5-flatmates.png",
+    asset: "a1-pl-u5-flatmates.webp",
     prompt:
       "two young women laughing in a small apartment kitchen, one washing dishes at the sink, the other holding a vacuum cleaner, plants on the windowsill, no writing or signs",
   },

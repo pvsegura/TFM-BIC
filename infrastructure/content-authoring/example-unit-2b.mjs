@@ -147,7 +147,7 @@ console.log("saved", k.save(), "unit 2 total", renumber(2));
 
 planImages([
   {
-    asset: "a1-u2-birthday.png",
+    asset: "a1-u2-birthday.webp",
     prompt:
       "a family birthday party at home: a smiling grandfather blows out candles on a cake, family members around him clap, balloons, no text on the cake",
   },

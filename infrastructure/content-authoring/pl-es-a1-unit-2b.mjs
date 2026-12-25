@@ -308,7 +308,7 @@ console.log("saved", k.save(), "unit 2 (pl-es) total", renumber(2, { ...COURSE }
 
 planImages([
   {
-    asset: "a1-pl-u2-cake.png",
+    asset: "a1-pl-u2-cake.webp",
     prompt:
       "three office coworkers, two men and a woman, standing around a desk with a birthday cake with lit candles, coffee cups and small plates, the woman is cutting the cake, cheerful mood, office background",
   },
