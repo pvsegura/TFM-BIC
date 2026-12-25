@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 12A (Final project: an audio documentary; reporting verbs such as ucinać,
 // zastrzegać, wtrącać, w miarę jak / w miarę + genitive, dialogue dashes, editing voices) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-12a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u12-recording-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u12-recording-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -273,7 +273,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u12-recording-pl.png",
+    asset: "c2-u12-recording-pl.webp",
     prompt:
       "Stairwell of an old Warsaw tenement house in soft winter light: a young dark-haired woman with headphones sits on the wooden steps holding a small audio recorder, an elderly man with a moustache tells a story with grand gestures pointing at a creaking step, an elegant woman of about eighty listens from her half-open door with a cup in her hand, a young man climbs past with shopping bags, wrought-iron banister, intimate documentary mood, photorealistic colour photograph, no readable text, no logos",
   },

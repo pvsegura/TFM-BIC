@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 8A (Z rodzynkami czy bez?: Oxford-style debate, roles and turns,
 // refuting with z tego nie wynika / co innego… a co innego, zakazać + genitive) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-8a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u8-debate-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u8-debate-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -273,7 +273,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u8-debate-pl.png",
+    asset: "c2-u8-debate-pl.webp",
     prompt:
       "Living room of an old Warsaw flat turned into a mock formal debate: a dark-haired young Spanish woman stands and argues with one raised finger, two teams of friends face each other across a coffee table with a half-eaten Polish cheesecake with raisins in the centre as evidence, a stern older professor presides with a wooden spoon as gavel, an elderly man holds a kitchen timer in confusion, a cat watches, lively comic mood, photorealistic colour photograph, no text, no logos",
   },

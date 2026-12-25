@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 6A (Bez aluzji, oczywiście: understatement, nie żebym…, presupposition,
 // aspect that gives you away, allusions) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-6a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u6-slides-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u6-slides-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -283,7 +283,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u6-slides-pl.png",
+    asset: "c2-u6-slides-pl.webp",
     prompt:
       "Modern Warsaw office meeting room: a radiant dark-haired young Spanish woman presents in front of a screen covered with chaotic bright coloured shapes and charts, an elegant director in her fifties smiles very politely with narrowed eyes, two colleagues discreetly look at the clock and at a lunch box, daylight, subtle comic mood, photorealistic colour photograph, no readable text, no logos",
   },

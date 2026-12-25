@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 9A (En una página, por favor: report structure, verbs for figures, percentages
 // and points, se desprende que, procede + infinitive, the gerund of result) exercises.
 //   node infrastructure/content-authoring/c2-unit-9a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u9-report.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u9-report.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -280,7 +280,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u9-report.png",
+    asset: "c2-u9-report.webp",
     prompt:
       "Kitchen table in a Valencian flat in the evening: a young blonde Polish woman holds up a single printed page with a satisfied look, opposite her a tall young Spanish man of about 21 hugs an absurdly thick stack of papers protectively, a young Cuban man with flour on his sleeve counts on his fingers, a small toy Roman legionary stands on the papers, a calculator and coffee cups, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },
