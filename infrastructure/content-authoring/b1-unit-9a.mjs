@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 9A (Busco un piso que tenga…: relative clauses with indicative / subjunctive, donde, en el que, con quien) exercises.
 //   node infrastructure/content-authoring/b1-unit-9a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u9-flat.png arrives (a missing image fails content:validate and every deploy).
+// b1-u9-flat.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -309,7 +309,7 @@ console.log("B1 9A", b.save(), "unit 9 total", renumber(9, B1));
 
 planImages([
   {
-    asset: "b1-u9-flat.png",
+    asset: "b1-u9-flat.webp",
     prompt:
       "Two young women sitting close together on a sofa in a Madrid flat, looking at flat adverts on a laptop, one laughing and pointing at a photo on the screen, the other with a sceptical raised eyebrow, a mug of tea and a notebook with a hand-drawn floor plan on the coffee table, warm afternoon light from a balcony window, photorealistic colour photograph, no text, no letters, no readable screen, no logos",
   },

@@ -2,7 +2,7 @@
 // me preocupa que + subjunctive; environment and the neighbourhood) exercises.
 //   node infrastructure/content-authoring/b1-unit-11b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u11-meeting.png arrives (a missing image fails content:validate and every deploy).
+// b1-u11-meeting.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -300,7 +300,7 @@ console.log("B1 11B", b.save(), "unit 11 total", renumber(11, B1));
 
 planImages([
   {
-    asset: "b1-u11-meeting.png",
+    asset: "b1-u11-meeting.webp",
     prompt:
       "A lively neighbourhood residents' meeting in a simple Spanish community hall: a woman in her fifties presiding at a table with papers, an older man with a cap gesturing in protest, an elderly lady with a fan, a young woman with long brown hair and a young man raising their hands to vote, folding chairs and a window showing a sunny empty square, photorealistic colour photograph, no text, no letters, no logos",
   },

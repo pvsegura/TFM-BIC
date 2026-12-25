@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 8B (Una reclamación por escrito: solicito que, hasta que / en cuanto + subjunctive, consumer rights) exercises.
 //   node infrastructure/content-authoring/b1-unit-8b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u8-sofa.png arrives (a missing image fails content:validate and every deploy).
+// b1-u8-sofa.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -343,7 +343,7 @@ console.log("B1 8B", b.save(), "unit 8 total", renumber(8, B1));
 
 planImages([
   {
-    asset: "b1-u8-sofa.png",
+    asset: "b1-u8-sofa.webp",
     prompt:
       "A young woman sitting on the floor of a bright Spanish living room next to a brand-new grey sofa with a big visible stain on the middle seat, typing on a laptop on her knees with a determined face, her male friend standing next to her holding a phone up to take a photo of the stain, cardboard packaging and plastic wrap on the floor, daylight, photorealistic colour photograph, no text, no letters, no readable screen, no logos",
   },

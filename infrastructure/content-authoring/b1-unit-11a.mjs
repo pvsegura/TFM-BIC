@@ -2,7 +2,7 @@
 // agreement, por, irregular participles, headlines, ser vs estar + participle) exercises.
 //   node infrastructure/content-authoring/b1-unit-11a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u11-news.png arrives (a missing image fails content:validate and every deploy).
+// b1-u11-news.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -302,7 +302,7 @@ console.log("B1 11A", b.save(), "unit 11 total", renumber(11, B1));
 
 planImages([
   {
-    asset: "b1-u11-news.png",
+    asset: "b1-u11-news.webp",
     prompt:
       "Sunday breakfast in a small bright Madrid kitchen: a young man reading the news on a tablet with a surprised expression, a young woman with long brown hair leaning over his shoulder pointing at the screen with delight, coffee cups and toast on the table, morning light through the window, photorealistic colour photograph, no readable text on the screen, no letters, no logos",
   },

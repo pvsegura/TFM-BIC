@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 6A (¿Qué harías tú?: imaginary situations, conditional, advice) exercises.
 //   node infrastructure/content-authoring/b1-unit-6a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u6-lottery.png arrives (a missing image fails content:validate and every deploy).
+// b1-u6-lottery.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -308,7 +308,7 @@ console.log("B1 6A", b.save(), "unit 6 total", renumber(6, B1));
 
 planImages([
   {
-    asset: "b1-u6-lottery.png",
+    asset: "b1-u6-lottery.webp",
     prompt:
       "Four young friends at a small table in a cosy Spanish bar at Christmas time, one young man proudly holding up a paper lottery ticket seen from the back, a young woman laughing, a blonde young woman shrugging sceptically, a young man dreaming with his eyes half closed, warm Christmas lights and a small decorated tree in the background, photorealistic colour photograph, no text, no letters, no numbers, no readable tickets, no logos",
   },

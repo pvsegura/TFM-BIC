@@ -2,7 +2,7 @@
 // seguir + gerund, seguir sin, ya no / todavía; life changes) exercises.
 //   node infrastructure/content-authoring/b1-unit-10b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u10-painter.png arrives (a missing image fails content:validate and every deploy).
+// b1-u10-painter.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -294,7 +294,7 @@ console.log("B1 10B", b.save(), "unit 10 total", renumber(10, B1));
 
 planImages([
   {
-    asset: "b1-u10-painter.png",
+    asset: "b1-u10-painter.webp",
     prompt:
       "A cheerful retired Spanish man in his mid sixties painting a landscape on an easel on the sunny terrace of a stone house in a small town in Cuenca, holding a brush, his adult son around thirty and a young woman with long brown hair arriving with a weekend bag and laughing, guitar leaning against the wall, warm afternoon light, photorealistic colour photograph, no text, no letters, no logos",
   },

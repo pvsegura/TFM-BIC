@@ -2,7 +2,7 @@
 // reported speech without tense change, polecam, żeby + past / warto, to, co, który / gdzie, od + genitive, nadal) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-12a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u12-valencia.png arrives (a missing image fails content:validate and every deploy).
+// b1-u12-valencia.webp arrives (a missing image fails content:validate and every deploy).
 // Facts checked 2026-12-16: Turia diverted after the 1957 flood, riverbed park about 9 km; Lonja de la Seda 15th c.,
 // UNESCO 1996; Tribunal de las Aguas meets on Thursdays at noon at the cathedral (UNESCO 2009); Fallas UNESCO 2016.
 import { kit, renumber } from "./ex-kit.mjs";

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B1 unit 6B (Gdzie on może być?: pewnie, chyba, może, musi for deduction, ze + number) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-6b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u6-station.png arrives (a missing image fails content:validate and every deploy).
+// b1-u6-station.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

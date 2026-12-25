@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 1A (¡No os lo vais a creer! anecdotes, pluscuamperfecto) exercises.
 //   node infrastructure/content-authoring/b1-unit-1a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u1-wedding.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u1-wedding.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -334,7 +334,7 @@ console.log("B1 1A", b.save(), "unit 1 total", renumber(1, B1));
 
 planImages([
   {
-    asset: "b1-u1-wedding.png",
+    asset: "b1-u1-wedding.webp",
     prompt:
       "A young man in a dark suit sitting at a wedding banquet table with an embarrassed, confused smile, surrounded by laughing guests of different ages, a bride and groom standing in the background looking at him in surprise, elegant hotel dining room with flowers and white tablecloths, warm light, photorealistic colour photograph, no text, no letters, no numbers, no menus, no name cards, no logos",
   },

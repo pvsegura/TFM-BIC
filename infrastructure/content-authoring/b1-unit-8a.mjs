@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 8A (Estimada señora: formal e-mails, usted, para que / antes de que / sin que) exercises.
 //   node infrastructure/content-authoring/b1-unit-8a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u8-email.png arrives (a missing image fails content:validate and every deploy).
+// b1-u8-email.webp arrives (a missing image fails content:validate and every deploy).
 // Le agradecería que + imperfect subjunctive is B2: requests use podría, quisiera, ¿sería posible…? and le ruego que.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
@@ -319,7 +319,7 @@ console.log("B1 8A", b.save(), "unit 8 total", renumber(8, B1));
 
 planImages([
   {
-    asset: "b1-u8-email.png",
+    asset: "b1-u8-email.webp",
     prompt:
       "A young woman at a desk in a bright modern office, looking at a laptop with a slightly embarrassed smile, her male colleague standing behind her pointing at the screen and laughing, a coffee cup and a notebook on the desk, a large window with a sunny Spanish city view, photorealistic colour photograph, no text, no letters, no readable screen, no logos",
   },

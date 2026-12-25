@@ -2,7 +2,7 @@
 // percentages, numerals ≥ 5 and fractions with genitive and singular verb; martwi mnie, że; environment) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-11b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u11-meeting.png arrives (a missing image fails content:validate and every deploy).
+// b1-u11-meeting.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

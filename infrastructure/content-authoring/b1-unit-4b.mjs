@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 4B (Nos llevamos bien: character, ser/estar, caer bien, reciprocal se) exercises.
 //   node infrastructure/content-authoring/b1-unit-4b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u4-flatmates.png arrives (a missing image fails content:validate and every deploy).
+// b1-u4-flatmates.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -299,7 +299,7 @@ console.log("B1 4B", b.save(), "unit 4 total", renumber(4, B1));
 
 planImages([
   {
-    asset: "b1-u4-flatmates.png",
+    asset: "b1-u4-flatmates.webp",
     prompt:
       "Two young men laughing in a small apartment kitchen, one tidy one wearing an apron and holding a plate of Spanish potato omelette, the other with messy hair pointing at a pair of socks left on the kitchen counter, labelled storage jars on the shelves with blank labels, warm evening light, friendly humorous mood, photorealistic colour photograph, no text, no letters, no numbers, no writing on the labels, no logos",
   },

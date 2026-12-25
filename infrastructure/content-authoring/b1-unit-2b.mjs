@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 2B (Cuando sea mayor… time clauses with the subjunctive) exercises.
 //   node infrastructure/content-authoring/b1-unit-2b.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u2-letter.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u2-letter.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -306,7 +306,7 @@ console.log("B1 2B", b.save(), "unit 2 total", renumber(2, B1));
 
 planImages([
   {
-    asset: "b1-u2-letter.png",
+    asset: "b1-u2-letter.webp",
     prompt:
       "Three young friends, two women and one man, sitting on the floor of a childhood bedroom around an open old tin box full of small toys, plastic dinosaurs and a child's colourful drawings of dogs, one woman laughing while she reads an old folded letter seen from the back, the others leaning in and smiling, cardboard moving boxes, soft afternoon light, photorealistic colour photograph, no text, no letters, no numbers, no readable writing, no logos",
   },

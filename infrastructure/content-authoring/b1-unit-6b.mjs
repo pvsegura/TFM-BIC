@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 6B (¿Dónde estará?: future of probability, a lo mejor / quizás / puede que, deber de) exercises.
 //   node infrastructure/content-authoring/b1-unit-6b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u6-station.png arrives (a missing image fails content:validate and every deploy).
+// b1-u6-station.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -290,7 +290,7 @@ console.log("B1 6B", b.save(), "unit 6 total", renumber(6, B1));
 
 planImages([
   {
-    asset: "b1-u6-station.png",
+    asset: "b1-u6-station.webp",
     prompt:
       "Three young friends with weekend backpacks standing in a large modern Spanish railway station, one young woman holding a phone to her ear with a worried face, another young woman looking around, a young man checking his wristwatch, a high-speed train in the background, morning light through a big glass roof, photorealistic colour photograph, no text, no letters, no numbers, no readable signs or screens, no logos",
   },

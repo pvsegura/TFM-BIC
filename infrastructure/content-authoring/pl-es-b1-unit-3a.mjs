@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 3A (Radzę ci, żebyś… advice, infinitive vs żeby + past) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-3a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u3-advice.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u3-advice.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

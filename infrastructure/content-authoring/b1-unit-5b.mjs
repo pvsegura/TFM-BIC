@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 5B (Por un lado…: debating, argument connectors, lo + adjective) exercises.
 //   node infrastructure/content-authoring/b1-unit-5b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u5-meeting.png arrives (a missing image fails content:validate and every deploy).
+// b1-u5-meeting.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -325,7 +325,7 @@ console.log("B1 5B", b.save(), "unit 5 total", renumber(5, B1));
 
 planImages([
   {
-    asset: "b1-u5-meeting.png",
+    asset: "b1-u5-meeting.webp",
     prompt:
       "A residents' meeting in the entrance hall of an old European apartment building with a wooden staircase and no lift, an elderly woman with a walking stick sitting on a folding chair, a middle-aged man standing with his arms crossed, a young blonde woman explaining something with her hands, a man holding a clipboard and a pen, a few other neighbours in the background raising their hands to vote, warm afternoon light, photorealistic colour photograph, no text, no letters, no numbers, no readable papers, no logos",
   },

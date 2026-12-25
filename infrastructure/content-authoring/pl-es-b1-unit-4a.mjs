@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 4A (Cieszę się, że jesteś! emotions, their cases, że + indicative, position of się) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-4a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u4-airport.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u4-airport.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B1 unit 9A (Mieszkanie, które…: który in all cases, szukać + genitive, flat adverts) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-9a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u9-flat.png arrives (a missing image fails content:validate and every deploy).
+// b1-u9-flat.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 1B (Kroki w kuchni: linking a story, duration vs result, mieć + infinitive) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-1b.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u1-goat.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u1-goat.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

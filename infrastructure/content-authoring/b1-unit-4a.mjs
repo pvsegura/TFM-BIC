@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 4A (Me alegro de que estés aquí: emotions, subjunctive, haya + participle) exercises.
 //   node infrastructure/content-authoring/b1-unit-4a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u4-airport.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u4-airport.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -317,7 +317,7 @@ console.log("B1 4A", b.save(), "unit 4 total", renumber(4, B1));
 
 planImages([
   {
-    asset: "b1-u4-airport.png",
+    asset: "b1-u4-airport.webp",
     prompt:
       "Airport arrivals hall, a young man holding a bouquet of white daisies looks surprised and a little disappointed as a smiling young woman in a winter coat walks towards him, next to her another cheerful young man pulls her suitcase, other travellers blurred in the background, bright natural light, humorous romantic mood, photorealistic colour photograph, no text, no letters, no numbers, no signs, no flight boards, no logos",
   },

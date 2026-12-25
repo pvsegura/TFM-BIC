@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 2A (¡Que te vaya bien! wishes, present subjunctive) exercises.
 //   node infrastructure/content-authoring/b1-unit-2a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u2-wishes.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u2-wishes.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -317,7 +317,7 @@ console.log("B1 2A", b.save(), "unit 2 total", renumber(2, B1));
 
 planImages([
   {
-    asset: "b1-u2-wishes.png",
+    asset: "b1-u2-wishes.webp",
     prompt:
       "Farewell party in a cosy living room, a young woman moved to tears and smiling as she opens a cardboard box full of small folded blank paper notes, her young friends, men and women, standing around her raising glasses, a suitcase standing next to the sofa, string lights, warm evening light, photorealistic colour photograph, no text, no letters, no numbers, no writing on the notes, no banners, no logos",
   },

@@ -2,7 +2,7 @@
 // prefixed perfectives, właśnie + perfective; job interview) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-10a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u10-interview.png arrives (a missing image fails content:validate and every deploy).
+// b1-u10-interview.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 1A (Nie uwierzycie! anecdotes, aspect in a story) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-1a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u1-wedding.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u1-wedding.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

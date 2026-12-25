@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 9B (¿Cómo se pide la cita?: impersonal and passive se, agreement, 3rd person plural without subject) exercises.
 //   node infrastructure/content-authoring/b1-unit-9b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u9-office.png arrives (a missing image fails content:validate and every deploy).
+// b1-u9-office.webp arrives (a missing image fails content:validate and every deploy).
 // Facts checked 2026-12-16 (sede.policia.gob.es): EU citizens staying > 3 months register with Extranjería,
 // cita previa, form EX-18, fee 790 code 012; padrón is a separate trámite at the ayuntamiento.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
@@ -288,7 +288,7 @@ console.log("B1 9B", b.save(), "unit 9 total", renumber(9, B1));
 
 planImages([
   {
-    asset: "b1-u9-office.png",
+    asset: "b1-u9-office.webp",
     prompt:
       "A young woman and a young man sitting at the counter of a Spanish public office, the woman handing a neat pile of documents and photocopies to a smiling middle-aged civil servant behind a glass window, the young man next to her looking proud, a queue number display and plastic chairs in the background, bright fluorescent light, photorealistic colour photograph, no text, no letters, no readable documents, no logos",
   },

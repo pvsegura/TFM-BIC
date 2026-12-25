@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 3A (Te recomiendo que… advice, es mejor + inf. / que + subjunctive) exercises.
 //   node infrastructure/content-authoring/b1-unit-3a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u3-advice.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u3-advice.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -324,7 +324,7 @@ console.log("B1 3A", b.save(), "unit 3 total", renumber(3, B1));
 
 planImages([
   {
-    asset: "b1-u3-advice.png",
+    asset: "b1-u3-advice.webp",
     prompt:
       "A tired young man asleep on a living room sofa with his mouth slightly open and dark circles under his eyes, several empty coffee cups on the table in front of him, next to him a young woman and another young man arguing cheerfully with lively hand gestures and not noticing he has fallen asleep, cosy apartment, daylight, humorous mood, photorealistic colour photograph, no text, no letters, no numbers, no logos on the cups",
   },

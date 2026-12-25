@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 2B (Kiedy będę duża… time clauses with the future, dopóki nie, zostać + instr.) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-2b.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u2-letter.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u2-letter.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

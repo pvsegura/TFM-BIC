@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 1B (Pasos en la cocina: linking a story, estuve + gerundio, iba a) exercises.
 //   node infrastructure/content-authoring/b1-unit-1b.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u1-goat.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u1-goat.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -341,7 +341,7 @@ console.log("B1 1B", b.save(), "unit 1 total", renumber(1, B1));
 
 planImages([
   {
-    asset: "b1-u1-goat.png",
+    asset: "b1-u1-goat.webp",
     prompt:
       "A goat standing on a rustic wooden kitchen table at night, caught eating a piece of cheese in the beam of a flashlight, a surprised young woman and a young man holding the flashlight in the doorway, old stone country house kitchen with stacked firewood by the wall, dark background, warm flashlight glow, humorous mood, photorealistic colour photograph, no text, no letters, no numbers, no labels, no logos",
   },

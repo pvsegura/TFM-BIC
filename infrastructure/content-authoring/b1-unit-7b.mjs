@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 7B (Me preguntó si…: reported speech in the past, tense shift, time words) exercises.
 //   node infrastructure/content-authoring/b1-unit-7b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u7-date.png arrives (a missing image fails content:validate and every deploy).
+// b1-u7-date.webp arrives (a missing image fails content:validate and every deploy).
 // Past reported requests (que + imperfect subjunctive) are B2: here they are quoted directly.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
@@ -319,7 +319,7 @@ console.log("B1 7B", b.save(), "unit 7 total", renumber(7, B1));
 
 planImages([
   {
-    asset: "b1-u7-date.png",
+    asset: "b1-u7-date.webp",
     prompt:
       "Three young friends at a kitchen table in a bright Spanish flat, coffee cups and toast, the young woman in the middle telling an exciting story with her hands while holding a ringing mobile phone and looking at it in surprise, the other woman listening with a big curious smile, the young man leaning back laughing, morning light through the window, photorealistic colour photograph, no text, no letters, no readable screen, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B1 unit 9B (Jak się to załatwia?: impersonal się, potrzebny / potrzeba, 3rd person plural without subject) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-9b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u9-office.png arrives (a missing image fails content:validate and every deploy).
+// b1-u9-office.webp arrives (a missing image fails content:validate and every deploy).
 // Facts checked 2026-12-16 (gov.pl, urzędy wojewódzkie): EU citizens staying > 3 months register in person with the
 // wojewoda and get a zaświadczenie o zarejestrowaniu pobytu, needed for PESEL; zameldowanie is separate (gmina).
 import { kit, renumber } from "./ex-kit.mjs";

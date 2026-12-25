@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 5A (No creo que sea verdad: opinions, indicative vs subjunctive) exercises.
 //   node infrastructure/content-authoring/b1-unit-5a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u5-debate.png arrives (a missing image fails content:validate and every deploy).
+// b1-u5-debate.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -323,7 +323,7 @@ console.log("B1 5A", b.save(), "unit 5 total", renumber(5, B1));
 
 planImages([
   {
-    asset: "b1-u5-debate.png",
+    asset: "b1-u5-debate.webp",
     prompt:
       "Four young friends arguing cheerfully around a table in a lively Spanish bar at night, one woman counting arguments on her fingers, a young man pointing at his wristwatch, another woman shrugging, a man laughing, glasses and small plates of tapas on the table, a television on the wall showing only a blurred image, warm light, photorealistic colour photograph, no text, no letters, no numbers, no readable screens, no logos",
   },

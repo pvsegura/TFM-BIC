@@ -2,7 +2,7 @@
 // reported speech, recomendar que + subjunctive, lo que / donde, desde hace / seguir, connectors) exercises.
 //   node infrastructure/content-authoring/b1-unit-12a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u12-krakow.png arrives (a missing image fails content:validate and every deploy).
+// b1-u12-krakow.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -328,7 +328,7 @@ console.log("B1 12A", b.save(), "unit 12 total", renumber(12, B1));
 
 planImages([
   {
-    asset: "b1-u12-krakow.png",
+    asset: "b1-u12-krakow.webp",
     prompt:
       "A young woman with long brown hair photographing the main market square of Krakow with a camera at golden hour, the Renaissance Cloth Hall and the two towers of St Mary's Basilica in the background, a young man beside her eating a ring-shaped bread from a street cart, pigeons and passers-by, warm light, photorealistic colour photograph, no text, no letters, no logos",
   },

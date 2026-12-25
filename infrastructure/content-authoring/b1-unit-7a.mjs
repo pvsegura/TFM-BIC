@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — B1 unit 7A (Me ha dicho que…: reported speech in the present, questions, requests) exercises.
 //   node infrastructure/content-authoring/b1-unit-7a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u7-messages.png arrives (a missing image fails content:validate and every deploy).
+// b1-u7-messages.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -315,7 +315,7 @@ console.log("B1 7A", b.save(), "unit 7 total", renumber(7, B1));
 
 planImages([
   {
-    asset: "b1-u7-messages.png",
+    asset: "b1-u7-messages.webp",
     prompt:
       "Two young women in the hallway of a cosy shared flat, one just arriving with a weekend bag and a phone with a black screen in her hand, looking guilty, the other holding a long handwritten list on a sheet of paper and pointing at it with an amused, slightly annoyed face, keys on a small table, warm evening light, photorealistic colour photograph, no text, no letters, no readable writing on the paper, no logos",
   },

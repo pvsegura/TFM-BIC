@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B1 unit 8A (Szanowna Pani: formal e-mails, Pan / Pani, verbal nouns, aby, zanim) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-8a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u8-email.png arrives (a missing image fails content:validate and every deploy).
+// b1-u8-email.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

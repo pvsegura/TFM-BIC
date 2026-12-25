@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — B1 unit 3B (¡No se lo digas! rules, warnings, negative imperative) exercises.
 //   node infrastructure/content-authoring/b1-unit-3b.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u3-parrot.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u3-parrot.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -318,7 +318,7 @@ console.log("B1 3B", b.save(), "unit 3 total", renumber(3, B1));
 
 planImages([
   {
-    asset: "b1-u3-parrot.png",
+    asset: "b1-u3-parrot.webp",
     prompt:
       "An elderly woman raising her index finger as she gives strict instructions to a young woman and a young man who is taking notes in a small notebook seen from behind, a colourful parrot perched on the back of a chair next to her with its beak wide open as if talking, an open birdcage, cosy old-fashioned living room with plants, warm daylight, humorous mood, photorealistic colour photograph, no text, no letters, no numbers, no readable writing, no logos",
   },

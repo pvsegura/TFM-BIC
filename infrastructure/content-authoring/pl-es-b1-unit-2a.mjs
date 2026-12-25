@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 2A (Wszystkiego dobrego! wishes, żeby + past, życzyć, oby, niech) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-2a.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u2-wishes.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u2-wishes.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

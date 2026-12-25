@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B1 unit 7B (Zapytał, czy…: past reported speech, the tense does not change) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-7b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u7-date.png arrives (a missing image fails content:validate and every deploy).
+// b1-u7-date.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

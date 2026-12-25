@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — B1 unit 3B (Nie mów nikomu! rules, warnings, aspect in negative imperatives) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-3b.mjs
-// Images are supplied by the owner (no paid API); both courses share b1-u3-parrot.png.
+// Images are supplied by the owner (no paid API); both courses share b1-u3-parrot.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "b1" };

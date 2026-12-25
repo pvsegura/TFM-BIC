@@ -2,7 +2,7 @@
 // llevar + gerund, acabar de; job interview) exercises.
 //   node infrastructure/content-authoring/b1-unit-10a.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u10-interview.png arrives (a missing image fails content:validate and every deploy).
+// b1-u10-interview.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const B1 = { level: "b1", status: "draft" };
@@ -317,7 +317,7 @@ console.log("B1 10A", b.save(), "unit 10 total", renumber(10, B1));
 
 planImages([
   {
-    asset: "b1-u10-interview.png",
+    asset: "b1-u10-interview.webp",
     prompt:
       "A job interview in a bright modern Spanish travel agency office: a young woman with long brown hair in a smart blazer, slightly nervous but smiling, sitting across a desk from a friendly woman in her fifties with reading glasses who holds a printed CV, travel posters out of focus on the wall, laptop on the desk, warm daylight, photorealistic colour photograph, no text, no letters, no logos",
   },

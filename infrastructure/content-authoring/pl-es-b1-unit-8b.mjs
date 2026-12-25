@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — B1 unit 8B (Składam reklamację: żądać + genitive, dopóki nie, jak tylko, po + verbal noun, dates) exercises.
 //   node infrastructure/content-authoring/pl-es-b1-unit-8b.mjs
 // Images are supplied by the owner (no paid API). The lesson has no image block until
-// b1-u8-sofa.png arrives (a missing image fails content:validate and every deploy).
+// b1-u8-sofa.webp arrives (a missing image fails content:validate and every deploy).
 // Facts checked 2026-12-16: 14 days for the seller to answer a consumer complaint, silence = accepted (UOKiK).
 import { kit, renumber } from "./ex-kit.mjs";
 
