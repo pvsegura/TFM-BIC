@@ -31,7 +31,7 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
   (autodefinidos), vocabulario temático, tablas de conjugación, verbos irregulares, pronombres y
   derivaciones.
 - **Imágenes (desde 2026-11-29): NO usar la API de Gemini ni ninguna API de pago.** Dar al usuario el prompt y la ruta
-  (`content/images/<asset>.png`) y él aporta la imagen. Estilo elegido: fotografía realista en color, luz cálida
+  (`content/images/<asset>.png`; al llegar, `node infrastructure/images/to-webp.mjs` la pasa a WebP) y él aporta la imagen. Estilo elegido: fotografía realista en color, luz cálida
   (como las de la 4A); las 12 de las unidades 1–3 del A2 se sustituyen. Las ilustraciones no deben contener texto, mapas ni
   carteles.
 - **Subir (push):** solo cuando el usuario lo diga explícitamente en ese turno («sube con
@@ -126,10 +126,9 @@ CLI) exactamente donde se dejó. Léelo entero antes de tocar nada.
    - `planImages([...])` añade el prompt a `content/images/plan.json`.
    - Cada lección lleva unos 35 ejercicios repartidos entre todas las fases.
 3. Ejecutar `node infrastructure/content-authoring/<script>.mjs`.
-4. Generar la imagen (unos 0,03 $ cada una):
-   `packages/data/node_modules/.bin/tsx infrastructure/images/generate-images.mts --limit 1`.
-   Modelo `gemini-3.1-flash-lite-image`; los créditos se añaden solos. **Mirar la imagen** antes de
-   aceptarla (sin texto inventado).
+4. Pedir la foto al usuario (prompt + nombre `<asset>.png`), guardarla en `content/images`, añadir su
+   entrada en `credits.json` y ejecutar `node infrastructure/images/to-webp.mjs`: la convierte a WebP
+   y cambia el nombre donde se use. Nunca usar la API de pago.
 5. Ejecutar `npx prettier --write` sobre los ficheros nuevos, luego `pnpm content:validate` y los
    tests de contenido.
 6. Generar los libros:

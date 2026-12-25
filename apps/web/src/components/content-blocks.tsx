@@ -287,6 +287,7 @@ function ImageView({
         src={`/content-images/${encodeURIComponent(block.asset)}`}
         alt={block.alt}
         loading="lazy"
+        decoding="async"
         className="w-full rounded-lg"
       />
       {block.caption ? (
