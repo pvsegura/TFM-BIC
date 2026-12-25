@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-future",
+  "languageId": "es",
+  "status": "published",
+  "order": 280,
+  "category": "verbs",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Czas przyszły: hablaré, tendré",
+  "description": "Futuro simple oraz jego nieregularne tematy.",
+  "sections": [
+    {
+      "text": "Futuro tworzymy inaczej niż inne czasy: końcówki dodajemy do całego bezokolicznika i są one takie same dla wszystkich czasowników: -é, -ás, -á, -emos, -éis, -án.",
+      "table": {
+        "columns": ["Osoba", "hablar", "comer", "tener"],
+        "rows": [
+          ["yo", "hablaré", "comeré", "tendré"],
+          ["tú", "hablarás", "comerás", "tendrás"],
+          ["él / ella / usted", "hablará", "comerá", "tendrá"],
+          ["nosotros", "hablaremos", "comeremos", "tendremos"],
+          ["vosotros", "hablaréis", "comeréis", "tendréis"],
+          ["ellos / ustedes", "hablarán", "comerán", "tendrán"]
+        ]
+      }
+    },
+    {
+      "heading": "Nieregularne tematy",
+      "table": {
+        "columns": ["Bezokolicznik", "yo", "Bezokolicznik", "yo"],
+        "rows": [
+          ["tener", "tendré", "poder", "podré"],
+          ["poner", "pondré", "saber", "sabré"],
+          ["venir", "vendré", "haber", "habré"],
+          ["salir", "saldré", "querer", "querré"],
+          ["hacer", "haré", "decir", "diré"]
+        ]
+      }
+    },
+    {
+      "heading": "Futuro, ir a czy czas teraźniejszy?",
+      "text": "O planach mówimy najczęściej ir a + bezokolicznik (Voy a llamar a mi madre) albo czasem teraźniejszym (Mañana trabajo). Futuro pasuje do prognoz, obietnic i przypuszczeń. Może też wyrażać domysł o teraźniejszości: Serán las ocho (jest chyba ósma).",
+      "examples": [
+        {
+          "text": "Mañana lloverá en el norte.",
+          "translation": "Jutro na północy będzie padać."
+        },
+        {
+          "text": "Te llamaré, te lo prometo.",
+          "translation": "Zadzwonię, obiecuję."
+        },
+        {
+          "text": "¿Dónde estará Pablo?",
+          "translation": "Gdzie może być Pablo?",
+          "note": "Przypuszczenie, nie przyszłość."
+        }
+      ]
+    }
+  ]
+}

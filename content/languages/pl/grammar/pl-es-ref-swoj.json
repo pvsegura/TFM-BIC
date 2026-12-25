@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-swoj",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1320,
+  "category": "pronouns",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "Swój: mi, tu, su… del propio sujeto",
+  "description": "Por qué se dice Mam swój klucz.",
+  "sections": [
+    {
+      "text": "Cuando lo poseído pertenece al sujeto de la frase, el polaco prefiere swój, que sirve para todas las personas: Lubię swoją pracę (me gusta mi trabajo). En tercera persona la diferencia es de significado: Ona kocha swojego męża es «ama a su marido» (el de ella); Ona kocha jej męża es «ama al marido de otra».",
+      "table": {
+        "columns": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"],
+        "rows": [
+          ["acusativo", "swój / swojego (ser vivo)", "swoją", "swoje", "swoje / swoich"],
+          ["genitivo", "swojego", "swojej", "swojego", "swoich"],
+          ["dativo", "swojemu", "swojej", "swojemu", "swoim"],
+          ["instrumental", "swoim", "swoją", "swoim", "swoimi"],
+          ["locativo", "swoim", "swojej", "swoim", "swoich"]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo no se usa",
+      "text": "Swój no acompaña al sujeto, así que no aparece en nominativo en frases como Moja siostra mieszka w Łodzi. Y con familia y partes del cuerpo se omite a menudo: Idę do mamy (voy a casa de mi madre), Myję ręce (me lavo las manos).",
+      "examples": [
+        {
+          "text": "Zapomniałem swojego hasła.",
+          "translation": "He olvidado mi contraseña."
+        },
+        {
+          "text": "Marek pojechał swoim samochodem.",
+          "translation": "Marek fue en su coche (el suyo)."
+        }
+      ]
+    }
+  ]
+}

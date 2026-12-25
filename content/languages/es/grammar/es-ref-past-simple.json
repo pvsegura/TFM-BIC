@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-past-simple",
+  "languageId": "es",
+  "status": "published",
+  "order": 230,
+  "category": "verbs",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Pretérito indefinido: hablé, comí, fui",
+  "description": "Zakończone wydarzenia w przeszłości.",
+  "sections": [
+    {
+      "text": "Pretérito indefinido opowiada o wydarzeniach zakończonych w zamkniętym okresie: ayer, la semana pasada, en 2019, hace dos años. Czasowniki na -er i -ir mają te same końcówki. Akcent w pierwszej i trzeciej osobie jest bardzo ważny: hablo to „mówię”, a habló to „powiedział”.",
+      "table": {
+        "columns": ["Osoba", "hablar", "comer", "vivir"],
+        "rows": [
+          ["yo", "hablé", "comí", "viví"],
+          ["tú", "hablaste", "comiste", "viviste"],
+          ["él / ella / usted", "habló", "comió", "vivió"],
+          ["nosotros", "hablamos", "comimos", "vivimos"],
+          ["vosotros", "hablasteis", "comisteis", "vivisteis"],
+          ["ellos / ustedes", "hablaron", "comieron", "vivieron"]
+        ]
+      }
+    },
+    {
+      "heading": "Najważniejsze nieregularne",
+      "text": "Ser i ir mają identyczne formy; znaczenie wynika z kontekstu: Fui al cine (poszedłem do kina), Fue un buen día (to był dobry dzień).",
+      "table": {
+        "columns": ["Osoba", "ser / ir", "hacer", "dar"],
+        "rows": [
+          ["yo", "fui", "hice", "di"],
+          ["tú", "fuiste", "hiciste", "diste"],
+          ["él / ella / usted", "fue", "hizo", "dio"],
+          ["nosotros", "fuimos", "hicimos", "dimos"],
+          ["vosotros", "fuisteis", "hicisteis", "disteis"],
+          ["ellos / ustedes", "fueron", "hicieron", "dieron"]
+        ]
+      }
+    },
+    {
+      "heading": "Czasowniki ze zmienionym tematem",
+      "text": "Te czasowniki mają wspólne końcówki: -e, -iste, -o, -imos, -isteis, -ieron i nie mają akcentu graficznego. Gdy temat kończy się na j, w trzeciej osobie liczby mnogiej jest -eron: dijeron, trajeron.",
+      "table": {
+        "columns": ["Bezokolicznik", "Temat", "yo", "ellos"],
+        "rows": [
+          ["tener", "tuv-", "tuve", "tuvieron"],
+          ["estar", "estuv-", "estuve", "estuvieron"],
+          ["poder", "pud-", "pude", "pudieron"],
+          ["poner", "pus-", "puse", "pusieron"],
+          ["saber", "sup-", "supe", "supieron"],
+          ["venir", "vin-", "vine", "vinieron"],
+          ["querer", "quis-", "quise", "quisieron"],
+          ["decir", "dij-", "dije", "dijeron"],
+          ["traer", "traj-", "traje", "trajeron"]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Ayer fuimos a la playa.",
+          "translation": "Wczoraj poszliśmy na plażę."
+        },
+        {
+          "text": "Nací en 1990.",
+          "translation": "Urodziłem / urodziłam się w 1990 roku."
+        },
+        {
+          "text": "¿Qué hiciste el sábado?",
+          "translation": "Co robiłeś / robiłaś w sobotę?"
+        }
+      ]
+    }
+  ]
+}

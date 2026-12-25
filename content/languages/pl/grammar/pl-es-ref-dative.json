@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-dative",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1250,
+  "category": "nouns",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "El dativo: a quién, para quién",
+  "description": "Dar, ayudar, contar algo a alguien.",
+  "sections": [
+    {
+      "text": "El dativo responde a komu? czemu? (¿a quién?, ¿a qué?) y equivale casi siempre a nuestro complemento indirecto: Daję mamie kwiaty (le doy flores a mi madre). También lo exigen verbos que en español llevan complemento directo, como pomagać (ayudar) o dziękować (agradecer).",
+      "table": {
+        "columns": ["Género", "Terminación", "Ejemplo"],
+        "rows": [
+          ["masculino", "-owi", "syn → synowi, Adam → Adamowi, kolega → koledze (como femenino)"],
+          [
+            "masculino, pocas palabras",
+            "-u",
+            "ojciec → ojcu, brat → bratu, pan → panu, pies → psu"
+          ],
+          [
+            "femenino",
+            "-e (con cambio) / -i / -y",
+            "mama → mamie, siostra → siostrze, babcia → babci"
+          ],
+          ["neutro", "-u", "dziecko → dziecku"],
+          ["plural (todos)", "-om", "rodzice → rodzicom, dzieci → dzieciom"]
+        ]
+      }
+    },
+    {
+      "heading": "En femenino, como el locativo",
+      "text": "En femenino singular el dativo y el locativo son iguales: o mamie, mamie; o siostrze, siostrze. Si ya sabes uno, sabes el otro."
+    },
+    {
+      "heading": "Verbos y frases con dativo",
+      "examples": [
+        {
+          "text": "Pomagam siostrze.",
+          "translation": "Ayudo a mi hermana."
+        },
+        {
+          "text": "Dziękuję panu.",
+          "translation": "Le doy las gracias. (a un hombre)"
+        },
+        {
+          "text": "Kupiłem dzieciom lody.",
+          "translation": "Les compré helados a los niños."
+        },
+        {
+          "text": "Zimno mi.",
+          "translation": "Tengo frío.",
+          "note": "Literalmente «frío a mí»: sensaciones con dativo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-genitive-plural",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1280,
+  "category": "nouns",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "El genitivo plural: pięć domów, dużo kobiet",
+  "description": "La forma que piden los números a partir de cinco.",
+  "sections": [
+    {
+      "text": "Lo necesitas todos los días: detrás de los números desde cinco, de dużo (mucho), mało (poco), kilka (algunos), ile (cuánto), de nie ma y de las preposiciones de genitivo. La regla general: el masculino añade -ów y el femenino y el neutro pierden la vocal final.",
+      "table": {
+        "columns": ["Tipo", "Singular", "Genitivo plural", "Regla"],
+        "rows": [
+          ["masculino duro", "dom, kot, student", "domów, kotów, studentów", "-ów"],
+          ["masculino blando", "dzień, hotel, lekarz", "dni, hoteli, lekarzy", "-i / -y"],
+          ["femenino en -a", "kobieta, godzina", "kobiet, godzin", "sin terminación"],
+          ["neutro", "miasto, piwo", "miast, piw", "sin terminación"],
+          [
+            "con cambio de vocal",
+            "książka, jabłko, siostra",
+            "książek, jabłek, sióstr",
+            "aparece e; o → ó"
+          ],
+          ["femenino en consonante", "noc, rzecz", "nocy, rzeczy", "-y / -i"]
+        ]
+      }
+    },
+    {
+      "heading": "Irregulares frecuentes",
+      "text": "Ludzie → ludzi, dzieci → dzieci, lata → lat, tygodnie → tygodni, bracia → braci, pieniądze → pieniędzy.",
+      "examples": [
+        {
+          "text": "Mam pięć minut.",
+          "translation": "Tengo cinco minutos."
+        },
+        {
+          "text": "Ile masz lat?",
+          "translation": "¿Cuántos años tienes?"
+        },
+        {
+          "text": "W mieście jest dużo turystów.",
+          "translation": "En la ciudad hay muchos turistas."
+        },
+        {
+          "text": "Nie ma biletów.",
+          "translation": "No hay entradas."
+        }
+      ]
+    }
+  ]
+}

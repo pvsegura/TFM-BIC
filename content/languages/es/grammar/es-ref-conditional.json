@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-conditional",
+  "languageId": "es",
+  "status": "published",
+  "order": 320,
+  "category": "verbs",
+  "instructionLanguage": "pl",
+  "title": "Condicional: hablaría, me gustaría",
+  "description": "Tryb przypuszczający i grzeczne prośby. Dla poziomu A2+/B1.",
+  "sections": [
+    {
+      "text": "Condicional odpowiada polskiemu „-by”: hablaría = mówiłbym / mówiłabym. Tak jak w futuro, końcówki dodajemy do całego bezokolicznika (-ía, -ías, -ía, -íamos, -íais, -ían), a nieregularne tematy są te same co w futuro: tendría, haría, podría, diría.",
+      "table": {
+        "columns": ["Osoba", "hablar", "poder", "hacer"],
+        "rows": [
+          ["yo", "hablaría", "podría", "haría"],
+          ["tú", "hablarías", "podrías", "harías"],
+          ["él / ella / usted", "hablaría", "podría", "haría"],
+          ["nosotros", "hablaríamos", "podríamos", "haríamos"],
+          ["vosotros", "hablaríais", "podríais", "haríais"],
+          ["ellos / ustedes", "hablarían", "podrían", "harían"]
+        ]
+      }
+    },
+    {
+      "heading": "Kiedy używać",
+      "examples": [
+        {
+          "text": "Me gustaría reservar una mesa.",
+          "translation": "Chciałbym / chciałabym zarezerwować stolik."
+        },
+        {
+          "text": "¿Podría ayudarme?",
+          "translation": "Czy mógłby Pan / mogłaby Pani mi pomóc?",
+          "note": "Grzeczna prośba."
+        },
+        {
+          "text": "Yo que tú, hablaría con ella.",
+          "translation": "Na twoim miejscu porozmawiałbym z nią.",
+          "note": "Rada."
+        },
+        {
+          "text": "Dijo que vendría.",
+          "translation": "Powiedział, że przyjdzie.",
+          "note": "Przyszłość widziana z przeszłości; po polsku zostaje czas przyszły."
+        }
+      ]
+    }
+  ]
+}

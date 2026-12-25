@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-ktory",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1350,
+  "category": "connectors",
+  "levelId": "b1",
+  "instructionLanguage": "es",
+  "title": "Który: que, el cual, donde",
+  "description": "El relativo se declina y siempre lleva coma.",
+  "sections": [
+    {
+      "text": "Nuestro «que» relativo equivale a który, que concuerda en género y número con el sustantivo al que se refiere, pero toma el caso que pide su propia frase: To jest film, który lubię; To jest film, o którym mówiłem. Delante de la oración de relativo siempre hay coma.",
+      "table": {
+        "columns": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"],
+        "rows": [
+          ["nominativo", "który", "która", "które", "które / którzy"],
+          ["genitivo", "którego", "której", "którego", "których"],
+          ["dativo", "któremu", "której", "któremu", "którym"],
+          ["acusativo", "który / którego", "którą", "które", "które / których"],
+          ["instrumental", "którym", "którą", "którym", "którymi"],
+          ["locativo", "którym", "której", "którym", "których"]
+        ]
+      }
+    },
+    {
+      "heading": "La preposición va delante",
+      "examples": [
+        {
+          "text": "Kobieta, która tu mieszka, jest lekarką.",
+          "translation": "La mujer que vive aquí es médica."
+        },
+        {
+          "text": "Kolega, z którym pracuję, jest z Peru.",
+          "translation": "El compañero con el que trabajo es de Perú."
+        },
+        {
+          "text": "Książka, której szukam, jest droga.",
+          "translation": "El libro que busco es caro.",
+          "note": "Szukać pide genitivo."
+        },
+        {
+          "text": "Miasto, w którym mieszkam, jest małe.",
+          "translation": "La ciudad en la que vivo es pequeña."
+        },
+        {
+          "text": "To, co mówisz, jest ciekawe.",
+          "translation": "Lo que dices es interesante.",
+          "note": "«Lo que» = to, co."
+        }
+      ]
+    }
+  ]
+}

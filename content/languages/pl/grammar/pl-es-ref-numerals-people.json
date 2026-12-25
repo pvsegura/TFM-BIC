@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-numerals-people",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1370,
+  "category": "numbers",
+  "levelId": "b1",
+  "instructionLanguage": "es",
+  "title": "Contar personas: dwaj, dwóch, dwoje",
+  "description": "Dos hombres, dos mujeres y dos niños se cuentan de forma distinta.",
+  "sections": [
+    {
+      "text": "Con cosas, animales y mujeres basta con dwa / dwie, trzy, cztery y el nominativo plural. Con hombres hay dos opciones equivalentes para 2, 3 y 4: dwaj panowie przyszli o dwóch panów przyszło. La segunda usa el genitivo plural y el verbo en singular neutro, y es la única posible desde cinco: pięciu panów.",
+      "table": {
+        "columns": ["Grupo", "2", "3", "5"],
+        "rows": [
+          ["cosas, animales (m / n)", "dwa domy", "trzy domy", "pięć domów"],
+          ["mujeres, femeninos", "dwie kobiety", "trzy kobiety", "pięć kobiet"],
+          ["hombres", "dwaj panowie / dwóch panów", "trzej panowie / trzech panów", "pięciu panów"],
+          ["niños y grupos mixtos", "dwoje dzieci", "troje dzieci", "pięcioro dzieci"]
+        ]
+      }
+    },
+    {
+      "heading": "El verbo con los números",
+      "text": "Con 2, 3 y 4 (no personas masculinas) el verbo va en plural: Dwie kobiety czekają. Desde 5 va en singular, y en pasado, en neutro: Pięć kobiet czeka, Pięć kobiet czekało. Los números acabados en 2, 3 o 4 siguen la primera regla (22, 34…), salvo 12, 13 y 14.",
+      "examples": [
+        {
+          "text": "Mam dwoje dzieci.",
+          "translation": "Tengo dos hijos."
+        },
+        {
+          "text": "W grupie jest ośmiu studentów.",
+          "translation": "En el grupo hay ocho estudiantes."
+        },
+        {
+          "text": "Dwadzieścia dwa złote.",
+          "translation": "Veintidós eslotis."
+        },
+        {
+          "text": "Dwanaście złotych.",
+          "translation": "Doce eslotis."
+        }
+      ]
+    }
+  ]
+}

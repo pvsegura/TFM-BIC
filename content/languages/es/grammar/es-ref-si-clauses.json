@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-si-clauses",
+  "languageId": "es",
+  "status": "published",
+  "order": 350,
+  "category": "connectors",
+  "instructionLanguage": "pl",
+  "title": "Zdania z si: jeśli, gdyby",
+  "description": "Warunki możliwe, mało prawdopodobne i niespełnione. Dla poziomu B1/B2.",
+  "sections": [
+    {
+      "text": "Najważniejsza zasada: bezpośrednio po warunkowym si nie stoi ani futuro, ani condicional, ani presente de subjuntivo. Po polsku mówimy „jeśli będziesz mieć czas”, a po hiszpańsku Si tienes tiempo.",
+      "table": {
+        "columns": ["Warunek", "Po si", "Druga część", "Przykład"],
+        "rows": [
+          ["możliwy", "presente", "presente, futuro, rozkaz", "Si tengo tiempo, iré."],
+          [
+            "mało prawdopodobny",
+            "imperfecto de subjuntivo",
+            "condicional",
+            "Si tuviera tiempo, iría."
+          ],
+          [
+            "niespełniony w przeszłości",
+            "pluscuamperfecto de subjuntivo",
+            "condicional compuesto",
+            "Si hubiera tenido tiempo, habría ido."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Skąd się bierze tuviera",
+      "text": "Imperfecto de subjuntivo tworzymy od formy ellos z indefinido: tuvieron → tuviera, hablaron → hablara, fueron → fuera. Końcówki: -ra, -ras, -ra, -ramos, -rais, -ran. Istnieje też równorzędna wersja na -se: tuviese.",
+      "examples": [
+        {
+          "text": "Si llueve, nos quedamos en casa.",
+          "translation": "Jeśli będzie padać, zostaniemy w domu."
+        },
+        {
+          "text": "Si fuera rico, viajaría más.",
+          "translation": "Gdybym był bogaty, więcej bym podróżował."
+        },
+        {
+          "text": "No sé si vendrá.",
+          "translation": "Nie wiem, czy przyjdzie.",
+          "note": "To inne si: „czy”. Po nim futuro jest poprawne."
+        }
+      ]
+    }
+  ]
+}

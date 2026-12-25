@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-subjunctive-forms",
+  "languageId": "es",
+  "status": "published",
+  "order": 330,
+  "category": "verbs",
+  "instructionLanguage": "pl",
+  "title": "Subjuntivo: jak się tworzy",
+  "description": "Formy presente de subjuntivo. Dla poziomu B1.",
+  "sections": [
+    {
+      "text": "Weź formę yo czasu teraźniejszego, odetnij -o i zamień samogłoski: czasowniki na -ar dostają e, a te na -er i -ir dostają a. Dzięki temu nieregularności z formy yo przechodzą dalej: tengo → tenga, hago → haga, conozco → conozca.",
+      "table": {
+        "columns": ["Osoba", "hablar", "comer", "vivir", "tener"],
+        "rows": [
+          ["yo", "hable", "coma", "viva", "tenga"],
+          ["tú", "hables", "comas", "vivas", "tengas"],
+          ["él / ella / usted", "hable", "coma", "viva", "tenga"],
+          ["nosotros", "hablemos", "comamos", "vivamos", "tengamos"],
+          ["vosotros", "habléis", "comáis", "viváis", "tengáis"],
+          ["ellos / ustedes", "hablen", "coman", "vivan", "tengan"]
+        ]
+      }
+    },
+    {
+      "heading": "Sześć naprawdę nieregularnych",
+      "text": "To czasowniki, których forma yo nie kończy się na -o.",
+      "table": {
+        "columns": ["Osoba", "ser", "estar", "ir", "haber", "saber", "dar"],
+        "rows": [
+          ["yo", "sea", "esté", "vaya", "haya", "sepa", "dé"],
+          ["tú", "seas", "estés", "vayas", "hayas", "sepas", "des"],
+          ["él / ella / usted", "sea", "esté", "vaya", "haya", "sepa", "dé"],
+          ["nosotros", "seamos", "estemos", "vayamos", "hayamos", "sepamos", "demos"],
+          ["vosotros", "seáis", "estéis", "vayáis", "hayáis", "sepáis", "deis"],
+          ["ellos / ustedes", "sean", "estén", "vayan", "hayan", "sepan", "den"]
+        ]
+      }
+    },
+    {
+      "heading": "Zmiany w pisowni i w temacie",
+      "text": "Żeby zachować wymowę, zmienia się pisownia: buscar → busque, llegar → llegue, empezar → empiece. Czasowniki z e → ie i o → ue zmieniają się tak jak w teraźniejszym (quiera, pero queramos), a te z grupy -ir zmieniają także formy nosotros i vosotros: pida, pidamos; duerma, durmamos."
+    }
+  ]
+}

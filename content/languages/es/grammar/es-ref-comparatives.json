@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-comparatives",
+  "languageId": "es",
+  "status": "published",
+  "order": 270,
+  "category": "adjectives",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Porównania: más que, menos que, tan como",
+  "description": "Stopień wyższy, równy i najwyższy.",
+  "sections": [
+    {
+      "text": "Hiszpański nie ma odpowiednika polskiego -szy: przymiotnik się nie zmienia, a stopień pokazują más (bardziej) i menos (mniej). „Niż” to que, a przy liczbach de: más de cien euros (ponad sto euro).",
+      "table": {
+        "columns": ["Porównanie", "Budowa", "Przykład"],
+        "rows": [
+          ["więcej / bardziej niż", "más … que", "Madrid es más grande que Toledo."],
+          ["mniej niż", "menos … que", "El tren es menos caro que el avión."],
+          ["taki sam jak (cecha)", "tan … como", "Ana es tan alta como su madre."],
+          ["tyle samo co (ilość)", "tanto/-a/-os/-as … como", "Tengo tantos libros como tú."],
+          ["najbardziej", "el / la más … de", "Es la calle más bonita de la ciudad."],
+          ["bardzo, niezwykle", "-ísimo / -ísima", "Está riquísimo."]
+        ]
+      }
+    },
+    {
+      "heading": "Nieregularne",
+      "table": {
+        "columns": ["Przymiotnik", "Stopień wyższy", "Uwaga"],
+        "rows": [
+          ["bueno", "mejor", "lepszy; nie más bueno (o jakości)"],
+          ["malo", "peor", "gorszy"],
+          ["grande", "mayor / más grande", "mayor: starszy lub ważniejszy; más grande: większy"],
+          ["pequeño", "menor / más pequeño", "menor: młodszy; más pequeño: mniejszy"]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Mi hermano es mayor que yo.",
+          "translation": "Mój brat jest starszy ode mnie."
+        },
+        {
+          "text": "Este café es mejor que el otro.",
+          "translation": "Ta kawa jest lepsza niż tamta."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-negative-indefinite",
+  "languageId": "es",
+  "status": "published",
+  "order": 300,
+  "category": "pronouns",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Alguien, nadie, algo, nada, alguno, ninguno",
+  "description": "Zaimki nieokreślone i podwójne przeczenie.",
+  "sections": [
+    {
+      "text": "Tak jak w polskim, przeczenie jest podwójne: No veo a nadie (nikogo nie widzę). Różnica: gdy słowo przeczące stoi przed czasownikiem, no znika: Nadie lo sabe (nikt tego nie wie), nigdy Nadie no lo sabe.",
+      "table": {
+        "columns": ["O czym", "Twierdzenie", "Przeczenie"],
+        "rows": [
+          ["osoby", "alguien (ktoś)", "nadie (nikt)"],
+          ["rzeczy", "algo (coś)", "nada (nic)"],
+          ["jeden z grupy", "alguno/-a/-os/-as (jakiś)", "ninguno/-a (żaden)"],
+          ["czas", "alguna vez (kiedyś)", "nunca (nigdy)"],
+          ["też", "también (też)", "tampoco (też nie)"]
+        ]
+      }
+    },
+    {
+      "heading": "Algún, ningún",
+      "text": "Przed rzeczownikiem męskim w liczbie pojedynczej alguno i ninguno skracają się do algún i ningún: ningún problema. Ninguno prawie zawsze występuje w liczbie pojedynczej: No tengo ningún libro (nie mam żadnych książek).",
+      "examples": [
+        {
+          "text": "¿Hay alguien en casa?",
+          "translation": "Czy jest ktoś w domu?"
+        },
+        {
+          "text": "No he comprado nada.",
+          "translation": "Nic nie kupiłem / kupiłam."
+        },
+        {
+          "text": "No conozco a nadie aquí.",
+          "translation": "Nikogo tu nie znam.",
+          "note": "Alguien i nadie jako dopełnienie mają przed sobą a."
+        }
+      ]
+    }
+  ]
+}

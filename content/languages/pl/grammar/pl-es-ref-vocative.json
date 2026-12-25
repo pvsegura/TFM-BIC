@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-vocative",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1380,
+  "category": "nouns",
+  "levelId": "b1",
+  "instructionLanguage": "es",
+  "title": "El vocativo: Panie Marku! Mamo!",
+  "description": "Cómo llamar a alguien y cómo empezar una carta.",
+  "sections": [
+    {
+      "text": "El vocativo se usa para dirigirse a alguien. En la conversación informal muchos polacos dicen simplemente el nombre en nominativo (Marek! o Marku!, las dos se oyen), pero es obligatorio con pan / pani y al escribir: Szanowna Pani, Drogi Tomku.",
+      "table": {
+        "columns": ["Tipo", "Nominativo", "Vocativo"],
+        "rows": [
+          ["femenino en -a", "mama, Anna", "mamo!, Anno!"],
+          ["femenino, diminutivo blando", "Kasia, babcia", "Kasiu!, babciu!"],
+          ["masculino duro", "Adam, brat, pan", "Adamie!, bracie!, panie!"],
+          ["masculino en -k, blando", "Marek, Tomek, tata", "Marku!, Tomku!, tato!"],
+          ["títulos", "pani doktor, pan profesor", "pani doktor!, panie profesorze!"]
+        ]
+      }
+    },
+    {
+      "heading": "En correos y cartas",
+      "text": "Formal: Szanowny Panie, Szanowna Pani, Szanowni Państwo. Menos formal: Dzień dobry, Panie Marku. A un amigo: Cześć, Aniu! Después del saludo se pone coma y la siguiente línea empieza en minúscula.",
+      "examples": [
+        {
+          "text": "Panie Tomaszu, mam pytanie.",
+          "translation": "Tomasz, tengo una pregunta. (trato de usted)"
+        },
+        {
+          "text": "Kochanie, gdzie są klucze?",
+          "translation": "Cariño, ¿dónde están las llaves?"
+        }
+      ]
+    }
+  ]
+}

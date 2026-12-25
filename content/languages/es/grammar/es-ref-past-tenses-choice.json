@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-past-tenses-choice",
+  "languageId": "es",
+  "status": "published",
+  "order": 250,
+  "category": "verbs",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Który czas przeszły wybrać?",
+  "description": "Perfecto, indefinido i imperfecto obok siebie.",
+  "sections": [
+    {
+      "text": "Najpierw zadaj sobie pytanie: opowiadam wydarzenie czy opisuję sytuację? Opis i zwyczaj to imperfecto. Wydarzenie w okresie, który się skończył, to indefinido, a w okresie, który jeszcze trwa, to perfecto. Polski aspekt pomaga, ale nie rozstrzyga: „mieszkałem tam dwa lata” to czasownik niedokonany, a po hiszpańsku Viví allí dos años, bo okres jest zamknięty.",
+      "table": {
+        "columns": ["Pytanie", "Czas", "Typowe słowa", "Przykład"],
+        "rows": [
+          [
+            "Jak było? Co się zwykle robiło?",
+            "imperfecto",
+            "antes, siempre, de pequeño",
+            "Antes fumaba mucho."
+          ],
+          [
+            "Co się wydarzyło (okres zamknięty)?",
+            "indefinido",
+            "ayer, en 2020, hace un mes",
+            "Ayer cené fuera."
+          ],
+          [
+            "Co się wydarzyło (okres trwa)?",
+            "perfecto",
+            "hoy, esta semana, ya",
+            "Hoy he cenado fuera."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Razem w jednym zdaniu",
+      "text": "Imperfecto maluje tło, a indefinido wprowadza wydarzenie, które je przerywa.",
+      "examples": [
+        {
+          "text": "Dormía cuando sonó el teléfono.",
+          "translation": "Spałem, kiedy zadzwonił telefon."
+        },
+        {
+          "text": "Como llovía, nos quedamos en casa.",
+          "translation": "Ponieważ padało, zostaliśmy w domu.",
+          "note": "Padało: tło. Zostaliśmy: decyzja, wydarzenie."
+        }
+      ]
+    },
+    {
+      "heading": "To samo słowo, inne znaczenie",
+      "table": {
+        "columns": ["Imperfecto", "Znaczenie", "Indefinido", "Znaczenie"],
+        "rows": [
+          ["sabía", "wiedziałem", "supe", "dowiedziałem się"],
+          ["conocía", "znałem", "conocí", "poznałem"],
+          ["quería", "chciałem", "no quise", "odmówiłem, nie zechciałem"],
+          ["podía", "mogłem", "pude", "udało mi się"]
+        ]
+      }
+    }
+  ]
+}

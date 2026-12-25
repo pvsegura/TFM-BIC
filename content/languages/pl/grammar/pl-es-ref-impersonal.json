@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-impersonal",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1360,
+  "category": "verbs",
+  "levelId": "b1",
+  "instructionLanguage": "es",
+  "title": "Frases sin sujeto: można, trzeba, wolno, mówi się",
+  "description": "Se puede, hay que, se dice, construyeron.",
+  "sections": [
+    {
+      "text": "Estas palabras no se conjugan y van con infinitivo. Sirven para hablar en general, como nuestro «se puede» o «hay que». El pasado se forma con było y el futuro, con będzie: Trzeba było czekać (hubo que esperar).",
+      "table": {
+        "columns": ["Polaco", "Español", "Ejemplo"],
+        "rows": [
+          ["można", "se puede", "Czy tu można płacić kartą?"],
+          ["nie można", "no se puede", "Tu nie można parkować."],
+          ["wolno / nie wolno", "está permitido / prohibido", "Nie wolno palić."],
+          ["trzeba", "hay que", "Trzeba kupić bilet."],
+          ["nie trzeba", "no hace falta", "Nie trzeba rezerwować."],
+          ["warto", "vale la pena", "Warto zobaczyć Toruń."],
+          ["należy", "se debe (formal)", "Należy okazać paszport."]
+        ]
+      }
+    },
+    {
+      "heading": "Con się y con -no, -to",
+      "text": "El verbo en tercera persona del singular con się equivale a nuestro «se»: Jak to się mówi po polsku? (¿cómo se dice en polaco?). Para el pasado sin decir quién lo hizo existen las formas en -no y -to: Zbudowano nowy most (han construido un puente nuevo), Otwarto sklep (han abierto una tienda).",
+      "examples": [
+        {
+          "text": "W Hiszpanii je się późno.",
+          "translation": "En España se come tarde."
+        },
+        {
+          "text": "Zamknięto drogę.",
+          "translation": "Han cortado la carretera."
+        }
+      ]
+    }
+  ]
+}

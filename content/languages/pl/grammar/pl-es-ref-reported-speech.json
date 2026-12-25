@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-reported-speech",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1410,
+  "category": "connectors",
+  "levelId": "b2",
+  "instructionLanguage": "es",
+  "title": "Estilo indirecto: powiedział, że przyjdzie",
+  "description": "Contar lo que ha dicho otro, sin concordancia de tiempos.",
+  "sections": [
+    {
+      "text": "Aquí el polaco es más fácil que el español: el verbo se queda en el tiempo que usó la persona. «Dijo que vendría» es Powiedział, że przyjdzie (literalmente «que vendrá»). Solo cambian las personas, los pronombres y las expresiones de tiempo si hace falta.",
+      "table": {
+        "columns": ["Tipo", "Palabra", "Directo", "Indirecto"],
+        "rows": [
+          ["afirmación", "że", "«Jestem chory.»", "Powiedział, że jest chory."],
+          ["pregunta sí / no", "czy", "«Masz czas?»", "Zapytała, czy mam czas."],
+          [
+            "pregunta con interrogativo",
+            "gdzie, kiedy…",
+            "«Gdzie mieszkasz?»",
+            "Zapytał, gdzie mieszkam."
+          ],
+          ["orden, petición", "żeby", "«Poczekaj!»", "Poprosił, żebym poczekał."]
+        ]
+      }
+    },
+    {
+      "heading": "Verbos para no repetir powiedział",
+      "text": "Dodać (añadir), odpowiedzieć (contestar), twierdzić (afirmar), zapewnić (asegurar), przyznać (reconocer), poprosić (pedir), doradzić (aconsejar), ostrzec (advertir).",
+      "examples": [
+        {
+          "text": "Mówiła, że nie ma czasu.",
+          "translation": "Decía que no tenía tiempo."
+        },
+        {
+          "text": "Nie wiem, czy on przyjdzie.",
+          "translation": "No sé si vendrá.",
+          "note": "«Si» de duda = czy, no jeśli."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-verbs-of-motion",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1240,
+  "category": "verbs",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "Verbos de movimiento: iść, chodzić, jechać, jeździć",
+  "description": "A pie o en vehículo, ahora o de costumbre.",
+  "sections": [
+    {
+      "text": "El español dice «ir» para todo. El polaco pregunta dos cosas: ¿a pie o en un vehículo? y ¿es un trayecto concreto o una costumbre? Iść y jechać describen un trayecto en una dirección, ahora o en un plan próximo; chodzić y jeździć, algo que se hace de forma habitual o sin una dirección única.",
+      "table": {
+        "columns": ["Cómo", "Un trayecto (ahora, una vez)", "Costumbre, varias veces"],
+        "rows": [
+          ["a pie", "iść: Idę do sklepu.", "chodzić: Często chodzę do kina."],
+          ["en vehículo", "jechać: Jadę do Krakowa.", "jeździć: Jeżdżę do pracy rowerem."],
+          ["en avión", "lecieć: Lecę do Madrytu.", "latać: Rzadko latam."],
+          ["corriendo", "biec: Biegnę na autobus.", "biegać: Biegam co rano."]
+        ]
+      }
+    },
+    {
+      "heading": "Presente",
+      "table": {
+        "columns": ["Persona", "iść", "jechać", "chodzić", "jeździć"],
+        "rows": [
+          ["ja", "idę", "jadę", "chodzę", "jeżdżę"],
+          ["ty", "idziesz", "jedziesz", "chodzisz", "jeździsz"],
+          ["on / ona / ono", "idzie", "jedzie", "chodzi", "jeździ"],
+          ["my", "idziemy", "jedziemy", "chodzimy", "jeździmy"],
+          ["wy", "idziecie", "jedziecie", "chodzicie", "jeździcie"],
+          ["oni / one", "idą", "jadą", "chodzą", "jeżdżą"]
+        ]
+      }
+    },
+    {
+      "heading": "Con prefijo",
+      "text": "Los prefijos indican la dirección y crean un perfectivo: pójść / pojechać (ir, salir hacia), przyjść / przyjechać (venir, llegar), wyjść / wyjechać (salir), wejść (entrar), dojść / dojechać (llegar hasta), przejść (cruzar).",
+      "examples": [
+        {
+          "text": "Pojechaliśmy nad morze.",
+          "translation": "Fuimos al mar (en coche, tren…)."
+        },
+        {
+          "text": "O której przyjedziesz?",
+          "translation": "¿A qué hora vendrás? (en vehículo)"
+        },
+        {
+          "text": "Ona już wyszła.",
+          "translation": "Ella ya ha salido."
+        },
+        {
+          "text": "Ten pociąg jedzie do Gdańska.",
+          "translation": "Este tren va a Gdańsk.",
+          "note": "Trenes y autobuses usan jechać; los tranvías también."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-zeby",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1340,
+  "category": "connectors",
+  "levelId": "b1",
+  "instructionLanguage": "es",
+  "title": "Żeby: para que, que + subjuntivo",
+  "description": "Lo que en español es subjuntivo, en polaco es żeby.",
+  "sections": [
+    {
+      "text": "El polaco no tiene subjuntivo. Donde nosotros decimos «quiero que vengas», usa żeby + pasado, con la marca de persona unida a żeby: Chcę, żebyś przyszedł. Aunque el verbo tenga forma de pasado, no habla del pasado.",
+      "table": {
+        "columns": ["Persona", "Conjunción", "Ejemplo", "Español"],
+        "rows": [
+          ["ja", "żebym", "żebym wiedział", "que yo sepa"],
+          ["ty", "żebyś", "żebyś przyszła", "que vengas (mujer)"],
+          ["on / ona", "żeby", "żeby zadzwonił", "que él llame"],
+          ["my", "żebyśmy", "żebyśmy poszli", "que vayamos"],
+          ["wy", "żebyście", "żebyście zjedli", "que comáis"],
+          ["oni / one", "żeby", "żeby mieli", "que tengan"]
+        ]
+      }
+    },
+    {
+      "heading": "Mismo sujeto: infinitivo",
+      "text": "Si quien quiere y quien hace es la misma persona, basta el infinitivo, como en español: Chcę iść (quiero ir). Para expresar finalidad con el mismo sujeto, żeby + infinitivo: Uczę się polskiego, żeby pracować w Polsce.",
+      "examples": [
+        {
+          "text": "Mama chce, żebym zadzwonił.",
+          "translation": "Mi madre quiere que llame."
+        },
+        {
+          "text": "Powiedz mu, żeby poczekał.",
+          "translation": "Dile que espere."
+        },
+        {
+          "text": "Mam nadzieję, że przyjdziesz.",
+          "translation": "Espero que vengas.",
+          "note": "Con mieć nadzieję va że + futuro, no żeby."
+        }
+      ]
+    }
+  ]
+}

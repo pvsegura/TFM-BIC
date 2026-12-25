@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-nominative-plural",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1270,
+  "category": "nouns",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "El plural: domy, kobiety, studenci",
+  "description": "Plural de personas masculinas y plural de todo lo demás.",
+  "sections": [
+    {
+      "text": "El plural polaco divide el mundo en dos: personas de sexo masculino (o grupos con algún hombre) y todo lo demás: mujeres, niños, animales y cosas. El primer grupo tiene terminaciones propias y cambia la consonante; el segundo es bastante regular.",
+      "table": {
+        "columns": ["Tipo", "Singular", "Plural", "Regla"],
+        "rows": [
+          ["femenino en -a", "kobieta, szkoła", "kobiety, szkoły", "-y"],
+          ["detrás de k, g", "książka, noga", "książki, nogi", "-i"],
+          ["consonante blanda", "ulica, noc", "ulice, noce", "-e"],
+          ["masculino (cosa, animal)", "dom, kot, pociąg", "domy, koty, pociągi", "-y / -i"],
+          ["masculino blando", "pokój, koń", "pokoje, konie", "-e"],
+          ["neutro", "okno, morze", "okna, morza", "-a"],
+          ["persona masculina", "student, Polak", "studenci, Polacy", "-i / -y con cambio"],
+          ["persona masculina", "pan, syn", "panowie, synowie", "-owie"],
+          ["persona masculina", "lekarz, nauczyciel", "lekarze, nauczyciele", "-e"]
+        ]
+      }
+    },
+    {
+      "heading": "Adjetivos y ten / ci",
+      "text": "La misma división aparece en los adjetivos y demostrativos: ci mili studenci (esos estudiantes simpáticos), pero te miłe studentki, te małe domy.",
+      "examples": [
+        {
+          "text": "Moi bracia są wysocy.",
+          "translation": "Mis hermanos son altos."
+        },
+        {
+          "text": "Moje siostry są wysokie.",
+          "translation": "Mis hermanas son altas."
+        }
+      ]
+    },
+    {
+      "heading": "Plurales irregulares",
+      "table": {
+        "columns": ["Singular", "Plural", "Español"],
+        "rows": [
+          ["człowiek", "ludzie", "persona, gente"],
+          ["dziecko", "dzieci", "niño, niños"],
+          ["brat", "bracia", "hermano, hermanos"],
+          ["rok", "lata", "año, años"],
+          ["ręka", "ręce", "mano, manos"],
+          ["oko", "oczy", "ojo, ojos"],
+          ["tydzień", "tygodnie", "semana, semanas"]
+        ]
+      }
+    }
+  ]
+}

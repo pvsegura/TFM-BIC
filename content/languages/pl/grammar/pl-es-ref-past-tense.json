@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-past-tense",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1210,
+  "category": "verbs",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "El pasado: byłem, byłam, robił",
+  "description": "Un solo pasado que cambia según el género de quien hace la acción.",
+  "sections": [
+    {
+      "text": "El polaco tiene un único tiempo pasado. Se forma quitando la -ć del infinitivo y añadiendo -ł-, -ła-, -ło- o, en plural, -li-, -ły- más la marca de persona. La gran novedad para un hispanohablante es que el verbo muestra el género: un hombre dice byłem y una mujer, byłam.",
+      "table": {
+        "columns": ["Persona", "Hombre / masculino", "Mujer / femenino", "Neutro"],
+        "rows": [
+          ["ja", "robiłem", "robiłam", "—"],
+          ["ty", "robiłeś", "robiłaś", "—"],
+          ["on / ona / ono", "robił", "robiła", "robiło"],
+          ["my", "robiliśmy", "robiłyśmy", "—"],
+          ["wy", "robiliście", "robiłyście", "—"],
+          ["oni / one", "robili", "robiły", "—"]
+        ]
+      }
+    },
+    {
+      "heading": "En plural: ¿hay algún hombre?",
+      "text": "Las formas en -li (robili, byliśmy) se usan si en el grupo hay al menos un hombre. Las formas en -ły (robiły, byłyśmy) valen para grupos solo de mujeres, para niños (dzieci), animales y cosas."
+    },
+    {
+      "heading": "Cambios frecuentes",
+      "table": {
+        "columns": ["Infinitivo", "él", "ella", "ellos"],
+        "rows": [
+          ["mieć (tener)", "miał", "miała", "mieli"],
+          ["chcieć (querer)", "chciał", "chciała", "chcieli"],
+          ["iść (ir a pie)", "szedł", "szła", "szli"],
+          ["pójść (ir, irse)", "poszedł", "poszła", "poszli"],
+          ["jeść (comer)", "jadł", "jadła", "jedli"],
+          ["móc (poder)", "mógł", "mogła", "mogli"],
+          ["wziąć (coger)", "wziął", "wzięła", "wzięli"]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Wczoraj byłam w kinie.",
+          "translation": "Ayer estuve en el cine. (habla una mujer)"
+        },
+        {
+          "text": "Co robiłeś w weekend?",
+          "translation": "¿Qué hiciste el fin de semana? (a un hombre)"
+        },
+        {
+          "text": "Dzieci spały.",
+          "translation": "Los niños dormían.",
+          "note": "Dzieci lleva la forma en -ły."
+        }
+      ]
+    }
+  ]
+}

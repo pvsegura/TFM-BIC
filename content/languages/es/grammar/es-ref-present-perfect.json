@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-present-perfect",
+  "languageId": "es",
+  "status": "published",
+  "order": 220,
+  "category": "verbs",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Pretérito perfecto: he hablado",
+  "description": "Przeszłość związana z teraźniejszością.",
+  "sections": [
+    {
+      "text": "Pretérito perfecto składa się z haber w czasie teraźniejszym i nieodmiennego imiesłowu (participio). Imiesłów tworzymy, zamieniając -ar na -ado, a -er i -ir na -ido. Haber i imiesłowu nie wolno rozdzielać: No he comido, nigdy No he yo comido ani He no comido.",
+      "table": {
+        "columns": ["Osoba", "hablar", "comer", "vivir"],
+        "rows": [
+          ["yo", "he hablado", "he comido", "he vivido"],
+          ["tú", "has hablado", "has comido", "has vivido"],
+          ["él / ella / usted", "ha hablado", "ha comido", "ha vivido"],
+          ["nosotros", "hemos hablado", "hemos comido", "hemos vivido"],
+          ["vosotros", "habéis hablado", "habéis comido", "habéis vivido"],
+          ["ellos / ustedes", "han hablado", "han comido", "han vivido"]
+        ]
+      }
+    },
+    {
+      "heading": "Nieregularne imiesłowy",
+      "table": {
+        "columns": ["Bezokolicznik", "Imiesłów", "Bezokolicznik", "Imiesłów"],
+        "rows": [
+          ["hacer", "hecho", "escribir", "escrito"],
+          ["decir", "dicho", "abrir", "abierto"],
+          ["ver", "visto", "poner", "puesto"],
+          ["volver", "vuelto", "romper", "roto"],
+          ["morir", "muerto", "cubrir", "cubierto"]
+        ]
+      }
+    },
+    {
+      "heading": "Kiedy używać",
+      "text": "W Hiszpanii używamy go, gdy okres, o którym mówimy, jeszcze trwa (hoy, esta semana, este año) oraz gdy pytamy o doświadczenia bez podania daty (alguna vez, nunca, ya, todavía no). Na Wyspach Kanaryjskich i w dużej części Ameryki Łacińskiej w tych sytuacjach częściej usłyszysz pretérito indefinido: Hoy comí tarde.",
+      "examples": [
+        {
+          "text": "Hoy he trabajado mucho.",
+          "translation": "Dzisiaj dużo pracowałem / pracowałam."
+        },
+        {
+          "text": "¿Has estado alguna vez en Sevilla?",
+          "translation": "Byłeś / byłaś kiedyś w Sewilli?"
+        },
+        {
+          "text": "Todavía no hemos cenado.",
+          "translation": "Jeszcze nie jedliśmy kolacji."
+        },
+        {
+          "text": "Ya he visto esa película.",
+          "translation": "Już widziałem / widziałam ten film.",
+          "note": "Imiesłów się nie zmienia: kobieta też mówi he visto."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-personal-pronouns-cases",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1260,
+  "category": "pronouns",
+  "levelId": "a2",
+  "instructionLanguage": "es",
+  "title": "Los pronombres en todos los casos: mnie, ciebie, jego, jej",
+  "description": "Lo, la, le, conmigo, sin ti.",
+  "sections": [
+    {
+      "text": "Los pronombres también se declinan. Donde aparecen dos formas, la corta es la normal en mitad de la frase (Widzę cię) y la larga va al principio o para dar énfasis (Ciebie widzę). Detrás de una preposición, las formas de tercera persona empiezan por n-: dla niego, bez niej, z nimi.",
+      "table": {
+        "columns": ["Nominativo", "Genitivo", "Dativo", "Acusativo", "Instrumental", "Locativo"],
+        "rows": [
+          ["ja", "mnie", "mi / mnie", "mnie", "mną", "mnie"],
+          ["ty", "cię / ciebie", "ci / tobie", "cię / ciebie", "tobą", "tobie"],
+          ["on", "go / jego", "mu / jemu", "go / jego", "nim", "nim"],
+          ["ona", "jej", "jej", "ją", "nią", "niej"],
+          ["ono", "go / jego", "mu / jemu", "je", "nim", "nim"],
+          ["my", "nas", "nam", "nas", "nami", "nas"],
+          ["wy", "was", "wam", "was", "wami", "was"],
+          ["oni", "ich", "im", "ich", "nimi", "nich"],
+          ["one", "ich", "im", "je", "nimi", "nich"]
+        ]
+      }
+    },
+    {
+      "heading": "En frases",
+      "examples": [
+        {
+          "text": "Nie znam go.",
+          "translation": "No lo conozco.",
+          "note": "Con negación, genitivo."
+        },
+        {
+          "text": "Znam ją.",
+          "translation": "La conozco."
+        },
+        {
+          "text": "Idziesz ze mną?",
+          "translation": "¿Vienes conmigo?",
+          "note": "Z se convierte en ze delante de mną."
+        },
+        {
+          "text": "To prezent dla niej.",
+          "translation": "Es un regalo para ella."
+        },
+        {
+          "text": "Daj mi to.",
+          "translation": "Dámelo."
+        }
+      ]
+    }
+  ]
+}

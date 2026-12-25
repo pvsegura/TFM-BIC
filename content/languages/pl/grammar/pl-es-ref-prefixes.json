@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-prefixes",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1390,
+  "category": "word-formation",
+  "levelId": "b1",
+  "instructionLanguage": "es",
+  "title": "Los prefijos de los verbos: wy-, przy-, od-, do-, prze-",
+  "description": "Un verbo básico, diez significados.",
+  "sections": [
+    {
+      "text": "Un prefijo convierte el verbo en perfectivo y a menudo cambia su significado. Conocer los más frecuentes te permite entender verbos que nunca has visto. El verbo derivado tiene su propia pareja imperfectiva: podpisać / podpisywać (firmar).",
+      "table": {
+        "columns": ["Prefijo", "Idea", "Con iść", "Con pisać"],
+        "rows": [
+          ["w-", "hacia dentro", "wejść (entrar)", "wpisać (introducir, anotar)"],
+          [
+            "wy-",
+            "hacia fuera, hasta el final",
+            "wyjść (salir)",
+            "wypisać (rellenar, dar el alta)"
+          ],
+          ["przy-", "llegada, acercamiento", "przyjść (venir)", "przypisać (atribuir)"],
+          [
+            "od-",
+            "alejamiento, respuesta",
+            "odejść (marcharse)",
+            "odpisać (contestar por escrito)"
+          ],
+          ["do-", "hasta un punto, añadir", "dojść (llegar hasta)", "dopisać (añadir)"],
+          ["prze-", "a través, de nuevo", "przejść (cruzar)", "przepisać (copiar, recetar)"],
+          ["za-", "detrás, de paso", "zajść (pasarse por)", "zapisać (guardar, apuntar)"],
+          ["pod-", "debajo, cerca", "podejść (acercarse)", "podpisać (firmar)"],
+          ["roz-", "separación", "rozejść się (dispersarse)", "rozpisać (desglosar)"]
+        ]
+      }
+    },
+    {
+      "heading": "En contexto",
+      "examples": [
+        {
+          "text": "Zapisz plik.",
+          "translation": "Guarda el archivo."
+        },
+        {
+          "text": "Proszę tu podpisać.",
+          "translation": "Firme aquí, por favor."
+        },
+        {
+          "text": "Lekarz przepisał mi antybiotyk.",
+          "translation": "El médico me ha recetado un antibiótico."
+        },
+        {
+          "text": "Odpiszę ci jutro.",
+          "translation": "Te contesto mañana."
+        }
+      ]
+    }
+  ]
+}

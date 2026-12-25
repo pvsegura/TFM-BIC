@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "es-ref-object-pronouns",
+  "languageId": "es",
+  "status": "published",
+  "order": 260,
+  "category": "pronouns",
+  "levelId": "a2",
+  "instructionLanguage": "pl",
+  "title": "Zaimki lo, la, le, se: go, ją, jemu, jej",
+  "description": "Dopełnienie bliższe i dalsze oraz ich kolejność.",
+  "sections": [
+    {
+      "text": "Dopełnienie bliższe (kogo? co?) i dalsze (komu? czemu?) różnią się tylko w trzeciej osobie. Zaimek stoi przed odmienionym czasownikiem: Lo veo (widzę go). Doczepia się na końcu bezokolicznika, gerundio i trybu rozkazującego twierdzącego: verlo, viéndolo, míralo.",
+      "table": {
+        "columns": ["Osoba", "Bliższe (kogo? co?)", "Dalsze (komu?)"],
+        "rows": [
+          ["yo", "me", "me"],
+          ["tú", "te", "te"],
+          ["él / usted", "lo (osoba też: le)", "le"],
+          ["ella / usted", "la", "le"],
+          ["nosotros", "nos", "nos"],
+          ["vosotros", "os", "os"],
+          ["ellos / ustedes", "los", "les"],
+          ["ellas / ustedes", "las", "les"]
+        ]
+      }
+    },
+    {
+      "heading": "Dwa zaimki naraz",
+      "text": "Najpierw „komu”, potem „co”: Te lo doy (daję ci to). Gdy spotykają się dwa zaimki trzeciej osoby, le i les zmieniają się w se: nie le lo doy, ale Se lo doy (daję mu / jej / im to).",
+      "examples": [
+        {
+          "text": "—¿Tienes las llaves? —Sí, las tengo.",
+          "translation": "—Masz klucze? —Tak, mam je."
+        },
+        {
+          "text": "¿Me lo puedes explicar?",
+          "translation": "Możesz mi to wyjaśnić?"
+        },
+        {
+          "text": "Se lo digo mañana.",
+          "translation": "Powiem mu / jej to jutro."
+        },
+        {
+          "text": "A Marta le gusta el regalo.",
+          "translation": "Marcie podoba się prezent.",
+          "note": "Hiszpański często powtarza dopełnienie dalsze: a Marta… le."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "pl-es-ref-participles",
+  "languageId": "pl",
+  "status": "published",
+  "order": 1400,
+  "category": "verbs",
+  "levelId": "b2",
+  "instructionLanguage": "es",
+  "title": "Participios y gerundios: robiąc, piszący, napisany",
+  "description": "Las cuatro formas que aparecen en textos y noticias.",
+  "sections": [
+    {
+      "text": "Son propias sobre todo de la lengua escrita. Dos funcionan como adjetivos y se declinan; dos funcionan como nuestro gerundio y son invariables.",
+      "table": {
+        "columns": ["Forma", "De qué verbo", "Ejemplo", "Español"],
+        "rows": [
+          ["-ący, -ąca, -ące", "imperfectivo", "piszący student", "el estudiante que escribe"],
+          ["-ny, -ony, -ty", "ambos, transitivos", "napisany list", "la carta escrita"],
+          ["-ąc", "imperfectivo", "Czytając, robię notatki.", "Al leer, tomo notas."],
+          ["-wszy, -łszy", "perfectivo", "Zjadłszy obiad, wyszedł.", "Habiendo comido, salió."]
+        ]
+      }
+    },
+    {
+      "heading": "La regla del mismo sujeto",
+      "text": "La forma en -ąc exige que las dos acciones tengan el mismo sujeto. Idąc do pracy, spotkałem Anię (yendo al trabajo me encontré a Ania) es correcto; Idąc do pracy, padał deszcz no lo es. En ese caso se dice Kiedy szedłem do pracy, padał deszcz."
+    },
+    {
+      "heading": "La pasiva",
+      "text": "Zostać + participio cuenta el hecho: Most został zbudowany w 2015 roku (el puente fue construido en 2015). Być + participio describe el resultado o un proceso habitual: Sklep jest zamknięty (la tienda está cerrada)."
+    }
+  ]
+}
