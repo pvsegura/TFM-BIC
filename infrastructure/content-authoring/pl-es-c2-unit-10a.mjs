@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 10A (Reklamówka pełna reklamówek: the felieton, człowiek się…, a nuż,
 // nawiasem mówiąc, ba, słowem, mniejsza o, co jak co) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-10a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u10-bags-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u10-bags-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -277,7 +277,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u10-bags-pl.png",
+    asset: "c2-u10-bags-pl.webp",
     prompt:
       "Small tidy kitchen in an old Warsaw flat: a young dark-haired Spanish woman kneels in front of the open cupboard under the sink while a colourful avalanche of plain plastic carrier bags falls out over her, an elegant woman of about eighty stands beside her calmly folding one bag into a small triangle, a young woman in the doorway laughs, afternoon light, affectionate comic mood, photorealistic colour photograph, no readable text, no logos",
   },

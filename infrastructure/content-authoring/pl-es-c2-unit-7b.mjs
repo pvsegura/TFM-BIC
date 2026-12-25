@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 7B (Komu przeszkadza bar mleczny?: rhetorical questions with czyż, kto z nas
 // nie, co komu po; figures of repetition, preterition, przekonywać / przekonać) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-7b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u7-milkbar-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u7-milkbar-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -271,7 +271,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u7-milkbar-pl.png",
+    asset: "c2-u7-milkbar-pl.webp",
     prompt:
       "Inside a modest traditional Polish milk bar at lunchtime: a businessman in an expensive coat sits awkwardly at a small table opposite his beaming elderly mother who eats pancakes with cheese, a cook in a white apron leans on the counter holding an old notebook with a knowing smile, students and pensioners around, pale tiles, steam from soup, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

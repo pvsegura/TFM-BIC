@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 7A (Tres minutos, Nuria: the four parts of a speech, independent formal
 // subjunctive, writing for the ear, tricolon and pauses) exercises.
 //   node infrastructure/content-authoring/c2-unit-7a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u7-speech.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u7-speech.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -264,7 +264,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u7-speech.png",
+    asset: "c2-u7-speech.webp",
     prompt:
       "Award ceremony in a historic Valencian town hall room: a baker in her late fifties in a simple elegant dress stands at a lectern, has put her papers aside and speaks with a calm smile, one hand holding a small loaf of bread, attentive audience of neighbours in the front rows laughing warmly, golden chandelier light, photorealistic colour photograph, no readable text, no logos",
   },

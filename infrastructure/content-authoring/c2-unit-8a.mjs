@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 8A (Me ha tocado a favor: academic debate, turn taking, refuting in three
 // moves, una cosa es que… y otra que…, aun suponiendo que) exercises.
 //   node infrastructure/content-authoring/c2-unit-8a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u8-debate.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u8-debate.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -295,7 +295,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u8-debate.png",
+    asset: "c2-u8-debate.webp",
     prompt:
       "University debate final in a wood-panelled Spanish hall: a tall young man of about 21 in a slightly too large blazer speaks calmly at a lectern with an open hand, a rival team listens and takes notes, a timer glows on the table, an older female teacher with grey hair and glasses in the front row hides a proud smile, a switched-off phone lies face down in front of him, photorealistic colour photograph, no readable text, no logos",
   },

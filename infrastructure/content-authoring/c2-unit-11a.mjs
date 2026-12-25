@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 11A (¿Qué ha dicho tu tía?: oral mediation from Polish, viene a decir que,
 // lo que quiere decir es que, tal cual, pregunta que si, dice que + subjunctive) exercises.
 //   node infrastructure/content-authoring/c2-unit-11a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u11-table.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u11-table.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -277,7 +277,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u11-table.png",
+    asset: "c2-u11-table.webp",
     prompt:
       "Family lunch at a small table in an old flat in Valencia with geraniums on the balcony: an energetic Spanish woman in her late sixties ladles more broth into the bowl of a sturdy Polish woman of about sixty who raises her hands in polite refusal, between them a young blonde woman turns her head from one to the other with an amused, tired look, an almond tart waits on the sideboard, warm midday light, affectionate comic mood, photorealistic colour photograph, no readable text, no logos",
   },

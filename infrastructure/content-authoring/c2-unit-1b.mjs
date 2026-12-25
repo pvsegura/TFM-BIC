@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 1B (Un mar de dudas: simile, metaphor, hyperbole, personification,
 // "un encanto de mujer", set comparisons) exercises.
 //   node infrastructure/content-authoring/c2-unit-1b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u1-sea.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u1-sea.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -289,7 +289,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u1-sea.png",
+    asset: "c2-u1-sea.webp",
     prompt:
       "Grey winter-like dusk on the seafront promenade in Valencia: a young blonde woman in a coat leans on the railing with a paper cup of coffee and a small notebook, looking at a dull grey sea with foam, street lamps just turning on one by one, a pale moon above, a man walking a small dog passes behind her, quiet melancholic but slightly humorous mood, photorealistic colour photograph, no text, no logos",
   },

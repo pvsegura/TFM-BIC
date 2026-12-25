@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 10B (La paella fugitiva: one event in five registers, police-report style,
 // va y + verb, proceder a, dicho / el citado, hiding or showing the agent) exercises.
 //   node infrastructure/content-authoring/c2-unit-10b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u10-paella.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u10-paella.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -259,7 +259,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u10-paella.png",
+    asset: "c2-u10-paella.webp",
     prompt:
       "A giant empty paella pan two metres wide rolls on its edge down a gentle ramp into a sunny neighbourhood street party in Valencia, a man in his late forties in an apron runs after it with his arms outstretched, neighbours step aside laughing and surprised, a small bakery with a striped awning waits at the end of the street, bunting overhead, nobody in danger, dynamic comic mood, photorealistic colour photograph, no readable text, no logos",
   },

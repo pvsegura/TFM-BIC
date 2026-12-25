@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 5B (Papá, no digas «bro»: slang of three generations, clipping, -ata, -ear,
 // invariable loan adjectives, intensifiers) exercises.
 //   node infrastructure/content-authoring/c2-unit-5b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u5-toast.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u5-toast.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -269,7 +269,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u5-toast.png",
+    asset: "c2-u5-toast.webp",
     prompt:
       "Birthday evening in a flat in Valencia: a man in his late forties in an apron reads a toast from a crumpled paper with solemn pride, a tall young man of about 21 hides his face in his hands with a smile, several friends in their twenties laugh around a table with two potato omelettes and candles, an elderly lady in her late sixties wipes a tear, a young blonde woman films with a phone, warm light, tender comic mood, photorealistic colour photograph, no readable text, no logos",
   },

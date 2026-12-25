@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 5A (Halo, słychać mnie?: fast speech, clipped forms, chat abbreviations,
 // ethical dative, spoken particles) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-5a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u5-train-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u5-train-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -292,7 +292,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u5-train-pl.png",
+    asset: "c2-u5-train-pl.webp",
     prompt:
       "Inside a modern Polish intercity train at dusk: a dishevelled young man in his twenties talks into a phone with panic and a guilty smile, a neat elderly lady with glasses and a book sits opposite and watches him over the book with stern amusement, a train conductor walks away down the aisle, blurred landscape in the window, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

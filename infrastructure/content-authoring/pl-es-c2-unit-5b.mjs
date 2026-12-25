@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 5B (Babcia mówi „sztos”: slang of three generations, -ować + prefixes,
 // -owy/-owo, declined loans, government of slang verbs) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-5b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u5-soup-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u5-soup-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -268,7 +268,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u5-soup-pl.png",
+    asset: "c2-u5-soup-pl.webp",
     prompt:
       "Sunday lunch in an old Warsaw flat: an elegant Polish grandmother of about 80 ladles golden broth with noodles and tells a story with a mischievous smile, an elderly neighbour in a cardigan laughs, a young Polish woman hides her face in amusement, a dark-haired young Spanish woman writes in a notebook with total seriousness, embroidered tablecloth, winter light through net curtains, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

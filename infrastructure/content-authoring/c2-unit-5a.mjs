@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 5A (Un audio de siete minutos: fast speech, linking, suspended sentences,
 // topic first, self-repair) exercises.
 //   node infrastructure/content-authoring/c2-unit-5a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u5-audio.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u5-audio.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -283,7 +283,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u5-audio.png",
+    asset: "c2-u5-audio.webp",
     prompt:
       "Christmas evening in an old flat in Valencia: a tall young man of about 21 balances on a stepladder hanging lights on a Christmas tree, a man in his late forties holds the ladder with worried concentration, an elderly lady in her late sixties gives orders with a phone in her hand as if recording a voice message, a young blonde woman on the sofa eats nougat and laughs, warm coloured lights, comic cosy mood, photorealistic colour photograph, no text, no logos",
   },

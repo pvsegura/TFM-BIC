@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 8B (Bingo de falacias: naming fallacies, no por + infinitive, que + subjunctive
 // + no significa que, dar por hecho que, manipulation hidden in grammar) exercises.
 //   node infrastructure/content-authoring/c2-unit-8b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u8-bracelet.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u8-bracelet.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -273,7 +273,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u8-bracelet.png",
+    asset: "c2-u8-bracelet.webp",
     prompt:
       "Sunday family lunch in a Valencian dining room: a cheerful middle-aged man proudly holds up his wrist with a shiny magnetic bracelet like a salesman, his sister-in-law raises one eyebrow while serving rice, a couple in their early twenties hide handmade bingo cards under their napkins trying not to laugh, five identical small boxes peek out of a bag by his chair, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

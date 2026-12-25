@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 7B (¿Quién necesita el último autobús?: rhetorical questions, figures of
 // repetition, preterition, concession, convencer / persuadir de que) exercises.
 //   node infrastructure/content-authoring/c2-unit-7b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u7-bus.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u7-bus.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -279,7 +279,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u7-bus.png",
+    asset: "c2-u7-bus.webp",
     prompt:
       "Night bus interior in Valencia at half past midnight: a nurse in a coat over her uniform, a young Cuban man with a bakery apron in his bag, a waiter, a cleaning lady with tired kind eyes and, squeezed among them in a suit, a slightly embarrassed city councillor holding the rail, an elderly lady offers him a sweet, warm interior light against dark street, gently comic realistic mood, photorealistic colour photograph, no readable text, no logos",
   },

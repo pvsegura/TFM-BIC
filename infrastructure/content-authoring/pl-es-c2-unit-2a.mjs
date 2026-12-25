@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 2A (Jeden z lepszych: -awy / przy- / prze-, jak na + accusative, tyle że,
 // o tyle…, że, "one of the better") exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-2a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u2-umbrella-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u2-umbrella-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -305,7 +305,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u2-umbrella-pl.png",
+    asset: "c2-u2-umbrella-pl.webp",
     prompt:
       "Foyer of a small old cinema in Poland after a screening on a rainy evening: an elderly dignified man in a coat proudly holds up his own long black umbrella like a trophy, around him a young dark-haired Spanish woman with a notebook, a young woman trying not to laugh and a young man scratching his head politely, wet coats, warm light, popcorn stand blurred behind, comic warm mood, photorealistic colour photograph, no readable text, no logos",
   },

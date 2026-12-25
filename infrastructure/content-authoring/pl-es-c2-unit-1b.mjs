@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 1B (Morze wątpliwości: case after jak / niczym, genitive metaphors, the
 // instrumental of comparison, set comparisons) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-1b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u1-song-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u1-song-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -299,7 +299,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u1-song-pl.png",
+    asset: "c2-u1-song-pl.webp",
     prompt:
       "Cosy Polish kitchen in the evening: a man in his forties with a saxophone on his knees holds a crumpled sheet of paper (text not readable) and winces with embarrassment, around the table a young dark-haired Spanish woman points at the sheet amused, a young woman covers her face laughing and a young man rolls his eyes, mugs of tea and a jar of raspberry jam on the table, warm comic mood, photorealistic colour photograph, no text, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 2B (Drzwi otworzył Staszek: known-to-new word order, order as article, narrative
 // tempo, jak nie + perfective future, the old pluperfect) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-2b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u2-candle-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u2-candle-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -295,7 +295,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u2-candle-pl.png",
+    asset: "c2-u2-candle-pl.webp",
     prompt:
       "New Year's Eve in a small Polish flat in the 1960s during a power cut: a young man with a moustache dusted with snow stands in the open doorway holding a single lit candle, looking at a young woman in a party dress who bursts out laughing, other guests are dim silhouettes in a crowded kitchen, falling snow behind him in the stairwell window, warm candlelight, romantic and comic mood, photorealistic photograph with period look, no text, no logos",
   },

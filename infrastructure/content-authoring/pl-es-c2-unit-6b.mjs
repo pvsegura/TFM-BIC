@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 6B (Pani Zofio, może byśmy…: the ladder of address forms, third-person
 // address, proszę pani / panią, przejście na ty, condolences) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-6b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u6-flowers-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u6-flowers-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -279,7 +279,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u6-flowers-pl.png",
+    asset: "c2-u6-flowers-pl.webp",
     prompt:
       "Old Warsaw flat, afternoon light: a nervous elderly gentleman of about 78 in a slightly old-fashioned suit and tie holds a small bunch of flowers in front of an elegant grandmother of about 80 who raises an amused eyebrow, a table with a tea set between them, a dark-haired young woman peeks from the kitchen door with a half-peeled potato, tender comic mood, photorealistic colour photograph, no text, no logos",
   },

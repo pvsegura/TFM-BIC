@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 6B (Le acompaño en el sentimiento: condolences, high courtesy formulas,
 // icy politeness, answering tactlessness, silence) exercises.
 //   node infrastructure/content-authoring/c2-unit-6b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u6-clock.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u6-clock.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -279,7 +279,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u6-clock.png",
+    asset: "c2-u6-clock.webp",
     prompt:
       "Quiet scene in an old Spanish kitchen: a thin elderly watchmaker in a dark suit repairs a wall clock on the table with tiny tools, a woman in her fifties in black sits beside him in silence looking at her hands, soft grey window light, coffee cups left by visitors, respectful tender mood, photorealistic colour photograph, no text, no logos",
   },

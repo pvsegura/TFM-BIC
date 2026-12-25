@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 3B (Kaj żeście byli?: understanding Silesian, movable past endings, respectful
 // wy) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-3b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u3-silesia-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u3-silesia-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -286,7 +286,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u3-silesia-pl.png",
+    asset: "c2-u3-silesia-pl.webp",
     prompt:
       "Sunday-style lunch in an old red-brick miners' flat in Katowice on a December day: a sturdy retired miner in his eighties in a white shirt laughs and points with a fork at a round potato dumpling with a dimple in the middle, a young dark-haired Spanish woman examines another dumpling with great curiosity, a young man in his late twenties grins, plates with beef roulade, gravy and red cabbage, a ceremonial black miner's hat with a feather plume on the sideboard, warm light, photorealistic colour photograph, no text, no logos",
   },

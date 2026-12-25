@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — C2 unit 3A (¿Vos de dónde sos?: voseo, River Plate lexis and sound) exercises.
 //   node infrastructure/content-authoring/c2-unit-3a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u3-mate.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u3-mate.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -266,7 +266,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u3-mate.png",
+    asset: "c2-u3-mate.webp",
     prompt:
       "Moving day in an old flat in Valencia: a friendly woman in her early thirties with curly brown hair sits on a cardboard box and offers a mate gourd with a metal straw to a young blonde woman who tries to hide her surprise at the bitter taste, behind them a man in his late forties struggles alone with a sofa in the doorway, boxes and rolled posters around, sunlight from a balcony, comic warm mood, photorealistic colour photograph, no text, no logos",
   },

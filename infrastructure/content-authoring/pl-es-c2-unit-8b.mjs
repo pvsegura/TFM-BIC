@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 8B (Garnki, które leczą: naming fallacies, to że… nie znaczy że…, rzekomo,
 // jakoby, wmawiać / wmówić, questions that disarm) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-8b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u8-pots-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u8-pots-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -269,7 +269,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u8-pots-pl.png",
+    asset: "c2-u8-pots-pl.webp",
     prompt:
       "Sales demonstration in a modest Polish community centre: a young salesman in a shiny suit holds up a gleaming cooking pot like a trophy but is starting to blush and sweat, in the front row an elegant woman of about eighty with a handbag on her knees calmly raises a pen, beside her an elderly man guiltily hides a signed paper and a dark-haired young Spanish woman suppresses a smile, rows of pensioners with coffee cups, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

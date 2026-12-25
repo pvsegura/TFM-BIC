@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 10B (Karp jedzie windą: one event in five registers, official style with
 // dokonać / udać się / stwierdzono, colloquial a ten + verb, hiding or showing the agent) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-10b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u10-carp-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u10-carp-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -255,7 +255,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u10-carp-pl.png",
+    asset: "c2-u10-carp-pl.webp",
     prompt:
       "Old Warsaw apartment block lift just before Christmas: the lift doors open on an upper floor and a surprised woman in a dressing gown finds a large live carp looking out of a blue bucket of water standing alone on the lift floor, behind her on the stairs an elderly man with a moustache arrives out of breath holding his cap, a young dark-haired woman laughs beside him, a small Christmas wreath on a door, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

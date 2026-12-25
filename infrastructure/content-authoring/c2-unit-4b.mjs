@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 4B (¿Y eso quién lo dice?: dequeísmo and queísmo, haber, leísmo, detrás de mí,
 // eastern regionalisms, loanwords) exercises.
 //   node infrastructure/content-authoring/c2-unit-4b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u4-redpen.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u4-redpen.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -280,7 +280,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u4-redpen.png",
+    asset: "c2-u4-redpen.webp",
     prompt:
       "Traditional bakery in Valencia in the morning: an elegant grey-haired woman in her sixties with glasses leans over a large poster on the counter with a red pen raised like a surgeon, a young man of about 21 watches in alarm, a woman in her late fifties in a baker's apron folds her arms amused, an elderly lady in her late sixties with a shopping basket protests with a finger up, croissants in the display, comic warm mood, photorealistic colour photograph, no readable text, no logos",
   },

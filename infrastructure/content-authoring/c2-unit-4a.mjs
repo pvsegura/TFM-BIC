@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 4A (¿Acento, yo?: Andalusian and Canarian features, ustedes + verb,
 // answering prejudice with no por…) exercises.
 //   node infrastructure/content-authoring/c2-unit-4a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u4-studio.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u4-studio.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -288,7 +288,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u4-studio.png",
+    asset: "c2-u4-studio.webp",
     prompt:
       "Small radio recording studio in Valencia: an elegant dark-haired actress in her forties stands at a microphone with a script and one ironic raised eyebrow, a man in his late forties beside her wears headphones and looks caught out, behind the glass a young bearded sound engineer from the Canary Islands laughs at the mixing desk next to a plate of small wrinkled potatoes, a young blonde woman holds a printed brief to her chest, warm studio light, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

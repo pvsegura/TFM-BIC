@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 3B (Ahorita te lo mando: Mexican hasta without negation, ahorita, softening,
 // Caribbean word order and sound) exercises.
 //   node infrastructure/content-authoring/c2-unit-3b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u3-videocall.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u3-videocall.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -292,7 +292,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u3-videocall.png",
+    asset: "c2-u3-videocall.webp",
     prompt:
       "Morning in a small traditional bakery in Valencia: a young blonde woman sits at a little table with a laptop on a video call (screen seen from behind), looking at her watch with a puzzled smile, a cheerful Cuban man in his thirties in a baker's apron places a coffee and a pastry in front of her as if she will need it, a man in his late forties leans on the counter amused, a wall clock behind them, warm light, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

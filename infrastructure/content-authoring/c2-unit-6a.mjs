@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 6A (Yo no he dicho nada: hints, presuppositions, cancellable implicatures,
 // contrastive stress) exercises.
 //   node infrastructure/content-authoring/c2-unit-6a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u6-pot.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u6-pot.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -288,7 +288,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u6-pot.png",
+    asset: "c2-u6-pot.webp",
     prompt:
       "Morning in a Spanish kitchen: a woman of about fifty with an ironic calm expression pours coffee next to a huge shiny new cooking pot with a red ribbon on it, a man in his late forties looks at the pot with dawning horror, a young blonde woman hides a smile behind a cup, sunlight, comic domestic mood, photorealistic colour photograph, no text, no logos",
   },

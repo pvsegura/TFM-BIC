@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 9A (Raport w sprawie jogurtów: report structure, verbs for figures, agreement
 // with numbers, liczba / ilość, percentage points, zaleca się, tactful -no / -to) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-9a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u9-fridge-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u9-fridge-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -277,7 +277,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u9-fridge-pl.png",
+    asset: "c2-u9-fridge-pl.webp",
     prompt:
       "Office kitchen in Warsaw on a Monday morning: an elegant director in her fifties in a blazer stands by an open fridge with a cherry yogurt and a spoon in her hand, frozen in embarrassed surprise, in the doorway a young dark-haired Spanish woman hides a one-page report behind her back, a man in his thirties studies the ceiling and a bespectacled accountant hugs a carton of plant milk, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

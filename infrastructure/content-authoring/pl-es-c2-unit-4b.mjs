@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 4B (Sforwarduj mi to na wczoraj: two norms, common errors, loanword declension
 // and apostrophe, feminine job titles) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-4b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u4-office-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u4-office-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -286,7 +286,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u4-office-pl.png",
+    asset: "c2-u4-office-pl.webp",
     prompt:
       "Cosy university cafe in Warsaw on a grey day: an elegant Polish professor in her sixties with short silver hair and a silk scarf holds a phone at arm's length and reads an e-mail with raised eyebrows, a young dark-haired Spanish woman in office clothes waits for the verdict with her chin on her hands, a young man in his late twenties covers his mouth as if he has just said something wrong, coffee cups and cake on the table, comic warm mood, photorealistic colour photograph, no readable text, no logos",
   },

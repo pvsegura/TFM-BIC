@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 10A (Elogio de la cola: the personal column, uno se…, mira que…, cuál no
 // sería mi sorpresa, dicho sea de paso, para colmo, a este paso) exercises.
 //   node infrastructure/content-authoring/c2-unit-10a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u10-queue.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u10-queue.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -275,7 +275,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u10-queue.png",
+    asset: "c2-u10-queue.webp",
     prompt:
       "Lively queue inside a small traditional bakery in Valencia on a sunny morning: a young blonde woman raises her hand with a friendly smile to answer a shy young man with a backpack who has just come in, an energetic woman in her late sixties whispers advice to a neighbour, a baker in a white apron hides a catalogue under the counter with a guilty look, baskets of bread, warm light, slightly comic, photorealistic colour photograph, no readable text, no logos",
   },

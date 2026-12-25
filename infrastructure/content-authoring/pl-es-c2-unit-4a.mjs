@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 4A (Tej, a co to za bacówka?: Poznań lexis, Podhale mazurzenie and -ek past,
 // to, że… nie znaczy, że…, capital letters of inhabitants since 2026) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-4a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u4-bacowka-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u4-bacowka-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -295,7 +295,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u4-bacowka-pl.png",
+    asset: "c2-u4-bacowka-pl.webp",
     prompt:
       "Inside a dark wooden shepherd's hut in the Tatra foothills in September, smoke and light beams: a weathered man in his late sixties in a white embroidered highlander shirt and black felt hat offers a small spindle-shaped smoked cheese on a board, a tidy young man in a rain jacket checks his wallet with suspicion, a young dark-haired Spanish woman writes in a notebook delighted, a blonde young woman laughs, cheeses on shelves under the roof, comic warm mood, photorealistic colour photograph, no text, no logos",
   },

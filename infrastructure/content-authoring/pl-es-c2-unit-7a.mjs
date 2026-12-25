@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 7A (Szanowni Państwo, mam trzy minuty: parts of a speech, order of greetings,
 // solemn formulas, end focus and enclitics, rising triad, pauses) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-7a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u7-speech-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u7-speech-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -285,7 +285,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u7-speech-pl.png",
+    asset: "c2-u7-speech-pl.webp",
     prompt:
       "Graduation ceremony in an elegant hall of a Warsaw university: a dark-haired young Spanish woman stands at a wooden lectern, eyes shining, having just paused in her speech, a female rector in ceremonial robe and an older professor listen in the front row, a young man discreetly wipes his eye, warm solemn light, photorealistic colour photograph, no readable text, no logos",
   },

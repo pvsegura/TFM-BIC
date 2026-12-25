@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 9B (El libro que Carlos no leyó: book reviews, no tanto… como…, distar de,
 // digno de, a caballo entre, quien + subjunctive, que + subjunctive) exercises.
 //   node infrastructure/content-authoring/c2-unit-9b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u9-bookclub.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u9-bookclub.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -263,7 +263,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u9-bookclub.png",
+    asset: "c2-u9-bookclub.webp",
     prompt:
       "Book club in a small old bakery in Valencia in the evening: a man in his late forties stands and praises a novel with a grand gesture, the book in his hand still wrapped in plastic, an energetic woman in her late sixties sits with crossed arms and an amused, dangerous smile, a baker in a white apron hides her face behind her copy, a young blonde woman holds a book full of coloured paper markers, an antique wall clock behind them, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

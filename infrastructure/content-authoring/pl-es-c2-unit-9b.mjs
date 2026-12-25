@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 9B (To ogrodnik!: book reviews, czyta mi się + adverb, zasługiwać na, godny /
 // wart + genitive, daleko do, raczej… niż…, kto…, ten…) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-9b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u9-library-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u9-library-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -277,7 +277,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u9-library-pl.png",
+    asset: "c2-u9-library-pl.webp",
     prompt:
       "Small neighbourhood library in Warsaw in winter: a young dark-haired Spanish woman indignantly shows an open crime novel with a pencil note in the margin (not readable), a young woman beside her covers her mouth, a young man blocks his ears with a book under his arm, behind a shelf an elderly man with a moustache guiltily hides a pencil behind his ear while an elegant woman of about eighty points at him, snow outside the window, warm comic mood, photorealistic colour photograph, no readable text, no logos",
   },

@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — C2 unit 1A (¿Quién lo cuenta?: kinds of narrator, estilo indirecto libre) exercises.
 //   node infrastructure/content-authoring/c2-unit-1a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u1-club.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u1-club.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -307,7 +307,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u1-club.png",
+    asset: "c2-u1-club.webp",
     prompt:
       "Reading club in a neighbourhood library in Valencia on an October evening: an energetic woman in her late sixties stands up indignantly holding some stapled pages (text not readable), a man in his late forties laughs, a young blonde woman covers her mouth, a woman professor in her sixties with grey hair and glasses smiles calmly, and in the back corner a tiny quiet elderly lady with a blue notebook looks down with a secret smile, bookshelves, warm lamps, comic mood, photorealistic colour photograph, no readable text, no logos",
   },

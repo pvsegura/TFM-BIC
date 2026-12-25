@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 2B (Años después moriría rico: narrative imperfect, biographical conditional and
 // future, -ra with pluperfect value) exercises.
 //   node infrastructure/content-authoring/c2-unit-2b.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u2-bakery.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u2-bakery.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -293,7 +293,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u2-bakery.png",
+    asset: "c2-u2-bakery.webp",
     prompt:
       "Traditional neighbourhood bakery in Valencia during its centenary: a baker in her late fifties in a floured apron stands arms crossed with an amused sceptical look behind the old wooden counter, a man in his late forties solemnly reads from a sheet of paper with one hand raised like an orator, a young blonde woman smiles, a tiny elderly lady with a blue notebook writes, a glass case with an old worn ledger on the counter, sepia framed photo of a 1920s baker on the wall, warm light, photorealistic colour photograph, no readable text, no logos",
   },

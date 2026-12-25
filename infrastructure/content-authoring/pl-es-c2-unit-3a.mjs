@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 3A (Na dwór czy na pole?: Warsaw and Kraków regionalisms, the particle -że / -ż,
 // voicing between words) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-3a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u3-krakow-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u3-krakow-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -278,7 +278,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u3-krakow-pl.png",
+    asset: "c2-u3-krakow-pl.webp",
     prompt:
       "Bright old kitchen in a Krakow flat on a cold sunny morning: a cheerful man in his early thirties in a jumper gestures towards the window as if inviting everyone outside, a young blonde Polish woman rolls her eyes with a smile while slicing a long white loaf, a young dark-haired Spanish woman looks confused with a forkful of dumplings with dark blue berries, old rooftops and a church tower visible through the window, warm comic mood, photorealistic colour photograph, no text, no logos",
   },

@@ -1,7 +1,7 @@
 // Polish for Spanish speakers — C2 unit 1A (Kto to opowiada?: kinds of narrator, mowa pozornie zależna without the
 // Spanish backshift) exercises.
 //   node infrastructure/content-authoring/pl-es-c2-unit-1a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u1-cheesecake-pl.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u1-cheesecake-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
@@ -318,7 +318,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u1-cheesecake-pl.png",
+    asset: "c2-u1-cheesecake-pl.webp",
     prompt:
       "Kitchen of a Polish flat seen from low down, almost from a dog's point of view: a medium-sized scruffy dog sits very upright with an exaggeratedly innocent look and a few cheesecake crumbs on his nose, behind him an empty cake plate on the table, a woman in her sixties with her hands on her hips stares suspiciously at a man of the same age who spreads his arms in protest, warm evening light, comic mood, photorealistic colour photograph, no text, no logos",
   },

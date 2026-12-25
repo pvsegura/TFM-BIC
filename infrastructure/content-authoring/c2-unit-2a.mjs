@@ -1,7 +1,7 @@
 // Spanish for Polish speakers — C2 unit 2A (Peca de ambicioso: pecar de, no acabar de, dejarse + infinitive, de puro,
 // de lo más, para ser, mood after superlatives) exercises.
 //   node infrastructure/content-authoring/c2-unit-2a.mjs
-// Images are supplied by the owner at the end of C2: no image block until c2-u2-premiere.png arrives.
+// Images are supplied by the owner at the end of C2: no image block until c2-u2-premiere.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const C2 = { level: "c2", status: "draft" };
@@ -293,7 +293,7 @@ b.write(
 );
 planImages([
   {
-    asset: "c2-u2-premiere.png",
+    asset: "c2-u2-premiere.webp",
     prompt:
       "Small neighbourhood short-film festival in Valencia, just after the screening in a modest cultural centre: a proud man in his late forties with red eyes from crying at his own performance, next to him a young director nervously biting his lip, a young blonde woman with a notebook choosing her words carefully, a woman in her forties laughing, an energetic woman in her late sixties applauding, folding chairs and a blank projection screen behind, comic warm mood, photorealistic colour photograph, no readable text, no logos",
   },
