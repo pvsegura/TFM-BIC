@@ -317,7 +317,7 @@ console.log("2B", b.save(), "unit 2 total", renumber(2, PL));
 
 planImages([
   {
-    asset: "a2-pl-u2-biography.png",
+    asset: "a2-pl-u2-biography.webp",
     prompt:
       "a smiling elderly woman shows an old photo album to a young woman and a young man sitting next to her at a table with cups of tea and a cake, cosy Polish apartment with a cabinet and lace tablecloth, warm light, the photos in the album show only blurry small figures, no text, no letters, no numbers, no signs, no labels, no logos",
   },

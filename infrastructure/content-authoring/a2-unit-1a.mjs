@@ -314,7 +314,7 @@ console.log("1A", b.save(), "unit 1 total", renumber(1, A2));
 
 planImages([
   {
-    asset: "a2-u1-experiences.png",
+    asset: "a2-u1-experiences.webp",
     prompt:
       "four young friends, two women and two men, sitting around a table on a terrace in the evening, laughing and talking over plates of dessert and glasses of water, warm string lights, Mediterranean plants, relaxed atmosphere, no text, no letters, no numbers, no signs, no labels, no logos",
   },

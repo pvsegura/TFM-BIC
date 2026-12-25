@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 5B (I co się stało?) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-5b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u5-lost-wallet.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u5-lost-wallet.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

@@ -329,7 +329,7 @@ console.log("1B", b.save(), "unit 1 total", renumber(1, A2));
 
 planImages([
   {
-    asset: "a2-u1-office.png",
+    asset: "a2-u1-office.webp",
     prompt:
       "a young woman sitting at an office desk with a laptop shows a checklist on a sheet of paper to her middle-aged male boss who stands next to her holding a cup of coffee, sunny modern office with plants and a big window, friendly mood, no text, no letters, no numbers, no signs, no labels, no logos, blank paper",
   },

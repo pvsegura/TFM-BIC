@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 9B (Jaka będzie przyszłość?: predictions, certainty) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-9b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u9-san-juan.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u9-san-juan.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

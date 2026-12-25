@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 11A (Quejas en el restaurante: demasiado, bastante) exercises.
 //   node infrastructure/content-authoring/a2-unit-11a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u11-complaint.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u11-complaint.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const A2 = { level: "a2" };
@@ -305,7 +305,7 @@ console.log("11A", b.save(), "unit 11 total", renumber(11, A2));
 
 planImages([
   {
-    asset: "a2-u11-complaint.png",
+    asset: "a2-u11-complaint.webp",
     prompt:
       "A young woman and a young man sitting at a table in a cosy restaurant, politely talking to a waiter in a white shirt and black apron, the woman gently pointing at a bowl of soup on the table, the waiter looking apologetic, plates and glasses on the table, evening atmosphere, photorealistic colour photograph, warm light, no text, no letters, no numbers, no menus with writing, no signs, no logos",
   },

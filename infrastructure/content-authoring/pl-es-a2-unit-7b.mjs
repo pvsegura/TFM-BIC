@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 7B (Czy mogę to wymienić? exchanges and returns) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-7b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u7-exchange.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u7-exchange.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

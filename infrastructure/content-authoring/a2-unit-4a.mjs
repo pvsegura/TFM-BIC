@@ -315,7 +315,7 @@ console.log("4A", b.save(), "unit 4 total", renumber(4, A2));
 
 planImages([
   {
-    asset: "a2-u4-childhood.png",
+    asset: "a2-u4-childhood.webp",
     prompt:
       "children playing in the street of a small Spanish village with white houses on a summer evening, grandparents sitting on chairs in front of their doors chatting, a child on a bicycle, warm sunset light, no text, no letters, no numbers, no signs, no labels, no logos",
   },

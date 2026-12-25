@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 10B (En el mercado: quedar, algún/ningún, envases) exercises.
 //   node infrastructure/content-authoring/a2-unit-10b.mjs
-// Images are supplied by the owner (no paid API): a2-u10-market.png.
+// Images are supplied by the owner (no paid API): a2-u10-market.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const A2 = { level: "a2" };
@@ -305,7 +305,7 @@ console.log("10B", b.save(), "unit 10 total", renumber(10, A2));
 
 planImages([
   {
-    asset: "a2-u10-market.png",
+    asset: "a2-u10-market.webp",
     prompt:
       "A young woman and a young man buying at a delicatessen stall in a covered Spanish food market, the vendor in an apron slicing cured ham by hand with a long knife, whole hams hanging behind him and wheels of cheese on the counter, other stalls with fruit in the background, lively morning atmosphere, photorealistic colour photograph, natural light, no text, no letters, no numbers, no price tags, no signs, no logos",
   },

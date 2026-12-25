@@ -311,7 +311,7 @@ console.log("4B", b.save(), "unit 4 total", renumber(4, A2));
 
 planImages([
   {
-    asset: "a2-u4-then-now.png",
+    asset: "a2-u4-then-now.webp",
     prompt:
       "An elderly Spanish woman and a young woman walking arm in arm along a path in Valencia's green Turia park, under a stone bridge, joggers and cyclists around, palm trees and lawns in the old riverbed, sunny morning, photorealistic colour photograph, natural warm light, no text, no letters, no numbers, no signs, no labels, no logos",
   },

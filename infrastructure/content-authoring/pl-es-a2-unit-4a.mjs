@@ -307,7 +307,7 @@ console.log("4A", b.save(), "unit 4 total", renumber(4, PL));
 
 planImages([
   {
-    asset: "a2-pl-u4-childhood.png",
+    asset: "a2-pl-u4-childhood.webp",
     prompt:
       "children playing in the courtyard of a block of flats in the 1980s: two kids hanging upside down on a metal carpet-beating frame, two girls playing elastics, a grandmother watching from a bench, trees and laundry on balconies, no text, no letters, no numbers, no signs, no labels, no logos",
   },

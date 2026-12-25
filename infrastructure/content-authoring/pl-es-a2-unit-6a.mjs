@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 6A (Od jak dawna pani…? job interview) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-6a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u6-interview.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u6-interview.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

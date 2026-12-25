@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 10B (Zakupy na imieniny: numbers with nouns, zostało) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-10b.mjs
-// Images are supplied by the owner (no paid API): a2-pl-u10-market.png.
+// Images are supplied by the owner (no paid API): a2-pl-u10-market.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };
@@ -301,7 +301,7 @@ console.log("10B", b.save(), "unit 10 total", renumber(10, PL));
 
 planImages([
   {
-    asset: "a2-pl-u10-market.png",
+    asset: "a2-pl-u10-market.webp",
     prompt:
       "Two young men buying at a cold cuts and cheese counter in a Polish covered market hall with a brick interior, the saleswoman in an apron slicing yellow cheese, jars of pickled cucumbers and sausages on the counter, morning atmosphere, photorealistic colour photograph, natural light, no text, no letters, no numbers, no price tags, no signs, no logos",
   },

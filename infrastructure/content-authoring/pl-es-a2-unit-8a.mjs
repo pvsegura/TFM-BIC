@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 8A (Gdzie się lepiej mieszka? comparatives) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-8a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u8-compare.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u8-compare.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

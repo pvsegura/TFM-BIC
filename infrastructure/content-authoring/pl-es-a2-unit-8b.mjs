@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 8B (Najlepsze w Polsce: superlatives) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-8b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u8-quiz.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u8-quiz.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

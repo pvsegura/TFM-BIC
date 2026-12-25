@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 10A (W kuchni: imperative) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-10a.mjs
-// Images are supplied by the owner (no paid API): a2-pl-u10-placki.png.
+// Images are supplied by the owner (no paid API): a2-pl-u10-placki.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };
@@ -296,7 +296,7 @@ console.log("10A", b.save(), "unit 10 total", renumber(10, PL));
 
 planImages([
   {
-    asset: "a2-pl-u10-placki.png",
+    asset: "a2-pl-u10-placki.webp",
     prompt:
       "Three young friends, a woman and two men, making Polish potato pancakes in a cosy home kitchen: one man grates potatoes on a box grater over a bowl, the other man fries golden pancakes in a frying pan, the woman gives instructions with a wooden spoon, a plate of pancakes with sour cream on the table, cheerful mood, photorealistic colour photograph, natural warm light, no text, no letters, no numbers, no labels, no logos",
   },

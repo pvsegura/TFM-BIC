@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 7B (¿Me lo puede cambiar? exchanges and returns) exercises.
 //   node infrastructure/content-authoring/a2-unit-7b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u7-exchange.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u7-exchange.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -309,7 +309,7 @@ console.log("7B", b.save(), "unit 7 total", renumber(7, A2));
 
 planImages([
   {
-    asset: "a2-u7-exchange.png",
+    asset: "a2-u7-exchange.webp",
     prompt:
       "Two young women at the counter of a bright clothes and book shop return a shoebox and a book, a friendly shop assistant smiles while checking a receipt, shelves with clothes and books in the background, photorealistic colour photograph, natural light, no text, no letters, no numbers, no signs, no labels, no logos, blank receipt",
   },

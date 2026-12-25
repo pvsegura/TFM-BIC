@@ -327,7 +327,7 @@ console.log("2A", b.save(), "unit 2 total", renumber(2, PL));
 
 planImages([
   {
-    asset: "a2-pl-u2-weekend.png",
+    asset: "a2-pl-u2-weekend.webp",
     prompt:
       "elegant wedding guests dancing happily in a decorated reception hall with flowers and string lights, a long table with plates in the background, a bride in a white dress dancing with the groom in the middle, festive warm atmosphere, no text, no letters, no numbers, no signs, no labels, no logos",
   },

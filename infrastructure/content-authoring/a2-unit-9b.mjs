@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 9B (¿Cómo será el futuro?: predictions, certainty) exercises.
 //   node infrastructure/content-authoring/a2-unit-9b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u9-san-juan.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u9-san-juan.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -310,7 +310,7 @@ console.log("9B", b.save(), "unit 9 total", renumber(9, A2));
 
 planImages([
   {
-    asset: "a2-u9-san-juan.png",
+    asset: "a2-u9-san-juan.webp",
     prompt:
       "Three young friends, two women and a man, sitting on the sand by a small bonfire near the water at dusk, writing wishes on small blank pieces of paper, warm firelight on their faces, relaxed and happy mood, photorealistic colour photograph, no text, no letters, no numbers, no signs, no labels, no logos, the papers are blank",
   },

@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 9A (Planes para el verano: futuro simple) exercises.
 //   node infrastructure/content-authoring/a2-unit-9a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u9-plans.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u9-plans.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -318,7 +318,7 @@ console.log("9A", b.save(), "unit 9 total", renumber(9, A2));
 
 planImages([
   {
-    asset: "a2-u9-plans.png",
+    asset: "a2-u9-plans.webp",
     prompt:
       "Three young friends, two women and a man, sitting on a sofa in a sunny living room planning their summer holidays with a laptop, sunglasses and a small suitcase next to them, cheerful mood, photorealistic colour photograph, natural warm light, no text, no letters, no numbers, no signs, no labels, no logos, blank laptop screen",
   },

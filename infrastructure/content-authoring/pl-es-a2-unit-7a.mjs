@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 7A (Prezent dla Kasi: dative and pronouns) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-7a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u7-gift.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u7-gift.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

@@ -327,7 +327,7 @@ console.log("1B", b.save(), "unit 1 total", renumber(1, PL));
 
 planImages([
   {
-    asset: "a2-pl-u1-office.png",
+    asset: "a2-pl-u1-office.webp",
     prompt:
       "a young man sitting at an office desk with a laptop shows a checklist on a sheet of paper to his middle-aged female boss who stands next to him holding a mug, bright modern office with plants and a big window, winter light, friendly mood, no text, no letters, no numbers, no signs, no labels, no logos, blank paper",
   },

@@ -293,7 +293,7 @@ console.log("1A", b.save(), "unit 1 total", renumber(1, PL));
 
 planImages([
   {
-    asset: "a2-pl-u1-experiences.png",
+    asset: "a2-pl-u1-experiences.webp",
     prompt:
       "three friends, one young woman and two young men, having dinner in a cosy living room in the evening, laughing around a wooden table with cake and cups of tea, warm lamp light, bookshelves and plants, no text, no letters, no numbers, no signs, no labels, no logos",
   },

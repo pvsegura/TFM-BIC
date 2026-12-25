@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 11A (To nie tak! complaints: za, za dużo, za mało, dość) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-11a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u11-complaint.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u11-complaint.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

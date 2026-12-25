@@ -313,7 +313,7 @@ console.log("3A", b.save(), "unit 3 total", renumber(3, A2));
 
 planImages([
   {
-    asset: "a2-u3-late.png",
+    asset: "a2-u3-late.webp",
     prompt:
       "an out-of-breath young woman with a bag on her shoulder rushes into a bright office in the morning, a male colleague and a female colleague sitting at their desks look at her and smile, plants and big windows, no text, no letters, no numbers, no signs, no labels, no logos, no clock",
   },

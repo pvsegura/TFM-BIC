@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 8A (¿Dónde se vive mejor? comparatives) exercises.
 //   node infrastructure/content-authoring/a2-unit-8a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u8-compare.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u8-compare.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -314,7 +314,7 @@ console.log("8A", b.save(), "unit 8 total", renumber(8, A2));
 
 planImages([
   {
-    asset: "a2-u8-compare.png",
+    asset: "a2-u8-compare.webp",
     prompt:
       "Two young friends, a woman and a man, talking over coffee at a café terrace in a big Spanish city, the man showing something on his phone, sunny day, elegant buildings in the background, photorealistic colour photograph, natural warm light, no text, no letters, no numbers, no signs, no labels, no logos, blank phone screen",
   },

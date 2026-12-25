@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 7A (Un regalo para Marta: object pronouns) exercises.
 //   node infrastructure/content-authoring/a2-unit-7a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u7-gift.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u7-gift.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -303,7 +303,7 @@ console.log("7A", b.save(), "unit 7 total", renumber(7, A2));
 
 planImages([
   {
-    asset: "a2-u7-gift.png",
+    asset: "a2-u7-gift.webp",
     prompt:
       "A young woman at a cosy birthday party at home opens a wrapped present with a blue wool scarf inside, her friends around her smiling and clapping, a birthday cake with candles on the table, warm evening light, photorealistic colour photograph, no text, no letters, no numbers, no signs, no labels, no logos",
   },

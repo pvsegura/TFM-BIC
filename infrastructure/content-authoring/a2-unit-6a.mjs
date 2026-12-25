@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 6A (¿Cuánto tiempo lleva…? job interview) exercises.
 //   node infrastructure/content-authoring/a2-unit-6a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u6-interview.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u6-interview.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -320,7 +320,7 @@ console.log("6A", b.save(), "unit 6 total", renumber(6, A2));
 
 planImages([
   {
-    asset: "a2-u6-interview.png",
+    asset: "a2-u6-interview.webp",
     prompt:
       "A job interview in a bright, elegant hotel office: a friendly middle-aged woman from human resources sits at a desk with a printed CV in front of her, talking to a smart young male candidate in a shirt, both smiling, plants and a window, photorealistic colour photograph, natural light, no text, no letters, no numbers, no signs, no labels, no logos, blank paper",
   },

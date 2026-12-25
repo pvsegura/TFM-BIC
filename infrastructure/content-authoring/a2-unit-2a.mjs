@@ -309,7 +309,7 @@ console.log("2A", b.save(), "unit 2 total", renumber(2, A2));
 
 planImages([
   {
-    asset: "a2-u2-weekend.png",
+    asset: "a2-u2-weekend.webp",
     prompt:
       "two young women with bicycles standing on the shore of a large calm lagoon at sunset, reeds and rice fields around, a traditional flat wooden boat with a small sail on the water, warm peaceful atmosphere, no text, no letters, no numbers, no signs, no labels, no logos",
   },

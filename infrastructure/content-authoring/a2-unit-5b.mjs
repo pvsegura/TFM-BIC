@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 5B (¿Y qué pasó?) exercises.
 //   node infrastructure/content-authoring/a2-unit-5b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u5-lost-wallet.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u5-lost-wallet.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -316,7 +316,7 @@ console.log("5B", b.save(), "unit 5 total", renumber(5, A2));
 
 planImages([
   {
-    asset: "a2-u5-lost-wallet.png",
+    asset: "a2-u5-lost-wallet.webp",
     prompt:
       "In the gardens of a historic palace in winter, a friendly security guard hands a brown wallet back to a relieved, smiling older man; his wife and their adult daughter stand next to him laughing with relief, cypress trees and fountains, clear blue sky, photorealistic colour photograph, natural light, no text, no letters, no numbers, no signs, no labels, no logos",
   },

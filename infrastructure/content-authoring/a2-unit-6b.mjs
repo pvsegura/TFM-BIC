@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 6B (¿De parte de quién? phone and email) exercises.
 //   node infrastructure/content-authoring/a2-unit-6b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u6-office.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u6-office.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 // Draft until the whole A2 is written and the level is opened (language.json "available").
 const A2 = { level: "a2" };
@@ -312,7 +312,7 @@ b.write(
 console.log("6B", b.save(), "unit 6 total", renumber(6, A2));
 planImages([
   {
-    asset: "a2-u6-office.png",
+    asset: "a2-u6-office.webp",
     prompt:
       "A young male hotel receptionist talks on the phone at the reception desk while writing a note on a pad, a female colleague works at a computer next to him, modern bright hotel lobby, photorealistic colour photograph, natural light, no text, no letters, no numbers, no signs, no labels, no logos, blank screen, blank paper",
   },

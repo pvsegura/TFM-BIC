@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 5A (Quería reservar una habitación) exercises.
 //   node infrastructure/content-authoring/a2-unit-5a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u5-hotel.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u5-hotel.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -312,7 +312,7 @@ console.log("5A", b.save(), "unit 5 total", renumber(5, A2));
 
 planImages([
   {
-    asset: "a2-u5-hotel.png",
+    asset: "a2-u5-hotel.webp",
     prompt:
       "A young woman with her two older parents and their suitcases at the reception desk of a small charming hotel in an old building, a smiling receptionist behind the counter handing over a key card, warm interior with tiles and plants, photorealistic colour photograph, natural warm light, no text, no letters, no numbers, no signs, no labels, no logos",
   },

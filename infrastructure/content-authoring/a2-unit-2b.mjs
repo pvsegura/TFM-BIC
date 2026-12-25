@@ -307,7 +307,7 @@ console.log("2B", b.save(), "unit 2 total", renumber(2, A2));
 
 planImages([
   {
-    asset: "a2-u2-biography.png",
+    asset: "a2-u2-biography.webp",
     prompt:
       "a smiling elderly woman at a dining table shows an old photo album to two young women sitting next to her, coffee cups and small dessert plates on the table, cosy family home after Sunday lunch, warm light, the photos in the album show only blurry small figures, no text, no letters, no numbers, no signs, no labels, no logos",
   },

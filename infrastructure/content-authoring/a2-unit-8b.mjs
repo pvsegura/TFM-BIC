@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 8B (Lo mejor de España: superlatives) exercises.
 //   node infrastructure/content-authoring/a2-unit-8b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u8-quiz.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u8-quiz.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -314,7 +314,7 @@ console.log("8B", b.save(), "unit 8 total", renumber(8, A2));
 
 planImages([
   {
-    asset: "a2-u8-quiz.png",
+    asset: "a2-u8-quiz.webp",
     prompt:
       "Four young friends at a table in a cosy bar during a pub quiz night, laughing and discussing their answers over a sheet of paper, drinks on the table, warm evening light, photorealistic colour photograph, no text, no letters, no numbers, no signs, no labels, no logos, blank paper",
   },

@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 11B (¿Te importaría…? favours, permission, condicional) exercises.
 //   node infrastructure/content-authoring/a2-unit-11b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u11-favour.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u11-favour.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const A2 = { level: "a2" };
@@ -307,7 +307,7 @@ console.log("11B", b.save(), "unit 11 total", renumber(11, A2));
 
 planImages([
   {
-    asset: "a2-u11-favour.png",
+    asset: "a2-u11-favour.webp",
     prompt:
       "A young woman handing a set of keys to a friendly elderly woman neighbour on the landing of an apartment building, the neighbour holding a potted plant, both smiling, an open apartment door behind them, warm daylight, photorealistic colour photograph, no text, no letters, no numbers, no door numbers, no signs, no logos",
   },

@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 6B (Kto mówi? phone and email) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-6b.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u6-office.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u6-office.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 const PL = { language: "pl", instruction: "es", level: "a2" };
 const b = kit(6, "pl-es-a2-unit-6-office", 400, PL);

@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 5A (Chciałbym zarezerwować pokój) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-5a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u5-hotel.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u5-hotel.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };

@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 10A (En la cocina: imperativo con pronombres) exercises.
 //   node infrastructure/content-authoring/a2-unit-10a.mjs
-// Images are supplied by the owner (no paid API): a2-u10-paella.png.
+// Images are supplied by the owner (no paid API): a2-u10-paella.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 // Draft until the whole A2 is written and the level is opened (language.json "available").
@@ -306,7 +306,7 @@ console.log("10A", b.save(), "unit 10 total", renumber(10, A2));
 
 planImages([
   {
-    asset: "a2-u10-paella.png",
+    asset: "a2-u10-paella.webp",
     prompt:
       "Three young friends, two women and a man, cooking a traditional Valencian paella together in a bright home kitchen: the man stirs chicken and rabbit in a large flat paella pan on the stove, one woman cuts green beans on a wooden board, the other woman points and gives instructions, tomatoes, rice and olive oil on the counter, cheerful mood, photorealistic colour photograph, natural warm light, no text, no letters, no numbers, no labels, no logos",
   },

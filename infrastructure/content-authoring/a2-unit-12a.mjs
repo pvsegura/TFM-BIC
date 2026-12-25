@@ -1,6 +1,6 @@
 // Spanish for Polish speakers — A2 unit 12A (final task: organising a stay in Spain) exercises.
 //   node infrastructure/content-authoring/a2-unit-12a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u12-plan.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u12-plan.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
 const A2 = { level: "a2" };
@@ -331,7 +331,7 @@ console.log("12A", b.save(), "unit 12 total", renumber(12, A2));
 
 planImages([
   {
-    asset: "a2-u12-plan.png",
+    asset: "a2-u12-plan.webp",
     prompt:
       "Two young friends, a woman and a man, sitting at a kitchen table planning a trip together, a laptop, an unfolded paper map and a travel guidebook on the table, the woman pointing at the map, both smiling, warm daylight, photorealistic colour photograph, no text, no letters, no numbers, no readable map labels, no screen content, no logos",
   },

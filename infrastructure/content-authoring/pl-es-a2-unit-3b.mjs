@@ -301,7 +301,7 @@ console.log("3B", b.save(), "unit 3 total", renumber(3, PL));
 
 planImages([
   {
-    asset: "a2-pl-u3-trip.png",
+    asset: "a2-pl-u3-trip.webp",
     prompt:
       "a young woman and a young man in woolly hats crouch smiling next to a small bronze statue of a gnome on the pavement of an old market square with colourful tall townhouses, winter afternoon, no text, no letters, no numbers, no signs, no labels, no logos",
   },

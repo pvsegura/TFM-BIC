@@ -300,7 +300,7 @@ console.log("3B", b.save(), "unit 3 total", renumber(3, A2));
 
 planImages([
   {
-    asset: "a2-u3-trip.png",
+    asset: "a2-u3-trip.webp",
     prompt:
       "two young women with backpacks and umbrellas walking along a seaside promenade above a wide curved sandy bay, green hills and an elegant old city in the background, light rain, cheerful mood, no text, no letters, no numbers, no signs, no labels, no logos",
   },

@@ -1,6 +1,6 @@
 // Polish for Spanish speakers — A2 unit 9A (Plany na wakacje: future tense) exercises.
 //   node infrastructure/content-authoring/pl-es-a2-unit-9a.mjs
-// Images are supplied by the owner (no paid API); both courses share a2-u9-plans.png.
+// Images are supplied by the owner (no paid API); both courses share a2-u9-plans.webp.
 import { kit, renumber } from "./ex-kit.mjs";
 
 const PL = { language: "pl", instruction: "es", level: "a2" };
