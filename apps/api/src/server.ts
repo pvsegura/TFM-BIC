@@ -384,7 +384,7 @@ export function buildServer(
     // Privacy & Data Management (M15, ADR-026): the session user's own export and account
     // deletion. Deletion re-checks the password through Identity's own repository and hasher.
     registerDataManagementRoutes(app, {
-      useCases: createPrivacyUseCases(privacyDeps, authDeps),
+      useCases: createPrivacyUseCases(privacyDeps, authDeps, commerceUseCases),
       resolveSession: authUseCases.resolveSession,
       env,
     });

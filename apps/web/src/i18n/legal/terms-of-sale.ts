@@ -64,7 +64,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       heading: "§4. Konto",
       paragraphs: [
         "Założenie Konta jest bezpłatne i wymaga podania adresu e-mail oraz hasła. Umowa o prowadzenie Konta jest zawierana na czas nieokreślony.",
-        "Możesz usunąć Konto w każdej chwili w ustawieniach profilu. Usunięcie Konta kończy dostęp do wszystkich Licencji przypisanych do Konta.",
+        "Możesz usunąć Konto w każdej chwili w ustawieniach profilu. Usunięcie Konta kończy dostęp do wszystkich Licencji przypisanych do Konta i anuluje aktywną subskrypcję, więc nie będzie kolejnych opłat.",
       ],
     },
     {

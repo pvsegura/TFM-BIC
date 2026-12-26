@@ -329,3 +329,47 @@ describe("PayPal webhooks", () => {
     expect(event.kind).toBe(kind);
   });
 });
+
+describe("PayPal subscription cancellation", () => {
+  const cancelRoute = "POST /v1/billing/subscriptions/I-1/cancel";
+  const notCancellable = {
+    status: 422,
+    body: { details: [{ issue: "SUBSCRIPTION_STATUS_INVALID" }] },
+  };
+  const subscription = (status: string) => ({
+    status: 200,
+    body: { id: "I-1", status, plan_id: "P-1" },
+  });
+
+  it("asks PayPal to stop the subscription", async () => {
+    const { provider, sent } = paypal({ [cancelRoute]: {} });
+    await provider.cancelSubscription("I-1");
+    expect(sent(cancelRoute)).toEqual({ reason: "Verbysia account deleted" });
+  });
+
+  it.each(["CANCELLED", "EXPIRED"])("accepts one that is already %s", async (status) => {
+    const { provider } = paypal({
+      [cancelRoute]: notCancellable,
+      "GET /v1/billing/subscriptions/I-1": subscription(status),
+    });
+    await expect(provider.cancelSubscription("I-1")).resolves.toBeUndefined();
+  });
+
+  it("accepts one that PayPal does not know", async () => {
+    const { provider } = paypal({ [cancelRoute]: { status: 404, body: {} } });
+    await expect(provider.cancelSubscription("I-1")).resolves.toBeUndefined();
+  });
+
+  it("fails when PayPal refuses and the subscription is still live", async () => {
+    const { provider } = paypal({
+      [cancelRoute]: notCancellable,
+      "GET /v1/billing/subscriptions/I-1": subscription("ACTIVE"),
+    });
+    await expect(provider.cancelSubscription("I-1")).rejects.toThrow("422");
+  });
+
+  it("fails when PayPal is unavailable", async () => {
+    const { provider } = paypal({ [cancelRoute]: { status: 503, body: {} } });
+    await expect(provider.cancelSubscription("I-1")).rejects.toThrow("503");
+  });
+});

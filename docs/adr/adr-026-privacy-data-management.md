@@ -29,7 +29,8 @@ password**; **structured logs only** for privacy audit events (no audit table); 
    new table or foreign key to `users` fails the build until someone decides what deletion does to it.
 3. **Deletion is explicit, transactional and idempotent.** Lock the user row (`FOR UPDATE`), `DELETE` each registered
    store in order (credentials first), then `users`; all or nothing. `ON DELETE CASCADE` stays only as a safety net.
-   An absent account is a no-op (`deleted: false`).
+   An absent account is a no-op (`deleted: false`). Live subscriptions are cancelled with their provider first
+   (2026-12-26); if that fails nothing is erased and the API answers `409`, so nobody keeps paying without an account.
 4. **Export is synchronous JSON, version 1**, read in one `REPEATABLE READ, READ ONLY` transaction with explicit
    column lists, mapped field by field, and stripped again by the contract schema. `GET /data-management/export`:
    `private, no-store`, `nosniff`, `attachment`, date-only file name, 5/hour. No queue, no stored file, no URL.

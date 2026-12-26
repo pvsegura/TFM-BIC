@@ -83,5 +83,6 @@ moneda de la cuenta, o elige en las preferencias de cobro aceptar y convertir ot
 - Cada cobro de una suscripción amplía el acceso un periodo, más 3 días de margen para la renovación.
 - Los avisos de otras webs de la misma cuenta se ignoran: solo cuentan los pagos marcados como `verbysia`.
 - Una devolución parcial no quita el acceso; una total, o una reclamación que PayPal da al comprador, sí.
-- Borrar la cuenta de Verbysia no cancela la suscripción en PayPal (tampoco en Stripe): hay que cancelarla antes.
+- Borrar la cuenta de Verbysia cancela antes la suscripción en PayPal o Stripe. Si el proveedor no responde, la cuenta no se borra y se pide al alumno que lo intente otra vez.
+- No retires las claves de un proveedor mientras tenga suscripciones activas: esos alumnos no podrían borrar su cuenta.
 - Código: `packages/data/src/commerce/paypal-payment-provider.ts`.

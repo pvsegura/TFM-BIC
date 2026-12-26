@@ -97,6 +97,14 @@ function DeleteAccount() {
   );
 }
 
+/** The API answers a wrong password with 403 and a subscription it could not cancel with 409. */
+function deletionErrorMessage(error: unknown): string {
+  if (error instanceof ApiError && error.status === 403) return m.account.data.wrongPassword;
+  if (error instanceof ApiError && error.status === 409)
+    return m.account.data.subscriptionNotCancelled;
+  return errorMessage(error);
+}
+
 function DeleteAccountConfirmation({ onCancel }: { onCancel: () => void }) {
   const deletion = useDeleteAccount();
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -145,6 +153,7 @@ function DeleteAccountConfirmation({ onCancel }: { onCancel: () => void }) {
         ))}
       </ul>
       <p className="mt-2 text-sm">{m.account.data.signedOutEverywhere}</p>
+      <p className="mt-2 text-sm">{m.account.data.subscriptionCancelled}</p>
       <p className="mt-2 text-sm">{m.account.data.newsletterOnly}</p>
 
       <form noValidate onSubmit={onSubmit} className="mt-4 flex flex-col gap-3">
@@ -187,10 +196,7 @@ function DeleteAccountConfirmation({ onCancel }: { onCancel: () => void }) {
         ) : null}
         {deletion.isError ? (
           <p role="alert" className="text-sm text-red-600 dark:text-red-400">
-            {/* The API answers a wrong password with 403. */}
-            {deletion.error instanceof ApiError && deletion.error.status === 403
-              ? m.account.data.wrongPassword
-              : errorMessage(deletion.error)}
+            {deletionErrorMessage(deletion.error)}
           </p>
         ) : null}
         <div className="flex flex-wrap gap-3">

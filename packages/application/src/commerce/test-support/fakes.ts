@@ -64,6 +64,8 @@ export class FakeCommerce {
   readonly licenceRows: LicenceRecord[] = [];
   readonly auditRows: AdminAuditEntry[] = [];
   readonly userRows: AdminUserSummary[] = [];
+  /** Filled by FakePaymentLedger, as both read the same table in Postgres. */
+  readonly subscriptionRows: Subscription[] = [];
 
   readonly products: ProductRepository = {
     list: () => Promise.resolve([...this.productsById.values()]),
@@ -102,7 +104,8 @@ export class FakeCommerce {
   };
 
   readonly subscriptions: SubscriptionRepository = {
-    listByUser: () => Promise.resolve([]),
+    listByUser: (userId) =>
+      Promise.resolve(this.subscriptionRows.filter((s) => s.userId === userId)),
     listRecent: () => Promise.resolve([]),
   };
 
@@ -183,9 +186,11 @@ export class FakePaymentLedger implements PaymentLedger {
   readonly events = new Set<string>();
   readonly customers = new Map<string, string>();
   readonly purchaseRows: Purchase[] = [];
-  readonly subscriptionRows: Subscription[] = [];
+  readonly subscriptionRows: Subscription[];
 
-  constructor(private readonly commerce: FakeCommerce) {}
+  constructor(private readonly commerce: FakeCommerce) {
+    this.subscriptionRows = commerce.subscriptionRows;
+  }
 
   hasEvent(provider: string, eventId: string) {
     return Promise.resolve(this.events.has(`${provider}/${eventId}`));
@@ -264,6 +269,9 @@ export class FakePaymentProvider implements PaymentProvider {
   /** Checkout references `confirmCheckout` accepts, with the learner each belongs to. */
   readonly approvedCheckouts = new Map<string, string>();
   nextEvent: PaymentEvent | null = null;
+  readonly cancelledSubscriptions: string[] = [];
+  /** When set, cancelling a subscription fails with it. */
+  cancelError: Error | null = null;
 
   createCheckout(request: CheckoutRequest) {
     this.checkouts.push(request);
@@ -275,6 +283,11 @@ export class FakePaymentProvider implements PaymentProvider {
   confirmCheckout(checkoutRef: string, userId: string) {
     const mine = this.approvedCheckouts.get(checkoutRef) === userId;
     return Promise.resolve(mine ? ("captured" as const) : null);
+  }
+  cancelSubscription(subscriptionRef: string) {
+    if (this.cancelError) return Promise.reject(this.cancelError);
+    this.cancelledSubscriptions.push(subscriptionRef);
+    return Promise.resolve();
   }
   createPortal(customerRef: string) {
     return Promise.resolve(`https://billing.example/${customerRef}`);

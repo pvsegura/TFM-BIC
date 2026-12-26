@@ -192,6 +192,20 @@ export class PayPalPaymentProvider implements PaymentProvider {
     return this.capture(order.id);
   }
 
+  async cancelSubscription(subscriptionRef: string): Promise<void> {
+    const path = `/v1/billing/subscriptions/${encodeURIComponent(subscriptionRef)}/cancel`;
+    try {
+      await this.call("POST", path, { reason: "Verbysia account deleted" });
+    } catch (error) {
+      if (!(error instanceof PayPalApiError)) throw error;
+      if (error.status === 404) return;
+      // PayPal refuses to cancel twice: only a subscription that has really ended is fine.
+      if (error.status !== 422) throw error;
+      const { status } = await this.subscription(subscriptionRef);
+      if (status !== "CANCELLED" && status !== "EXPIRED") throw error;
+    }
+  }
+
   /** PayPal's own page for automatic payments: each buyer sees and cancels theirs there. */
   createPortal(): Promise<string> {
     return Promise.resolve(`${this.site}/myaccount/autopay/`);

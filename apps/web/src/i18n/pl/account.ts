@@ -49,6 +49,8 @@ export const account = {
     ],
     signedOutEverywhere:
       "Zostaniesz wylogowany na wszystkich urządzeniach. Jeśli chcesz zachować kopię danych, najpierw je pobierz.",
+    subscriptionCancelled:
+      "Jeśli masz aktywną subskrypcję Premium, anulujemy ją od razu: nie pobierzemy kolejnych opłat, a dostęp skończy się wraz z kontem.",
     newsletterOnly:
       "Jeśli chcesz tylko zrezygnować z newslettera, wypisz się w preferencjach e-mail — konto pozostanie.",
     currentPassword: "Obecne hasło",
@@ -57,6 +59,8 @@ export const account = {
     cancel: "Anuluj",
     ackLabel: "Rozumiem, że usunięcie konta jest trwałe i nie można go cofnąć.",
     wrongPassword: "Nieprawidłowe hasło.",
+    subscriptionNotCancelled:
+      "Nie udało się anulować Twojej subskrypcji, więc konto nie zostało usunięte. Spróbuj ponownie za kilka minut, a jeśli to nie pomoże, napisz do nas.",
   },
   email: {
     subscribedSince: (date: string) => `Subskrypcja aktywna od ${date}.`,

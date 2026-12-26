@@ -52,7 +52,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       heading: "4. Cuenta",
       paragraphs: [
         "La cuenta es gratuita y requiere una dirección de email y una contraseña. El contrato de la cuenta no tiene fecha de fin.",
-        "Puedes borrar tu cuenta en cualquier momento desde tu perfil. Borrarla pone fin al acceso de todas las licencias de la cuenta, de los dos cursos.",
+        "Puedes borrar tu cuenta en cualquier momento desde tu perfil. Borrarla pone fin al acceso de todas las licencias de la cuenta, de los dos cursos, y cancela la suscripción activa, así que no habrá más cobros.",
       ],
     },
     {

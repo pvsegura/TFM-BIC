@@ -1,4 +1,4 @@
-import type { ResolveSessionUseCase } from "@verbysia/application";
+import { SubscriptionCancellationError, type ResolveSessionUseCase } from "@verbysia/application";
 import type { AppEnv } from "@verbysia/config";
 import {
   deleteAccountRequestSchema,
@@ -17,6 +17,9 @@ import { perUserRateLimit, routeRateLimit } from "../security/rate-limits.js";
 const INVALID_BODY = { error: "Invalid request body." } as const;
 const INVALID_QUERY = { error: "Invalid query." } as const;
 const ACCOUNT_NOT_FOUND = { error: "Account not found." } as const;
+const SUBSCRIPTION_NOT_CANCELLED = {
+  error: "The subscription could not be cancelled, so the account was not deleted.",
+} as const;
 /** The deletion body is a password and a boolean. */
 const BODY_LIMIT_BYTES = 1024;
 /**
@@ -28,7 +31,8 @@ const BODY_LIMIT_BYTES = 1024;
  *   5 an hour: a person has no reason to download their data more often, and each export reads
  *   every store.
  * - `POST /data-management/account-deletion` — `{ password, confirm: true }`; immediate,
- *   irreversible erasure; clears the session cookie. 5 an hour: it checks a password, so it is
+ *   irreversible erasure; clears the session cookie. `409` when a paid subscription could not be
+ *   cancelled: nothing was erased. 5 an hour: it checks a password, so it is
  *   rate limited like the other password-checking routes.
  *
  * Both responses are `private, no-store`. Logs carry the event and the user id only — never the
@@ -107,6 +111,10 @@ export function registerDataManagementRoutes(
         if (error instanceof AccountDeletionRefusedError) {
           request.log.info({ userId: user.id }, "privacy.account_deletion_refused");
           return reply.code(403).send({ error: error.message });
+        }
+        if (error instanceof SubscriptionCancellationError) {
+          request.log.error({ err: error, userId: user.id }, "privacy.subscription_not_cancelled");
+          return reply.code(409).send(SUBSCRIPTION_NOT_CANCELLED);
         }
         throw error;
       }

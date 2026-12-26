@@ -1178,6 +1178,8 @@ export const es: Messages = {
       ],
       signedOutEverywhere:
         "Se cerrará tu sesión en todos los dispositivos. Si quieres una copia de tus datos, descárgala antes.",
+      subscriptionCancelled:
+        "Si tienes una suscripción Premium activa, la cancelamos en el momento: no habrá más cobros y el acceso termina con la cuenta.",
       newsletterOnly:
         "Si solo quieres dejar de recibir el boletín, date de baja en las preferencias de email: tu cuenta se mantiene.",
       currentPassword: "Contraseña actual",
@@ -1186,6 +1188,8 @@ export const es: Messages = {
       cancel: "Cancelar",
       ackLabel: "Entiendo que borrar la cuenta es definitivo y no se puede deshacer.",
       wrongPassword: "Contraseña incorrecta.",
+      subscriptionNotCancelled:
+        "No hemos podido cancelar tu suscripción, así que la cuenta no se ha borrado. Inténtalo de nuevo en unos minutos y, si sigue fallando, escríbenos.",
     },
     email: {
       subscribedSince: (date: string) => `Suscripción activa desde el ${date}.`,

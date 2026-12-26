@@ -170,6 +170,49 @@ describe("GET /data-management/export", () => {
 });
 
 describe("POST /data-management/account-deletion", () => {
+  async function subscribed(built: Built) {
+    const { user, cookie } = await signIn(built);
+    const now = new Date();
+    await built.paymentLedger.upsertSubscription(
+      {
+        userId: user.id,
+        productId: "premium-monthly",
+        status: "active",
+        currentPeriodEnd: now,
+        cancelAtPeriodEnd: false,
+        provider: "paypal",
+        providerRef: "I-1",
+        updatedAt: now,
+      },
+      now,
+    );
+    return { user, cookie };
+  }
+
+  it("cancels the learner's subscription with the provider that charges it", async () => {
+    const built = build();
+    const { user, cookie } = await subscribed(built);
+
+    const response = await deletionRequest(built, { cookie });
+
+    expect(response.statusCode).toBe(204);
+    expect(built.paypalProvider.cancelledSubscriptions).toEqual(["I-1"]);
+    expect(built.erasureStore.erasedUserIds).toEqual([user.id]);
+  });
+
+  it("keeps the account and the session when the subscription cannot be cancelled", async () => {
+    const built = build();
+    const { cookie } = await subscribed(built);
+    built.paypalProvider.cancelError = new Error("PayPal is down");
+
+    const response = await deletionRequest(built, { cookie });
+
+    expect(response.statusCode).toBe(409);
+    expect(response.body).not.toContain("PayPal is down");
+    expect(response.cookies).toEqual([]);
+    expect(built.erasureStore.erasedUserIds).toEqual([]);
+  });
+
   it("requires a session", async () => {
     const built = build();
 

@@ -211,8 +211,17 @@ describe("DeleteAccountUseCase", () => {
     const user = users.seed("STUDENT", { passwordHash: await hasher.hash("right-password") });
     await sessions.create({ userId: user.id, tokenHash: "session-hash", expiresAt: NOW });
     const store = new FakeAccountErasureStore(users, sessions);
-    const useCase = new DeleteAccountUseCase(users, hasher, store);
-    return { users, sessions, store, useCase, user };
+    const subscriptions = {
+      cancelledFor: [] as string[],
+      failWith: null as Error | null,
+      execute(userId: string) {
+        if (this.failWith) return Promise.reject(this.failWith);
+        this.cancelledFor.push(userId);
+        return Promise.resolve();
+      },
+    };
+    const useCase = new DeleteAccountUseCase(users, hasher, store, subscriptions);
+    return { users, sessions, store, subscriptions, useCase, user };
   }
 
   it("erases the account, its sessions included, when the password matches", async () => {
@@ -227,13 +236,38 @@ describe("DeleteAccountUseCase", () => {
     expect(sessions.sessions).toEqual([]);
   });
 
+  it("stops the subscriptions before the account that identifies them is gone", async () => {
+    const { users, store, subscriptions, useCase, user } = await setup();
+    store.beforeErase = () => {
+      expect(subscriptions.cancelledFor).toEqual([user.id]);
+    };
+
+    await useCase.execute({ userId: user.id, password: "right-password" });
+
+    expect(subscriptions.cancelledFor).toEqual([user.id]);
+    expect(await users.findById(user.id)).toBeNull();
+  });
+
+  it("erases nothing when a subscription cannot be stopped", async () => {
+    const { users, store, subscriptions, useCase, user } = await setup();
+    subscriptions.failWith = new Error("provider unavailable");
+
+    await expect(useCase.execute({ userId: user.id, password: "right-password" })).rejects.toThrow(
+      "provider unavailable",
+    );
+
+    expect(store.erasedUserIds).toEqual([]);
+    expect(await users.findById(user.id)).not.toBeNull();
+  });
+
   it("refuses and erases nothing when the password does not match", async () => {
-    const { users, store, useCase, user } = await setup();
+    const { users, store, subscriptions, useCase, user } = await setup();
 
     await expect(
       useCase.execute({ userId: user.id, password: "wrong-password" }),
     ).rejects.toBeInstanceOf(AccountDeletionRefusedError);
 
+    expect(subscriptions.cancelledFor).toEqual([]);
     expect(store.erasedUserIds).toEqual([]);
     expect(await users.findById(user.id)).not.toBeNull();
   });

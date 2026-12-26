@@ -184,6 +184,19 @@ describe("DataManagementSection — account deletion", () => {
     });
   });
 
+  it("says that nothing was deleted when the subscription could not be cancelled", async () => {
+    vi.spyOn(dataApi, "deleteAccount").mockRejectedValue(new ApiError("server text", 409));
+    const user = userEvent.setup();
+    renderSection();
+    await openDeletion(user);
+
+    await user.type(screen.getByLabelText("Obecne hasło"), "right-password");
+    await user.click(screen.getByRole("checkbox", { name: /usunięcie konta jest trwałe/i }));
+    await user.click(screen.getByRole("button", { name: "Usuń konto na zawsze" }));
+
+    expect(await screen.findByRole("alert")).toHaveTextContent(/konto nie zostało usunięte/i);
+  });
+
   it("cancel closes the dialog, forgets the password and returns focus", async () => {
     const user = userEvent.setup();
     renderSection();

@@ -656,6 +656,10 @@ export {
   type WebhookHeaders,
 } from "./commerce/payments.js";
 export {
+  CancelSubscriptionsUseCase,
+  SubscriptionCancellationError,
+} from "./commerce/cancel-subscriptions.use-case.js";
+export {
   AlreadyOwnedError,
   HandlePaymentEventUseCase,
   OpenBillingPortalUseCase,

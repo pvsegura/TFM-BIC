@@ -21,8 +21,13 @@ export class StripePaymentProvider implements PaymentProvider {
   constructor(
     secretKey: string,
     private readonly webhookSecret: string,
+    httpClient?: Stripe.HttpClient,
   ) {
-    this.stripe = new Stripe(secretKey, { maxNetworkRetries: 2, timeout: 20_000 });
+    this.stripe = new Stripe(secretKey, {
+      maxNetworkRetries: 2,
+      timeout: 20_000,
+      ...(httpClient ? { httpClient } : {}),
+    });
   }
 
   async createCheckout(request: CheckoutRequest): Promise<{ url: string; customerRef: string }> {
@@ -58,6 +63,16 @@ export class StripePaymentProvider implements PaymentProvider {
     });
     if (!session.url) throw new Error("Stripe returned a checkout session without a URL.");
     return { url: session.url, customerRef };
+  }
+
+  async cancelSubscription(subscriptionRef: string): Promise<void> {
+    try {
+      await this.stripe.subscriptions.cancel(subscriptionRef);
+    } catch (error) {
+      // Stripe answers "no such subscription" to one that has already been cancelled.
+      if (error instanceof Stripe.errors.StripeError && error.code === "resource_missing") return;
+      throw error;
+    }
   }
 
   async createPortal(customerRef: string, returnUrl: string): Promise<string> {

@@ -94,6 +94,8 @@ export interface PaymentProvider {
    * once. Null when the checkout is not this learner's. It grants nothing — the webhook does.
    */
   confirmCheckout?(checkoutRef: string, userId: string): Promise<CheckoutConfirmation | null>;
+  /** Stops a subscription at once, with no further charges. Succeeds if it had already ended. */
+  cancelSubscription(subscriptionRef: string): Promise<void>;
   /** The provider's self-service page (cancel, change card, invoices). */
   createPortal(customerRef: string, returnUrl: string): Promise<string>;
   /** Creates the provider's product and price (or plan) for this catalogue entry; returns its id. */
