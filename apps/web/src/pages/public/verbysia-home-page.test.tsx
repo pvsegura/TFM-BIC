@@ -54,6 +54,7 @@ describe("VerbysiaHomePage", () => {
       billing: "one_off",
       status: "active",
       purchasable: false,
+      paymentMethods: [],
     });
     renderHome([product("a", "es-pl", "Kurs A1"), product("b", "pl-es", "Curso A1")]);
     expect(await screen.findByRole("heading", { name: "Kurs A1" })).toBeInTheDocument();

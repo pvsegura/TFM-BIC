@@ -28,7 +28,7 @@ const inList = (values: readonly string[]) => sql.raw(values.map((v) => `'${v}'`
 /**
  * What Verbysia sells. Prices are integers in the currency's minor unit (grosze for PLN) so no
  * rounding ever happens in the database. `status = 'draft'` products (A2–B2 until their content
- * exists) are never offered for sale. `provider_price_id` is the payment provider's id for this
+ * exists) are never offered for sale. `provider_price_id` is Stripe's id for this
  * price — empty until a provider is configured; checkout refuses a product without one.
  */
 export const products = pgTable(
@@ -47,6 +47,8 @@ export const products = pgTable(
     /** Licence length for one-off products; null = indefinite. Subscriptions use the period. */
     accessDays: integer("access_days"),
     providerPriceId: text("provider_price_id"),
+    /** PayPal's billing plan for this price; only subscriptions need one. */
+    paypalPlanId: text("paypal_plan_id"),
     sortOrder: integer("sort_order").notNull(),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),

@@ -1,6 +1,7 @@
 import {
   LICENCE_KINDS,
   LICENCE_SOURCES,
+  PAYMENT_METHODS,
   PRODUCT_BILLING,
   PRODUCT_STATUSES,
   PURCHASE_STATUSES,
@@ -28,6 +29,8 @@ export const publicProductSchema = z.object({
   currency: z.string(),
   accessDays: z.number().int().positive().nullable(),
   purchasable: z.boolean(),
+  /** The ways this product can be paid for right now. */
+  paymentMethods: z.array(z.enum(PAYMENT_METHODS)),
 });
 export const publicProductsResponseSchema = z.object({ products: z.array(publicProductSchema) });
 
@@ -67,6 +70,7 @@ export const adminProductSchema = z.object({
   currency: z.string(),
   accessDays: z.number().int().positive().nullable(),
   providerPriceId: z.string().nullable(),
+  paypalPlanId: z.string().nullable(),
   sortOrder: z.number().int(),
   updatedAt: isoTimestamp,
 });
@@ -142,6 +146,12 @@ export const adminUpdateProductRequestSchema = z
     priceMinor: z.number().int().min(0).max(10_000_000).optional(),
     accessDays: z.number().int().min(1).max(3660).nullable().optional(),
     providerPriceId: z.string().trim().min(1).max(200).nullable().optional(),
+    paypalPlanId: z
+      .string()
+      .trim()
+      .regex(/^P-[A-Z0-9]{1,48}$/)
+      .nullable()
+      .optional(),
   })
   .refine((body) => Object.keys(body).length > 0, { message: "Nothing to change." });
 
@@ -165,6 +175,7 @@ export const adminUserDetailResponseSchema = z.object({
 });
 
 export type PublicProduct = z.infer<typeof publicProductSchema>;
+export type PaymentMethod = PublicProduct["paymentMethods"][number];
 export type MyAccessResponse = z.infer<typeof myAccessResponseSchema>;
 export type AdminUser = z.infer<typeof adminUserSchema>;
 export type AdminProduct = z.infer<typeof adminProductSchema>;
@@ -177,7 +188,7 @@ export type AdminUpdateProductRequest = z.infer<typeof adminUpdateProductRequest
 export type AdminGrantLicenceRequest = z.infer<typeof adminGrantLicenceRequestSchema>;
 
 /** The terms of sale the checkout consent refers to; bump with every published wording. */
-export const CURRENT_TERMS_VERSION = "regulamin-v2";
+export const CURRENT_TERMS_VERSION = "regulamin-v3";
 
 /**
  * POST /checkout — the product to buy; the user is always the session's. Both consents must be
@@ -192,6 +203,17 @@ export const checkoutRequestSchema = z.strictObject({
     .max(64),
   acceptTerms: z.literal(true),
   startDeliveryNow: z.literal(true),
+  /** How to pay; without it the server uses the first way the product offers. */
+  method: z.enum(PAYMENT_METHODS).optional(),
+});
+/** POST /checkout/paypal/confirm — the order PayPal names in the return URL (`token`). */
+export const confirmPayPalRequestSchema = z.strictObject({
+  orderId: z.string().regex(/^[A-Z0-9]{1,36}$/),
+});
+export const confirmPayPalResponseSchema = z.object({ status: z.enum(["captured", "declined"]) });
+/** POST /billing/portal — which provider's page; the body may be left out. */
+export const billingPortalRequestSchema = z.strictObject({
+  method: z.enum(PAYMENT_METHODS).optional(),
 });
 /** POST /checkout and POST /billing/portal answer with where to send the browser. */
 export const redirectResponseSchema = z.object({ url: z.url() });

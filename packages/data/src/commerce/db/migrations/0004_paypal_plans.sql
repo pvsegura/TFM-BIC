@@ -1,0 +1,1 @@
+ALTER TABLE "products" ADD COLUMN "paypal_plan_id" text;

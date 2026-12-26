@@ -40,11 +40,16 @@ export const PRIVACY_NOTICE_VERSIONS: readonly PrivacyNoticeVersion[] = [
     summary:
       "Two courses: the account remembers the course you follow, licences belong to one course, and the browser remembers your course instead of an interface language; a translation for the second course added.",
   },
+  {
+    version: "privacy-policy-v4",
+    date: "2026-12-26",
+    summary: "Adds PayPal as a second payment provider.",
+  },
 ];
 
 export const PRIVACY_NOTICE = {
-  version: "privacy-policy-v3",
-  date: "2026-12-15",
+  version: "privacy-policy-v4",
+  date: "2026-12-26",
   status: "draft-pending-legal-review",
   title: "Privacy notice",
   reviewNote:
@@ -111,7 +116,7 @@ export const PRIVACY_NOTICE = {
       id: "services",
       heading: "External services",
       items: [
-        "Payments: Stripe (Stripe Payments Europe Ltd.) processes payments. When you buy, it receives your email address and account identifier from us and collects your payment details directly on its own page.",
+        "Payments: Stripe (Stripe Payments Europe Ltd.) processes payments. When you buy, it receives your email address and account identifier from us and collects your payment details directly on its own page. If you choose PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), it receives your account identifier and the product from us and you pay on its page; for subscriptions we store the identifier PayPal gives your PayPal account.",
         "Email: when an email provider is switched on (Resend), it receives your email address and the content of the emails sent to you.",
         "Speech audio: if the operator enables it, the text of a vocabulary word or example is sent to Google's Gemini API to generate audio. Nothing about you — no name, email address or account identifier — is sent. It is switched off by default.",
         "AI coach: if the operator enables it, the messages you write to the coach and a short summary of your learning progress (no name, email address or account identifier) are sent to Google's Gemini API to generate the reply. The conversation is not stored by the application.",
@@ -150,7 +155,7 @@ export const PRIVACY_NOTICE = {
       id: "changes",
       heading: "Changes to this notice",
       paragraphs: [
-        "Each version of this notice has its own identifier, and earlier versions stay identifiable. This is version privacy-policy-v3.",
+        "Each version of this notice has its own identifier, and earlier versions stay identifiable. This is version privacy-policy-v4.",
       ],
     },
   ],

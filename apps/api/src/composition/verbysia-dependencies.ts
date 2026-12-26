@@ -2,6 +2,7 @@ import {
   AccessPolicy,
   type CourseOfLanguage,
   AdminCommerceUseCases,
+  ConfirmCheckoutUseCase,
   GetMemorySessionUseCase,
   GetMemoryStatsUseCase,
   GetMyAccessUseCase,
@@ -25,6 +26,7 @@ import {
   createMemoryDb,
   createPaymentLedger,
   DrizzleMemoryCardRepository,
+  PayPalPaymentProvider,
   StripePaymentProvider,
   SystemClock,
   type CommerceDb,
@@ -39,8 +41,8 @@ export interface CommerceDependencies {
   repositories: CommerceRepositories;
   memoryCards: MemoryCardRepository;
   paymentLedger: PaymentLedger;
-  /** Null when Stripe is not configured: checkout is disabled and the price list says so. */
-  paymentProvider: PaymentProvider | null;
+  /** Stripe and/or PayPal, whichever is configured; empty: checkout is disabled and the price list says so. */
+  paymentProviders: readonly PaymentProvider[];
   clock: Clock;
   close: () => Promise<void>;
 }
@@ -49,13 +51,13 @@ export function buildCommerceDependencies(
   commerceDb: CommerceDb,
   memoryDb: MemoryDb,
   close: () => Promise<void>,
-  options: { clock?: Clock; paymentProvider?: PaymentProvider | null } = {},
+  options: { clock?: Clock; paymentProviders?: readonly PaymentProvider[] } = {},
 ): CommerceDependencies {
   return {
     repositories: createCommerceRepositories(commerceDb),
     memoryCards: new DrizzleMemoryCardRepository(memoryDb),
     paymentLedger: createPaymentLedger(commerceDb),
-    paymentProvider: options.paymentProvider ?? null,
+    paymentProviders: options.paymentProviders ?? [],
     clock: options.clock ?? new SystemClock(),
     close,
   };
@@ -64,10 +66,22 @@ export function buildCommerceDependencies(
 export function createCommerceDependencies(env: AppEnv, databaseUrl: string): CommerceDependencies {
   const commerce = createCommerceDb(databaseUrl);
   const memory = createMemoryDb(databaseUrl);
-  const paymentProvider =
-    env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET
-      ? new StripePaymentProvider(env.STRIPE_SECRET_KEY, env.STRIPE_WEBHOOK_SECRET)
-      : null;
+  const paymentProviders: PaymentProvider[] = [];
+  if (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET) {
+    paymentProviders.push(
+      new StripePaymentProvider(env.STRIPE_SECRET_KEY, env.STRIPE_WEBHOOK_SECRET),
+    );
+  }
+  if (env.PAYPAL_ENV && env.PAYPAL_CLIENT_ID && env.PAYPAL_CLIENT_SECRET && env.PAYPAL_WEBHOOK_ID) {
+    paymentProviders.push(
+      new PayPalPaymentProvider({
+        environment: env.PAYPAL_ENV,
+        clientId: env.PAYPAL_CLIENT_ID,
+        clientSecret: env.PAYPAL_CLIENT_SECRET,
+        webhookId: env.PAYPAL_WEBHOOK_ID,
+      }),
+    );
+  }
   return buildCommerceDependencies(
     commerce.db,
     memory.db,
@@ -75,7 +89,7 @@ export function createCommerceDependencies(env: AppEnv, databaseUrl: string): Co
       await commerce.close();
       await memory.close();
     },
-    { paymentProvider },
+    { paymentProviders },
   );
 }
 
@@ -104,7 +118,7 @@ export function createCommerceUseCases(
     clock,
   ] as const;
   const payments: PaymentDeps = {
-    provider: deps.paymentProvider,
+    providers: deps.paymentProviders,
     ledger: deps.paymentLedger,
     products: repos.products,
     licences: repos.licences,
@@ -116,14 +130,15 @@ export function createCommerceUseCases(
   return {
     clock,
     accessPolicy,
-    paymentsEnabled: deps.paymentProvider !== null,
+    paymentsEnabled: deps.paymentProviders.length > 0,
     listPublicProducts: new ListPublicProductsUseCase(
       repos.products,
-      deps.paymentProvider !== null,
+      deps.paymentProviders.map((p) => p.name),
     ),
     getMyAccess: new GetMyAccessUseCase(repos.licences, clock),
     admin: new AdminCommerceUseCases({ ...repos, clock }),
     startCheckout: new StartCheckoutUseCase(payments),
+    confirmCheckout: new ConfirmCheckoutUseCase(payments),
     openBillingPortal: new OpenBillingPortalUseCase(payments),
     syncProducts: new SyncProductsWithProviderUseCase(payments),
     handlePaymentEvent: new HandlePaymentEventUseCase(payments),

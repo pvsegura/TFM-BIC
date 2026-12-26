@@ -8,6 +8,10 @@ export type ProductBilling = (typeof PRODUCT_BILLING)[number];
 export const PRODUCT_STATUSES = ["draft", "active", "archived"] as const;
 export type ProductStatus = (typeof PRODUCT_STATUSES)[number];
 
+/** Who can take the payment. Each one works on its own; both may be offered at once. */
+export const PAYMENT_METHODS = ["stripe", "paypal"] as const;
+export type PaymentMethod = (typeof PAYMENT_METHODS)[number];
+
 export const PURCHASE_STATUSES = ["pending", "paid", "failed", "refunded", "cancelled"] as const;
 export type PurchaseStatus = (typeof PURCHASE_STATUSES)[number];
 
@@ -32,7 +36,10 @@ export interface Product {
   currency: string;
   /** One-off licence length; null = indefinite. */
   accessDays: number | null;
+  /** Stripe's price id. */
   providerPriceId: string | null;
+  /** PayPal's billing plan id; only subscriptions need one (a one-off PayPal order carries its price). */
+  paypalPlanId: string | null;
   sortOrder: number;
   createdAt: Date;
   updatedAt: Date;
@@ -84,7 +91,21 @@ export interface AdminAuditEntry {
   createdAt: Date;
 }
 
-/** Whether a product may be bought right now: active, and backed by a provider price. */
-export function isPurchasable(product: Pick<Product, "status" | "providerPriceId">): boolean {
-  return product.status === "active" && product.providerPriceId !== null;
+/** Whether this way of paying still needs something created at the provider before the product can be sold. */
+export function needsProviderSetup(
+  product: Pick<Product, "billing" | "providerPriceId" | "paypalPlanId">,
+  method: PaymentMethod,
+): boolean {
+  return method === "stripe"
+    ? product.providerPriceId === null
+    : product.billing !== "one_off" && product.paypalPlanId === null;
+}
+
+/** The configured ways a product may be paid for right now; none = it cannot be bought. */
+export function paymentMethodsFor(
+  product: Pick<Product, "status" | "billing" | "providerPriceId" | "paypalPlanId">,
+  configured: readonly PaymentMethod[],
+): PaymentMethod[] {
+  if (product.status !== "active") return [];
+  return configured.filter((method) => !needsProviderSetup(product, method));
 }

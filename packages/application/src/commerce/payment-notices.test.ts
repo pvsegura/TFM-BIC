@@ -33,7 +33,7 @@ function setup() {
   const provider = new FakePaymentProvider();
   const notices: PaymentNotice[] = [];
   const deps: PaymentDeps = {
-    provider,
+    providers: [provider],
     ledger: new FakePaymentLedger(commerce),
     products: commerce.products,
     licences: commerce.licences,
@@ -50,7 +50,7 @@ function setup() {
   const useCase = new HandlePaymentEventUseCase(deps);
   const send = (event: PaymentEvent) => {
     provider.nextEvent = event;
-    return useCase.execute(BODY, "sig");
+    return useCase.execute("stripe", BODY, {});
   };
   return { send, notices, deps };
 }
@@ -124,16 +124,70 @@ describe("HandlePaymentEventUseCase — learner notices", () => {
     ]);
   });
 
+  it("keeps the paid period after a cancellation that does not say when it ends", async () => {
+    const { send, deps, notices } = setup();
+    await send(subscribed);
+    const cancelled = {
+      kind: "subscription_changed",
+      eventId: "evt_cancel",
+      subscriptionRef: "sub_1",
+      status: "active",
+      currentPeriodEnd: null,
+      cancelAtPeriodEnd: true,
+    } as const;
+    await send(cancelled);
+    const [licence] = await deps.licences.listByUser("user-1");
+    // Exactly the period paid: no renewal to wait for, so no grace days.
+    expect(licence?.endsAt).toEqual(new Date("2026-12-20T00:00:00.000Z"));
+    expect(notices.map((n) => n.kind)).toEqual(["purchase_confirmed"]);
+  });
+
+  it("ends a subscription cancelled when its period was already over", async () => {
+    const { send, deps, notices } = setup();
+    await send(subscribed);
+    await send({
+      kind: "subscription_changed",
+      eventId: "evt_late",
+      subscriptionRef: "sub_1",
+      status: "active",
+      currentPeriodEnd: new Date("2026-11-19T00:00:00.000Z"),
+      cancelAtPeriodEnd: true,
+    });
+    const [licence] = await deps.licences.listByUser("user-1");
+    expect(licence?.endsAt).toEqual(NOW);
+    expect(notices.map((n) => n.kind)).toEqual(["purchase_confirmed", "subscription_ended"]);
+  });
+
+  it("extends the same licence with each renewal payment, without a second receipt", async () => {
+    const { send, deps, notices } = setup();
+    await send(subscribed);
+    await send({
+      ...subscribed,
+      eventId: "evt_renewal",
+      paymentRef: "SALE2",
+      subscription: {
+        ref: "sub_1",
+        status: "active",
+        currentPeriodEnd: new Date("2027-01-20T00:00:00.000Z"),
+        cancelAtPeriodEnd: false,
+      },
+    });
+    const licences = await deps.licences.listByUser("user-1");
+    expect(licences).toHaveLength(1);
+    expect(licences[0]?.endsAt).toEqual(new Date("2027-01-23T00:00:00.000Z"));
+    expect(notices).toHaveLength(1);
+  });
+
   it("still grants access when the notifier fails", async () => {
     const { deps } = setup();
-    const provider = deps.provider as FakePaymentProvider;
+    const provider = deps.providers[0] as FakePaymentProvider;
     provider.nextEvent = oneOff;
     const useCase = new HandlePaymentEventUseCase({
       ...deps,
       notifier: { notify: () => Promise.reject(new Error("smtp down")) },
     });
 
-    await expect(useCase.execute(BODY, "sig")).resolves.toEqual({ handled: true });
+    await expect(useCase.execute("stripe", BODY, {})).resolves.toEqual({ handled: true });
   });
 });
 

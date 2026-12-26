@@ -10,8 +10,8 @@ const SELLER_ES = "[DATOS DEL VENDEDOR PENDIENTES: nombre o empresa, dirección,
 const CONTACT_ES = "[EMAIL DE CONTACTO PENDIENTE]";
 
 export const TERMS_OF_SALE_ES: LegalDocument = {
-  version: "regulamin-v2",
-  date: "2026-12-15",
+  version: "regulamin-v3",
+  date: "2026-12-26",
   status: "draft-pending-legal-review",
   title: "Condiciones de venta de Verbysia",
   reviewNote:
@@ -60,7 +60,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       heading: "5. Pedidos y pago",
       paragraphs: [
         "Para comprar, inicia sesión, elige un producto en la página de precios del curso, acepta estas condiciones y haz la declaración del apartado 7(2); después paga en la página del proveedor de pagos.",
-        "Los pagos los gestiona Stripe Payments Europe Ltd. Los métodos de pago disponibles se muestran en la página de pago. El Vendedor nunca guarda los datos de tu tarjeta.",
+        "Los pagos los gestionan Stripe Payments Europe Ltd. y PayPal (Europe) S.à r.l. et Cie, S.C.A. Los métodos de pago disponibles se muestran antes de pagar. El Vendedor nunca guarda los datos de tu tarjeta.",
         "El contrato se celebra cuando el proveedor confirma el pago. El acceso se concede automáticamente, normalmente en unos segundos. Te enviamos por email una confirmación, con las declaraciones que hiciste, a la dirección de tu cuenta.",
       ],
     },

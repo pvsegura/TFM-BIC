@@ -9,6 +9,8 @@ export const marketing = {
     consentDelivery:
       "Żądam udostępnienia treści cyfrowych od razu, przed upływem 14 dni na odstąpienie od umowy, i przyjmuję do wiadomości, że z chwilą udostępnienia tracę prawo odstąpienia od umowy.",
     consentContinue: "Przechodzę do płatności",
+    payWithCard: "Zapłać kartą",
+    payWithPayPal: "Zapłać przez PayPal",
     consentCancel: "Anuluj",
     alreadyOwned: "Masz już ten dostęp — znajdziesz go w swoim panelu.",
     unavailable: "Płatności są chwilowo niedostępne. Spróbuj później.",
@@ -19,11 +21,18 @@ export const marketing = {
     successSlow:
       "Płatność jest jeszcze przetwarzana. Dostęp pojawi się automatycznie w ciągu kilku minut — możesz odświeżyć stronę lub wrócić później.",
     successCta: "Przejdź do swojego panelu",
+    declinedTitle: "Płatność nie doszła do skutku",
+    declinedBody:
+      "PayPal nie zrealizował płatności i nic nie zostało pobrane. Spróbuj ponownie, wybierając inną kartę lub inne konto w PayPal.",
+    declinedCta: "Wróć do cennika",
     manageTitle: "Płatności i subskrypcja",
-    manageBody: "Zmień kartę, pobierz faktury lub anuluj subskrypcję w bezpiecznym panelu Stripe.",
+    manageBody:
+      "Zmień kartę lub anuluj subskrypcję na bezpiecznej stronie operatora płatności, przez którego płacisz.",
     manageCta: "Zarządzaj płatnościami",
+    manageCard: "Płatności kartą",
+    managePayPal: "Płatności PayPal",
     manageNone: "Nie masz jeszcze żadnych płatności.",
-    syncCta: "Utwórz ceny w Stripe",
+    syncCta: "Utwórz ceny u operatorów płatności",
     syncDone: (n: number) => `Zsynchronizowano produkty: ${String(n)}.`,
   },
   book: {

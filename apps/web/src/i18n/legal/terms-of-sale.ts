@@ -1,7 +1,7 @@
 /**
  * The terms of sale ("Regulamin") — content, not code, rendered by `LegalDocumentPage`. DRAFT
  * pending legal review: it describes how the service actually works (free material, the A1
- * course, Premium subscriptions through Stripe, server-side licences) and leaves the seller's
+ * course, Premium subscriptions through Stripe or PayPal, server-side licences) and leaves the seller's
  * identity as an explicit placeholder rather than inventing it. Polish is the binding version.
  *
  * Versioning: the id must match `CURRENT_TERMS_VERSION` in @verbysia/contracts, which the
@@ -15,8 +15,8 @@ const CONTACT_PL = "[ADRES E-MAIL DO UZUPEŁNIENIA]";
 const CONTACT_EN = "[CONTACT EMAIL TO BE ADDED]";
 
 export const TERMS_OF_SALE_PL: LegalDocument = {
-  version: "regulamin-v2",
-  date: "2026-12-15",
+  version: "regulamin-v3",
+  date: "2026-12-26",
   status: "draft-pending-legal-review",
   title: "Regulamin serwisu Verbysia",
   reviewNote:
@@ -72,7 +72,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       heading: "§5. Zamówienia i płatności",
       paragraphs: [
         "Aby kupić produkt, należy zalogować się, wybrać produkt w Cenniku, zaakceptować Regulamin i złożyć oświadczenie z §7 ust. 2, a następnie zapłacić na stronie operatora płatności.",
-        "Płatności obsługuje Stripe Payments Europe Ltd. Dostępne metody płatności są wyświetlane na stronie płatności. Sprzedawca nie przechowuje danych kart płatniczych.",
+        "Płatności obsługują Stripe Payments Europe Ltd. oraz PayPal (Europe) S.à r.l. et Cie, S.C.A. Dostępne metody płatności są wyświetlane przed zapłatą. Sprzedawca nie przechowuje danych kart płatniczych.",
         "Umowa zostaje zawarta z chwilą potwierdzenia płatności przez operatora. Dostęp jest przyznawany automatycznie, zwykle w ciągu kilku sekund. Potwierdzenie zawarcia umowy, wraz z treścią złożonych oświadczeń, wysyłamy na adres e-mail przypisany do Konta.",
       ],
     },
@@ -147,8 +147,8 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
 };
 
 export const TERMS_OF_SALE_EN: LegalDocument = {
-  version: "regulamin-v2",
-  date: "2026-12-15",
+  version: "regulamin-v3",
+  date: "2026-12-26",
   status: "draft-pending-legal-review",
   title: "Verbysia terms of sale",
   reviewNote:
@@ -197,7 +197,7 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       heading: "5. Orders and payment",
       paragraphs: [
         "To buy, sign in, choose a product on the Prices page, accept these terms and make the statement in section 7(2), then pay on the payment provider's page.",
-        "Payments are handled by Stripe Payments Europe Ltd. The available payment methods are shown on the payment page. The Seller never stores card details.",
+        "Payments are handled by Stripe Payments Europe Ltd. and PayPal (Europe) S.à r.l. et Cie, S.C.A. The available payment methods are shown before you pay. The Seller never stores card details.",
         "The contract is made when the provider confirms the payment. Access is granted automatically, usually within seconds. We email a confirmation, including the statements you made, to your account's address.",
       ],
     },

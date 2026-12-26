@@ -3,6 +3,7 @@ import {
   scheduleReview,
   type AdminAuditEntry,
   type LicenceRecord,
+  type PaymentMethod,
   type Product,
   type Purchase,
   type Subscription,
@@ -49,6 +50,7 @@ export function fakeProduct(overrides: Partial<Product> = {}): Product {
     currency: "PLN",
     accessDays: null,
     providerPriceId: null,
+    paypalPlanId: null,
     sortOrder: 30,
     createdAt: at,
     updatedAt: at,
@@ -255,9 +257,12 @@ export class FakePaymentLedger implements PaymentLedger {
  * "bad-signature" is refused like a forged request.
  */
 export class FakePaymentProvider implements PaymentProvider {
-  readonly name = "stripe";
+  constructor(readonly name: PaymentMethod = "stripe") {}
+
   readonly checkouts: CheckoutRequest[] = [];
   readonly pricedProducts: string[] = [];
+  /** Checkout references `confirmCheckout` accepts, with the learner each belongs to. */
+  readonly approvedCheckouts = new Map<string, string>();
   nextEvent: PaymentEvent | null = null;
 
   createCheckout(request: CheckoutRequest) {
@@ -266,6 +271,10 @@ export class FakePaymentProvider implements PaymentProvider {
       url: `https://checkout.example/${request.product.id}`,
       customerRef: request.customerRef ?? "cus_fake",
     });
+  }
+  confirmCheckout(checkoutRef: string, userId: string) {
+    const mine = this.approvedCheckouts.get(checkoutRef) === userId;
+    return Promise.resolve(mine ? ("captured" as const) : null);
   }
   createPortal(customerRef: string) {
     return Promise.resolve(`https://billing.example/${customerRef}`);

@@ -101,6 +101,7 @@ export function PricingPage() {
               )}
               <BuyButton
                 productId={product.id}
+                methods={product.paymentMethods}
                 disabled={!product.purchasable}
                 label={comingSoon ? t.comingSoon : product.purchasable ? t.buy : t.buySoon}
                 className="mt-5 rounded-full bg-primary px-5 py-3 font-display font-bold text-surface disabled:cursor-not-allowed disabled:opacity-50 dark:bg-surface dark:text-primary"

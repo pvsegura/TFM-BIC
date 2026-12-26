@@ -3,6 +3,7 @@ import {
   type CheckoutRequest,
   type PaymentEvent,
   type PaymentProvider,
+  type WebhookHeaders,
 } from "@verbysia/application";
 import type { Product, SubscriptionStatus } from "@verbysia/domain";
 import Stripe from "stripe";
@@ -87,7 +88,9 @@ export class StripePaymentProvider implements PaymentProvider {
     return price.id;
   }
 
-  async parseWebhook(rawBody: Uint8Array, signature: string): Promise<PaymentEvent> {
+  async parseWebhook(rawBody: Uint8Array, headers: WebhookHeaders): Promise<PaymentEvent> {
+    const signature = headers["stripe-signature"];
+    if (typeof signature !== "string") throw new InvalidWebhookError();
     let event: Stripe.Event;
     try {
       event = this.stripe.webhooks.constructEvent(

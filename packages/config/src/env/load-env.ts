@@ -221,6 +221,15 @@ const envSchema = z
         message: "must be a Stripe webhook signing secret (whsec_…)",
       })
       .optional(),
+    // Verbysia payments (PayPal), next to Stripe or on its own. All four or none. The client secret is
+    // secret. `live` is only accepted with NODE_ENV=production.
+    PAYPAL_ENV: z.enum(["sandbox", "live"]).optional(),
+    PAYPAL_CLIENT_ID: z.string().min(20).optional(),
+    PAYPAL_CLIENT_SECRET: z.string().min(20).optional(),
+    PAYPAL_WEBHOOK_ID: z
+      .string()
+      .regex(/^[A-Z0-9]{10,40}$/, { message: "must be the webhook's ID shown by PayPal" })
+      .optional(),
   })
   .check((ctx) => {
     const { NODE_ENV, DATABASE_URL, AUTH_SESSION_SECRET, EMAIL_LINK_SECRET, APP_BASE_URL } =
@@ -374,6 +383,26 @@ const envSchema = z
         "STRIPE_SECRET_KEY",
         'A live Stripe key is only allowed when NODE_ENV is "production".',
       );
+    }
+
+    const paypal = [
+      "PAYPAL_ENV",
+      "PAYPAL_CLIENT_ID",
+      "PAYPAL_CLIENT_SECRET",
+      "PAYPAL_WEBHOOK_ID",
+    ] as const;
+    const missing = paypal.filter((name) => !ctx.value[name]);
+    if (missing.length > 0 && missing.length < paypal.length) {
+      for (const name of missing) issue(name, `${paypal.join(", ")} must be set together.`);
+    }
+    if (missing.length < paypal.length && NODE_ENV === "test") {
+      issue(
+        "PAYPAL_CLIENT_ID",
+        'PayPal settings are not allowed when NODE_ENV is "test": automated runs never reach PayPal.',
+      );
+    }
+    if (ctx.value.PAYPAL_ENV === "live" && NODE_ENV !== "production") {
+      issue("PAYPAL_ENV", '"live" is only allowed when NODE_ENV is "production".');
     }
 
     if (ctx.value.AUDIO_GENERATION_PROVIDER === "gemini") {

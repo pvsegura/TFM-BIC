@@ -660,8 +660,10 @@ export {
   type ContentAccessLevel,
 } from "./content/content-access.js";
 export {
-  isPurchasable,
   LICENCE_SOURCES,
+  needsProviderSetup,
+  PAYMENT_METHODS,
+  paymentMethodsFor,
   PRODUCT_BILLING,
   PRODUCT_STATUSES,
   PURCHASE_STATUSES,
@@ -669,6 +671,7 @@ export {
   type AdminAuditEntry,
   type LicenceRecord,
   type LicenceSource,
+  type PaymentMethod,
   type Product,
   type ProductBilling,
   type ProductStatus,

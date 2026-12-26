@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 
 import { loadEnv } from "@verbysia/config";
+import { fakeProduct } from "@verbysia/application/testing";
 import type { AdminLicence, MyAccessResponse } from "@verbysia/contracts";
 import type { FastifyInstance } from "fastify";
 import { afterEach, describe, expect, it } from "vitest";
@@ -49,13 +50,33 @@ async function signIn(built: Built, role: "STUDENT" | "ADMIN", email: string) {
 }
 
 describe("commerce routes", () => {
-  it("serves the public price list without a session; nothing is purchasable yet", async () => {
+  it("serves the public price list without a session, with the ways each product can be paid", async () => {
     const built = build();
     const response = await built.app.inject({ method: "GET", url: "/products" });
 
     expect(response.statusCode).toBe(200);
     expect(response.json()).toMatchObject({
-      products: [{ id: "course-a1", priceMinor: 14900, purchasable: false, status: "active" }],
+      products: [
+        {
+          id: "course-a1",
+          priceMinor: 14900,
+          status: "active",
+          // No Stripe price yet; a one-off PayPal order needs nothing created beforehand.
+          purchasable: true,
+          paymentMethods: ["paypal"],
+        },
+      ],
+    });
+  });
+
+  it("lists an active subscription without any provider price as not purchasable", async () => {
+    const built = build();
+    built.commerce.productsById.clear();
+    built.commerce.productsById.set("premium", fakeProduct({ id: "premium", billing: "monthly" }));
+    const response = await built.app.inject({ method: "GET", url: "/products" });
+
+    expect(response.json()).toMatchObject({
+      products: [{ id: "premium", purchasable: false, paymentMethods: [] }],
     });
   });
 

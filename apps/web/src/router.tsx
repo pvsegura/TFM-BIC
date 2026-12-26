@@ -348,7 +348,7 @@ const APP_ROUTES: RouteObject[] = [
     lazy: page(() => import("./pages/achievements-page.js"), "AchievementsPage"),
   },
   { path: "profile", lazy: page(() => import("./pages/profile-page.js"), "ProfilePage") },
-  // Stripe returns the buyer here; the page only watches /me/access (it grants nothing).
+  // Stripe and PayPal return the buyer here; the page only watches /me/access (it grants nothing).
   {
     path: "zakup/sukces",
     lazy: () =>

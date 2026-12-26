@@ -37,6 +37,7 @@ export interface ProductChanges {
   priceMinor?: number | undefined;
   accessDays?: number | null | undefined;
   providerPriceId?: string | null | undefined;
+  paypalPlanId?: string | null | undefined;
 }
 
 export interface ProductRepository {

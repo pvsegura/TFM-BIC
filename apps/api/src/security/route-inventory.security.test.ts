@@ -54,8 +54,9 @@ const PUBLIC_ROUTES = new Set([
   "GET /public/lessons/:lessonId/exercises",
   "GET /public/exercises/:exerciseId",
   "POST /public/exercises/:exerciseId/answer",
-  // Verbysia payments: Stripe calls it (no session, no Origin); the signature is the credential.
+  // Verbysia payments: Stripe and PayPal call them (no session, no Origin); the signature is the credential.
   "POST /webhooks/stripe",
+  "POST /webhooks/paypal",
 ]);
 
 /** ADMIN only (`requireRole`), in addition to a session; writes are audited. */
@@ -75,8 +76,9 @@ const ADMIN_ROUTES = new Set([
 /** Authorized by an HMAC token in the link; RFC 8058 mail clients send no Origin (ADR-025). */
 const ORIGIN_CHECK_EXCEPTIONS = new Set([
   "POST /email-preferences/newsletter/unsubscribe",
-  // Signed by Stripe; servers send no Origin header.
+  // Signed by Stripe and PayPal; servers send no Origin header.
   "POST /webhooks/stripe",
+  "POST /webhooks/paypal",
 ]);
 
 /** TEACHER only (`requireRole`), in addition to a session. */

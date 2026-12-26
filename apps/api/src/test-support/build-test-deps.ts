@@ -162,11 +162,12 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
   const memoryCards = new FakeMemoryCardRepository();
   const paymentLedger = new FakePaymentLedger(commerce);
   const paymentProvider = new FakePaymentProvider();
+  const paypalProvider = new FakePaymentProvider("paypal");
   const commerceDeps: CommerceDependencies = {
     repositories: commerce,
     memoryCards,
     paymentLedger,
-    paymentProvider,
+    paymentProviders: [paymentProvider, paypalProvider],
     clock,
     close: () => Promise.resolve(),
   };
@@ -283,6 +284,7 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
     memoryCards,
     paymentLedger,
     paymentProvider,
+    paypalProvider,
     phoneticsDeps,
     audioDeps,
     teachingDeps,

@@ -174,6 +174,8 @@ export const es: Messages = {
       consentDelivery:
         "Solicito que el contenido digital se ponga a mi disposición de inmediato, antes de que terminen los 14 días de desistimiento, y acepto que al ponerse a mi disposición pierdo el derecho de desistimiento.",
       consentContinue: "Ir al pago",
+      payWithCard: "Pagar con tarjeta",
+      payWithPayPal: "Pagar con PayPal",
       consentCancel: "Cancelar",
       redirecting: "Redirigiendo al pago…",
       alreadyOwned: "Ya tienes este acceso: lo encontrarás en tu panel.",
@@ -185,12 +187,18 @@ export const es: Messages = {
       successSlow:
         "El pago todavía se está procesando. El acceso aparecerá automáticamente en unos minutos: puedes recargar la página o volver más tarde.",
       successCta: "Ir a tu panel",
+      declinedTitle: "El pago no se ha realizado",
+      declinedBody:
+        "PayPal no ha completado el pago y no se te ha cobrado nada. Inténtalo de nuevo con otra tarjeta u otra cuenta en PayPal.",
+      declinedCta: "Volver a los precios",
       manageTitle: "Pagos y suscripción",
       manageBody:
-        "Cambia la tarjeta, descarga facturas o cancela la suscripción en el portal seguro de Stripe.",
+        "Cambia la tarjeta o cancela la suscripción en la página segura del proveedor con el que pagas.",
       manageCta: "Gestionar pagos",
+      manageCard: "Pagos con tarjeta",
+      managePayPal: "Pagos con PayPal",
       manageNone: "Todavía no tienes pagos.",
-      syncCta: "Crear precios en Stripe",
+      syncCta: "Crear precios en los proveedores",
       syncDone: (n: number) => `Productos sincronizados: ${String(n)}.`,
     },
     book: {
@@ -760,6 +768,7 @@ export const es: Messages = {
     billing: { one_off: "pago único", monthly: "mensual", yearly: "anual" },
     editPrice: "Precio en groszy (céntimos)",
     providerPrice: "ID del precio en el proveedor de pagos",
+    paypalPlan: "ID del plan de PayPal (suscripciones)",
     saveProduct: "Guardar producto",
     saved: "Guardado.",
     purchaseStatuses: {
@@ -776,7 +785,7 @@ export const es: Messages = {
       expired: "caducada",
     },
     paymentsReady:
-      "Los pagos con Stripe están activos. Al activar un producto, usa «Crear precios en Stripe» para que tenga precio.",
+      "Los pagos están activos. Al activar un producto o cambiar su precio, usa «Crear precios en los proveedores» para poder venderlo.",
     paymentsPending:
       "Todavía no hay proveedor de pagos configurado: las compras y suscripciones aparecerán aquí cuando lo haya. Las licencias ya se pueden conceder manualmente.",
     couponsNote:

@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_ES: LegalDocument = {
-  version: "privacy-policy-v3",
-  date: "2026-12-15",
+  version: "privacy-policy-v4",
+  date: "2026-12-26",
   status: "draft-pending-legal-review",
   title: "Política de privacidad",
   reviewNote:
@@ -75,7 +75,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       id: "services",
       heading: "Servicios externos",
       items: [
-        "Pagos: Stripe (Stripe Payments Europe Ltd.) procesa los pagos. Cuando compras, recibe de nosotros tu email y el identificador de tu cuenta, y recoge tus datos de pago directamente en su propia página.",
+        "Pagos: Stripe (Stripe Payments Europe Ltd.) procesa los pagos. Cuando compras, recibe de nosotros tu email y el identificador de tu cuenta, y recoge tus datos de pago directamente en su propia página. Si eliges PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), recibe de nosotros el identificador de tu cuenta y el producto, y tú pagas en su página; en las suscripciones guardamos el identificador que PayPal da a tu cuenta de PayPal.",
         "Email: cuando se activa un proveedor de email (Resend), recibe tu dirección de email y el contenido de los emails que te enviamos.",
         "Audio de pronunciación: si el operador lo activa, el texto de una palabra o de un ejemplo de vocabulario se envía a la API Gemini de Google para generar el audio. No se envía nada sobre ti: ni tu nombre, ni tu email, ni el identificador de tu cuenta. Está desactivado por defecto.",
         "Asistente de IA: si el operador lo activa, los mensajes que escribes al asistente y un breve resumen de tu progreso (sin nombre, email ni identificador de cuenta) se envían a la API Gemini de Google para generar la respuesta. La aplicación no guarda la conversación.",
@@ -114,7 +114,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       id: "changes",
       heading: "Cambios en esta política",
       paragraphs: [
-        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v3.",
+        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v4.",
       ],
     },
   ],

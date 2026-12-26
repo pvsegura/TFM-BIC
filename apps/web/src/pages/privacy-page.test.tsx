@@ -18,7 +18,7 @@ describe("PrivacyPage", () => {
     expect(
       screen.getByRole("heading", { level: 1, name: "Polityka prywatności" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/^Wersja privacy-policy-v3 · /)).toBeInTheDocument();
+    expect(screen.getByText(/^Wersja privacy-policy-v4 · /)).toBeInTheDocument();
   });
 
   it("says plainly that it is a draft pending legal review", () => {

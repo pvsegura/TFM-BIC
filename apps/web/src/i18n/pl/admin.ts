@@ -72,6 +72,7 @@ export const admin = {
   billing: { one_off: "jednorazowo", monthly: "miesięcznie", yearly: "rocznie" },
   editPrice: "Cena w groszach",
   providerPrice: "ID ceny u operatora płatności",
+  paypalPlan: "ID planu PayPal (subskrypcje)",
   saveProduct: "Zapisz produkt",
   saved: "Zapisano.",
   purchaseStatuses: {
@@ -88,7 +89,7 @@ export const admin = {
     expired: "wygasła",
   },
   paymentsReady:
-    "Płatności Stripe są włączone. Po zmianie ceny lub statusu produktu użyj „Utwórz ceny w Stripe”, aby nowy produkt dostał cenę.",
+    "Płatności są włączone. Po zmianie ceny lub aktywacji produktu użyj „Utwórz ceny u operatorów płatności”, aby można go było sprzedawać.",
   paymentsPending:
     "Operator płatności nie jest jeszcze skonfigurowany: zakupy i subskrypcje pojawią się tu po jego uruchomieniu. Licencje można już przyznawać ręcznie.",
   couponsNote:

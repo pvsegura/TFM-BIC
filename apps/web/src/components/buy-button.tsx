@@ -1,3 +1,4 @@
+import type { PaymentMethod } from "@verbysia/contracts";
 import { useMutation } from "@tanstack/react-query";
 import { useId, useState } from "react";
 import { useNavigate } from "react-router";
@@ -24,12 +25,14 @@ function checkoutError(error: unknown): string {
  * withdrawal right. Neither box is pre-ticked; the server refuses a checkout without both.
  */
 function ConsentPanel({
+  methods,
   pending,
   onContinue,
   onCancel,
 }: {
+  methods: readonly PaymentMethod[];
   pending: boolean;
-  onContinue: () => void;
+  onContinue: (method: PaymentMethod) => void;
   onCancel: () => void;
 }) {
   const [terms, setTerms] = useState(false);
@@ -65,14 +68,23 @@ function ConsentPanel({
         <span>{t.consentDelivery}</span>
       </label>
       <div className="mt-3 flex flex-wrap gap-2">
-        <button
-          type="button"
-          disabled={!terms || !delivery || pending}
-          onClick={onContinue}
-          className="rounded-md bg-accent px-4 py-2 font-semibold text-white disabled:opacity-50"
-        >
-          {pending ? t.redirecting : t.consentContinue}
-        </button>
+        {methods.map((method) => (
+          <button
+            key={method}
+            type="button"
+            disabled={!terms || !delivery || pending}
+            onClick={() => onContinue(method)}
+            className="rounded-md bg-accent px-4 py-2 font-semibold text-white disabled:opacity-50"
+          >
+            {pending
+              ? t.redirecting
+              : method === "paypal"
+                ? t.payWithPayPal
+                : methods.length === 1
+                  ? t.consentContinue
+                  : t.payWithCard}
+          </button>
+        ))}
         <button type="button" onClick={onCancel} className="rounded-md px-4 py-2 underline">
           {t.consentCancel}
         </button>
@@ -83,16 +95,20 @@ function ConsentPanel({
 
 /**
  * "Buy": signed-out visitors go to registration first; signed-in learners confirm the two
- * consents and are then sent to Stripe's hosted checkout. Access is granted by the server when Stripe confirms the payment — never by
- * coming back to the success page.
+ * consents, choose how to pay when there is a choice, and are then sent to the provider's hosted
+ * page (Stripe or PayPal). Access is granted by the server when the provider confirms the payment
+ * — never by coming back to the success page.
  */
 export function BuyButton({
   productId,
+  methods,
   label,
   disabled,
   className,
 }: {
   productId: string;
+  /** The ways this product can be paid for, as the server lists them. */
+  methods: readonly PaymentMethod[];
   label: string;
   disabled: boolean;
   className: string;
@@ -101,7 +117,7 @@ export function BuyButton({
   const navigate = useNavigate();
   const [confirming, setConfirming] = useState(false);
   const checkout = useMutation({
-    mutationFn: () => startCheckout(productId),
+    mutationFn: (method: PaymentMethod) => startCheckout(productId, method),
     onSuccess: (url) => {
       window.location.assign(url);
     },
@@ -125,8 +141,9 @@ export function BuyButton({
       </button>
       {confirming && user ? (
         <ConsentPanel
+          methods={methods}
           pending={checkout.isPending || checkout.isSuccess}
-          onContinue={() => checkout.mutate()}
+          onContinue={(method) => checkout.mutate(method)}
           onCancel={() => setConfirming(false)}
         />
       ) : null}

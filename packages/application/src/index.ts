@@ -652,6 +652,8 @@ export {
   type PaymentNotice,
   type PaymentNotifier,
   type PaymentProvider,
+  type CheckoutConfirmation,
+  type WebhookHeaders,
 } from "./commerce/payments.js";
 export {
   AlreadyOwnedError,
@@ -662,6 +664,7 @@ export {
   SUBSCRIPTION_GRACE_DAYS,
   SyncProductsWithProviderUseCase,
   type PaymentDeps,
+  ConfirmCheckoutUseCase,
 } from "./commerce/payment-use-cases.js";
 export type {
   BookIndex,

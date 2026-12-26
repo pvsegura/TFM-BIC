@@ -414,6 +414,9 @@ importers:
       stripe:
         specifier: 23.2.0
         version: 23.2.0(@types/node@24.13.4)
+      zod:
+        specifier: ^4.6.7
+        version: 4.6.7
     devDependencies:
       '@electric-sql/pglite':
         specifier: 0.5.8

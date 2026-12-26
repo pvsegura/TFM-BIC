@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_PL: LegalDocument = {
-  version: "privacy-policy-v3",
-  date: "2026-12-15",
+  version: "privacy-policy-v4",
+  date: "2026-12-26",
   status: "draft-pending-legal-review",
   title: "Polityka prywatności",
   reviewNote:
@@ -76,7 +76,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       heading: "Usługi zewnętrzne",
       paragraphs: [],
       items: [
-        "Płatności: płatności obsługuje Stripe (Stripe Payments Europe Ltd.). Przy zakupie otrzymuje od nas Twój adres e-mail i identyfikator konta, a dane płatnicze zbiera bezpośrednio na swojej stronie.",
+        "Płatności: płatności obsługuje Stripe (Stripe Payments Europe Ltd.). Przy zakupie otrzymuje od nas Twój adres e-mail i identyfikator konta, a dane płatnicze zbiera bezpośrednio na swojej stronie. Jeśli wybierzesz PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), otrzymuje on od nas identyfikator Twojego konta i nazwę produktu, a płacisz na jego stronie; przy subskrypcjach przechowujemy identyfikator, który PayPal nadał Twojemu kontu PayPal.",
         "E-mail: gdy włączony jest dostawca wysyłki wiadomości (Resend), otrzymuje Twój adres e-mail i treść wysyłanych do Ciebie wiadomości.",
         "Wymowa (audio): jeśli operator ją włączy, tekst słówka lub przykładu jest wysyłany do Gemini API (Google) w celu wygenerowania nagrania. Nie wysyłamy nic o Tobie — ani imienia, ani adresu e-mail, ani identyfikatora konta. Domyślnie wyłączone.",
         "Asystent AI: jeśli operator go włączy, wiadomości, które piszesz do asystenta, i krótkie podsumowanie Twoich postępów (bez imienia, adresu e-mail i identyfikatora konta) są wysyłane do Gemini API (Google) w celu przygotowania odpowiedzi. Aplikacja nie zapisuje rozmowy.",
@@ -114,7 +114,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       id: "changes",
       heading: "Zmiany polityki",
       paragraphs: [
-        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v3.",
+        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v4.",
       ],
     },
   ],

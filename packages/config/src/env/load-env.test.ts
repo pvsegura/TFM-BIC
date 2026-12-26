@@ -598,3 +598,27 @@ describe("loadEnv", () => {
     });
   });
 });
+
+describe("loadEnv — PayPal", () => {
+  const paypal = {
+    DATABASE_URL: "postgresql://user:pass@localhost:5432/test",
+    PAYPAL_ENV: "sandbox",
+    PAYPAL_CLIENT_ID: "client-id-for-tests-only",
+    PAYPAL_CLIENT_SECRET: "client-secret-for-tests-only",
+    PAYPAL_WEBHOOK_ID: "0AB12345CD678901E",
+  };
+
+  it("accepts the four settings together, without Stripe", () => {
+    expect(loadEnv({ NODE_ENV: "development", ...paypal })).toMatchObject(paypal);
+  });
+
+  it("refuses a partial configuration, the test environment, and live outside production", () => {
+    expect(() =>
+      loadEnv({ NODE_ENV: "development", ...paypal, PAYPAL_WEBHOOK_ID: undefined }),
+    ).toThrow(/PAYPAL_WEBHOOK_ID/);
+    expect(() => loadEnv({ NODE_ENV: "test", ...paypal })).toThrow(/PayPal/);
+    expect(() => loadEnv({ NODE_ENV: "development", ...paypal, PAYPAL_ENV: "live" })).toThrow(
+      /live/,
+    );
+  });
+});

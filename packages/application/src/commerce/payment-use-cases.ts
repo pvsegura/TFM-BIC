@@ -1,13 +1,22 @@
-import { isLicenceActive, isPurchasable, type Product, type Subscription } from "@verbysia/domain";
+import {
+  isLicenceActive,
+  needsProviderSetup,
+  paymentMethodsFor,
+  type PaymentMethod,
+  type Product,
+  type Subscription,
+} from "@verbysia/domain";
 
 import type { Clock } from "../ports/clock.js";
 import { CommerceNotFoundError, InvalidCommerceInputError } from "./commerce-use-cases.js";
 import type {
+  CheckoutConfirmation,
   PaymentEvent,
   PaymentLedger,
   PaymentNotice,
   PaymentNotifier,
   PaymentProvider,
+  WebhookHeaders,
 } from "./payments.js";
 import type { AdminAuditLog, LicenceRepository, ProductRepository } from "./ports.js";
 
@@ -30,7 +39,8 @@ export class AlreadyOwnedError extends Error {
 }
 
 export interface PaymentDeps {
-  provider: PaymentProvider | null;
+  /** The configured providers, in the order they are offered; empty = payments are off. */
+  providers: readonly PaymentProvider[];
   ledger: PaymentLedger;
   products: ProductRepository;
   licences: LicenceRepository;
@@ -41,9 +51,10 @@ export interface PaymentDeps {
   notifier?: PaymentNotifier;
 }
 
-function requireProvider(deps: PaymentDeps): PaymentProvider {
-  if (!deps.provider) throw new PaymentsDisabledError();
-  return deps.provider;
+function requireProvider(deps: PaymentDeps, method: PaymentMethod): PaymentProvider {
+  const provider = deps.providers.find((p) => p.name === method);
+  if (!provider) throw new PaymentsDisabledError();
+  return provider;
 }
 
 /** Starts a checkout for a product the learner does not already own. The user comes from the session. */
@@ -56,10 +67,22 @@ export class StartCheckoutUseCase {
     productId: string;
     /** The terms the learner accepted (with the immediate-delivery consent) before paying. */
     termsVersion: string;
+    /** How the learner chose to pay; without it, the first way this product offers. */
+    method?: PaymentMethod | undefined;
   }): Promise<{ url: string }> {
-    const provider = requireProvider(this.deps);
+    if (this.deps.providers.length === 0) throw new PaymentsDisabledError();
+    if (input.method) requireProvider(this.deps, input.method);
     const product = await this.deps.products.findById(input.productId);
-    if (!product || !isPurchasable(product)) throw new CommerceNotFoundError("Product");
+    const methods = product
+      ? paymentMethodsFor(
+          product,
+          this.deps.providers.map((p) => p.name),
+        )
+      : [];
+    const method = input.method ?? methods[0];
+    if (!product || !method || !methods.includes(method))
+      throw new CommerceNotFoundError("Product");
+    const provider = requireProvider(this.deps, method);
 
     const now = this.deps.clock.now();
     // Only the product's own course counts: each course has its own licences, Premium included.
@@ -85,9 +108,28 @@ export class StartCheckoutUseCase {
       successUrl: `${base}/zakup/sukces`,
       cancelUrl: `${base}/cennik`,
     });
-    if (!customerRef)
+    if (!customerRef && session.customerRef)
       await this.deps.ledger.saveCustomerRef(input.userId, provider.name, session.customerRef, now);
     return { url: session.url };
+  }
+}
+
+/**
+ * Collects a payment the buyer has just approved, when they come back from the provider. Access is
+ * still granted only by the provider's signed webhook.
+ */
+export class ConfirmCheckoutUseCase {
+  constructor(private readonly deps: PaymentDeps) {}
+
+  async execute(input: {
+    userId: string;
+    method: PaymentMethod;
+    checkoutRef: string;
+  }): Promise<{ status: CheckoutConfirmation }> {
+    const provider = requireProvider(this.deps, input.method);
+    const status = await provider.confirmCheckout?.(input.checkoutRef, input.userId);
+    if (!status) throw new CommerceNotFoundError("Checkout");
+    return { status };
   }
 }
 
@@ -95,35 +137,47 @@ export class StartCheckoutUseCase {
 export class OpenBillingPortalUseCase {
   constructor(private readonly deps: PaymentDeps) {}
 
-  async execute(userId: string): Promise<{ url: string }> {
-    const provider = requireProvider(this.deps);
-    const customerRef = await this.deps.ledger.findCustomerRef(userId, provider.name);
-    if (!customerRef) throw new CommerceNotFoundError("Customer");
+  /** Without a method: the first provider this learner has paid through. */
+  async execute(userId: string, method?: PaymentMethod): Promise<{ url: string }> {
+    const providers = method ? [requireProvider(this.deps, method)] : this.deps.providers;
+    if (providers.length === 0) throw new PaymentsDisabledError();
     const base = this.deps.appBaseUrl.replace(/\/$/, "");
-    return { url: await provider.createPortal(customerRef, `${base}/profile`) };
+    for (const provider of providers) {
+      const customerRef = await this.deps.ledger.findCustomerRef(userId, provider.name);
+      if (customerRef) return { url: await provider.createPortal(customerRef, `${base}/profile`) };
+    }
+    throw new CommerceNotFoundError("Customer");
   }
 }
 
-/** Admin: gives every active product without a provider price one, and records it. */
+/** Admin: creates the price or plan each active product still lacks at each provider, and records it. */
 export class SyncProductsWithProviderUseCase {
   constructor(private readonly deps: PaymentDeps) {}
 
   async execute(actorUserId: string): Promise<{ synced: string[] }> {
-    const provider = requireProvider(this.deps);
+    const { providers } = this.deps;
+    if (providers.length === 0) throw new PaymentsDisabledError();
     const now = this.deps.clock.now();
     const synced: string[] = [];
     for (const product of await this.deps.products.list()) {
-      if (product.status !== "active" || product.providerPriceId) continue;
-      const priceId = await provider.ensurePrice(product);
-      await this.deps.products.update(product.id, { providerPriceId: priceId }, now);
-      synced.push(product.id);
+      if (product.status !== "active") continue;
+      for (const provider of providers) {
+        if (!needsProviderSetup(product, provider.name)) continue;
+        const ref = await provider.ensurePrice(product);
+        await this.deps.products.update(
+          product.id,
+          provider.name === "stripe" ? { providerPriceId: ref } : { paypalPlanId: ref },
+          now,
+        );
+        if (!synced.includes(product.id)) synced.push(product.id);
+      }
     }
     await this.deps.audit.record({
       actorUserId,
       action: "products.synced_with_provider",
       targetType: "product",
       targetId: synced.join(",") || "-",
-      details: { provider: provider.name, synced },
+      details: { providers: providers.map((p) => p.name), synced },
       createdAt: now,
     });
     return { synced };
@@ -138,9 +192,13 @@ export class SyncProductsWithProviderUseCase {
 export class HandlePaymentEventUseCase {
   constructor(private readonly deps: PaymentDeps) {}
 
-  async execute(rawBody: Uint8Array, signature: string): Promise<{ handled: boolean }> {
-    const provider = requireProvider(this.deps);
-    const event = await provider.parseWebhook(rawBody, signature);
+  async execute(
+    method: PaymentMethod,
+    rawBody: Uint8Array,
+    headers: WebhookHeaders,
+  ): Promise<{ handled: boolean }> {
+    const provider = requireProvider(this.deps, method);
+    const event = await provider.parseWebhook(rawBody, headers);
     const { ledger } = this.deps;
     if (await ledger.hasEvent(provider.name, event.eventId)) return { handled: false };
 
@@ -193,7 +251,8 @@ export class HandlePaymentEventUseCase {
       amountMinor: event.amountMinor,
       currency: event.currency,
     };
-    await ledger.saveCustomerRef(event.userId, providerName, event.customerRef, now);
+    if (event.customerRef)
+      await ledger.saveCustomerRef(event.userId, providerName, event.customerRef, now);
 
     if (event.subscription) {
       const subscription = await ledger.upsertSubscription(
@@ -276,12 +335,18 @@ export class HandlePaymentEventUseCase {
     if (!known) return null;
     // Read before the upsert: a repository may hand back the same object it then updates.
     const previousStatus = known.status;
+    const currentPeriodEnd = event.currentPeriodEnd ?? known.currentPeriodEnd;
+    // Cancelled at the end of a period that is already over: nothing paid is left.
+    const status =
+      event.status === "active" && event.cancelAtPeriodEnd && currentPeriodEnd <= now
+        ? "cancelled"
+        : event.status;
     const subscription = await ledger.upsertSubscription(
       {
         userId: known.userId,
         productId: known.productId,
-        status: event.status,
-        currentPeriodEnd: event.currentPeriodEnd,
+        status,
+        currentPeriodEnd,
         cancelAtPeriodEnd: event.cancelAtPeriodEnd,
         provider: providerName,
         providerRef: event.subscriptionRef,
@@ -291,12 +356,14 @@ export class HandlePaymentEventUseCase {
     );
     const licence = await ledger.findLicenceBySource("subscription", subscription.id);
     if (!licence) return null;
-    const ended = event.status === "cancelled" || event.status === "expired";
+    const ended = status === "cancelled" || status === "expired";
+    // No grace once the learner has cancelled: there is no renewal to wait for.
+    const graceDays = event.cancelAtPeriodEnd ? 0 : SUBSCRIPTION_GRACE_DAYS;
     await ledger.setLicenceEnd(
       licence.id,
-      ended ? now : new Date(event.currentPeriodEnd.getTime() + SUBSCRIPTION_GRACE_DAYS * DAY_MS),
+      ended ? now : new Date(currentPeriodEnd.getTime() + graceDays * DAY_MS),
     );
-    return this.statusNotice(previousStatus, event.status, known.userId, known.productId);
+    return this.statusNotice(previousStatus, status, known.userId, known.productId);
   }
 
   /** A notice only when the status actually changes into a state the learner must hear about. */

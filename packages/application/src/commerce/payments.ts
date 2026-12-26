@@ -1,7 +1,13 @@
-import type { Product, Purchase, Subscription, SubscriptionStatus } from "@verbysia/domain";
+import type {
+  PaymentMethod,
+  Product,
+  Purchase,
+  Subscription,
+  SubscriptionStatus,
+} from "@verbysia/domain";
 
 /**
- * The payment provider as the application sees it (Stripe today). Webhook payloads are verified
+ * The payment provider as the application sees it (Stripe and PayPal). Webhook payloads are verified
  * and translated into the few facts the business cares about; nothing else of the provider leaks
  * past this port.
  */
@@ -22,7 +28,8 @@ export type PaymentEvent =
       eventId: string;
       userId: string;
       productId: string;
-      customerRef: string;
+      /** Null when the provider has no customer to come back to (a one-off PayPal order). */
+      customerRef: string | null;
       /** The provider's payment reference (one-off) or the checkout session id. */
       paymentRef: string;
       amountMinor: number;
@@ -39,7 +46,8 @@ export type PaymentEvent =
       eventId: string;
       subscriptionRef: string;
       status: SubscriptionStatus;
-      currentPeriodEnd: Date;
+      /** Null when the provider does not say: the period already known stays. */
+      currentPeriodEnd: Date | null;
       cancelAtPeriodEnd: boolean;
     }
   | { kind: "refunded"; eventId: string; paymentRef: string }
@@ -72,16 +80,26 @@ export class InvalidWebhookError extends Error {
   }
 }
 
+export type WebhookHeaders = Readonly<Record<string, string | string[] | undefined>>;
+
+/** `declined`: nothing was charged and the buyer has to try again. */
+export type CheckoutConfirmation = "captured" | "declined";
+
 export interface PaymentProvider {
-  readonly name: string;
-  /** Creates (or reuses) the customer and a hosted checkout page; returns where to send the buyer. */
-  createCheckout(request: CheckoutRequest): Promise<{ url: string; customerRef: string }>;
+  readonly name: PaymentMethod;
+  /** Creates a hosted checkout page (and the customer, if the provider has them); returns where to send the buyer. */
+  createCheckout(request: CheckoutRequest): Promise<{ url: string; customerRef: string | null }>;
+  /**
+   * For providers where an approved payment still has to be collected (PayPal orders): collects it
+   * once. Null when the checkout is not this learner's. It grants nothing — the webhook does.
+   */
+  confirmCheckout?(checkoutRef: string, userId: string): Promise<CheckoutConfirmation | null>;
   /** The provider's self-service page (cancel, change card, invoices). */
   createPortal(customerRef: string, returnUrl: string): Promise<string>;
-  /** Makes sure the provider has a product and price for this catalogue entry; returns the price id. */
+  /** Creates the provider's product and price (or plan) for this catalogue entry; returns its id. */
   ensurePrice(product: Product): Promise<string>;
   /** Verifies the signature and translates the event. Throws InvalidWebhookError when it is not genuine. */
-  parseWebhook(rawBody: Uint8Array, signature: string): Promise<PaymentEvent>;
+  parseWebhook(rawBody: Uint8Array, headers: WebhookHeaders): Promise<PaymentEvent>;
 }
 
 /** The write side the webhook needs, kept out of the read-only commerce ports. */

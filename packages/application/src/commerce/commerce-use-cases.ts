@@ -1,9 +1,10 @@
 import {
   isLicenceActive,
   isValidCourseId,
-  isPurchasable,
+  paymentMethodsFor,
   type LicenceKind,
   type LicenceRecord,
+  type PaymentMethod,
   type Product,
   type Purchase,
   type Subscription,
@@ -46,23 +47,25 @@ export interface PublicProductView {
   priceMinor: number;
   currency: string;
   accessDays: number | null;
-  /** False until a payment provider price exists — the pricing page shows "payments soon". */
+  /** False until some way of paying exists — the pricing page shows "payments soon". */
   purchasable: boolean;
+  paymentMethods: PaymentMethod[];
 }
 
 /** The public price list: active products and drafts as "coming soon"; archived ones hidden. */
 export class ListPublicProductsUseCase {
   constructor(
     private readonly products: ProductRepository,
-    /** False while no payment provider is configured: nothing is purchasable then. */
-    private readonly paymentsEnabled = true,
+    /** The configured payment providers; none = nothing is purchasable. */
+    private readonly paymentMethods: readonly PaymentMethod[] = ["stripe"],
   ) {}
 
   async execute(): Promise<PublicProductView[]> {
     const all = await this.products.list();
     return all
       .filter((product) => product.status !== "archived")
-      .map((product) => ({
+      .map((product) => ({ product, methods: paymentMethodsFor(product, this.paymentMethods) }))
+      .map(({ product, methods }) => ({
         id: product.id,
         courseId: product.courseId,
         licenceKind: product.licenceKind,
@@ -73,7 +76,8 @@ export class ListPublicProductsUseCase {
         priceMinor: product.priceMinor,
         currency: product.currency,
         accessDays: product.accessDays,
-        purchasable: this.paymentsEnabled && isPurchasable(product),
+        purchasable: methods.length > 0,
+        paymentMethods: methods,
       }));
   }
 }
@@ -186,14 +190,24 @@ export class AdminCommerceUseCases {
     const now = this.deps.clock.now();
     const before = await this.deps.products.findById(productId);
     if (!before) throw new CommerceNotFoundError("Product");
-    const after = await this.deps.products.update(productId, changes, now);
+    // Stripe prices and PayPal plans carry the amount they charge: after a price change the old ids
+    // would still take the old price, so they are dropped (unless new ones came with the change)
+    // and the product waits for "create prices".
+    const applied: ProductChanges = { ...changes };
+    if (changes.priceMinor !== undefined && changes.priceMinor !== before.priceMinor) {
+      if ((changes.providerPriceId ?? before.providerPriceId) === before.providerPriceId)
+        applied.providerPriceId = null;
+      if ((changes.paypalPlanId ?? before.paypalPlanId) === before.paypalPlanId)
+        applied.paypalPlanId = null;
+    }
+    const after = await this.deps.products.update(productId, applied, now);
     if (!after) throw new CommerceNotFoundError("Product");
     await this.deps.audit.record({
       actorUserId,
       action: "product.updated",
       targetType: "product",
       targetId: productId,
-      details: { changes: { ...changes } },
+      details: { changes: { ...applied } },
       createdAt: now,
     });
     return after;
