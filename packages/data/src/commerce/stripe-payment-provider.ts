@@ -5,7 +5,7 @@ import {
   type PaymentProvider,
   type WebhookHeaders,
 } from "@verbysia/application";
-import type { Product, SubscriptionStatus } from "@verbysia/domain";
+import { grantsOnlineAccess, type Product, type SubscriptionStatus } from "@verbysia/domain";
 import Stripe from "stripe";
 
 /**
@@ -45,7 +45,11 @@ export class StripePaymentProvider implements PaymentProvider {
     const subscription = product.billing !== "one_off";
     const metadata = { userId: request.userId, productId: product.id };
     // Evidence of the consents given on our site before checkout (terms + immediate delivery).
-    const consent = { termsVersion: request.termsVersion, immediateDeliveryConsent: "accepted" };
+    const consent = {
+      termsVersion: request.termsVersion,
+      ...(grantsOnlineAccess(product) ? { immediateDeliveryConsent: "accepted" } : {}),
+      ...(request.bookOrderId ? { bookOrderId: request.bookOrderId } : {}),
+    };
     const session = await this.stripe.checkout.sessions.create({
       mode: subscription ? "subscription" : "payment",
       customer: customerRef,
@@ -145,6 +149,7 @@ export class StripePaymentProvider implements PaymentProvider {
           paymentRef,
           amountMinor: session.amount_total ?? 0,
           currency: (session.currency ?? "pln").toUpperCase(),
+          bookOrderId: session.metadata?.bookOrderId ?? null,
           subscription,
         };
       }

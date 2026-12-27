@@ -52,6 +52,7 @@ describe("VerbysiaHomePage", () => {
       priceMinor: 9900,
       currency: "PLN",
       billing: "one_off",
+      delivery: "digital",
       status: "active",
       purchasable: false,
       paymentMethods: [],

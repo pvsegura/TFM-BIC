@@ -1,6 +1,7 @@
 import type { PublicProduct } from "@verbysia/contracts";
 import { useQuery } from "@tanstack/react-query";
 
+import { Link } from "../../components/app-link.js";
 import { BuyButton } from "../../components/buy-button.js";
 import { ACTIVE_COURSE } from "../../course/courses.js";
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
@@ -33,16 +34,20 @@ function yearlySaving(products: readonly PublicProduct[]): string | null {
 export function PricingPage() {
   useDocumentMeta(t.metaTitle, t.metaDescription);
   const products = useQuery({ queryKey: ["products"], queryFn: fetchProducts });
-  // Only this course's products: each course has its own plans and prices.
-  const list = (products.data ?? []).filter((product) => product.courseId === ACTIVE_COURSE.id);
+  // Only this course's products: each course has its own plans and prices. Books have their own page.
+  const list = (products.data ?? []).filter(
+    (product) => product.courseId === ACTIVE_COURSE.id && product.delivery === "digital",
+  );
   const saving = yearlySaving(list);
 
   return (
     <div className="pb-10">
       <PageHero title={t.title} lead={t.lead} />
-      <p className="mb-6 max-w-3xl rounded-xl bg-accent/15 px-4 py-3" role="note">
-        {t.paymentsNotice}
-      </p>
+      {products.data && !list.some((product) => product.purchasable) ? (
+        <p className="mb-6 max-w-3xl rounded-xl bg-accent/15 px-4 py-3" role="note">
+          {t.paymentsNotice}
+        </p>
+      ) : null}
 
       {products.isError ? (
         <p role="alert">{errorMessage(products.error)}</p>
@@ -112,6 +117,11 @@ export function PricingPage() {
         })}
       </div>
 
+      <p className="mt-6">
+        <Link to={ACTIVE_COURSE.books} className="font-bold underline underline-offset-2">
+          {t.booksLink}
+        </Link>
+      </p>
       <p className="mt-6 text-sm text-primary/70 dark:text-surface/70">{t.vatNote}</p>
       <p className="mt-1 text-sm text-primary/70 dark:text-surface/70">{t.legalNote}</p>
     </div>

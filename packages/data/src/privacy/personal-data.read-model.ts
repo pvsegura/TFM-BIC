@@ -98,6 +98,10 @@ export class SqlPersonalDataReadModel implements PersonalDataReadModel {
           SELECT product_id, status, current_period_end, cancel_at_period_end, provider, created_at,
                  updated_at
           FROM subscriptions WHERE user_id = ${id} ORDER BY created_at, id`);
+        const bookOrders = await rows(sql`
+          SELECT product_id, status, name, street1, street2, city, postcode, country, phone,
+                 tracking_id, created_at, updated_at
+          FROM book_orders WHERE user_id = ${id} ORDER BY created_at, id`);
         const teacherLinks = await rows(sql`
           SELECT linked_at FROM teacher_students WHERE student_id = ${id} ORDER BY linked_at`);
         const [studentCount] = await rows(sql`
@@ -211,6 +215,20 @@ export class SqlPersonalDataReadModel implements PersonalDataReadModel {
             createdAt: date(row.created_at),
             paidAt: dateOrNull(row.paid_at),
             refundedAt: dateOrNull(row.refunded_at),
+          })),
+          bookOrders: bookOrders.map((row) => ({
+            productId: text(row.product_id),
+            status: text(row.status),
+            name: text(row.name),
+            street1: text(row.street1),
+            street2: textOrNull(row.street2),
+            city: text(row.city),
+            postcode: text(row.postcode),
+            country: text(row.country),
+            phone: text(row.phone),
+            trackingId: textOrNull(row.tracking_id),
+            createdAt: date(row.created_at),
+            updatedAt: date(row.updated_at),
           })),
           subscriptions: subscriptions.map((row) => ({
             productId: text(row.product_id),

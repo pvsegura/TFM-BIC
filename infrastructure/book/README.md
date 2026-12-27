@@ -5,6 +5,7 @@ Plan: [docs/product/verbysia/PLAN-LIBROS.md](../../docs/product/verbysia/PLAN-LI
 | Script               | Qué genera                                                                             |
 | -------------------- | -------------------------------------------------------------------------------------- |
 | `generate-books.mts` | **Colección A4**: Podręcznik + Zeszyt ćwiczeń de un nivel, portadas, índice de páginas |
+| `upload-books.mts`   | Sube los PDF al almacén privado de la tienda (guía: LIBROS-IMPRESOS.md)                |
 | `generate-book.mts`  | Libro digital corto A1 (muestra pública en `apps/web/public/ksiazka/`)                 |
 
 ```sh

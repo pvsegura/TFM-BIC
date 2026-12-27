@@ -670,6 +670,20 @@ export {
   type PaymentDeps,
   ConfirmCheckoutUseCase,
 } from "./commerce/payment-use-cases.js";
+export {
+  BookFulfilment,
+  BookOrderStateError,
+  BooksUnavailableError,
+  MyBooksUseCases,
+  StartBookOrderUseCase,
+  type BookFiles,
+  type BookOrderChanges,
+  type BookOrderRepository,
+  type BookShopDeps,
+  type PrintJob,
+  type PrintRequest,
+  type PrintService,
+} from "./commerce/book-orders.js";
 export type {
   BookIndex,
   BookIndexRepository,

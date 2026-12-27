@@ -1,6 +1,7 @@
 import type {
   PaymentMethod,
   Product,
+  ProductDelivery,
   Purchase,
   Subscription,
   SubscriptionStatus,
@@ -18,6 +19,8 @@ export interface CheckoutRequest {
   customerRef: string | null;
   /** Recorded with the payment as evidence of the consents given before checkout. */
   termsVersion: string;
+  /** The printed-book order this pays for; it comes back in the payment event. */
+  bookOrderId: string | null;
   successUrl: string;
   cancelUrl: string;
 }
@@ -34,6 +37,8 @@ export type PaymentEvent =
       paymentRef: string;
       amountMinor: number;
       currency: string;
+      /** The printed-book order it pays for; null for everything else. */
+      bookOrderId: string | null;
       subscription: {
         ref: string;
         status: SubscriptionStatus;
@@ -59,11 +64,13 @@ export type PaymentNotice =
       kind: "purchase_confirmed";
       userId: string;
       productName: string;
+      delivery: ProductDelivery;
       amountMinor: number;
       currency: string;
     }
   | { kind: "payment_failed"; userId: string; productName: string }
-  | { kind: "subscription_ended"; userId: string; productName: string };
+  | { kind: "subscription_ended"; userId: string; productName: string }
+  | { kind: "books_shipped"; userId: string; productName: string; trackingId: string | null };
 
 /**
  * Best effort: a notice that cannot be delivered never undoes or blocks the access change, and

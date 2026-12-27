@@ -23,6 +23,21 @@ export type EmailTemplateRequest =
   | { template: "payment-failed"; variables: { productName: string; billingUrl: string } }
   | { template: "subscription-ended"; variables: { productName: string; pricingUrl: string } }
   | {
+      template: "books-ordered";
+      variables: {
+        productName: string;
+        amountMinor: number;
+        currency: string;
+        /** The pack: the online course and the PDFs are open already. */
+        digital: boolean;
+        ordersUrl: string;
+      };
+    }
+  | {
+      template: "books-shipped";
+      variables: { productName: string; trackingId: string | null; ordersUrl: string };
+    }
+  | {
       template: "newsletter-issue";
       variables: NewsletterIssueContent & { unsubscribeUrl: string };
     };
@@ -216,7 +231,14 @@ function formatAmount(amountMinor: number, currency: string, locale: EmailLocale
 function commerceEmail(
   request: Extract<
     EmailTemplateRequest,
-    { template: "purchase-confirmation" | "payment-failed" | "subscription-ended" }
+    {
+      template:
+        | "purchase-confirmation"
+        | "payment-failed"
+        | "subscription-ended"
+        | "books-ordered"
+        | "books-shipped";
+    }
   >,
   context: EmailRenderContext,
 ): RenderedEmail {
@@ -253,6 +275,31 @@ function commerceEmail(
         fill(messages.subscriptionEnded, { product }),
         assertAppLink(request.variables.pricingUrl, context.appBaseUrl, "the pricing link"),
       );
+    case "books-ordered": {
+      const { amountMinor, currency, digital, ordersUrl } = request.variables;
+      const amount = formatAmount(amountMinor, currency, context.locale);
+      const copy = messages.booksOrdered;
+      return actionEmail(
+        context,
+        request.template,
+        fill(digital ? { ...copy, body: `${copy.body} ${copy.digital}` } : copy, { product }),
+        assertAppLink(ordersUrl, context.appBaseUrl, "the orders link"),
+        { label: copy.amountLabel, value: amount },
+      );
+    }
+    case "books-shipped": {
+      const { trackingId, ordersUrl } = request.variables;
+      const copy = messages.booksShipped;
+      return actionEmail(
+        context,
+        request.template,
+        fill(copy, { product }),
+        assertAppLink(ordersUrl, context.appBaseUrl, "the orders link"),
+        trackingId
+          ? { label: copy.trackingLabel, value: assertLine(trackingId, "the tracking number", 100) }
+          : undefined,
+      );
+    }
   }
 }
 
@@ -333,6 +380,8 @@ export function renderEmail(
     case "purchase-confirmation":
     case "payment-failed":
     case "subscription-ended":
+    case "books-ordered":
+    case "books-shipped":
       return commerceEmail(request, context);
     case "newsletter-issue":
       return newsletterIssue(context, request.variables);

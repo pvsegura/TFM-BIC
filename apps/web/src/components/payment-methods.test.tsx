@@ -21,6 +21,7 @@ const product = (paymentMethods: PublicProduct["paymentMethods"]): PublicProduct
   courseId: "es-pl" as PublicProduct["courseId"],
   licenceKind: "COURSE_A1",
   billing: "one_off",
+  delivery: "digital",
   status: "active",
   name: "A1",
   description: "A1",

@@ -143,6 +143,20 @@ export interface PersonalDataExport {
       paidAt: Iso | null;
       refundedAt: Iso | null;
     }[];
+    bookOrders: {
+      productId: string;
+      status: string;
+      name: string;
+      street1: string;
+      street2: string | null;
+      city: string;
+      postcode: string;
+      country: string;
+      phone: string;
+      trackingId: string | null;
+      createdAt: Iso;
+      updatedAt: Iso;
+    }[];
     subscriptions: {
       productId: string;
       status: string;
@@ -288,6 +302,20 @@ function toExport(records: PersonalDataRecords, generatedAt: Date): PersonalData
         createdAt: iso(row.createdAt),
         paidAt: isoOrNull(row.paidAt),
         refundedAt: isoOrNull(row.refundedAt),
+      })),
+      bookOrders: records.bookOrders.map((row) => ({
+        productId: row.productId,
+        status: row.status,
+        name: row.name,
+        street1: row.street1,
+        street2: row.street2,
+        city: row.city,
+        postcode: row.postcode,
+        country: row.country,
+        phone: row.phone,
+        trackingId: row.trackingId,
+        createdAt: iso(row.createdAt),
+        updatedAt: iso(row.updatedAt),
       })),
       subscriptions: records.subscriptions.map((row) => ({
         productId: row.productId,

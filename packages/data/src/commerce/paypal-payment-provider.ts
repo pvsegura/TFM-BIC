@@ -128,7 +128,13 @@ export class PayPalPaymentProvider implements PaymentProvider {
   async createCheckout(request: CheckoutRequest): Promise<{ url: string; customerRef: null }> {
     const { product } = request;
     // Evidence of the terms accepted on our site travels with the payment, as it does with Stripe.
-    const customId = [OURS, request.userId, product.id, request.termsVersion].join(",");
+    const customId = [
+      OURS,
+      request.userId,
+      product.id,
+      request.termsVersion,
+      ...(request.bookOrderId ? [request.bookOrderId] : []),
+    ].join(",");
     const page = {
       brand_name: "Verbysia",
       locale: product.courseId.startsWith("pl-") ? "es-ES" : "pl-PL",
@@ -489,9 +495,11 @@ function toMinor(value: string): number {
 }
 
 /** Who bought what, from the `custom_id` we set; null for payments that are not Verbysia's. */
-function buyerOf(customId: string | undefined): { userId: string; productId: string } | null {
-  const [site, userId, productId] = customId?.split(",") ?? [];
-  return site === OURS && userId && productId ? { userId, productId } : null;
+function buyerOf(
+  customId: string | undefined,
+): { userId: string; productId: string; bookOrderId: string | null } | null {
+  const [site, userId, productId, , bookOrderId = null] = customId?.split(",") ?? [];
+  return site === OURS && userId && productId ? { userId, productId, bookOrderId } : null;
 }
 
 /** A refund points "up" to the capture it gives back. */

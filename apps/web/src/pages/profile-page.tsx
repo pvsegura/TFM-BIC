@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { BillingSection } from "../components/billing-section.js";
 import { DataManagementSection } from "../components/data-management-section.js";
 import { EmailPreferencesSection } from "../components/email-preferences-section.js";
+import { MyBooksSection } from "../components/my-books-section.js";
 import { ProfileForm } from "../components/profile-form.js";
 import { useCurrentProfile } from "../hooks/use-current-profile.js";
 import { m } from "../i18n/index.js";
@@ -45,6 +46,7 @@ export function ProfilePage() {
       </h1>
       {body}
       <EmailPreferencesSection />
+      <MyBooksSection />
       <BillingSection />
       <DataManagementSection />
     </section>

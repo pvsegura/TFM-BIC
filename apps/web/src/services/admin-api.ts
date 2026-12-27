@@ -1,5 +1,7 @@
 import {
   adminAuditEntrySchema,
+  adminBookOrderSchema,
+  adminBookOrdersResponseSchema,
   adminLicenceSchema,
   adminProductSchema,
   adminPurchaseSchema,
@@ -58,6 +60,29 @@ export async function fetchAdminPurchases() {
   return z
     .object({ purchases: z.array(adminPurchaseSchema) })
     .parse(await requestJson("/admin/purchases")).purchases;
+}
+
+export async function fetchAdminBookOrders() {
+  return adminBookOrdersResponseSchema.parse(await requestJson("/admin/book-orders"));
+}
+
+/** Sends a paid order to the printer again after a failure. */
+export async function printBookOrder(orderId: string) {
+  return adminBookOrderSchema.parse(
+    await requestJson(`/admin/book-orders/${enc(orderId)}/print`, json("POST")),
+  );
+}
+
+/** Reads the order's state from the printer now. */
+export async function checkBookOrder(orderId: string) {
+  return adminBookOrderSchema.parse(
+    await requestJson(`/admin/book-orders/${enc(orderId)}/check`, json("POST")),
+  );
+}
+
+/** Asks the printer to notify this site when an order moves on. */
+export async function connectPrinter(): Promise<void> {
+  await requestJson("/admin/book-orders/connect-printer", json("POST"));
 }
 
 export async function fetchAdminSubscriptions() {

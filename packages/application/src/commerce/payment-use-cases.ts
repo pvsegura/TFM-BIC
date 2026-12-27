@@ -1,13 +1,16 @@
 import {
+  grantsOnlineAccess,
   isLicenceActive,
   needsProviderSetup,
   paymentMethodsFor,
+  shipsBooks,
   type PaymentMethod,
   type Product,
   type Subscription,
 } from "@verbysia/domain";
 
 import type { Clock } from "../ports/clock.js";
+import type { BookFulfilment } from "./book-orders.js";
 import { CommerceNotFoundError, InvalidCommerceInputError } from "./commerce-use-cases.js";
 import type {
   CheckoutConfirmation,
@@ -49,6 +52,8 @@ export interface PaymentDeps {
   appBaseUrl: string;
   /** Tells the learner about purchases and payment problems; optional (nothing is sent without it). */
   notifier?: PaymentNotifier;
+  /** Printed books: paid orders are handed to it. */
+  books?: Pick<BookFulfilment, "markPaid" | "print" | "refunded">;
 }
 
 function requireProvider(deps: PaymentDeps, method: PaymentMethod): PaymentProvider {
@@ -69,6 +74,8 @@ export class StartCheckoutUseCase {
     termsVersion: string;
     /** How the learner chose to pay; without it, the first way this product offers. */
     method?: PaymentMethod | undefined;
+    /** The saved order with the shipping address: printed books cannot be bought without one. */
+    bookOrderId?: string;
   }): Promise<{ url: string }> {
     if (this.deps.providers.length === 0) throw new PaymentsDisabledError();
     if (input.method) requireProvider(this.deps, input.method);
@@ -82,6 +89,8 @@ export class StartCheckoutUseCase {
     const method = input.method ?? methods[0];
     if (!product || !method || !methods.includes(method))
       throw new CommerceNotFoundError("Product");
+    const ships = shipsBooks(product);
+    if (ships !== (input.bookOrderId !== undefined)) throw new CommerceNotFoundError("Product");
     const provider = requireProvider(this.deps, method);
 
     const now = this.deps.clock.now();
@@ -90,9 +99,11 @@ export class StartCheckoutUseCase {
       (l) => l.courseId === product.courseId && isLicenceActive(l, now),
     );
     const premium = owned.some((l) => l.kind === "PREMIUM_MONTHLY" || l.kind === "PREMIUM_YEARLY");
+    // Printed books alone open nothing online, so they can be bought again and again.
     if (
-      owned.some((l) => l.kind === product.licenceKind) ||
-      (premium && product.billing !== "one_off")
+      grantsOnlineAccess(product) &&
+      (owned.some((l) => l.kind === product.licenceKind) ||
+        (premium && product.billing !== "one_off"))
     ) {
       throw new AlreadyOwnedError();
     }
@@ -105,8 +116,10 @@ export class StartCheckoutUseCase {
       email: input.email,
       customerRef,
       termsVersion: input.termsVersion,
-      successUrl: `${base}/zakup/sukces`,
-      cancelUrl: `${base}/cennik`,
+      bookOrderId: input.bookOrderId ?? null,
+      successUrl: `${base}/zakup/${ships ? "ksiazka" : "sukces"}`,
+      // Shared pages: they send the buyer back to their own course's price list or books.
+      cancelUrl: `${base}/zakup/${ships ? "ksiazka/anulowano" : "anulowano"}`,
     });
     if (!customerRef && session.customerRef)
       await this.deps.ledger.saveCustomerRef(input.userId, provider.name, session.customerRef, now);
@@ -223,7 +236,9 @@ export class HandlePaymentEventUseCase {
       event.kind === "ignored" ? event.type : event.kind,
       now,
     );
-    // Only after the event is recorded, so a redelivery never sends the same email twice.
+    // Only after the event is recorded, so a redelivery neither prints nor emails twice.
+    if (event.kind === "checkout_completed" && event.bookOrderId)
+      await this.deps.books?.print(event.bookOrderId);
     if (notice && this.deps.notifier) {
       await this.deps.notifier.notify(notice).catch(() => undefined);
     }
@@ -248,6 +263,7 @@ export class HandlePaymentEventUseCase {
       kind: "purchase_confirmed",
       userId: event.userId,
       productName: product.namePl,
+      delivery: product.delivery,
       amountMinor: event.amountMinor,
       currency: event.currency,
     };
@@ -304,7 +320,11 @@ export class HandlePaymentEventUseCase {
         createdAt: now,
         paidAt: now,
       }));
-    if (!(await ledger.findLicenceBySource("purchase", purchase.id))) {
+    if (shipsBooks(product)) await this.linkBookOrder(event, purchase.id, !known, now);
+    if (
+      grantsOnlineAccess(product) &&
+      !(await ledger.findLicenceBySource("purchase", purchase.id))
+    ) {
       await licences.grant({
         userId: event.userId,
         courseId: product.courseId,
@@ -321,6 +341,32 @@ export class HandlePaymentEventUseCase {
       });
     }
     return known ? null : confirmed;
+  }
+
+  /** A payment for books whose order cannot be found is never silent: an administrator sees it. */
+  private async linkBookOrder(
+    event: Extract<PaymentEvent, { kind: "checkout_completed" }>,
+    purchaseId: string,
+    firstTime: boolean,
+    now: Date,
+  ) {
+    const linked =
+      event.bookOrderId !== null &&
+      (await this.deps.books?.markPaid({
+        orderId: event.bookOrderId,
+        userId: event.userId,
+        productId: event.productId,
+        purchaseId,
+      }));
+    if (linked || !firstTime) return;
+    await this.deps.audit.record({
+      actorUserId: event.userId,
+      action: "book_order.paid_without_order",
+      targetType: "purchase",
+      targetId: purchaseId,
+      details: { bookOrderId: event.bookOrderId },
+      createdAt: now,
+    });
   }
 
   private async subscriptionChanged(
@@ -393,5 +439,6 @@ export class HandlePaymentEventUseCase {
     await ledger.markPurchaseRefunded(purchase.id, now);
     const licence = await ledger.findLicenceBySource("purchase", purchase.id);
     if (licence) await licences.revoke(licence.id, now);
+    await this.deps.books?.refunded(purchase.id);
   }
 }

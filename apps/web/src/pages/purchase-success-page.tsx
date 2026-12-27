@@ -1,4 +1,4 @@
-import type { MyAccessResponse } from "@verbysia/contracts";
+import type { MyAccessResponse, MyBooksResponse } from "@verbysia/contracts";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router";
@@ -6,27 +6,39 @@ import { useSearchParams } from "react-router";
 import { Link } from "../components/app-link.js";
 import { m } from "../i18n/index.js";
 import { ACTIVE_COURSE } from "../course/courses.js";
-import { confirmPayPalOrder, fetchMyAccess } from "../services/commerce-api.js";
+import { confirmPayPalOrder, fetchMyAccess, fetchMyBooks } from "../services/commerce-api.js";
 
 const t = m.marketing.payments;
 const POLL_MS = 2_000;
 const GIVE_UP_MS = 45_000;
 /** A licence that started this recently belongs to this purchase. */
 const RECENT_MS = 15 * 60_000;
+/** A book order is dated when the address is sent, before the payment page. */
+const RECENT_ORDER_MS = 60 * 60_000;
 
-function hasRecentLicence(data: MyAccessResponse | undefined, since: number): boolean {
-  return (data?.licences ?? []).some(
-    (l) => l.active && new Date(l.startsAt).getTime() >= since - RECENT_MS,
-  );
+function hasRecentLicence(data: MyAccessResponse, since: number): boolean {
+  return data.licences.some((l) => l.active && new Date(l.startsAt).getTime() >= since - RECENT_MS);
+}
+function hasRecentOrder(data: MyBooksResponse, since: number): boolean {
+  return data.orders.some((o) => new Date(o.createdAt).getTime() >= since - RECENT_ORDER_MS);
+}
+
+interface Purchase {
+  /** Whether the server already shows what was bought. */
+  arrived: (since: number) => Promise<boolean>;
+  ready: string;
+  slow: string;
+  next: { to: string; label: string };
+  retry: { to: string; label: string };
 }
 
 /**
  * Where the payment provider sends the buyer back. It grants nothing: it only watches the learner's
- * own access (GET /me/access) until the server — having received the provider's verified webhook —
- * shows a fresh active licence, or tells them it is still processing. An approved PayPal order is
- * not charged yet, so first it asks the server to collect it.
+ * own records until the server — having received the provider's verified webhook — shows the
+ * purchase, or tells them it is still processing. An approved PayPal order is not charged yet, so
+ * first it asks the server to collect it.
  */
-export function PurchaseSuccessPage() {
+function PurchaseReturn({ purchase }: { purchase: Purchase }) {
   const [startedAt] = useState(() => Date.now());
   const [slow, setSlow] = useState(false);
   const [params] = useSearchParams();
@@ -40,11 +52,10 @@ export function PurchaseSuccessPage() {
     refetchOnWindowFocus: false,
     retry: 1,
   });
-  const access = useQuery<MyAccessResponse>({
-    queryKey: ["me", "access", "after-purchase"],
-    queryFn: fetchMyAccess,
-    refetchInterval: (query) =>
-      slow || hasRecentLicence(query.state.data, startedAt) ? false : POLL_MS,
+  const arrival = useQuery({
+    queryKey: ["me", "after-purchase", purchase.next.to],
+    queryFn: () => purchase.arrived(startedAt),
+    refetchInterval: (query) => (slow || query.state.data ? false : POLL_MS),
   });
 
   useEffect(() => {
@@ -52,7 +63,7 @@ export function PurchaseSuccessPage() {
     return () => window.clearTimeout(timer);
   }, []);
 
-  const done = hasRecentLicence(access.data, startedAt);
+  const done = arrival.data === true;
   if (confirmation.data === "declined" && !done) {
     return (
       <section aria-labelledby="purchase-declined" className="mx-auto max-w-2xl py-12">
@@ -63,10 +74,10 @@ export function PurchaseSuccessPage() {
           {t.declinedBody}
         </p>
         <Link
-          to={ACTIVE_COURSE.pricing}
+          to={purchase.retry.to}
           className="mt-6 inline-flex rounded-full bg-accent px-5 py-3 font-display font-bold text-primary"
         >
-          {t.declinedCta}
+          {purchase.retry.label}
         </Link>
       </section>
     );
@@ -77,14 +88,45 @@ export function PurchaseSuccessPage() {
         {t.successTitle}
       </h1>
       <p role="status" className="mt-4 text-lg">
-        {done ? t.successReady : slow ? t.successSlow : t.successChecking}
+        {done ? purchase.ready : slow ? purchase.slow : t.successChecking}
       </p>
       <Link
-        to="/dashboard"
+        to={purchase.next.to}
         className="mt-6 inline-flex rounded-full bg-accent px-5 py-3 font-display font-bold text-primary"
       >
-        {t.successCta}
+        {purchase.next.label}
       </Link>
     </section>
+  );
+}
+
+/** After buying a course or Premium. */
+export function PurchaseSuccessPage() {
+  return (
+    <PurchaseReturn
+      purchase={{
+        arrived: async (since) => hasRecentLicence(await fetchMyAccess(), since),
+        ready: t.successReady,
+        slow: t.successSlow,
+        next: { to: "/dashboard", label: t.successCta },
+        retry: { to: ACTIVE_COURSE.pricing, label: t.declinedCta },
+      }}
+    />
+  );
+}
+
+/** After buying printed books or a pack. */
+export function BookPurchaseSuccessPage() {
+  const books = m.marketing.myBooks;
+  return (
+    <PurchaseReturn
+      purchase={{
+        arrived: async (since) => hasRecentOrder(await fetchMyBooks(), since),
+        ready: books.successReady,
+        slow: books.successSlow,
+        next: { to: "/profile", label: books.successCta },
+        retry: { to: ACTIVE_COURSE.books, label: books.declinedCta },
+      }}
+    />
   );
 }

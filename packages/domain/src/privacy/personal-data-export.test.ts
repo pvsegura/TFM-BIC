@@ -7,7 +7,7 @@ import {
 
 describe("personal data export format", () => {
   it("is version 3 (memory and purchases added; no media section since video generation was retired)", () => {
-    expect(PERSONAL_DATA_EXPORT_VERSION).toBe("3");
+    expect(PERSONAL_DATA_EXPORT_VERSION).toBe("4");
   });
 
   it("names the file after the product and the UTC date only — never a user id or address", () => {

@@ -61,6 +61,7 @@ function checkout(product: CheckoutRequest["product"]): CheckoutRequest {
     email: "anna@example.pl",
     customerRef: null,
     termsVersion: "regulamin-v3",
+    bookOrderId: null,
     successUrl: "https://app.example/zakup/sukces",
     cancelUrl: "https://app.example/cennik",
   };
@@ -248,8 +249,32 @@ describe("PayPal webhooks", () => {
       paymentRef: "CAP1",
       amountMinor: 14900,
       currency: "PLN",
+      bookOrderId: null,
       subscription: null,
     });
+  });
+
+  it("carries a book order from the checkout to the payment", async () => {
+    const bookOrderId = "33333333-3333-4333-8333-333333333333";
+    const { provider, sent, webhook } = paypal({
+      "POST /v2/checkout/orders": {
+        id: "ORDER1",
+        links: [{ rel: "payer-action", href: "https://www.sandbox.paypal.com/pay" }],
+      },
+    });
+    const books = fakeProduct({ id: "pl-es-books-a1", delivery: "books" });
+    await provider.createCheckout({ ...checkout(books), bookOrderId });
+    const order = sent("POST /v2/checkout/orders") as { purchase_units: { custom_id: string }[] };
+    const custom_id = order.purchase_units[0]?.custom_id ?? "";
+    expect(custom_id.length).toBeLessThanOrEqual(127);
+    expect(
+      await webhook("PAYMENT.CAPTURE.COMPLETED", {
+        id: "CAP1",
+        status: "COMPLETED",
+        custom_id,
+        amount: { currency_code: "PLN", value: "149.00" },
+      }),
+    ).toMatchObject({ kind: "checkout_completed", productId: "pl-es-books-a1", bookOrderId });
   });
 
   it("ignores payments of other sites on the same PayPal account", async () => {

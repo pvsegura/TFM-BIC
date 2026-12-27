@@ -80,7 +80,7 @@ describe("ExportPersonalDataUseCase", () => {
       { key: "first-lesson", unlockedAt: "2026-02-02T00:00:00.000Z" },
     ]);
     // Version 2 retired the media section; version 3 added memory and purchases.
-    expect(result!.exportVersion).toBe("3");
+    expect(result!.exportVersion).toBe("4");
     expect(result).not.toHaveProperty("media");
     expect(result!.communication.newsletter).toEqual({
       status: "unsubscribed",
@@ -104,6 +104,22 @@ describe("ExportPersonalDataUseCase", () => {
     ]);
     expect(result!.memory.reviews).toHaveLength(1);
     expect(result!.purchases).toEqual({
+      bookOrders: [
+        {
+          productId: "books-a1",
+          status: "shipped",
+          name: "Anna Nowak",
+          street1: "ul. Prosta 1/2",
+          street2: null,
+          city: "Warszawa",
+          postcode: "00-001",
+          country: "PL",
+          phone: "+48 500 100 200",
+          trackingId: "TRACK-1",
+          createdAt: "2026-04-03T00:00:00.000Z",
+          updatedAt: "2026-04-10T00:00:00.000Z",
+        },
+      ],
       licences: [
         {
           courseId: "es-pl",

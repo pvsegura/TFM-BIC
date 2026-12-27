@@ -28,7 +28,7 @@ beforeEach(async () => {
 
 describe("commerce repositories", () => {
   it("ships each course's catalogue: Premium and every level, all on sale", async () => {
-    const products = await repos.products.list();
+    const products = (await repos.products.list()).filter((p) => p.delivery === "digital");
 
     expect(products.map((p) => [p.courseId, p.id, p.status, p.currency])).toEqual([
       ["es-pl", "premium-monthly", "active", "PLN"],
@@ -51,6 +51,21 @@ describe("commerce repositories", () => {
     expect(products.every((p) => p.providerPriceId === null)).toBe(true);
   });
 
+  it("prepares books and a pack for every level, on sale only once an administrator says so", async () => {
+    const printed = (await repos.products.list()).filter((p) => p.delivery !== "digital");
+    expect(printed).toHaveLength(24);
+    for (const courseId of ["es-pl", "pl-es"])
+      for (const level of ["A1", "A2", "B1", "B2", "C1", "C2"])
+        expect(
+          printed
+            .filter((p) => p.courseId === courseId && p.licenceKind === `COURSE_${level}`)
+            .map((p) => [p.delivery, p.status, p.namePl.includes(level)]),
+        ).toEqual([
+          ["books", "draft", true],
+          ["pack", "draft", true],
+        ]);
+  });
+
   it("sells exactly the levels students can open: a level's product is active only once it is published", async () => {
     const products = await repos.products.list();
     for (const { id, language } of read<{ courses: { id: string; language: string }[] }>(
@@ -61,7 +76,10 @@ describe("commerce repositories", () => {
       );
       for (const level of levels) {
         const product = products.find(
-          (p) => p.courseId === id && p.licenceKind === `COURSE_${level.id.toUpperCase()}`,
+          (p) =>
+            p.delivery === "digital" &&
+            p.courseId === id &&
+            p.licenceKind === `COURSE_${level.id.toUpperCase()}`,
         );
         expect(product?.status, `${id} ${level.id}`).toBe(
           level.status === "available" ? "active" : "draft",

@@ -2,6 +2,7 @@ import {
   newMemoryCardSchedule,
   scheduleReview,
   type AdminAuditEntry,
+  type BookOrder,
   type LicenceRecord,
   type PaymentMethod,
   type Product,
@@ -9,6 +10,13 @@ import {
   type Subscription,
 } from "@verbysia/domain";
 
+import type {
+  BookFiles,
+  BookOrderRepository,
+  PrintJob,
+  PrintRequest,
+  PrintService,
+} from "../book-orders.js";
 import type { MemoryCard, MemoryCardRepository, MemoryReviewLog } from "../../memory/ports.js";
 import {
   InvalidWebhookError,
@@ -43,6 +51,7 @@ export function fakeProduct(overrides: Partial<Product> = {}): Product {
     courseId: "es-pl",
     licenceKind: "COURSE_A1",
     billing: "one_off",
+    delivery: "digital",
     status: "active",
     namePl: "Kurs hiszpańskiego A1",
     descriptionPl: "Pełny kurs A1.",
@@ -116,6 +125,54 @@ export class FakeCommerce {
     },
     listRecent: (limit) => Promise.resolve(this.auditRows.slice(-limit).reverse()),
   };
+
+  readonly bookOrderRows: BookOrder[] = [];
+  readonly bookOrders: BookOrderRepository = {
+    create: ({ createdAt, ...input }) => {
+      const order: BookOrder = {
+        id: fakeUuid(),
+        purchaseId: null,
+        status: "awaiting_payment",
+        printJobId: null,
+        trackingId: null,
+        trackingUrl: null,
+        problem: null,
+        createdAt,
+        updatedAt: createdAt,
+        ...input,
+      };
+      this.bookOrderRows.push(order);
+      return Promise.resolve({ ...order });
+    },
+    findById: (id) => this.bookOrder((o) => o.id === id),
+    findByPurchase: (id) => this.bookOrder((o) => o.purchaseId === id),
+    findByPrintJob: (id) => this.bookOrder((o) => o.printJobId === id),
+    listByUser: (userId) =>
+      Promise.resolve(
+        this.bookOrderRows.filter((o) => o.userId === userId && o.status !== "awaiting_payment"),
+      ),
+    listRecent: (limit) =>
+      Promise.resolve(
+        this.bookOrderRows.filter((o) => o.status !== "awaiting_payment").slice(0, limit),
+      ),
+    change: (id, from, changes, now) => {
+      const order = this.bookOrderRows.find((o) => o.id === id && from.includes(o.status));
+      if (!order) return Promise.resolve(null);
+      Object.assign(order, changes, { updatedAt: now });
+      return Promise.resolve({ ...order });
+    },
+    deleteUnpaidBefore: (before) => {
+      const kept = this.bookOrderRows.filter(
+        (o) => o.status !== "awaiting_payment" || o.createdAt >= before,
+      );
+      this.bookOrderRows.splice(0, this.bookOrderRows.length, ...kept);
+      return Promise.resolve();
+    },
+  };
+  private bookOrder(matches: (order: BookOrder) => boolean): Promise<BookOrder | null> {
+    const order = this.bookOrderRows.find(matches);
+    return Promise.resolve(order ? { ...order } : null);
+  }
 
   readonly users: AdminUserDirectory = {
     search: (query, limit, offset) => {
@@ -301,5 +358,63 @@ export class FakePaymentProvider implements PaymentProvider {
       return Promise.reject(new InvalidWebhookError());
     }
     return Promise.resolve(this.nextEvent);
+  }
+}
+
+/** The printer, scriptable: `refusal` is what the next job fails with, `state` what it reports. */
+export class FakePrintService implements PrintService {
+  readonly jobs: PrintRequest[] = [];
+  /** Set when the printer took the job but its answer was lost on the way. */
+  answerLost = false;
+  readonly cancelled: string[] = [];
+  readonly subscriptions: string[] = [];
+  refusal: Error | null = null;
+  cancelRefusal: Error | null = null;
+  report: Omit<PrintJob, "id"> = {
+    state: "ordered",
+    message: null,
+    trackingId: null,
+    trackingUrl: null,
+  };
+
+  createJob(request: PrintRequest) {
+    if (this.refusal) return Promise.reject(this.refusal);
+    this.jobs.push(request);
+    if (this.answerLost) return Promise.reject(new Error("The operation timed out"));
+    return Promise.resolve({ id: `job-${String(this.jobs.length)}`, ...this.report });
+  }
+  findJob(orderId: string) {
+    const at = this.jobs.findIndex((job) => job.orderId === orderId);
+    return Promise.resolve(at < 0 ? null : { id: `job-${String(at + 1)}`, ...this.report });
+  }
+  getJob(jobId: string) {
+    return Promise.resolve({ id: jobId, ...this.report });
+  }
+  cancelJob(jobId: string) {
+    if (this.cancelRefusal) return Promise.reject(this.cancelRefusal);
+    this.cancelled.push(jobId);
+    return Promise.resolve();
+  }
+  /** The body is the job's id; "bad-signature" is refused like a forged notification. */
+  jobOfWebhook(rawBody: Uint8Array) {
+    const body = String.fromCharCode(...rawBody);
+    if (body === "bad-signature") throw new InvalidWebhookError();
+    return body;
+  }
+  subscribe(webhookUrl: string) {
+    this.subscriptions.push(webhookUrl);
+    return Promise.resolve();
+  }
+}
+
+/** A storage where every file exists except the ones named in `missing`. */
+export class FakeBookFiles implements BookFiles {
+  readonly missing = new Set<string>();
+
+  exists(key: string) {
+    return Promise.resolve(!this.missing.has(key));
+  }
+  signedUrl(key: string, expiresInSeconds: number) {
+    return `https://files.example/${key}?expires=${String(expiresInSeconds)}`;
   }
 }

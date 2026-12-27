@@ -1,0 +1,96 @@
+# Libros impresos: Lulu, PDF y puesta en venta
+
+El alumno paga en verbysia.com (tarjeta o PayPal). Cuando el pago se confirma, el servidor envía el pedido a
+**Lulu**, que imprime el libro de texto y el cuaderno y los manda a su dirección. En el panel no hay que hacer nada
+salvo que un pedido falle.
+
+| Producto           | Qué incluye                                                      | Precio inicial (borrador) |
+| ------------------ | ---------------------------------------------------------------- | ------------------------- |
+| Libros de un nivel | Libro de texto y cuaderno impresos, con envío a Polonia o España | 169 PLN / 39,90 €         |
+| Pack de un nivel   | Los mismos libros, sus PDF y el curso online de ese nivel        | 289 PLN / 69,90 €         |
+
+Hay 24 productos (6 niveles, 2 cursos), todos en **borrador**: nadie los ve hasta que los actives.
+
+**Coste orientativo.** Presupuesto de la API de Lulu del 27-12-2026 para los dos libros (202 + 200 páginas): unos 16 €
+de impresión y unos 10 € de envío normal a Polonia o España, más impuestos. Compruébalo antes de fijar los precios;
+descuenta también la comisión de Stripe o PayPal.
+
+## Qué falta antes de vender
+
+1. **Datos del editor e ISBN**: los libros llevan aún «[DATOS DEL EDITOR E ISBN PENDIENTES]». Que haga falta ISBN o
+   depósito legal en tu caso está pendiente de confirmar con la agencia del ISBN o un asesor.
+2. **Licencias de las ilustraciones**: «[FUENTES Y LICENCIAS PENDIENTES]».
+3. **Condiciones de venta**: datos del vendedor, IVA y dirección de devoluciones. El texto es un borrador pendiente de
+   revisión legal.
+
+Con los datos 1 y 2 se vuelven a generar los PDF. El programa de subida rechaza los libros que aún los tengan
+pendientes.
+
+## Paso 1. Cuenta de Lulu
+
+1. Para probar sin gastar, crea una cuenta en `developers.sandbox.lulu.com`. Es distinta de la real, que está en
+   `developers.lulu.com`.
+2. En la cuenta, añade una tarjeta: Lulu cobra ahí cada libro que imprime.
+3. Copia la «client key» y el «client secret» de la API.
+
+## Paso 2. Almacén de los PDF (Cloudflare R2)
+
+1. Crea una cuenta en Cloudflare y activa R2. La capa gratuita (10 GB) sobra: los libros ocupan menos de 1 GB.
+2. Crea un bucket llamado `verbysia-books`, con jurisdicción **EU** (no se puede cambiar después). Déjalo privado.
+3. En R2 → _Manage API Tokens_, crea dos claves limitadas a ese bucket:
+   - **Object Read only**, para el servidor (Render).
+   - **Object Read & Write**, para subir los libros desde tu ordenador.
+
+Cloudflare muestra cada clave secreta una sola vez.
+
+## Paso 3. Variables en Render
+
+| Variable                          | Valor                                                     |
+| --------------------------------- | --------------------------------------------------------- |
+| `LULU_ENV`                        | `sandbox` para probar, `live` para vender                 |
+| `LULU_CLIENT_KEY`                 | la client key                                             |
+| `LULU_CLIENT_SECRET`              | el client secret                                          |
+| `LULU_CONTACT_EMAIL`              | tu email: ahí escribe Lulu si un pedido tiene un problema |
+| `BOOKS_STORAGE_ENDPOINT`          | `https://<ID de cuenta>.eu.r2.cloudflarestorage.com`      |
+| `BOOKS_STORAGE_BUCKET`            | `verbysia-books`                                          |
+| `BOOKS_STORAGE_ACCESS_KEY_ID`     | la clave de **solo lectura**                              |
+| `BOOKS_STORAGE_SECRET_ACCESS_KEY` | su clave secreta                                          |
+
+Van en grupos de cuatro: si falta una de un grupo, el servidor no arranca y dice cuál. Nunca las pegues en un chat.
+
+## Paso 4. Subir los libros
+
+Crea en la raíz del proyecto el archivo `.env.books.local` (git lo ignora) con las cuatro `BOOKS_STORAGE_…`, usando la
+clave de **lectura y escritura**. Después:
+
+```powershell
+packages\data\node_modules\.bin\tsx.cmd infrastructure\book\upload-books.mts
+```
+
+Para probar con el sandbox antes de tener los datos legales, añade `--draft`.
+
+## Paso 5. Probar
+
+1. En **Administración → Pedidos de libros**, pulsa **Conectar los avisos de Lulu** (una vez por entorno).
+2. En **Productos**, revisa el precio de unos libros, actívalos y pulsa **Crear precios en los proveedores**.
+3. Compra con una cuenta de prueba de PayPal o Stripe. El pedido debe aparecer «en la imprenta» y también en el sandbox
+   de Lulu.
+4. Para vender de verdad: `LULU_ENV=live`, las claves reales, y repite el punto 1. **No mezcles**: con los pagos en modo
+   de prueba y Lulu en `live`, los pedidos de prueba se imprimirían y te los cobrarían.
+
+## Si algo falla
+
+- **El pedido se queda en «pagado» con un problema**: la causa sale en el panel. Corrígela y pulsa **Enviar a la
+  imprenta**. No se imprime dos veces.
+- **Dirección equivocada**: solo se puede cambiar antes de imprimir. Reembolsa el pedido y pide al alumno que lo repita.
+- **Reembolso en Stripe o PayPal**: se intenta cancelar la impresión. Si ya había empezado, el panel lo avisa.
+- **Libro dañado**: reclámalo a Lulu desde tu cuenta con el número de trabajo que aparece en el pedido.
+
+## Detalles técnicos
+
+- Formato Lulu `0827X1169.BW.STD.PB.060UW444.MXX`: A4, blanco y negro, tapa blanda mate. Envío `MAIL`.
+- Archivos: `{curso}/{nivel}/{podrecznik|zeszyt}-{interior|cover|digital}.pdf`. Lulu recibe enlaces que caducan a los
+  7 días; el alumno, enlaces de 5 minutos.
+- Fuentes: [API de Lulu](https://api.lulu.com/docs/),
+  [direcciones firmadas de R2](https://developers.cloudflare.com/r2/api/s3/presigned-urls/),
+  [claves de R2](https://developers.cloudflare.com/r2/api/tokens/).

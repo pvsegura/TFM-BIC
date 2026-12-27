@@ -1,8 +1,14 @@
 import {
+  BOOK_COUNTRIES,
+  BOOK_LEVELS,
+  BOOK_ORDER_STATUSES,
+  BOOK_PARTS,
+  isPostcodeOf,
   LICENCE_KINDS,
   LICENCE_SOURCES,
   PAYMENT_METHODS,
   PRODUCT_BILLING,
+  PRODUCT_DELIVERIES,
   PRODUCT_STATUSES,
   PURCHASE_STATUSES,
   ROLES,
@@ -22,6 +28,8 @@ export const publicProductSchema = z.object({
   courseId: courseIdSchema,
   licenceKind: z.enum(LICENCE_KINDS),
   billing: z.enum(PRODUCT_BILLING),
+  /** Online access, the level's printed books, or both. */
+  delivery: z.enum(PRODUCT_DELIVERIES),
   status: z.enum(["active", "coming_soon"]),
   name: z.string(),
   description: z.string(),
@@ -63,6 +71,7 @@ export const adminProductSchema = z.object({
   courseId: courseIdSchema,
   licenceKind: z.enum(LICENCE_KINDS),
   billing: z.enum(PRODUCT_BILLING),
+  delivery: z.enum(PRODUCT_DELIVERIES),
   status: z.enum(PRODUCT_STATUSES),
   namePl: z.string(),
   descriptionPl: z.string(),
@@ -188,7 +197,7 @@ export type AdminUpdateProductRequest = z.infer<typeof adminUpdateProductRequest
 export type AdminGrantLicenceRequest = z.infer<typeof adminGrantLicenceRequestSchema>;
 
 /** The terms of sale the checkout consent refers to; bump with every published wording. */
-export const CURRENT_TERMS_VERSION = "regulamin-v3";
+export const CURRENT_TERMS_VERSION = "regulamin-v4";
 
 /**
  * POST /checkout — the product to buy; the user is always the session's. Both consents must be
@@ -206,6 +215,98 @@ export const checkoutRequestSchema = z.strictObject({
   /** How to pay; without it the server uses the first way the product offers. */
   method: z.enum(PAYMENT_METHODS).optional(),
 });
+// Printed books ------------------------------------------------------------------------------------
+
+/** One line of a postal address, as the printer accepts it (Lulu's limits). */
+const addressLine = (max: number) =>
+  z
+    .string()
+    .trim()
+    .min(1)
+    .max(max)
+    // eslint-disable-next-line no-control-regex -- control characters are exactly what is refused
+    .regex(/^[^\u0000-\u001f\u007f<>]+$/);
+export const ADDRESS_LIMITS = { name: 35, street: 30, city: 30, phone: 20 } as const;
+export const shippingAddressSchema = z
+  .strictObject({
+    name: addressLine(ADDRESS_LIMITS.name),
+    street1: addressLine(ADDRESS_LIMITS.street),
+    street2: addressLine(ADDRESS_LIMITS.street).nullable(),
+    city: addressLine(ADDRESS_LIMITS.city),
+    postcode: z.string().trim().max(10),
+    country: z.enum(BOOK_COUNTRIES),
+    phone: z
+      .string()
+      .trim()
+      .regex(/^\+?[\d\s\-./()]{8,20}$/)
+      .max(ADDRESS_LIMITS.phone),
+  })
+  .refine((address) => isPostcodeOf(address.country, address.postcode), {
+    path: ["postcode"],
+    error: "Postcode does not match the country.",
+  });
+
+/**
+ * POST /book-orders — printed books, or the pack with the online course. `startDeliveryNow` is the
+ * digital-content consent and is required only for the pack (the server checks it).
+ */
+export const bookOrderRequestSchema = z.strictObject({
+  productId: checkoutRequestSchema.shape.productId,
+  acceptTerms: z.literal(true),
+  startDeliveryNow: z.boolean(),
+  method: z.enum(PAYMENT_METHODS).optional(),
+  address: shippingAddressSchema,
+});
+
+const bookOrderFields = {
+  id: z.uuid(),
+  status: z.enum(BOOK_ORDER_STATUSES),
+  trackingId: z.string().nullable(),
+  trackingUrl: z.url().nullable(),
+  createdAt: isoTimestamp,
+  updatedAt: isoTimestamp,
+};
+const bookLevelSchema = z.object({ courseId: courseIdSchema, levelId: z.enum(BOOK_LEVELS) });
+/** GET /me/books — the learner's printed orders, and the levels whose books they may download. */
+export const myBooksResponseSchema = z.object({
+  orders: z.array(z.object({ ...bookOrderFields, productName: z.string() })),
+  downloads: z.array(bookLevelSchema),
+});
+/** POST /me/books/download */
+export const bookDownloadRequestSchema = z.strictObject({
+  ...bookLevelSchema.shape,
+  part: z.enum(BOOK_PARTS),
+});
+
+export const adminBookOrderSchema = z.object({
+  ...bookOrderFields,
+  userId: z.uuid(),
+  productId: z.string(),
+  address: z.object({
+    name: z.string(),
+    street1: z.string(),
+    street2: z.string().nullable(),
+    city: z.string(),
+    postcode: z.string(),
+    country: z.string(),
+    phone: z.string(),
+  }),
+  printJobId: z.string().nullable(),
+  problem: z.string().nullable(),
+});
+export const adminBookOrdersResponseSchema = z.object({
+  /** Whether the printer and the storage of the PDFs are configured. */
+  printingEnabled: z.boolean(),
+  orders: z.array(adminBookOrderSchema),
+});
+export const bookOrderIdParamSchema = z.strictObject({ orderId: z.uuid() });
+
+export type ShippingAddressInput = z.infer<typeof shippingAddressSchema>;
+export type BookOrderRequest = z.infer<typeof bookOrderRequestSchema>;
+export type MyBooksResponse = z.infer<typeof myBooksResponseSchema>;
+export type BookDownloadRequest = z.infer<typeof bookDownloadRequestSchema>;
+export type AdminBookOrder = z.infer<typeof adminBookOrderSchema>;
+
 /** POST /checkout/paypal/confirm — the order PayPal names in the return URL (`token`). */
 export const confirmPayPalRequestSchema = z.strictObject({
   orderId: z.string().regex(/^[A-Z0-9]{1,36}$/),

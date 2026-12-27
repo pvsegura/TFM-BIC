@@ -7,6 +7,7 @@ export const admin = {
     users: "Użytkownicy",
     products: "Produkty",
     purchases: "Zakupy",
+    books: "Zamówienia książek",
     subscriptions: "Subskrypcje",
     audit: "Dziennik zmian",
   },
@@ -94,6 +95,20 @@ export const admin = {
     "Płatności są włączone. Po zmianie ceny lub aktywacji produktu użyj „Utwórz ceny u operatorów płatności”, aby można go było sprzedawać.",
   paymentsPending:
     "Operator płatności nie jest jeszcze skonfigurowany: zakupy i subskrypcje pojawią się tu po jego uruchomieniu. Licencje można już przyznawać ręcznie.",
+  books: {
+    notConfigured:
+      "Druk nie jest jeszcze podłączony: na serwerze brakuje kluczy Lulu lub magazynu plików PDF. Do tego czasu żadna książka nie jest sprzedawana.",
+    connect: "Podłącz powiadomienia Lulu",
+    connectNote: "Kliknij raz, aby Lulu informowało nas o postępie zamówień.",
+    connected: "Podłączono: Lulu zgłosi każdą zmianę.",
+    none: "Nie ma jeszcze zamówień.",
+    print: "Wyślij do druku",
+    check: "Odśwież status",
+    job: "Zlecenie w Lulu:",
+    problem: "Problem:",
+    notNow:
+      "Tego zamówienia nie można teraz wysłać: jest już w drukarni albo właśnie jest wysyłane.",
+  },
   couponsNote:
     "Kupony i promocje zostaną dodane razem z operatorem płatności (obsługa po jego stronie).",
 } as const;

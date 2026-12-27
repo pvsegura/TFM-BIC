@@ -10,8 +10,8 @@ const SELLER_ES = "[DATOS DEL VENDEDOR PENDIENTES: nombre o empresa, dirección,
 const CONTACT_ES = "[EMAIL DE CONTACTO PENDIENTE]";
 
 export const TERMS_OF_SALE_ES: LegalDocument = {
-  version: "regulamin-v3",
-  date: "2026-12-26",
+  version: "regulamin-v4",
+  date: "2026-12-27",
   status: "draft-pending-legal-review",
   title: "Condiciones de venta de Verbysia",
   reviewNote:
@@ -34,9 +34,11 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       ],
       items: [
         "Gratis: la cuenta y, en cada curso, el material marcado como gratuito (entre otros, el reto de 7 días y las primeras lecciones del A1); en el curso de español, además, la prueba de comprensión auditiva, una lección de muestra y un extracto del libro.",
-        "Curso A1 de un curso: pago único que da acceso a todas las unidades A1 de ese curso durante el periodo indicado junto al producto (por defecto, sin fecha de fin mientras el Servicio funcione).",
+        "Un nivel (A1–C2) de un curso: pago único que da acceso a todas las unidades de ese nivel durante el periodo indicado junto al producto (por defecto, sin fecha de fin mientras el Servicio funcione).",
         "Premium de un curso: suscripción mensual o anual con acceso a todos los niveles disponibles de ese curso.",
-        "Los precios del curso de español se indican en złotys polacos y los del curso de polaco en euros; son precios finales. [SITUACIÓN DEL IVA PENDIENTE]",
+        "Libros impresos de un nivel: libro de texto y cuaderno de ejercicios, impresos por encargo y enviados a una dirección en Polonia o España. No dan acceso al curso online.",
+        "Pack de un nivel: los mismos libros impresos, su versión en PDF y el curso online de ese nivel.",
+        "Los precios del curso de español se indican en złotys polacos y los del curso de polaco en euros; son precios finales, y los de los libros y packs incluyen el envío. [SITUACIÓN DEL IVA PENDIENTE]",
       ],
     },
     {
@@ -59,9 +61,10 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       id: "orders",
       heading: "5. Pedidos y pago",
       paragraphs: [
-        "Para comprar, inicia sesión, elige un producto en la página de precios del curso, acepta estas condiciones y haz la declaración del apartado 7(2); después paga en la página del proveedor de pagos.",
+        "Para comprar, inicia sesión, elige un producto en la página de precios o en la de libros del curso, acepta estas condiciones y, si la compra incluye contenido digital, haz la declaración del apartado 7(2); después paga en la página del proveedor de pagos.",
         "Los pagos los gestionan Stripe Payments Europe Ltd. y PayPal (Europe) S.à r.l. et Cie, S.C.A. Los métodos de pago disponibles se muestran antes de pagar. El Vendedor nunca guarda los datos de tu tarjeta.",
         "El contrato se celebra cuando el proveedor confirma el pago. El acceso se concede automáticamente, normalmente en unos segundos. Te enviamos por email una confirmación, con las declaraciones que hiciste, a la dirección de tu cuenta.",
+        "Lulu Press, Inc. imprime y envía los libros por encargo nuestro. La impresión y la entrega suelen tardar de 2 a 4 semanas; los entregamos como máximo en los 30 días siguientes a la celebración del contrato. El estado del pedido y el número de seguimiento se ven en tu Perfil. Si la dirección que diste es incorrecta, escríbenos cuanto antes: una vez empezada la impresión ya no se puede cambiar.",
       ],
     },
     {
@@ -81,14 +84,16 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
         "2. En los contenidos digitales que no se suministran en un soporte material, el derecho de desistimiento no se aplica cuando el Vendedor ha empezado la ejecución con el consentimiento previo y expreso del consumidor, después de informarle de que perdería el derecho de desistimiento y de que él lo aceptara, y el Vendedor le ha enviado una confirmación. Das este consentimiento marcando la casilla antes de ir al pago; la confirmación llega por email.",
         "3. El desistimiento de la suscripción Premium como servicio digital, incluida una posible liquidación proporcional, está pendiente de revisión legal. [PENDIENTE DE REVISIÓN]",
         "4. Tras un desistimiento válido te devolvemos el pago sin demora y, como máximo, en 14 días, por el mismo medio de pago, y termina el acceso al material de pago.",
+        "5. Un consumidor puede devolver los libros impresos, sin indicar el motivo, en los 14 días siguientes a recibirlos; si los libros de un pedido llegan por separado, desde que recibe el último. Tras enviar la declaración, debe devolverlos en 14 días a: [DIRECCIÓN DE DEVOLUCIONES PENDIENTE]. El consumidor paga el envío de devolución. Devolvemos el precio, incluido el coste de la entrega ordinaria más barata; podemos esperar a recibir los libros o la prueba de que se han enviado.",
+        "6. En un pack, el consentimiento del punto 2 afecta solo al contenido digital; la parte impresa se puede devolver según el punto 5. La forma de calcular el precio de la parte devuelta está pendiente de revisión legal. [PENDIENTE DE REVISIÓN]",
       ],
     },
     {
       id: "complaints",
       heading: "8. Reclamaciones",
       paragraphs: [
-        `El Vendedor responde de que el contenido digital sea conforme con el contrato. Si algo no funciona o no coincide con su descripción, escribe a ${CONTACT_ES} describiendo el problema e indicando el email de tu cuenta.`,
-        "Respondemos a las reclamaciones en un plazo de 14 días. Si el contenido no es conforme, el consumidor puede pedir que se ponga en conformidad y, cuando la ley lo prevea, una reducción del precio o la resolución del contrato.",
+        `El Vendedor responde de que el contenido digital y los libros sean conformes con el contrato. Si algo no funciona, no coincide con su descripción, o un libro llega dañado o defectuoso o no llega, escribe a ${CONTACT_ES} describiendo el problema e indicando el email de tu cuenta.`,
+        "Respondemos a las reclamaciones en un plazo de 14 días. Si el contenido no es conforme, el consumidor puede pedir que se ponga en conformidad y, cuando la ley lo prevea, una reducción del precio o la resolución del contrato. Un libro defectuoso o dañado lo sustituimos a nuestro cargo.",
       ],
     },
     {
@@ -126,8 +131,8 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       paragraphs: [
         "(solo debes cumplimentar y enviar este formulario si deseas desistir del contrato)",
         `A la atención de: ${SELLER_ES}, ${CONTACT_ES}`,
-        "Por la presente le comunico/comunicamos(*) que desisto/desistimos(*) de mi/nuestro(*) contrato de suministro del siguiente contenido digital / servicio digital(*): …",
-        "Fecha del contrato: … · Nombre del consumidor o consumidores: … · Email de la cuenta: … · Fecha: …",
+        "Por la presente le comunico/comunicamos(*) que desisto/desistimos(*) de mi/nuestro(*) contrato de venta de los siguientes bienes / de suministro del siguiente contenido digital / servicio digital(*): …",
+        "Fecha del contrato / de recepción(*): … · Nombre del consumidor o consumidores: … · Email de la cuenta: … · Fecha: …",
         "(*) Táchese lo que no proceda.",
       ],
     },

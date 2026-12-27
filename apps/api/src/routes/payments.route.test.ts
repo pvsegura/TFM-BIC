@@ -125,7 +125,7 @@ describe("checkout", () => {
       payload: { productId: "course-a1", acceptTerms: true, startDeliveryNow: true },
     });
 
-    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v3");
+    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v4");
   });
 
   it("refuses anonymous callers, other origins and products already owned", async () => {
@@ -229,6 +229,7 @@ describe("paying with PayPal", () => {
       paymentRef: "CAP1",
       amountMinor: 14900,
       currency: "PLN",
+      bookOrderId: null,
       subscription: null,
     };
     const send = (url: string) =>
@@ -283,6 +284,7 @@ describe("Stripe webhook", () => {
       paymentRef: "pi_1",
       amountMinor: 14900,
       currency: "PLN",
+      bookOrderId: null,
       subscription: null,
     };
 
@@ -307,6 +309,7 @@ describe("Stripe webhook", () => {
       paymentRef: "cs_2",
       amountMinor: 4900,
       currency: "PLN",
+      bookOrderId: null,
       subscription: {
         ref: "sub_1",
         status: "active",
@@ -355,6 +358,7 @@ describe("Stripe webhook", () => {
       paymentRef: "pi_3",
       amountMinor: 14900,
       currency: "PLN",
+      bookOrderId: null,
       subscription: null,
     };
     await webhook(built);

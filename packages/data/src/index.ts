@@ -183,6 +183,8 @@ export {
 export { createMemoryDb, type MemoryDb, type MemoryDbHandle } from "./memory/db/client.js";
 export { DrizzleMemoryCardRepository } from "./memory/memory-card.repository.js";
 export { createPaymentLedger } from "./commerce/payment-ledger.repository.js";
+export { LULU_LIMITS, LuluPrintService, type LuluSettings } from "./commerce/lulu-print-service.js";
 export { PayPalPaymentProvider } from "./commerce/paypal-payment-provider.js";
+export { S3BookFiles, type BookStorageSettings } from "./commerce/s3-book-files.js";
 export { StripePaymentProvider } from "./commerce/stripe-payment-provider.js";
 export { FileBookIndexRepository } from "./content/file-book-index.repository.js";

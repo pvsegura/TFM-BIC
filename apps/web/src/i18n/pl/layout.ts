@@ -8,7 +8,7 @@ export const layout = {
     { to: "/wyzwanie-7-dni", label: "Wyzwanie 7 dni" },
     { to: "/kurs-a1", label: "Kurs A1" },
     { to: "/metoda-puente", label: "Metoda PUENTE" },
-    { to: "/ksiazka", label: "Książka" },
+    { to: "/ksiazka", label: "Książki" },
     { to: "/poradnik", label: "Poradnik" },
     { to: "/blog", label: "Blog" },
     { to: "/cennik", label: "Cennik" },
@@ -44,7 +44,7 @@ export const layout = {
       links: [
         { to: "/metoda-puente", label: "Metoda PUENTE" },
         { to: "/kurs-a1", label: "Kurs hiszpańskiego A1" },
-        { to: "/ksiazka", label: "Książka" },
+        { to: "/ksiazka", label: "Książki drukowane i PDF" },
         { to: "/wyzwanie-7-dni", label: "Darmowe wyzwanie 7 dni" },
         { to: "/test-sluchu", label: "Test słuchu" },
         { to: "/cennik", label: "Cennik" },

@@ -2,6 +2,7 @@ import {
   AccessPolicy,
   type CourseOfLanguage,
   AdminCommerceUseCases,
+  BookFulfilment,
   CancelSubscriptionsUseCase,
   ConfirmCheckoutUseCase,
   GetMemorySessionUseCase,
@@ -9,16 +10,21 @@ import {
   GetMyAccessUseCase,
   HandlePaymentEventUseCase,
   ListPublicProductsUseCase,
+  MyBooksUseCases,
   OpenBillingPortalUseCase,
   ReviewMemoryCardUseCase,
+  StartBookOrderUseCase,
   StartCheckoutUseCase,
   SyncProductsWithProviderUseCase,
+  type BookFiles,
+  type BookShopDeps,
   type Clock,
   type MemoryCardRepository,
   type PaymentDeps,
   type PaymentLedger,
   type PaymentNotifier,
   type PaymentProvider,
+  type PrintService,
 } from "@verbysia/application";
 import type { AppEnv } from "@verbysia/config";
 import {
@@ -27,7 +33,9 @@ import {
   createMemoryDb,
   createPaymentLedger,
   DrizzleMemoryCardRepository,
+  LuluPrintService,
   PayPalPaymentProvider,
+  S3BookFiles,
   StripePaymentProvider,
   SystemClock,
   type CommerceDb,
@@ -44,6 +52,10 @@ export interface CommerceDependencies {
   paymentLedger: PaymentLedger;
   /** Stripe and/or PayPal, whichever is configured; empty: checkout is disabled and the price list says so. */
   paymentProviders: readonly PaymentProvider[];
+  /** Lulu; null = books cannot be printed, so none is for sale. */
+  printer: PrintService | null;
+  /** Where the books' PDFs are; null = no printing and no downloads. */
+  bookFiles: BookFiles | null;
   clock: Clock;
   close: () => Promise<void>;
 }
@@ -52,13 +64,20 @@ export function buildCommerceDependencies(
   commerceDb: CommerceDb,
   memoryDb: MemoryDb,
   close: () => Promise<void>,
-  options: { clock?: Clock; paymentProviders?: readonly PaymentProvider[] } = {},
+  options: {
+    clock?: Clock;
+    paymentProviders?: readonly PaymentProvider[];
+    printer?: PrintService | null;
+    bookFiles?: BookFiles | null;
+  } = {},
 ): CommerceDependencies {
   return {
     repositories: createCommerceRepositories(commerceDb),
     memoryCards: new DrizzleMemoryCardRepository(memoryDb),
     paymentLedger: createPaymentLedger(commerceDb),
     paymentProviders: options.paymentProviders ?? [],
+    printer: options.printer ?? null,
+    bookFiles: options.bookFiles ?? null,
     clock: options.clock ?? new SystemClock(),
     close,
   };
@@ -83,6 +102,27 @@ export function createCommerceDependencies(env: AppEnv, databaseUrl: string): Co
       }),
     );
   }
+  const printer =
+    env.LULU_ENV && env.LULU_CLIENT_KEY && env.LULU_CLIENT_SECRET && env.LULU_CONTACT_EMAIL
+      ? new LuluPrintService({
+          environment: env.LULU_ENV,
+          clientKey: env.LULU_CLIENT_KEY,
+          clientSecret: env.LULU_CLIENT_SECRET,
+          contactEmail: env.LULU_CONTACT_EMAIL,
+        })
+      : null;
+  const bookFiles =
+    env.BOOKS_STORAGE_ENDPOINT &&
+    env.BOOKS_STORAGE_BUCKET &&
+    env.BOOKS_STORAGE_ACCESS_KEY_ID &&
+    env.BOOKS_STORAGE_SECRET_ACCESS_KEY
+      ? new S3BookFiles({
+          endpoint: env.BOOKS_STORAGE_ENDPOINT,
+          bucket: env.BOOKS_STORAGE_BUCKET,
+          accessKeyId: env.BOOKS_STORAGE_ACCESS_KEY_ID,
+          secretAccessKey: env.BOOKS_STORAGE_SECRET_ACCESS_KEY,
+        })
+      : null;
   return buildCommerceDependencies(
     commerce.db,
     memory.db,
@@ -90,7 +130,7 @@ export function createCommerceDependencies(env: AppEnv, databaseUrl: string): Co
       await commerce.close();
       await memory.close();
     },
-    { paymentProviders },
+    { paymentProviders, printer, bookFiles },
   );
 }
 
@@ -118,6 +158,17 @@ export function createCommerceUseCases(
     accessPolicy,
     clock,
   ] as const;
+  const shop: BookShopDeps = {
+    printer: deps.printer,
+    files: deps.bookFiles,
+    orders: repos.bookOrders,
+    products: repos.products,
+    audit: repos.audit,
+    clock,
+    ...(notifier ? { notifier } : {}),
+  };
+  const books = new BookFulfilment(shop);
+  const printingEnabled = deps.printer !== null && deps.bookFiles !== null;
   const payments: PaymentDeps = {
     providers: deps.paymentProviders,
     ledger: deps.paymentLedger,
@@ -126,8 +177,10 @@ export function createCommerceUseCases(
     audit: repos.audit,
     clock,
     appBaseUrl: env.APP_BASE_URL ?? "http://localhost:5173",
+    books,
     ...(notifier ? { notifier } : {}),
   };
+  const startCheckout = new StartCheckoutUseCase(payments);
   return {
     clock,
     accessPolicy,
@@ -135,10 +188,20 @@ export function createCommerceUseCases(
     listPublicProducts: new ListPublicProductsUseCase(
       repos.products,
       deps.paymentProviders.map((p) => p.name),
+      printingEnabled,
+    ),
+    printingEnabled,
+    books,
+    startBookOrder: new StartBookOrderUseCase(shop, startCheckout),
+    myBooks: new MyBooksUseCases(
+      shop,
+      books,
+      accessPolicy,
+      (content.courses ?? []).map((course) => course.id),
     ),
     getMyAccess: new GetMyAccessUseCase(repos.licences, clock),
     admin: new AdminCommerceUseCases({ ...repos, clock }),
-    startCheckout: new StartCheckoutUseCase(payments),
+    startCheckout,
     confirmCheckout: new ConfirmCheckoutUseCase(payments),
     cancelSubscriptions: new CancelSubscriptionsUseCase(repos.subscriptions, deps.paymentProviders),
     openBillingPortal: new OpenBillingPortalUseCase(payments),

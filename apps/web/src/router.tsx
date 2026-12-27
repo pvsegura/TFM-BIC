@@ -4,7 +4,7 @@ import { Navigate, type RouteObject } from "react-router";
 import { ProtectedRoute } from "./components/protected-route.js";
 import { RouteErrorFallback } from "./components/route-error-fallback.js";
 import { StudyBase } from "./components/study-base.js";
-import { COURSES } from "./course/courses.js";
+import { ACTIVE_COURSE, COURSES } from "./course/courses.js";
 import { AdminRoute } from "./components/admin-route.js";
 import { TeacherRoute } from "./components/teacher-route.js";
 import { RootLayout } from "./layouts/root-layout.js";
@@ -133,6 +133,13 @@ const MARKETING_ROUTES: RouteObject[] = [
     lazy: () =>
       import("./pages/public/pricing-page.js").then(({ PricingPage }) => ({
         Component: PricingPage,
+      })),
+  },
+  {
+    path: "es/libros",
+    lazy: () =>
+      import("./pages/public/book-page.js").then(({ BookPage }) => ({
+        Component: BookPage,
       })),
   },
   {
@@ -356,6 +363,17 @@ const APP_ROUTES: RouteObject[] = [
         Component: PurchaseSuccessPage,
       })),
   },
+  // The same for printed books: it watches /me/books.
+  {
+    path: "zakup/ksiazka",
+    lazy: () =>
+      import("./pages/purchase-success-page.js").then(({ BookPurchaseSuccessPage }) => ({
+        Component: BookPurchaseSuccessPage,
+      })),
+  },
+  // A buyer who leaves the payment page returns to their own course's price list or books.
+  { path: "zakup/anulowano", element: <Navigate to={ACTIVE_COURSE.pricing} replace /> },
+  { path: "zakup/ksiazka/anulowano", element: <Navigate to={ACTIVE_COURSE.books} replace /> },
   { path: "settings", element: <Navigate to="/profile" replace /> },
 ];
 

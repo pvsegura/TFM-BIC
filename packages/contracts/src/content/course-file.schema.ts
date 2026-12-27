@@ -26,6 +26,8 @@ export const courseEntrySchema = z
     studyBase: z.string().regex(/^(\/[a-z0-9-]{1,20}){1,3}$/),
     /** The course's price list (its own page, in its learners' language). */
     pricing: z.string().startsWith("/").max(100),
+    /** The course's printed books: what they are and where to buy them. */
+    books: z.string().startsWith("/").max(100),
     /**
      * First path segments of pages that belong to this course without carrying its prefix (the
      * root course's marketing pages, e.g. "kurs-a1"): they always show this course.

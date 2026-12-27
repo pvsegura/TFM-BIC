@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_PL: LegalDocument = {
-  version: "privacy-policy-v4",
-  date: "2026-12-26",
+  version: "privacy-policy-v5",
+  date: "2026-12-27",
   status: "draft-pending-legal-review",
   title: "Polityka prywatności",
   reviewNote:
@@ -30,6 +30,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
         "Profil, jeśli go uzupełnisz: imię, nazwisko, pseudonim i wybrany awatar; a także, zapisywany automatycznie, kurs, z którego ostatnio korzystałeś(-aś).",
         "Aktywność w nauce: rozpoczęte i ukończone lekcje, każda przesłana odpowiedź w ćwiczeniach i to, czy była poprawna, punkty i osiągnięcia, zapisane słówka i ich status, postępy w fonetyce oraz zlecenia wygenerowania filmów.",
         "Zakupy: kupiony produkt, kwota, waluta i data, identyfikatory płatności, klienta i subskrypcji u operatora płatności, status i data odnowienia subskrypcji oraz dostęp (licencje), który dają — każda licencja dotyczy jednego kursu. Dane kart nigdy do nas nie trafiają — obsługuje je operator płatności.",
+        "Książki drukowane: jeśli je zamówisz — imię i nazwisko odbiorcy, adres dostawy i telefon oraz status zamówienia i numer przesyłki. Nieopłacone zamówienie jest usuwane po około tygodniu, przy składaniu kolejnego zamówienia w serwisie.",
         "Trener pamięci: powtarzane słówka, ocena, jak dobrze je pamiętasz, i termin kolejnej powtórki.",
         "Ustawienia e-maili: czy zapisałeś(-aś) się do newslettera, którą wersję treści zgody zaakceptowałeś(-aś) oraz kiedy się zapisałeś(-aś), potwierdziłeś(-aś) lub wypisałeś(-aś).",
         "Bezpieczeństwo: sesje logowania oraz jednorazowe linki do potwierdzenia adresu e-mail i zmiany hasła, przechowywane wyłącznie jako skróty.",
@@ -77,6 +78,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       paragraphs: [],
       items: [
         "Płatności: płatności obsługuje Stripe (Stripe Payments Europe Ltd.). Przy zakupie otrzymuje od nas Twój adres e-mail i identyfikator konta, a dane płatnicze zbiera bezpośrednio na swojej stronie. Jeśli wybierzesz PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), otrzymuje on od nas identyfikator Twojego konta i nazwę produktu, a płacisz na jego stronie; przy subskrypcjach przechowujemy identyfikator, który PayPal nadał Twojemu kontu PayPal.",
+        "Książki drukowane: drukuje je i wysyła Lulu Press, Inc. (Stany Zjednoczone). Otrzymuje imię i nazwisko odbiorcy, adres dostawy i telefon i przekazuje je przewoźnikowi; nie otrzymuje adresu e-mail Twojego konta. Pliki PDF książek są udostępniane z magazynu Cloudflare, który przy pobieraniu otrzymuje Twój adres IP. [Zabezpieczenia przekazywania danych wymagają weryfikacji prawnej.]",
         "E-mail: gdy włączony jest dostawca wysyłki wiadomości (Resend), otrzymuje Twój adres e-mail i treść wysyłanych do Ciebie wiadomości.",
         "Wymowa (audio): jeśli operator ją włączy, tekst słówka lub przykładu jest wysyłany do Gemini API (Google) w celu wygenerowania nagrania. Nie wysyłamy nic o Tobie — ani imienia, ani adresu e-mail, ani identyfikatora konta. Domyślnie wyłączone.",
         "Asystent AI: jeśli operator go włączy, wiadomości, które piszesz do asystenta, i krótkie podsumowanie Twoich postępów (bez imienia, adresu e-mail i identyfikatora konta) są wysyłane do Gemini API (Google) w celu przygotowania odpowiedzi. Aplikacja nie zapisuje rozmowy.",
@@ -114,7 +116,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       id: "changes",
       heading: "Zmiany polityki",
       paragraphs: [
-        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v4.",
+        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v5.",
       ],
     },
   ],

@@ -7,7 +7,7 @@ Fecha: 2026-12-07 · Dominio: https://www.verbysia.com
 | Mercado                 | Público                                                            | Producto                                                                        | Idioma de las páginas | URLs                                              |
 | ----------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------- | --------------------- | ------------------------------------------------- |
 | **Polonia** (principal) | Polacos que aprenden español (también polacos que viven en España) | Hiszpański dla Polaków — curso principal, de pago                               | Polaco                | slugs polacos en la raíz (`/kurs-a1`, `/cennik`…) |
-| **España**              | Hispanohablantes que aprenden polaco                               | Polaco para hispanohablantes — A1–B2 completos, parte gratuita y planes de pago | Español               | bajo `/es/` (`/es/curso-de-polaco`)               |
+| **España**              | Hispanohablantes que aprenden polaco                               | Polaco para hispanohablantes — A1–C2 completos, parte gratuita y planes de pago | Español               | bajo `/es/` (`/es/curso-de-polaco`)               |
 
 Son **productos distintos**, no traducciones: las páginas de un mercado **no** son alternativas `hreflang` de las del
 otro. Si algún día se traduce una página (p. ej. el método PUENTE en español), se declara en `alternates` de
@@ -81,7 +81,7 @@ otro. Si algún día se traduce una página (p. ej. el método PUENTE en españo
 GEO = que los asistentes de IA (ChatGPT, Perplexity, Gemini, Copilot…) encuentren, entiendan y citen la web.
 
 - **Datos desfasados corregidos** en `/es/curso-de-polaco`, el selector de cursos y los precios: decían «todo gratis» y «A2/B1 en
-  preparación»; el curso de polaco tiene A1–B2 publicados. Es lo que una IA habría repetido.
+  preparación»; el curso de polaco tiene A1–C2 publicados. Es lo que una IA habría repetido.
 - **`FAQPage` en el HTML servido** de las guías, las dos páginas de preguntas y la landing de polaco (antes lo añadía sólo el
   JavaScript). Google ya casi no muestra ese resultado enriquecido; sirve para que otros lectores separen pregunta y respuesta.
 - **`/llms.txt`**, generado de la misma lista que el sitemap. Es un estándar propuesto: coste nulo, efecto no demostrado.

@@ -2,10 +2,12 @@ import {
   isLicenceActive,
   isValidCourseId,
   paymentMethodsFor,
+  shipsBooks,
   type LicenceKind,
   type LicenceRecord,
   type PaymentMethod,
   type Product,
+  type ProductDelivery,
   type Purchase,
   type Subscription,
 } from "@verbysia/domain";
@@ -41,6 +43,7 @@ export interface PublicProductView {
   courseId: string;
   licenceKind: LicenceKind;
   billing: Product["billing"];
+  delivery: ProductDelivery;
   status: "active" | "coming_soon";
   name: string;
   description: string;
@@ -52,24 +55,38 @@ export interface PublicProductView {
   paymentMethods: PaymentMethod[];
 }
 
-/** The public price list: active products and drafts as "coming soon"; archived ones hidden. */
+/**
+ * The public price list: active products and drafts as "coming soon"; archived ones hidden, and
+ * books still in preparation too.
+ */
 export class ListPublicProductsUseCase {
   constructor(
     private readonly products: ProductRepository,
     /** The configured payment providers; none = nothing is purchasable. */
     private readonly paymentMethods: readonly PaymentMethod[] = ["stripe"],
+    /** Whether books can be printed and posted right now. */
+    private readonly printing = false,
   ) {}
 
   async execute(): Promise<PublicProductView[]> {
     const all = await this.products.list();
     return all
-      .filter((product) => product.status !== "archived")
-      .map((product) => ({ product, methods: paymentMethodsFor(product, this.paymentMethods) }))
+      .filter((product) =>
+        shipsBooks(product) ? product.status === "active" : product.status !== "archived",
+      )
+      .map((product) => ({
+        product,
+        methods:
+          shipsBooks(product) && !this.printing
+            ? []
+            : paymentMethodsFor(product, this.paymentMethods),
+      }))
       .map(({ product, methods }) => ({
         id: product.id,
         courseId: product.courseId,
         licenceKind: product.licenceKind,
         billing: product.billing,
+        delivery: product.delivery,
         status: product.status === "active" ? "active" : "coming_soon",
         name: product.namePl,
         description: product.descriptionPl,

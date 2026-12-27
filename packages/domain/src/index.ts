@@ -660,6 +660,26 @@ export {
   type ContentAccessLevel,
 } from "./content/content-access.js";
 export {
+  BOOK_COUNTRIES,
+  BOOK_LEVELS,
+  BOOK_ORDER_STATUSES,
+  BOOK_PARTS,
+  bookFileKey,
+  grantsOnlineAccess,
+  isPostcodeOf,
+  levelOfLicence,
+  PRODUCT_DELIVERIES,
+  shipsBooks,
+  type BookCountry,
+  type BookFileKind,
+  type BookLevel,
+  type BookOrder,
+  type BookOrderStatus,
+  type BookPart,
+  type ProductDelivery,
+  type ShippingAddress,
+} from "./commerce/book-order.js";
+export {
   LICENCE_SOURCES,
   needsProviderSetup,
   PAYMENT_METHODS,

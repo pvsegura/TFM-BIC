@@ -1,4 +1,4 @@
-# Personal-data export format (version 3)
+# Personal-data export format (version 4)
 
 Status: ACCEPTED (M15, [ADR-026](../adr/adr-026-privacy-data-management.md)). Not legal advice — see the
 [disclaimer](README.md).
@@ -13,7 +13,7 @@ All timestamps are ISO 8601 UTC strings. Arrays are ordered oldest first.
 
 ```jsonc
 {
-  "exportVersion": "3",
+  "exportVersion": "4",
   "generatedAt": "2026-09-26T10:00:00.000Z",
   "account": { "userId", "email", "role", "emailVerified", "createdAt", "updatedAt" },
   "profile": { "firstName", "lastName", "nickname", "avatarId", "courseId", "createdAt", "updatedAt" } | null,
@@ -39,6 +39,7 @@ All timestamps are ISO 8601 UTC strings. Arrays are ordered oldest first.
   "purchases": {
     "licences": [{ "courseId", "kind", "source", "startsAt", "endsAt", "revokedAt", "note", "createdAt" }],
     "purchases": [{ "productId", "status", "amountMinor", "currency", "provider", "createdAt", "paidAt", "refundedAt" }],
+    "bookOrders": [{ "productId", "status", "name", "street1", "street2", "city", "postcode", "country", "phone", "trackingId", "createdAt", "updatedAt" }],
     "subscriptions": [{ "productId", "status", "currentPeriodEnd", "cancelAtPeriodEnd", "provider", "createdAt", "updatedAt" }]
   },
   "teaching": {
@@ -56,8 +57,9 @@ All timestamps are ISO 8601 UTC strings. Arrays are ordered oldest first.
 | 1       | M15: the first format.                                                                                                       |
 | 2       | 2026-10-21: the `media` section (`videoGenerationJobs`) removed with M11's on-demand video generation; its table is dropped. |
 | 3       | 2026-12-16: `memory` (memory-trainer cards and answers) and `purchases` (licences, purchases, subscriptions) added.          |
+| 4       | 2026-12-27: `purchases.bookOrders` (printed books and their delivery address) added.                                         |
 
-A client must refuse any version it does not understand rather than guess (the web client accepts version 3 only).
+A client must refuse any version it does not understand rather than guess (the web client accepts version 4 only).
 
 ## Deliberately excluded (and listed in `notIncluded`)
 

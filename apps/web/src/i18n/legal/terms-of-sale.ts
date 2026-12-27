@@ -4,6 +4,10 @@
  * course, Premium subscriptions through Stripe or PayPal, server-side licences) and leaves the seller's
  * identity as an explicit placeholder rather than inventing it. Polish is the binding version.
  *
+ * Goods (printed books): the 14 days run from the day the consumer receives them, the refund covers
+ * the cheapest standard delivery, and the consumer pays for the return when told so beforehand —
+ * Directive 2011/83/EU, arts. 9, 13 and 14 (https://eur-lex.europa.eu/eli/dir/2011/83/oj).
+ *
  * Versioning: the id must match `CURRENT_TERMS_VERSION` in @verbysia/contracts, which the
  * checkout records with each payment. A new wording gets a new id; an id is never rewritten.
  */
@@ -15,8 +19,8 @@ const CONTACT_PL = "[ADRES E-MAIL DO UZUPEŁNIENIA]";
 const CONTACT_EN = "[CONTACT EMAIL TO BE ADDED]";
 
 export const TERMS_OF_SALE_PL: LegalDocument = {
-  version: "regulamin-v3",
-  date: "2026-12-26",
+  version: "regulamin-v4",
+  date: "2026-12-27",
   status: "draft-pending-legal-review",
   title: "Regulamin serwisu Verbysia",
   reviewNote:
@@ -46,9 +50,11 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       ],
       items: [
         "Bezpłatnie: Konto oraz w każdym kursie część materiałów oznaczonych jako bezpłatne (m.in. wyzwanie 7 dni i pierwsze lekcje A1), a w kursie hiszpańskiego także test słuchu, przykładowa lekcja i fragment książki.",
-        "Kurs A1 danego kursu — jednorazowa opłata, dostęp do wszystkich jednostek A1 tego kursu przez czas wskazany przy produkcie (domyślnie bezterminowo, dopóki Serwis działa).",
+        "Kurs jednego poziomu (A1–C2) danego kursu — jednorazowa opłata, dostęp do wszystkich jednostek tego poziomu przez czas wskazany przy produkcie (domyślnie bezterminowo, dopóki Serwis działa).",
         "Premium danego kursu — subskrypcja miesięczna lub roczna, dająca dostęp do wszystkich dostępnych poziomów tego kursu.",
-        "Ceny kursu hiszpańskiego są podane w złotych polskich, a ceny kursu polskiego w euro; są to ceny końcowe. [STATUS VAT DO UZUPEŁNIENIA]",
+        "Książki drukowane jednego poziomu — podręcznik i zeszyt ćwiczeń, drukowane na zamówienie i wysyłane na adres w Polsce lub w Hiszpanii. Nie dają dostępu do kursu online.",
+        "Pakiet jednego poziomu — te same książki drukowane, ich wersja PDF i kurs online tego poziomu.",
+        "Ceny kursu hiszpańskiego są podane w złotych polskich, a ceny kursu polskiego w euro; są to ceny końcowe, a ceny książek i pakietów zawierają wysyłkę. [STATUS VAT DO UZUPEŁNIENIA]",
       ],
     },
     {
@@ -71,9 +77,10 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       id: "orders",
       heading: "§5. Zamówienia i płatności",
       paragraphs: [
-        "Aby kupić produkt, należy zalogować się, wybrać produkt w Cenniku, zaakceptować Regulamin i złożyć oświadczenie z §7 ust. 2, a następnie zapłacić na stronie operatora płatności.",
+        "Aby kupić produkt, należy zalogować się, wybrać produkt w Cenniku lub na stronie Książki, zaakceptować Regulamin i — jeśli zakup obejmuje treści cyfrowe — złożyć oświadczenie z §7 ust. 2, a następnie zapłacić na stronie operatora płatności.",
         "Płatności obsługują Stripe Payments Europe Ltd. oraz PayPal (Europe) S.à r.l. et Cie, S.C.A. Dostępne metody płatności są wyświetlane przed zapłatą. Sprzedawca nie przechowuje danych kart płatniczych.",
         "Umowa zostaje zawarta z chwilą potwierdzenia płatności przez operatora. Dostęp jest przyznawany automatycznie, zwykle w ciągu kilku sekund. Potwierdzenie zawarcia umowy, wraz z treścią złożonych oświadczeń, wysyłamy na adres e-mail przypisany do Konta.",
+        "Książki drukuje i wysyła na nasze zlecenie Lulu Press, Inc. Druk i dostawa trwają zwykle od 2 do 4 tygodni; dostarczamy je najpóźniej w ciągu 30 dni od zawarcia umowy. Status zamówienia i numer przesyłki są widoczne w Profilu. Jeśli podany adres jest błędny, napisz do nas jak najszybciej — po rozpoczęciu druku nie można go już zmienić.",
       ],
     },
     {
@@ -93,14 +100,16 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
         "2. W przypadku treści cyfrowych niedostarczanych na nośniku materialnym prawo odstąpienia nie przysługuje, jeżeli Sprzedawca rozpoczął świadczenie za wyraźną i uprzednią zgodą Konsumenta, który został poinformowany przed rozpoczęciem świadczenia, że po jego spełnieniu utraci prawo odstąpienia, przyjął to do wiadomości, a Sprzedawca przekazał mu potwierdzenie. Zgodę tę składasz, zaznaczając odpowiednie pole przed przejściem do płatności; potwierdzenie otrzymujesz e-mailem.",
         "3. Zasady odstąpienia od subskrypcji Premium jako usługi cyfrowej, w tym ewentualne proporcjonalne rozliczenie, wymagają weryfikacji prawnej. [DO WERYFIKACJI]",
         "4. W razie skutecznego odstąpienia zwracamy płatność niezwłocznie, nie później niż w terminie 14 dni, tą samą metodą płatności, a dostęp do płatnych treści wygasa.",
+        "5. Książki drukowane Konsument może zwrócić bez podawania przyczyny w ciągu 14 dni od dnia ich otrzymania; jeżeli książki z jednego zamówienia przychodzą osobno — od otrzymania ostatniej z nich. Po złożeniu oświadczenia należy je odesłać w ciągu 14 dni na adres: [ADRES DO ZWROTÓW DO UZUPEŁNIENIA]. Koszt odesłania ponosi Konsument. Zwracamy cenę wraz z kosztem najtańszej zwykłej dostawy; możemy wstrzymać się ze zwrotem do otrzymania książek lub dowodu ich odesłania.",
+        "6. W przypadku Pakietu zgoda z ust. 2 dotyczy wyłącznie treści cyfrowych; część drukowaną można zwrócić na zasadach z ust. 5. Sposób obliczenia ceny zwracanej części wymaga weryfikacji prawnej. [DO WERYFIKACJI]",
       ],
     },
     {
       id: "complaints",
       heading: "§8. Reklamacje",
       paragraphs: [
-        `Sprzedawca odpowiada za zgodność treści cyfrowych z umową. Jeśli coś nie działa lub materiały nie odpowiadają opisowi, napisz na ${CONTACT_PL}, opisując problem i podając adres e-mail Konta.`,
-        "Odpowiadamy na reklamacje w ciągu 14 dni. W razie braku zgodności z umową Konsument może żądać doprowadzenia treści do zgodności z umową, a w przypadkach przewidzianych przepisami — obniżenia ceny lub odstąpienia od umowy.",
+        `Sprzedawca odpowiada za zgodność treści cyfrowych i książek z umową. Jeśli coś nie działa, materiały nie odpowiadają opisowi albo książka dotarła uszkodzona, wadliwa lub nie dotarła wcale, napisz na ${CONTACT_PL}, opisując problem i podając adres e-mail Konta.`,
+        "Odpowiadamy na reklamacje w ciągu 14 dni. W razie braku zgodności z umową Konsument może żądać doprowadzenia treści do zgodności z umową, a w przypadkach przewidzianych przepisami — obniżenia ceny lub odstąpienia od umowy. Wadliwą lub uszkodzoną książkę wymieniamy na nasz koszt.",
       ],
     },
     {
@@ -138,8 +147,8 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       paragraphs: [
         "(formularz ten należy wypełnić i odesłać tylko w przypadku chęci odstąpienia od umowy)",
         `Adresat: ${SELLER_PL}, ${CONTACT_PL}`,
-        "Ja/My(*) niniejszym informuję/informujemy(*) o moim/naszym odstąpieniu od umowy o dostarczenie następujących treści cyfrowych / świadczenie usługi cyfrowej(*): …",
-        "Data zawarcia umowy: … · Imię i nazwisko konsumenta(-ów): … · Adres e-mail Konta: … · Data: …",
+        "Ja/My(*) niniejszym informuję/informujemy(*) o moim/naszym odstąpieniu od umowy sprzedaży następujących rzeczy / o dostarczenie następujących treści cyfrowych / świadczenie usługi cyfrowej(*): …",
+        "Data zawarcia umowy / odbioru(*): … · Imię i nazwisko konsumenta(-ów): … · Adres e-mail Konta: … · Data: …",
         "(*) Niepotrzebne skreślić.",
       ],
     },
@@ -147,8 +156,8 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
 };
 
 export const TERMS_OF_SALE_EN: LegalDocument = {
-  version: "regulamin-v3",
-  date: "2026-12-26",
+  version: "regulamin-v4",
+  date: "2026-12-27",
   status: "draft-pending-legal-review",
   title: "Verbysia terms of sale",
   reviewNote:
@@ -171,9 +180,11 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       ],
       items: [
         "Free: the account and, in each course, the material marked as free (including the 7-day challenge and the first A1 lessons); in the Spanish course also the listening test, a demo lesson and a sample of the book.",
-        "A course's A1 — a one-off payment for all A1 units of that course, for the period shown with the product (by default with no end date, while the Service runs).",
+        "One level (A1–C2) of a course — a one-off payment for all units of that level, for the period shown with the product (by default with no end date, while the Service runs).",
         "A course's Premium — a monthly or yearly subscription giving access to every available level of that course.",
-        "Spanish-course prices are in Polish złoty and Polish-course prices in euro; they are final prices. [VAT STATUS TO BE ADDED]",
+        "One level's printed books — the textbook and the workbook, printed to order and posted to an address in Poland or Spain. They give no access to the online course.",
+        "One level's pack — the same printed books, their PDF version and the online course of that level.",
+        "Spanish-course prices are in Polish złoty and Polish-course prices in euro; they are final prices, and the prices of books and packs include delivery. [VAT STATUS TO BE ADDED]",
       ],
     },
     {
@@ -196,9 +207,10 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       id: "orders",
       heading: "5. Orders and payment",
       paragraphs: [
-        "To buy, sign in, choose a product on the Prices page, accept these terms and make the statement in section 7(2), then pay on the payment provider's page.",
+        "To buy, sign in, choose a product on the Prices or Books page, accept these terms and, if the purchase includes digital content, make the statement in section 7(2), then pay on the payment provider's page.",
         "Payments are handled by Stripe Payments Europe Ltd. and PayPal (Europe) S.à r.l. et Cie, S.C.A. The available payment methods are shown before you pay. The Seller never stores card details.",
         "The contract is made when the provider confirms the payment. Access is granted automatically, usually within seconds. We email a confirmation, including the statements you made, to your account's address.",
+        "Lulu Press, Inc. prints and posts the books on our behalf. Printing and delivery usually take 2 to 4 weeks; we deliver within 30 days of the contract at the latest. The order's status and tracking number are shown in your Profile. If the address you gave is wrong, write to us as soon as possible: it cannot be changed once printing has started.",
       ],
     },
     {
@@ -218,14 +230,16 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
         "2. For digital content not supplied on a tangible medium, the right of withdrawal does not apply once the Seller has started performance with the consumer's express prior consent, after the consumer was told they would lose the right of withdrawal and acknowledged it, and the Seller sent a confirmation. You give this consent by ticking the box before going to payment; the confirmation comes by email.",
         "3. Withdrawal from the Premium subscription as a digital service, including any pro-rata settlement, is pending legal review. [TO BE REVIEWED]",
         "4. After a valid withdrawal we refund the payment without delay and within 14 days at the latest, using the same payment method, and access to the paid material ends.",
+        "5. A consumer may return printed books without giving a reason within 14 days of receiving them; if the books of one order arrive separately, of receiving the last one. After sending the statement, post them back within 14 days to: [RETURN ADDRESS TO BE ADDED]. The consumer pays for the return. We refund the price including the cost of the cheapest standard delivery; we may wait until we receive the books or proof that they were sent.",
+        "6. For a pack, the consent in point 2 covers the digital content only; the printed part can be returned under point 5. How the price of the returned part is worked out is pending legal review. [TO BE REVIEWED]",
       ],
     },
     {
       id: "complaints",
       heading: "8. Complaints",
       paragraphs: [
-        `The Seller is responsible for the digital content conforming to the contract. If something does not work or does not match its description, write to ${CONTACT_EN} describing the problem and giving your account's email address.`,
-        "We answer complaints within 14 days. If the content does not conform, a consumer may ask for it to be brought into conformity and, where the law provides, for a price reduction or to withdraw from the contract.",
+        `The Seller is responsible for the digital content and the books conforming to the contract. If something does not work, does not match its description, or a book arrives damaged or faulty or does not arrive, write to ${CONTACT_EN} describing the problem and giving your account's email address.`,
+        "We answer complaints within 14 days. If the content does not conform, a consumer may ask for it to be brought into conformity and, where the law provides, for a price reduction or to withdraw from the contract. We replace a faulty or damaged book at our own cost.",
       ],
     },
     {
@@ -263,8 +277,8 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       paragraphs: [
         "(complete and return this form only if you wish to withdraw from the contract)",
         `To: ${SELLER_EN}, ${CONTACT_EN}`,
-        "I/We(*) hereby give notice that I/we(*) withdraw from my/our(*) contract for the supply of the following digital content / digital service(*): …",
-        "Contract date: … · Name of consumer(s): … · Account email: … · Date: …",
+        "I/We(*) hereby give notice that I/we(*) withdraw from my/our(*) contract of sale of the following goods / for the supply of the following digital content / digital service(*): …",
+        "Contract date / date received(*): … · Name of consumer(s): … · Account email: … · Date: …",
         "(*) Delete as appropriate.",
       ],
     },

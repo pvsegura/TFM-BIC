@@ -10,6 +10,7 @@ const ENTRY = {
   home: "/aa",
   studyBase: "/study",
   pricing: "/prices",
+  books: "/books",
   name: "Aa for Bb speakers",
   description: "A course.",
   cta: "Open",

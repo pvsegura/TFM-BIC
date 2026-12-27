@@ -1,3 +1,4 @@
+import type { ProductDelivery } from "./book-order.js";
 import type { Licence, LicenceKind } from "./entitlement.js";
 
 /** `one_off`: a single payment for a licence; `subscription`: recurring monthly or yearly. */
@@ -28,6 +29,8 @@ export interface Product {
   courseId: string;
   licenceKind: LicenceKind;
   billing: ProductBilling;
+  /** For books and packs, `licenceKind` says which level's books they are. */
+  delivery: ProductDelivery;
   status: ProductStatus;
   namePl: string;
   descriptionPl: string;

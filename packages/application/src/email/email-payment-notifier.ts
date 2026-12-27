@@ -1,4 +1,4 @@
-import type { User } from "@verbysia/domain";
+import { grantsOnlineAccess, shipsBooks, type User } from "@verbysia/domain";
 
 import type { PaymentNotice, PaymentNotifier } from "../commerce/payments.js";
 import type { TransactionalEmailSender } from "./email-senders.js";
@@ -31,6 +31,19 @@ export class EmailPaymentNotifier implements PaymentNotifier {
       const base = this.appBaseUrl.replace(/\/$/, "");
       switch (notice.kind) {
         case "purchase_confirmed":
+          if (shipsBooks(notice)) {
+            await this.sender.send(user.email, {
+              template: "books-ordered",
+              variables: {
+                productName: notice.productName,
+                amountMinor: notice.amountMinor,
+                currency: notice.currency,
+                digital: grantsOnlineAccess(notice),
+                ordersUrl: `${base}${PAYMENT_EMAIL_PATHS.billing}`,
+              },
+            });
+            return;
+          }
           await this.sender.send(user.email, {
             template: "purchase-confirmation",
             variables: {
@@ -47,6 +60,16 @@ export class EmailPaymentNotifier implements PaymentNotifier {
             variables: {
               productName: notice.productName,
               billingUrl: `${base}${PAYMENT_EMAIL_PATHS.billing}`,
+            },
+          });
+          return;
+        case "books_shipped":
+          await this.sender.send(user.email, {
+            template: "books-shipped",
+            variables: {
+              productName: notice.productName,
+              trackingId: notice.trackingId,
+              ordersUrl: `${base}${PAYMENT_EMAIL_PATHS.billing}`,
             },
           });
           return;

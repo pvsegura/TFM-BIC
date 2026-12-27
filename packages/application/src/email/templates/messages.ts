@@ -30,6 +30,10 @@ export interface EmailMessages {
   readonly paymentFailed: ActionCopy;
   /** `{product}` is replaced with the escaped product name. */
   readonly subscriptionEnded: ActionCopy;
+  /** Placeholders as in `purchaseConfirmation`; `digital` is added when the order includes the course. */
+  readonly booksOrdered: ActionCopy & { readonly amountLabel: string; readonly digital: string };
+  /** `{product}` is replaced with the escaped product name. */
+  readonly booksShipped: ActionCopy & { readonly trackingLabel: string };
 }
 
 export const EMAIL_MESSAGES: Record<EmailLocale, EmailMessages> = {
@@ -84,6 +88,24 @@ export const EMAIL_MESSAGES: Record<EmailLocale, EmailMessages> = {
       action: "Zobacz cennik",
       note: "Jeśli to pomyłka, możesz wznowić dostęp w każdej chwili.",
     },
+    booksOrdered: {
+      subject: "Dziękujemy za zamówienie: {product}",
+      heading: "Twoje książki idą do druku",
+      body: "Płatność za „{product}” została przyjęta. Drukujemy podręcznik i zeszyt ćwiczeń na zamówienie i wyślemy je na podany adres. Druk i dostawa trwają zwykle od 2 do 4 tygodni.",
+      digital:
+        "Kurs online i książki w PDF są już dostępne na Twoim koncie. Potwierdzamy, że przed zakupem zaakceptowałeś(-aś) Regulamin i zażądałeś(-aś) udostępnienia treści cyfrowych od razu, przyjmując do wiadomości, że z chwilą udostępnienia tracisz prawo odstąpienia od umowy w zakresie tych treści.",
+      amountLabel: "Kwota",
+      action: "Zobacz swoje zamówienie",
+      note: "Damy Ci znać, gdy paczka zostanie wysłana. Masz pytania lub błąd w adresie? Odpowiedz na tę wiadomość jak najszybciej.",
+    },
+    booksShipped: {
+      subject: "Książki wysłane: {product}",
+      heading: "Twoje książki są w drodze",
+      body: "Zamówienie „{product}” zostało wydrukowane i przekazane przewoźnikowi.",
+      trackingLabel: "Numer przesyłki",
+      action: "Śledź zamówienie",
+      note: "Jeśli paczka nie dotrze w ciągu 3 tygodni albo książki będą uszkodzone, odpowiedz na tę wiadomość.",
+    },
   },
   en: {
     productName: "Verbysia",
@@ -135,6 +157,24 @@ export const EMAIL_MESSAGES: Record<EmailLocale, EmailMessages> = {
       body: "Your “{product}” subscription has ended. Your progress and words stay on your account, and the free material is still available.",
       action: "See prices",
       note: "If this was a mistake, you can restart your access at any time.",
+    },
+    booksOrdered: {
+      subject: "Thank you for your order: {product}",
+      heading: "Your books are going to print",
+      body: "Your payment for “{product}” was received. We print the textbook and the workbook to order and post them to the address you gave. Printing and delivery usually take 2 to 4 weeks.",
+      digital:
+        "The online course and the PDF books are already on your account. We confirm that before buying you accepted the terms of sale and asked for the digital content to be made available straight away, acknowledging that you lose the right of withdrawal for that content once it is made available.",
+      amountLabel: "Amount",
+      action: "See your order",
+      note: "We will tell you when the parcel is on its way. Questions, or a mistake in the address? Reply to this email as soon as possible.",
+    },
+    booksShipped: {
+      subject: "Books on their way: {product}",
+      heading: "Your books are on their way",
+      body: "Your order “{product}” has been printed and handed to the carrier.",
+      trackingLabel: "Tracking number",
+      action: "Follow your order",
+      note: "If the parcel has not arrived within 3 weeks, or the books are damaged, just reply to this email.",
     },
   },
 };

@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_ES: LegalDocument = {
-  version: "privacy-policy-v4",
-  date: "2026-12-26",
+  version: "privacy-policy-v5",
+  date: "2026-12-27",
   status: "draft-pending-legal-review",
   title: "Política de privacidad",
   reviewNote:
@@ -30,6 +30,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
         "Perfil, si lo completas: nombre, apellidos, apodo y el avatar elegido; y, guardado automáticamente, el último curso que has seguido.",
         "Actividad de aprendizaje: las lecciones empezadas o terminadas, cada respuesta que envías en los ejercicios y si era correcta, tus puntos y logros, el vocabulario guardado y su estado, tu progreso en fonética y tus solicitudes de generación de vídeos.",
         "Compras: el producto comprado, el importe, la moneda y la fecha, las referencias del proveedor de pagos para el pago, el cliente y la suscripción, el estado y la fecha de renovación de tu suscripción y el acceso (licencias) que te dan, cada una para un curso. Los datos de tu tarjeta nunca nos llegan: los gestiona el proveedor de pagos.",
+        "Libros impresos: si los pides, el nombre del destinatario, la dirección de entrega y el teléfono, y el estado y el número de seguimiento del pedido. Un pedido que no se paga se borra al cabo de una semana, aproximadamente, cuando se hace el siguiente pedido en la web.",
         "Entrenador de memoria: las palabras que repasas, lo bien que las recordaste y cuándo toca el siguiente repaso.",
         "Preferencias de email: si te suscribiste al boletín, qué versión del texto de consentimiento aceptaste y cuándo te suscribiste, confirmaste o te diste de baja.",
         "Seguridad: tus sesiones y los enlaces de un solo uso para verificar el email y restablecer la contraseña, guardados solo como resúmenes criptográficos.",
@@ -76,6 +77,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       heading: "Servicios externos",
       items: [
         "Pagos: Stripe (Stripe Payments Europe Ltd.) procesa los pagos. Cuando compras, recibe de nosotros tu email y el identificador de tu cuenta, y recoge tus datos de pago directamente en su propia página. Si eliges PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), recibe de nosotros el identificador de tu cuenta y el producto, y tú pagas en su página; en las suscripciones guardamos el identificador que PayPal da a tu cuenta de PayPal.",
+        "Libros impresos: los imprime y envía Lulu Press, Inc. (Estados Unidos). Recibe el nombre del destinatario, la dirección de entrega y el teléfono, y los pasa al transportista; no recibe el email de tu cuenta. Los PDF de los libros se sirven desde el almacenamiento de Cloudflare, que recibe tu dirección IP cuando descargas uno. [Garantías de las transferencias pendientes de revisión legal.]",
         "Email: cuando se activa un proveedor de email (Resend), recibe tu dirección de email y el contenido de los emails que te enviamos.",
         "Audio de pronunciación: si el operador lo activa, el texto de una palabra o de un ejemplo de vocabulario se envía a la API Gemini de Google para generar el audio. No se envía nada sobre ti: ni tu nombre, ni tu email, ni el identificador de tu cuenta. Está desactivado por defecto.",
         "Asistente de IA: si el operador lo activa, los mensajes que escribes al asistente y un breve resumen de tu progreso (sin nombre, email ni identificador de cuenta) se envían a la API Gemini de Google para generar la respuesta. La aplicación no guarda la conversación.",
@@ -114,7 +116,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       id: "changes",
       heading: "Cambios en esta política",
       paragraphs: [
-        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v4.",
+        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v5.",
       ],
     },
   ],

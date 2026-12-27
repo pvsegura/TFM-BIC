@@ -4,20 +4,14 @@ import { useId, useState } from "react";
 import { useNavigate } from "react-router";
 
 import { Link } from "./app-link.js";
+import { checkoutError } from "./checkout-error.js";
 
 import { useCurrentUser } from "../hooks/use-current-user.js";
 import { m } from "../i18n/index.js";
-import { ApiError, errorMessage } from "../services/api-error.js";
 import { ACTIVE_COURSE } from "../course/courses.js";
 import { startCheckout } from "../services/commerce-api.js";
 
 const t = m.marketing.payments;
-
-function checkoutError(error: unknown): string {
-  if (error instanceof ApiError && error.status === 409) return t.alreadyOwned;
-  if (error instanceof ApiError && error.status === 503) return t.unavailable;
-  return errorMessage(error);
-}
 
 /**
  * The two explicit consents Polish consumer law expects before digital content is delivered at

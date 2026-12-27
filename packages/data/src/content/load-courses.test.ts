@@ -15,6 +15,7 @@ const course = (language: string, instruction: string, pathPrefix: string) => ({
   home: "/start",
   studyBase: "/study",
   pricing: "/prices",
+  books: "/books",
   cta: "Open",
 });
 

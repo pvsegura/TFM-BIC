@@ -2,6 +2,7 @@ import type {
   AdminAuditLog,
   AdminUserDirectory,
   AdminUserSummary,
+  BookOrderRepository,
   LicenceRepository,
   ProductRepository,
   PurchaseRepository,
@@ -10,6 +11,7 @@ import type {
 import { and, asc, count, desc, eq, ilike, isNull } from "drizzle-orm";
 
 import { users } from "../identity/db/schema.js";
+import { createBookOrderRepository } from "./book-order.repository.js";
 import type { CommerceDb } from "./db/client.js";
 import { adminAuditLog, licences, products, purchases, subscriptions } from "./db/schema.js";
 
@@ -20,6 +22,7 @@ export interface CommerceRepositories {
   subscriptions: SubscriptionRepository;
   audit: AdminAuditLog;
   users: AdminUserDirectory;
+  bookOrders: BookOrderRepository;
 }
 
 /** `%`, `_` and `\` are LIKE metacharacters: escaped so a search term only ever matches literally. */
@@ -42,6 +45,7 @@ const userColumns = {
  */
 export function createCommerceRepositories(db: CommerceDb): CommerceRepositories {
   return {
+    bookOrders: createBookOrderRepository(db),
     products: {
       list: async () => db.select().from(products).orderBy(asc(products.sortOrder)),
       findById: async (id) => {

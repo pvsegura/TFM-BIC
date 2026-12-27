@@ -45,11 +45,17 @@ export const PRIVACY_NOTICE_VERSIONS: readonly PrivacyNoticeVersion[] = [
     date: "2026-12-26",
     summary: "Adds PayPal as a second payment provider.",
   },
+  {
+    version: "privacy-policy-v5",
+    date: "2026-12-27",
+    summary:
+      "Adds printed books: the delivery address and phone, and the printer that receives them.",
+  },
 ];
 
 export const PRIVACY_NOTICE = {
-  version: "privacy-policy-v4",
-  date: "2026-12-26",
+  version: "privacy-policy-v5",
+  date: "2026-12-27",
   status: "draft-pending-legal-review",
   title: "Privacy notice",
   reviewNote:
@@ -71,6 +77,7 @@ export const PRIVACY_NOTICE = {
         "Profile, if you fill it in: first name, last name, nickname and the avatar you picked; and, saved automatically, the course you last followed.",
         "Learning activity: the lessons you started or completed, every exercise answer you submit and whether it was correct, your points and achievements, the vocabulary you saved and its status, your phonetics progress, and your video generation requests.",
         "Purchases: which product you bought, the amount, currency and date, the payment provider's references for the payment, customer and subscription, your subscription's status and renewal date, and the access (licences) they give you, each for one course. Card details never reach us — they are handled by the payment provider.",
+        "Printed books: if you order them, the recipient's name, the delivery address and phone, and the order's status and tracking number. An order that is never paid is deleted after about a week, when the next order is placed.",
         "Memory trainer: the words you review, how well you remembered them and when each is due again.",
         "Email preferences: whether you subscribed to the newsletter, which version of the consent text you agreed to, and when you subscribed, confirmed or unsubscribed.",
         "Security: your sign-in sessions and the one-time links for email verification and password reset, stored only as hashes.",
@@ -117,6 +124,7 @@ export const PRIVACY_NOTICE = {
       heading: "External services",
       items: [
         "Payments: Stripe (Stripe Payments Europe Ltd.) processes payments. When you buy, it receives your email address and account identifier from us and collects your payment details directly on its own page. If you choose PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), it receives your account identifier and the product from us and you pay on its page; for subscriptions we store the identifier PayPal gives your PayPal account.",
+        "Printed books: Lulu Press, Inc. (United States) prints and posts them. It receives the recipient's name, delivery address and phone, and passes them to the carrier; it does not receive your account's email address. The books' PDF files are served from Cloudflare's storage, which receives your IP address when you download one. [Transfer safeguards pending legal review.]",
         "Email: when an email provider is switched on (Resend), it receives your email address and the content of the emails sent to you.",
         "Speech audio: if the operator enables it, the text of a vocabulary word or example is sent to Google's Gemini API to generate audio. Nothing about you — no name, email address or account identifier — is sent. It is switched off by default.",
         "AI coach: if the operator enables it, the messages you write to the coach and a short summary of your learning progress (no name, email address or account identifier) are sent to Google's Gemini API to generate the reply. The conversation is not stored by the application.",
@@ -155,7 +163,7 @@ export const PRIVACY_NOTICE = {
       id: "changes",
       heading: "Changes to this notice",
       paragraphs: [
-        "Each version of this notice has its own identifier, and earlier versions stay identifiable. This is version privacy-policy-v4.",
+        "Each version of this notice has its own identifier, and earlier versions stay identifiable. This is version privacy-policy-v5.",
       ],
     },
   ],

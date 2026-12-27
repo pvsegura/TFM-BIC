@@ -97,6 +97,7 @@ export async function createGamificationTestDb(): Promise<GamificationTestDbHand
       "payment_events",
       "payment_customers",
       "licences",
+      "book_orders",
       "purchases",
       "subscriptions",
       "admin_audit_log",

@@ -57,6 +57,8 @@ const PUBLIC_ROUTES = new Set([
   // Verbysia payments: Stripe and PayPal call them (no session, no Origin); the signature is the credential.
   "POST /webhooks/stripe",
   "POST /webhooks/paypal",
+  // The printer reports a book order's progress: its signature is the credential.
+  "POST /webhooks/lulu",
 ]);
 
 /** ADMIN only (`requireRole`), in addition to a session; writes are audited. */
@@ -71,6 +73,10 @@ const ADMIN_ROUTES = new Set([
   "GET /admin/subscriptions",
   "GET /admin/audit",
   "POST /admin/products/sync-provider",
+  "GET /admin/book-orders",
+  "POST /admin/book-orders/:orderId/print",
+  "POST /admin/book-orders/:orderId/check",
+  "POST /admin/book-orders/connect-printer",
 ]);
 
 /** Authorized by an HMAC token in the link; RFC 8058 mail clients send no Origin (ADR-025). */
@@ -79,6 +85,7 @@ const ORIGIN_CHECK_EXCEPTIONS = new Set([
   // Signed by Stripe and PayPal; servers send no Origin header.
   "POST /webhooks/stripe",
   "POST /webhooks/paypal",
+  "POST /webhooks/lulu",
 ]);
 
 /** TEACHER only (`requireRole`), in addition to a session. */
@@ -104,6 +111,7 @@ function concreteUrl(url: string): string {
   // A syntactically valid id for every parameter, so requests reach the route's hooks.
   return url
     .replace(/:studentId/g, "11111111-1111-4111-8111-111111111111")
+    .replace(/:orderId/g, "11111111-1111-4111-8111-111111111111")
     .replace(/:jobId/g, "11111111-1111-4111-8111-111111111111")
     .replace(/:languageCode/g, "pl")
     .replace(/:[A-Za-z]+/g, "pl-greetings");

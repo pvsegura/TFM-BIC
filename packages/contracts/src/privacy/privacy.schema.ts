@@ -150,6 +150,22 @@ export const personalDataExportSchema = z.object({
         refundedAt: isoOrNull,
       }),
     ),
+    bookOrders: z.array(
+      z.object({
+        productId: z.string(),
+        status: z.string(),
+        name: z.string(),
+        street1: z.string(),
+        street2: z.string().nullable(),
+        city: z.string(),
+        postcode: z.string(),
+        country: z.string(),
+        phone: z.string(),
+        trackingId: z.string().nullable(),
+        createdAt: iso,
+        updatedAt: iso,
+      }),
+    ),
     subscriptions: z.array(
       z.object({
         productId: z.string(),

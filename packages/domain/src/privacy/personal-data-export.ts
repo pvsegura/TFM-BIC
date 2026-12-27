@@ -4,8 +4,9 @@
  * Version 2 removed the `media` section with video generation (its table is dropped).
  * Version 3 added `memory` (memory-trainer cards and answers) and `purchases` (licences,
  * purchases, subscriptions).
+ * Version 4 added `purchases.bookOrders` (printed books and their delivery address).
  */
-export const PERSONAL_DATA_EXPORT_VERSION = "3";
+export const PERSONAL_DATA_EXPORT_VERSION = "4";
 
 /**
  * The download's file name: the product and the UTC date, nothing that identifies the user (the

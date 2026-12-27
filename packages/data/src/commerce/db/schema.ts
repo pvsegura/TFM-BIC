@@ -1,7 +1,10 @@
 import {
+  BOOK_COUNTRIES,
+  BOOK_ORDER_STATUSES,
   LICENCE_KINDS,
   LICENCE_SOURCES,
   PRODUCT_BILLING,
+  PRODUCT_DELIVERIES,
   PRODUCT_STATUSES,
   PURCHASE_STATUSES,
   SUBSCRIPTION_STATUSES,
@@ -39,6 +42,8 @@ export const products = pgTable(
     courseId: text("course_id").notNull(),
     licenceKind: text("licence_kind", { enum: LICENCE_KINDS }).notNull(),
     billing: text("billing", { enum: PRODUCT_BILLING }).notNull(),
+    /** Online access, printed books (the level is `licence_kind`'s), or both. */
+    delivery: text("delivery", { enum: PRODUCT_DELIVERIES }).notNull().default("digital"),
     status: text("status", { enum: PRODUCT_STATUSES }).notNull(),
     namePl: text("name_pl").notNull(),
     descriptionPl: text("description_pl").notNull(),
@@ -59,6 +64,7 @@ export const products = pgTable(
     check("products_licence_kind_valid", sql`${t.licenceKind} IN (${inList(LICENCE_KINDS)})`),
     check("products_billing_valid", sql`${t.billing} IN (${inList(PRODUCT_BILLING)})`),
     check("products_status_valid", sql`${t.status} IN (${inList(PRODUCT_STATUSES)})`),
+    check("products_delivery_valid", sql`${t.delivery} IN (${inList(PRODUCT_DELIVERIES)})`),
     check("products_price_non_negative", sql`${t.priceMinor} >= 0`),
     check("products_currency_valid", sql`${t.currency} ~ '^[A-Z]{3}$'`),
     check("products_access_days_positive", sql`${t.accessDays} IS NULL OR ${t.accessDays} > 0`),
@@ -151,6 +157,46 @@ export const licences = pgTable(
     check("licences_kind_valid", sql`${t.kind} IN (${inList(LICENCE_KINDS)})`),
     check("licences_source_valid", sql`${t.source} IN (${inList(LICENCE_SOURCES)})`),
     check("licences_period_valid", sql`${t.endsAt} IS NULL OR ${t.endsAt} > ${t.startsAt}`),
+  ],
+);
+
+/**
+ * One printed set of books and where to post it. The address is saved before paying and an order
+ * nobody pays for is deleted after a few days. A purchase and a print job belong to one order each.
+ */
+export const bookOrders = pgTable(
+  "book_orders",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    productId: text("product_id")
+      .notNull()
+      .references(() => products.id),
+    purchaseId: uuid("purchase_id").references(() => purchases.id, { onDelete: "cascade" }),
+    status: text("status", { enum: BOOK_ORDER_STATUSES }).notNull(),
+    name: text("name").notNull(),
+    street1: text("street1").notNull(),
+    street2: text("street2"),
+    city: text("city").notNull(),
+    postcode: text("postcode").notNull(),
+    country: text("country", { enum: BOOK_COUNTRIES }).notNull(),
+    phone: text("phone").notNull(),
+    printJobId: text("print_job_id"),
+    trackingId: text("tracking_id"),
+    trackingUrl: text("tracking_url"),
+    problem: text("problem"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    uniqueIndex("book_orders_purchase_unique").on(t.purchaseId),
+    uniqueIndex("book_orders_print_job_unique").on(t.printJobId),
+    index("book_orders_user_idx").on(t.userId),
+    index("book_orders_status_idx").on(t.status, t.createdAt),
+    check("book_orders_status_valid", sql`${t.status} IN (${inList(BOOK_ORDER_STATUSES)})`),
+    check("book_orders_country_valid", sql`${t.country} IN (${inList(BOOK_COUNTRIES)})`),
   ],
 );
 

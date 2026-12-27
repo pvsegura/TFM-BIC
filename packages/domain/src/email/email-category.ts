@@ -21,6 +21,8 @@ export const TRANSACTIONAL_TEMPLATE_IDS = [
   "purchase-confirmation",
   "payment-failed",
   "subscription-ended",
+  "books-ordered",
+  "books-shipped",
 ] as const;
 export type TransactionalTemplateId = (typeof TRANSACTIONAL_TEMPLATE_IDS)[number];
 

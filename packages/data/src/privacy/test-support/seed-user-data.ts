@@ -75,6 +75,11 @@ export async function seedEveryUserTable(
     VALUES (${userId}::uuid, 'test-course-a1', 'paid', 14900, 'PLN', 'stripe', ${`cs_${tag}`},
             '2026-04-02T00:00:00Z', '2026-04-02T00:01:00Z')`);
   await run(sql`
+    INSERT INTO book_orders (user_id, product_id, status, name, street1, city, postcode, country,
+                             phone, created_at, updated_at)
+    VALUES (${userId}::uuid, 'test-course-a1', 'paid', 'Anna Nowak', 'ul. Prosta 1/2', 'Warszawa',
+            '00-001', 'PL', '+48 500 100 200', '2026-04-03T00:00:00Z', '2026-04-03T00:00:00Z')`);
+  await run(sql`
     INSERT INTO subscriptions (user_id, product_id, status, current_period_end,
                                cancel_at_period_end, provider, provider_ref, created_at, updated_at)
     VALUES (${userId}::uuid, 'test-course-a1', 'active', '2026-05-02T00:00:00Z', false, 'stripe',

@@ -137,6 +137,14 @@ export const USER_DATA_REGISTER: readonly UserDataRegisterEntry[] = [
     classification: "PERSONAL",
     erasure: "delete",
   },
+  // Printed books: the postal address and phone the parcel goes to.
+  {
+    store: "book_orders",
+    context: "commerce",
+    userReferences: ["user_id"],
+    classification: "PERSONAL",
+    erasure: "delete",
+  },
   {
     store: "payment_customers",
     context: "commerce",

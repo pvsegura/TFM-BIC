@@ -18,7 +18,10 @@ export function ProductCards() {
   const products = useQuery({ queryKey: ["products"], queryFn: fetchProducts });
   // Each course has its own plans, in its market's currency.
   const list = (products.data ?? []).filter(
-    (product) => product.status === "active" && product.courseId === ACTIVE_COURSE.id,
+    (product) =>
+      product.status === "active" &&
+      product.delivery === "digital" &&
+      product.courseId === ACTIVE_COURSE.id,
   );
   return (
     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

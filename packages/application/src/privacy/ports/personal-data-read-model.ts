@@ -115,6 +115,21 @@ export interface PersonalDataRecords {
     readonly paidAt: Date | null;
     readonly refundedAt: Date | null;
   }[];
+  /** Printed-book orders, with the address each parcel goes to. */
+  readonly bookOrders: readonly {
+    readonly productId: string;
+    readonly status: string;
+    readonly name: string;
+    readonly street1: string;
+    readonly street2: string | null;
+    readonly city: string;
+    readonly postcode: string;
+    readonly country: string;
+    readonly phone: string;
+    readonly trackingId: string | null;
+    readonly createdAt: Date;
+    readonly updatedAt: Date;
+  }[];
   readonly subscriptions: readonly {
     readonly productId: string;
     readonly status: string;

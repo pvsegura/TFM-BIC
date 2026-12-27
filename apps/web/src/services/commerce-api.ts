@@ -1,10 +1,14 @@
 import {
   confirmPayPalResponseSchema,
   myAccessResponseSchema,
+  myBooksResponseSchema,
   publicProductsResponseSchema,
   redirectResponseSchema,
   syncProvidersResponseSchema,
+  type BookDownloadRequest,
+  type BookOrderRequest,
   type MyAccessResponse,
+  type MyBooksResponse,
   type PaymentMethod,
   type PublicProduct,
 } from "@verbysia/contracts";
@@ -32,6 +36,21 @@ export async function startCheckout(productId: string, method: PaymentMethod): P
   // Only called after the learner ticked both consent boxes in the buy dialog.
   const body = { productId, acceptTerms: true, startDeliveryNow: true, method };
   return redirectResponseSchema.parse(await requestJson("/checkout", postJson(body))).url;
+}
+
+/** Saves a book order with its delivery address; returns the payment page's address. */
+export async function startBookOrder(order: BookOrderRequest): Promise<string> {
+  return redirectResponseSchema.parse(await requestJson("/book-orders", postJson(order))).url;
+}
+
+/** The learner's printed orders and the levels whose books they may download. */
+export async function fetchMyBooks(): Promise<MyBooksResponse> {
+  return myBooksResponseSchema.parse(await requestJson("/me/books"));
+}
+
+/** A short-lived address of one book's PDF. */
+export async function fetchBookUrl(book: BookDownloadRequest): Promise<string> {
+  return redirectResponseSchema.parse(await requestJson("/me/books/download", postJson(book))).url;
 }
 
 /** Collects the PayPal order the learner has just approved; access still comes from the webhook. */

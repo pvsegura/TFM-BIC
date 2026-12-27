@@ -7,7 +7,7 @@ import {
 } from "./privacy.schema.js";
 
 const EXPORT = {
-  exportVersion: "3",
+  exportVersion: "4",
   generatedAt: "2026-09-26T10:00:00.000Z",
   account: {
     userId: "11111111-1111-4111-8111-111111111111",
@@ -42,13 +42,13 @@ const EXPORT = {
   gamification: { totalPoints: 0, pointTransactions: [], achievements: [] },
   communication: { essentialEmails: "always-on", newsletter: null },
   memory: { cards: [], reviews: [] },
-  purchases: { licences: [], purchases: [], subscriptions: [] },
+  purchases: { licences: [], purchases: [], bookOrders: [], subscriptions: [] },
   teaching: { linkedTeachers: [], linkedStudentCount: 0 },
   notIncluded: ["Your password hash."],
 };
 
 describe("personalDataExportSchema", () => {
-  it("accepts a version-3 export", () => {
+  it("accepts a version-4 export", () => {
     expect(personalDataExportSchema.safeParse(EXPORT).success).toBe(true);
   });
 

@@ -64,6 +64,7 @@ const oneOff: PaymentEvent = {
   paymentRef: "pi_1",
   amountMinor: 14900,
   currency: "pln",
+  bookOrderId: null,
   subscription: null,
 };
 
@@ -103,6 +104,7 @@ describe("HandlePaymentEventUseCase — learner notices", () => {
         kind: "purchase_confirmed",
         userId: "user-1",
         productName: "Kurs hiszpańskiego A1",
+        delivery: "digital",
         amountMinor: 14900,
         currency: "pln",
       },
@@ -259,6 +261,45 @@ describe("renderEmail — commerce templates in Polish", () => {
     expect(email.text).toMatch(/Kwota: 149,00\s?zł/);
     expect(email.html).toContain('href="https://www.verbysia.com/learn/lessons"');
     expect(email.html).not.toMatch(/unsubscribe|wypisz/i);
+  });
+
+  const booksOrdered = (digital: boolean) =>
+    renderEmail(
+      {
+        template: "books-ordered",
+        variables: {
+          productName: "Pakiet A1",
+          amountMinor: 28900,
+          currency: "PLN",
+          digital,
+          ordersUrl: "https://www.verbysia.com/profile",
+        },
+      },
+      context,
+    ).text;
+
+  it("confirms a book order, with the digital consents only when the course is included", () => {
+    expect(booksOrdered(false)).toMatch(/Kwota: 289,00\s?zł/);
+    expect(booksOrdered(false)).toContain("https://www.verbysia.com/profile");
+    expect(booksOrdered(false)).not.toContain("prawo odstąpienia");
+    expect(booksOrdered(true)).toContain("tracisz prawo odstąpienia");
+  });
+
+  it("gives the tracking number of a parcel when there is one", () => {
+    const shipped = (trackingId: string | null) =>
+      renderEmail(
+        {
+          template: "books-shipped",
+          variables: {
+            productName: "Książki A1",
+            trackingId,
+            ordersUrl: "https://www.verbysia.com/profile",
+          },
+        },
+        context,
+      ).text;
+    expect(shipped("TR1")).toContain("Numer przesyłki: TR1");
+    expect(shipped(null)).not.toContain("Numer przesyłki");
   });
 
   it("escapes the product name and refuses links outside the app", () => {

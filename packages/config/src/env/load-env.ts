@@ -230,6 +230,20 @@ const envSchema = z
       .string()
       .regex(/^[A-Z0-9]{10,40}$/, { message: "must be the webhook's ID shown by PayPal" })
       .optional(),
+    // Printed books: Lulu prints and posts them. All four or none. The client secret is secret.
+    LULU_ENV: z.enum(["sandbox", "live"]).optional(),
+    LULU_CLIENT_KEY: z.string().min(10).optional(),
+    LULU_CLIENT_SECRET: z.string().min(10).optional(),
+    LULU_CONTACT_EMAIL: z.email().optional(),
+    // The private storage of the books' PDFs (Cloudflare R2, S3-compatible). All four or none; the
+    // secret key is secret. On its own it only serves the PDFs learners download.
+    BOOKS_STORAGE_ENDPOINT: z.url({ protocol: /^https$/ }).optional(),
+    BOOKS_STORAGE_BUCKET: z
+      .string()
+      .regex(/^[a-z0-9][a-z0-9-]{1,61}[a-z0-9]$/)
+      .optional(),
+    BOOKS_STORAGE_ACCESS_KEY_ID: z.string().min(10).optional(),
+    BOOKS_STORAGE_SECRET_ACCESS_KEY: z.string().min(20).optional(),
   })
   .check((ctx) => {
     const { NODE_ENV, DATABASE_URL, AUTH_SESSION_SECRET, EMAIL_LINK_SECRET, APP_BASE_URL } =
@@ -403,6 +417,26 @@ const envSchema = z
     }
     if (ctx.value.PAYPAL_ENV === "live" && NODE_ENV !== "production") {
       issue("PAYPAL_ENV", '"live" is only allowed when NODE_ENV is "production".');
+    }
+
+    const bookSettings = [
+      ["LULU_ENV", "LULU_CLIENT_KEY", "LULU_CLIENT_SECRET", "LULU_CONTACT_EMAIL"],
+      [
+        "BOOKS_STORAGE_ENDPOINT",
+        "BOOKS_STORAGE_BUCKET",
+        "BOOKS_STORAGE_ACCESS_KEY_ID",
+        "BOOKS_STORAGE_SECRET_ACCESS_KEY",
+      ],
+    ] as const;
+    for (const group of bookSettings) {
+      const absent = group.filter((name) => !ctx.value[name]);
+      if (absent.length === group.length) continue;
+      for (const name of absent) issue(name, `${group.join(", ")} must be set together.`);
+      if (NODE_ENV === "test")
+        issue(group[1], 'not allowed when NODE_ENV is "test": automated runs never reach it.');
+    }
+    if (ctx.value.LULU_ENV === "live" && NODE_ENV !== "production") {
+      issue("LULU_ENV", '"live" is only allowed when NODE_ENV is "production".');
     }
 
     if (ctx.value.AUDIO_GENERATION_PROVIDER === "gemini") {

@@ -44,6 +44,7 @@ import { registerTestEmailRoutes } from "./routes/test-email.route.js";
 import { registerVocabularyRoutes } from "./routes/vocabulary.route.js";
 import { registerCommerceRoutes } from "./routes/commerce.route.js";
 import { registerMemoryRoutes } from "./routes/memory.route.js";
+import { registerBookOrderRoutes } from "./routes/book-orders.route.js";
 import { registerPaymentRoutes } from "./routes/payments.route.js";
 import { courseOfLanguage, createCommerceUseCases } from "./composition/verbysia-dependencies.js";
 import {
@@ -326,6 +327,11 @@ export function buildServer(
       env,
     });
     registerMemoryRoutes(app, {
+      useCases: commerceUseCases,
+      resolveSession: authUseCases.resolveSession,
+      env,
+    });
+    registerBookOrderRoutes(app, {
       useCases: commerceUseCases,
       resolveSession: authUseCases.resolveSession,
       env,

@@ -4,7 +4,7 @@ import { ApiError } from "./api-error.js";
 import { deleteAccount, fetchPersonalDataExport } from "./data-management-api.js";
 
 const EXPORT = {
-  exportVersion: "3",
+  exportVersion: "4",
   generatedAt: "2026-09-26T10:00:00.000Z",
   account: {
     userId: "user-1",
@@ -21,7 +21,7 @@ const EXPORT = {
   gamification: { totalPoints: 0, pointTransactions: [], achievements: [] },
   communication: { essentialEmails: "always-on", newsletter: null },
   memory: { cards: [], reviews: [] },
-  purchases: { licences: [], purchases: [], subscriptions: [] },
+  purchases: { licences: [], purchases: [], bookOrders: [], subscriptions: [] },
   teaching: { linkedTeachers: [], linkedStudentCount: 0 },
   notIncluded: [],
 };
@@ -83,7 +83,7 @@ describe("fetchPersonalDataExport", () => {
     expect((await fetchPersonalDataExport()).fileName).toBe("verbysia-personal-data.json");
   });
 
-  it("refuses a body that is not a version-3 export", async () => {
+  it("refuses a body that is not a version-4 export", async () => {
     mockFetch(200, { ...EXPORT, exportVersion: "2" });
 
     await expect(fetchPersonalDataExport()).rejects.toThrow();

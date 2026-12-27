@@ -138,10 +138,10 @@ export const SEO_PAGES: readonly SeoPage[] = [
   {
     path: "/ksiazka",
     language: "pl",
-    title: "Książka „Hiszpański metodą PUENTE · A1” z kodami QR | Verbysia",
+    title: "Książki do hiszpańskiego A1–C2 z kodami QR | Verbysia",
     description:
-      "Cyfrowa książka do hiszpańskiego A1 z wyjaśnieniami po polsku. Każdy rozdział ma kod QR, który otwiera lekcję i ćwiczenia w aplikacji. Pobierz bezpłatną próbkę.",
-    breadcrumb: "Książka",
+      "Podręcznik i zeszyt ćwiczeń do hiszpańskiego na każdym poziomie, z wyjaśnieniami po polsku i kodami QR do lekcji i nagrań. Pobierz bezpłatną próbkę.",
+    breadcrumb: "Książki",
     schema: "none",
     sitemap: { priority: 0.6, changefreq: "monthly" },
   },
@@ -201,10 +201,20 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "es",
     title: "Precios del curso de polaco — Verbysia",
     description:
-      "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y el curso A1 con pago único. Precios en euros, IVA incluido.",
+      "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y cada nivel, del A1 al C2, con pago único. Precios finales en euros.",
     breadcrumb: "Precios",
     schema: "none",
     sitemap: { priority: 0.7, changefreq: "monthly" },
+  },
+  {
+    path: "/es/libros",
+    language: "es",
+    title: "Libros de polaco A1–C2 con códigos QR | Verbysia",
+    description:
+      "Libro de texto y cuaderno de ejercicios de polaco para cada nivel, explicados en español y con códigos QR a las lecciones y los audios.",
+    breadcrumb: "Libros",
+    schema: "none",
+    sitemap: { priority: 0.6, changefreq: "monthly" },
   },
   {
     path: "/es/preguntas-frecuentes",

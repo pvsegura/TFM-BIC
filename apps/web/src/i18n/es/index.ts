@@ -54,6 +54,7 @@ export const es: Messages = {
       { to: "/es/aprender/pl", label: "Temario" },
       { to: "/es/guia", label: "Guía de polaco" },
       { to: "/es/blog", label: "Blog" },
+      { to: "/es/libros", label: "Libros" },
       { to: "/es/precios", label: "Precios" },
       { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
     ],
@@ -85,6 +86,7 @@ export const es: Messages = {
         links: [
           { to: "/es/curso-de-polaco", label: "Curso de polaco para hispanohablantes" },
           { to: "/es/aprender/pl", label: "Temario A1–C2" },
+          { to: "/es/libros", label: "Libros impresos y en PDF" },
           { to: "/es/precios", label: "Precios" },
           { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
           { to: "/register", label: "Crear una cuenta gratis" },
@@ -202,25 +204,83 @@ export const es: Messages = {
       syncDone: (n: number) => `Productos sincronizados: ${String(n)}.`,
     },
     book: {
-      nav: "Libro",
-      metaTitle: "Libro «Español con el método PUENTE · A1» con códigos QR | Verbysia",
+      eyebrow: "Niveles A1–C2",
+      metaTitle: "Libros de polaco A1–C2 con códigos QR | Verbysia",
       metaDescription:
-        "Libro digital de español A1 explicado en polaco. Cada capítulo tiene un código QR que abre la lección y sus ejercicios en la aplicación. Descarga una muestra gratuita.",
-      title: "Libro: Español con el método PUENTE · A1",
-      lead: "El libro y la aplicación funcionan juntos. Lees un capítulo explicado en polaco y el código QR junto al título abre la misma lección en la aplicación, con ejercicios, grabaciones y repasos en el entrenador de memoria.",
+        "Libro de texto y cuaderno de ejercicios de polaco para cada nivel, explicados en español y con códigos QR a las lecciones y los audios.",
+      title: "Libros de polaco con el método PUENTE",
+      lead: "Un libro de texto y un cuaderno de ejercicios para cada nivel, del A1 al C2. Es el mismo curso que en la aplicación: lees y escribes en papel, y el código QR de cada unidad abre sus audios, ejercicios y repasos.",
       howTitle: "Cómo funciona",
       how: [
-        "Cada capítulo es una lección: explicaciones, ejemplos y un diálogo.",
-        "Escanea el código QR con el móvil y se abrirán la lección y sus ejercicios.",
-        "Las palabras del capítulo pasan al entrenador de memoria y vuelven en los repasos.",
+        "El libro de texto recorre las unidades: vocabulario, gramática explicada en español, textos y diálogos.",
+        "El cuaderno tiene los mismos números de unidad y de ejercicio que la aplicación.",
+        "El código QR al principio de cada unidad la abre en el móvil: audios, ejercicios con corrección inmediata y entrenador de memoria. Las unidades de pago de la aplicación necesitan acceso al curso, que está incluido en el pack.",
       ],
-      sampleTitle: "Muestra gratuita",
-      sampleBody: "Descarga los primeros capítulos (PDF) y mira cómo es el libro.",
-      sampleCta: "Descargar la muestra (PDF)",
-      fullTitle: "Edición completa",
-      fullBody:
-        "La edición completa de A1 (21 capítulos con códigos QR) está lista. Pronto se podrá descargar desde el panel para los alumnos de A1 y Premium.",
-      digitalNote: "Por ahora solo en versión digital (PDF).",
+      shopTitle: "Elige tu nivel",
+      shopLead:
+        "Solo los libros o el pack: libros impresos, los mismos libros en PDF y el curso online de ese nivel. Todos los precios incluyen el envío a España y Polonia.",
+      shopCta: "Ver libros y packs",
+      shopSoon:
+        "Estamos preparando la venta de los libros impresos. Pronto se podrán pedir aquí; mientras tanto, todo el curso está disponible online.",
+      detailsTitle: "Antes de pedir",
+      details: [
+        "Formato A4, tapa blanda mate, interior en blanco y negro. Cada libro tiene entre unas 140 y 220 páginas, según el nivel.",
+        "Imprimimos cada ejemplar por encargo. La impresión y la entrega suelen tardar de 2 a 4 semanas.",
+        "Verás el estado del pedido y el número de seguimiento en tu perfil.",
+        "Puedes devolver los libros impresos en los 14 días siguientes a recibirlos. Los detalles están en las condiciones de venta.",
+      ],
+      sampleCta: "Descargar la muestra gratuita (PDF)",
+    },
+    bookOrder: {
+      start: "Pedir",
+      soon: "Próximamente a la venta",
+      formLabel: (name: string) => `Pedido: ${name}`,
+      addressTitle: "Dirección de entrega",
+      name: "Nombre y apellidos",
+      street1: "Calle y número",
+      street2: "Piso, puerta… (opcional)",
+      postcode: "Código postal",
+      city: "Localidad",
+      country: "País",
+      countries: { PL: "Polonia", ES: "España" },
+      phone: "Teléfono (para el repartidor)",
+      privacy:
+        "Enviamos la dirección y el teléfono a la imprenta Lulu, que imprime y envía los libros. Más detalles en la Política de privacidad.",
+      packConsent:
+        "Solicito que el curso online y los libros en PDF se pongan a mi disposición de inmediato, antes de que terminen los 14 días de desistimiento, y acepto que al ponerse a mi disposición pierdo el derecho de desistimiento sobre esos contenidos digitales. Los libros impresos sí puedo devolverlos.",
+      total: (price: string) => `Total: ${price} (envío incluido)`,
+      errors: {
+        name: "Escribe tu nombre y apellidos (máx. 35 caracteres).",
+        street1: "Escribe la calle y el número (máx. 30 caracteres).",
+        street2: "Máximo 30 caracteres.",
+        postcode: "Escribe un código postal válido, p. ej., 28001 (España) o 00-001 (Polonia).",
+        city: "Escribe la localidad (máx. 30 caracteres).",
+        country: "Elige el país.",
+        phone: "Escribe un teléfono, p. ej., +34 600 100 200.",
+      },
+    },
+    myBooks: {
+      title: "Mis libros",
+      statuses: {
+        awaiting_payment: "pendiente de pago",
+        paid: "pagado, lo preparamos para imprimir",
+        sending: "pagado, lo enviamos a la imprenta",
+        ordered: "en la imprenta",
+        in_production: "imprimiéndose",
+        shipped: "enviado",
+        cancelled: "cancelado",
+      },
+      tracking: "Número de seguimiento:",
+      downloadsTitle: "Libros en PDF",
+      downloadsBody: "De los niveles que tienes en el curso online. Solo para uso personal.",
+      parts: { podrecznik: "Libro de texto (PDF)", zeszyt: "Cuaderno de ejercicios (PDF)" },
+      downloadError: "No se ha podido descargar el archivo.",
+      successReady:
+        "Listo: tu pedido está pagado. Imprimimos los libros y los enviamos a tu dirección; recibirás la confirmación por email.",
+      successSlow:
+        "El pago todavía se está procesando. El pedido aparecerá en tu perfil en unos minutos: no pagues otra vez.",
+      successCta: "Ver mi pedido",
+      declinedCta: "Volver a los libros",
     },
     listening: {
       navLabel: "Test de comprensión",
@@ -588,10 +648,11 @@ export const es: Messages = {
         "todos los ejercicios y grabaciones",
         "estadísticas y plan de repasos",
       ],
+      booksLink: "¿Prefieres estudiar en papel? Mira los libros impresos y los packs",
       vatNote:
-        "Precios finales en euros (IVA incluido). Cada plan es para el curso de polaco; el curso de español para polacos tiene sus propios planes.",
+        "Precios finales en euros. Cada plan es para el curso de polaco; el curso de español para polacos tiene sus propios planes.",
       legalNote:
-        "Publicaremos las condiciones de venta, las reglas de desistimiento para contenido digital y los datos del vendedor antes de activar los pagos.",
+        "Las condiciones de venta y de desistimiento están en el Reglamento (enlace en el pie de página). Al comprar contenido digital con acceso inmediato pierdes el derecho de desistimiento.",
       tableTitle: "Comparativa de planes",
     },
     faq: {
@@ -634,7 +695,7 @@ export const es: Messages = {
         },
         {
           q: "¿Cuánto cuesta?",
-          a: "La parte gratuita no cuesta nada. Los precios de cada nivel y de Premium, en euros, están en la página de precios. Los pagos online se activarán pronto.",
+          a: "La parte gratuita no cuesta nada. Los precios de cada nivel y de Premium, en euros, están en la página de precios. Los libros impresos tienen su propia página, con el envío incluido.",
         },
         {
           q: "¿Puedo seguir también el curso de español para polacos?",
@@ -707,6 +768,7 @@ export const es: Messages = {
       users: "Usuarios",
       products: "Productos",
       purchases: "Compras",
+      books: "Pedidos de libros",
       subscriptions: "Suscripciones",
       audit: "Registro de cambios",
     },
@@ -790,6 +852,19 @@ export const es: Messages = {
       "Los pagos están activos. Al activar un producto o cambiar su precio, usa «Crear precios en los proveedores» para poder venderlo.",
     paymentsPending:
       "Todavía no hay proveedor de pagos configurado: las compras y suscripciones aparecerán aquí cuando lo haya. Las licencias ya se pueden conceder manualmente.",
+    books: {
+      notConfigured:
+        "La impresión todavía no está conectada: faltan las claves de Lulu o del almacén de los PDF en el servidor. Hasta entonces no se vende ningún libro.",
+      connect: "Conectar los avisos de Lulu",
+      connectNote: "Púlsalo una vez para que Lulu nos avise cuando un pedido avance.",
+      connected: "Conectado: Lulu avisará de cada cambio.",
+      none: "Todavía no hay pedidos.",
+      print: "Enviar a la imprenta",
+      check: "Actualizar el estado",
+      job: "Trabajo en Lulu:",
+      problem: "Problema:",
+      notNow: "Este pedido no se puede enviar ahora: ya está en la imprenta o se está enviando.",
+    },
     couponsNote:
       "Los cupones y promociones llegarán con el proveedor de pagos (se gestionan en su plataforma).",
   },

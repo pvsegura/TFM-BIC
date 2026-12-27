@@ -36,6 +36,8 @@ import {
   FakeMemoryCardRepository,
   FakePaymentLedger,
   FakePaymentProvider,
+  FakeBookFiles,
+  FakePrintService,
   FixedClock,
   makeSampleCatalog,
 } from "@verbysia/application/testing";
@@ -163,11 +165,15 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
   const paymentLedger = new FakePaymentLedger(commerce);
   const paymentProvider = new FakePaymentProvider();
   const paypalProvider = new FakePaymentProvider("paypal");
+  const printService = new FakePrintService();
+  const bookFiles = new FakeBookFiles();
   const commerceDeps: CommerceDependencies = {
     repositories: commerce,
     memoryCards,
     paymentLedger,
     paymentProviders: [paymentProvider, paypalProvider],
+    printer: printService,
+    bookFiles,
     clock,
     close: () => Promise.resolve(),
   };
@@ -285,6 +291,8 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
     paymentLedger,
     paymentProvider,
     paypalProvider,
+    printService,
+    bookFiles,
     phoneticsDeps,
     audioDeps,
     teachingDeps,

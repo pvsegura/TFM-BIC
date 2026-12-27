@@ -2,6 +2,7 @@ import type { AdminProduct, AdminUserDetailResponse } from "@verbysia/contracts"
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState, type FormEvent } from "react";
 
+import { AdminBookOrders } from "../components/admin-book-orders.js";
 import { formatDate, formatDateTime, formatPrice, m } from "../i18n/index.js";
 import { errorMessage } from "../services/api-error.js";
 import {
@@ -55,6 +56,7 @@ export function AdminPage() {
         {tab === "users" ? <UsersTab /> : null}
         {tab === "products" ? <ProductsTab /> : null}
         {tab === "purchases" ? <PurchasesTab /> : null}
+        {tab === "books" ? <AdminBookOrders /> : null}
         {tab === "subscriptions" ? <SubscriptionsTab /> : null}
         {tab === "audit" ? <AuditTab /> : null}
       </div>

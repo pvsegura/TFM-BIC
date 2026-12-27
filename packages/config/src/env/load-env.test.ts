@@ -622,3 +622,48 @@ describe("loadEnv — PayPal", () => {
     );
   });
 });
+
+describe("printed books", () => {
+  const DATABASE_URL = "postgresql://user:pass@localhost:5432/test";
+  const lulu = {
+    LULU_ENV: "sandbox",
+    LULU_CLIENT_KEY: "client-key-for-tests-only",
+    LULU_CLIENT_SECRET: "client-secret-for-tests-only",
+    LULU_CONTACT_EMAIL: "books@example.com",
+  };
+  const storage = {
+    BOOKS_STORAGE_ENDPOINT: "https://account.eu.r2.cloudflarestorage.com",
+    BOOKS_STORAGE_BUCKET: "verbysia-books",
+    BOOKS_STORAGE_ACCESS_KEY_ID: "access-key-for-tests-only",
+    BOOKS_STORAGE_SECRET_ACCESS_KEY: "secret-access-key-for-tests-only",
+  };
+
+  it("accepts the printer and the storage, each on its own", () => {
+    expect(loadEnv({ NODE_ENV: "development", DATABASE_URL, ...lulu })).toMatchObject(lulu);
+    expect(loadEnv({ NODE_ENV: "development", DATABASE_URL, ...storage })).toMatchObject(storage);
+  });
+
+  it.each([...Object.keys(lulu), ...Object.keys(storage)])(
+    "names %s when only it is missing",
+    (name) => {
+      expect(() =>
+        loadEnv({ NODE_ENV: "development", DATABASE_URL, ...lulu, ...storage, [name]: undefined }),
+      ).toThrow(new RegExp(`→ at ${name}`));
+    },
+  );
+
+  it("refuses automated runs, the real printer outside production, and an unencrypted storage", () => {
+    expect(() => loadEnv({ NODE_ENV: "test", ...lulu })).toThrow(/LULU_CLIENT_KEY/);
+    expect(() =>
+      loadEnv({ NODE_ENV: "development", DATABASE_URL, ...lulu, LULU_ENV: "live" }),
+    ).toThrow(/live/);
+    expect(() =>
+      loadEnv({
+        NODE_ENV: "development",
+        DATABASE_URL,
+        ...storage,
+        BOOKS_STORAGE_ENDPOINT: "http://account.r2.cloudflarestorage.com",
+      }),
+    ).toThrow(/BOOKS_STORAGE_ENDPOINT/);
+  });
+});
