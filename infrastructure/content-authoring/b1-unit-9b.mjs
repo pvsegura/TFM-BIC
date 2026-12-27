@@ -6,7 +6,7 @@
 // cita previa, form EX-18, fee 790 code 012; padrón is a separate trámite at the ayuntamiento.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(9, "es-b1-unit-9-papers", 400, B1);
 // PERCIBIR
 b.mc(

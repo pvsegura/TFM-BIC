@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b1-review-7-9.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const r = kit(9, "es-b1-unit-9-papers", 1000, B1);
 const R = "Powtórka 7–9. ";
 // Unit 7: reported speech in the present and in the past

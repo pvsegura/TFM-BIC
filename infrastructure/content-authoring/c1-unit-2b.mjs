@@ -5,7 +5,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u2-tickets.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const b = kit(2, "es-c1-unit-2-reproaches", 400, C1);
 // PERCIBIR
 b.mc("es-c1-u2b-listen-problem", "perceive", "Dialog: jaki jest problem?", "La feria.", [

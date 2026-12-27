@@ -4,7 +4,7 @@
 // b1-u7-messages.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(7, "es-b1-unit-7-messages", 0, B1);
 // PERCIBIR
 b.mc(

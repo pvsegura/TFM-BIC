@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b1-review-10-12.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const r = kit(12, "es-b1-unit-12-report", 1000, B1);
 const R = "Powtórka 10–12. ";
 // Unit 10: hace / desde hace / llevar, acabar de, periphrases of change

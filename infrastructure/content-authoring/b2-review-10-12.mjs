@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b2-review-10-12.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const r = kit(12, "es-b2-unit-12-article", 1000, B2);
 const R = "Powtórka 10–12. ";
 // Unit 10: politeness, probability

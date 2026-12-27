@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b2-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const r = kit(3, "es-b2-unit-3-appearances", 1000, B2);
 const R = "Powtórka 1–3. ";
 // Unit 1: present hypotheses, ojalá

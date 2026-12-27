@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c1-review-7-9.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const r = kit(9, "es-c1-unit-9-fine", 1000, C1);
 const R = "Powtórka 7–9. ";
 // Unit 7A: press language

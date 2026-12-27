@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b2-review-4-6.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const r = kit(6, "es-b2-unit-6-ser-estar", 1000, B2);
 const R = "Powtórka 4–6. ";
 // Unit 4: periphrases (llevar + gerundio, echarse a, estar a punto de, tener + participio)

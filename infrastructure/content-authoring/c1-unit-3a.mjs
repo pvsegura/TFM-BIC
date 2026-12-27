@@ -5,7 +5,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u3-meeting.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const a = kit(3, "es-c1-unit-3-objections", 0, C1);
 // PERCIBIR
 a.mc("es-c1-u3a-listen-client", "perceive", "Dialog: czego chce Hoteles Brisa?", "Dos meses.", [

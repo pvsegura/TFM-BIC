@@ -4,7 +4,7 @@
 // Images come from the owner at the end of B2; no image block yet (b2-u10-router-pl.webp is the pl-es 10B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(10, "es-b2-unit-10-complaints", 400, B2);
 // PERCIBIR
 b.mc("es-b2-u10b-listen-problem", "perceive", "Dialog: z czym dzwoni Ola?", "Internet.", [

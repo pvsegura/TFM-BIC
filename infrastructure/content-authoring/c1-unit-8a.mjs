@@ -5,7 +5,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u8-stage.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const b = kit(8, "es-c1-unit-8-jokes", 0, C1);
 // PERCIBIR
 b.mc(

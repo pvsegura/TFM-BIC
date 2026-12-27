@@ -3,7 +3,7 @@
 // Images are supplied by the owner (no paid API); both courses share b1-u2-wishes.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(2, "es-b1-unit-2-wishes", 0, B1);
 // PERCIBIR
 b.mc(

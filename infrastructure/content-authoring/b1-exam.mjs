@@ -3,7 +3,7 @@
 // No imperfect subjunctive anywhere (B2).
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const x = kit(12, "es-b1-unit-12-exam", 2000, B1);
 const P1 = "Egzamin B1 · Część 1 (czytanie). ";
 const P2 = "Egzamin B1 · Część 2 (słuchanie). ";

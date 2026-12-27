@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b1-review-4-6.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const r = kit(6, "es-b1-unit-6-guesses", 1000, B1);
 const R = "Powtórka 4–6. ";
 // Unit 4: emotions with the subjunctive, character, relationships

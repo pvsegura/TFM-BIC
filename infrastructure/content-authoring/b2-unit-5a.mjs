@@ -5,7 +5,7 @@
 // (b2-u5-kazimierz.webp is the pl-es 5A photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(5, "es-b2-unit-5-concessions", 0, B2);
 // PERCIBIR
 b.mc(

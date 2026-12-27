@@ -3,7 +3,7 @@
 // Images are supplied by the owner (no paid API); both courses share b1-u3-parrot.webp.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(3, "es-b1-unit-3-rules", 400, B1);
 // PERCIBIR
 b.mc(

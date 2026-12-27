@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of B2 (no paid API); no image block until b2-u4-cafe-news.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(4, "es-b2-unit-4-reactions", 400, B2);
 // PERCIBIR
 b.mc(

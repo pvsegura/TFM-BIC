@@ -4,7 +4,7 @@
 // Images come from the owner at the end of B2; no image block yet (b2-u9-rumour-pl.webp is the pl-es 9B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(9, "es-b2-unit-9-reporting", 400, B2);
 // PERCIBIR
 b.mc("es-b2-u9b-listen-rumour", "perceive", "Dialog: o czym są plotki?", "Mudanza.", [

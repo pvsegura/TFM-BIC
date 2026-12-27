@@ -5,7 +5,7 @@
 // (b2-u6-office-pl.webp is the pl-es 6B photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(6, "es-b2-unit-6-ser-estar", 400, B2);
 // PERCIBIR
 b.mc(

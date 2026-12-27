@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c1-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const r = kit(3, "es-c1-unit-3-feedback", 1000, C1);
 const R = "Powtórka 1–3. ";
 // Unit 1A: narrative tenses, historical present

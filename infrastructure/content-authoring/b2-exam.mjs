@@ -2,7 +2,7 @@
 //   node infrastructure/content-authoring/b2-exam.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const x = kit(12, "es-b2-unit-12-exam", 2000, B2);
 const P1 = "Egzamin B2 · Część 1 (czytanie). ";
 const P2 = "Egzamin B2 · Część 2 (słuchanie). ";

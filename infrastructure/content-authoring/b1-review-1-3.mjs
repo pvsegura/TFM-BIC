@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b1-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const r = kit(3, "es-b1-unit-3-rules", 1000, B1);
 const R = "Powtórka 1–3. ";
 // Unit 1: past tenses, pluperfect, linking a story

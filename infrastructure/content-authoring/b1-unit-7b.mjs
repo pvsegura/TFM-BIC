@@ -5,7 +5,7 @@
 // Past reported requests (que + imperfect subjunctive) are B2: here they are quoted directly.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(7, "es-b1-unit-7-conversation", 400, B1);
 // PERCIBIR
 b.mc(

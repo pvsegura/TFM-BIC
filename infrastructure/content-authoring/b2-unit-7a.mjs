@@ -5,7 +5,7 @@
 // (b2-u7-piwko.webp is the pl-es 7A photo, kept here so all B2 prompts live in plan.json).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(7, "es-b2-unit-7-colloquial", 0, B2);
 // PERCIBIR
 b.mc(

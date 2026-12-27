@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u10-scam.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const b = kit(10, "es-c1-unit-10-scam", 400, C1);
 // PERCIBIR
 b.mc(

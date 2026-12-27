@@ -4,7 +4,7 @@
 // Images come from the owner at the end of B2; no image block yet (b2-u11-debate-pl.webp is the pl-es 11B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(11, "es-b2-unit-11-debate", 400, B2);
 // PERCIBIR
 b.mc("es-b2-u11b-listen-topic", "perceive", "Dialog: o co toczy się spór?", "Redes.", [

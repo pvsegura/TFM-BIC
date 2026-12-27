@@ -5,7 +5,7 @@
 // arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const b = kit(1, "es-c1-unit-1-anecdotes", 0, C1);
 // PERCIBIR
 b.mc(

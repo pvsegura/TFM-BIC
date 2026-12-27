@@ -4,7 +4,7 @@
 // b1-u6-lottery.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(6, "es-b1-unit-6-imagine", 0, B1);
 // PERCIBIR
 b.mc(

@@ -5,7 +5,7 @@
 // Le agradecería que + imperfect subjunctive is B2: requests use podría, quisiera, ¿sería posible…? and le ruego que.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(8, "es-b1-unit-8-formal", 0, B1);
 // PERCIBIR
 b.mc(

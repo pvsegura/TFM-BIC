@@ -5,7 +5,7 @@
 // Images come from the owner at the end of B2; no image block yet (b2-u10-deal-pl.webp is the pl-es 10A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(10, "es-b2-unit-10-negotiating", 0, B2);
 // PERCIBIR
 b.mc(

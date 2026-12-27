@@ -4,7 +4,7 @@
 // b1-u4-flatmates.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(4, "es-b1-unit-4-relationships", 400, B1);
 // PERCIBIR
 b.mc(

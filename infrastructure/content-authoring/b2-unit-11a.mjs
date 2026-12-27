@@ -4,7 +4,7 @@
 // Images come from the owner at the end of B2; no image block yet (b2-u11-terrace-pl.webp is the pl-es 11A photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(11, "es-b2-unit-11-nuance", 0, B2);
 // PERCIBIR
 b.mc("es-b2-u11a-listen-worry", "perceive", "Dialog: czego boi się Nuria?", "Enfadada.", [

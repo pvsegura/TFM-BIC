@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c1-review-10-12.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const r = kit(12, "es-c1-unit-12-exam", 1000, C1);
 const R = "Powtórka 10–12. ";
 // Unit 10A: el cual

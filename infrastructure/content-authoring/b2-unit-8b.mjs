@@ -3,7 +3,7 @@
 // Images come from the owner at the end of B2; no image block yet (b2-u8-patio-pl.webp is the pl-es 8B photo).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const b = kit(8, "es-b2-unit-8-proverbs", 400, B2);
 // PERCIBIR
 b.mc("es-b2-u8b-listen-problem", "perceive", "Dialog: co się stało Oli?", "Madrid.", [

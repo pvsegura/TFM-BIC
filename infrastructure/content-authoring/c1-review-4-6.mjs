@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c1-review-4-6.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C1 = { level: "c1", status: "draft" };
+const C1 = { level: "c1", status: "published" };
 const r = kit(6, "es-c1-unit-6-reunion", 1000, C1);
 const R = "Powtórka 4–6. ";
 // Unit 4A: nominalisation

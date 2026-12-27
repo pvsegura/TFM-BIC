@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/b2-review-7-9.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const B2 = { level: "b2", status: "draft" };
+const B2 = { level: "b2", status: "published" };
 const r = kit(9, "es-b2-unit-9-reporting", 1000, B2);
 const R = "Powtórka 7–9. ";
 // Unit 7: registers

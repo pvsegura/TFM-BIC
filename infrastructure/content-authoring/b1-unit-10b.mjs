@@ -5,7 +5,7 @@
 // b1-u10-painter.webp arrives (a missing image fails content:validate and every deploy).
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const B1 = { level: "b1", status: "draft" };
+const B1 = { level: "b1", status: "published" };
 const b = kit(10, "es-b1-unit-10-changes", 400, B1);
 // PERCIBIR
 b.mc(
