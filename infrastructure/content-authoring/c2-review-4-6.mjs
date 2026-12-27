@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c2-review-4-6.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C2 = { level: "c2", status: "draft" };
+const C2 = { level: "c2", status: "published" };
 const r = kit(6, "es-c2-unit-6-courtesy", 1000, C2);
 const R = "Powtórka 4–6. ";
 // Unit 4A: Andalusia, the Canaries and prejudice

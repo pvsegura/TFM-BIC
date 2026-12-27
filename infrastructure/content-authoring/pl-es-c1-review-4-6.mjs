@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/pl-es-c1-review-4-6.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const r = kit(6, "pl-es-c1-unit-6-letters", 9900, PL);
 const R = "Repaso 4–6. ";
 // Unit 4A: verbal nouns

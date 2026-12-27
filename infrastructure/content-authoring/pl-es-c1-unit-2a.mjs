@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u2-cinema-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const a = kit(2, "pl-es-c1-unit-2-particles", 0, PL);
 // PERCIBIR
 a.mc(

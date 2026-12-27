@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c2-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C2 = { level: "c2", status: "draft" };
+const C2 = { level: "c2", status: "published" };
 const r = kit(3, "es-c2-unit-3-mexico-caribbean", 1000, C2);
 const R = "Powtórka 1–3. ";
 // Unit 1A: narrators and free indirect style

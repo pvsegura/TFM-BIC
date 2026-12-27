@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/pl-es-c2-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c2", status: "published" };
 const r = kit(3, "pl-es-c2-unit-3-silesia", 9900, PL);
 const R = "Repaso 1–3. ";
 // Unit 1A: narrators and free indirect style

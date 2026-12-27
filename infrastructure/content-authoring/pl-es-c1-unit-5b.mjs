@@ -5,7 +5,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u5-complaint-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const b = kit(5, "pl-es-c1-unit-5-complaint", 400, PL);
 // PERCIBIR
 b.mc(

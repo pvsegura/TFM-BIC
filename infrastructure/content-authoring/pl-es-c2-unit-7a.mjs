@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of C2: no image block until c2-u7-speech-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c2", status: "published" };
 const b = kit(7, "pl-es-c2-unit-7-speech", 0, PL);
 // PERCIBIR
 b.mc(

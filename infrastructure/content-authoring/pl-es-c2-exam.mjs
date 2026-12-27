@@ -2,7 +2,7 @@
 //   node infrastructure/content-authoring/pl-es-c2-exam.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c2", status: "published" };
 const x = kit(12, "pl-es-c2-unit-12-exam", 14000, PL);
 const P1 = "Examen C2 · Parte 1 (lectura). ";
 const P2 = "Examen C2 · Parte 2 (comprensión auditiva). ";

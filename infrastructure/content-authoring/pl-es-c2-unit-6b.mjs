@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of C2: no image block until c2-u6-flowers-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c2", status: "published" };
 const b = kit(6, "pl-es-c2-unit-6-courtesy", 400, PL);
 // PERCIBIR
 b.mc("pl-es-c2-u6b-listen-propose", "perceive", "Diálogo: ¿qué propone Zbyszek?", "Nie rura.", [

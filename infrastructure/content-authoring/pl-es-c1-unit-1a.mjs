@@ -5,7 +5,7 @@
 // c1-u1-tram-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const b = kit(1, "pl-es-c1-unit-1-anecdotes", 0, PL);
 // PERCIBIR
 b.mc(

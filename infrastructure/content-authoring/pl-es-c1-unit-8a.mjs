@@ -5,7 +5,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u8-kitchen-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const b = kit(8, "pl-es-c1-unit-8-puns", 0, PL);
 // PERCIBIR
 b.mc(

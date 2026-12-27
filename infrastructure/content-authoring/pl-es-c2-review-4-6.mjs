@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/pl-es-c2-review-4-6.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c2", status: "published" };
 const r = kit(6, "pl-es-c2-unit-6-courtesy", 9900, PL);
 const R = "Repaso 4–6. ";
 // Unit 4A: Poznań and Podhale

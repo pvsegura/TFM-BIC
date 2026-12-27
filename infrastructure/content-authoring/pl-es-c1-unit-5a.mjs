@@ -5,7 +5,7 @@
 // Images are supplied by the owner at the end of C1: no image block until c1-u5-shop-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const a = kit(5, "pl-es-c1-unit-5-installments", 0, PL);
 // PERCIBIR
 a.mc("pl-es-c1-u5a-listen-need", "perceive", "Diálogo: ¿qué busca Lucía?", "Do pracy.", [

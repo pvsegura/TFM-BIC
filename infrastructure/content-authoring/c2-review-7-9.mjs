@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/c2-review-7-9.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const C2 = { level: "c2", status: "draft" };
+const C2 = { level: "c2", status: "published" };
 const r = kit(9, "es-c2-unit-9-book-review", 1000, C2);
 const R = "Powtórka 7–9. ";
 // Unit 7A: a speech

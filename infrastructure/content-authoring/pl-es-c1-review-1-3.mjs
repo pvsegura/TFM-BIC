@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/pl-es-c1-review-1-3.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const r = kit(3, "pl-es-c1-unit-3-booking", 9900, PL);
 const R = "Repaso 1–3. ";
 // Unit 1A: narrative present and aspect

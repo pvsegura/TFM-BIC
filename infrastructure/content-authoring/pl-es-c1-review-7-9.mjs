@@ -3,7 +3,7 @@
 //   node infrastructure/content-authoring/pl-es-c1-review-7-9.mjs
 import { kit, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c1", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c1", status: "published" };
 const r = kit(9, "pl-es-c1-unit-9-ticket", 9900, PL);
 const R = "Repaso 7–9. ";
 // Unit 7A: -no / -to

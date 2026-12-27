@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of C2: no image block until c2-u12-recording.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const C2 = { level: "c2", status: "draft" };
+const C2 = { level: "c2", status: "published" };
 const b = kit(12, "es-c2-unit-12-project", 0, C2);
 // PERCIBIR
 b.mc(

@@ -4,7 +4,7 @@
 // Images are supplied by the owner at the end of C2: no image block until c2-u11-doctor-pl.webp arrives.
 import { kit, planImages, renumber } from "./ex-kit.mjs";
 
-const PL = { language: "pl", instruction: "es", level: "c2", status: "draft" };
+const PL = { language: "pl", instruction: "es", level: "c2", status: "published" };
 const b = kit(11, "pl-es-c2-unit-11-mediation", 0, PL);
 // PERCIBIR
 b.mc(
