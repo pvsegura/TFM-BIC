@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { guideFileSchema } from "./guide-file.schema.js";
+import { guideFileSchema, prerenderedSiteSchema } from "./guide-file.schema.js";
 
 const guide = (slug: string, related: string) => ({
   slug,
@@ -94,5 +94,25 @@ describe("guideFileSchema", () => {
     expect(
       accepts([{ ...guide("one", "two"), metaTitle: "x".repeat(66) }, guide("two", "one")]),
     ).toBe(false);
+  });
+});
+
+describe("prerenderedSiteSchema", () => {
+  it("accepts the path of a guide with the longest slug a guide file allows", () => {
+    const slug = "x".repeat(60);
+    expect(accepts([guide(slug, "two"), guide("two", slug)])).toBe(true);
+
+    // The API reads this file at start-up: a path it refuses stops the whole site.
+    const page = {
+      path: `/es/blog/${slug}`,
+      language: "es",
+      title: "T",
+      description: "D",
+      breadcrumb: "B",
+      updated: "2026-12-26",
+    };
+    expect(prerenderedSiteSchema.safeParse({ pages: {}, faqs: {}, guides: [page] }).success).toBe(
+      true,
+    );
   });
 });

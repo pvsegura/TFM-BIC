@@ -8,7 +8,8 @@ const slugSchema = z
   .string()
   .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
   .max(60);
-const sitePath = z.string().regex(/^(\/[a-z0-9-]{1,40}){1,3}$/);
+/** Each segment may be as long as a slug: a guide's own path ends in one. */
+const sitePath = z.string().regex(/^(\/[a-z0-9-]{1,60}){1,3}$/);
 const isoDate = z.iso.date();
 /** Search results cut longer titles and descriptions. */
 const metaTitle = plainText(65);
