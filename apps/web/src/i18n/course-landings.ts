@@ -60,7 +60,7 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   instruction: "es",
   metaTitle: "Curso de polaco online desde cero, empieza gratis | Verbysia",
   metaDescription:
-    "Aprende polaco con explicaciones en español: niveles A1 a B2, más de 3900 ejercicios corregidos, audio y exámenes. Empieza gratis con el reto de 7 días.",
+    "Aprende polaco con explicaciones en español: niveles A1 a C2, más de 5800 ejercicios corregidos, audio y exámenes. Empieza gratis con el reto de 7 días.",
   eyebrow: "Polaco para hispanohablantes",
   title: "Aprende polaco desde cero, con explicaciones en español",
   lead: "Un curso de polaco online, que empiezas gratis, pensado para quien habla español: cada regla se explica en español y comparándola con lo que ya conoces, con ejercicios corregidos al momento y audio de los diálogos. A tu ritmo, sin horarios ni profesor.",
@@ -130,7 +130,7 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
   pricesTo: "/es/precios",
   includesTitle: "Qué incluye el curso",
   includes: [
-    "Los niveles A1, A2, B1 y B2 completos, con 12 unidades cada uno y situaciones reales en Polonia: el tranvía de Cracovia, el tren a Varsovia, la farmacia o un fin de semana en Gdańsk.",
+    "Los seis niveles completos, de A1 a C2, con 12 unidades cada uno y situaciones reales en Polonia: el tranvía de Cracovia, el tren a Varsovia, la farmacia o un fin de semana en Gdańsk.",
     "Más de 3900 ejercicios corregidos al instante, con la respuesta correcta explicada, y repasos periódicos.",
     "Un examen final en cada nivel para comprobar lo que has aprendido.",
     "41 temas de gramática explicados en español, con tablas y ejemplos, del género de las palabras a los participios.",
@@ -164,6 +164,8 @@ export const POLISH_FOR_SPANISH_SPEAKERS: CourseLanding = {
     { level: "A2", status: "Vida diaria, pasado y futuro: 12 unidades y examen final." },
     { level: "B1", status: "Opinar, contar y argumentar: 12 unidades y examen final." },
     { level: "B2", status: "Matices, registro y textos largos: 12 unidades y examen final." },
+    { level: "C1", status: "Precisión, estilo y textos exigentes: 12 unidades y examen final." },
+    { level: "C2", status: "Dominio de matices y registros: 12 unidades y examen final." },
   ],
   audienceTitle: "¿Para quién es?",
   audience: [

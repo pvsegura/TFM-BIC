@@ -79,9 +79,9 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "pl",
     title: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     description:
-      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, poziomy A1 i A2 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
+      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, poziomy od A1 do C2 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
     schema: "course-es-for-pl",
-    levels: ["A1", "A2"],
+    levels: ["A1", "A2", "B1", "B2", "C1", "C2"],
     sitemap: { priority: 1, changefreq: "weekly" },
   },
   {
@@ -190,9 +190,9 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "es",
     title: "Curso de polaco online desde cero, empieza gratis | Verbysia",
     description:
-      "Aprende polaco con explicaciones en español: niveles A1 a B2, más de 3900 ejercicios corregidos, audio y exámenes. Empieza gratis con el reto de 7 días.",
+      "Aprende polaco con explicaciones en español: niveles A1 a C2, más de 5800 ejercicios corregidos, audio y exámenes. Empieza gratis con el reto de 7 días.",
     schema: "course-pl-for-es",
-    levels: ["A1", "A2", "B1", "B2"],
+    levels: ["A1", "A2", "B1", "B2", "C1", "C2"],
     sitemap: { priority: 0.9, changefreq: "weekly" },
   },
   // Keep in step with the Spanish catalog (apps/web/src/i18n/es/index.ts, marketing.pricing/faq/contact).

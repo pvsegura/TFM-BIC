@@ -128,7 +128,7 @@ export const marketing = {
   home: {
     metaTitle: "Nauka hiszpańskiego online od podstaw dla Polaków | Verbysia",
     metaDescription:
-      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, poziomy A1 i A2 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
+      "Hiszpański dla Polaków metodą PUENTE: darmowe wyzwanie 7 dni, poziomy od A1 do C2 online, trener pamięci z powtórkami i wyjaśnienia po polsku.",
     eyebrow: "Hiszpański dla Polaków",
     title: "Od myślenia po polsku do mówienia po hiszpańsku",
     lead: "Verbysia to kurs hiszpańskiego online przygotowany od początku z myślą o Polakach. Uczysz się sam, we własnym tempie, z wyjaśnieniami po polsku — bez lektora i bez grafiku zajęć.",
@@ -398,13 +398,13 @@ export const marketing = {
     ],
     levelsTitle: "Kolejne poziomy",
     levelsBody:
-      "A2 jest już dostępny w aplikacji. B1 i B2 są w przygotowaniu. Nie sprzedajemy poziomów, które jeszcze nie istnieją.",
+      "Wszystkie sześć poziomów, od A1 do C2, jest już dostępnych w aplikacji. Każdy można kupić osobno albo korzystać z nich w ramach Premium.",
     cta: "Zacznij od wyzwania 7 dni",
   },
   pricing: {
     metaTitle: "Cennik kursu hiszpańskiego online | Verbysia",
     metaDescription:
-      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kursy A1 i A2 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
+      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kursy od A1 do C2 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
     title: "Cennik",
     lead: "Zacznij za darmo. Gdy będziesz gotowy, wybierz plan — bez ukrytych kosztów i bez wymyślonych „promocji”.",
     paymentsNotice:
@@ -433,7 +433,7 @@ export const marketing = {
     comingSoon: "Wkrótce",
     comingSoonBody: "W przygotowaniu — nie można go jeszcze kupić.",
     premiumFeatures: [
-      "wszystkie dostępne poziomy hiszpańskiego (dziś A1 i A2, kolejne po publikacji)",
+      "wszystkie poziomy hiszpańskiego, od A1 do C2",
       "pełny trener pamięci",
       "wszystkie ćwiczenia i nagrania",
       "statystyki i plan powtórek",
@@ -459,7 +459,7 @@ export const marketing = {
       },
       {
         q: "Jakie poziomy są już dostępne?",
-        a: "A1 i A2, każdy z 12 jednostkami. B1 i B2 są w przygotowaniu i do czasu publikacji ich nie sprzedajemy. W aplikacji znajdziesz też tematy gramatyczne wyjaśnione po polsku, tematyczne listy słówek i odmianę 400 czasowników.",
+        a: "Wszystkie sześć, od A1 do C2, każdy z 12 jednostkami i egzaminem końcowym. W aplikacji znajdziesz też tematy gramatyczne wyjaśnione po polsku, tematyczne listy słówek i odmianę 400 czasowników.",
       },
       {
         q: "Czy po 7 dniach będę mówić płynnie?",

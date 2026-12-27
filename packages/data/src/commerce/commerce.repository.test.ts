@@ -27,7 +27,7 @@ beforeEach(async () => {
 });
 
 describe("commerce repositories", () => {
-  it("ships each course's catalogue: Premium and every published level active, the hidden levels draft", async () => {
+  it("ships each course's catalogue: Premium and every level, all on sale", async () => {
     const products = await repos.products.list();
 
     expect(products.map((p) => [p.courseId, p.id, p.status, p.currency])).toEqual([
@@ -35,18 +35,18 @@ describe("commerce repositories", () => {
       ["es-pl", "premium-yearly", "active", "PLN"],
       ["es-pl", "course-a1", "active", "PLN"],
       ["es-pl", "course-a2", "active", "PLN"],
-      ["es-pl", "course-b1", "draft", "PLN"],
-      ["es-pl", "course-b2", "draft", "PLN"],
-      ["es-pl", "course-c1", "draft", "PLN"],
-      ["es-pl", "course-c2", "draft", "PLN"],
+      ["es-pl", "course-b1", "active", "PLN"],
+      ["es-pl", "course-b2", "active", "PLN"],
+      ["es-pl", "course-c1", "active", "PLN"],
+      ["es-pl", "course-c2", "active", "PLN"],
       ["pl-es", "pl-es-premium-monthly", "active", "EUR"],
       ["pl-es", "pl-es-premium-yearly", "active", "EUR"],
       ["pl-es", "pl-es-course-a1", "active", "EUR"],
       ["pl-es", "pl-es-course-a2", "active", "EUR"],
       ["pl-es", "pl-es-course-b1", "active", "EUR"],
       ["pl-es", "pl-es-course-b2", "active", "EUR"],
-      ["pl-es", "pl-es-course-c1", "draft", "EUR"],
-      ["pl-es", "pl-es-course-c2", "draft", "EUR"],
+      ["pl-es", "pl-es-course-c1", "active", "EUR"],
+      ["pl-es", "pl-es-course-c2", "active", "EUR"],
     ]);
     expect(products.every((p) => p.providerPriceId === null)).toBe(true);
   });

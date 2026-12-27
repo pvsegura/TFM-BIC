@@ -61,7 +61,7 @@ describe("the shipped content catalog", () => {
     });
   });
 
-  it("registers Spanish as the active course: A1 and A2 available, B1-C2 planned", () => {
+  it("registers Spanish as the active course, with every level available", () => {
     expect(catalog.languages.find((l) => l.code === ES)).toEqual({
       code: "es",
       name: "Spanish",
@@ -73,34 +73,28 @@ describe("the shipped content catalog", () => {
     const status = Object.fromEntries(
       catalog.languageLevels.filter((l) => l.languageId === ES).map((l) => [l.levelId, l.status]),
     );
-    expect(status).toEqual({
-      a1: "available",
-      a2: "available",
-      b1: "planned",
-      b2: "planned",
-      c1: "planned",
-      c2: "planned",
-    });
+    expect(status).toEqual(Object.fromEntries(CEFR_LEVELS.map((l) => [l.id, "available"])));
   });
 
-  it("declares Polish A1-B2 available and C1-C2 planned, and backs each available level with published content", () => {
-    const status = Object.fromEntries(
-      catalog.languageLevels.filter((l) => l.languageId === PL).map((l) => [l.levelId, l.status]),
-    );
-
-    expect(Object.keys(status).sort()).toEqual(CEFR_LEVELS.map((l) => l.id));
-    for (const level of CEFR_LEVELS) {
-      const available = ["a1", "a2", "b1", "b2"].includes(level.id);
-      expect(status[level.id], level.id).toBe(available ? "available" : "planned");
-      if (!available) continue;
-      const items = catalog.content.filter(
-        (c) => c.languageId === PL && c.levelId === level.id && isPublished(c),
+  it("declares every level of both courses available, each backed by published lessons", () => {
+    for (const language of [ES, PL]) {
+      const status = Object.fromEntries(
+        catalog.languageLevels
+          .filter((l) => l.languageId === language)
+          .map((l) => [l.levelId, l.status]),
       );
-      expect(items.length, level.id).toBeGreaterThanOrEqual(4);
-      expect(
-        items.some((c) => c.type === "lesson"),
-        level.id,
-      ).toBe(true);
+      expect(Object.keys(status).sort()).toEqual(CEFR_LEVELS.map((l) => l.id));
+      for (const level of CEFR_LEVELS) {
+        expect(status[level.id], `${language} ${level.id}`).toBe("available");
+        const lessons = catalog.content.filter(
+          (c) =>
+            c.languageId === language &&
+            c.levelId === level.id &&
+            c.type === "lesson" &&
+            isPublished(c),
+        );
+        expect(lessons.length, `${language} ${level.id}`).toBeGreaterThanOrEqual(12);
+      }
     }
   });
 
@@ -168,16 +162,12 @@ describe("the shipped content through the real use cases", () => {
     expect(languages.map((l) => l.code).sort()).toEqual(["es", "pl"]);
   });
 
-  it("offers Spanish A1 and A2 as selectable and B1-C2 as planned", async () => {
+  it("offers every Spanish level as selectable", async () => {
     const { levels } = await new ListLanguageLevelsUseCase(repository).execute({ languageId: ES });
 
-    expect(levels.filter((l) => l.status === "available").map((l) => l.id)).toEqual(["a1", "a2"]);
-    expect(levels.filter((l) => l.status === "planned").map((l) => l.id)).toEqual([
-      "b1",
-      "b2",
-      "c1",
-      "c2",
-    ]);
+    expect(levels.map((l) => [l.id, l.status])).toEqual(
+      CEFR_LEVELS.map((l) => [l.id, "available"]),
+    );
   });
 
   it("lists published Spanish A1 content (the 7-day challenge) in order, and every item can be read in full", async () => {

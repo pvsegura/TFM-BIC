@@ -84,7 +84,7 @@ export const es: Messages = {
         title: "Aprender polaco",
         links: [
           { to: "/es/curso-de-polaco", label: "Curso de polaco para hispanohablantes" },
-          { to: "/es/aprender/pl", label: "Temario A1–B2" },
+          { to: "/es/aprender/pl", label: "Temario A1–C2" },
           { to: "/es/precios", label: "Precios" },
           { to: "/es/preguntas-frecuentes", label: "Preguntas frecuentes" },
           { to: "/register", label: "Crear una cuenta gratis" },
@@ -549,7 +549,7 @@ export const es: Messages = {
       ],
       levelsTitle: "Siguientes niveles",
       levelsBody:
-        "A2 ya está disponible en la aplicación. B1 y B2 están en preparación. No vendemos niveles que todavía no existen.",
+        "Los seis niveles, de A1 a C2, ya están disponibles en la aplicación. Cada uno se puede comprar por separado o usar con Premium.",
       cta: "Empieza con el reto de 7 días",
     },
     pricing: {
@@ -583,7 +583,7 @@ export const es: Messages = {
       comingSoon: "Próximamente",
       comingSoonBody: "En preparación: todavía no se puede comprar.",
       premiumFeatures: [
-        "todo el curso de polaco disponible (niveles A1, A2, B1 y B2)",
+        "todo el curso de polaco disponible (los seis niveles, de A1 a C2)",
         "el entrenador de memoria completo",
         "todos los ejercicios y grabaciones",
         "estadísticas y plan de repasos",
@@ -614,7 +614,7 @@ export const es: Messages = {
         },
         {
           q: "¿Qué niveles incluye?",
-          a: "A1, A2, B1 y B2, cada uno con 12 unidades y un examen final. Además tienes temas de gramática explicados en español, listas de vocabulario por temas y la conjugación de 400 verbos.",
+          a: "Los seis, de A1 a C2, cada uno con 12 unidades y un examen final. Además tienes temas de gramática explicados en español, listas de vocabulario por temas y la conjugación de 400 verbos.",
         },
         {
           q: "¿Cuánto tiempo necesito al día?",
