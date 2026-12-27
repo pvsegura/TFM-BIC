@@ -85,6 +85,7 @@ export {
   lessonResponseSchema,
   lessonSummaryResponseSchema,
   type LessonCompletionResponse,
+  type LessonListItemResponse,
   type LessonListQuery,
   type LessonListResponse,
   type LessonProgressResponse,

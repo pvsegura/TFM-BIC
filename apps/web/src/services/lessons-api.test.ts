@@ -49,7 +49,7 @@ afterEach(() => {
 
 describe("fetchLessons", () => {
   it("GETs /lessons with the language and level, sending the session cookie and asking for JSON", async () => {
-    stub(200, { lessons: [SUMMARY] });
+    stub(200, { lessons: [{ ...SUMMARY, locked: false }] });
 
     const result = await fetchLessons("pl", "a1");
 

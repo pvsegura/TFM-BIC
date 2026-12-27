@@ -59,6 +59,7 @@ function summary(id: string, title: string, progress: object = NOT_STARTED) {
     description: `About ${title}.`,
     order: 10,
     instructionLanguage: "en",
+    locked: false,
     progress,
   };
 }

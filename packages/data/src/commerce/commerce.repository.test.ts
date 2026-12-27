@@ -1,9 +1,14 @@
+import { readFileSync } from "node:fs";
+
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 
 import type { PgliteTestDb } from "../db/test-support/pglite-test-db.js";
 import { createVerbysiaTestDb } from "../memory/db/test-support/create-test-db.js";
 import { createCommerceRepositories, type CommerceRepositories } from "./commerce.repository.js";
 import type { CommerceDb } from "./db/client.js";
+
+const read = <T>(path: string) =>
+  JSON.parse(readFileSync(new URL(`../../../../content/${path}`, import.meta.url), "utf8")) as T;
 
 const now = new Date("2026-11-21T10:00:00.000Z");
 
@@ -22,23 +27,47 @@ beforeEach(async () => {
 });
 
 describe("commerce repositories", () => {
-  it("ships each course's launch catalogue: A1 and Premium active, later levels draft, nothing purchasable yet", async () => {
+  it("ships each course's catalogue: Premium and every published level active, the hidden levels draft", async () => {
     const products = await repos.products.list();
 
     expect(products.map((p) => [p.courseId, p.id, p.status, p.currency])).toEqual([
       ["es-pl", "premium-monthly", "active", "PLN"],
       ["es-pl", "premium-yearly", "active", "PLN"],
       ["es-pl", "course-a1", "active", "PLN"],
-      ["es-pl", "course-a2", "draft", "PLN"],
+      ["es-pl", "course-a2", "active", "PLN"],
       ["es-pl", "course-b1", "draft", "PLN"],
       ["es-pl", "course-b2", "draft", "PLN"],
+      ["es-pl", "course-c1", "draft", "PLN"],
+      ["es-pl", "course-c2", "draft", "PLN"],
       ["pl-es", "pl-es-premium-monthly", "active", "EUR"],
       ["pl-es", "pl-es-premium-yearly", "active", "EUR"],
       ["pl-es", "pl-es-course-a1", "active", "EUR"],
-      ["pl-es", "pl-es-course-a2", "draft", "EUR"],
-      ["pl-es", "pl-es-course-b1", "draft", "EUR"],
+      ["pl-es", "pl-es-course-a2", "active", "EUR"],
+      ["pl-es", "pl-es-course-b1", "active", "EUR"],
+      ["pl-es", "pl-es-course-b2", "active", "EUR"],
+      ["pl-es", "pl-es-course-c1", "draft", "EUR"],
+      ["pl-es", "pl-es-course-c2", "draft", "EUR"],
     ]);
     expect(products.every((p) => p.providerPriceId === null)).toBe(true);
+  });
+
+  it("sells exactly the levels students can open: a level's product is active only once it is published", async () => {
+    const products = await repos.products.list();
+    for (const { id, language } of read<{ courses: { id: string; language: string }[] }>(
+      "courses.json",
+    ).courses) {
+      const { levels } = read<{ levels: { id: string; status: string }[] }>(
+        `languages/${language}/language.json`,
+      );
+      for (const level of levels) {
+        const product = products.find(
+          (p) => p.courseId === id && p.licenceKind === `COURSE_${level.id.toUpperCase()}`,
+        );
+        expect(product?.status, `${id} ${level.id}`).toBe(
+          level.status === "available" ? "active" : "draft",
+        );
+      }
+    }
   });
 
   it("updates a product's price and status", async () => {

@@ -66,7 +66,13 @@ describe("lessonProgressResponseSchema", () => {
 
 describe("lessonListResponseSchema", () => {
   it("accepts a list of lesson summaries with progress", () => {
-    expect(lessonListResponseSchema.parse({ lessons: [summary] }).lessons).toHaveLength(1);
+    expect(
+      lessonListResponseSchema.parse({ lessons: [{ ...summary, locked: true }] }).lessons,
+    ).toEqual([{ ...summary, locked: true }]);
+  });
+
+  it("requires every lesson to say whether it is locked", () => {
+    expect(lessonListResponseSchema.safeParse({ lessons: [summary] }).success).toBe(false);
   });
 
   it("accepts an empty list", () => {
@@ -78,6 +84,7 @@ describe("lessonListResponseSchema", () => {
       lessons: [
         {
           ...summary,
+          locked: false,
           blocks: [{ type: "explanation", text: "x" }],
           status: "draft",
           type: "lesson",
@@ -85,7 +92,7 @@ describe("lessonListResponseSchema", () => {
       ],
     });
 
-    expect(parsed.lessons[0]).toEqual(summary);
+    expect(parsed.lessons[0]).toEqual({ ...summary, locked: false });
   });
 });
 

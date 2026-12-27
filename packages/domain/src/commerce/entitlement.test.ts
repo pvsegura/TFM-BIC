@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { canAccess, hasPremium, type Licence } from "./entitlement.js";
+import { canAccess, hasPremium, LICENCE_KINDS, type Licence } from "./entitlement.js";
 
 const now = new Date("2026-11-21T10:00:00.000Z");
 const past = new Date("2026-01-01T00:00:00.000Z");
@@ -25,6 +25,26 @@ describe("canAccess", () => {
     expect(canAccess(owned, { tier: "course", levelId: "a1", courseId: "aa-bb" }, now)).toBe(true);
     expect(canAccess(owned, { tier: "course", levelId: "a2", courseId: "aa-bb" }, now)).toBe(false);
     expect(hasPremium(owned, now, "aa-bb")).toBe(false);
+  });
+
+  it.each([
+    ["a1", "COURSE_A1"],
+    ["a2", "COURSE_A2"],
+    ["b1", "COURSE_B1"],
+    ["b2", "COURSE_B2"],
+    ["c1", "COURSE_C1"],
+    ["c2", "COURSE_C2"],
+  ] as const)("every level can be bought on its own: %s with %s", (levelId, kind) => {
+    const access = { tier: "course", levelId, courseId: "aa-bb" } as const;
+    expect(canAccess([licence(kind)], access, now)).toBe(true);
+    const others = LICENCE_KINDS.filter((k) => k.startsWith("COURSE_") && k !== kind);
+    expect(
+      canAccess(
+        others.map((k) => licence(k)),
+        access,
+        now,
+      ),
+    ).toBe(false);
   });
 
   it("opens every level of its course while Premium is active, and nothing after it ends", () => {

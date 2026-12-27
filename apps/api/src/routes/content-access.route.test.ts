@@ -116,6 +116,38 @@ describe("server-side licence gate on paid lessons", () => {
     expect(lesson.statusCode).toBe(403);
   });
 
+  it("marks in the lesson list what the learner cannot open, and unmarks it with the licence", async () => {
+    const built = build();
+    const { userId, cookies } = await signIn(built);
+    const lockedIds = async () => {
+      const response = await built.app.inject({
+        method: "GET",
+        url: "/lessons?language=pl&level=a1",
+        cookies,
+      });
+      expect(response.statusCode).toBe(200);
+      const { lessons } = response.json<{ lessons: { id: string; locked: boolean }[] }>();
+      expect(lessons.length).toBeGreaterThan(1);
+      return lessons.filter((lesson) => lesson.locked).map((lesson) => lesson.id);
+    };
+
+    expect(await lockedIds()).toEqual([PAID]);
+
+    await built.commerce.licences.grant({
+      userId,
+      courseId: "pl-en",
+      kind: "COURSE_A1",
+      startsAt: new Date("2025-01-01T00:00:00.000Z"),
+      endsAt: null,
+      source: "admin",
+      sourceId: null,
+      note: null,
+      createdAt: NOW,
+    });
+
+    expect(await lockedIds()).toEqual([]);
+  });
+
   it("still answers 404 (not 403) for an id that names nothing", async () => {
     const built = build();
     const { cookies } = await signIn(built);

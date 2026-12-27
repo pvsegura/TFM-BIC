@@ -11,6 +11,8 @@ export const LICENCE_KINDS = [
   "COURSE_A2",
   "COURSE_B1",
   "COURSE_B2",
+  "COURSE_C1",
+  "COURSE_C2",
   "PREMIUM_MONTHLY",
   "PREMIUM_YEARLY",
 ] as const;
@@ -44,6 +46,8 @@ const COURSE_LICENCE: Partial<Record<LevelId, LicenceKind>> = {
   a2: "COURSE_A2",
   b1: "COURSE_B1",
   b2: "COURSE_B2",
+  c1: "COURSE_C1",
+  c2: "COURSE_C2",
 };
 
 const PREMIUM: readonly LicenceKind[] = ["PREMIUM_MONTHLY", "PREMIUM_YEARLY"];

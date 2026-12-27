@@ -60,6 +60,8 @@ export const admin = {
     COURSE_A2: "Kurs A2",
     COURSE_B1: "Kurs B1",
     COURSE_B2: "Kurs B2",
+    COURSE_C1: "Kurs C1",
+    COURSE_C2: "Kurs C2",
     PREMIUM_MONTHLY: "Premium miesięcznie",
     PREMIUM_YEARLY: "Premium rocznie",
   },

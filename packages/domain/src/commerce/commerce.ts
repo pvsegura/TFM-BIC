@@ -4,7 +4,7 @@ import type { Licence, LicenceKind } from "./entitlement.js";
 export const PRODUCT_BILLING = ["one_off", "monthly", "yearly"] as const;
 export type ProductBilling = (typeof PRODUCT_BILLING)[number];
 
-/** `draft` products are never offered for sale (A2–B2 until their content exists). */
+/** `draft` products are never offered for sale (levels not published yet). */
 export const PRODUCT_STATUSES = ["draft", "active", "archived"] as const;
 export type ProductStatus = (typeof PRODUCT_STATUSES)[number];
 

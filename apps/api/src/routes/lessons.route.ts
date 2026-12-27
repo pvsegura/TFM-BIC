@@ -79,7 +79,8 @@ function toLessonResponse({ lesson, progress }: LessonDetail) {
  * of routes for every language and level. Lessons are M5 content items of type
  * `lesson`; only the student's progress is stored.
  *
- * - `GET /lessons?language=&level=` — lesson cards with the caller's progress.
+ * - `GET /lessons?language=&level=` — lesson cards with the caller's progress and whether each is
+ *   locked (paid, and the caller has no licence for it).
  * - `GET /lessons/:lessonId` — one lesson with its blocks and the caller's progress.
  * - `POST /lessons/:lessonId/start` — the caller opened the lesson (idempotent).
  * - `POST /lessons/:lessonId/complete` — the caller finished it (idempotent). The response also
@@ -120,13 +121,23 @@ export function registerLessonRoutes(
     }
 
     return privateResponse(reply, mapLessonError, async () => {
+      const userId = sessionUserId(request);
       const lessons = await useCases.listLessons.execute({
         ...(query.data.instruction ? { instructionLanguage: query.data.instruction } : {}),
-        userId: sessionUserId(request),
+        userId,
         languageId: query.data.language,
         levelId: query.data.level,
       });
-      return lessonListResponseSchema.parse({ lessons: lessons.map(toSummaryResponse) });
+      const locked = await deps.contentGate?.lockedAmong(
+        userId,
+        lessons.map((lesson) => lesson.id),
+      );
+      return lessonListResponseSchema.parse({
+        lessons: lessons.map((lesson) => ({
+          ...toSummaryResponse(lesson),
+          locked: locked?.has(lesson.id) ?? false,
+        })),
+      });
     });
   });
 

@@ -47,7 +47,15 @@ export const lessonSummaryResponseSchema = z.object({
 });
 export type LessonSummaryResponse = z.infer<typeof lessonSummaryResponseSchema>;
 
-export const lessonListResponseSchema = z.object({ lessons: z.array(lessonSummaryResponseSchema) });
+/** A lesson in the student's list: `locked` = paid, and this student holds no licence that opens it. */
+export const lessonListItemResponseSchema = lessonSummaryResponseSchema.extend({
+  locked: z.boolean(),
+});
+export type LessonListItemResponse = z.infer<typeof lessonListItemResponseSchema>;
+
+export const lessonListResponseSchema = z.object({
+  lessons: z.array(lessonListItemResponseSchema),
+});
 export type LessonListResponse = z.infer<typeof lessonListResponseSchema>;
 
 /** One lesson with everything the viewer renders. `blocks` reuse the one block

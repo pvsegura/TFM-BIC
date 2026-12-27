@@ -142,6 +142,7 @@ describe("GET /lessons", () => {
       order: 10,
       instructionLanguage: "en",
       progress: { status: "not_started", startedAt: null, completedAt: null },
+      locked: false,
     });
   });
 
@@ -157,6 +158,7 @@ describe("GET /lessons", () => {
       "instructionLanguage",
       "languageId",
       "levelId",
+      "locked",
       "order",
       "progress",
       "title",

@@ -1,12 +1,12 @@
-import type { LessonSummaryResponse } from "@verbysia/contracts";
+import type { LessonListItemResponse } from "@verbysia/contracts";
 
 import { LessonCard } from "./lesson-card.js";
 import { m } from "../i18n/index.js";
 
 export interface LessonListProps {
   /** Already in display order — the API sorts by explicit `order`. */
-  lessons: readonly LessonSummaryResponse[];
-  getHref: (lesson: LessonSummaryResponse) => string;
+  lessons: readonly LessonListItemResponse[];
+  getHref: (lesson: LessonListItemResponse) => string;
 }
 
 /**

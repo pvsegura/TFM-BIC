@@ -132,6 +132,7 @@ export const learn = {
       in_progress: "Kontynuuj lekcję",
       completed: "Powtórz lekcję",
     },
+    locked: "Płatna",
     statuses: { not_started: "Nierozpoczęta", in_progress: "W trakcie", completed: "Ukończona" },
     loadingLesson: "Wczytywanie lekcji…",
     notFoundTitle: "Nie znaleziono lekcji",

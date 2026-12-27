@@ -404,7 +404,7 @@ export const marketing = {
   pricing: {
     metaTitle: "Cennik kursu hiszpańskiego online | Verbysia",
     metaDescription:
-      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kurs A1 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
+      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kursy A1 i A2 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
     title: "Cennik",
     lead: "Zacznij za darmo. Gdy będziesz gotowy, wybierz plan — bez ukrytych kosztów i bez wymyślonych „promocji”.",
     paymentsNotice:
@@ -483,7 +483,7 @@ export const marketing = {
       },
       {
         q: "Ile to kosztuje?",
-        a: "Wyzwanie 7 dni i plan darmowy są bezpłatne. Ceny kursu A1 i planu Premium znajdziesz w cenniku. Płatności online uruchomimy wkrótce.",
+        a: "Wyzwanie 7 dni i plan darmowy są bezpłatne. Ceny kursów i planu Premium znajdziesz w cenniku. Płatności online uruchomimy wkrótce.",
       },
       {
         q: "Co z moimi danymi?",

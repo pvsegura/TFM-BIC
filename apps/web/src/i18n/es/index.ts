@@ -555,7 +555,7 @@ export const es: Messages = {
     pricing: {
       metaTitle: "Precios del curso de polaco — Verbysia",
       metaDescription:
-        "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y el curso A1 con pago único. Precios en euros, IVA incluido.",
+        "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y cada nivel con pago único. Precios en euros, IVA incluido.",
       title: "Precios del curso de polaco",
       lead: "Empieza gratis. Cuando estés listo, elige un plan: sin costes ocultos ni «ofertas» inventadas.",
       paymentsNotice:
@@ -634,7 +634,7 @@ export const es: Messages = {
         },
         {
           q: "¿Cuánto cuesta?",
-          a: "La parte gratuita no cuesta nada. Los precios del curso A1 y de Premium, en euros, están en la página de precios. Los pagos online se activarán pronto.",
+          a: "La parte gratuita no cuesta nada. Los precios de cada nivel y de Premium, en euros, están en la página de precios. Los pagos online se activarán pronto.",
         },
         {
           q: "¿Puedo seguir también el curso de español para polacos?",
@@ -760,6 +760,8 @@ export const es: Messages = {
       COURSE_A2: "Curso A2",
       COURSE_B1: "Curso B1",
       COURSE_B2: "Curso B2",
+      COURSE_C1: "Curso C1",
+      COURSE_C2: "Curso C2",
       PREMIUM_MONTHLY: "Premium mensual",
       PREMIUM_YEARLY: "Premium anual",
     },
@@ -992,6 +994,7 @@ export const es: Messages = {
         in_progress: "Continuar lección",
         completed: "Repasar lección",
       },
+      locked: "De pago",
       statuses: { not_started: "Sin empezar", in_progress: "En curso", completed: "Completada" },
       loadingLesson: "Cargando la lección…",
       notFoundTitle: "Lección no encontrada",

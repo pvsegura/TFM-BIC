@@ -60,7 +60,7 @@ const SUMMARY = {
   progress: NOT_STARTED,
 };
 // Branded ids (LanguageId) are plain strings at runtime; the API client validates them for real.
-const LIST = { lessons: [SUMMARY] } as unknown as LessonListResponse;
+const LIST = { lessons: [{ ...SUMMARY, locked: false }] } as unknown as LessonListResponse;
 const LESSON = {
   ...SUMMARY,
   blocks: [{ type: "explanation", text: "Hello." }],

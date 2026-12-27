@@ -1,4 +1,4 @@
-import type { LessonSummaryResponse } from "@verbysia/contracts";
+import type { LessonListItemResponse } from "@verbysia/contracts";
 import { renderWithProviders } from "@verbysia/testing";
 import { screen, within } from "@testing-library/react";
 import { createRoutesStub } from "react-router";
@@ -15,11 +15,12 @@ function lesson(id: string, status: "not_started" | "in_progress" | "completed" 
     description: `About ${id}`,
     order: 1,
     instructionLanguage: "en",
+    locked: false,
     progress: { status, startedAt: null, completedAt: null },
-  } as LessonSummaryResponse;
+  } as LessonListItemResponse;
 }
 
-function renderList(lessons: LessonSummaryResponse[]) {
+function renderList(lessons: LessonListItemResponse[]) {
   const Stub = createRoutesStub([
     {
       path: "/",
