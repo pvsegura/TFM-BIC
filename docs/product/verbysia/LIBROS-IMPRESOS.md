@@ -30,14 +30,19 @@ pendientes.
 
 1. Para probar sin gastar, crea una cuenta en `developers.sandbox.lulu.com`. Es distinta de la real, que está en
    `developers.lulu.com`.
-2. En la cuenta, añade una tarjeta: Lulu cobra ahí cada libro que imprime.
-3. Copia la «client key» y el «client secret» de la API.
+2. En **Profile → Payments & Billing Data**, pulsa **Add Payment Method**. Con una tarjeta guardada, Lulu cobra cada pedido
+   solo; sin ella, cada pedido espera a que lo pagues a mano y no se imprime. En el sandbox usa la
+   [tarjeta de prueba de Lulu](https://help.api.lulu.com/en/support/solutions/articles/64000306383-do-you-have-a-sandbox-environment-),
+   nunca una real.
+3. Genera la «client key» y el «client secret» en
+   [API keys del sandbox](https://developers.sandbox.lulu.com/user-profile/api-keys) (la cuenta real tiene
+   [su propia página](https://developers.lulu.com/user-profile/api-keys)).
 
 ## Paso 2. Almacén de los PDF (Cloudflare R2)
 
 1. Crea una cuenta en Cloudflare y activa R2. La capa gratuita (10 GB) sobra: los libros ocupan menos de 1 GB.
 2. Crea un bucket llamado `verbysia-books`, con jurisdicción **EU** (no se puede cambiar después). Déjalo privado.
-3. En R2 → _Manage API Tokens_, crea dos claves limitadas a ese bucket:
+3. En R2 → **Overview → Account Details → API Tokens → Manage**, crea dos claves limitadas a ese bucket:
    - **Object Read only**, para el servidor (Render).
    - **Object Read & Write**, para subir los libros desde tu ordenador.
 
@@ -80,6 +85,8 @@ Para probar con el sandbox antes de tener los datos legales, añade `--draft`.
 
 ## Si algo falla
 
+- **La subida responde `403 (AccessDenied)`**: la clave de `.env.books.local` no puede escribir. Casi siempre las dos claves
+  están cambiadas con las de Render. Añade `--check` a la orden de subida para ver dónde puede leer, sin subir nada.
 - **El pedido se queda en «pagado» con un problema**: la causa sale en el panel. Corrígela y pulsa **Enviar a la
   imprenta**. No se imprime dos veces.
 - **Dirección equivocada**: solo se puede cambiar antes de imprimir. Reembolsa el pedido y pide al alumno que lo repita.
@@ -91,6 +98,7 @@ Para probar con el sandbox antes de tener los datos legales, añade `--draft`.
 - Formato Lulu `0827X1169.BW.STD.PB.060UW444.MXX`: A4, blanco y negro, tapa blanda mate. Envío `MAIL`.
 - Archivos: `{curso}/{nivel}/{podrecznik|zeszyt}-{interior|cover|digital}.pdf`. Lulu recibe enlaces que caducan a los
   7 días; el alumno, enlaces de 5 minutos.
+- Lulu exige la provincia en España (no en Polonia): se deduce del código postal.
 - Fuentes: [API de Lulu](https://api.lulu.com/docs/),
   [direcciones firmadas de R2](https://developers.cloudflare.com/r2/api/s3/presigned-urls/),
   [claves de R2](https://developers.cloudflare.com/r2/api/tokens/).

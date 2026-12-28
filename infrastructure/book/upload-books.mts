@@ -7,6 +7,8 @@
  * write) are read from the environment or from `.env.books.local` in the repository root, which
  * git ignores. A book that still has unfinished legal details ("[… PENDIENTE]") is refused: it
  * would be printed and sold like that. `--draft` uploads it anyway, to test with Lulu's sandbox.
+ *
+ * `--check` uploads nothing: it tells where the key can read, to find out why an upload is refused.
  */
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -38,6 +40,37 @@ function setting(name: string): string {
   const value = process.env[name];
   if (!value) throw new Error(`${name} is not set (see .env.example and LIBROS-IMPRESOS.md).`);
   return value;
+}
+
+/**
+ * Asks for a file that does not exist, at each address the bucket could have: "not found" means
+ * the key can read there, a refusal that it cannot. Never prints a key or the account's id.
+ */
+async function check() {
+  const bucket = setting("BOOKS_STORAGE_BUCKET");
+  const { protocol, host, pathname } = new URL(setting("BOOKS_STORAGE_ENDPOINT"));
+  const [account = "", ...rest] = host.split(".");
+  console.log(`Address in the settings: ${protocol}//<account>.${rest.join(".")}${pathname}`);
+  console.log(
+    `Account id looks right (32 letters a-f and digits): ${String(/^[0-9a-f]{32}$/.test(account))}`,
+  );
+  console.log(`Bucket in the settings: "${bucket}"`);
+  for (const [name, domain] of [
+    ["European Union", "eu.r2.cloudflarestorage.com"],
+    ["no jurisdiction", "r2.cloudflarestorage.com"],
+  ] as const) {
+    const files = new S3BookFiles({
+      endpoint: `https://${account}.${domain}`,
+      bucket,
+      accessKeyId: setting("BOOKS_STORAGE_ACCESS_KEY_ID"),
+      secretAccessKey: setting("BOOKS_STORAGE_SECRET_ACCESS_KEY"),
+    });
+    const answer = await files.exists("check/does-not-exist").then(
+      () => "can read (or the bucket is not there)",
+      (error: unknown) => (error instanceof Error ? error.message : String(error)),
+    );
+    console.log(`${name}: ${answer}`);
+  }
 }
 
 async function main() {
@@ -89,4 +122,4 @@ async function main() {
   }
 }
 
-await main();
+await (process.argv.includes("--check") ? check() : main());

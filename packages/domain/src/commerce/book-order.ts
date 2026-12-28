@@ -44,7 +44,22 @@ export function levelOfLicence(kind: LicenceKind): BookLevel | undefined {
 export const BOOK_COUNTRIES = ["PL", "ES"] as const;
 export type BookCountry = (typeof BOOK_COUNTRIES)[number];
 
-const POSTCODES: Record<BookCountry, RegExp> = { PL: /^\d{2}-\d{3}$/, ES: /^\d{5}$/ };
+/** In Spain the first two digits are the province's number, 01 to 52. */
+const POSTCODES: Record<BookCountry, RegExp> = {
+  PL: /^\d{2}-\d{3}$/,
+  ES: /^(?:0[1-9]|[1-4]\d|5[0-2])\d{3}$/,
+};
+
+/** The provinces' ISO 3166-2:ES codes, in the order of their official numbers (01 = Álava). */
+const PROVINCES = (
+  "VI AB A AL AV BA PM B BU CC CA CS CR CO C CU GI GR GU SS H HU J LE L LO " +
+  "LU M MA MU NA OR O P GC PO SA TF S SG SE SO T TE TO V VA BI ZA Z CE ML"
+).split(" ");
+
+/** The ISO 3166-2 code of a Spanish postcode's province: Lulu asks for it, the buyer need not. */
+export function provinceOfPostcode(postcode: string): string | undefined {
+  return PROVINCES[Number(postcode.slice(0, 2)) - 1];
+}
 
 export function isPostcodeOf(country: BookCountry, postcode: string): boolean {
   return POSTCODES[country].test(postcode);

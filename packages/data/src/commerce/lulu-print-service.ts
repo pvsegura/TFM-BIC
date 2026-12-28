@@ -7,6 +7,7 @@ import {
   type PrintService,
   type WebhookHeaders,
 } from "@verbysia/application";
+import { provinceOfPostcode } from "@verbysia/domain";
 import { z } from "zod";
 
 export interface LuluSettings {
@@ -138,6 +139,8 @@ export class LuluPrintService implements PrintService {
           city: address.city,
           postcode: address.postcode,
           country_code: address.country,
+          // Lulu requires it in Spain and not in Poland ("Countries that require valid state code").
+          ...(address.country === "ES" ? { state_code: provinceOfPostcode(address.postcode) } : {}),
           phone_number: address.phone,
           // Ours, not the buyer's: the parcel's messages come from us, and Lulu gets less data.
           email: this.settings.contactEmail,

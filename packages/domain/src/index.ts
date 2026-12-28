@@ -667,6 +667,7 @@ export {
   bookFileKey,
   grantsOnlineAccess,
   isPostcodeOf,
+  provinceOfPostcode,
   levelOfLicence,
   PRODUCT_DELIVERIES,
   shipsBooks,

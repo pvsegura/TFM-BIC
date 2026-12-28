@@ -13,6 +13,7 @@ export interface BookStorageSettings {
 }
 
 const TIMEOUT_MS = 15_000;
+const UPLOAD_TRIES = 4;
 const sha256 = (text: string) => createHash("sha256").update(text, "utf8").digest("hex");
 const hmac = (key: string | Buffer, text: string) =>
   createHmac("sha256", key).update(text, "utf8").digest();
@@ -78,6 +79,8 @@ export class S3BookFiles implements BookFiles {
     private readonly settings: BookStorageSettings,
     private readonly request: typeof fetch = fetch,
     private readonly now: () => Date = () => new Date(),
+    private readonly wait: (ms: number) => Promise<unknown> = (ms) =>
+      new Promise((resolve) => setTimeout(resolve, ms)),
   ) {}
 
   private sign(method: "GET" | "HEAD" | "PUT", key: string, expiresInSeconds: number): string {
@@ -110,9 +113,27 @@ export class S3BookFiles implements BookFiles {
     return true;
   }
 
-  /** Used by the upload command only. */
+  /** Used by the upload command only. A PDF weighs tens of MB, so a dropped connection is retried. */
   async upload(key: string, body: Uint8Array<ArrayBuffer>): Promise<void> {
-    const response = await this.request(this.sign("PUT", key, 900), {
+    for (let attempt = 1; ; attempt += 1) {
+      const last = attempt === UPLOAD_TRIES;
+      const response = await this.put(key, body).catch((cause: unknown) => {
+        if (last) throw new Error(`The connection dropped while uploading ${key}.`, { cause });
+      });
+      if (response?.ok) return;
+      if (response && (last || response.status < 500)) {
+        // Only the code: the rest of the answer can repeat the credential used.
+        const code = /<Code>(\w+)<\/Code>/.exec(await response.text())?.[1];
+        throw new Error(
+          `The book storage answered ${String(response.status)}${code ? ` (${code})` : ""} for ${key}.`,
+        );
+      }
+      await this.wait(attempt * 2_000);
+    }
+  }
+
+  private put(key: string, body: Uint8Array<ArrayBuffer>): Promise<Response> {
+    return this.request(this.sign("PUT", key, 900), {
       method: "PUT",
       body,
       headers: {
@@ -121,7 +142,5 @@ export class S3BookFiles implements BookFiles {
         "content-disposition": `attachment; filename="verbysia-${key.replaceAll("/", "-")}"`,
       },
     });
-    if (!response.ok)
-      throw new Error(`The book storage answered ${String(response.status)} for ${key}.`);
   }
 }

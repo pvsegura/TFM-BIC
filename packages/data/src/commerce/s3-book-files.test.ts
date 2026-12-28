@@ -10,6 +10,8 @@ const settings = {
 };
 const now = () => new Date("2026-12-27T10:00:00.000Z");
 
+const noWait = () => Promise.resolve();
+
 /** A storage answering every request with one status; records what it was asked. */
 function storage(status: number) {
   const calls: { method: string; url: URL; headers: Headers }[] = [];
@@ -21,7 +23,7 @@ function storage(status: number) {
     });
     return Promise.resolve(new Response(null, { status }));
   };
-  return { files: new S3BookFiles(settings, request, now), calls };
+  return { files: new S3BookFiles(settings, request, now, noWait), calls };
 }
 
 describe("signed links", () => {
@@ -70,5 +72,49 @@ describe("the storage", () => {
       'attachment; filename="verbysia-es-pl-a1-zeszyt-digital.pdf"',
     );
     await expect(storage(500).files.upload("a.pdf", new Uint8Array([1]))).rejects.toThrow("500");
+  });
+
+  it("says why the storage refused, by its error code only", async () => {
+    const refusal = `<?xml version="1.0"?><Error><Code>SignatureDoesNotMatch</Code><AWSAccessKeyId>KEY</AWSAccessKeyId></Error>`;
+    const files = new S3BookFiles(
+      settings,
+      () => Promise.resolve(new Response(refusal, { status: 403 })),
+      now,
+    );
+    await expect(files.upload("a.pdf", new Uint8Array([1]))).rejects.toThrow(
+      /^The book storage answered 403 \(SignatureDoesNotMatch\) for a\.pdf\.$/,
+    );
+  });
+
+  /** A storage whose first answers are the given ones; "cut" drops the connection. */
+  function unsteady(answers: (number | "cut")[]) {
+    let asked = 0;
+    const request: typeof fetch = () => {
+      const answer = answers[asked++] ?? 200;
+      return answer === "cut"
+        ? Promise.reject(new TypeError("fetch failed"))
+        : Promise.resolve(new Response(null, { status: answer }));
+    };
+    return { files: new S3BookFiles(settings, request, now, noWait), asked: () => asked };
+  }
+
+  it("tries an upload again when the connection drops or the storage fails for a moment", async () => {
+    const { files, asked } = unsteady(["cut", 503, 200]);
+    await files.upload("a.pdf", new Uint8Array([1]));
+    expect(asked()).toBe(3);
+  });
+
+  it("gives up after four tries, naming the file", async () => {
+    const { files, asked } = unsteady(["cut", "cut", "cut", "cut", 200]);
+    await expect(files.upload("a.pdf", new Uint8Array([1]))).rejects.toThrow(
+      "The connection dropped while uploading a.pdf",
+    );
+    expect(asked()).toBe(4);
+  });
+
+  it("does not insist when the storage refuses the key", async () => {
+    const { files, asked } = unsteady([403, 200]);
+    await expect(files.upload("a.pdf", new Uint8Array([1]))).rejects.toThrow("403");
+    expect(asked()).toBe(1);
   });
 });

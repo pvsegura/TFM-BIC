@@ -93,6 +93,16 @@ describe("sending an order to Lulu", () => {
     });
   });
 
+  // Lulu refuses an address in Spain without its province, and does not ask for one in Poland.
+  it("adds the province to an address in Spain", async () => {
+    const { service, calls } = lulu({ "POST /print-jobs/": [201, job("CREATED")] });
+    const address = { ...order.address, city: "Getafe", postcode: "28904", country: "ES" as const };
+    await service.createJob({ ...order, address });
+    expect(JSON.parse(calls[1]?.body ?? "")).toMatchObject({
+      shipping_address: { country_code: "ES", state_code: "M", postcode: "28904" },
+    });
+  });
+
   it("says why Lulu refused, without repeating the private file links", async () => {
     const { service } = lulu({
       "POST /print-jobs/": [400, { cover: "Cannot read https://f.example/2?X-Amz-Signature=abc" }],
