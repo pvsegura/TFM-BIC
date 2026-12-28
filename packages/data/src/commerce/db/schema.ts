@@ -31,8 +31,8 @@ const inList = (values: readonly string[]) => sql.raw(values.map((v) => `'${v}'`
 /**
  * What Verbysia sells. Prices are integers in the currency's minor unit (grosze for PLN) so no
  * rounding ever happens in the database. `status = 'draft'` products (levels not published
- * yet) are never offered for sale. `provider_price_id` is Stripe's id for this
- * price — empty until a provider is configured; checkout refuses a product without one.
+ * yet) are never offered for sale. `provider_price_id` is no
+ * longer used (it was Stripe's price id); the column stays so old rows are left as they are.
  */
 export const products = pgTable(
   "products",

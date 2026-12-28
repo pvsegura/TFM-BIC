@@ -74,7 +74,6 @@ export const admin = {
   },
   billing: { one_off: "jednorazowo", monthly: "miesięcznie", yearly: "rocznie" },
   editPrice: "Cena w groszach",
-  providerPrice: "ID ceny u operatora płatności",
   paypalPlan: "ID planu PayPal (subskrypcje)",
   saveProduct: "Zapisz produkt",
   saved: "Zapisano.",

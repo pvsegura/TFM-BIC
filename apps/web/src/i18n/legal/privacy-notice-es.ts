@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_ES: LegalDocument = {
-  version: "privacy-policy-v5",
-  date: "2026-12-27",
+  version: "privacy-policy-v6",
+  date: "2026-12-28",
   status: "draft-pending-legal-review",
   title: "Política de privacidad",
   reviewNote:
@@ -76,7 +76,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       id: "services",
       heading: "Servicios externos",
       items: [
-        "Pagos: Stripe (Stripe Payments Europe Ltd.) procesa los pagos. Cuando compras, recibe de nosotros tu email y el identificador de tu cuenta, y recoge tus datos de pago directamente en su propia página. Si eliges PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), recibe de nosotros el identificador de tu cuenta y el producto, y tú pagas en su página; en las suscripciones guardamos el identificador que PayPal da a tu cuenta de PayPal.",
+        "Pagos: PayPal (Europe) S.à r.l. et Cie, S.C.A. (PayPal) procesa los pagos. Cuando compras, recibe de nosotros el identificador de tu cuenta y el producto, y tú pagas en su página; en las suscripciones guardamos el identificador que PayPal da a tu cuenta de PayPal.",
         "Libros impresos: los imprime y envía Lulu Press, Inc. (Estados Unidos). Recibe el nombre del destinatario, la dirección de entrega y el teléfono, y los pasa al transportista; no recibe el email de tu cuenta. Los PDF de los libros se sirven desde el almacenamiento de Cloudflare, que recibe tu dirección IP cuando descargas uno. [Garantías de las transferencias pendientes de revisión legal.]",
         "Email: cuando se activa un proveedor de email (Resend), recibe tu dirección de email y el contenido de los emails que te enviamos.",
         "Audio de pronunciación: si el operador lo activa, el texto de una palabra o de un ejemplo de vocabulario se envía a la API Gemini de Google para generar el audio. No se envía nada sobre ti: ni tu nombre, ni tu email, ni el identificador de tu cuenta. Está desactivado por defecto.",
@@ -116,7 +116,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       id: "changes",
       heading: "Cambios en esta política",
       paragraphs: [
-        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v5.",
+        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v6.",
       ],
     },
   ],

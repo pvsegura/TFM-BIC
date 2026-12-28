@@ -227,11 +227,7 @@ function AddressForm({
             onClick={() => submit(method)}
             className="rounded-full bg-accent px-5 py-3 font-display font-bold text-primary disabled:opacity-50"
           >
-            {busy
-              ? payments.redirecting
-              : method === "paypal"
-                ? payments.payWithPayPal
-                : payments.payWithCard}
+            {busy ? payments.redirecting : payments.payWithPayPal}
           </button>
         ))}
         <button type="button" onClick={onCancel} className="px-4 py-2 underline">

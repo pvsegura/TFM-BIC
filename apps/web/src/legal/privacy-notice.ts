@@ -51,11 +51,16 @@ export const PRIVACY_NOTICE_VERSIONS: readonly PrivacyNoticeVersion[] = [
     summary:
       "Adds printed books: the delivery address and phone, and the printer that receives them.",
   },
+  {
+    version: "privacy-policy-v6",
+    date: "2026-12-28",
+    summary: "PayPal is the only payment provider; Stripe removed.",
+  },
 ];
 
 export const PRIVACY_NOTICE = {
-  version: "privacy-policy-v5",
-  date: "2026-12-27",
+  version: "privacy-policy-v6",
+  date: "2026-12-28",
   status: "draft-pending-legal-review",
   title: "Privacy notice",
   reviewNote:
@@ -123,7 +128,7 @@ export const PRIVACY_NOTICE = {
       id: "services",
       heading: "External services",
       items: [
-        "Payments: Stripe (Stripe Payments Europe Ltd.) processes payments. When you buy, it receives your email address and account identifier from us and collects your payment details directly on its own page. If you choose PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), it receives your account identifier and the product from us and you pay on its page; for subscriptions we store the identifier PayPal gives your PayPal account.",
+        "Payments: PayPal (Europe) S.à r.l. et Cie, S.C.A. (PayPal) processes payments. When you buy, it receives your account identifier and the product from us and you pay on its page; for subscriptions we store the identifier PayPal gives your PayPal account.",
         "Printed books: Lulu Press, Inc. (United States) prints and posts them. It receives the recipient's name, delivery address and phone, and passes them to the carrier; it does not receive your account's email address. The books' PDF files are served from Cloudflare's storage, which receives your IP address when you download one. [Transfer safeguards pending legal review.]",
         "Email: when an email provider is switched on (Resend), it receives your email address and the content of the emails sent to you.",
         "Speech audio: if the operator enables it, the text of a vocabulary word or example is sent to Google's Gemini API to generate audio. Nothing about you — no name, email address or account identifier — is sent. It is switched off by default.",

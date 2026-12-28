@@ -58,7 +58,6 @@ export function fakeProduct(overrides: Partial<Product> = {}): Product {
     priceMinor: 14900,
     currency: "PLN",
     accessDays: null,
-    providerPriceId: null,
     paypalPlanId: null,
     sortOrder: 30,
     createdAt: at,
@@ -319,7 +318,7 @@ export class FakePaymentLedger implements PaymentLedger {
  * "bad-signature" is refused like a forged request.
  */
 export class FakePaymentProvider implements PaymentProvider {
-  constructor(readonly name: PaymentMethod = "stripe") {}
+  readonly name: PaymentMethod = "paypal";
 
   readonly checkouts: CheckoutRequest[] = [];
   readonly pricedProducts: string[] = [];

@@ -164,14 +164,13 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
   const memoryCards = new FakeMemoryCardRepository();
   const paymentLedger = new FakePaymentLedger(commerce);
   const paymentProvider = new FakePaymentProvider();
-  const paypalProvider = new FakePaymentProvider("paypal");
   const printService = new FakePrintService();
   const bookFiles = new FakeBookFiles();
   const commerceDeps: CommerceDependencies = {
     repositories: commerce,
     memoryCards,
     paymentLedger,
-    paymentProviders: [paymentProvider, paypalProvider],
+    paymentProviders: [paymentProvider],
     printer: printService,
     bookFiles,
     clock,
@@ -290,7 +289,6 @@ export function buildTestDeps(now = new Date("2026-01-01T00:00:00.000Z")) {
     memoryCards,
     paymentLedger,
     paymentProvider,
-    paypalProvider,
     printService,
     bookFiles,
     phoneticsDeps,

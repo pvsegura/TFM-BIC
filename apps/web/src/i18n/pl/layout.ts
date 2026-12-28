@@ -76,9 +76,8 @@ export const layout = {
       ],
     },
     {
-      title: "Kontakt",
+      title: "Verbysia",
       links: [
-        { to: "/kontakt", label: "Kontakt" },
         { to: "/privacy#privacy-who", label: "Kto odpowiada za dane" },
         { to: "/?choose", label: "Wszystkie kursy · Todos los cursos" },
       ],

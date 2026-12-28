@@ -78,7 +78,6 @@ export const adminProductSchema = z.object({
   priceMinor: minor,
   currency: z.string(),
   accessDays: z.number().int().positive().nullable(),
-  providerPriceId: z.string().nullable(),
   paypalPlanId: z.string().nullable(),
   sortOrder: z.number().int(),
   updatedAt: isoTimestamp,
@@ -154,7 +153,6 @@ export const adminUpdateProductRequestSchema = z
     descriptionPl: z.string().trim().min(1).max(500).optional(),
     priceMinor: z.number().int().min(0).max(10_000_000).optional(),
     accessDays: z.number().int().min(1).max(3660).nullable().optional(),
-    providerPriceId: z.string().trim().min(1).max(200).nullable().optional(),
     paypalPlanId: z
       .string()
       .trim()
@@ -197,7 +195,7 @@ export type AdminUpdateProductRequest = z.infer<typeof adminUpdateProductRequest
 export type AdminGrantLicenceRequest = z.infer<typeof adminGrantLicenceRequestSchema>;
 
 /** The terms of sale the checkout consent refers to; bump with every published wording. */
-export const CURRENT_TERMS_VERSION = "regulamin-v4";
+export const CURRENT_TERMS_VERSION = "regulamin-v5";
 
 /**
  * POST /checkout — the product to buy; the user is always the session's. Both consents must be

@@ -22,7 +22,7 @@ afterEach(async () => {
 
 function build() {
   const testDeps = buildTestDeps(NOW);
-  testDeps.commerce.productsById.set("course-a1", fakeProduct({ providerPriceId: "price_a1" }));
+  testDeps.commerce.productsById.set("course-a1", fakeProduct());
   testDeps.commerce.productsById.set(
     "premium-monthly",
     fakeProduct({
@@ -30,7 +30,7 @@ function build() {
       licenceKind: "PREMIUM_MONTHLY",
       billing: "monthly",
       priceMinor: 4900,
-      providerPriceId: "price_pm",
+      paypalPlanId: "P-1",
     }),
   );
   app = buildServer(
@@ -66,8 +66,8 @@ async function signIn(
 function webhook(built: Built, body = "{}") {
   return built.app.inject({
     method: "POST",
-    url: "/webhooks/stripe",
-    headers: { "content-type": "application/json", "stripe-signature": "t=1,v1=fake" },
+    url: "/webhooks/paypal",
+    headers: { "content-type": "application/json" },
     payload: body,
   });
 }
@@ -125,7 +125,7 @@ describe("checkout", () => {
       payload: { productId: "course-a1", acceptTerms: true, startDeliveryNow: true },
     });
 
-    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v4");
+    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v5");
   });
 
   it("refuses anonymous callers, other origins and products already owned", async () => {
@@ -167,39 +167,41 @@ describe("paying with PayPal", () => {
       payload: { acceptTerms: true, startDeliveryNow: true, ...payload },
     });
 
-  it("uses the provider the learner chose, and lists what each product offers", async () => {
+  it("is the only way to pay, for courses and subscriptions alike", async () => {
     const built = build();
     const { cookies } = await signIn(built);
     const response = await pay(built, cookies, { productId: "course-a1", method: "paypal" });
 
     expect(response.statusCode).toBe(200);
-    expect(built.paypalProvider.checkouts).toHaveLength(1);
-    expect(built.paymentProvider.checkouts).toHaveLength(0);
+    expect(built.paymentProvider.checkouts).toHaveLength(1);
 
     const { products } = (await built.app.inject({ url: "/products" })).json<{
       products: { id: string; paymentMethods: string[] }[];
     }>();
     expect(products.map((p) => [p.id, p.paymentMethods])).toEqual([
-      ["course-a1", ["stripe", "paypal"]],
-      // No PayPal plan yet: a subscription can only be paid by card.
-      ["premium-monthly", ["stripe"]],
+      ["course-a1", ["paypal"]],
+      ["premium-monthly", ["paypal"]],
     ]);
   });
 
-  it("refuses PayPal for a subscription without a plan, and unknown methods", async () => {
+  it("refuses a subscription without a plan, and any other method", async () => {
     const built = build();
+    built.commerce.productsById.set(
+      "premium-monthly",
+      fakeProduct({ id: "premium-monthly", billing: "monthly" }),
+    );
     const { cookies } = await signIn(built);
     const status = async (method: string) =>
       (await pay(built, cookies, { productId: "premium-monthly", method })).statusCode;
     expect(await status("paypal")).toBe(404);
-    expect(await status("cash")).toBe(400);
+    expect(await status("stripe")).toBe(400);
   });
 
   it("collects only the learner's own approved order, and grants nothing by itself", async () => {
     const built = build();
     const { userId, cookies } = await signIn(built);
-    built.paypalProvider.approvedCheckouts.set("MINE", userId);
-    built.paypalProvider.approvedCheckouts.set("OTHER", "someone-else");
+    built.paymentProvider.approvedCheckouts.set("MINE", userId);
+    built.paymentProvider.approvedCheckouts.set("OTHER", "someone-else");
     const confirm = (orderId: string, origin = APP_BASE_URL, withCookies = true) =>
       built.app.inject({
         method: "POST",
@@ -217,10 +219,10 @@ describe("paying with PayPal", () => {
     expect(built.commerce.licenceRows).toHaveLength(0);
   });
 
-  it("grants access from PayPal's own webhook, kept apart from Stripe's", async () => {
+  it("grants access from PayPal's webhook, the only one there is", async () => {
     const built = build();
     const { userId } = await signIn(built);
-    built.paypalProvider.nextEvent = {
+    built.paymentProvider.nextEvent = {
       kind: "checkout_completed",
       eventId: "WH-1",
       userId,
@@ -240,7 +242,7 @@ describe("paying with PayPal", () => {
         payload: "{}",
       });
 
-    expect((await send("/webhooks/stripe")).statusCode).toBe(400);
+    expect((await send("/webhooks/stripe")).statusCode).toBe(404);
     expect((await send("/webhooks/paypal")).statusCode).toBe(200);
     expect(built.commerce.licenceRows).toMatchObject([{ userId, kind: "COURSE_A1" }]);
     expect(built.paymentLedger.purchaseRows).toMatchObject([
@@ -262,11 +264,11 @@ describe("paying with PayPal", () => {
     expect((await portal()).statusCode).toBe(404);
     await built.paymentLedger.saveCustomerRef(userId, "paypal", "PAYER1");
     expect((await portal()).json()).toEqual({ url: "https://billing.example/PAYER1" });
-    expect((await portal({ method: "stripe" })).statusCode).toBe(404);
+    expect((await portal({ method: "stripe" })).statusCode).toBe(400);
   });
 });
 
-describe("Stripe webhook", () => {
+describe("payment webhook", () => {
   it("refuses a request whose signature does not verify", async () => {
     const built = build();
     expect((await webhook(built, "bad-signature")).statusCode).toBe(400);
@@ -371,40 +373,33 @@ describe("Stripe webhook", () => {
 });
 
 describe("admin sync with the payment provider", () => {
-  it("creates provider prices for active products that have none, and audits it", async () => {
+  it("creates a plan only for subscriptions that lack one, and audits it", async () => {
     const built = build();
-    built.commerce.productsById.set("course-a1", fakeProduct({ providerPriceId: null }));
+    built.commerce.productsById.set(
+      "premium-monthly",
+      fakeProduct({ id: "premium-monthly", billing: "monthly" }),
+    );
     const admin = await signIn(built, "ADMIN", "admin@example.com");
-    const response = await built.app.inject({
-      method: "POST",
-      url: "/admin/products/sync-provider",
-      headers: { origin: APP_BASE_URL },
-      cookies: admin.cookies,
-    });
+    const sync = () =>
+      built.app.inject({
+        method: "POST",
+        url: "/admin/products/sync-provider",
+        headers: { origin: APP_BASE_URL },
+        cookies: admin.cookies,
+      });
 
-    expect(response.json()).toEqual({ synced: ["course-a1", "premium-monthly"] });
-    expect(built.paymentProvider.pricedProducts).toEqual(["course-a1"]);
-    expect(built.commerce.productsById.get("course-a1")?.providerPriceId).toBe("price_course-a1");
+    expect((await sync()).json()).toEqual({ synced: ["premium-monthly"] });
+    expect((await sync()).json()).toEqual({ synced: [] });
+    expect(built.paymentProvider.pricedProducts).toEqual(["premium-monthly"]);
+    expect(built.commerce.productsById.get("premium-monthly")?.paypalPlanId).toBe(
+      "price_premium-monthly",
+    );
     expect(built.commerce.auditRows.map((e) => e.action)).toContain(
       "products.synced_with_provider",
     );
   });
 
-  it("creates a PayPal plan only for subscriptions", async () => {
-    const built = build();
-    const admin = await signIn(built, "ADMIN", "admin@example.com");
-    const response = await built.app.inject({
-      method: "POST",
-      url: "/admin/products/sync-provider",
-      headers: { origin: APP_BASE_URL },
-      cookies: admin.cookies,
-    });
-    expect(response.json()).toEqual({ synced: ["premium-monthly"] });
-    expect(built.paypalProvider.pricedProducts).toEqual(["premium-monthly"]);
-    expect(built.paymentProvider.pricedProducts).toEqual([]);
-  });
-
-  it("drops the old price ids when the price changes, so nobody is charged the old price", async () => {
+  it("drops the old plan when the price changes, so nobody is charged the old price", async () => {
     const built = build();
     const admin = await signIn(built, "ADMIN", "admin@example.com");
     const save = (payload: Record<string, unknown>) =>
@@ -416,13 +411,13 @@ describe("admin sync with the payment provider", () => {
         payload,
       });
     // The panel sends every field; an unchanged id counts as untouched.
-    const same = { providerPriceId: "price_pm", paypalPlanId: null };
+    const same = { paypalPlanId: "P-1" };
     expect((await save({ ...same, priceMinor: 4900 })).json()).toMatchObject({
-      providerPriceId: "price_pm",
+      paypalPlanId: "P-1",
     });
     expect((await save({ ...same, priceMinor: 5900 })).json()).toMatchObject({
       priceMinor: 5900,
-      providerPriceId: null,
+      paypalPlanId: null,
     });
   });
 });

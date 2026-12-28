@@ -207,22 +207,8 @@ const envSchema = z
     LOG_LEVEL: z.enum(["error", "warn", "info", "debug"]).default("info"),
     // Bearer token for GET /internal/metrics. Unset = the endpoint does not exist. Secret.
     METRICS_TOKEN: z.string().min(32).optional(),
-    // Verbysia payments (Stripe). Both or neither; unset = checkout disabled (the pricing page says
-    // "payments soon"). Secret. A live key is only accepted with NODE_ENV=production.
-    STRIPE_SECRET_KEY: z
-      .string()
-      .regex(/^(sk|rk)_(test|live)_[A-Za-z0-9]+$/, {
-        message: "must be a Stripe secret key (sk_test_… or sk_live_…)",
-      })
-      .optional(),
-    STRIPE_WEBHOOK_SECRET: z
-      .string()
-      .regex(/^whsec_[A-Za-z0-9]+$/, {
-        message: "must be a Stripe webhook signing secret (whsec_…)",
-      })
-      .optional(),
-    // Verbysia payments (PayPal), next to Stripe or on its own. All four or none. The client secret is
-    // secret. `live` is only accepted with NODE_ENV=production.
+    // Verbysia payments (PayPal). All four or none; unset = checkout disabled (the
+    // pricing page says "payments soon"). The client secret is secret. `live` is only accepted with NODE_ENV=production.
     PAYPAL_ENV: z.enum(["sandbox", "live"]).optional(),
     PAYPAL_CLIENT_ID: z.string().min(20).optional(),
     PAYPAL_CLIENT_SECRET: z.string().min(20).optional(),
@@ -379,26 +365,6 @@ const envSchema = z
       });
     }
 
-    const { STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET } = ctx.value;
-    if (Boolean(STRIPE_SECRET_KEY) !== Boolean(STRIPE_WEBHOOK_SECRET)) {
-      issue(
-        "STRIPE_WEBHOOK_SECRET",
-        "STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET must be set together.",
-      );
-    }
-    if (STRIPE_SECRET_KEY && NODE_ENV === "test") {
-      issue(
-        "STRIPE_SECRET_KEY",
-        'Stripe keys are not allowed when NODE_ENV is "test": automated runs never reach Stripe.',
-      );
-    }
-    if (STRIPE_SECRET_KEY?.includes("_live_") && NODE_ENV !== "production") {
-      issue(
-        "STRIPE_SECRET_KEY",
-        'A live Stripe key is only allowed when NODE_ENV is "production".',
-      );
-    }
-
     const paypal = [
       "PAYPAL_ENV",
       "PAYPAL_CLIENT_ID",
@@ -438,12 +404,9 @@ const envSchema = z
     if (ctx.value.LULU_ENV === "live" && NODE_ENV !== "production") {
       issue("LULU_ENV", '"live" is only allowed when NODE_ENV is "production".');
     }
-    // Whoever pays with a test card would get books that Lulu really prints and charges to the shop.
-    if (ctx.value.LULU_ENV === "live") {
-      const refuse = (name: string) =>
-        issue("LULU_ENV", `"live" is not allowed while ${name} is in test mode.`);
-      if (ctx.value.PAYPAL_ENV === "sandbox") refuse("PAYPAL_ENV");
-      if (STRIPE_SECRET_KEY?.includes("_test_")) refuse("STRIPE_SECRET_KEY");
+    // Whoever pays with a test account would get books that Lulu really prints and charges to the shop.
+    if (ctx.value.LULU_ENV === "live" && ctx.value.PAYPAL_ENV === "sandbox") {
+      issue("LULU_ENV", '"live" is not allowed while PAYPAL_ENV is in test mode.');
     }
 
     if (ctx.value.AUDIO_GENERATION_PROVIDER === "gemini") {

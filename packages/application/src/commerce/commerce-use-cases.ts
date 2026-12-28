@@ -63,7 +63,7 @@ export class ListPublicProductsUseCase {
   constructor(
     private readonly products: ProductRepository,
     /** The configured payment providers; none = nothing is purchasable. */
-    private readonly paymentMethods: readonly PaymentMethod[] = ["stripe"],
+    private readonly paymentMethods: readonly PaymentMethod[] = ["paypal"],
     /** Whether books can be printed and posted right now. */
     private readonly printing = false,
   ) {}
@@ -207,13 +207,10 @@ export class AdminCommerceUseCases {
     const now = this.deps.clock.now();
     const before = await this.deps.products.findById(productId);
     if (!before) throw new CommerceNotFoundError("Product");
-    // Stripe prices and PayPal plans carry the amount they charge: after a price change the old ids
-    // would still take the old price, so they are dropped (unless new ones came with the change)
-    // and the product waits for "create prices".
+    // A PayPal plan carries the amount it charges: after a price change the old one would still take
+    // the old price, so it is dropped (unless a new one came with the change) and the product waits for "create prices".
     const applied: ProductChanges = { ...changes };
     if (changes.priceMinor !== undefined && changes.priceMinor !== before.priceMinor) {
-      if ((changes.providerPriceId ?? before.providerPriceId) === before.providerPriceId)
-        applied.providerPriceId = null;
       if ((changes.paypalPlanId ?? before.paypalPlanId) === before.paypalPlanId)
         applied.paypalPlanId = null;
     }

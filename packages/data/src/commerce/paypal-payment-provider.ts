@@ -127,7 +127,7 @@ export class PayPalPaymentProvider implements PaymentProvider {
 
   async createCheckout(request: CheckoutRequest): Promise<{ url: string; customerRef: null }> {
     const { product } = request;
-    // Evidence of the terms accepted on our site travels with the payment, as it does with Stripe.
+    // Evidence of the terms accepted on our site travels with the payment.
     const customId = [
       OURS,
       request.userId,

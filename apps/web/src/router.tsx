@@ -112,13 +112,6 @@ const MARKETING_ROUTES: RouteObject[] = [
       import("./pages/public/book-page.js").then(({ BookPage }) => ({ Component: BookPage })),
   },
   {
-    path: "kontakt",
-    lazy: () =>
-      import("./pages/public/contact-page.js").then(({ ContactPage }) => ({
-        Component: ContactPage,
-      })),
-  },
-  {
     path: "regulamin",
     lazy: () =>
       import("./pages/public/terms-page.js").then(({ TermsPage }) => ({ Component: TermsPage })),
@@ -146,13 +139,6 @@ const MARKETING_ROUTES: RouteObject[] = [
     path: "es/preguntas-frecuentes",
     lazy: () =>
       import("./pages/public/faq-page.js").then(({ FaqPage }) => ({ Component: FaqPage })),
-  },
-  {
-    path: "es/contacto",
-    lazy: () =>
-      import("./pages/public/contact-page.js").then(({ ContactPage }) => ({
-        Component: ContactPage,
-      })),
   },
   {
     path: "es/curso-de-polaco",
@@ -355,7 +341,7 @@ const APP_ROUTES: RouteObject[] = [
     lazy: page(() => import("./pages/achievements-page.js"), "AchievementsPage"),
   },
   { path: "profile", lazy: page(() => import("./pages/profile-page.js"), "ProfilePage") },
-  // Stripe and PayPal return the buyer here; the page only watches /me/access (it grants nothing).
+  // PayPal returns the buyer here; the page only watches /me/access (it grants nothing).
   {
     path: "zakup/sukces",
     lazy: () =>

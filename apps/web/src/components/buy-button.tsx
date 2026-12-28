@@ -70,13 +70,7 @@ function ConsentPanel({
             onClick={() => onContinue(method)}
             className="rounded-md bg-accent px-4 py-2 font-semibold text-white disabled:opacity-50"
           >
-            {pending
-              ? t.redirecting
-              : method === "paypal"
-                ? t.payWithPayPal
-                : methods.length === 1
-                  ? t.consentContinue
-                  : t.payWithCard}
+            {pending ? t.redirecting : t.payWithPayPal}
           </button>
         ))}
         <button type="button" onClick={onCancel} className="rounded-md px-4 py-2 underline">
@@ -89,8 +83,7 @@ function ConsentPanel({
 
 /**
  * "Buy": signed-out visitors go to registration first; signed-in learners confirm the two
- * consents, choose how to pay when there is a choice, and are then sent to the provider's hosted
- * page (Stripe or PayPal). Access is granted by the server when the provider confirms the payment
+ * consents and are then sent to PayPal's page. Access is granted by the server when the provider confirms the payment
  * — never by coming back to the success page.
  */
 export function BuyButton({

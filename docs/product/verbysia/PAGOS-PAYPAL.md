@@ -1,7 +1,6 @@
 # Pagos con PayPal
 
-PayPal funciona junto a Stripe o por su cuenta. Si están los dos, el alumno elige «Pagar con tarjeta» o «Pagar con
-PayPal» después de aceptar las condiciones. Si solo está PayPal, solo ve ese botón.
+PayPal es la única forma de pago de Verbysia. Stripe se quitó el 28-12-2026.
 
 Se usa la **misma cuenta de PayPal Business que lollypop**, con una **app aparte** llamada «Verbysia». Así cada web
 tiene sus claves y su webhook, y se puede cambiar una sin afectar a la otra. El dinero llega al mismo saldo.
@@ -64,19 +63,22 @@ Si el acceso no se activa, mira en la app de PayPal **Webhooks → Events**: ah�
 
 ## 6. Cobrar de verdad
 
-Antes: datos del vendedor completos y condiciones revisadas (siguen en borrador).
+Antes: datos del vendedor completos y condiciones revisadas (siguen en borrador). Mientras Lulu esté en pruebas, los libros y
+packs deben seguir en **borrador**: se cobrarían de verdad y no se imprimiría nada.
 
-0. Si Stripe sigue en pruebas, borra en Render `STRIPE_SECRET_KEY` y `STRIPE_WEBHOOK_SECRET`: con una tarjeta de prueba
-   cualquiera obtendría un curso gratis.
 1. Repite el paso 2 en **Live**. Las claves y el webhook son distintos de los de pruebas.
-2. En el panel, vacía el campo «ID del plan de PayPal» de cada suscripción y guarda: los de pruebas no valen en real.
-3. Cambia las cuatro variables en Render, con `PAYPAL_ENV=live`.
-4. Pulsa otra vez «Crear precios en los proveedores».
-5. Haz una compra pequeña y devuélvela.
+2. Cancela antes las suscripciones de prueba que tengas: con las claves reales ya no se podrán cancelar desde Verbysia.
+3. En **Administración → Productos**, vacía el campo «ID del plan de PayPal (suscripciones)» de `premium-monthly`,
+   `premium-yearly`, `pl-es-premium-monthly` y `pl-es-premium-yearly`, y pulsa **Guardar producto** en cada uno: los
+   planes de pruebas no valen en real.
+4. Cambia las cuatro variables en Render, con `PAYPAL_ENV=live`, y espera al despliegue.
+5. Pulsa otra vez «Crear precios en los proveedores». Debe decir «Productos sincronizados: 4».
+6. Haz una compra pequeña y devuélvela.
 
 **Złotys.** El curso de español se cobra en PLN y el de polaco en EUR. Si la cuenta no tiene saldo en PLN, PayPal
 puede dejar los pagos «pendientes» hasta que los aceptes a mano, y sin pago completado no hay acceso. Añade PLN como
-moneda de la cuenta, o elige en las preferencias de cobro aceptar y convertir otras monedas de forma automática.
+moneda de la cuenta, o cambia las preferencias de cobro: engranaje → **Configuración de la cuenta** → **Preferencias de
+pago** → **Actualizar** en «Bloquear pagos» ([PayPal](https://developer.paypal.com/api/rest/reference/currency-codes/)).
 
 ## Cómo funciona por dentro
 
@@ -85,6 +87,6 @@ moneda de la cuenta, o elige en las preferencias de cobro aceptar y convertir ot
 - Cada cobro de una suscripción amplía el acceso un periodo, más 3 días de margen para la renovación.
 - Los avisos de otras webs de la misma cuenta se ignoran: solo cuentan los pagos marcados como `verbysia`.
 - Una devolución parcial no quita el acceso; una total, o una reclamación que PayPal da al comprador, sí.
-- Borrar la cuenta de Verbysia cancela antes la suscripción en PayPal o Stripe. Si el proveedor no responde, la cuenta no se borra y se pide al alumno que lo intente otra vez.
+- Borrar la cuenta de Verbysia cancela antes la suscripción en PayPal. Si el proveedor no responde, la cuenta no se borra y se pide al alumno que lo intente otra vez.
 - No retires las claves de un proveedor mientras tenga suscripciones activas: esos alumnos no podrían borrar su cuenta.
 - Código: `packages/data/src/commerce/paypal-payment-provider.ts`.

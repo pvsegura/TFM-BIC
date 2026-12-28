@@ -3,7 +3,6 @@ import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 
 import { Outlet, useLocation, useMatches } from "react-router";
 import { Link, NavLink } from "../components/app-link.js";
 
-import { ContactButtons, FloatingWhatsApp } from "../components/contact-links.js";
 import { CourseBadge } from "../components/course-badge.js";
 import { courseHome } from "../course/courses.js";
 import { useCourse } from "../course/use-course.js";
@@ -246,15 +245,11 @@ export function RootLayout() {
                 </div>
               ))}
           </nav>
-          <div className="mt-6">
-            <ContactButtons compact />
-          </div>
           <p className="mt-6 border-t border-primary/10 pt-4 text-sm text-primary/70 dark:border-surface/10 dark:text-surface/70">
             {t.copyright}
           </p>
         </div>
       </footer>
-      <FloatingWhatsApp />
     </div>
   );
 }

@@ -1,4 +1,3 @@
-import { ContactButtons } from "../../components/contact-links.js";
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { useCurrentUser } from "../../hooks/use-current-user.js";
 import { m } from "../../i18n/index.js";
@@ -116,7 +115,6 @@ export function VerbysiaHomePage() {
         <h2 className="font-display text-2xl font-bold sm:text-3xl">{t.finalTitle}</h2>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <PrimaryLink to={startTo}>{t.finalCta}</PrimaryLink>
-          <ContactButtons compact />
         </div>
       </section>
     </div>

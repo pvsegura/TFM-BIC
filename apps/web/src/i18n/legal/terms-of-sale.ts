@@ -1,8 +1,8 @@
 /**
  * The terms of sale ("Regulamin") — content, not code, rendered by `LegalDocumentPage`. DRAFT
  * pending legal review: it describes how the service actually works (free material, the A1
- * course, Premium subscriptions through Stripe or PayPal, server-side licences) and leaves the seller's
- * identity as an explicit placeholder rather than inventing it. Polish is the binding version.
+ * course, Premium subscriptions through PayPal, server-side licences) and names the seller
+ * only as Verbysia: the legal identity and address are still missing (the owner's decision, 2026-12-28). Polish is the binding version.
  *
  * Goods (printed books): the 14 days run from the day the consumer receives them, the refund covers
  * the cheapest standard delivery, and the consumer pays for the return when told so beforehand —
@@ -13,14 +13,12 @@
  */
 import type { LegalDocument } from "../../legal/legal-document.js";
 
-const SELLER_PL = "[DANE SPRZEDAWCY DO UZUPEŁNIENIA: imię i nazwisko lub firma, adres, NIP]";
-const SELLER_EN = "[SELLER DETAILS TO BE ADDED: name or company, address, tax number]";
-const CONTACT_PL = "[ADRES E-MAIL DO UZUPEŁNIENIA]";
-const CONTACT_EN = "[CONTACT EMAIL TO BE ADDED]";
+const SELLER = "Verbysia";
+const CONTACT = "tandgomarketing@gmail.com";
 
 export const TERMS_OF_SALE_PL: LegalDocument = {
-  version: "regulamin-v4",
-  date: "2026-12-27",
+  version: "regulamin-v5",
+  date: "2026-12-28",
   status: "draft-pending-legal-review",
   title: "Regulamin serwisu Verbysia",
   reviewNote:
@@ -30,7 +28,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       id: "general",
       heading: "§1. Postanowienia ogólne",
       paragraphs: [
-        `Serwis internetowy www.verbysia.com (dalej: „Serwis”) prowadzi ${SELLER_PL} (dalej: „Sprzedawca”). Kontakt: ${CONTACT_PL} lub formularz na stronie Kontakt.`,
+        `Serwis internetowy www.verbysia.com (dalej: „Serwis”) prowadzi ${SELLER} (dalej: „Sprzedawca”). Kontakt: ${CONTACT}.`,
         "Regulamin określa zasady korzystania z Serwisu, zawierania umów o dostarczanie treści i usług cyfrowych oraz składania reklamacji. Regulamin jest udostępniany bezpłatnie przed zawarciem umowy w sposób umożliwiający jego zapisanie i wydrukowanie.",
       ],
       items: [
@@ -78,7 +76,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       heading: "§5. Zamówienia i płatności",
       paragraphs: [
         "Aby kupić produkt, należy zalogować się, wybrać produkt w Cenniku lub na stronie Książki, zaakceptować Regulamin i — jeśli zakup obejmuje treści cyfrowe — złożyć oświadczenie z §7 ust. 2, a następnie zapłacić na stronie operatora płatności.",
-        "Płatności obsługują Stripe Payments Europe Ltd. oraz PayPal (Europe) S.à r.l. et Cie, S.C.A. Dostępne metody płatności są wyświetlane przed zapłatą. Sprzedawca nie przechowuje danych kart płatniczych.",
+        "Płatności obsługuje PayPal (Europe) S.à r.l. et Cie, S.C.A. Sprzedawca nie przechowuje danych kart płatniczych.",
         "Umowa zostaje zawarta z chwilą potwierdzenia płatności przez operatora. Dostęp jest przyznawany automatycznie, zwykle w ciągu kilku sekund. Potwierdzenie zawarcia umowy, wraz z treścią złożonych oświadczeń, wysyłamy na adres e-mail przypisany do Konta.",
         "Książki drukuje i wysyła na nasze zlecenie Lulu Press, Inc. Druk i dostawa trwają zwykle od 2 do 4 tygodni; dostarczamy je najpóźniej w ciągu 30 dni od zawarcia umowy. Status zamówienia i numer przesyłki są widoczne w Profilu. Jeśli podany adres jest błędny, napisz do nas jak najszybciej — po rozpoczęciu druku nie można go już zmienić.",
       ],
@@ -108,7 +106,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       id: "complaints",
       heading: "§8. Reklamacje",
       paragraphs: [
-        `Sprzedawca odpowiada za zgodność treści cyfrowych i książek z umową. Jeśli coś nie działa, materiały nie odpowiadają opisowi albo książka dotarła uszkodzona, wadliwa lub nie dotarła wcale, napisz na ${CONTACT_PL}, opisując problem i podając adres e-mail Konta.`,
+        `Sprzedawca odpowiada za zgodność treści cyfrowych i książek z umową. Jeśli coś nie działa, materiały nie odpowiadają opisowi albo książka dotarła uszkodzona, wadliwa lub nie dotarła wcale, napisz na ${CONTACT}, opisując problem i podając adres e-mail Konta.`,
         "Odpowiadamy na reklamacje w ciągu 14 dni. W razie braku zgodności z umową Konsument może żądać doprowadzenia treści do zgodności z umową, a w przypadkach przewidzianych przepisami — obniżenia ceny lub odstąpienia od umowy. Wadliwą lub uszkodzoną książkę wymieniamy na nasz koszt.",
       ],
     },
@@ -146,7 +144,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       heading: "Załącznik — wzór formularza odstąpienia od umowy",
       paragraphs: [
         "(formularz ten należy wypełnić i odesłać tylko w przypadku chęci odstąpienia od umowy)",
-        `Adresat: ${SELLER_PL}, ${CONTACT_PL}`,
+        `Adresat: ${SELLER}, ${CONTACT}`,
         "Ja/My(*) niniejszym informuję/informujemy(*) o moim/naszym odstąpieniu od umowy sprzedaży następujących rzeczy / o dostarczenie następujących treści cyfrowych / świadczenie usługi cyfrowej(*): …",
         "Data zawarcia umowy / odbioru(*): … · Imię i nazwisko konsumenta(-ów): … · Adres e-mail Konta: … · Data: …",
         "(*) Niepotrzebne skreślić.",
@@ -156,8 +154,8 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
 };
 
 export const TERMS_OF_SALE_EN: LegalDocument = {
-  version: "regulamin-v4",
-  date: "2026-12-27",
+  version: "regulamin-v5",
+  date: "2026-12-28",
   status: "draft-pending-legal-review",
   title: "Verbysia terms of sale",
   reviewNote:
@@ -167,7 +165,7 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       id: "general",
       heading: "1. General",
       paragraphs: [
-        `The website www.verbysia.com (the “Service”) is run by ${SELLER_EN} (the “Seller”). Contact: ${CONTACT_EN} or the form on the Contact page.`,
+        `The website www.verbysia.com (the “Service”) is run by ${SELLER} (the “Seller”). Contact: ${CONTACT}.`,
         "These terms set out how to use the Service, how contracts for digital content and services are made, and how to complain. They are available free of charge before any contract, in a form you can save and print.",
       ],
     },
@@ -208,7 +206,7 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       heading: "5. Orders and payment",
       paragraphs: [
         "To buy, sign in, choose a product on the Prices or Books page, accept these terms and, if the purchase includes digital content, make the statement in section 7(2), then pay on the payment provider's page.",
-        "Payments are handled by Stripe Payments Europe Ltd. and PayPal (Europe) S.à r.l. et Cie, S.C.A. The available payment methods are shown before you pay. The Seller never stores card details.",
+        "Payments are handled by PayPal (Europe) S.à r.l. et Cie, S.C.A. The Seller never stores card details.",
         "The contract is made when the provider confirms the payment. Access is granted automatically, usually within seconds. We email a confirmation, including the statements you made, to your account's address.",
         "Lulu Press, Inc. prints and posts the books on our behalf. Printing and delivery usually take 2 to 4 weeks; we deliver within 30 days of the contract at the latest. The order's status and tracking number are shown in your Profile. If the address you gave is wrong, write to us as soon as possible: it cannot be changed once printing has started.",
       ],
@@ -238,7 +236,7 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       id: "complaints",
       heading: "8. Complaints",
       paragraphs: [
-        `The Seller is responsible for the digital content and the books conforming to the contract. If something does not work, does not match its description, or a book arrives damaged or faulty or does not arrive, write to ${CONTACT_EN} describing the problem and giving your account's email address.`,
+        `The Seller is responsible for the digital content and the books conforming to the contract. If something does not work, does not match its description, or a book arrives damaged or faulty or does not arrive, write to ${CONTACT} describing the problem and giving your account's email address.`,
         "We answer complaints within 14 days. If the content does not conform, a consumer may ask for it to be brought into conformity and, where the law provides, for a price reduction or to withdraw from the contract. We replace a faulty or damaged book at our own cost.",
       ],
     },
@@ -276,7 +274,7 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       heading: "Annex — model withdrawal form",
       paragraphs: [
         "(complete and return this form only if you wish to withdraw from the contract)",
-        `To: ${SELLER_EN}, ${CONTACT_EN}`,
+        `To: ${SELLER}, ${CONTACT}`,
         "I/We(*) hereby give notice that I/we(*) withdraw from my/our(*) contract of sale of the following goods / for the supply of the following digital content / digital service(*): …",
         "Contract date / date received(*): … · Name of consumer(s): … · Account email: … · Date: …",
         "(*) Delete as appropriate.",

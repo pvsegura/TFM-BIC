@@ -22,21 +22,21 @@ describe("payment ledger (Postgres)", () => {
   it("records events, customers and purchases idempotently by provider reference", async () => {
     const ledger = createPaymentLedger(testDb.as<CommerceDb>());
 
-    expect(await ledger.hasEvent("stripe", "evt_1")).toBe(false);
-    await ledger.recordEvent("stripe", "evt_1", "checkout_completed", now);
-    await ledger.recordEvent("stripe", "evt_1", "checkout_completed", now);
-    expect(await ledger.hasEvent("stripe", "evt_1")).toBe(true);
+    expect(await ledger.hasEvent("paypal", "evt_1")).toBe(false);
+    await ledger.recordEvent("paypal", "evt_1", "checkout_completed", now);
+    await ledger.recordEvent("paypal", "evt_1", "checkout_completed", now);
+    expect(await ledger.hasEvent("paypal", "evt_1")).toBe(true);
 
-    await ledger.saveCustomerRef(userId, "stripe", "cus_1", now);
-    await ledger.saveCustomerRef(userId, "stripe", "cus_other", now);
-    expect(await ledger.findCustomerRef(userId, "stripe")).toBe("cus_1");
+    await ledger.saveCustomerRef(userId, "paypal", "cus_1", now);
+    await ledger.saveCustomerRef(userId, "paypal", "cus_other", now);
+    expect(await ledger.findCustomerRef(userId, "paypal")).toBe("cus_1");
 
     const input = {
       userId,
       productId: "course-a1",
       amountMinor: 14900,
       currency: "PLN",
-      provider: "stripe",
+      provider: "paypal",
       providerRef: "pi_1",
       createdAt: now,
       paidAt: now,
@@ -52,7 +52,7 @@ describe("payment ledger (Postgres)", () => {
         status: "active",
         currentPeriodEnd: now,
         cancelAtPeriodEnd: false,
-        provider: "stripe",
+        provider: "paypal",
         providerRef: "sub_1",
         updatedAt: now,
       },
@@ -65,7 +65,7 @@ describe("payment ledger (Postgres)", () => {
         status: "past_due",
         currentPeriodEnd: now,
         cancelAtPeriodEnd: true,
-        provider: "stripe",
+        provider: "paypal",
         providerRef: "sub_1",
         updatedAt: now,
       },

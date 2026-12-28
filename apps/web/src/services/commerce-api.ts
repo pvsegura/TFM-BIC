@@ -67,7 +67,7 @@ export async function openBillingPortal(method?: PaymentMethod): Promise<string>
   ).url;
 }
 
-/** Admin: creates the Stripe prices and PayPal plans active products still lack. */
+/** Admin: creates the PayPal plans active subscriptions still lack. */
 export async function syncProductsWithProvider(): Promise<string[]> {
   return syncProvidersResponseSchema.parse(
     await requestJson("/admin/products/sync-provider", postJson()),

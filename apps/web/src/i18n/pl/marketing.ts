@@ -8,8 +8,6 @@ export const marketing = {
     consentTermsAfter: " i zapoznałem(-am) się z Polityką prywatności.",
     consentDelivery:
       "Żądam udostępnienia treści cyfrowych od razu, przed upływem 14 dni na odstąpienie od umowy, i przyjmuję do wiadomości, że z chwilą udostępnienia tracę prawo odstąpienia od umowy.",
-    consentContinue: "Przechodzę do płatności",
-    payWithCard: "Zapłać kartą",
     payWithPayPal: "Zapłać przez PayPal",
     consentCancel: "Anuluj",
     alreadyOwned: "Masz już ten dostęp — znajdziesz go w swoim panelu.",
@@ -26,10 +24,7 @@ export const marketing = {
       "PayPal nie zrealizował płatności i nic nie zostało pobrane. Spróbuj ponownie, wybierając inną kartę lub inne konto w PayPal.",
     declinedCta: "Wróć do cennika",
     manageTitle: "Płatności i subskrypcja",
-    manageBody:
-      "Zmień kartę lub anuluj subskrypcję na bezpiecznej stronie operatora płatności, przez którego płacisz.",
-    manageCta: "Zarządzaj płatnościami",
-    manageCard: "Płatności kartą",
+    manageBody: "Zmień kartę lub anuluj subskrypcję na bezpiecznej stronie PayPal.",
     managePayPal: "Płatności PayPal",
     manageNone: "Nie masz jeszcze żadnych płatności.",
     syncCta: "Utwórz ceny u operatorów płatności",
@@ -153,18 +148,6 @@ export const marketing = {
     restart: "Rozwiąż test od nowa",
     homeLead: "Darmowy test: 4 rozmowy, 40 pytań po polsku, orientacyjny poziom. Bez konta.",
     homeCta: "Rozwiąż test słuchu",
-  },
-  contact: {
-    /** This course's contact page. */
-    path: "/kontakt",
-    title: "Kontakt",
-    metaDescription: "Napisz do nas przez WhatsApp. Odpowiadamy na pytania o kurs, ceny i dostęp.",
-    lead: "Masz pytanie o kurs, poziom albo dostęp? Napisz do nas przez WhatsApp.",
-    whatsapp: "WhatsApp",
-    email: "E-mail",
-    pending: "Dane kontaktowe opublikujemy wkrótce.",
-    groupTitle: "Napisz do nas",
-    floatingLabel: "Napisz na WhatsApp",
   },
   guides: {
     title: "Darmowe poradniki do hiszpańskiego",

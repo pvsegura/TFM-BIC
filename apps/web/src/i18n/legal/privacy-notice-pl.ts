@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_PL: LegalDocument = {
-  version: "privacy-policy-v5",
-  date: "2026-12-27",
+  version: "privacy-policy-v6",
+  date: "2026-12-28",
   status: "draft-pending-legal-review",
   title: "Polityka prywatności",
   reviewNote:
@@ -77,7 +77,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       heading: "Usługi zewnętrzne",
       paragraphs: [],
       items: [
-        "Płatności: płatności obsługuje Stripe (Stripe Payments Europe Ltd.). Przy zakupie otrzymuje od nas Twój adres e-mail i identyfikator konta, a dane płatnicze zbiera bezpośrednio na swojej stronie. Jeśli wybierzesz PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.), otrzymuje on od nas identyfikator Twojego konta i nazwę produktu, a płacisz na jego stronie; przy subskrypcjach przechowujemy identyfikator, który PayPal nadał Twojemu kontu PayPal.",
+        "Płatności: płatności obsługuje PayPal (Europe) S.à r.l. et Cie, S.C.A. (PayPal). Przy zakupie otrzymuje on od nas identyfikator Twojego konta i nazwę produktu, a płacisz na jego stronie; przy subskrypcjach przechowujemy identyfikator, który PayPal nadał Twojemu kontu PayPal.",
         "Książki drukowane: drukuje je i wysyła Lulu Press, Inc. (Stany Zjednoczone). Otrzymuje imię i nazwisko odbiorcy, adres dostawy i telefon i przekazuje je przewoźnikowi; nie otrzymuje adresu e-mail Twojego konta. Pliki PDF książek są udostępniane z magazynu Cloudflare, który przy pobieraniu otrzymuje Twój adres IP. [Zabezpieczenia przekazywania danych wymagają weryfikacji prawnej.]",
         "E-mail: gdy włączony jest dostawca wysyłki wiadomości (Resend), otrzymuje Twój adres e-mail i treść wysyłanych do Ciebie wiadomości.",
         "Wymowa (audio): jeśli operator ją włączy, tekst słówka lub przykładu jest wysyłany do Gemini API (Google) w celu wygenerowania nagrania. Nie wysyłamy nic o Tobie — ani imienia, ani adresu e-mail, ani identyfikatora konta. Domyślnie wyłączone.",
@@ -116,7 +116,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       id: "changes",
       heading: "Zmiany polityki",
       paragraphs: [
-        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v5.",
+        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v6.",
       ],
     },
   ],

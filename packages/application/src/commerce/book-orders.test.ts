@@ -45,7 +45,7 @@ function setup() {
   let now = new Date("2026-12-27T10:00:00.000Z");
   const clock = { now: () => now };
   const commerce = new FakeCommerce();
-  const printed = { priceMinor: 16900, providerPriceId: "price" };
+  const printed = { priceMinor: 16900 };
   commerce.productsById.set(
     "books-a1",
     fakeProduct({ id: "books-a1", delivery: "books", namePl: "Książki A1", ...printed }),
@@ -92,14 +92,14 @@ function setup() {
       userId: USER,
       email: "anna@example.pl",
       productId,
-      termsVersion: "regulamin-v4",
+      termsVersion: "regulamin-v5",
       startDeliveryNow,
       address: ADDRESS,
     });
   let events = 0;
   const pay = async (event: PaymentEvent) => {
     provider.nextEvent = event;
-    await new HandlePaymentEventUseCase(payments).execute("stripe", new Uint8Array([1]), {});
+    await new HandlePaymentEventUseCase(payments).execute("paypal", new Uint8Array([1]), {});
   };
   const paid = (productId: string, bookOrderId: string | null, paymentRef = "pi_1") => {
     events += 1;
@@ -183,14 +183,14 @@ describe("buying printed books", () => {
 
   it("refuses online products here, and printed ones in the ordinary checkout", async () => {
     const t = setup();
-    t.commerce.productsById.set("course-a1", fakeProduct({ providerPriceId: "price" }));
+    t.commerce.productsById.set("course-a1", fakeProduct());
     await expect(t.start(t.shop, "course-a1")).rejects.toThrow("Product not found");
     await expect(
       t.checkout.execute({
         userId: USER,
         email: "anna@example.pl",
         productId: "books-a1",
-        termsVersion: "regulamin-v4",
+        termsVersion: "regulamin-v5",
       }),
     ).rejects.toThrow("Product not found");
   });
@@ -223,7 +223,7 @@ describe("buying printed books", () => {
       fakeProduct({ id: "books-a2", delivery: "books", status: "draft" }),
     );
     const list = async (printing: boolean) =>
-      (await new ListPublicProductsUseCase(t.commerce.products, ["stripe"], printing).execute())
+      (await new ListPublicProductsUseCase(t.commerce.products, ["paypal"], printing).execute())
         .filter((p) => p.delivery !== "digital")
         .map((p) => [p.id, p.purchasable]);
     expect(await list(true)).toEqual([

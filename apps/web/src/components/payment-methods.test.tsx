@@ -16,22 +16,6 @@ afterEach(() => vi.restoreAllMocks());
 const NO_ACCESS: MyAccessResponse = { premium: false, licences: [] };
 const pending = () => new Promise<never>(() => undefined);
 
-const product = (paymentMethods: PublicProduct["paymentMethods"]): PublicProduct => ({
-  id: "course-a1",
-  courseId: "es-pl" as PublicProduct["courseId"],
-  licenceKind: "COURSE_A1",
-  billing: "one_off",
-  delivery: "digital",
-  status: "active",
-  name: "A1",
-  description: "A1",
-  priceMinor: 14900,
-  currency: "PLN",
-  accessDays: null,
-  purchasable: true,
-  paymentMethods,
-});
-
 function renderAt(path: string, Component: () => React.ReactNode) {
   const Stub = createRoutesStub([{ path: "*", Component }]);
   return renderWithProviders(<Stub initialEntries={[path]} />);
@@ -61,31 +45,24 @@ describe("BuyButton", () => {
     return { user, start };
   }
 
-  it("lets the learner choose PayPal, only after both consents", async () => {
-    const { user, start } = await open(["stripe", "paypal"]);
+  it("pays with PayPal, only after both consents", async () => {
+    const { user, start } = await open(["paypal"]);
     const paypal = await screen.findByRole("button", { name: "Zapłać przez PayPal" });
-    expect(screen.getByRole("button", { name: "Zapłać kartą" })).toBeDisabled();
     expect(paypal).toBeDisabled();
+    expect(screen.queryByRole("button", { name: /kartą|Przechodzę/ })).toBeNull();
 
     for (const box of screen.getAllByRole("checkbox")) await user.click(box);
     await user.click(paypal);
     expect(start).toHaveBeenCalledWith("course-a1", "paypal");
   });
-
-  it("offers only PayPal when it is the only provider", async () => {
-    await open(["paypal"]);
-    expect(await screen.findByRole("button", { name: "Zapłać przez PayPal" })).toBeVisible();
-    expect(screen.queryByRole("button", { name: /kartą|Przechodzę/ })).toBeNull();
-  });
 });
 
 describe("BillingSection", () => {
-  it("opens the chosen provider's page when both are offered", async () => {
-    vi.spyOn(commerceApi, "fetchProducts").mockResolvedValue([product(["stripe", "paypal"])]);
+  it("opens PayPal's page to manage the payments", async () => {
     const portal = vi.spyOn(commerceApi, "openBillingPortal").mockImplementation(pending);
     renderAt("/", () => <BillingSection />);
     await userEvent.click(await screen.findByRole("button", { name: "Płatności PayPal" }));
-    expect(portal).toHaveBeenCalledWith("paypal");
+    expect(portal).toHaveBeenCalledOnce();
   });
 });
 
@@ -105,7 +82,7 @@ describe("PurchaseSuccessPage after PayPal", () => {
     expect(await screen.findByRole("alert")).toHaveTextContent(/nic nie zostało pobrane/);
   });
 
-  it("has nothing to collect after a card payment or a PayPal subscription", async () => {
+  it("has nothing to collect after a PayPal subscription", async () => {
     vi.spyOn(commerceApi, "fetchMyAccess").mockResolvedValue(NO_ACCESS);
     const confirm = vi.spyOn(commerceApi, "confirmPayPalOrder").mockResolvedValue("captured");
     renderAt("/zakup/sukces?subscription_id=I-1&token=BA1", () => <PurchaseSuccessPage />);

@@ -175,13 +175,9 @@ export class SyncProductsWithProviderUseCase {
     for (const product of await this.deps.products.list()) {
       if (product.status !== "active") continue;
       for (const provider of providers) {
-        if (!needsProviderSetup(product, provider.name)) continue;
+        if (!needsProviderSetup(product)) continue;
         const ref = await provider.ensurePrice(product);
-        await this.deps.products.update(
-          product.id,
-          provider.name === "stripe" ? { providerPriceId: ref } : { paypalPlanId: ref },
-          now,
-        );
+        await this.deps.products.update(product.id, { paypalPlanId: ref }, now);
         if (!synced.includes(product.id)) synced.push(product.id);
       }
     }

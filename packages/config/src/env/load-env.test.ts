@@ -608,7 +608,7 @@ describe("loadEnv — PayPal", () => {
     PAYPAL_WEBHOOK_ID: "0AB12345CD678901E",
   };
 
-  it("accepts the four settings together, without Stripe", () => {
+  it("accepts the four settings together", () => {
     expect(loadEnv({ NODE_ENV: "development", ...paypal })).toMatchObject(paypal);
   });
 
@@ -682,22 +682,13 @@ describe("printed books", () => {
       PAYPAL_CLIENT_SECRET: "paypal-client-secret-for-tests",
       PAYPAL_WEBHOOK_ID: "8PT597110X687430LKGECATA",
     };
-    const stripe = (mode: string) => ({
-      STRIPE_SECRET_KEY: `sk_${mode}_for_unit_tests_only`,
-      STRIPE_WEBHOOK_SECRET: "whsec_for_unit_tests_only",
-    });
 
-    it("is refused, naming the payment still being tested", () => {
+    it("is refused, naming the setting to change", () => {
       expect(complaint({ ...paypal, PAYPAL_ENV: "sandbox" })).toMatch(/PAYPAL_ENV is in test mode/);
-      expect(complaint({ ...paypal, PAYPAL_ENV: "live", ...stripe("test") })).toMatch(
-        /STRIPE_SECRET_KEY is in test mode/,
-      );
     });
 
-    it("is allowed once every payment is real", () => {
-      expect(complaint({ ...paypal, PAYPAL_ENV: "live", ...stripe("live") })).not.toMatch(
-        /test mode/,
-      );
+    it("is allowed once payments are real", () => {
+      expect(complaint({ ...paypal, PAYPAL_ENV: "live" })).not.toMatch(/test mode/);
     });
   });
 });

@@ -117,9 +117,8 @@ export const es: Messages = {
         ],
       },
       {
-        title: "Contacto",
+        title: "Verbysia",
         links: [
-          { to: "/es/contacto", label: "Contacto" },
           { to: "/privacy#privacy-who", label: "Responsable de los datos" },
           { to: "/?choose", label: "Todos los cursos · Wszystkie kursy" },
         ],
@@ -175,8 +174,6 @@ export const es: Messages = {
       consentTermsAfter: " y he leído la Política de privacidad.",
       consentDelivery:
         "Solicito que el contenido digital se ponga a mi disposición de inmediato, antes de que terminen los 14 días de desistimiento, y acepto que al ponerse a mi disposición pierdo el derecho de desistimiento.",
-      consentContinue: "Ir al pago",
-      payWithCard: "Pagar con tarjeta",
       payWithPayPal: "Pagar con PayPal",
       consentCancel: "Cancelar",
       redirecting: "Redirigiendo al pago…",
@@ -194,10 +191,7 @@ export const es: Messages = {
         "PayPal no ha completado el pago y no se te ha cobrado nada. Inténtalo de nuevo con otra tarjeta u otra cuenta en PayPal.",
       declinedCta: "Volver a los precios",
       manageTitle: "Pagos y suscripción",
-      manageBody:
-        "Cambia la tarjeta o cancela la suscripción en la página segura del proveedor con el que pagas.",
-      manageCta: "Gestionar pagos",
-      manageCard: "Pagos con tarjeta",
+      manageBody: "Cambia la tarjeta o cancela la suscripción en la página segura de PayPal.",
       managePayPal: "Pagos con PayPal",
       manageNone: "Todavía no tienes pagos.",
       syncCta: "Crear precios en los proveedores",
@@ -324,18 +318,6 @@ export const es: Messages = {
       restart: "Repetir el test",
       homeLead: "Test gratuito: 4 conversaciones, 40 preguntas y un nivel orientativo. Sin cuenta.",
       homeCta: "Hacer el test de comprensión",
-    },
-    contact: {
-      path: "/es/contacto",
-      title: "Contacto",
-      metaDescription:
-        "Escríbenos por WhatsApp: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
-      lead: "¿Dudas sobre el curso de polaco, tu nivel o el acceso? Escríbenos por WhatsApp.",
-      whatsapp: "WhatsApp",
-      email: "Email",
-      pending: "Publicaremos los datos de contacto muy pronto.",
-      groupTitle: "Escríbenos",
-      floatingLabel: "Escríbenos por WhatsApp",
     },
     home: {
       metaTitle: "Verbysia — español desde cero para polacos",
@@ -831,7 +813,6 @@ export const es: Messages = {
     productStatuses: { draft: "borrador (no se vende)", active: "activo", archived: "archivado" },
     billing: { one_off: "pago único", monthly: "mensual", yearly: "anual" },
     editPrice: "Precio en groszy (céntimos)",
-    providerPrice: "ID del precio en el proveedor de pagos",
     paypalPlan: "ID del plan de PayPal (suscripciones)",
     saveProduct: "Guardar producto",
     saved: "Guardado.",
@@ -1267,7 +1248,7 @@ export const es: Messages = {
       ackLabel: "Entiendo que borrar la cuenta es definitivo y no se puede deshacer.",
       wrongPassword: "Contraseña incorrecta.",
       subscriptionNotCancelled:
-        "No hemos podido cancelar tu suscripción, así que la cuenta no se ha borrado. Inténtalo de nuevo en unos minutos y, si sigue fallando, escríbenos.",
+        "No hemos podido cancelar tu suscripción, así que la cuenta no se ha borrado. Inténtalo de nuevo en unos minutos y, si sigue fallando, escríbenos al email que aparece en las condiciones de venta.",
     },
     email: {
       subscribedSince: (date: string) => `Suscripción activa desde el ${date}.`,

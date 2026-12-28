@@ -138,7 +138,7 @@ describe("ExportPersonalDataUseCase", () => {
           status: "paid",
           amountMinor: 14900,
           currency: "PLN",
-          provider: "stripe",
+          provider: "paypal",
           createdAt: "2026-04-02T00:00:00.000Z",
           paidAt: "2026-04-02T00:01:00.000Z",
           refundedAt: null,

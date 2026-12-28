@@ -371,4 +371,14 @@ describe("the course chooser and moved pages", () => {
     expect(response.statusCode).toBe(301);
     expect(response.headers.location).toBe("/");
   });
+
+  it.each(["/kontakt", "/es/contacto"])(
+    "sends the old contact page %s to the terms, which carry the contact address",
+    async (url) => {
+      const response = await server().inject({ method: "GET", url, headers: NAVIGATION });
+
+      expect(response.statusCode).toBe(301);
+      expect(response.headers.location).toBe("/regulamin");
+    },
+  );
 });

@@ -29,7 +29,7 @@ afterEach(async () => {
 
 function build(change: (deps: ReturnType<typeof buildTestDeps>) => void = () => undefined) {
   const testDeps = buildTestDeps();
-  const printed = { priceMinor: 16900, providerPriceId: "price" };
+  const printed = { priceMinor: 16900 };
   testDeps.commerce.productsById.set(
     "books-a1",
     fakeProduct({ id: "books-a1", courseId: "pl-en", delivery: "books", ...printed }),
@@ -98,7 +98,7 @@ function build(change: (deps: ReturnType<typeof buildTestDeps>) => void = () => 
       bookOrderId,
       subscription: null,
     };
-    expect((await webhook("/webhooks/stripe", "{}")).statusCode).toBe(200);
+    expect((await webhook("/webhooks/paypal", "{}")).statusCode).toBe(200);
     return bookOrderId;
   };
   return { ...testDeps, signIn, webhook, buy };
@@ -108,7 +108,7 @@ const request = (overrides: object = {}) => ({
   productId: "books-a1",
   acceptTerms: true,
   startDeliveryNow: true,
-  method: "stripe",
+  method: "paypal",
   address: ADDRESS,
   ...overrides,
 });

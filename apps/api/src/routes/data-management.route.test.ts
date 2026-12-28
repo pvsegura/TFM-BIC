@@ -196,14 +196,14 @@ describe("POST /data-management/account-deletion", () => {
     const response = await deletionRequest(built, { cookie });
 
     expect(response.statusCode).toBe(204);
-    expect(built.paypalProvider.cancelledSubscriptions).toEqual(["I-1"]);
+    expect(built.paymentProvider.cancelledSubscriptions).toEqual(["I-1"]);
     expect(built.erasureStore.erasedUserIds).toEqual([user.id]);
   });
 
   it("keeps the account and the session when the subscription cannot be cancelled", async () => {
     const built = build();
     const { cookie } = await subscribed(built);
-    built.paypalProvider.cancelError = new Error("PayPal is down");
+    built.paymentProvider.cancelError = new Error("PayPal is down");
 
     const response = await deletionRequest(built, { cookie });
 

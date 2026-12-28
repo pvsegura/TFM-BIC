@@ -339,7 +339,7 @@ function CommerceHistory({ detail }: { detail: AdminUserDetailResponse }) {
   );
 }
 
-/** Whether the server has a payment provider configured (Stripe or PayPal settings present). */
+/** Whether the server has a payment provider configured (PayPal settings present). */
 function PaymentsBanner() {
   const products = useQuery({ queryKey: ["admin", "products"], queryFn: fetchAdminProducts });
   if (!products.data) return null;
@@ -383,7 +383,7 @@ function ProductsTab() {
       </div>
       {products.data.products.map((product) => (
         <ProductEditor
-          key={`${product.id}:${product.updatedAt}:${product.providerPriceId ?? ""}:${product.paypalPlanId ?? ""}`}
+          key={`${product.id}:${product.updatedAt}:${product.paypalPlanId ?? ""}`}
           product={product}
         />
       ))}
@@ -396,14 +396,12 @@ function ProductEditor({ product }: { product: AdminProduct }) {
   const queryClient = useQueryClient();
   const [status, setStatus] = useState(product.status);
   const [price, setPrice] = useState(String(product.priceMinor));
-  const [providerPriceId, setProviderPriceId] = useState(product.providerPriceId ?? "");
   const [paypalPlanId, setPaypalPlanId] = useState(product.paypalPlanId ?? "");
   const save = useMutation({
     mutationFn: () =>
       updateProduct(product.id, {
         status,
         priceMinor: Number(price),
-        providerPriceId: providerPriceId.trim() === "" ? null : providerPriceId.trim(),
         paypalPlanId: paypalPlanId.trim() === "" ? null : paypalPlanId.trim(),
       }),
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ["admin"] }),
@@ -445,14 +443,6 @@ function ProductEditor({ product }: { product: AdminProduct }) {
           min={0}
           value={price}
           onChange={(e) => setPrice(e.target.value)}
-          className="mt-1 rounded-lg border border-primary/30 bg-transparent px-2 py-2 dark:border-surface/30"
-        />
-      </label>
-      <label className="flex flex-col text-sm sm:col-span-2">
-        {t.providerPrice}
-        <input
-          value={providerPriceId}
-          onChange={(e) => setProviderPriceId(e.target.value)}
           className="mt-1 rounded-lg border border-primary/30 bg-transparent px-2 py-2 dark:border-surface/30"
         />
       </label>

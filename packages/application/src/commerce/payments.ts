@@ -8,7 +8,7 @@ import type {
 } from "@verbysia/domain";
 
 /**
- * The payment provider as the application sees it (Stripe and PayPal). Webhook payloads are verified
+ * The payment provider as the application sees it (PayPal). Webhook payloads are verified
  * and translated into the few facts the business cares about; nothing else of the provider leaks
  * past this port.
  */

@@ -26,7 +26,7 @@ const product = (overrides: Partial<PublicProduct>): PublicProduct => ({
   currency: "PLN",
   accessDays: null,
   purchasable: true,
-  paymentMethods: ["stripe", "paypal"],
+  paymentMethods: ["paypal"],
   ...overrides,
 });
 const PACK = product({ id: "pack-a1", delivery: "pack", name: "Pakiet A1" });
@@ -140,14 +140,14 @@ describe("ordering books", () => {
     const page = await openForm(PACK);
     await fill(page);
     const [terms, digital] = page.form.getAllByRole("checkbox");
-    const pay = page.form.getByRole("button", { name: "Zapłać kartą" });
+    const pay = page.form.getByRole("button", { name: "Zapłać przez PayPal" });
     await page.user.click(terms!);
     expect(pay).toBeDisabled();
     await page.user.click(digital!);
     await page.user.click(pay);
     expect(page.start.mock.calls[0]?.[0]).toMatchObject({
       productId: "pack-a1",
-      method: "stripe",
+      method: "paypal",
       startDeliveryNow: true,
     });
   });
@@ -156,7 +156,7 @@ describe("ordering books", () => {
     const page = await openForm(product({}));
     await fill(page, "28001");
     await page.user.click(page.form.getByRole("checkbox"));
-    await page.user.click(page.form.getByRole("button", { name: "Zapłać kartą" }));
+    await page.user.click(page.form.getByRole("button", { name: "Zapłać przez PayPal" }));
     expect(await page.form.findByText(m.marketing.bookOrder.errors.postcode)).toBeVisible();
     expect(page.form.queryByText(m.marketing.bookOrder.errors.name)).toBeNull();
     expect(page.start).not.toHaveBeenCalled();

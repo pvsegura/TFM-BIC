@@ -72,7 +72,7 @@ export async function seedEveryUserTable(
   await run(sql`
     INSERT INTO purchases (user_id, product_id, status, amount_minor, currency, provider,
                            provider_ref, created_at, paid_at)
-    VALUES (${userId}::uuid, 'test-course-a1', 'paid', 14900, 'PLN', 'stripe', ${`cs_${tag}`},
+    VALUES (${userId}::uuid, 'test-course-a1', 'paid', 14900, 'PLN', 'paypal', ${`cs_${tag}`},
             '2026-04-02T00:00:00Z', '2026-04-02T00:01:00Z')`);
   await run(sql`
     INSERT INTO book_orders (user_id, product_id, status, name, street1, city, postcode, country,
@@ -82,7 +82,7 @@ export async function seedEveryUserTable(
   await run(sql`
     INSERT INTO subscriptions (user_id, product_id, status, current_period_end,
                                cancel_at_period_end, provider, provider_ref, created_at, updated_at)
-    VALUES (${userId}::uuid, 'test-course-a1', 'active', '2026-05-02T00:00:00Z', false, 'stripe',
+    VALUES (${userId}::uuid, 'test-course-a1', 'active', '2026-05-02T00:00:00Z', false, 'paypal',
             ${`sub_${tag}`}, '2026-04-02T00:00:00Z', '2026-04-02T00:00:00Z')`);
   await run(sql`
     INSERT INTO licences (user_id, course_id, kind, starts_at, ends_at, source, source_id, note,
@@ -91,7 +91,7 @@ export async function seedEveryUserTable(
             ${`purchase-${tag}`}, NULL, '2026-04-02T00:01:00Z')`);
   await run(sql`
     INSERT INTO payment_customers (user_id, provider, customer_ref, created_at)
-    VALUES (${userId}::uuid, 'stripe', ${`cus_${tag}`}, '2026-04-02T00:00:00Z')`);
+    VALUES (${userId}::uuid, 'paypal', ${`cus_${tag}`}, '2026-04-02T00:00:00Z')`);
   await run(sql`
     INSERT INTO admin_audit_log (actor_user_id, action, target_type, target_id, details, created_at)
     VALUES (gen_random_uuid(), 'licence.grant', 'user', ${userId}, '{"kind":"COURSE_A1"}'::jsonb,

@@ -1,17 +1,17 @@
 /**
  * The terms of sale in Spanish, for the Polish course for Spanish speakers — an informational
  * translation of `TERMS_OF_SALE_PL` (terms-of-sale.ts), which is the binding version. Same version id:
- * a new wording of the Polish text gets a new id here too. DRAFT pending legal review; the seller's
- * identity stays an explicit placeholder rather than being invented.
+ * a new wording of the Polish text gets a new id here too. DRAFT pending legal review; the seller
+ * is named only as Verbysia, as in the Polish text.
  */
 import type { LegalDocument } from "../../legal/legal-document.js";
 
-const SELLER_ES = "[DATOS DEL VENDEDOR PENDIENTES: nombre o empresa, dirección, NIF]";
-const CONTACT_ES = "[EMAIL DE CONTACTO PENDIENTE]";
+const SELLER = "Verbysia";
+const CONTACT = "tandgomarketing@gmail.com";
 
 export const TERMS_OF_SALE_ES: LegalDocument = {
-  version: "regulamin-v4",
-  date: "2026-12-27",
+  version: "regulamin-v5",
+  date: "2026-12-28",
   status: "draft-pending-legal-review",
   title: "Condiciones de venta de Verbysia",
   reviewNote:
@@ -21,7 +21,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       id: "general",
       heading: "1. Disposiciones generales",
       paragraphs: [
-        `El sitio web www.verbysia.com (el «Servicio») lo gestiona ${SELLER_ES} (el «Vendedor»). Contacto: ${CONTACT_ES} o el formulario de la página de contacto.`,
+        `El sitio web www.verbysia.com (el «Servicio») lo gestiona ${SELLER} (el «Vendedor»). Contacto: ${CONTACT}.`,
         "Estas condiciones regulan el uso del Servicio, la celebración de contratos de contenidos y servicios digitales y las reclamaciones. Están disponibles de forma gratuita antes de cualquier contrato, en un formato que puedes guardar e imprimir.",
       ],
     },
@@ -62,7 +62,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       heading: "5. Pedidos y pago",
       paragraphs: [
         "Para comprar, inicia sesión, elige un producto en la página de precios o en la de libros del curso, acepta estas condiciones y, si la compra incluye contenido digital, haz la declaración del apartado 7(2); después paga en la página del proveedor de pagos.",
-        "Los pagos los gestionan Stripe Payments Europe Ltd. y PayPal (Europe) S.à r.l. et Cie, S.C.A. Los métodos de pago disponibles se muestran antes de pagar. El Vendedor nunca guarda los datos de tu tarjeta.",
+        "Los pagos los gestiona PayPal (Europe) S.à r.l. et Cie, S.C.A. El Vendedor nunca guarda los datos de tu tarjeta.",
         "El contrato se celebra cuando el proveedor confirma el pago. El acceso se concede automáticamente, normalmente en unos segundos. Te enviamos por email una confirmación, con las declaraciones que hiciste, a la dirección de tu cuenta.",
         "Lulu Press, Inc. imprime y envía los libros por encargo nuestro. La impresión y la entrega suelen tardar de 2 a 4 semanas; los entregamos como máximo en los 30 días siguientes a la celebración del contrato. El estado del pedido y el número de seguimiento se ven en tu Perfil. Si la dirección que diste es incorrecta, escríbenos cuanto antes: una vez empezada la impresión ya no se puede cambiar.",
       ],
@@ -92,7 +92,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       id: "complaints",
       heading: "8. Reclamaciones",
       paragraphs: [
-        `El Vendedor responde de que el contenido digital y los libros sean conformes con el contrato. Si algo no funciona, no coincide con su descripción, o un libro llega dañado o defectuoso o no llega, escribe a ${CONTACT_ES} describiendo el problema e indicando el email de tu cuenta.`,
+        `El Vendedor responde de que el contenido digital y los libros sean conformes con el contrato. Si algo no funciona, no coincide con su descripción, o un libro llega dañado o defectuoso o no llega, escribe a ${CONTACT} describiendo el problema e indicando el email de tu cuenta.`,
         "Respondemos a las reclamaciones en un plazo de 14 días. Si el contenido no es conforme, el consumidor puede pedir que se ponga en conformidad y, cuando la ley lo prevea, una reducción del precio o la resolución del contrato. Un libro defectuoso o dañado lo sustituimos a nuestro cargo.",
       ],
     },
@@ -130,7 +130,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       heading: "Anexo: modelo de formulario de desistimiento",
       paragraphs: [
         "(solo debes cumplimentar y enviar este formulario si deseas desistir del contrato)",
-        `A la atención de: ${SELLER_ES}, ${CONTACT_ES}`,
+        `A la atención de: ${SELLER}, ${CONTACT}`,
         "Por la presente le comunico/comunicamos(*) que desisto/desistimos(*) de mi/nuestro(*) contrato de venta de los siguientes bienes / de suministro del siguiente contenido digital / servicio digital(*): …",
         "Fecha del contrato / de recepción(*): … · Nombre del consumidor o consumidores: … · Email de la cuenta: … · Fecha: …",
         "(*) Táchese lo que no proceda.",

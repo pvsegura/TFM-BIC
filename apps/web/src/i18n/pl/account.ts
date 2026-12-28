@@ -60,7 +60,7 @@ export const account = {
     ackLabel: "Rozumiem, że usunięcie konta jest trwałe i nie można go cofnąć.",
     wrongPassword: "Nieprawidłowe hasło.",
     subscriptionNotCancelled:
-      "Nie udało się anulować Twojej subskrypcji, więc konto nie zostało usunięte. Spróbuj ponownie za kilka minut, a jeśli to nie pomoże, napisz do nas.",
+      "Nie udało się anulować Twojej subskrypcji, więc konto nie zostało usunięte. Spróbuj ponownie za kilka minut, a jeśli to nie pomoże, napisz na adres e-mail podany w Regulaminie.",
   },
   email: {
     subscribedSince: (date: string) => `Subskrypcja aktywna od ${date}.`,

@@ -61,7 +61,7 @@ describe("commerce routes", () => {
           id: "course-a1",
           priceMinor: 14900,
           status: "active",
-          // No Stripe price yet; a one-off PayPal order needs nothing created beforehand.
+          // A one-off PayPal order needs nothing created beforehand.
           purchasable: true,
           paymentMethods: ["paypal"],
         },

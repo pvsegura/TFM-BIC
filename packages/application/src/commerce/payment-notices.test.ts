@@ -50,7 +50,7 @@ function setup() {
   const useCase = new HandlePaymentEventUseCase(deps);
   const send = (event: PaymentEvent) => {
     provider.nextEvent = event;
-    return useCase.execute("stripe", BODY, {});
+    return useCase.execute("paypal", BODY, {});
   };
   return { send, notices, deps };
 }
@@ -189,7 +189,7 @@ describe("HandlePaymentEventUseCase — learner notices", () => {
       notifier: { notify: () => Promise.reject(new Error("smtp down")) },
     });
 
-    await expect(useCase.execute("stripe", BODY, {})).resolves.toEqual({ handled: true });
+    await expect(useCase.execute("paypal", BODY, {})).resolves.toEqual({ handled: true });
   });
 });
 

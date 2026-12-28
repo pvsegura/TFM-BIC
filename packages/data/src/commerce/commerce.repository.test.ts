@@ -48,7 +48,6 @@ describe("commerce repositories", () => {
       ["pl-es", "pl-es-course-c1", "active", "EUR"],
       ["pl-es", "pl-es-course-c2", "active", "EUR"],
     ]);
-    expect(products.every((p) => p.providerPriceId === null)).toBe(true);
   });
 
   it("prepares books and a pack for every level, on sale only once an administrator says so", async () => {

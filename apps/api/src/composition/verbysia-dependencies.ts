@@ -36,7 +36,6 @@ import {
   LuluPrintService,
   PayPalPaymentProvider,
   S3BookFiles,
-  StripePaymentProvider,
   SystemClock,
   type CommerceDb,
   type CommerceRepositories,
@@ -50,7 +49,7 @@ export interface CommerceDependencies {
   repositories: CommerceRepositories;
   memoryCards: MemoryCardRepository;
   paymentLedger: PaymentLedger;
-  /** Stripe and/or PayPal, whichever is configured; empty: checkout is disabled and the price list says so. */
+  /** PayPal when it is configured; empty: checkout is disabled and the price list says so. */
   paymentProviders: readonly PaymentProvider[];
   /** Lulu; null = books cannot be printed, so none is for sale. */
   printer: PrintService | null;
@@ -87,11 +86,6 @@ export function createCommerceDependencies(env: AppEnv, databaseUrl: string): Co
   const commerce = createCommerceDb(databaseUrl);
   const memory = createMemoryDb(databaseUrl);
   const paymentProviders: PaymentProvider[] = [];
-  if (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET) {
-    paymentProviders.push(
-      new StripePaymentProvider(env.STRIPE_SECRET_KEY, env.STRIPE_WEBHOOK_SECRET),
-    );
-  }
   if (env.PAYPAL_ENV && env.PAYPAL_CLIENT_ID && env.PAYPAL_CLIENT_SECRET && env.PAYPAL_WEBHOOK_ID) {
     paymentProviders.push(
       new PayPalPaymentProvider({

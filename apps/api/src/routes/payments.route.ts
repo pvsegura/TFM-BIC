@@ -40,13 +40,13 @@ function mapPaymentError(error: unknown): MappedCatalogError {
 }
 
 /**
- * Payments (Stripe and PayPal):
+ * Payments (PayPal):
  * - `POST /checkout { productId, method? }` — session + same origin; returns the hosted checkout URL.
  * - `POST /checkout/paypal/confirm { orderId }` — session + same origin; collects the PayPal order the
  *   learner has just approved. It grants nothing.
  * - `POST /billing/portal` — session + same origin; returns the provider's self-service URL.
- * - `POST /admin/products/sync-provider` — ADMIN: creates provider prices and plans for active products.
- * - `POST /webhooks/stripe`, `POST /webhooks/paypal` — no session (the provider calls them); the
+ * - `POST /admin/products/sync-provider` — ADMIN: creates the PayPal plans active subscriptions lack.
+ * - `POST /webhooks/paypal` — no session (PayPal calls it); the
  *   raw body's signature is verified before anything is read, and only then are licences granted, extended or revoked.
  */
 export function registerPaymentRoutes(

@@ -156,15 +156,6 @@ export const SEO_PAGES: readonly SeoPage[] = [
     sitemap: { priority: 0.6, changefreq: "monthly" },
   },
   {
-    path: "/kontakt",
-    language: "pl",
-    title: "Kontakt — Verbysia",
-    description: "Napisz do nas przez WhatsApp. Odpowiadamy na pytania o kurs, ceny i dostęp.",
-    breadcrumb: "Kontakt",
-    schema: "none",
-    sitemap: { priority: 0.4, changefreq: "yearly" },
-  },
-  {
     path: "/regulamin",
     language: "pl",
     title: "Regulamin — Verbysia",
@@ -225,16 +216,6 @@ export const SEO_PAGES: readonly SeoPage[] = [
     schema: "none",
     sitemap: { priority: 0.6, changefreq: "monthly" },
   },
-  {
-    path: "/es/contacto",
-    language: "es",
-    title: "Contacto — Verbysia",
-    description:
-      "Escríbenos por WhatsApp: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
-    breadcrumb: "Contacto",
-    schema: "none",
-    sitemap: { priority: 0.4, changefreq: "yearly" },
-  },
 ];
 
 /**
@@ -245,6 +226,9 @@ export const SEO_PAGES: readonly SeoPage[] = [
 /** Pages that moved: a permanent redirect keeps their links and ranking. */
 export const MOVED_PAGES: ReadonlyMap<string, string> = new Map([
   ["/inne-kursy", "/"],
+  // The terms of sale carry the contact address.
+  ["/kontakt", "/regulamin"],
+  ["/es/contacto", "/regulamin"],
   // Spanish speakers type or shorten the address to this.
   ["/es", "/es/curso-de-polaco"],
 ]);

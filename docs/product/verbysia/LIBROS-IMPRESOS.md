@@ -13,11 +13,11 @@ Hay 24 productos (6 niveles, 2 cursos), todos en **borrador**: nadie los ve hast
 
 **Coste orientativo.** Presupuesto de la API de Lulu del 27-12-2026 para los dos libros (202 + 200 páginas): unos 16 €
 de impresión y unos 10 € de envío normal a Polonia o España, más impuestos. Compruébalo antes de fijar los precios;
-descuenta también la comisión de Stripe o PayPal.
+descuenta también la comisión de PayPal.
 
 ## Qué falta antes de vender
 
-- **Condiciones de venta**: identidad y dirección del vendedor, email de contacto, IVA y dirección de devoluciones. La
+- **Condiciones de venta**: identidad y dirección del vendedor, IVA y dirección de devoluciones. La
   normativa europea pide esos datos al vender a distancia
   ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm)).
   El texto es un borrador pendiente de revisión legal.
@@ -77,7 +77,7 @@ Para probar con el sandbox antes de tener los datos legales, añade `--draft`.
 
 1. En **Administración → Pedidos de libros**, pulsa **Conectar los avisos de Lulu** (una vez por entorno).
 2. En **Productos**, revisa el precio de unos libros, actívalos y pulsa **Crear precios en los proveedores**.
-3. Compra con una cuenta de prueba de PayPal o Stripe. El pedido debe aparecer «en la imprenta» y también en el sandbox
+3. Compra con una cuenta de prueba de PayPal. El pedido debe aparecer «en la imprenta» y también en el sandbox
    de Lulu.
 4. Para vender de verdad: `LULU_ENV=live`, las claves reales, y repite el punto 1. **No mezcles**: con los pagos en modo
    de prueba y Lulu en `live`, los pedidos de prueba se imprimirían y te los cobrarían. El servidor no arranca con esa mezcla.
@@ -89,7 +89,7 @@ Para probar con el sandbox antes de tener los datos legales, añade `--draft`.
 - **El pedido se queda en «pagado» con un problema**: la causa sale en el panel. Corrígela y pulsa **Enviar a la
   imprenta**. No se imprime dos veces.
 - **Dirección equivocada**: solo se puede cambiar antes de imprimir. Reembolsa el pedido y pide al alumno que lo repita.
-- **Reembolso en Stripe o PayPal**: se intenta cancelar la impresión. Si ya había empezado, el panel lo avisa.
+- **Reembolso en PayPal**: se intenta cancelar la impresión. Si ya había empezado, el panel lo avisa.
 - **Libro dañado**: reclámalo a Lulu desde tu cuenta con el número de trabajo que aparece en el pedido.
 
 ## Detalles técnicos
