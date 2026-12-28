@@ -200,6 +200,7 @@ h1, h2, h3, h4 { font-family: "Segoe UI", Arial, sans-serif; }
 .title-page .kind { font-size: 15pt; margin-top: 6mm; }
 .imprint { height: 9.6in; display: flex; flex-direction: column; justify-content: flex-end; font-size: 8.5pt; }
 .imprint p { margin: 0 0 2mm; }
+.credits { margin: 8mm 0 0; font-size: 7pt; color: #666; }
 .toc h2, .how h2 { font-size: 18pt; }
 .toc ol { list-style: none; padding: 0; }
 .toc li { display: flex; gap: 2mm; margin: 2mm 0; }
@@ -226,6 +227,7 @@ h1, h2, h3, h4 { font-family: "Segoe UI", Arial, sans-serif; }
 .appendix h2 { font-size: 18pt; string-set: unit content(text); }
 .glossary { columns: 2; column-gap: 8mm; font-size: 9.5pt; }
 .glossary p { margin: 0 0 1mm; break-inside: avoid; }
+.glossary .unit-ref { font-size: 7.5pt; color: #666; }
 .key { font-size: 9pt; columns: 2; column-gap: 8mm; }
 .key p { margin: 0 0 1.2mm; break-inside: avoid; }
 .key h3 { column-span: all; font-size: 11pt; margin: 4mm 0 1mm; }
@@ -288,8 +290,7 @@ function frontMatter(book: BookKey, units: Unit[], tocExtra: { href: string; lab
   <p><strong>Verbysia · ${e(methodTitle())} · ${LEVEL_LABEL} · ${e(name)}</strong></p>
   <p>${e(T.edition)}</p>
   <p>${e(T.sameCourse(printedUrl(SITE)))}</p>
-  <p>${e(T.creditsPlaceholder)}</p>
-  <p>${e(T.publisherPlaceholder)}</p>
+  <p>${e(T.publisher)}</p>
 </div></section>
 <section class="front toc"><h2>${e(T.contents)}</h2><ol>${toc
     .map((t) => `<li><a href="${t.href}">${e(t.label)}<span class="dots"></span></a></li>`)
@@ -327,7 +328,7 @@ async function textbookHtml(
     .map(([phase, text]) => `${icon(PHASE_ICONS[phase as UnitSectionPhase], 4)} ${e(text)}`)
     .join("<br>");
   const how = `<section class="front how"><h2>${e(T.howTextbookTitle)}</h2>
-  ${T.howTextbook("")
+  ${T.howTextbook("", grammar !== "")
     .map((p, i) =>
       i === 0
         ? `<p>${e(p.replace(/: \.$/, ":"))}</p><p class="phase-list">${phaseList}</p>`
@@ -364,12 +365,13 @@ async function textbookHtml(
     }),
   );
   return `${frontMatter("podrecznik", units, [
-    { href: "#grammar", label: T.grammarTables },
-    { href: "#thematic", label: T.thematicVocabulary },
+    // A level without grammar references or a themed word list has no such appendix.
+    ...(grammar ? [{ href: "#grammar", label: T.grammarTables }] : []),
+    ...(thematic ? [{ href: "#thematic", label: T.thematicVocabulary }] : []),
     { href: "#glossary", label: T.glossary(T.languageName[LANGUAGE] ?? LANGUAGE) },
   ])}${how}${body.join("\n")}
-<section class="appendix" id="grammar"><h2>${e(T.grammarTables)}</h2>${grammar}</section>
-<section class="appendix" id="thematic"><h2>${e(T.thematicVocabulary)}</h2>${thematic}</section>
+${grammar ? `<section class="appendix" id="grammar"><h2>${e(T.grammarTables)}</h2>${grammar}</section>` : ""}
+${thematic ? `<section class="appendix" id="thematic"><h2>${e(T.thematicVocabulary)}</h2>${thematic}</section>` : ""}
 <section class="appendix" id="glossary"><h2>${e(T.glossary(T.languageName[LANGUAGE] ?? LANGUAGE))}</h2><div class="glossary">${glossary}</div></section>`;
 }
 
@@ -472,7 +474,41 @@ async function workbookHtml(units: Unit[], catalog: ContentCatalog): Promise<str
 }
 
 // --- appendices ---------------------------------------------------------------------------------
-function glossaryHtml(catalog: ContentCatalog): string {
+/**
+ * The words a level teaches in its own lessons: the "connect" phase's tables with a column in the
+ * target language followed by its translation. From B1 on the catalog has no separate word list.
+ */
+function lessonWords(units: Unit[]): { lemma: string; translation: string; unit: number }[] {
+  const target = T.languageName[LANGUAGE];
+  const translated = T.languageName[INSTRUCTION];
+  return units.flatMap((unit) =>
+    unit.lessons.flatMap((lesson) => {
+      let phase = "";
+      return lesson.blocks.flatMap((block) => {
+        if (block.type === "section") phase = block.phase;
+        if (block.type !== "table" || phase !== "connect") return [];
+        return block.columns.flatMap((column, i) =>
+          column === target && block.columns[i + 1] === translated
+            ? block.rows.map((row) => ({
+                lemma: (row[i] ?? "").trim(),
+                translation: (row[i + 1] ?? "").trim(),
+                unit: unit.number,
+              }))
+            : [],
+        );
+      });
+    }),
+  );
+}
+
+/** Alphabetical, as a dictionary: "una multa" goes under M. */
+const byHeadword = (a: { lemma: string }, b: { lemma: string }) => {
+  const headword = (lemma: string) =>
+    LANGUAGE === "es" ? lemma.replace(/^(?:el|la|los|las|un|una|unos|unas)[ /]+/i, "") : lemma;
+  return headword(a.lemma).localeCompare(headword(b.lemma), LANGUAGE, { ignorePunctuation: true });
+};
+
+function glossaryHtml(catalog: ContentCatalog, units: Unit[]): string {
   const items = catalog.vocabulary
     .filter(
       (v) =>
@@ -481,8 +517,21 @@ function glossaryHtml(catalog: ContentCatalog): string {
         shown(v.status) &&
         (!v.levelId || v.levelId === LEVEL),
     )
-    .sort((a, b) => a.lemma.localeCompare(b.lemma, LANGUAGE));
+    .sort(byHeadword);
   const seen = new Set<string>();
+  if (items.length === 0)
+    return lessonWords(units)
+      .filter((w) => w.lemma && w.translation)
+      .filter((w) => {
+        const key = w.lemma.toLowerCase();
+        return seen.has(key) ? false : (seen.add(key), true);
+      })
+      .sort(byHeadword)
+      .map(
+        (w) =>
+          `<p><strong lang="${LANGUAGE}">${e(w.lemma)}</strong> — ${e(w.translation)}&nbsp;<span class="unit-ref">${String(w.unit)}</span></p>`,
+      )
+      .join("");
   return items
     .filter((v) => (seen.has(v.lemma) ? false : (seen.add(v.lemma), true)))
     .map((v) => `<p><strong lang="${LANGUAGE}">${e(v.lemma)}</strong> — ${e(v.translation)}</p>`)
@@ -535,7 +584,7 @@ async function renderBook(
 <style>${BASE_STYLE}</style>
 <script>window.PagedConfig = { auto: true, after: () => { window.__pagedDone = true; } };</script>
 <script src="${pathToFileURL(PAGED_JS).href}"></script></head>
-<body>${inner}${padding ? '<div class="blank-end"></div>' : ""}</body></html>`;
+<body>${inner}<p class="credits">${e(T.credits)}</p>${padding ? '<div class="blank-end"></div>' : ""}</body></html>`;
     writeFileSync(htmlFile, html, "utf8");
     const page = await browser.newPage();
     await page.goto(pathToFileURL(htmlFile).href, { waitUntil: "load", timeout: 120_000 });
@@ -643,7 +692,7 @@ async function main() {
         book === "podrecznik"
           ? await textbookHtml(
               units,
-              glossaryHtml(loaded.catalog),
+              glossaryHtml(loaded.catalog, units),
               grammarHtml(topics),
               thematicVocabularyHtml(loaded.catalog),
             )

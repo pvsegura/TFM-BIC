@@ -159,8 +159,7 @@ export const SEO_PAGES: readonly SeoPage[] = [
     path: "/kontakt",
     language: "pl",
     title: "Kontakt — Verbysia",
-    description:
-      "Napisz do nas przez WhatsApp lub e-mail. Odpowiadamy na pytania o kurs, ceny i dostęp.",
+    description: "Napisz do nas przez WhatsApp. Odpowiadamy na pytania o kurs, ceny i dostęp.",
     breadcrumb: "Kontakt",
     schema: "none",
     sitemap: { priority: 0.4, changefreq: "yearly" },
@@ -231,7 +230,7 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "es",
     title: "Contacto — Verbysia",
     description:
-      "Escríbenos por WhatsApp o por email: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
+      "Escríbenos por WhatsApp: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
     breadcrumb: "Contacto",
     schema: "none",
     sitemap: { priority: 0.4, changefreq: "yearly" },

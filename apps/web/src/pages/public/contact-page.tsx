@@ -1,4 +1,5 @@
-import { ContactButtons, contactChannels } from "../../components/contact-links.js";
+import { contactChannels } from "../../components/contact-channels.js";
+import { ContactButtons } from "../../components/contact-links.js";
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { m } from "../../i18n/index.js";
 import { Card, PageHero } from "./public-parts.js";

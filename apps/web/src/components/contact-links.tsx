@@ -1,23 +1,6 @@
 import { m } from "../i18n/index.js";
 import { Link } from "./app-link.js";
-
-/**
- * Public contact channels, set at build time (no code change needed):
- *   VITE_CONTACT_WHATSAPP — international number, digits only (e.g. 48500100200)
- *   VITE_CONTACT_EMAIL    — e.g. kontakt@verbysia.com
- * Until they are set, every contact button leads to the /kontakt page, which says the details
- * are coming soon — never to a made-up number or address.
- */
-const env = (import.meta as { env?: Record<string, string | undefined> }).env ?? {};
-const WHATSAPP_DIGITS = (env.VITE_CONTACT_WHATSAPP ?? "").replace(/\D/g, "");
-const EMAIL = (env.VITE_CONTACT_EMAIL ?? "").trim();
-
-export const contactChannels = {
-  whatsappHref: WHATSAPP_DIGITS.length >= 8 ? `https://wa.me/${WHATSAPP_DIGITS}` : null,
-  whatsappDisplay: WHATSAPP_DIGITS.length >= 8 ? `+${WHATSAPP_DIGITS}` : null,
-  emailHref: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(EMAIL) ? `mailto:${EMAIL}` : null,
-  emailDisplay: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(EMAIL) ? EMAIL : null,
-};
+import { contactChannels } from "./contact-channels.js";
 
 function WhatsAppIcon() {
   return (
@@ -47,7 +30,10 @@ function MailIcon() {
 const base =
   "inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold focus-visible:outline-2 focus-visible:outline-offset-2";
 
-/** A channel button: the real link when configured, otherwise the contact page. */
+/**
+ * A channel button: the real link when configured, otherwise the contact page, which says the
+ * details are coming soon — never a made-up number or address.
+ */
 function ChannelButton({
   href,
   label,
@@ -91,7 +77,9 @@ export function WhatsAppButton({ compact = false }: { compact?: boolean }) {
   );
 }
 
+/** Only shown once an email address is configured. */
 export function EmailButton() {
+  if (!contactChannels.emailHref) return null;
   return (
     <ChannelButton
       href={contactChannels.emailHref}

@@ -438,6 +438,13 @@ const envSchema = z
     if (ctx.value.LULU_ENV === "live" && NODE_ENV !== "production") {
       issue("LULU_ENV", '"live" is only allowed when NODE_ENV is "production".');
     }
+    // Whoever pays with a test card would get books that Lulu really prints and charges to the shop.
+    if (ctx.value.LULU_ENV === "live") {
+      const refuse = (name: string) =>
+        issue("LULU_ENV", `"live" is not allowed while ${name} is in test mode.`);
+      if (ctx.value.PAYPAL_ENV === "sandbox") refuse("PAYPAL_ENV");
+      if (STRIPE_SECRET_KEY?.includes("_test_")) refuse("STRIPE_SECRET_KEY");
+    }
 
     if (ctx.value.AUDIO_GENERATION_PROVIDER === "gemini") {
       if (NODE_ENV === "test") {

@@ -66,6 +66,8 @@ Si el acceso no se activa, mira en la app de PayPal **Webhooks → Events**: ah�
 
 Antes: datos del vendedor completos y condiciones revisadas (siguen en borrador).
 
+0. Si Stripe sigue en pruebas, borra en Render `STRIPE_SECRET_KEY` y `STRIPE_WEBHOOK_SECRET`: con una tarjeta de prueba
+   cualquiera obtendría un curso gratis.
 1. Repite el paso 2 en **Live**. Las claves y el webhook son distintos de los de pruebas.
 2. En el panel, vacía el campo «ID del plan de PayPal» de cada suscripción y guarda: los de pruebas no valen en real.
 3. Cambia las cuatro variables en Render, con `PAYPAL_ENV=live`.

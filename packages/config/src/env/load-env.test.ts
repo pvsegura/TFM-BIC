@@ -666,4 +666,38 @@ describe("printed books", () => {
       }),
     ).toThrow(/BOOKS_STORAGE_ENDPOINT/);
   });
+
+  // A test card costs nothing, but the real printer would charge the shop for every such order.
+  describe("the real printer with test payments", () => {
+    const complaint = (settings: Record<string, string>) => {
+      try {
+        loadEnv({ NODE_ENV: "production", DATABASE_URL, ...lulu, LULU_ENV: "live", ...settings });
+        return "";
+      } catch (error) {
+        return error instanceof Error ? error.message : "";
+      }
+    };
+    const paypal = {
+      PAYPAL_CLIENT_ID: "paypal-client-id-for-tests-only",
+      PAYPAL_CLIENT_SECRET: "paypal-client-secret-for-tests",
+      PAYPAL_WEBHOOK_ID: "8PT597110X687430LKGECATA",
+    };
+    const stripe = (mode: string) => ({
+      STRIPE_SECRET_KEY: `sk_${mode}_for_unit_tests_only`,
+      STRIPE_WEBHOOK_SECRET: "whsec_for_unit_tests_only",
+    });
+
+    it("is refused, naming the payment still being tested", () => {
+      expect(complaint({ ...paypal, PAYPAL_ENV: "sandbox" })).toMatch(/PAYPAL_ENV is in test mode/);
+      expect(complaint({ ...paypal, PAYPAL_ENV: "live", ...stripe("test") })).toMatch(
+        /STRIPE_SECRET_KEY is in test mode/,
+      );
+    });
+
+    it("is allowed once every payment is real", () => {
+      expect(complaint({ ...paypal, PAYPAL_ENV: "live", ...stripe("live") })).not.toMatch(
+        /test mode/,
+      );
+    });
+  });
 });

@@ -158,9 +158,8 @@ export const marketing = {
     /** This course's contact page. */
     path: "/kontakt",
     title: "Kontakt",
-    metaDescription:
-      "Napisz do nas przez WhatsApp lub e-mail. Odpowiadamy na pytania o kurs, ceny i dostęp.",
-    lead: "Masz pytanie o kurs, poziom albo dostęp? Napisz do nas przez WhatsApp lub e-mail.",
+    metaDescription: "Napisz do nas przez WhatsApp. Odpowiadamy na pytania o kurs, ceny i dostęp.",
+    lead: "Masz pytanie o kurs, poziom albo dostęp? Napisz do nas przez WhatsApp.",
     whatsapp: "WhatsApp",
     email: "E-mail",
     pending: "Dane kontaktowe opublikujemy wkrótce.",

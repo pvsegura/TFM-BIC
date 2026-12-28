@@ -29,10 +29,11 @@ export interface BookText {
   contents: string;
   edition: string;
   sameCourse: (site: string) => string;
-  creditsPlaceholder: string;
-  publisherPlaceholder: string;
+  /** One small line at the very end of the book. */
+  credits: string;
+  publisher: string;
   howTextbookTitle: string;
-  howTextbook: (phases: string) => string[];
+  howTextbook: (phases: string, hasGrammar: boolean) => string[];
   howWorkbookTitle: string;
   howWorkbook: string[];
   grammarTables: string;
@@ -95,14 +96,14 @@ const PL: BookText = {
   edition: "Wydanie 1 · 2026 · © Verbysia. Wszelkie prawa zastrzeżone.",
   sameCourse: (site) =>
     `Książka i kurs w aplikacji ${site} to jeden kurs: te same jednostki, te same numery ćwiczeń i nagrań.`,
-  creditsPlaceholder:
-    "Ilustracje: [ŹRÓDŁA I LICENCJE DO UZUPEŁNIENIA]. Ikony: Tabler Icons (licencja MIT).",
-  publisherPlaceholder: "[DANE WYDAWCY I ISBN DO UZUPEŁNIENIA]",
+  credits:
+    "Ilustracje wygenerowane przez sztuczną inteligencję (Gemini). Ikony: Tabler Icons (licencja MIT).",
+  publisher: "Wydawca: Verbysia · www.verbysia.com",
   howTextbookTitle: "Jak korzystać z podręcznika",
-  howTextbook: (phases) => [
+  howTextbook: (phases, hasGrammar) => [
     `Każda jednostka prowadzi przez fazy metody PUENTE: ${phases}.`,
     "Kod QR na początku jednostki otwiera ją w aplikacji: nagrania, ćwiczenia z natychmiastową korektą, trener pamięci i asystent AI. Ćwiczenia do tej jednostki znajdziesz w Zeszycie ćwiczeń pod tym samym numerem.",
-    "Na końcu: tabele gramatyczne i słowniczek.",
+    hasGrammar ? "Na końcu: tabele gramatyczne i słowniczek." : "Na końcu: słowniczek.",
   ],
   howWorkbookTitle: "Jak korzystać z zeszytu",
   howWorkbook: [
@@ -171,14 +172,14 @@ const ES: BookText = {
   edition: "Primera edición · 2026 · © Verbysia. Todos los derechos reservados.",
   sameCourse: (site) =>
     `El libro y el curso en ${site} son un mismo curso: las mismas unidades y los mismos números de ejercicios y audios.`,
-  creditsPlaceholder:
-    "Ilustraciones: [FUENTES Y LICENCIAS PENDIENTES]. Iconos: Tabler Icons (licencia MIT).",
-  publisherPlaceholder: "[DATOS DEL EDITOR E ISBN PENDIENTES]",
+  credits:
+    "Ilustraciones creadas con inteligencia artificial (Gemini). Iconos: Tabler Icons (licencia MIT).",
+  publisher: "Edita: Verbysia · www.verbysia.com",
   howTextbookTitle: "Cómo usar el libro",
-  howTextbook: (phases) => [
+  howTextbook: (phases, hasGrammar) => [
     `Cada unidad recorre las fases del método PUENTE: ${phases}.`,
     "El código QR al principio de cada unidad la abre en la aplicación: audios, ejercicios con corrección inmediata, entrenador de memoria y asistente de IA. Los ejercicios de la unidad están en el cuaderno con el mismo número.",
-    "Al final: tablas gramaticales y glosario.",
+    hasGrammar ? "Al final: tablas gramaticales y glosario." : "Al final: glosario.",
   ],
   howWorkbookTitle: "Cómo usar el cuaderno",
   howWorkbook: [
@@ -249,14 +250,14 @@ const EN: BookText = {
   edition: "First edition · 2026 · © Verbysia. All rights reserved.",
   sameCourse: (site) =>
     `The book and the course at ${site} are one course: the same units and the same exercise and audio numbers.`,
-  creditsPlaceholder:
-    "Illustrations: [SOURCES AND LICENCES TO BE ADDED]. Icons: Tabler Icons (MIT licence).",
-  publisherPlaceholder: "[PUBLISHER DETAILS AND ISBN TO BE ADDED]",
+  credits:
+    "Illustrations created with artificial intelligence (Gemini). Icons: Tabler Icons (MIT licence).",
+  publisher: "Published by Verbysia · www.verbysia.com",
   howTextbookTitle: "How to use this book",
-  howTextbook: (phases) => [
+  howTextbook: (phases, hasGrammar) => [
     `Every unit goes through the phases of the PUENTE method: ${phases}.`,
     "The QR code at the start of each unit opens it in the app: audio, instantly corrected exercises, the memory trainer and the AI coach. The unit's exercises are in the Workbook under the same number.",
-    "At the end: grammar tables and a glossary.",
+    hasGrammar ? "At the end: grammar tables and a glossary." : "At the end: a glossary.",
   ],
   howWorkbookTitle: "How to use this workbook",
   howWorkbook: [

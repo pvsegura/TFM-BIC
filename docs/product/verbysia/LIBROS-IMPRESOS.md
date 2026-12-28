@@ -17,14 +17,13 @@ descuenta también la comisión de Stripe o PayPal.
 
 ## Qué falta antes de vender
 
-1. **Datos del editor e ISBN**: los libros llevan aún «[DATOS DEL EDITOR E ISBN PENDIENTES]». Que haga falta ISBN o
-   depósito legal en tu caso está pendiente de confirmar con la agencia del ISBN o un asesor.
-2. **Licencias de las ilustraciones**: «[FUENTES Y LICENCIAS PENDIENTES]».
-3. **Condiciones de venta**: datos del vendedor, IVA y dirección de devoluciones. El texto es un borrador pendiente de
-   revisión legal.
+- **Condiciones de venta**: identidad y dirección del vendedor, email de contacto, IVA y dirección de devoluciones. La
+  normativa europea pide esos datos al vender a distancia
+  ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm)).
+  El texto es un borrador pendiente de revisión legal.
+- **ISBN**: los libros salen sin él (decisión del 28-12-2026). Si es obligatorio en tu caso está pendiente de confirmar.
 
-Con los datos 1 y 2 se vuelven a generar los PDF. El programa de subida rechaza los libros que aún los tengan
-pendientes.
+Los libros indican «Edita: Verbysia» y, en una línea pequeña al final, que las ilustraciones se crearon con Gemini.
 
 ## Paso 1. Cuenta de Lulu
 
@@ -81,7 +80,7 @@ Para probar con el sandbox antes de tener los datos legales, añade `--draft`.
 3. Compra con una cuenta de prueba de PayPal o Stripe. El pedido debe aparecer «en la imprenta» y también en el sandbox
    de Lulu.
 4. Para vender de verdad: `LULU_ENV=live`, las claves reales, y repite el punto 1. **No mezcles**: con los pagos en modo
-   de prueba y Lulu en `live`, los pedidos de prueba se imprimirían y te los cobrarían.
+   de prueba y Lulu en `live`, los pedidos de prueba se imprimirían y te los cobrarían. El servidor no arranca con esa mezcla.
 
 ## Si algo falla
 

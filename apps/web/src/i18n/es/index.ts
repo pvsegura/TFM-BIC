@@ -329,8 +329,8 @@ export const es: Messages = {
       path: "/es/contacto",
       title: "Contacto",
       metaDescription:
-        "Escríbenos por WhatsApp o por email: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
-      lead: "¿Dudas sobre el curso de polaco, tu nivel o el acceso? Escríbenos por WhatsApp o por email.",
+        "Escríbenos por WhatsApp: respondemos dudas sobre el curso de polaco, los precios y el acceso.",
+      lead: "¿Dudas sobre el curso de polaco, tu nivel o el acceso? Escríbenos por WhatsApp.",
       whatsapp: "WhatsApp",
       email: "Email",
       pending: "Publicaremos los datos de contacto muy pronto.",
