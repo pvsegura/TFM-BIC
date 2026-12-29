@@ -165,6 +165,15 @@ export const SEO_PAGES: readonly SeoPage[] = [
     sitemap: { priority: 0.2, changefreq: "yearly" },
   },
   {
+    path: "/odstapienie",
+    language: "pl",
+    title: "Odstąpienie od umowy — Verbysia",
+    description: "Formularz odstąpienia od umowy zawartej w serwisie Verbysia.",
+    breadcrumb: "Odstąpienie od umowy",
+    schema: "none",
+    sitemap: { priority: 0.1, changefreq: "yearly" },
+  },
+  {
     path: "/privacy",
     language: "pl",
     title: "Polityka prywatności — Verbysia",
@@ -251,6 +260,7 @@ export const SPA_ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
   "ksiazka",
   "kontakt",
   "regulamin",
+  "odstapienie",
   "faq",
   "es",
   "login",

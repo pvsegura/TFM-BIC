@@ -5,12 +5,15 @@ import {
   publicProductsResponseSchema,
   redirectResponseSchema,
   syncProvidersResponseSchema,
+  withdrawalResponseSchema,
   type BookDownloadRequest,
   type BookOrderRequest,
   type MyAccessResponse,
   type MyBooksResponse,
   type PaymentMethod,
   type PublicProduct,
+  type WithdrawalRequest,
+  type WithdrawalResponse,
 } from "@verbysia/contracts";
 
 import { requestJson, requestPublicJson } from "./api-request.js";
@@ -65,6 +68,11 @@ export async function openBillingPortal(method?: PaymentMethod): Promise<string>
   return redirectResponseSchema.parse(
     await requestJson("/billing/portal", postJson(method ? { method } : undefined)),
   ).url;
+}
+
+/** Sends a consumer's statement that they withdraw from a contract; needs no session. */
+export async function sendWithdrawal(statement: WithdrawalRequest): Promise<WithdrawalResponse> {
+  return withdrawalResponseSchema.parse(await requestJson("/withdrawals", postJson(statement)));
 }
 
 /** Admin: creates the PayPal plans active subscriptions still lack. */

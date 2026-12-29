@@ -245,6 +245,14 @@ export function RootLayout() {
                 </div>
               ))}
           </nav>
+          <p className="mt-6">
+            <Link
+              to="/odstapienie"
+              className="inline-block rounded-md border border-primary px-3 py-1.5 font-medium hover:underline dark:border-surface"
+            >
+              {t.withdrawalLink}
+            </Link>
+          </p>
           <p className="mt-6 border-t border-primary/10 pt-4 text-sm text-primary/70 dark:border-surface/10 dark:text-surface/70">
             {t.copyright}
           </p>

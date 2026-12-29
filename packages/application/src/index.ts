@@ -689,3 +689,7 @@ export type {
   BookIndexRepository,
   BookPages,
 } from "./content/ports/book-index-repository.js";
+
+// The online withdrawal function: a consumer's statement, by email to the seller and back.
+export { ReceiveWithdrawalUseCase } from "./commerce/receive-withdrawal.use-case.js";
+export type { WithdrawalStatement } from "./email/templates/withdrawal-email.js";

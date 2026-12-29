@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_PL: LegalDocument = {
-  version: "privacy-policy-v6",
-  date: "2026-12-28",
+  version: "privacy-policy-v7",
+  date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Polityka prywatności",
   reviewNote:
@@ -31,6 +31,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
         "Aktywność w nauce: rozpoczęte i ukończone lekcje, każda przesłana odpowiedź w ćwiczeniach i to, czy była poprawna, punkty i osiągnięcia, zapisane słówka i ich status, postępy w fonetyce oraz zlecenia wygenerowania filmów.",
         "Zakupy: kupiony produkt, kwota, waluta i data, identyfikatory płatności, klienta i subskrypcji u operatora płatności, status i data odnowienia subskrypcji oraz dostęp (licencje), który dają — każda licencja dotyczy jednego kursu. Dane kart nigdy do nas nie trafiają — obsługuje je operator płatności.",
         "Książki drukowane: jeśli je zamówisz — imię i nazwisko odbiorcy, adres dostawy i telefon oraz status zamówienia i numer przesyłki. Nieopłacone zamówienie jest usuwane po około tygodniu, przy składaniu kolejnego zamówienia w serwisie.",
+        "Odstąpienie od umowy: jeśli użyjesz formularza odstąpienia, Twoje imię i nazwisko, adres e-mail i podane zamówienie otrzymujemy e-mailem, a Ty dostajesz kopię. Nie zapisujemy ich w bazie danych aplikacji.",
         "Trener pamięci: powtarzane słówka, ocena, jak dobrze je pamiętasz, i termin kolejnej powtórki.",
         "Ustawienia e-maili: czy zapisałeś(-aś) się do newslettera, którą wersję treści zgody zaakceptowałeś(-aś) oraz kiedy się zapisałeś(-aś), potwierdziłeś(-aś) lub wypisałeś(-aś).",
         "Bezpieczeństwo: sesje logowania oraz jednorazowe linki do potwierdzenia adresu e-mail i zmiany hasła, przechowywane wyłącznie jako skróty.",
@@ -116,7 +117,7 @@ export const PRIVACY_NOTICE_PL: LegalDocument = {
       id: "changes",
       heading: "Zmiany polityki",
       paragraphs: [
-        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v6.",
+        "Każda wersja tej polityki ma własny identyfikator, a wcześniejsze wersje pozostają rozpoznawalne. To jest wersja privacy-policy-v7.",
       ],
     },
   ],

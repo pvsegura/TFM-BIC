@@ -109,6 +109,28 @@ export const marketing = {
     successCta: "Zobacz zamówienie",
     declinedCta: "Wróć do książek",
   },
+  withdrawal: {
+    title: "Odstąpienie od umowy",
+    lead: "Wypełnij pola i potwierdź. Nie musisz podawać przyczyny ani mieć konta. Potwierdzenie wyślemy e-mailem.",
+    digitalNote:
+      "Książki drukowane możesz zwrócić w ciągu 14 dni od ich otrzymania. W przypadku kursu online prawo odstąpienia wygasa z chwilą udostępnienia treści, jeśli wyraziłeś(-aś) na to zgodę przy zakupie.",
+    termsLink: "Zasady odstąpienia w Regulaminie",
+    name: "Imię i nazwisko",
+    email: "Adres e-mail",
+    order: "Zamówienie (produkt i data zakupu)",
+    confirm: "Potwierdź odstąpienie od umowy",
+    errors: {
+      name: "Podaj imię i nazwisko.",
+      email: "Podaj poprawny adres e-mail.",
+      order: "Napisz, którego zamówienia dotyczy odstąpienie (bez linków).",
+    },
+    received: (when: string) => `Otrzymaliśmy Twoje odstąpienie od umowy: ${when}.`,
+    emailed: (email: string) => `Potwierdzenie wysłaliśmy na adres ${email}.`,
+    notEmailed:
+      "Nie udało się wysłać potwierdzenia e-mailem — zachowaj zrzut ekranu tej strony; odpowiemy na Twoje zgłoszenie.",
+    failed: "Nie udało się wysłać oświadczenia.",
+    orderLink: "Odstąp od umowy",
+  },
   listening: {
     navLabel: "Test słuchu",
     metaTitle: "Darmowy test rozumienia ze słuchu — hiszpański | Verbysia",

@@ -5,8 +5,8 @@ import type { LegalDocument } from "../../legal/legal-document.js";
  * `legal/privacy-notice.ts` (same version id, same sections). DRAFT pending legal review.
  */
 export const PRIVACY_NOTICE_ES: LegalDocument = {
-  version: "privacy-policy-v6",
-  date: "2026-12-28",
+  version: "privacy-policy-v7",
+  date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Política de privacidad",
   reviewNote:
@@ -31,6 +31,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
         "Actividad de aprendizaje: las lecciones empezadas o terminadas, cada respuesta que envías en los ejercicios y si era correcta, tus puntos y logros, el vocabulario guardado y su estado, tu progreso en fonética y tus solicitudes de generación de vídeos.",
         "Compras: el producto comprado, el importe, la moneda y la fecha, las referencias del proveedor de pagos para el pago, el cliente y la suscripción, el estado y la fecha de renovación de tu suscripción y el acceso (licencias) que te dan, cada una para un curso. Los datos de tu tarjeta nunca nos llegan: los gestiona el proveedor de pagos.",
         "Libros impresos: si los pides, el nombre del destinatario, la dirección de entrega y el teléfono, y el estado y el número de seguimiento del pedido. Un pedido que no se paga se borra al cabo de una semana, aproximadamente, cuando se hace el siguiente pedido en la web.",
+        "Desistimiento: si usas el formulario para desistir de un contrato, tu nombre, tu email y el pedido que indicas nos llegan por email, y tú recibes una copia. No se guardan en la base de datos de la aplicación.",
         "Entrenador de memoria: las palabras que repasas, lo bien que las recordaste y cuándo toca el siguiente repaso.",
         "Preferencias de email: si te suscribiste al boletín, qué versión del texto de consentimiento aceptaste y cuándo te suscribiste, confirmaste o te diste de baja.",
         "Seguridad: tus sesiones y los enlaces de un solo uso para verificar el email y restablecer la contraseña, guardados solo como resúmenes criptográficos.",
@@ -116,7 +117,7 @@ export const PRIVACY_NOTICE_ES: LegalDocument = {
       id: "changes",
       heading: "Cambios en esta política",
       paragraphs: [
-        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v6.",
+        "Cada versión de esta política tiene su propio identificador y las versiones anteriores siguen siendo identificables. Esta es la versión privacy-policy-v7.",
       ],
     },
   ],

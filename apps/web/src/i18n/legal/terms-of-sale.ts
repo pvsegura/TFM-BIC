@@ -11,13 +11,15 @@
  * Versioning: the id must match `CURRENT_TERMS_VERSION` in @verbysia/contracts, which the
  * checkout records with each payment. A new wording gets a new id; an id is never rewritten.
  */
+import { SELLER_CONTACT_EMAIL } from "@verbysia/contracts";
+
 import type { LegalDocument } from "../../legal/legal-document.js";
 
 const SELLER = "Verbysia";
-const CONTACT = "tandgomarketing@gmail.com";
+const CONTACT = SELLER_CONTACT_EMAIL;
 
 export const TERMS_OF_SALE_PL: LegalDocument = {
-  version: "regulamin-v6",
+  version: "regulamin-v7",
   date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Regulamin serwisu Verbysia",
@@ -94,11 +96,11 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       id: "withdrawal",
       heading: "§7. Prawo odstąpienia od umowy",
       paragraphs: [
-        "1. Konsument może odstąpić od umowy zawartej na odległość w terminie 14 dni od dnia jej zawarcia, bez podawania przyczyny. Wystarczy wysłać oświadczenie (np. według wzoru poniżej) na adres e-mail Sprzedawcy przed upływem terminu.",
+        "1. Konsument może odstąpić od umowy zawartej na odległość w terminie 14 dni od dnia jej zawarcia, bez podawania przyczyny. Wystarczy przed upływem terminu złożyć oświadczenie w formularzu „Odstąp od umowy tutaj” (link na dole każdej strony, www.verbysia.com/odstapienie; potwierdzenie wysyłamy e-mailem) albo wysłać je na adres e-mail Sprzedawcy, np. według wzoru poniżej.",
         "2. W przypadku treści cyfrowych niedostarczanych na nośniku materialnym prawo odstąpienia nie przysługuje, jeżeli Sprzedawca rozpoczął świadczenie za wyraźną i uprzednią zgodą Konsumenta, który został poinformowany przed rozpoczęciem świadczenia, że po jego spełnieniu utraci prawo odstąpienia, przyjął to do wiadomości, a Sprzedawca przekazał mu potwierdzenie. Zgodę tę składasz, zaznaczając odpowiednie pole przed przejściem do płatności; potwierdzenie otrzymujesz e-mailem.",
         "3. Zasady odstąpienia od subskrypcji Premium jako usługi cyfrowej, w tym ewentualne proporcjonalne rozliczenie, wymagają weryfikacji prawnej. [DO WERYFIKACJI]",
         "4. W razie skutecznego odstąpienia zwracamy płatność niezwłocznie, nie później niż w terminie 14 dni, tą samą metodą płatności, a dostęp do płatnych treści wygasa.",
-        `5. Książki drukowane: Konsument może odstąpić od umowy w ciągu 14 dni od otrzymania ostatniej książki z zamówienia, bez podawania przyczyny, pisząc na ${CONTACT}. W odpowiedzi podamy adres, na który należy je odesłać w ciągu 14 dni od złożenia oświadczenia. Koszt odesłania ponosi Konsument. Zwracamy cenę wraz z kosztem najtańszej zwykłej dostawy; możemy wstrzymać się ze zwrotem do otrzymania książek lub dowodu ich odesłania.`,
+        `5. Książki drukowane: Konsument może odstąpić od umowy w ciągu 14 dni od otrzymania ostatniej książki z zamówienia, bez podawania przyczyny, w formularzu albo pisząc na ${CONTACT}. W odpowiedzi podamy adres, na który należy je odesłać w ciągu 14 dni od złożenia oświadczenia. Koszt odesłania ponosi Konsument. Zwracamy cenę wraz z kosztem najtańszej zwykłej dostawy; możemy wstrzymać się ze zwrotem do otrzymania książek lub dowodu ich odesłania.`,
         "6. W przypadku Pakietu zgoda z ust. 2 dotyczy wyłącznie treści cyfrowych; część drukowaną można zwrócić na zasadach z ust. 5. Sposób obliczenia ceny zwracanej części wymaga weryfikacji prawnej. [DO WERYFIKACJI]",
       ],
     },
@@ -154,7 +156,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
 };
 
 export const TERMS_OF_SALE_EN: LegalDocument = {
-  version: "regulamin-v6",
+  version: "regulamin-v7",
   date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Verbysia terms of sale",
@@ -224,11 +226,11 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       id: "withdrawal",
       heading: "7. Right of withdrawal",
       paragraphs: [
-        "1. A consumer may withdraw from a distance contract within 14 days of making it, without giving a reason, by sending a statement (for example using the form below) to the Seller's email before the deadline.",
+        "1. A consumer may withdraw from a distance contract within 14 days of making it, without giving a reason, by sending a statement before the deadline: with the online form linked at the foot of every page (www.verbysia.com/odstapienie; we email an acknowledgement) or to the Seller's email, for example using the form below.",
         "2. For digital content not supplied on a tangible medium, the right of withdrawal does not apply once the Seller has started performance with the consumer's express prior consent, after the consumer was told they would lose the right of withdrawal and acknowledged it, and the Seller sent a confirmation. You give this consent by ticking the box before going to payment; the confirmation comes by email.",
         "3. Withdrawal from the Premium subscription as a digital service, including any pro-rata settlement, is pending legal review. [TO BE REVIEWED]",
         "4. After a valid withdrawal we refund the payment without delay and within 14 days at the latest, using the same payment method, and access to the paid material ends.",
-        `5. Printed books: a consumer may withdraw within 14 days of receiving the last book of the order, without giving a reason, by writing to ${CONTACT}. We reply with the address to post them to within 14 days of the statement. The consumer pays for the return. We refund the price including the cost of the cheapest standard delivery; we may wait until we receive the books or proof that they were sent.`,
+        `5. Printed books: a consumer may withdraw within 14 days of receiving the last book of the order, without giving a reason, with the online form or by writing to ${CONTACT}. We reply with the address to post them to within 14 days of the statement. The consumer pays for the return. We refund the price including the cost of the cheapest standard delivery; we may wait until we receive the books or proof that they were sent.`,
         "6. For a pack, the consent in point 2 covers the digital content only; the printed part can be returned under point 5. How the price of the returned part is worked out is pending legal review. [TO BE REVIEWED]",
       ],
     },

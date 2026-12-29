@@ -83,6 +83,8 @@ export const layout = {
       ],
     },
   ],
+  /** Opens the withdrawal form; the wording must stay unambiguous (Consumer Rights Directive, art. 11a). */
+  withdrawalLink: "Odstąp od umowy tutaj",
   copyright:
     "© 2026 Verbysia · Hiszpański dla Polaków metodą PUENTE · Regulamin i polityka prywatności są projektami w trakcie weryfikacji prawnej.",
 } as const;

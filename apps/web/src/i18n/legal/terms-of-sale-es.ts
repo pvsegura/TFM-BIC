@@ -4,13 +4,15 @@
  * a new wording of the Polish text gets a new id here too. DRAFT pending legal review; the seller
  * is named only as Verbysia, as in the Polish text.
  */
+import { SELLER_CONTACT_EMAIL } from "@verbysia/contracts";
+
 import type { LegalDocument } from "../../legal/legal-document.js";
 
 const SELLER = "Verbysia";
-const CONTACT = "tandgomarketing@gmail.com";
+const CONTACT = SELLER_CONTACT_EMAIL;
 
 export const TERMS_OF_SALE_ES: LegalDocument = {
-  version: "regulamin-v6",
+  version: "regulamin-v7",
   date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Condiciones de venta de Verbysia",
@@ -80,11 +82,11 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       id: "withdrawal",
       heading: "7. Derecho de desistimiento",
       paragraphs: [
-        "1. Un consumidor puede desistir de un contrato a distancia en un plazo de 14 días desde su celebración, sin indicar el motivo, enviando una declaración (por ejemplo, con el formulario de abajo) al email del Vendedor antes de que termine el plazo.",
+        "1. Un consumidor puede desistir de un contrato a distancia en un plazo de 14 días desde su celebración, sin indicar el motivo, enviando una declaración antes de que termine el plazo: con el formulario «Desistir del contrato aquí» (enlace al pie de todas las páginas, www.verbysia.com/odstapienie; enviamos la confirmación por email) o al email del Vendedor, por ejemplo con el modelo de abajo.",
         "2. En los contenidos digitales que no se suministran en un soporte material, el derecho de desistimiento no se aplica cuando el Vendedor ha empezado la ejecución con el consentimiento previo y expreso del consumidor, después de informarle de que perdería el derecho de desistimiento y de que él lo aceptara, y el Vendedor le ha enviado una confirmación. Das este consentimiento marcando la casilla antes de ir al pago; la confirmación llega por email.",
         "3. El desistimiento de la suscripción Premium como servicio digital, incluida una posible liquidación proporcional, está pendiente de revisión legal. [PENDIENTE DE REVISIÓN]",
         "4. Tras un desistimiento válido te devolvemos el pago sin demora y, como máximo, en 14 días, por el mismo medio de pago, y termina el acceso al material de pago.",
-        `5. Libros impresos: el consumidor puede desistir en los 14 días siguientes a recibir el último libro del pedido, sin indicar el motivo, escribiendo a ${CONTACT}. Le responderemos con la dirección a la que enviarlos en los 14 días siguientes a su declaración. El consumidor paga el envío de devolución. Devolvemos el precio, incluido el coste de la entrega ordinaria más barata; podemos esperar a recibir los libros o la prueba de que se han enviado.`,
+        `5. Libros impresos: el consumidor puede desistir en los 14 días siguientes a recibir el último libro del pedido, sin indicar el motivo, con el formulario o escribiendo a ${CONTACT}. Le responderemos con la dirección a la que enviarlos en los 14 días siguientes a su declaración. El consumidor paga el envío de devolución. Devolvemos el precio, incluido el coste de la entrega ordinaria más barata; podemos esperar a recibir los libros o la prueba de que se han enviado.`,
         "6. En un pack, el consentimiento del punto 2 afecta solo al contenido digital; la parte impresa se puede devolver según el punto 5. La forma de calcular el precio de la parte devuelta está pendiente de revisión legal. [PENDIENTE DE REVISIÓN]",
       ],
     },

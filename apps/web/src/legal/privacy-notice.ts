@@ -56,11 +56,16 @@ export const PRIVACY_NOTICE_VERSIONS: readonly PrivacyNoticeVersion[] = [
     date: "2026-12-28",
     summary: "PayPal is the only payment provider; Stripe removed.",
   },
+  {
+    version: "privacy-policy-v7",
+    date: "2026-12-29",
+    summary: "Adds the online withdrawal form.",
+  },
 ];
 
 export const PRIVACY_NOTICE = {
-  version: "privacy-policy-v6",
-  date: "2026-12-28",
+  version: "privacy-policy-v7",
+  date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Privacy notice",
   reviewNote:
@@ -83,6 +88,7 @@ export const PRIVACY_NOTICE = {
         "Learning activity: the lessons you started or completed, every exercise answer you submit and whether it was correct, your points and achievements, the vocabulary you saved and its status, your phonetics progress, and your video generation requests.",
         "Purchases: which product you bought, the amount, currency and date, the payment provider's references for the payment, customer and subscription, your subscription's status and renewal date, and the access (licences) they give you, each for one course. Card details never reach us — they are handled by the payment provider.",
         "Printed books: if you order them, the recipient's name, the delivery address and phone, and the order's status and tracking number. An order that is never paid is deleted after about a week, when the next order is placed.",
+        "Withdrawal: if you use the withdrawal form, we receive your name, your email address and the order you name by email, and you get a copy. They are not stored in the application's database.",
         "Memory trainer: the words you review, how well you remembered them and when each is due again.",
         "Email preferences: whether you subscribed to the newsletter, which version of the consent text you agreed to, and when you subscribed, confirmed or unsubscribed.",
         "Security: your sign-in sessions and the one-time links for email verification and password reset, stored only as hashes.",

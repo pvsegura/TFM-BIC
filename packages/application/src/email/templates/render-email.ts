@@ -3,6 +3,11 @@ import type { EmailTemplateId } from "@verbysia/domain";
 import { EmailTemplateError } from "./email-template.error.js";
 import { escapeHtml } from "./escape-html.js";
 import { EMAIL_MESSAGES, type EmailLocale, type EmailMessages } from "./messages.js";
+import {
+  WITHDRAWAL_NOTICE,
+  WITHDRAWAL_RECEIPT,
+  type WithdrawalStatement,
+} from "./withdrawal-email.js";
 
 /** Plain-text newsletter content. No HTML is accepted: every field is escaped when rendered. */
 export interface NewsletterIssueContent {
@@ -37,6 +42,7 @@ export type EmailTemplateRequest =
       template: "books-shipped";
       variables: { productName: string; trackingId: string | null; ordersUrl: string };
     }
+  | { template: "withdrawal-received" | "withdrawal-notice"; variables: WithdrawalStatement }
   | {
       template: "newsletter-issue";
       variables: NewsletterIssueContent & { unsubscribeUrl: string };
@@ -115,7 +121,8 @@ function assertParagraphs(paragraphs: readonly string[]): string[] {
 }
 
 interface LayoutInput {
-  readonly locale: EmailLocale;
+  /** The document's language tag. */
+  readonly locale: string;
   readonly messages: EmailMessages;
   readonly subject: string;
   readonly heading: string;
@@ -303,6 +310,59 @@ function commerceEmail(
   }
 }
 
+/** The statement word for word, with the date and time it was received (Warsaw and Madrid share it). */
+function withdrawalEmail(
+  template: "withdrawal-received" | "withdrawal-notice",
+  statement: WithdrawalStatement,
+  context: EmailRenderContext,
+): RenderedEmail {
+  const copy =
+    template === "withdrawal-notice" ? WITHDRAWAL_NOTICE : WITHDRAWAL_RECEIPT[statement.language];
+  const receivedAt = new Intl.DateTimeFormat(copy.locale, {
+    dateStyle: "long",
+    timeStyle: "long",
+    timeZone: "Europe/Warsaw",
+  }).format(statement.receivedAt);
+  const facts = [
+    [copy.labels.name, assertLine(statement.name, "the name", 100)],
+    [copy.labels.email, assertLine(statement.email, "the email", 254)],
+    [copy.labels.order, assertLine(statement.order, "the order", 200)],
+    [copy.labels.receivedAt, receivedAt],
+  ] as const;
+  return {
+    template,
+    subject: copy.subject,
+    html: layout({
+      locale: copy.locale.slice(0, 2),
+      messages: EMAIL_MESSAGES[context.locale],
+      subject: copy.subject,
+      heading: copy.subject,
+      bodyHtml: [
+        `<p>${escapeHtml(copy.intro)}</p>`,
+        `<p>${escapeHtml(copy.statement)}</p>`,
+        ...facts.map(
+          ([label, value]) => `<p><strong>${escapeHtml(label)}:</strong> ${escapeHtml(value)}</p>`,
+        ),
+        `<p>${escapeHtml(copy.next)}</p>`,
+      ].join("\n"),
+      footerHtml: escapeHtml(copy.footer),
+    }),
+    text: [
+      copy.subject,
+      "",
+      copy.intro,
+      "",
+      copy.statement,
+      ...facts.map(([label, value]) => `${label}: ${value}`),
+      "",
+      copy.next,
+      "",
+      "--",
+      copy.footer,
+    ].join("\n"),
+  };
+}
+
 function newsletterIssue(
   context: EmailRenderContext,
   variables: NewsletterIssueContent & { unsubscribeUrl: string },
@@ -383,6 +443,9 @@ export function renderEmail(
     case "books-ordered":
     case "books-shipped":
       return commerceEmail(request, context);
+    case "withdrawal-received":
+    case "withdrawal-notice":
+      return withdrawalEmail(request.template, request.variables, context);
     case "newsletter-issue":
       return newsletterIssue(context, request.variables);
   }

@@ -124,6 +124,7 @@ export const es: Messages = {
         ],
       },
     ],
+    withdrawalLink: "Desistir del contrato aquí",
     copyright:
       "© 2026 Verbysia · Polaco para hispanohablantes con el método PUENTE · El reglamento y la política de privacidad son borradores pendientes de revisión legal.",
   },
@@ -275,6 +276,28 @@ export const es: Messages = {
         "El pago todavía se está procesando. El pedido aparecerá en tu perfil en unos minutos: no pagues otra vez.",
       successCta: "Ver mi pedido",
       declinedCta: "Volver a los libros",
+    },
+    withdrawal: {
+      title: "Desistir del contrato",
+      lead: "Rellena los campos y confirma. No tienes que dar un motivo ni tener una cuenta. Te enviaremos la confirmación por email.",
+      digitalNote:
+        "Puedes devolver los libros impresos en los 14 días siguientes a recibirlos. En el curso online, el derecho de desistimiento termina cuando se da acceso al contenido, si lo aceptaste al comprar.",
+      termsLink: "Reglas del desistimiento en las condiciones de venta",
+      name: "Nombre y apellidos",
+      email: "Email",
+      order: "Pedido (producto y fecha de compra)",
+      confirm: "Confirmar desistimiento",
+      errors: {
+        name: "Escribe tu nombre y apellidos.",
+        email: "Escribe un email válido.",
+        order: "Indica de qué pedido desistes (sin enlaces).",
+      },
+      received: (when: string) => `Hemos recibido tu desistimiento: ${when}.`,
+      emailed: (email: string) => `Te hemos enviado la confirmación a ${email}.`,
+      notEmailed:
+        "No hemos podido enviarte la confirmación por email: guarda una captura de esta página; te responderemos.",
+      failed: "No hemos podido enviar la declaración.",
+      orderLink: "Desistir del contrato",
     },
     listening: {
       navLabel: "Test de comprensión",

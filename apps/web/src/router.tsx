@@ -116,6 +116,11 @@ const MARKETING_ROUTES: RouteObject[] = [
     lazy: () =>
       import("./pages/public/terms-page.js").then(({ TermsPage }) => ({ Component: TermsPage })),
   },
+  // The withdrawal form, for both courses: the footer links it from every page.
+  {
+    path: "odstapienie",
+    lazy: page(() => import("./pages/public/withdrawal-page.js"), "WithdrawalPage"),
+  },
   // Polish for Spanish speakers: the course whose pages live under /es/ (content/courses.json), so
   // they show the Spanish interface (course/courses.ts). Search metadata: apps/api/src/web/seo/seo-pages.ts.
   // Until the course has its own home page (plan phase 3), /es opens its landing page.

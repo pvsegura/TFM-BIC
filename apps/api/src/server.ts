@@ -1,6 +1,7 @@
 import { randomBytes } from "node:crypto";
 
 import { GetHealthStatusUseCase } from "@verbysia/application";
+import { SELLER_CONTACT_EMAIL } from "@verbysia/contracts";
 import type { AppEnv } from "@verbysia/config";
 import { sharedPostgresPools, SystemClock } from "@verbysia/data";
 import fastifyCookie from "@fastify/cookie";
@@ -45,12 +46,14 @@ import { registerVocabularyRoutes } from "./routes/vocabulary.route.js";
 import { registerCommerceRoutes } from "./routes/commerce.route.js";
 import { registerMemoryRoutes } from "./routes/memory.route.js";
 import { registerBookOrderRoutes } from "./routes/book-orders.route.js";
+import { registerWithdrawalRoutes } from "./routes/withdrawals.route.js";
 import { registerPaymentRoutes } from "./routes/payments.route.js";
 import { courseOfLanguage, createCommerceUseCases } from "./composition/verbysia-dependencies.js";
 import {
   AccessPolicy,
   ContentGate,
   EmailPaymentNotifier,
+  ReceiveWithdrawalUseCase,
   ResolveShortLinkUseCase,
 } from "@verbysia/application";
 import { createLoggerOptions } from "./logging/logger-options.js";
@@ -334,6 +337,14 @@ export function buildServer(
     registerBookOrderRoutes(app, {
       useCases: commerceUseCases,
       resolveSession: authUseCases.resolveSession,
+      env,
+    });
+    registerWithdrawalRoutes(app, {
+      receiveWithdrawal: new ReceiveWithdrawalUseCase(
+        emailUseCases.transactional,
+        SELLER_CONTACT_EMAIL,
+        commerceUseCases.clock,
+      ),
       env,
     });
     registerPaymentRoutes(app, {

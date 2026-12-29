@@ -23,6 +23,9 @@ export const TRANSACTIONAL_TEMPLATE_IDS = [
   "subscription-ended",
   "books-ordered",
   "books-shipped",
+  // A consumer withdraws from a contract: their acknowledgement, and the seller's copy.
+  "withdrawal-received",
+  "withdrawal-notice",
 ] as const;
 export type TransactionalTemplateId = (typeof TRANSACTIONAL_TEMPLATE_IDS)[number];
 

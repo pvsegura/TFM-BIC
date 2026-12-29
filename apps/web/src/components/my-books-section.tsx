@@ -3,6 +3,7 @@ import { useMutation, useQuery } from "@tanstack/react-query";
 
 import { COURSES } from "../course/courses.js";
 import { formatDate, m } from "../i18n/index.js";
+import { Link } from "./app-link.js";
 import { errorMessage } from "../services/api-error.js";
 import { fetchBookUrl, fetchMyBooks } from "../services/commerce-api.js";
 
@@ -59,6 +60,15 @@ function Order({ order }: { order: MyBooksResponse["orders"][number] }) {
           )}
         </p>
       ) : null}
+      {order.status === "awaiting_payment" || order.status === "cancelled" ? null : (
+        <Link
+          to="/odstapienie"
+          state={{ order: `${order.productName}, ${formatDate(order.createdAt)}` }}
+          className="mt-1 inline-block text-sm underline"
+        >
+          {m.marketing.withdrawal.orderLink}
+        </Link>
+      )}
     </li>
   );
 }
