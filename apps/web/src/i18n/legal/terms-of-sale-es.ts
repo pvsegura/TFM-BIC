@@ -12,7 +12,7 @@ const SELLER = "Verbysia";
 const CONTACT = SELLER_CONTACT_EMAIL;
 
 export const TERMS_OF_SALE_ES: LegalDocument = {
-  version: "regulamin-v7",
+  version: "regulamin-v8",
   date: "2026-12-29",
   status: "draft-pending-legal-review",
   title: "Condiciones de venta de Verbysia",
@@ -37,7 +37,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       items: [
         "Gratis: la cuenta y, en cada curso, el material marcado como gratuito (entre otros, el reto de 7 días y las primeras lecciones del A1); en el curso de español, además, la prueba de comprensión auditiva, una lección de muestra y un extracto del libro.",
         "Un nivel (A1–C2) de un curso: pago único que da acceso a todas las unidades de ese nivel y a sus libros en PDF durante el periodo indicado junto al producto (por defecto, sin fecha de fin mientras el Servicio funcione).",
-        "Premium de un curso: suscripción mensual o anual con acceso a todos los niveles disponibles de ese curso.",
+        "Premium de un curso: suscripción mensual o anual con acceso a todos los niveles disponibles de ese curso mientras esté activa. No incluye los libros en PDF.",
         "Libros impresos de un nivel: libro de texto y cuaderno de ejercicios, impresos por encargo y enviados a una dirección en Polonia o España. No dan acceso al curso online.",
         "Pack de un nivel: los mismos libros impresos, su versión en PDF y el curso online de ese nivel.",
         "Los precios del curso de español se indican en złotys polacos y los del curso de polaco en euros; son precios finales: no se añade nada al pagar. Actualmente no aplicamos IVA. Los precios de los libros y packs incluyen el envío.",

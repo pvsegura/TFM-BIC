@@ -41,12 +41,12 @@ export const marketing = {
     how: [
       "Podręcznik prowadzi przez kolejne jednostki: słownictwo, gramatyka po polsku, teksty i dialogi.",
       "Zeszyt ćwiczeń ma te same numery jednostek i ćwiczeń co aplikacja.",
-      "Kod QR na początku jednostki otwiera ją w telefonie: nagrania, ćwiczenia z natychmiastową korektą i trener pamięci. Do płatnych jednostek w aplikacji potrzebny jest dostęp do kursu — masz go w pakiecie.",
+      "Kod QR na początku jednostki otwiera ją w telefonie: nagrania, ćwiczenia z natychmiastową korektą i trener pamięci. Do płatnych jednostek w aplikacji potrzebny jest dostęp do kursu — masz go w e-booku i w pakiecie.",
     ],
     shopTitle: "Wybierz swój poziom",
     shopLead:
-      "Same książki albo pakiet: książki drukowane, te same książki w PDF i kurs online danego poziomu. Każda cena zawiera wysyłkę do Polski i Hiszpanii.",
-    shopCta: "Zobacz książki i pakiety",
+      "Na każdym poziomie są trzy możliwości: książki w PDF (e-book) z kursem online, książki drukowane albo pakiet ze wszystkim. Cena książek drukowanych i pakietu zawiera wysyłkę do Polski i Hiszpanii.",
+    shopCta: "Zobacz e-booki, książki i pakiety",
     shopSoon:
       "Książki drukowane przygotowujemy do sprzedaży. Wkrótce będzie można je tu zamówić; na razie cały kurs jest dostępny online.",
     detailsTitle: "Zanim zamówisz",
@@ -99,7 +99,8 @@ export const marketing = {
     },
     tracking: "Numer przesyłki:",
     downloadsTitle: "Książki w PDF",
-    downloadsBody: "Do poziomów, które masz w kursie online. Tylko do użytku osobistego.",
+    downloadsBody:
+      "Do poziomów, które kupiłeś(-aś) osobno lub w pakiecie. Tylko do użytku osobistego.",
     parts: { podrecznik: "Podręcznik (PDF)", zeszyt: "Zeszyt ćwiczeń (PDF)" },
     downloadError: "Nie udało się pobrać pliku.",
     successReady:
@@ -500,8 +501,9 @@ export const marketing = {
       "wszystkie ćwiczenia i nagrania",
       "statystyki i plan powtórek",
     ],
-    booksLink: "Wolisz uczyć się z papieru? Zobacz książki drukowane i pakiety",
-    vatNote: "Ceny końcowe w złotych.",
+    booksLink: "Wolisz uczyć się z książek? Zobacz e-booki, książki drukowane i pakiety",
+    vatNote:
+      "Ceny końcowe w złotych. Książki w PDF są w cenie kursu jednego poziomu i pakietu, ale nie w planie Premium.",
     legalNote:
       "Zasady sprzedaży i odstąpienia od umowy opisuje Regulamin (link w stopce). Kupując treści cyfrowe z dostępem od razu, tracisz prawo odstąpienia od umowy.",
     tableTitle: "Porównanie planów",

@@ -9,7 +9,7 @@ salvo que un pedido falle.
 | Libros de un nivel | Libro de texto y cuaderno impresos, con envío a Polonia o España | 169 PLN / 39,90 €         |
 | Pack de un nivel   | Los mismos libros, sus PDF y el curso online de ese nivel        | 209 PLN / 49 €            |
 
-El curso online de un nivel (55 PLN / 12,90 €) también incluye los PDF de sus dos libros.
+El curso online de un nivel (55 PLN / 12,90 €) también incluye los PDF de sus dos libros. Premium no los incluye.
 
 Hay 24 productos (6 niveles, 2 cursos), todos en **borrador**: nadie los ve hasta que los actives.
 

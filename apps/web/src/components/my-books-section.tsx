@@ -11,7 +11,7 @@ const t = m.marketing.myBooks;
 const PARTS: readonly BookDownloadRequest["part"][] = ["podrecznik", "zeszyt"];
 
 /**
- * Profile section: the learner's printed orders and the PDFs of the levels they can open. Absent
+ * Profile section: the learner's printed orders and the PDFs of the levels they bought. Absent
  * while there is neither, so it never advertises something the learner does not have.
  */
 export function MyBooksSection() {

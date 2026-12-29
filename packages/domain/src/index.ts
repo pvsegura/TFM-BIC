@@ -650,6 +650,7 @@ export {
   isLicenceActive,
   isLicenceKind,
   LICENCE_KINDS,
+  ownsLevel,
   type ContentAccess,
   type Licence,
   type LicenceKind,

@@ -81,7 +81,7 @@ async function fill({ user, form }: Awaited<ReturnType<typeof openForm>>, postco
 }
 
 describe("BookPage", () => {
-  it("offers the free sample and says the books are coming while none is on sale", async () => {
+  it("offers the free sample and says the printed books are coming while none is on sale", async () => {
     open(BookPage, [COURSE]);
     expect(screen.getByRole("link", { name: m.marketing.book.sampleCta })).toHaveAttribute(
       "href",
@@ -90,12 +90,40 @@ describe("BookPage", () => {
     expect(await screen.findByText(m.marketing.book.shopSoon)).toBeVisible();
   });
 
-  it("sells this course's books and packs only", async () => {
-    open(BookPage, [product({}), PACK, COURSE, POLISH]);
-    expect(await screen.findByRole("heading", { name: "Książki A1" })).toBeVisible();
-    expect(screen.getByRole("heading", { name: "Pakiet A1" })).toBeVisible();
-    expect(screen.queryByText("Kurs A1")).toBeNull();
-    expect(screen.queryByText("Libros A1")).toBeNull();
+  it("sells this course's e-books, printed books and packs, level by level", async () => {
+    const A2 = { licenceKind: "COURSE_A2" } as const;
+    open(BookPage, [
+      product({ id: "premium", delivery: "digital", billing: "monthly", name: "Premium" }),
+      COURSE,
+      product({ ...A2, id: "course-a2", delivery: "digital", name: "Kurs A2" }),
+      product({}),
+      PACK,
+      product({ ...A2, id: "books-a2", name: "Książki A2" }),
+      POLISH,
+    ]);
+    await screen.findByRole("heading", { name: "Kurs A1" });
+    const shop = screen.getByRole("region", { name: m.marketing.book.shopTitle });
+    expect(
+      within(shop)
+        .getAllByRole("heading", { level: 3 })
+        .map((heading) => heading.textContent),
+    ).toEqual(["Kurs A1", "Książki A1", "Pakiet A1", "Kurs A2", "Książki A2"]);
+    expect(screen.queryByText(m.marketing.book.shopSoon)).toBeNull();
+  });
+
+  it("shows the e-book's price and sells it without a delivery address", async () => {
+    const page = open(BookPage, [{ ...COURSE, priceMinor: 5500 }]);
+    expect(await screen.findByText(/^55\szł$/)).toBeVisible();
+    await vi.waitFor(() => expect(page.me).toHaveBeenCalled());
+    await page.user.click(screen.getByRole("button", { name: m.marketing.pricing.buy }));
+    expect(await screen.findByText(m.marketing.payments.consentDelivery)).toBeVisible();
+    expect(screen.queryByLabelText("Ulica i numer")).toBeNull();
+  });
+
+  it("sends a visitor who wants an e-book to register and back to the books", async () => {
+    const { user } = open(BookPage, [COURSE], false);
+    await user.click(await screen.findByRole("button", { name: m.marketing.pricing.buy }));
+    expect(await screen.findByText("register from /ksiazka")).toBeVisible();
   });
 
   it("cannot be ordered while the printer is not connected", async () => {

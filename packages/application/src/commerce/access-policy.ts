@@ -1,8 +1,10 @@
 import {
   canAccess,
   hasPremium,
+  ownsLevel,
   type ContentAccess,
   type LanguageId,
+  type LevelId,
   type LicenceRecord,
 } from "@verbysia/domain";
 
@@ -50,6 +52,11 @@ export class UserAccess {
 
   canOpen(access: ContentAccess): boolean {
     return canAccess(this.licences, access, this.now);
+  }
+
+  /** Whether this level was bought on its own (or in a pack): what the books' PDFs ask for. */
+  ownsLevel(courseId: string, levelId: LevelId): boolean {
+    return ownsLevel(this.licences, courseId, levelId, this.now);
   }
 
   /** Whether Premium covers the course that teaches this language. */

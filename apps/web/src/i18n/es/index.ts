@@ -209,12 +209,12 @@ export const es: Messages = {
       how: [
         "El libro de texto recorre las unidades: vocabulario, gramática explicada en español, textos y diálogos.",
         "El cuaderno tiene los mismos números de unidad y de ejercicio que la aplicación.",
-        "El código QR al principio de cada unidad la abre en el móvil: audios, ejercicios con corrección inmediata y entrenador de memoria. Las unidades de pago de la aplicación necesitan acceso al curso, que está incluido en el pack.",
+        "El código QR al principio de cada unidad la abre en el móvil: audios, ejercicios con corrección inmediata y entrenador de memoria. Las unidades de pago de la aplicación necesitan acceso al curso, que está incluido en el ebook y en el pack.",
       ],
       shopTitle: "Elige tu nivel",
       shopLead:
-        "Solo los libros o el pack: libros impresos, los mismos libros en PDF y el curso online de ese nivel. Todos los precios incluyen el envío a España y Polonia.",
-      shopCta: "Ver libros y packs",
+        "De cada nivel hay tres opciones: los libros en PDF (ebook) con el curso online, los libros impresos, o el pack con todo. El precio de los libros impresos y del pack incluye el envío a España y Polonia.",
+      shopCta: "Ver ebooks, libros y packs",
       shopSoon:
         "Estamos preparando la venta de los libros impresos. Pronto se podrán pedir aquí; mientras tanto, todo el curso está disponible online.",
       detailsTitle: "Antes de pedir",
@@ -267,7 +267,8 @@ export const es: Messages = {
       },
       tracking: "Número de seguimiento:",
       downloadsTitle: "Libros en PDF",
-      downloadsBody: "De los niveles que tienes en el curso online. Solo para uso personal.",
+      downloadsBody:
+        "De los niveles que has comprado, sueltos o en un pack. Solo para uso personal.",
       parts: { podrecznik: "Libro de texto (PDF)", zeszyt: "Cuaderno de ejercicios (PDF)" },
       downloadError: "No se ha podido descargar el archivo.",
       successReady:
@@ -653,9 +654,9 @@ export const es: Messages = {
         "todos los ejercicios y grabaciones",
         "estadísticas y plan de repasos",
       ],
-      booksLink: "¿Prefieres estudiar en papel? Mira los libros impresos y los packs",
+      booksLink: "¿Prefieres estudiar con libros? Mira los ebooks, los libros impresos y los packs",
       vatNote:
-        "Precios finales en euros. Cada plan es para el curso de polaco; el curso de español para polacos tiene sus propios planes.",
+        "Precios finales en euros. Los libros en PDF se incluyen al comprar un nivel o un pack, no con Premium. Cada plan es para el curso de polaco; el curso de español para polacos tiene sus propios planes.",
       legalNote:
         "Las condiciones de venta y de desistimiento están en el Reglamento (enlace en el pie de página). Al comprar contenido digital con acceso inmediato pierdes el derecho de desistimiento.",
       tableTitle: "Comparativa de planes",

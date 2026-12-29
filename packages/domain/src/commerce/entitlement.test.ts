@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { canAccess, hasPremium, LICENCE_KINDS, type Licence } from "./entitlement.js";
+import { canAccess, hasPremium, LICENCE_KINDS, ownsLevel, type Licence } from "./entitlement.js";
 
 const now = new Date("2026-11-21T10:00:00.000Z");
 const past = new Date("2026-01-01T00:00:00.000Z");
@@ -12,6 +12,17 @@ const licence = (kind: Licence["kind"], overrides: Partial<Licence> = {}): Licen
   endsAt: null,
   revokedAt: null,
   ...overrides,
+});
+
+describe("ownsLevel", () => {
+  it("is true only for the level's own purchase, never for Premium", () => {
+    expect(ownsLevel([licence("COURSE_A1")], "aa-bb", "a1", now)).toBe(true);
+    expect(ownsLevel([licence("COURSE_A1")], "aa-bb", "a2", now)).toBe(false);
+    expect(ownsLevel([licence("COURSE_A1")], "cc-dd", "a1", now)).toBe(false);
+    expect(ownsLevel([licence("COURSE_A1", { revokedAt: past })], "aa-bb", "a1", now)).toBe(false);
+    for (const kind of ["PREMIUM_MONTHLY", "PREMIUM_YEARLY"] as const)
+      expect(ownsLevel([licence(kind, { endsAt: future })], "aa-bb", "a1", now)).toBe(false);
+  });
 });
 
 describe("canAccess", () => {

@@ -406,7 +406,7 @@ export class BookFulfilment {
   }
 }
 
-/** The learner's own printed orders, and the PDFs their course licences include. */
+/** The learner's own printed orders, and the PDFs of the levels they bought. */
 export class MyBooksUseCases {
   constructor(
     private readonly deps: BookShopDeps,
@@ -421,7 +421,7 @@ export class MyBooksUseCases {
     const access = await this.access.forUser(userId);
     return this.courseIds
       .flatMap((courseId) => BOOK_LEVELS.map((levelId) => ({ courseId, levelId })))
-      .filter((level) => access.canOpen({ tier: "course", ...level }));
+      .filter((level) => access.ownsLevel(level.courseId, level.levelId));
   }
 
   async listOrders(userId: string): Promise<{ order: BookOrder; productName: string }[]> {
@@ -438,7 +438,7 @@ export class MyBooksUseCases {
     );
   }
 
-  /** A short-lived link to one book's PDF, for whoever can open that level online. */
+  /** A short-lived link to one book's PDF, for whoever bought that level (Premium does not include them). */
   async downloadUrl(input: {
     userId: string;
     courseId: string;
@@ -448,7 +448,7 @@ export class MyBooksUseCases {
     const { files } = this.deps;
     const { userId, courseId, levelId, part } = input;
     const access = await this.access.forUser(userId);
-    if (!access.canOpen({ tier: "course", courseId, levelId })) return "locked";
+    if (!access.ownsLevel(courseId, levelId)) return "locked";
     if (!files) throw new BooksUnavailableError();
     const key = bookFileKey(courseId, levelId, part, "digital");
     if (!(await files.exists(key))) throw new BooksUnavailableError();

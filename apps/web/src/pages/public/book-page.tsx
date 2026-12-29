@@ -2,6 +2,7 @@ import type { PublicProduct } from "@verbysia/contracts";
 import { useQuery } from "@tanstack/react-query";
 
 import { BookOrderForm } from "../../components/book-order-form.js";
+import { BuyButton } from "../../components/buy-button.js";
 import { ACTIVE_COURSE } from "../../course/courses.js";
 import { useDocumentMeta } from "../../homepage/use-document-meta.js";
 import { formatPrice, m } from "../../i18n/index.js";
@@ -15,7 +16,7 @@ const SAMPLES: Readonly<Record<string, string>> = {
   "es-pl": "/ksiazka/verbysia-hiszpanski-a1-probka.pdf",
 };
 
-/** The course's books: what they are, a free sample, and buying them on paper or in a pack. */
+/** The course's books: what they are, a free sample, and buying them as e-books, on paper or in a pack. */
 export function BookPage() {
   useDocumentMeta(t.metaTitle, t.metaDescription);
   const products = useQuery({ queryKey: ["products"], queryFn: fetchProducts });
@@ -48,7 +49,7 @@ export function BookPage() {
         ) : (
           <Shop
             products={products.data.filter(
-              (p) => p.courseId === ACTIVE_COURSE.id && p.delivery !== "digital",
+              (p) => p.courseId === ACTIVE_COURSE.id && p.billing === "one_off",
             )}
           />
         )}
@@ -61,25 +62,52 @@ export function BookPage() {
   );
 }
 
+const FORMATS: readonly PublicProduct["delivery"][] = ["digital", "books", "pack"];
+
+/** One row per level: the course with its e-books, the printed books, and the pack with both. */
 function Shop({ products }: { products: readonly PublicProduct[] }) {
-  if (products.length === 0)
-    return (
-      <Card>
-        <p>{t.shopSoon}</p>
-      </Card>
-    );
+  const levels = [...new Set(products.map((p) => p.licenceKind))].sort();
   return (
-    <div className="grid items-start gap-4 md:grid-cols-2">
-      {products.map((product) => (
-        <Card key={product.id} className={product.delivery === "pack" ? "ring-2 ring-accent" : ""}>
-          <h3 className="font-display text-xl font-bold">{product.name}</h3>
-          <p className="mt-2 font-display text-3xl font-bold">
-            {formatPrice(product.priceMinor, product.currency)}
-          </p>
-          <p className="mt-2 text-primary/80 dark:text-surface/80">{product.description}</p>
-          <BookOrderForm product={product} />
+    <div className="space-y-4">
+      {products.some((p) => p.delivery !== "digital") ? null : (
+        <Card>
+          <p>{t.shopSoon}</p>
         </Card>
+      )}
+      {levels.map((level) => (
+        <div key={level} className="grid items-start gap-4 md:grid-cols-3">
+          {products
+            .filter((p) => p.licenceKind === level)
+            .sort((a, b) => FORMATS.indexOf(a.delivery) - FORMATS.indexOf(b.delivery))
+            .map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+        </div>
       ))}
     </div>
+  );
+}
+
+function ProductCard({ product }: { product: PublicProduct }) {
+  return (
+    <Card className={product.delivery === "pack" ? "ring-2 ring-accent" : ""}>
+      <h3 className="font-display text-xl font-bold">{product.name}</h3>
+      <p className="mt-2 font-display text-3xl font-bold">
+        {formatPrice(product.priceMinor, product.currency)}
+      </p>
+      <p className="mt-2 text-primary/80 dark:text-surface/80">{product.description}</p>
+      {product.delivery === "digital" ? (
+        <BuyButton
+          productId={product.id}
+          methods={product.paymentMethods}
+          disabled={!product.purchasable}
+          label={product.purchasable ? m.marketing.pricing.buy : m.marketing.pricing.buySoon}
+          returnTo={ACTIVE_COURSE.books}
+          className="mt-4 rounded-full bg-primary px-5 py-3 font-display font-bold text-surface disabled:cursor-not-allowed disabled:opacity-50 dark:bg-surface dark:text-primary"
+        />
+      ) : (
+        <BookOrderForm product={product} />
+      )}
+    </Card>
   );
 }

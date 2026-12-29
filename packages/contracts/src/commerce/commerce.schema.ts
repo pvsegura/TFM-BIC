@@ -195,7 +195,7 @@ export type AdminUpdateProductRequest = z.infer<typeof adminUpdateProductRequest
 export type AdminGrantLicenceRequest = z.infer<typeof adminGrantLicenceRequestSchema>;
 
 /** The terms of sale the checkout consent refers to; bump with every published wording. */
-export const CURRENT_TERMS_VERSION = "regulamin-v7";
+export const CURRENT_TERMS_VERSION = "regulamin-v8";
 
 /**
  * POST /checkout — the product to buy; the user is always the session's. Both consents must be

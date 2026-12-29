@@ -92,7 +92,7 @@ function setup() {
       userId: USER,
       email: "anna@example.pl",
       productId,
-      termsVersion: "regulamin-v7",
+      termsVersion: "regulamin-v8",
       startDeliveryNow,
       address: ADDRESS,
     });
@@ -190,7 +190,7 @@ describe("buying printed books", () => {
         userId: USER,
         email: "anna@example.pl",
         productId: "books-a1",
-        termsVersion: "regulamin-v7",
+        termsVersion: "regulamin-v8",
       }),
     ).rejects.toThrow("Product not found");
   });
@@ -420,7 +420,7 @@ describe("a refund", () => {
 describe("the PDFs", () => {
   const ask = { courseId: "es-pl", levelId: "a1", part: "zeszyt" } as const;
 
-  it("are for whoever can open that level online", async () => {
+  it("are for whoever bought that level online", async () => {
     const t = setup();
     await t.buy("books-a1");
     expect(await t.myBooks.downloads(USER)).toEqual([]);
@@ -431,5 +431,21 @@ describe("the PDFs", () => {
       url: "https://files.example/es-pl/a1/zeszyt-digital.pdf?expires=300",
     });
     expect(await t.myBooks.downloadUrl({ userId: USER, ...ask, levelId: "b1" })).toBe("locked");
+  });
+
+  it("are not part of Premium, which opens the lessons only", async () => {
+    const t = setup();
+    await t.commerce.licences.grant({
+      userId: USER,
+      courseId: "es-pl",
+      kind: "PREMIUM_MONTHLY",
+      source: "manual",
+      startsAt: new Date("2026-12-01T00:00:00.000Z"),
+      endsAt: null,
+    } as never);
+    expect(await t.myBooks.downloads(USER)).toEqual([]);
+    expect(await t.myBooks.downloadUrl({ userId: USER, ...ask })).toBe("locked");
+    await t.buy("pack-a1");
+    expect(await t.myBooks.downloads(USER)).toEqual([{ courseId: "es-pl", levelId: "a1" }]);
   });
 });

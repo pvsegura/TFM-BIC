@@ -125,7 +125,7 @@ describe("checkout", () => {
       payload: { productId: "course-a1", acceptTerms: true, startDeliveryNow: true },
     });
 
-    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v7");
+    expect(built.paymentProvider.checkouts[0]?.termsVersion).toBe("regulamin-v8");
   });
 
   it("refuses anonymous callers, other origins and products already owned", async () => {

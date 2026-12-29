@@ -92,6 +92,7 @@ export function BuyButton({
   label,
   disabled,
   className,
+  returnTo = ACTIVE_COURSE.pricing,
 }: {
   productId: string;
   /** The ways this product can be paid for, as the server lists them. */
@@ -99,6 +100,8 @@ export function BuyButton({
   label: string;
   disabled: boolean;
   className: string;
+  /** Where a visitor comes back to after registering. */
+  returnTo?: string;
 }) {
   const { data: user } = useCurrentUser();
   const navigate = useNavigate();
@@ -118,7 +121,7 @@ export function BuyButton({
         className={className}
         onClick={() => {
           if (!user) {
-            void navigate("/register", { state: { from: { pathname: ACTIVE_COURSE.pricing } } });
+            void navigate("/register", { state: { from: { pathname: returnTo } } });
             return;
           }
           setConfirming(true);

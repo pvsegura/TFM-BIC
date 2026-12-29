@@ -73,6 +73,23 @@ export function canAccess(licences: readonly Licence[], access: ContentAccess, n
   return required !== undefined && active.some((licence) => licence.kind === required);
 }
 
+/**
+ * Whether the learner bought this very level (its course or its pack). The books' PDFs need this:
+ * Premium opens the lessons while it lasts, but a downloaded file would outlive the subscription.
+ */
+export function ownsLevel(
+  licences: readonly Licence[],
+  courseId: string,
+  levelId: LevelId,
+  now: Date,
+): boolean {
+  const required = COURSE_LICENCE[levelId];
+  return licences.some(
+    (licence) =>
+      licence.courseId === courseId && licence.kind === required && isLicenceActive(licence, now),
+  );
+}
+
 /** Whether an active Premium subscription covers this course (memory trainer in full, AI coach quota). */
 export function hasPremium(
   licences: readonly Licence[],
