@@ -38,7 +38,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
         "Premium de un curso: suscripción mensual o anual con acceso a todos los niveles disponibles de ese curso.",
         "Libros impresos de un nivel: libro de texto y cuaderno de ejercicios, impresos por encargo y enviados a una dirección en Polonia o España. No dan acceso al curso online.",
         "Pack de un nivel: los mismos libros impresos, su versión en PDF y el curso online de ese nivel.",
-        "Los precios del curso de español se indican en złotys polacos y los del curso de polaco en euros; son precios finales que incluyen todos los impuestos aplicables, también el IVA cuando corresponda, y los de los libros y packs incluyen además el envío.",
+        "Los precios del curso de español se indican en złotys polacos y los del curso de polaco en euros; son precios finales: no se añade nada al pagar. Actualmente no aplicamos IVA. Los precios de los libros y packs incluyen el envío.",
       ],
     },
     {
@@ -84,7 +84,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
         "2. En los contenidos digitales que no se suministran en un soporte material, el derecho de desistimiento no se aplica cuando el Vendedor ha empezado la ejecución con el consentimiento previo y expreso del consumidor, después de informarle de que perdería el derecho de desistimiento y de que él lo aceptara, y el Vendedor le ha enviado una confirmación. Das este consentimiento marcando la casilla antes de ir al pago; la confirmación llega por email.",
         "3. El desistimiento de la suscripción Premium como servicio digital, incluida una posible liquidación proporcional, está pendiente de revisión legal. [PENDIENTE DE REVISIÓN]",
         "4. Tras un desistimiento válido te devolvemos el pago sin demora y, como máximo, en 14 días, por el mismo medio de pago, y termina el acceso al material de pago.",
-        "5. Un consumidor puede devolver los libros impresos, sin indicar el motivo, en los 14 días siguientes a recibirlos; si los libros de un pedido llegan por separado, desde que recibe el último. Tras enviar la declaración, debe devolverlos en 14 días a la dirección que le indicaremos al responder a ella. El consumidor paga el envío de devolución. Devolvemos el precio, incluido el coste de la entrega ordinaria más barata; podemos esperar a recibir los libros o la prueba de que se han enviado.",
+        `5. Libros impresos: el consumidor puede desistir en los 14 días siguientes a recibir el último libro del pedido, sin indicar el motivo, escribiendo a ${CONTACT}. Le responderemos con la dirección a la que enviarlos en los 14 días siguientes a su declaración. El consumidor paga el envío de devolución. Devolvemos el precio, incluido el coste de la entrega ordinaria más barata; podemos esperar a recibir los libros o la prueba de que se han enviado.`,
         "6. En un pack, el consentimiento del punto 2 afecta solo al contenido digital; la parte impresa se puede devolver según el punto 5. La forma de calcular el precio de la parte devuelta está pendiente de revisión legal. [PENDIENTE DE REVISIÓN]",
       ],
     },
