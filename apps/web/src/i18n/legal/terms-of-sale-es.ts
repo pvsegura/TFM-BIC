@@ -36,7 +36,7 @@ export const TERMS_OF_SALE_ES: LegalDocument = {
       ],
       items: [
         "Gratis: la cuenta y, en cada curso, el material marcado como gratuito (entre otros, el reto de 7 días y las primeras lecciones del A1); en el curso de español, además, la prueba de comprensión auditiva, una lección de muestra y un extracto del libro.",
-        "Un nivel (A1–C2) de un curso: pago único que da acceso a todas las unidades de ese nivel durante el periodo indicado junto al producto (por defecto, sin fecha de fin mientras el Servicio funcione).",
+        "Un nivel (A1–C2) de un curso: pago único que da acceso a todas las unidades de ese nivel y a sus libros en PDF durante el periodo indicado junto al producto (por defecto, sin fecha de fin mientras el Servicio funcione).",
         "Premium de un curso: suscripción mensual o anual con acceso a todos los niveles disponibles de ese curso.",
         "Libros impresos de un nivel: libro de texto y cuaderno de ejercicios, impresos por encargo y enviados a una dirección en Polonia o España. No dan acceso al curso online.",
         "Pack de un nivel: los mismos libros impresos, su versión en PDF y el curso online de ese nivel.",

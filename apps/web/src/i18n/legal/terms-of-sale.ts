@@ -50,7 +50,7 @@ export const TERMS_OF_SALE_PL: LegalDocument = {
       ],
       items: [
         "Bezpłatnie: Konto oraz w każdym kursie część materiałów oznaczonych jako bezpłatne (m.in. wyzwanie 7 dni i pierwsze lekcje A1), a w kursie hiszpańskiego także test słuchu, przykładowa lekcja i fragment książki.",
-        "Kurs jednego poziomu (A1–C2) danego kursu — jednorazowa opłata, dostęp do wszystkich jednostek tego poziomu przez czas wskazany przy produkcie (domyślnie bezterminowo, dopóki Serwis działa).",
+        "Kurs jednego poziomu (A1–C2) danego kursu — jednorazowa opłata, dostęp do wszystkich jednostek tego poziomu i jego książek w PDF przez czas wskazany przy produkcie (domyślnie bezterminowo, dopóki Serwis działa).",
         "Premium danego kursu — subskrypcja miesięczna lub roczna, dająca dostęp do wszystkich dostępnych poziomów tego kursu.",
         "Książki drukowane jednego poziomu — podręcznik i zeszyt ćwiczeń, drukowane na zamówienie i wysyłane na adres w Polsce lub w Hiszpanii. Nie dają dostępu do kursu online.",
         "Pakiet jednego poziomu — te same książki drukowane, ich wersja PDF i kurs online tego poziomu.",
@@ -180,7 +180,7 @@ export const TERMS_OF_SALE_EN: LegalDocument = {
       ],
       items: [
         "Free: the account and, in each course, the material marked as free (including the 7-day challenge and the first A1 lessons); in the Spanish course also the listening test, a demo lesson and a sample of the book.",
-        "One level (A1–C2) of a course — a one-off payment for all units of that level, for the period shown with the product (by default with no end date, while the Service runs).",
+        "One level (A1–C2) of a course — a one-off payment for all units of that level and its books in PDF, for the period shown with the product (by default with no end date, while the Service runs).",
         "A course's Premium — a monthly or yearly subscription giving access to every available level of that course.",
         "One level's printed books — the textbook and the workbook, printed to order and posted to an address in Poland or Spain. They give no access to the online course.",
         "One level's pack — the same printed books, their PDF version and the online course of that level.",

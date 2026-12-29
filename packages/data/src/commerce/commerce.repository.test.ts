@@ -65,6 +65,54 @@ describe("commerce repositories", () => {
         ]);
   });
 
+  it("charges the prices decided on 2026-12-29, the same steps in both courses", async () => {
+    const products = await repos.products.list();
+    const prices = (courseId: string, pick: (p: (typeof products)[number]) => boolean) => [
+      ...new Set(
+        products.filter((p) => p.courseId === courseId && pick(p)).map((p) => p.priceMinor),
+      ),
+    ];
+    const level = (delivery: string) => (p: (typeof products)[number]) =>
+      p.billing === "one_off" && p.delivery === delivery;
+    const steps = (courseId: string) => ({
+      monthly: prices(courseId, (p) => p.billing === "monthly"),
+      yearly: prices(courseId, (p) => p.billing === "yearly"),
+      course: prices(courseId, level("digital")),
+      books: prices(courseId, level("books")),
+      pack: prices(courseId, level("pack")),
+    });
+    expect(steps("pl-es")).toEqual({
+      monthly: [990],
+      yearly: [8490],
+      course: [1290],
+      books: [3990],
+      pack: [4900],
+    });
+    expect(steps("es-pl")).toEqual({
+      monthly: [4200],
+      yearly: [34900],
+      course: [5500],
+      books: [16900],
+      pack: [20900],
+    });
+    // A PayPal plan carries its own amount: the old monthly one must not be sold at the new price.
+    expect(products.filter((p) => p.billing === "monthly").map((p) => p.paypalPlanId)).toEqual([
+      null,
+      null,
+    ]);
+  });
+
+  it("says on every level's course that its PDF books are included", async () => {
+    const courses = (await repos.products.list()).filter(
+      (p) => p.billing === "one_off" && p.delivery === "digital",
+    );
+    expect(courses).toHaveLength(12);
+    for (const course of courses) {
+      expect(course.namePl).toMatch(/ [ABC][12] \+ e-?book$/);
+      expect(course.descriptionPl).toContain("PDF");
+    }
+  });
+
   it("sells exactly the levels students can open: a level's product is active only once it is published", async () => {
     const products = await repos.products.list();
     for (const { id, language } of read<{ courses: { id: string; language: string }[] }>(

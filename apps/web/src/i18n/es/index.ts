@@ -620,7 +620,7 @@ export const es: Messages = {
     pricing: {
       metaTitle: "Precios del curso de polaco — Verbysia",
       metaDescription:
-        "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y cada nivel con pago único. Precios en euros, IVA incluido.",
+        "Curso de polaco para hispanohablantes: parte gratuita, Verbysia Premium mensual y anual, y cada nivel con sus libros en PDF por un pago único. Precios finales en euros.",
       title: "Precios del curso de polaco",
       lead: "Empieza gratis. Cuando estés listo, elige un plan: sin costes ocultos ni «ofertas» inventadas.",
       paymentsNotice:

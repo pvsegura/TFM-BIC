@@ -130,7 +130,7 @@ export const SEO_PAGES: readonly SeoPage[] = [
     language: "pl",
     title: "Cennik kursu hiszpańskiego online | Verbysia",
     description:
-      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kurs A1 z jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
+      "Plan darmowy, Verbysia Premium miesięcznie i rocznie oraz kursy od A1 do C2 z książkami w PDF i jednorazową płatnością. Przejrzyste warunki odnowienia i anulowania.",
     breadcrumb: "Cennik",
     schema: "none",
     sitemap: { priority: 0.7, changefreq: "monthly" },
