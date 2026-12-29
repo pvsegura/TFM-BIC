@@ -92,7 +92,7 @@ function setup() {
       userId: USER,
       email: "anna@example.pl",
       productId,
-      termsVersion: "regulamin-v5",
+      termsVersion: "regulamin-v6",
       startDeliveryNow,
       address: ADDRESS,
     });
@@ -190,7 +190,7 @@ describe("buying printed books", () => {
         userId: USER,
         email: "anna@example.pl",
         productId: "books-a1",
-        termsVersion: "regulamin-v5",
+        termsVersion: "regulamin-v6",
       }),
     ).rejects.toThrow("Product not found");
   });

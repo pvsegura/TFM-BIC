@@ -17,7 +17,7 @@ descuenta también la comisión de PayPal.
 
 ## Qué falta antes de vender
 
-- **Condiciones de venta**: identidad y dirección del vendedor, IVA y dirección de devoluciones. La
+- **Condiciones de venta**: identidad y dirección del vendedor. La
   normativa europea pide esos datos al vender a distancia
   ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm)).
   El texto es un borrador pendiente de revisión legal.
