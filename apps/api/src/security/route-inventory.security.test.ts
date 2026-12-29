@@ -58,6 +58,8 @@ const PUBLIC_ROUTES = new Set([
   "POST /webhooks/paypal",
   // The printer reports a book order's progress: its signature is the credential.
   "POST /webhooks/lulu",
+  // Online withdrawal form: the law asks that it work without signing in. Same-origin, rate limited.
+  "POST /withdrawals",
 ]);
 
 /** ADMIN only (`requireRole`), in addition to a session; writes are audited. */
