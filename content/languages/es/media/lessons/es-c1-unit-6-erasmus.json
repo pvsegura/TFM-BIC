@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-6-erasmus",
+  "objective": "Rosa opowiada o synu na Erasmusie w Krakowie. Poznajesz czasowniki zmiany bez ponerse: entristecerse, envejecer, enloquecer, enmudecer, adelgazar, i rekcję czasowników uczuć: enamorarse de, soñar con, preocuparse por, enfadarse con, arrepentirse de, empeñarse en.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Maj. Ola spotyka na targu Rosę, żonę Carlosa.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Rosa! ¿Qué tal? Te veo muy contenta.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Ay, Ola, no te lo vas a creer. Pablo nos llamó anoche: se ha enamorado de una chica de Cracovia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué bonito! ¿Y cómo se lo ha tomado Carlos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Al principio enmudeció. Luego se puso a hacer preguntas como un policía.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Típico de Carlos. Se preocupa por todo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Sí. Desde que Pablo se fue, ha envejecido diez años. Y yo me entristecía cada vez que veía su cuarto vacío.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y Pablo qué tal? Siempre soñaba con vivir fuera.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Feliz. Ha adelgazado, eso sí, porque dice que allí anda muchísimo. Y se ha empeñado en aprender polaco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Bien hecho! Que no se arrepienta de no haberlo intentado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Lo malo es que Carlos se ha enfadado con él porque quiere quedarse un año más.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Se le pasará. Carlos no es de los que se enfadan por mucho tiempo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Eso espero. Yo, en cambio, me he ilusionado con la idea de ir a verlos en verano.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Contad conmigo para lo que necesitéis: os recomiendo sitios y os enseño cuatro palabras.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "¿Ves? Como siga así, enloqueceré antes del verano. Carlos dice que me he vuelto una suegra antes de tiempo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues que se acostumbre. ¡Y que se fije en lo feliz que está su hijo!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "¡Qué bonito! ¿Y cómo se lo ha tomado Carlos?",
+      "answerMeaning": "Jak pięknie! A jak Carlos to przyjął?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Pues que se acostumbre. ¡Y que se fije en lo feliz que está su hijo!",
+      "answerMeaning": "No to niech się przyzwyczai. I niech zwróci uwagę, jak szczęśliwy jest jego syn!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

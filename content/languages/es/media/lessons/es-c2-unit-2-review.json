@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-2-review",
+  "objective": "Javier nakręcił film krótkometrażowy, Carlos gra w nim główną rolę, a Ola ma napisać recenzję i nie stracić przyjaciół. Uczysz się oceniać z odcieniem: peca de, no acaba de convencer, se deja ver, de puro malo, para ser un debut.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Venga, sin anestesia. ¿Qué te ha parecido?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "A ver. Para ser tu primer corto, está francamente bien.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "«Para ser». Ya empezamos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "La idea es de lo más original y la luz, preciosa. Pero el guion peca de ambicioso: en catorce minutos salen Dios, la hipoteca y el cambio climático.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Y el actor? Pregunto por curiosidad.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El actor… se entrega. Mucho. Sobre todo cuando llora.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Carlos, lloras tres veces en catorce minutos. En la boda no lloraste ni una.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "La tercera no acaba de funcionar. De puro triste, da un poco de risa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¡Pero si la gente se reía de emoción!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Pues a mí me ha encantado. Es el mejor corto que haya visto en mi vida.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Gracias, Amparo. ¿Cuántos ha visto?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Uno.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Escuchad cómo acabo: «Irregular, pero nada pretencioso en el fondo. No es redondo, ni falta que le hace. Se deja ver y, a ratos, emociona».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "«A ratos, emociona». Eso lo pongo en el cartel. Sin el «a ratos».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Javier mówi: „No dawaj, bez znieczulenia. Co sądzisz?”. Co odpowiada Ola?",
+      "answer": "A ver. Para ser tu primer corto, está francamente bien.",
+      "answerMeaning": "No więc tak. Jak na twój pierwszy krótki metraż jest naprawdę dobrze.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "cafe",
+        "time": "day",
+        "actors": [
+          {
+            "id": "javier",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „Posłuchajcie, jak kończę: Nierówny, ale w gruncie rzeczy bez pretensji. Nie jest doskonały i wcale nie musi. Dobrze się ogląda, a chwilami wzrusza.”. Co odpowiada Javier?",
+      "answer": "«A ratos, emociona». Eso lo pongo en el cartel. Sin el «a ratos».",
+      "answerMeaning": "„Chwilami wzrusza”. To dam na plakat. Bez „chwilami”.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

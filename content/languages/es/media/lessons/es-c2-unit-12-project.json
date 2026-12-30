@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-12-project",
+  "objective": "Na stulecie piekarni Ola nagrywa ulicę: cztery godziny głosów, dwanaście minut miejsca. Projekt łączy wszystko, czego uczysz się na C2: akcenty, rejestry, narratora, mediację i odwagę, by coś wyciąć. Zrobisz własny.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "yoel",
+      "name": "Yoel",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "yoel",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Szósta rano, piekarnia. Ola montuje dokument o ulicy, a każdy ma zdanie na temat tego, co wolno wyciąć.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tengo cuatro horas de voces y el documental dura doce minutos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Pues pones lo mío y ya está.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo suyo son dos horas y media, Amparo. Con el loro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Y esto? «Ehhh… pues… ehhh…». ¿No se puede limpiar?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo limpié. Y a medida que quitaba los «ehhh», dejaba de ser ella. Parecía el aeropuerto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Mis «ehhh» no se tocan. Son de toda la vida.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "yoel",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Oye, ¿y aquí por qué me cortaste? Cuando me preguntas por mi mamá.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "yoel"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Porque no dices nada. Son nueve segundos en blanco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Mi amor, ahí es donde lo digo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "…Vuelve. Los nueve.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Y tú? No te oigo por ningún lado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Digo tres frases. En la medida en que hablo yo, no hablan ellos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "yoel",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Qué lista. ¿Y cuándo sale eso?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Antes de publicar nada, lo escuchan ustedes y me dan permiso. Uno por uno.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "yoel",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "amparo"
+        }
+      ],
+      "prompt": "Ola mówi: „Mam cztery godziny głosów, a dokument trwa dwanaście minut.”. Co odpowiada Amparo?",
+      "answer": "Pues pones lo mío y ya está.",
+      "answerMeaning": "To dajesz moje i po sprawie.",
+      "answerBy": "amparo"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "yoel",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Amparo mówi: „Cwana. I kiedy to wychodzi?”. Co odpowiada Ola?",
+      "answer": "Antes de publicar nada, lo escuchan ustedes y me dan permiso. Uno por uno.",
+      "answerMeaning": "Zanim cokolwiek opublikuję, państwo to przesłuchają i dadzą mi zgodę. Każdy z osobna.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

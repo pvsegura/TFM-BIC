@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-12-essay",
+  "objective": "Zadanie końcowe C1: piszesz esej. Uczysz się budować tezę i akapit, łączyć zdania bez powtórzeń (dicho + rzeczownik, tal, ello), uogólniać ostrożnie (tender a, no cabe duda de que) i poprawiać własny tekst. Ola pisze o tym, kim jest po hiszpańsku.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "vidal",
+      "name": "Vidal",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Czerwiec.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Primera frase: «Desde que el mundo es mundo, el ser humano ha hablado». Fuera.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Fuera? ¡Si es la que más me costó!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Por eso se nota. Dígame en una frase qué defiende usted.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Que en español no soy otra persona, pero hablo más alto y pido perdón menos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Ahí tiene su tesis. ¿Y por qué está escondida en la página dos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Quería mantener el suspense.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Un ensayo no es una novela policíaca. El lector tiende a perder la paciencia antes que el asesino.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "De acuerdo. ¿Y este párrafo? Escribo «cambio» seis veces.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Diga «dicha transformación», «este fenómeno» o, simplemente, «ello». Y le falta un ejemplo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Perdón por interrumpir. Ola, ayer le dijiste al del banco que esperara él. ¡Tú, que saludabas a los semáforos!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Señor, acaba usted de escribir el tercer párrafo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Yo? ¿Y eso se cobra?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Dicho esto, la conclusión no la toco. Me gusta mucho.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "No cabe duda de que es bonita. Repite la introducción, pero es bonita. Tiene hasta el lunes.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Vidal mówi: „Pierwsze zdanie: Odkąd świat światem, człowiek mówi. Precz.”. Co odpowiada Ola?",
+      "answer": "¿Fuera? ¡Si es la que más me costó!",
+      "answerMeaning": "Precz? Przecież nad nim męczyłam się najdłużej!",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carlos mówi: „Ja? A płacą za to?”. Co odpowiada Ola?",
+      "answer": "Dicho esto, la conclusión no la toco. Me gusta mucho.",
+      "answerMeaning": "To powiedziawszy, zakończenia nie ruszam. Bardzo mi się podoba.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

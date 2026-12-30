@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-3-objections",
+  "objective": "Argumentujesz na zebraniu i stawiasz zastrzeżenia w rejestrze C1: si bien, pese a (que), aun cuando, con + bezokolicznik, con lo + przymiotnik + que, así + subjuntivo, aunque sea (przynajmniej), mal que me pese. Uczysz się, jak Hiszpanie dyskutują w pracy i jak wygląda typowe zebranie.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Styczeń, sala zebrań. Duża sieć hoteli chce, żeby agencja zrobiła jej nową stronę w dwa miesiące. Amparo, Carlos i Ola decydują, czy przyjąć zlecenie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Bueno, vamos al grano. Hoteles Brisa quiere su web nueva en dos meses. Si bien es un cliente importante, el plazo es muy corto.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Pese a todo, yo lo aceptaría. Con lo que pagan, merece la pena el esfuerzo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya, pero con lo cansados que estamos después de la campaña de Navidad… No sé si llegamos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Trabajando un par de sábados, lo sacamos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Sábados? Con trabajar diez horas al día, en diciembre tampoco llegamos a tiempo. Y así me paguen el doble, yo los sábados no trabajo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Nadie va a trabajar los sábados. Aun cuando aceptemos, el horario es el horario.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Entonces pidamos más plazo. Aunque sea dos semanas más.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Eso sí lo veo. Mal que me pese, a veces hay que decir que no a la primera propuesta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y si no aceptan las dos semanas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Pues lo dejamos. Pese a que es un buen cliente, no vamos a quemar al equipo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Vale. Aunque, si me permitís, con tres semanas más lo haríamos perfecto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "No tientes a la suerte, Carlos. Pido dos y ya veremos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perfecto. Y si dicen que sí, la primera reunión con ellos, aunque sea, con café y cruasanes.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Carlos. Co mówisz?",
+      "answer": "Pese a todo, yo lo aceptaría. Con lo que pagan, merece la pena el esfuerzo.",
+      "answerMeaning": "Mimo wszystko ja bym to przyjął. Przy tym, ile płacą, warto się wysilić.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "amparo"
+        }
+      ],
+      "prompt": "Carlos mówi: „Dobra. Chociaż, jeśli pozwolicie, z trzema tygodniami więcej zrobilibyśmy to perfekcyjnie.”. Co odpowiada Amparo?",
+      "answer": "No tientes a la suerte, Carlos. Pido dos y ya veremos.",
+      "answerMeaning": "Nie kuś losu, Carlos. Poproszę o dwa i zobaczymy.",
+      "answerBy": "amparo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

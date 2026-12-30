@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-11-untranslatable",
+  "objective": "Ciocia Grażyna napisała do Amparo list pełen słów, których nie ma w słowniku hiszpańskim: „załatwić”, „kombinować”, „żal”. Uczysz się pięciu wyjść z sytuacji bez wyjścia i konstrukcji, które oddają polskie przedrostki: „hartarse de”, „llegar a”, „no… hasta”.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Po powrocie do domu ciocia wysłała Amparo list po polsku. Ola tłumaczy go w piekarni, a Nuria i Amparo pomagają, choć nie znają ani słowa.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Venga, léemela. ¿Qué dice de mi puchero?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Que volvió a casa y se hartó de contarlo. Todo el edificio sabe ya quién es usted.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ahora viene una palabra imposible: que lo del táper en el avión lo… resolvió. A su manera.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Resolvió? ¿Rellenó un formulario?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No, no. Que habló con uno, le cayó bien a otra y el puchero voló en cabina.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Eso aquí se llama tener mano. O tener cara.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Las dos cosas. Es… a falta de una palabra mejor, apañárselas con encanto.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y sigue: que no se dio cuenta hasta el aeropuerto de que iba llorando.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Ay. ¿De pena?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "De algo entre la pena, la envidia y las ganas de volver. En polaco cabe en tres letras.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Pues no pongas las tres letras. Pon lo que nos acabas de decir.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "¿Y cómo se despide?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "«Trzymaj się». Literalmente, «agárrate». Pero lo que le está diciendo es «cuídate mucho».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Déjalo en «agárrate». Con las curvas que lleva esa mujer, es lo suyo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Que volvió a casa y se hartó de contarlo. Todo el edificio sabe ya quién es usted.",
+      "answerMeaning": "Że wróciła do domu i naopowiadała się o nim. Cały blok już wie, kim pani jest.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "amparo"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Amparo. Co mówisz?",
+      "answer": "Déjalo en «agárrate». Con las curvas que lleva esa mujer, es lo suyo.",
+      "answerMeaning": "Zostaw „agárrate”. Przy tempie, jakie ma ta kobieta, to w sam raz.",
+      "answerBy": "amparo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

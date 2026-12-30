@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-7-blackout",
+  "objective": "Carlos utknął w windzie podczas awarii prądu i czyta o sobie w gazecie. Uczysz się innych stron biernych niż ser: resultar herido, verse obligado a, quedar atrapado, oraz konstrukcji participio absoluto: Restablecida la luz, los vecinos volvieron a casa.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Koniec lipca. Wczoraj wieczorem w całej dzielnicy zgasło światło. Amparo czyta w biurze kronikę z gazety, a Carlos co chwilę ją poprawia, bo sam w niej występuje.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Escuchad: «Un apagón deja sin luz a medio barrio. Cuatro personas quedaron atrapadas en un ascensor».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Cuatro personas, un perro y una tarta helada. Y una de las personas era yo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡No! ¿Cuánto tiempo estuvisteis dentro?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Hora y media, a treinta y cinco grados. La tarta no sobrevivió.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "«Los bares se vieron obligados a cerrar y un camarero resultó herido leve al caer por una escalera».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pobre. ¿Y dice algo de vosotros?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Sí: «Avisados los bomberos, los vecinos del ascensor mantuvieron la calma en todo momento».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿La calma? La señora del sexto rezaba, el perro ladraba y yo sujetaba la tarta como si fuera un bebé.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y no os la comisteis?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Claro que sí. Perdida toda esperanza, el del cuarto sacó una tarjeta de crédito y la cortó.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Eso no sale. Aquí pone: «Una vez rescatados, los cuatro fueron atendidos por los médicos. Todos resultaron ilesos».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Ilesos, sí, pero con helado hasta en las orejas. El médico creyó que era una alergia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y cómo termina la noticia?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "«Restablecida la luz hacia las once, el barrio recuperó la normalidad».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "El barrio, puede. Rosa se quedó sin tarta de cumpleaños y todavía no me habla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Amparo mówi: „Posłuchajcie: Awaria pozbawia prądu pół dzielnicy. Cztery osoby utknęły w windzie.”. Co odpowiada Carlos?",
+      "answer": "Cuatro personas, un perro y una tarta helada. Y una de las personas era yo.",
+      "answerMeaning": "Cztery osoby, pies i tort lodowy. A jedną z tych osób byłem ja.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "evening",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Amparo mówi: „Po przywróceniu prądu około jedenastej dzielnica wróciła do normalności.”. Co odpowiada Carlos?",
+      "answer": "El barrio, puede. Rosa se quedó sin tarta de cumpleaños y todavía no me habla.",
+      "answerMeaning": "Dzielnica może i tak. Rosa została bez tortu urodzinowego i wciąż się do mnie nie odzywa.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

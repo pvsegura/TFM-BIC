@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-1-anecdotes",
+  "objective": "Pierwsza lekcja C1: opowiadasz anegdotę tak, jak robią to Hiszpanie. Łączysz czasy przeszłe (tło, wydarzenia, to, co było wcześniej) z presente histórico w kulminacji i prowadzisz słuchacza znacznikami: pues nada, de repente, a los diez minutos, total, que…",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Październik, druga jesień Oli w Walencji. Kolacja u Nurii. Nuria prosi Olę, żeby opowiedziała Carlosowi, co jej się przydarzyło w sobotę.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Venga, Ola, cuéntale a Carlos lo del sábado, que a mí me hizo llorar de risa.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues nada, era sábado por la mañana, hacía un sol precioso y yo había salido al balcón en pijama a regar las plantas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Hasta ahí, todo normal.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Espera. De repente, se levanta aire, la puerta del balcón se cierra de golpe… y yo, fuera. Sin móvil, sin llaves, sin nada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¡No me digas! ¿Y qué hiciste?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Al principio, nada: me quedo ahí parada, pensando que aquello no podía estar pasando. Luego empiezo a hacerle señas a la vecina de enfrente.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Doña Encarna, la que está siempre asomada a la ventana y se entera de todo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Esa. Me mira, me saluda muy simpática con la mano y se mete en casa. Y yo pensé: genial, se ha ido a desayunar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Y te dejó ahí?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Qué va! A los diez minutos aparece en la calle un camión de bomberos con la sirena puesta. Doña Encarna los había llamado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Y medio barrio en la calle mirando, claro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Total, que bajo por la escalera de los bomberos, en pijama de ositos, entre aplausos. Desde entonces, en el bar de abajo me llaman «la del balcón».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Eso te pasa por regar las plantas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Ola mówi: „No więc była sobota rano, piękne słońce, a ja wyszłam na balkon w piżamie podlać kwiatki.”. Co odpowiada Carlos?",
+      "answer": "Hasta ahí, todo normal.",
+      "answerMeaning": "Na razie wszystko normalnie.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Ola mówi: „Krótko mówiąc, schodzę po drabinie strażaków, w piżamie w misie, wśród oklasków. Od tamtej pory w barze na dole mówią na mnie ta od balkonu.”. Co odpowiada Carlos?",
+      "answer": "Eso te pasa por regar las plantas.",
+      "answerMeaning": "Masz za swoje, trzeba było nie podlewać kwiatków.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

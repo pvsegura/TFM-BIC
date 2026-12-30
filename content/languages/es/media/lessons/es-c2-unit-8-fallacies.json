@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-8-fallacies",
+  "objective": "Vicente sprzedaje rodzinie magnetyczną bransoletkę na wszystko, a Pablo i Ola grają pod stołem w bingo błędów logicznych. Uczysz się nazywać chwyty, rozbrajać je jednym spokojnym zdaniem i mówić: „no por repetirlo es más cierto”.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "vicente",
+      "name": "Vicente",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vicente",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Niedzielny obiad u Carlosa i Rosy. Szwagier Vicente przyniósł bransoletkę magnetyczną za dziewięćdziesiąt euro i chce, żeby wszyscy taką kupili.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "Me la puse el lunes y el jueves ya no me dolía la rodilla. ¿Casualidad?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "vicente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "(A Ola.) Causa falsa. Tacho una.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Vicente, el martes fuiste al fisioterapeuta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "¡Eso no tiene nada que ver! La llevan dos millones de personas. ¿Van a estar todas equivocadas?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vicente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Que la lleve mucha gente no significa que funcione. Significa que se vende bien.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "Claro, tú eres de letras. ¿Qué vas a saber de imanes?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vicente",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Ataque personal. Me falta una para la línea.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pablo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Yo solo digo que noventa euros me parecen muchos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "O sea, que a ti la salud de tu mujer te da igual. O la compras o no la quieres.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Hombre de paja y falso dilema. ¡En una sola frase!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "¡Bingo!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "¿Cómo que bingo? ¡Os repito que funciona! ¡Funciona, funciona y funciona!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vicente",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "rosa",
+            "target": "No por repetirlo es más cierto, cariño. ¿Dónde se devuelve?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "…He comprado seis.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vicente",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pablo"
+        }
+      ],
+      "prompt": "Vicente mówi: „Założyłem ją w poniedziałek, a w czwartek kolano już mnie nie bolało. Przypadek?”. Co odpowiada Pablo?",
+      "answer": "(A Ola.) Causa falsa. Tacho una.",
+      "answerMeaning": "(Do Oli.) Fałszywa przyczyna. Skreślam jedną.",
+      "answerBy": "pablo"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vicente",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "vicente"
+        }
+      ],
+      "prompt": "Rosa mówi: „Od powtarzania nie robi się to prawdziwsze, kochany. Gdzie to się zwraca?”. Co odpowiada Vicente?",
+      "answer": "…He comprado seis.",
+      "answerMeaning": "…Kupiłem sześć.",
+      "answerBy": "vicente"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

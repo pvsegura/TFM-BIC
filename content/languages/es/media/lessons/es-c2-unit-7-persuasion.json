@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-7-persuasion",
+  "objective": "Ratusz chce zlikwidować ostatni nocny autobus, a sąsiedzi mają dwie minuty na posiedzeniu rady. Uczysz się pytań, które nie czekają na odpowiedź (¿Acaso…?, ¿De qué sirve…?), powtórzeń, które zostają w uchu, i sztuki mówienia o tym, o czym „nie będziesz mówić”.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "yoel",
+      "name": "Yoel",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pablo",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ostatni autobus dzielnicy odjeżdża o wpół do pierwszej w nocy i ma zniknąć: jeździ prawie pusty. Pablo, Ola, Yoel i Amparo szykują wystąpienie na posiedzenie rady miejskiej.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "El ayuntamiento dice que viajan once personas de media. Con once no ganamos nada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "pablo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Al revés. Once no es un número, son once caras. ¿Quiénes son?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Yo. Entro en la panadería a la una. Y Fátima, la enfermera. Y el chico del bar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Y la señora que limpia el propio ayuntamiento. ¿O se creen que se limpia solo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "¡Eso! ¿Acaso el pan se hace solo? ¿Acaso los enfermos dejan de estarlo a medianoche?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Dos preguntas. Con tres, quizá; con cinco parecerá un interrogatorio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pablo",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pablo",
+            "target": "¿Y lo del coche oficial del alcalde? Gasta más que el autobús.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pablo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Si lo atacas, se defiende. Mejor: «No voy a hablar de los coches oficiales».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "¡Pero si ya has hablado!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Exacto. Y luego les damos la razón en algo. Es caro, sí. ¿Caro comparado con qué?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Con un taxi para once, todas las noches. Eso lo digo yo, que me sale con mucha pena.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "¿Y cómo terminamos? ¿Con una amenaza?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pablo",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Con una invitación. «Esta noche, a las doce y media. Hay sitio».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Ay, mi madre. Si no lo mantienen después de eso, me mudo a la panadería.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pablo",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Pablo mówi: „Ratusz mówi, że jedzie średnio jedenaście osób. Z jedenastoma niczego nie wygramy.”. Co odpowiada Ola?",
+      "answer": "Al revés. Once no es un número, son once caras. ¿Quiénes son?",
+      "answerMeaning": "Odwrotnie. Jedenaście to nie liczba, to jedenaście twarzy. Kto to jest?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "station",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pablo",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "amparo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "yoel"
+        }
+      ],
+      "prompt": "Ola mówi: „Zaproszeniem. Dziś w nocy, o wpół do pierwszej. Jest miejsce.”. Co odpowiada Yoel?",
+      "answer": "Ay, mi madre. Si no lo mantienen después de eso, me mudo a la panadería.",
+      "answerMeaning": "O matko. Jeśli po czymś takim go nie zostawią, wprowadzam się do piekarni.",
+      "answerBy": "yoel"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

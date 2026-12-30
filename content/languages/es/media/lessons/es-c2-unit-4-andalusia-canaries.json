@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-4-andalusia-canaries",
+  "objective": "Klient chce lekarki z „neutralnym” akcentem i sprzątaczki z andaluzyjskim. Rocío z Kadyksu ma inne zdanie. Uczysz się rozumieć połykane głoski, odróżniać ustedes z Sewilli i z Teneryfy oraz celnie odpowiadać na językowe uprzedzenia.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "rocio",
+      "name": "Rocío",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "airam",
+      "name": "Airam",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "rocio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "airam",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Agencja Oli nagrywa reklamę radiową przychodni. Do studia przyszła Rocío, aktorka z Kadyksu, a za konsolą siedzi Airam, dźwiękowiec z Teneryfy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "rocio",
+            "target": "¡Buenas! Perdonad el retraso, que había una bulla en el metro que no se podía ni entrar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "rocio"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "airam",
+            "target": "Tranquila, mi niña. ¿Ya desayunaron ustedes? Traje papas arrugadas de ayer.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Papas para desayunar? Bueno. A ver, el cliente ha mandado indicaciones para las dos voces.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«La doctora: acento neutro. La señora de la limpieza: andaluza, graciosa».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rocio",
+            "target": "Anda, mira qué casualidad. Mi hermana es cirujana en Cádiz. Estará operando sin acento, la pobre.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Mujer, no te lo tomes así. Es que el andaluz es muy alegre.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "rocio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "airam",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "rocio",
+            "target": "Alegre no lo sé, Carlos. Yo esta mañana he pagado el alquiler con el mismo acento.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rocio"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "airam",
+            "target": "A mí me preguntan si soy cubano. Y cuando digo que soy de La Laguna, me preguntan qué hora es allí.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y qué es un acento neutro? Porque a mí el de Carlos me costó dos años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿El mío? Yo no tengo acento.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rocio",
+            "target": "¡No ni ná! Quillo, acento tiene todo el mundo. Lo que pasa es que el tuyo sale en el telediario.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Propongo una cosa: la doctora la hace Rocío, con su voz. Y la señora de la limpieza, Carlos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "rocio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "airam",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Yo? Pero si no voy a resultar creíble…",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rocio",
+            "target": "No te preocupes, cariño. Tú hazlo neutro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "rocio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "airam",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "airam"
+        }
+      ],
+      "prompt": "Rocío mówi: „Dzień dobry! Przepraszam za spóźnienie, w metrze był taki tłok, że nie dało się wejść.”. Co odpowiada Airam?",
+      "answer": "Tranquila, mi niña. ¿Ya desayunaron ustedes? Traje papas arrugadas de ayer.",
+      "answerMeaning": "Spokojnie, kochana. Jedliście już śniadanie? Przyniosłem ziemniaki w mundurkach z wczoraj.",
+      "answerBy": "airam"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "rocio",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "airam",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "rocio"
+        }
+      ],
+      "prompt": "Carlos mówi: „Ja? Przecież nie będę wiarygodny…”. Co odpowiada Rocío?",
+      "answer": "No te preocupes, cariño. Tú hazlo neutro.",
+      "answerMeaning": "Nie martw się, kochany. Zrób to neutralnie.",
+      "answerBy": "rocio"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

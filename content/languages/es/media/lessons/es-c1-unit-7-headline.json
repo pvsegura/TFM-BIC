@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-7-headline",
+  "objective": "Portal pisze, że piekarnia Nurii „miałaby” zostać zamknięta. Uczysz się trybu plotki prasowej (condicional de rumor: cerraría, habría vendido), słowa presunto i czasowników, którymi prasa ocenia cudze słowa: asegurar, admitir, advertir, desmentir.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Lipiec. Ola i Carlos wchodzą rano do piekarni Nurii i trafiają na kolejkę aż na ulicę.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Nuria, ¿qué pasa hoy? ¡La cola llega hasta la farmacia!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Pasa que, según internet, cierro. Lee, lee: «La panadería más antigua del barrio cerraría en otoño».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "«La propietaria habría vendido el local a una cadena de gimnasios». ¿Un gimnasio? ¿Aquí?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¡Pero si el local ni siquiera es mío! Llevo treinta años pagando alquiler.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Fíjate en los verbos: cerraría, habría vendido. No afirman nada, solo repiten un rumor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Pues mis clientas lo han leído como si fuera seguro. Una me ha traído flores.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Mira el final: «Una vecina asegura que la dueña estaría negociando desde mayo». ¿Qué vecina?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Ay, madre. En mayo le comenté a la del tercero que me apunté al gimnasio. ¡Por la espalda!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Ahí tienes la fuente! ¿Y el periodista no te ha llamado para confirmarlo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Nadie. Tendría que desmentirlo yo, pero hoy he vendido el doble de pan.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Pues yo advertiría a la gente de que es un bulo. Mañana nadie se fiará de ti.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Tienes razón. Ola, tú que escribes bien: ayúdame con una nota para el periódico.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Hecho: «Nuria Ferrer desmiente que vaya a cerrar y admite, eso sí, que ha empezado a hacer pilates».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Con ese titular, mañana la cola llegará hasta el mercado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Nuria mówi: „Dzieje się to, że według internetu zamykam. Czytaj, czytaj: Najstarsza piekarnia w dzielnicy ma podobno zostać zamknięta jesienią.”. Co odpowiada Carlos?",
+      "answer": "«La propietaria habría vendido el local a una cadena de gimnasios». ¿Un gimnasio? ¿Aquí?",
+      "answerMeaning": "„Właścicielka miała sprzedać lokal sieci siłowni”. Siłownia? Tutaj?",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Carlos. Co mówisz?",
+      "answer": "Con ese titular, mañana la cola llegará hasta el mercado.",
+      "answerMeaning": "Z takim nagłówkiem jutro kolejka sięgnie aż do targu.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-11-assembly",
+  "objective": "Zebranie sąsiadów: czy zamknąć ulicę dla samochodów? Uczysz się łączyć argumenty: de ahí que + subjuntivo, tanto es así que, así pues, es más, de hecho, máxime cuando, dicho de otro modo — tak, żeby każdy krok wynikał z poprzedniego.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Styczeń.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Empezamos. La pregunta es sencilla: ¿cerramos la calle a los coches, sí o no? Amparo, tienes la palabra.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Yo voto que sí. Aquí no se puede ni hablar. De hecho, llevo diez minutos gritando y nadie me ha oído.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Hay ruido, sí. Tanto es así que ya no pongo el despertador: me despierta el camión de la basura.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Muy bonito, pero la harina no llega volando. De ahí que necesite una furgoneta cada mañana.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Dicho de otro modo: no estás en contra, sino que te preocupa el reparto.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Exacto. Es más, sin coches vendería más pan. La gente pasearía y entraría a oler.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Yo necesito el coche, máxime ahora que tengo una multa que pagar en la otra punta de la ciudad.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Carlos, la multa te la anularon la semana pasada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Vaya. Me he quedado sin argumentos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Así pues, que entren las furgonetas de siete a nueve, y el resto del día, silencio.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Con ese horario, me apunto. Y saco dos mesas a la calle.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Votamos. ¿A favor? Uno, dos, tres… Carlos, ¿también tú?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Han dicho mesas y pan. No soy de piedra.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Aprobado por unanimidad. En todo caso, el camión de la basura sigue invitado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Nuria mówi: „Bardzo pięknie, ale mąka nie przylatuje. Stąd potrzebuję furgonetki każdego ranka.”. Co odpowiada Ola?",
+      "answer": "Dicho de otro modo: no estás en contra, sino que te preocupa el reparto.",
+      "answerMeaning": "Innymi słowy: nie jesteś przeciw, tylko martwisz się o dostawy.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "amparo"
+        }
+      ],
+      "prompt": "Carlos mówi: „Była mowa o stolikach i chlebie. Nie jestem z kamienia.”. Co odpowiada Amparo?",
+      "answer": "Aprobado por unanimidad. En todo caso, el camión de la basura sigue invitado.",
+      "answerMeaning": "Przyjęte jednogłośnie. W każdym razie śmieciarka jest nadal zaproszona.",
+      "answerBy": "amparo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

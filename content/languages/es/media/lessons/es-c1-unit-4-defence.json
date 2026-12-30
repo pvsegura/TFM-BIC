@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-4-defence",
+  "objective": "Bronisz pracę przed komisją: se analiza / se analizan, cabe señalar, conviene destacar, resulta llamativo que + subjuntivo, en cuanto a, en lo que respecta a, a partir de, a modo de conclusión, no se trata de…, sino de. Odpowiadasz na trudne pytania i poznajesz przebieg hiszpańskiej obrony.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "profesor-soler",
+      "name": "Profesor Soler",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "profesora-vidal",
+      "name": "Profesora Vidal",
+      "look": "woman-b",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "profesor-soler",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "profesora-vidal",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Czerwiec. Ola broni pracy magisterskiej przed komisją: jej promotorką, profesor Vidal, i profesorem Solerem.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. En este trabajo se analiza el cierre del comercio tradicional en Ruzafa entre 2010 y 2025.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "En primer lugar, se presentan los datos del ayuntamiento. En segundo lugar, se recogen veinte entrevistas con comerciantes del barrio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "A partir de los datos, se observa que ha cerrado una de cada tres tiendas tradicionales. Cabe señalar, sin embargo, que no todos los cierres se deben a los alquileres.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "En cuanto a las causas, los comerciantes mencionan también la jubilación y la falta de relevo generacional.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Resulta llamativo que muchas tiendas nuevas abran y cierren en menos de dos años.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "A modo de conclusión, conviene destacar que el barrio no ha perdido comercio, sino comercio de proximidad. Muchas gracias.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "profesor-soler",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "profesora-vidal",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "profesor-soler",
+            "target": "Gracias. Una pregunta: ¿no cree que veinte entrevistas son pocas para generalizar?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "profesor-soler"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es una buena pregunta. Efectivamente, la muestra es pequeña. Por eso no se trata de generalizar, sino de describir tendencias.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Cabe la posibilidad de que en otros barrios la situación sea distinta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "¿Y qué propondría usted al ayuntamiento?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "profesora-vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "En lo que respecta a las medidas, habría que apoyar a los comerciantes jóvenes, por ejemplo, con alquileres más bajos en locales municipales.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesor-soler",
+            "target": "Muy bien. No hay más preguntas por mi parte.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "profesor-soler",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "profesora-vidal",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Enhorabuena, Ola. El tribunal se reunirá ahora y te comunicaremos la nota en unos minutos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "profesora-vidal"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "profesor-soler",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "profesora-vidal",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "profesor-soler"
+        }
+      ],
+      "prompt": "Ola mówi: „Tytułem podsumowania warto podkreślić, że dzielnica nie straciła handlu, tylko handel osiedlowy. Dziękuję bardzo.”. Co odpowiada Profesor Soler?",
+      "answer": "Gracias. Una pregunta: ¿no cree que veinte entrevistas son pocas para generalizar?",
+      "answerMeaning": "Dziękuję. Jedno pytanie: czy nie uważa pani, że dwadzieścia wywiadów to za mało, żeby uogólniać?",
+      "answerBy": "profesor-soler"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "profesor-soler",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "profesora-vidal",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "profesora-vidal"
+        }
+      ],
+      "prompt": "Profesor Soler mówi: „Bardzo dobrze. Z mojej strony nie ma więcej pytań.”. Co odpowiada Profesora Vidal?",
+      "answer": "Enhorabuena, Ola. El tribunal se reunirá ahora y te comunicaremos la nota en unos minutos.",
+      "answerMeaning": "Gratulacje, Olu. Komisja teraz się naradzi, a ocenę przekażemy ci za kilka minut.",
+      "answerBy": "profesora-vidal"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

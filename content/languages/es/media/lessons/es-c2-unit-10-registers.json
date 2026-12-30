@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-10-registers",
+  "objective": "Patelnia na dwieście porcji wymyka się Carlosowi i zjeżdża z rampy. Policjantka, dziennikarz, szwagier, pani piekarka i dziecko usłyszą pięć różnych historii o tym samym. Uczysz się świadomie zmieniać rejestr: czasownik, sprawcę, szczegóły i ton.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "look": "woman-d",
+      "voice": "f1"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Święto dzielnicy. Carlos miał przetoczyć pustą patelnię o średnicy dwóch metrów i na chwilę ją puścił. Policjantka spisuje jego słowa.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "Cuénteme lo ocurrido desde el principio.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "agente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Pues nada, que se me fue la paella.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "«El compareciente manifiesta que perdió el control del recipiente». ¿Dónde?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "En la rampa del parking. La solté un segundo para saludar a mi cuñado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "«Tras efectuar un gesto de saludo a un familiar».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Y la tía echa a rodar, cada vez más deprisa, y yo detrás, y la gente apartándose…",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "agente",
+            "target": "«El objeto se desplazó unos ochenta metros por la vía pública».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "agente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Dicho así, parece que se fue de paseo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "¿Hubo daños personales?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "El toldo de Nuria. Y mi dignidad.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agente",
+            "target": "«Daños materiales leves». Lo segundo no tiene casilla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Carlos, ha llamado un periodista. Y Nuria quiere hablar contigo. Y los niños preguntan si la paella está viva.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Y no puedo contarles a todos lo mismo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo mismo, sí. Igual, no.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Agente mówi: „Proszę opowiedzieć zajście od początku.”. Co odpowiada Carlos?",
+      "answer": "Pues nada, que se me fue la paella.",
+      "answerMeaning": "No więc co, uciekła mi patelnia.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agente",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carlos mówi: „A nie mogę wszystkim opowiedzieć tego samego?”. Co odpowiada Ola?",
+      "answer": "Lo mismo, sí. Igual, no.",
+      "answerMeaning": "To samo tak. Tak samo nie.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

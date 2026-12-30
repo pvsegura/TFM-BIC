@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-3-rioplatense",
+  "objective": "Do kamienicy wprowadza się Flor z Buenos Aires i nagle połowa słów Oli przestaje działać. Uczysz się rozumieć voseo (vos tenés, vení, decime), wymowę calle jako „kasze”, argentyńskie słowa codzienne i unikać czasownika, od którego Argentyńczycy się rumienią.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "flor",
+      "name": "Flor",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "flor",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "flor",
+            "target": "¡Hola! Vos sos Ola, ¿no? Vení, pasá, no te quedes ahí. ¿Querés un mate?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "flor"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Gracias. Ay, perdona, ¿«vení» es «ven»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "flor",
+            "target": "Claro. Vení, pasá, sentate. Si podés, corré esa caja, que ahí están mis remeras.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Remeras? ¿Haces remo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "flor",
+            "target": "¡No, che! Remeras: lo que ustedes llaman camisetas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Hola, soy Carlos. Si quieres, cojo yo el sofá y lo subimos por la escalera.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "flor",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "flor",
+            "target": "Ay, Carlos. El sofá agarralo, llevalo, levantalo… lo que quieras. Pero en mi país eso otro no se dice.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "flor"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿El qué? ¿Coger? Si lo digo cien veces al día.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Carlos, luego te lo explico. En la escalera.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "flor",
+            "target": "Tranquilo, ya me acostumbré. El primer día me dijeron: «Coge el autobús» y casi me vuelvo a Buenos Aires.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "flor"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y tengo que decirte «vos»? Me da vergüenza hacerlo mal.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "flor",
+            "target": "Para nada. Hablame como hablás siempre. Con que me entiendas, ya está.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "flor",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Gracias, el mate está… muy intenso.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "flor",
+            "target": "¿Gracias? Uy, entonces no te doy más. Allá «gracias» quiere decir que no querés otro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "flor",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Gracias. Ay, perdona, ¿«vení» es «ven»?",
+      "answerMeaning": "Dziękuję. Oj, przepraszam, „vení” to „ven”?",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "flor",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "flor"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Flor. Co mówisz?",
+      "answer": "¿Gracias? Uy, entonces no te doy más. Allá «gracias» quiere decir que no querés otro.",
+      "answerMeaning": "Dziękuję? Oj, to już ci nie dolewam. U nas „gracias” znaczy, że nie chcesz następnego.",
+      "answerBy": "flor"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-2-softening",
+  "objective": "Krytykujesz uprzejmie i szczerze zarazem: yo diría que, me da la impresión de que, igual me equivoco, pero…, un pelín, tampoco es que + subjuntivo, habría que… Uczysz się, jak Hiszpanie łagodzą opinię o cudzej pracy i jak odczytać ich „nie” ukryte w ya veremos.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Grudzień.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Bueno, este es el logo de la panadería. Sed sinceros: ¿qué os parece?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "A ver… Está muy bien hecho. Yo diría, eso sí, que el color es un pelín oscuro para una panadería.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Oscuro? Es marrón, como el pan.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya, ya. No sé, igual me equivoco, pero me da la impresión de que de lejos no se lee bien el nombre.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Vaya. ¿Y la letra? A mí me encanta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "La letra es preciosa. Tampoco es que sea fea, ¿eh? Pero a lo mejor es algo complicada para un cartel en la calle.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "nuria",
+            "target": "O sea, que no os gusta.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Que no, mujer! No es eso. Lo que pasa es que lo miramos con ojos de cliente.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Vale, ¿y qué haríais vosotros?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Yo probaría con un marrón más claro y una letra más sencilla. No sé, es solo una idea.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y quizás añadiría una espiga pequeña. Pero vamos, que la idea es tuya y es muy buena.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Bueno, me lo pensaré. Aunque, no es por nada, el diseñador me cobró trescientos euros.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Pues… igual habría que pedirle otra versión.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "nuria"
+        }
+      ],
+      "prompt": "Carlos mówi: „Zobaczmy… Jest bardzo dobrze zrobione. Powiedziałbym tylko, że kolor jest odrobinę za ciemny jak na piekarnię.”. Co odpowiada Nuria?",
+      "answer": "¿Oscuro? Es marrón, como el pan.",
+      "answerMeaning": "Ciemny? Jest brązowy, jak chleb.",
+      "answerBy": "nuria"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Nuria mówi: „Dobra, zastanowię się. Chociaż, nie żebym coś mówiła, projektant wziął ode mnie trzysta euro.”. Co odpowiada Carlos?",
+      "answer": "Pues… igual habría que pedirle otra versión.",
+      "answerMeaning": "No to… może trzeba by go poprosić o drugą wersję.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

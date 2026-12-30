@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-10-robot",
+  "objective": "Amparo testuje w domu robota do towarzystwa, a Ola tłumaczy raport z badania. Uczysz się rozbudowanych zdań względnych: tres de los cuales, gracias a la cual, a través del cual, motivo por el cual, al que le pedí — i przecinka, który zmienia sens.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Grudzień. Uniwersytet szuka starszych osób, które przez miesiąc przetestują robota do towarzystwa. Amparo się zgłosiła, a Ola tłumaczy raport na polski.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Os presento a Paco, el robot del que os hablé. Paco, saluda.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "No dice nada. ¿Está encendido?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Está ofendido. Ayer le pedí una receta de paella y me puso una canción triste.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo dice el informe: «El sistema, al que se le hicieron mil preguntas, acertó seiscientas».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Seiscientas de mil. Yo con esa nota aprobaba siempre.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«Participaron veinte voluntarios, tres de los cuales abandonaron la prueba el primer día».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Una era mi prima. El robot la despertaba a las seis para felicitarla por haber dormido.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "¿Y esa pantalla? ¿Para qué sirve?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es la cámara a través de la cual reconoce las caras. En teoría.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "A mí me llama «lámpara». Llevamos tres semanas juntos y sigue llamándome lámpara.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Entonces lo devolverás el viernes, supongo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "¿Devolverlo? Es el único con el que puedo discutir de política sin que se levante de la mesa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Eso no sale en el informe. Y es el dato más importante.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Mirad, se ha encendido. Dice: «Buenas noches, lámpara».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Javier. Co mówisz?",
+      "answer": "No dice nada. ¿Está encendido?",
+      "answerMeaning": "Nic nie mówi. Jest włączony?",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "javier"
+        }
+      ],
+      "prompt": "Ola mówi: „Tego w raporcie nie ma. A to najważniejsza informacja.”. Co odpowiada Javier?",
+      "answer": "Mirad, se ha encendido. Dice: «Buenas noches, lámpara».",
+      "answerMeaning": "Patrzcie, włączył się. Mówi: „Dobranoc, lampo”.",
+      "answerBy": "javier"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

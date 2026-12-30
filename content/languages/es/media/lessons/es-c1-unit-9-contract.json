@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-9-contract",
+  "objective": "Ola kupuje mieszkanie i czyta umowę zadatku (contrato de arras) z Rosą. Uczysz się języka umów: deberá zamiast tiene que, comprometerse a, quedar obligado a, dicho i citado zamiast este, correr a cargo de — i tłumaczysz klauzule na zwykły hiszpański.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Listopad. Właściciel zszedł z ceny i Ola może kupić mieszkanie z balkonem. Przed podpisaniem pokazuje umowę Rosie, żonie Carlosa, która przez dziesięć lat pracowała u notariusza.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Rosa, he leído la primera página tres veces y solo entiendo mi nombre.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Tranquila, es español disfrazado. Lee tú y yo lo traduzco a castellano normal.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«La parte compradora deberá abonar, en concepto de arras, la cantidad de dieciocho mil euros».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Tienes que pagar una señal de dieciocho mil. La parte compradora eres tú.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«Dicha cantidad se descontará del precio total». ¿Qué cantidad es «dicha»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "La que acaban de decir: los dieciocho mil. No los pierdes, forman parte del precio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ahora viene lo que me da miedo: «En caso de que la parte compradora desista de la compra, perderá la cantidad entregada».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Si te echas atrás, adiós dinero. Pero sigue leyendo, que él también arriesga.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«Si desiste la parte vendedora, quedará obligada a devolverla duplicada». ¿El doble?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Exacto. ¿Y qué pasa si el banco no te da la hipoteca? Eso no lo veo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No dice nada… ¿Perdería el dinero sin tener la culpa?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Podrías perderlo. Pide que añadan una cláusula, y que la revise un abogado. Yo solo sé leer.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y esto? «El vendedor se compromete a retirar los enseres». ¿Qué son los enseres?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Los trastos. Pero que deje el horno de enfrente, ese no se lo puede llevar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "rosa"
+        }
+      ],
+      "prompt": "Ola mówi: „Rosa, przeczytałam pierwszą stronę trzy razy i rozumiem tylko swoje nazwisko.”. Co odpowiada Rosa?",
+      "answer": "Tranquila, es español disfrazado. Lee tú y yo lo traduzco a castellano normal.",
+      "answerMeaning": "Spokojnie, to przebrany hiszpański. Ty czytaj, a ja przetłumaczę na normalny.",
+      "answerBy": "rosa"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "rosa"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Rosa. Co mówisz?",
+      "answer": "Los trastos. Pero que deje el horno de enfrente, ese no se lo puede llevar.",
+      "answerMeaning": "Graty. Ale piekarnia naprzeciwko niech zostanie, jej nie może zabrać.",
+      "answerBy": "rosa"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

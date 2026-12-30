@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-1-narrators",
+  "objective": "Pierwsza lekcja C2: klub czytelniczy dostaje anonimowe opowiadanie, w którym sąsiedzi rozpoznają siebie. Uczysz się rozróżniać narratorów, słyszeć myśli postaci w estilo indirecto libre i samemu pisać zdania, w których nikt nie mówi „pomyślał”.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "vidal",
+      "name": "Vidal",
+      "look": "man-b",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Październik. W bibliotece dzielnicowej rusza klub czytelniczy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Leo el principio: «Doña Amelia pegó la oreja a la pared. ¿Otra vez discutían los del cuarto? Pues mañana se iba a enterar todo el edificio».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Una vecina cotilla que riega geranios y grita desde el balcón. ¿A quién me recuerda?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "No sé de quién hablas. Además, ¿quién dice que soy cotilla? ¿El narrador o ella misma?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¡Has dicho «soy»!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "He dicho lo que he dicho. Contesta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Buena pregunta. El narrador está fuera, en tercera persona, pero ese «pues mañana» no es suyo. Es la voz de Amelia, que se ha colado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Sin comillas y sin «pensó»? ¿Eso es legal?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "No solo es legal: se llama estilo indirecto libre y lleva siglo y medio dando alegrías.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sigo: «Ella no espiaba, faltaría más. Ella se informaba. ¿Qué culpa tenía de que las paredes fueran de papel?».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Pues ahí tiene toda la razón la señora.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Quien lo ha escrito vive en nuestra escalera. Sabe lo de los geranios, lo del ascensor…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Y al final hay una pista: «Bajó del sexto sin hacer ruido, como siempre. Nadie se fijaba nunca en ella».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "¡La señora del sexto! ¡Con esa carita! ¡Treinta años dándole los buenos días y tomaba apuntes!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Amparo, enhorabuena. Es usted un gran personaje.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Carlos. Co mówisz?",
+      "answer": "Una vecina cotilla que riega geranios y grita desde el balcón. ¿A quién me recuerda?",
+      "answerMeaning": "Wścibska sąsiadka, która podlewa pelargonie i krzyczy z balkonu. Kogo mi to przypomina?",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "vidal"
+        }
+      ],
+      "prompt": "Amparo mówi: „Pani z szóstego! Z taką niewinną buzią! Trzydzieści lat mówię jej dzień dobry, a ona robiła notatki!”. Co odpowiada Vidal?",
+      "answer": "Amparo, enhorabuena. Es usted un gran personaje.",
+      "answerMeaning": "Gratuluję, Amparo. Jest pani wspaniałą postacią.",
+      "answerBy": "vidal"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

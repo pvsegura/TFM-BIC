@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-11-tortilla",
+  "objective": "Radiowa debata o najważniejszym pytaniu Hiszpanii: tortilla z cebulą czy bez? Uczysz się odpowiadać na argumenty: reconozco que…, pero, una cosa es que… y otra que…, lejos de + bezokolicznik, no por ello, con todo, mientras que, al contrario i por el contrario.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Luty.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenas tardes. Hoy, el tema que divide a las familias: la tortilla de patatas, ¿con cebolla o sin cebolla? Empieza Amparo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Con cebolla, por supuesto. Sin cebolla no es una tortilla: es una patata con mala suerte.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Reconozco que la cebolla está rica, pero esconde el sabor. Lejos de mejorar la tortilla, la disfraza.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "¡Todo lo contrario! La cebolla la hace jugosa. La tuya, en cambio, la usan para arreglar mesas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sin ataques personales, por favor. Carlos, te toca.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Una cosa es que te guste la cebolla y otra muy distinta que la receta la necesite.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Te doy la razón en una cosa: la receta es sencilla. Pero no por ello tiene que ser aburrida.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Mi madre la hacía sin cebolla, y venían de tres pueblos a probarla.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tenemos una llamada. Buenas tardes, ¿con quién hablo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Con Rosa, la mujer de Carlos. Llevo veinticinco años poniéndole cebolla a la tortilla, muy picadita.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Cómo? ¡Si siempre digo que la tuya es la mejor!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Precisamente, cariño. Precisamente.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Señoría, no tengo más preguntas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Con todo, sigo pensando lo mismo. Pero ¿ha sobrado tortilla?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "amparo"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Amparo. Co mówisz?",
+      "answer": "Con cebolla, por supuesto. Sin cebolla no es una tortilla: es una patata con mala suerte.",
+      "answerMeaning": "Z cebulą, oczywiście. Bez cebuli to nie tortilla, tylko ziemniak, który miał pecha.",
+      "answerBy": "amparo"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "rosa",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Amparo mówi: „Wysoki Sądzie, nie mam więcej pytań.”. Co odpowiada Carlos?",
+      "answer": "Con todo, sigo pensando lo mismo. Pero ¿ha sobrado tortilla?",
+      "answerMeaning": "Mimo wszystko nadal myślę to samo. Ale czy zostało trochę tortilli?",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

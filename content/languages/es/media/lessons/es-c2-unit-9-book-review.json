@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-9-book-review",
+  "objective": "Carlos ocenia w klubie książki powieść, której nie przeczytał, a obok siedzi autorka. Uczysz się streszczać fabułę bez zdradzania końca, uzasadniać sąd cytatem i ważyć słowa: „no tanto… como…”, „dista de…”, „digno de…”, „a caballo entre…”.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Estamos ante una obra imprescindible. Trepidante de principio a fin.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Trepidante? Un relojero arregla un reloj durante trescientas páginas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Por eso: la tensión. Y la autora, una joven promesa, digna de los mejores premios.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Joven, ¿eh? Siga, siga. ¿Qué le ha parecido el desenlace?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Inesperado. No diré más, por no destriparlo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Inesperado, desde luego. Se me olvidó imprimir el último capítulo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Cómo que «se me olvidó»?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Ay, Carlos. A. Llop. Amparo Llopis. Y el relojero es su primo Eusebio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Ola, hija, tú sí la has leído. Dime la verdad, que a mi edad ya no crezco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No es tanto una novela como una colección de tardes. Y ahí está lo bueno.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "La frase «El tiempo se para a quien lo escucha» vale el libro. Los chismes de la vecina sobran.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "¡Los chismes son lo único real! …¿Sobran todos?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Con la mitad bastaría. Y falta el final.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Eso es una crítica, Carlos. Tome nota. Y tome el libro, que está sin abrir.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carlos mówi: „Mamy przed sobą dzieło, którego nie wolno pominąć. Zapiera dech od początku do końca.”. Co odpowiada Ola?",
+      "answer": "¿Trepidante? Un relojero arregla un reloj durante trescientas páginas.",
+      "answerMeaning": "Zapiera dech? Zegarmistrz przez trzysta stron naprawia jeden zegar.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "amparo"
+        }
+      ],
+      "prompt": "Ola mówi: „Połowa by wystarczyła. I brakuje zakończenia.”. Co odpowiada Amparo?",
+      "answer": "Eso es una crítica, Carlos. Tome nota. Y tome el libro, que está sin abrir.",
+      "answerMeaning": "To się nazywa krytyka, panie Carlosie. Proszę notować. I proszę wziąć książkę, bo nawet nieotwarta.",
+      "answerBy": "amparo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

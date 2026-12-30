@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-4-abstract",
+  "objective": "Piszesz streszczenie pracy dyplomowej i zamieniasz czasowniki na rzeczowniki: cerrar → el cierre, subir → la subida, reducir → la reducción, crecer → el crecimiento, fuertemente → fuerte. Poznajesz el hecho de que, lo + przymiotnik i hiszpańskie TFG i TFM.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "profesora-vidal",
+      "name": "Profesora Vidal",
+      "look": "woman-b",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora-vidal",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Luty.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Ola, he leído tu resumen. La idea es muy buena; ahora bien, el estilo es demasiado oral para un trabajo académico.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "profesora-vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Demasiado oral? Lo escribí con mucho cuidado.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Mira esta frase: «Cuando las tiendas pequeñas cierran, los barrios pierden vida». En un texto académico diríamos: «El cierre del pequeño comercio provoca la pérdida de vida en los barrios».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ah, o sea, convertir los verbos en sustantivos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Exacto. Eso se llama nominalización: cerrar, el cierre; perder, la pérdida.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y esta otra? «Los alquileres han subido mucho y por eso los vecinos se van del centro».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora-vidal",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "A ver cómo la dirías tú.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "profesora-vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«La subida de los alquileres provoca la salida de los vecinos del centro».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Muy bien. Incluso: «El fuerte aumento de los alquileres explica el abandono del centro».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Suena más serio, pero también más difícil de leer.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Ese es el riesgo. Lo importante es no abusar: una frase con cuatro sustantivos seguidos no la entiende nadie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Entonces, ¿mezclo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora-vidal",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Eso es. Nominaliza en el título, el resumen y las conclusiones. En el análisis, usa verbos, para que se entienda quién hace qué.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "profesora-vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. ¿Y el título? Ahora es «Por qué cierran las tiendas de Ruzafa».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "profesora-vidal",
+            "target": "Mejor: «El cierre del comercio tradicional en Ruzafa: causas y consecuencias». Y tranquila: el hecho de que hayas elegido un tema tan cercano ya es un buen comienzo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora-vidal",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Profesora Vidal mówi: „Olu, przeczytałam twoje streszczenie. Pomysł jest bardzo dobry, niemniej styl jest zbyt potoczny jak na pracę naukową.”. Co odpowiada Ola?",
+      "answer": "¿Demasiado oral? Lo escribí con mucho cuidado.",
+      "answerMeaning": "Zbyt potoczny? Pisałam je bardzo starannie.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "profesora-vidal",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Profesora Vidal mówi: „Tak jest. Nominalizuj w tytule, streszczeniu i wnioskach. W analizie używaj czasowników, żeby było jasne, kto co robi.”. Co odpowiada Ola?",
+      "answer": "Vale. ¿Y el título? Ahora es «Por qué cierran las tiendas de Ruzafa».",
+      "answerMeaning": "Dobrze. A tytuł? Teraz brzmi „Dlaczego zamykają się sklepy na Ruzafie”.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-5-slang",
+  "objective": "Carlos chce mówić językiem syna i pisze toast, od którego Pablo blednie. Uczysz się rozumieć slang trzech pokoleń, wiesz, jak powstają takie słowa (finde, bocata, ghostear), i czujesz, które z nich zdradzą twój wiek, a które zostaną.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Dwadzieścia dwa lata Pabla. Przed przyjściem jego znajomych Carlos ćwiczy toast na Oli i Amparo. Pablo wraca z zakupami o minutę za wcześnie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "A ver qué os parece: «Bros, gracias por venir. Mi hijo es un crush y esta fiesta va a ser literal».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Carlos, un crush es alguien que te gusta. Acabas de decir algo muy raro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Pues en mis tiempos se decía «majo» y nadie salía herido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Y «literal» qué significa entonces? Lo dicen cada dos palabras.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Que están de acuerdo. O que exageran. Literalmente, no, eso seguro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Hola, ya estoy… Papá, ¿qué es ese papel? ¿Ahí pone «bros»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Es para conectar con tus amigos. ¿No mola?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Me muero del cringe. En serio, no me renta celebrar el cumpleaños.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Ay, hijo, tu padre es un carroza, pero lo hace con cariño.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "¿Un qué? ¿Como la de Cenicienta?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pablo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Una carroza era un antiguo. Lo decíamos de los de treinta. Qué risa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Papá, si a mí no me molesta que seas mayor. Me molesta que hables como si no lo fueras.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Entonces, ¿qué digo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Lo de siempre. Que me quieres y que hay tortilla. Eso no ha pasado de moda nunca.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "Carlos, un crush es alguien que te gusta. Acabas de decir algo muy raro.",
+      "answerMeaning": "Carlos, crush to ktoś, kto ci się podoba. Powiedziałeś właśnie coś bardzo dziwnego.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pablo",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pablo"
+        }
+      ],
+      "prompt": "Carlos mówi: „To co mam powiedzieć?”. Co odpowiada Pablo?",
+      "answer": "Lo de siempre. Que me quieres y que hay tortilla. Eso no ha pasado de moda nunca.",
+      "answerMeaning": "To co zawsze. Że mnie kochasz i że jest tortilla. To nigdy nie wyszło z mody.",
+      "answerBy": "pablo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

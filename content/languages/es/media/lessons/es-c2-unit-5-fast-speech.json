@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-5-fast-speech",
+  "objective": "Amparo nagrała wiadomość głosową bez jednej kropki. Uczysz się słyszeć granice słów w potoku mowy (va a hablar = „bablar”), rozumieć zdania urwane w połowie, zmiany toru i małe słowa, które ratują mówiącego: digo yo, y tal, como que no.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "amparo-audio",
+      "name": "Amparo (audio)",
+      "look": "woman-d",
+      "voice": "f1"
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo-audio",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Pablo wrócił do domu na święta i pokazuje Oli wiadomość głosową od Amparo: siedem minut, prędkość rozmowy normalna, czyli zawrotna.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "amparo-audio",
+            "target": "Pablo, hijo, que soy yo. Oye, mira, que te llamo por lo de… bueno, llamar no, que esto es un audio.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "amparo-audio"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Minuto uno. Todavía no ha dicho nada y ya se ha corregido.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo-audio",
+            "target": "Lo de la escalera, digo. Que yo, a mi edad, subirme ahí, como que no. Y tu padre… tu padre, ni me hables.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Qué escalera? ¿La de casa o una de mano?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Paciencia. Lo dirá en el minuto cinco.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo-audio",
+            "target": "Que si las luces, que si la estrella, que si el enchufe… Total, que el año pasado casi me… En fin.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo-audio",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Casi se qué? ¿Se cae? ¿Se electrocuta?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Eso no se pregunta. Se pone cara y ya está.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo-audio",
+            "target": "Tú como eres alto, y tienes esos brazos, y tal… Vamos, digo yo. Si no puedes, nada, ¿eh? Ya me apaño yo. Sola.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ese «sola» ha durado tres segundos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo-audio",
+            "target": "Ah, y dile a la polaca que se venga, que hay turrón. Que está muy delgada, la pobre. No le digas que lo he dicho.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Resumen: que vayamos a colgarle las luces del árbol.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo-audio",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Siete minutos para eso. Y lo más raro es que lo he entendido todo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Espera, que falta el final. «Bueno, te dejo, que me enrollo».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo-audio",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pablo"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Pablo. Co mówisz?",
+      "answer": "Minuto uno. Todavía no ha dicho nada y ya se ha corregido.",
+      "answerMeaning": "Pierwsza minuta. Jeszcze nic nie powiedziała, a już się poprawiła.",
+      "answerBy": "pablo"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "amparo-audio",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pablo"
+        }
+      ],
+      "prompt": "Ola mówi: „Siedem minut na to. A najdziwniejsze, że wszystko zrozumiałam.”. Co odpowiada Pablo?",
+      "answer": "Espera, que falta el final. «Bueno, te dejo, que me enrollo».",
+      "answerMeaning": "Czekaj, jeszcze końcówka. „No, kończę, bo się rozgaduję”.",
+      "answerBy": "pablo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

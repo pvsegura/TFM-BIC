@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-1-figures",
+  "objective": "Ola pisze opowiadanie dla klubu czytelniczego i tonie w perłach, zwierciadłach i jedwabiu. Uczysz się budować porównania i metafory (un mar de dudas, un encanto de mujer), przesadzać po hiszpańsku i odróżniać żywy obraz od oklepanego.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "vidal",
+      "name": "Vidal",
+      "look": "man-b",
+      "voice": "m3"
+    },
+    {
+      "id": "la-senora-del-sexto",
+      "name": "La señora del sexto",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "la-senora-del-sexto",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Empiezo: «El mar era un espejo. Sus dientes eran perlas y su piel, seda. La luna, cual reina, reinaba en el cielo».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Qué bonito. Me suena de algo. De todo, en realidad.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Ola, esas metáforas están muertas. La primera persona que comparó unos dientes con perlas fue un genio. La número un millón, no.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues estoy hecha un mar de dudas. En polaco me salen imágenes; en español solo me salen joyas.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "la-senora-del-sexto",
+            "target": "¿Puedo decir algo? ¿Tú has mirado el mar esta semana?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "El domingo. Estaba gris, con espuma sucia. Hacía un ruido como… como de alguien que ronca.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "la-senora-del-sexto",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "la-senora-del-sexto",
+            "target": "Pues ya lo tienes: «El mar roncaba». Tres palabras y ni una sola perla.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "la-senora-del-sexto"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Esta mujer es un pozo sin fondo. Treinta años en el sexto, y nosotros hablando del ascensor.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Eso, Carlos, es una metáfora. Usada, pero sincera.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y qué hago con la luna? No se me ocurre nada. Llevo siglos mirándola.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Siglos, dice. Hipérbole. Mira qué bien exageras cuando no intentas ser poeta.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "la-senora-del-sexto",
+            "target": "¿Y si la luna no reina? ¿Y si se ha quedado encendida, como la luz del rellano?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "la-senora-del-sexto",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¡La luz del rellano! Esa la dejo encendida yo. Qué emoción, salgo en un poema.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es usted un encanto de mujer. ¿Cómo se llama? Me muero de vergüenza, pero no lo sé.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "la-senora-del-sexto",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Ola mówi: „Zaczynam: Morze było zwierciadłem. Jej zęby były perłami, a skóra jedwabiem. Księżyc niczym królowa królował na niebie.”. Co odpowiada Carlos?",
+      "answer": "Qué bonito. Me suena de algo. De todo, en realidad.",
+      "answerMeaning": "Jakie ładne. Z czymś mi się to kojarzy. Właściwie ze wszystkim.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "la-senora-del-sexto",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Carlos mówi: „Światło na klatce! To ja zostawiam je zapalone. Co za wzruszenie, występuję w wierszu.”. Co odpowiada Ola?",
+      "answer": "Es usted un encanto de mujer. ¿Cómo se llama? Me muero de vergüenza, pero no lo sé.",
+      "answerMeaning": "Jest pani przeurocza. Jak ma pani na imię? Umieram ze wstydu, ale nie wiem.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

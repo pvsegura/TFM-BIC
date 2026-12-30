@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-5-mortgage",
+  "objective": "Pytasz w banku o kredyt hipoteczny i stawiasz warunki bez si: de + bezokolicznik, gerundio, con que, con tal de que, a no ser que, a menos que, en caso de que, salvo que i groźne como + subjuntivo. Poznajesz hiszpańską hipotekę: la entrada, el Euríbor i gastos.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "sra-ibanez",
+      "name": "Sra. Ibáñez",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sra-ibanez",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marzec. Ola chce kupić małe mieszkanie w Walencji i rozmawia w banku z doradczynią, panią Ibáñez.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Buenos días. Quería información sobre hipotecas. Estoy pensando en comprar un piso pequeño en Benimaclet.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "Muy bien. Normalmente financiamos hasta el ochenta por ciento del valor. El resto, la entrada, lo pone usted.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y los gastos? Me han dicho que hay que pagar impuestos y notaría.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "Sí, cuente con un diez por ciento más, más o menos. De no tener ese dinero ahorrado, le sería difícil.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-ibanez"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tengo algo ahorrado. De seguir así, en un año llegaría al treinta por ciento.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "Perfecto. Domiciliando la nómina aquí, le podemos rebajar el tipo de interés.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sra-ibanez",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y tengo que contratar también un seguro?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "El de hogar es obligatorio. El de vida no, pero con que lo contrate con nosotros, el tipo baja un poco más.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Fija o variable? No sé qué me conviene.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "La variable depende del Euríbor. A no ser que esté dispuesta a arriesgar, yo le recomendaría la fija.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-ibanez"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y en caso de que pierda el trabajo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "Se puede negociar una carencia, siempre que lo avise a tiempo. Lo peor es dejar de pagar sin decir nada.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sra-ibanez",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mi compañero Carlos dice que, como no pague una cuota, el banco me quita el piso.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "No es tan rápido, mujer. Pero sí, conviene no retrasarse. Si quiere, le preparo una simulación con varias opciones.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Sí, por favor. Me la llevo y la estudio con calma, salvo que tenga que firmar algo hoy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sra-ibanez",
+            "target": "No, no, hoy no firma nada. Llévesela y, en caso de duda, me llama.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sra-ibanez"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sra-ibanez",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Sra. Ibáñez mówi: „Dobrze. Zwykle finansujemy do osiemdziesięciu procent wartości. Resztę, wkład własny, wnosi pani.”. Co odpowiada Ola?",
+      "answer": "¿Y los gastos? Me han dicho que hay que pagar impuestos y notaría.",
+      "answerMeaning": "A koszty? Mówiono mi, że trzeba zapłacić podatki i notariusza.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "sra-ibanez",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sra-ibanez"
+        }
+      ],
+      "prompt": "Ola mówi: „Tak, poproszę. Wezmę ją i spokojnie przeanalizuję, chyba że muszę dziś coś podpisać.”. Co odpowiada Sra. Ibáñez?",
+      "answer": "No, no, hoy no firma nada. Llévesela y, en caso de duda, me llama.",
+      "answerMeaning": "Nie, nie, dziś nic pani nie podpisuje. Proszę ją wziąć, a w razie wątpliwości proszę do mnie zadzwonić.",
+      "answerBy": "sra-ibanez"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

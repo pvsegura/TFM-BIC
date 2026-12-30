@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-2-biography",
+  "objective": "Piekarnia Nurii kończy sto lat, a Carlos pisze jej historię stylem godnym pomnika. Uczysz się czasów literackich i kronikarskich: imperfecto narrativo (abría sus puertas), condicional i futuro w biografii (sería su mujer) oraz formy -ra w znaczeniu había (la que fuera su casa).",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "vidal",
+      "name": "Vidal",
+      "look": "man-b",
+      "voice": "m3"
+    },
+    {
+      "id": "dona-elvira",
+      "name": "Doña Elvira",
+      "look": "woman-a",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "dona-elvira",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Silencio, por favor. «Un frío 3 de febrero de 1926 abría sus puertas la que fuera la primera panadería del barrio».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Era la segunda. Y en Valencia, frío, frío…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Un momento. ¿«Abría»? ¿No la abrió una sola vez?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Una sola. Es imperfecto narrativo: en lugar de contar el hecho, te sienta delante a mirarlo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Gracias. «Su fundador, Ramón Ferrer, no sabía que aquella misma mañana conocería a la que sería su mujer».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Mi abuela fue a quejarse de que el pan estaba crudo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "dona-elvira",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "dona-elvira",
+            "target": "Eso es muchísimo mejor. Pon eso.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dona-elvira"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Ya llego. «Como dijera el poeta, el pan es el sol de los pobres».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "¿Qué poeta?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Uno. Con «dijera» nadie pregunta.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Entonces, ¿«dijera» aquí no es subjuntivo? ¿Es «había dicho»?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Por la forma sí, por el significado no. Viene del latín, y hoy lo usan los periodistas, los alcaldes y Carlos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "dona-elvira",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Y el final: «Treinta años después, Ramón moriría rico y feliz, rodeado de los suyos».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Murió debiéndole la harina a medio barrio. Pero feliz, sí. Eso déjalo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "dona-elvira",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "nuria"
+        }
+      ],
+      "prompt": "Carlos mówi: „Proszę o ciszę. W mroźny dzień 3 lutego 1926 roku otworzyła swe podwoje niegdyś pierwsza piekarnia w dzielnicy.”. Co odpowiada Nuria?",
+      "answer": "Era la segunda. Y en Valencia, frío, frío…",
+      "answerMeaning": "To była druga. A w Walencji mróz, no wiesz…",
+      "answerBy": "nuria"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "nuria",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "ola",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vidal",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "dona-elvira",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "nuria"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Nuria. Co mówisz?",
+      "answer": "Murió debiéndole la harina a medio barrio. Pero feliz, sí. Eso déjalo.",
+      "answerMeaning": "Umarł, będąc winien połowie dzielnicy za mąkę. Ale szczęśliwy, owszem. To zostaw.",
+      "answerBy": "nuria"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

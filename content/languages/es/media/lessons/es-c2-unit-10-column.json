@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-10-column",
+  "objective": "Nuria chce kupić automat z numerkami, a Ola pisze felieton w obronie kolejki. Pierwsza wersja jest poprawna i martwa. Uczysz się pisać tak, żeby było słychać, kto mówi: „uno se acostumbra”, „mira que…”, „dicho sea de paso”, „cuál no sería mi sorpresa”.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "vidal",
+      "name": "Vidal",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Ola przynosi profesor Vidal felieton do gazetki.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "«La cola constituye un fenómeno social de notable interés». ¿Qué le parece?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Impecable. Pero aquí no hay nadie, Ola. ¿Quién está hablando?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pues… la autora. Quería sonar objetiva.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Eso, en un informe. En una columna pagan por la voz. Bueno, a usted no le pagan.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ni un café, dicho sea de paso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "¡Ahí está! Esa frase es suya. ¿Por qué le importa a usted la cola?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Porque el primer día pregunté «¿quién es el último?» y me contestaron tres personas a la vez.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Mira que yo era tímida. Pues salí de la panadería con el pan, dos recetas y la dirección de un dentista.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "¿Y dónde está eso en su texto?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo quité. Me pareció poco serio.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Ha quitado la columna y ha dejado el andamio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale. Empiezo por el dentista. ¿Y cómo acabo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Volviendo a él. Pero que haya cambiado algo por el camino.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Cambió: la semana pasada contesté yo. «Soy la última. ¿Busca dentista?».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "vidal"
+        }
+      ],
+      "prompt": "Ola mówi: „Kolejka stanowi zjawisko społeczne godne uwagi. Co pani myśli?”. Co odpowiada Vidal?",
+      "answer": "Impecable. Pero aquí no hay nadie, Ola. ¿Quién está hablando?",
+      "answerMeaning": "Bez zarzutu. Tylko że tu nikogo nie ma, Olu. Kto to mówi?",
+      "answerBy": "vidal"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "vidal",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Vidal mówi: „Wracając do niego. Ale tak, żeby po drodze coś się zmieniło.”. Co odpowiada Ola?",
+      "answer": "Cambió: la semana pasada contesté yo. «Soy la última. ¿Busca dentista?».",
+      "answerMeaning": "Zmieniło się: w zeszłym tygodniu to ja odpowiedziałam. „Ja jestem ostatnia. Szuka pan dentysty?”",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

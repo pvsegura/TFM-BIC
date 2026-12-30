@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-4-norm",
+  "objective": "Profesora Vidal wchodzi do piekarni z czerwonym długopisem i czyta nową kartę. Uczysz się odróżniać błąd od regionalizmu i potoczności: pienso de que, habían muchos, me sabe mal, le vi, detrás mío. I pisać brunch tak, jak zaleca norma.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "vidal",
+      "name": "Vidal",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Pablo zaprojektował dla piekarni Nurii nową kartę, a profesora Vidal wpadła po chleb. Długopis miała przy sobie.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Nuria, ¿me permite? «Pensamos de que el desayuno es sagrado». Ese «de» sobra.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Sonaba más serio con «de».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Exacto, joven. Así nacen casi todos los errores: queriendo sonar serio.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Pues a mí me sabe mal que le corrija usted el cartel, con lo bonito que le ha quedado.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "«Me sabe mal». ¿Ve? Eso no se lo corrijo: viene del valenciano y aquí lo dice todo el mundo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Y cómo sé yo qué es un error y qué es de aquí?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Pregúntese quién lo dice, dónde y para qué. Y luego, solo luego, abra el diccionario.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vidal"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Ayer habían veinte personas en la cola y nadie se quejó del cartel.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Había, Amparo. Había veinte personas. Aunque fueran doscientas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "¿Eso también es de aquí?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Es de medio mundo. Pero por escrito no se lo perdono ni a mi hermana.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Y «brunch»? Mi abuelo no sabría ni pronunciarlo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Podemos poner «almuerzo tardío con aguacate».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pablo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vidal",
+            "target": "Póngalo en cursiva y cóbrelo aparte. El aguacate, digo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pablo"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Pablo. Co mówisz?",
+      "answer": "Sonaba más serio con «de».",
+      "answerMeaning": "Z „de” brzmiało poważniej.",
+      "answerBy": "pablo"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "vidal",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "nuria",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "vidal"
+        }
+      ],
+      "prompt": "Pablo mówi: „Możemy napisać późne drugie śniadanie z awokado.”. Co odpowiada Vidal?",
+      "answer": "Póngalo en cursiva y cóbrelo aparte. El aguacate, digo.",
+      "answerMeaning": "Proszę dać kursywą i policzyć osobno. Awokado, rzecz jasna.",
+      "answerBy": "vidal"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

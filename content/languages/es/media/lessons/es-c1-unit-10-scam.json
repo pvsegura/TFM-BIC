@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c1-unit-10-scam",
+  "objective": "Carlos dostaje wiadomość od „syna”, który siedzi obok niego. Uczysz się mówić o kimkolwiek i czymkolwiek: quien reciba, todo aquel que, sea cual sea, cualquier i cualquiera, el que llama albo el que llame — i ostrzegać innych przed oszustwem.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "look": "man-b",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Grudzień, niedzielny obiad u Carlosa i Rosy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "«Hola, papá. Se me ha roto el móvil. Este es mi número nuevo. ¿Me puedes hacer un favor urgente?».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Pablo, ¿se te ha roto el móvil?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Lo tengo en la mano, mamá. Y papá está a medio metro.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Entonces, ¿quién es este hijo que me pide novecientos euros?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Es una estafa muy conocida. Quien conteste y pague no vuelve a ver el dinero.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Sea quien sea, escribe con más educación que mi hijo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pablo",
+            "target": "¡Oye! Papá, pregúntale algo que solo sepa yo.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pablo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Ya está: «Hijo, ¿cómo se llamaba el pez que tiraste por el váter?».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "rosa",
+            "target": "¿Qué pez? ¡Me dijisteis que se había escapado!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "No le contestes más. Bloquéalo y avisa a cualquiera que tenga hijos.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Espera, ha respondido: «No me acuerdo, papá, estoy muy nervioso».",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Se llamaba Ronaldo. Eso no lo olvida ningún hijo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "rosa",
+            "target": "Bloqueado. Y ahora, los dos, me vais a contar lo del pez, sea cual sea la versión oficial.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "rosa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pablo",
+            "target": "Papá, ¿me prestas novecientos euros para un abogado?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "rosa"
+        }
+      ],
+      "prompt": "Carlos mówi: „Cześć, tato. Zepsuł mi się telefon. To mój nowy numer. Możesz mi zrobić pilną przysługę?.”. Co odpowiada Rosa?",
+      "answer": "Pablo, ¿se te ha roto el móvil?",
+      "answerMeaning": "Pablo, zepsuł ci się telefon?",
+      "answerBy": "rosa"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "carlos",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "rosa",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "pablo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pablo"
+        }
+      ],
+      "prompt": "Rosa mówi: „Zablokowany. A teraz obaj opowiecie mi o rybce, jakakolwiek jest wersja oficjalna.”. Co odpowiada Pablo?",
+      "answer": "Papá, ¿me prestas novecientos euros para un abogado?",
+      "answerMeaning": "Tato, pożyczysz mi dziewięćset euro na adwokata?",
+      "answerBy": "pablo"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

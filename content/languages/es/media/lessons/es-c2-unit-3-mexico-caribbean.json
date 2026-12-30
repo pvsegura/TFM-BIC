@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-3-mexico-caribbean",
+  "objective": "Klientka z Meksyku obiecuje plik „ahorita”, a biuro otwiera „hasta las once”. Ola czeka. Uczysz się rozumieć meksykańską uprzejmość (¿mande?, fíjese que…), zdradliwe hasta bez przeczenia, elastyczny czas ahorita i karaibskie ¿qué tú quieres?",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "lupe",
+      "name": "Lupe",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "yoel",
+      "name": "Yoel",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lupe",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Agencja Oli dostała zlecenie od Lupe, właścicielki sieci kawiarni w Meksyku. Wideorozmowa toczy się w piekarni Nurii, gdzie za ladą pomaga od niedawna Yoel z Hawany.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Hola, Lupe. ¿Nos has podido mandar el logo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lupe",
+            "target": "¿Mande? Ay, el logo, sí, cómo no. Ahorita se lo mando.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Perfecto. Espero en línea.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Mi amor, siéntate. En Cuba, si te dicen «ahorita», te da tiempo a merendar.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "yoel"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "¿Y tú qué quieres tomar, Ola?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Eso, ¿qué tú quieres? Tengo café, té y paciencia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lupe",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lupe",
+            "target": "Fíjese que la licenciada que tiene el archivo no ha llegado. La oficina abre hasta las once.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lupe"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Hasta las once? Entonces, ¡que corra, que cierran!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "No, chica. Allá quiere decir que no abre hasta las once.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Pero si ha dicho justo lo contrario…",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lupe",
+            "target": "¿Le encargo que me espere tantito? No sea malita. Yo le aviso.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Qué educación. A mí me dices «espera» y me quedo tan ancho.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lupe",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ola",
+            "target": "Vale, resumen: el logo llegará ahorita, la oficina abre hasta las once y yo no entiendo mi propio idioma. Bueno, el vuestro.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "El de todos, mi amor. Quinientos millones, y cada uno con su reloj.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lupe",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lupe"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Lupe. Co mówisz?",
+      "answer": "¿Mande? Ay, el logo, sí, cómo no. Ahorita se lo mando.",
+      "answerMeaning": "Słucham? Ach, logo, oczywiście. Zaraz wam wyślę.",
+      "answerBy": "lupe"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lupe",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "carlos",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "yoel"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Yoel. Co mówisz?",
+      "answer": "El de todos, mi amor. Quinientos millones, y cada uno con su reloj.",
+      "answerMeaning": "Wspólnego, kochana. Pięćset milionów ludzi, a każdy ma własny zegarek.",
+      "answerBy": "yoel"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

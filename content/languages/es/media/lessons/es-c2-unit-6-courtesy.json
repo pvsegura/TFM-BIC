@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-6-courtesy",
+  "objective": "Zmarł kuzyn Amparo. W domu pogrzebowym Ola boi się, że powie coś nie tak, a Vicente nie boi się wcale. Uczysz się składać kondolencje, rozpoznawać grzeczność, która mrozi, odpowiadać na nietakt i rozumieć, kiedy milczenie jest najlepszym zdaniem.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "amparo",
+      "name": "Amparo",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "vicente",
+      "name": "Vicente",
+      "look": "man-b",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vicente",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Carlos, ¿qué se dice? He leído «le acompaño en el sentimiento», pero suena a novela.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ola"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Se dice, se dice. Pero a Amparo la conoces. «Lo siento mucho», un abrazo y te callas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Lo siento mucho, Amparo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Gracias, hija. Siéntate aquí a mi lado. No hace falta que digas nada.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "¡Amparo! Bueno, a ver, noventa y cuatro años. Tampoco es que sea una sorpresa, ¿eh?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "No. Una sorpresa ha sido verte a ti.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vicente",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "vicente",
+            "target": "Con todo el respeto, ¿el piso de la playa a quién se lo ha dejado?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "vicente"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Perdone usted, caballero, ¿y a usted quién le ha dado vela en este entierro?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "Mujer, que me conoces de toda la vida. ¿Por qué me hablas de usted?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Vicente, ¿serías tan amable de acompañarme a ver si llueve?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "carlos"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "vicente",
+            "target": "Pero si estamos en un sótano.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "carlos",
+            "target": "Precisamente. Tardaremos.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vicente",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "amparo",
+            "target": "Eusebio lo habría tirado por las escaleras. Con mucha educación, eso sí.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "amparo"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "¿Cómo era? Si le apetece contármelo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vicente",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "carlos"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Carlos. Co mówisz?",
+      "answer": "Se dice, se dice. Pero a Amparo la conoces. «Lo siento mucho», un abrazo y te callas.",
+      "answerMeaning": "Mówi się, mówi. Ale Amparo znasz. „Bardzo mi przykro”, uścisk i milczysz.",
+      "answerBy": "carlos"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ola",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "carlos",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "amparo",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "vicente",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Teraz ty jesteś Ola. Co mówisz?",
+      "answer": "¿Cómo era? Si le apetece contármelo.",
+      "answerMeaning": "Jaki był? Jeśli ma pani ochotę mi opowiedzieć.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}

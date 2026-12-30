@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "es-c2-unit-7-speech",
+  "objective": "Miasto nagradza stuletnią piekarnię, a Nuria napisała przemówienie na czterdzieści minut. Uczysz się budować mowę z czterech części, otwierać ją i zamykać, używać uroczystego subjuntivo (sirvan estas palabras, vaya por delante) i pisać dla ucha, a nie dla oka.",
+  "narrator": "ania",
+  "cast": [
+    {
+      "id": "nuria",
+      "name": "Nuria",
+      "look": "woman-d",
+      "voice": "f2"
+    },
+    {
+      "id": "yoel",
+      "name": "Yoel",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "javier",
+      "name": "Javier",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "look": "woman-e",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Piekarnia Ferrer kończy sto lat i dostaje nagrodę miasta. Nuria ma mówić trzy minuty przed pełną salą. Próba odbywa się wśród worków z mąką: słuchają Ola, Yoel i Javier.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Posłuchaj rozmowy."
+          }
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "«Excelentísimas autoridades, es para mí un honor, un orgullo y una satisfacción…» ¿Qué tal?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "Mi amor, a la tercera palabra ya estaba yo pensando en el almuerzo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "Eso lo dicen todos. ¿Cuántas páginas llevas?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Catorce. He resumido mucho la Guerra Civil.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Tienes tres minutos, Nuria. ¿Qué quieres que recuerden al salir?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "Pues… que en cien años no hemos cerrado ni un solo día sin avisar.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "javier",
+            "target": "Ahí lo tienes. Todo lo que no lleve a esa frase, fuera.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "javier"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Y la harina de 1947? Son cuatro páginas preciosas.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Una frase. Corta. Y luego te callas un segundo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "nuria",
+            "target": "¿Me callo? ¿En mi propio discurso?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "javier",
+            "target": "El silencio es lo único que el público no puede leer en el móvil.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "yoel",
+            "target": "¿Y si empieza con lo de la abuela? «Esto está crudo».",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "nuria",
+            "target": "«La primera clienta de esta casa devolvió el pan. Mi abuelo se casó con ella».",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "nuria"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ola",
+            "target": "Ya está. Ahora no miran el móvil. Te miran a ti.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "yoel"
+        }
+      ],
+      "prompt": "Nuria mówi: „Ekscelencje, jest to dla mnie zaszczyt, duma i satysfakcja… I jak?”. Co odpowiada Yoel?",
+      "answer": "Mi amor, a la tercera palabra ya estaba yo pensando en el almuerzo.",
+      "answerMeaning": "Kochana, przy trzecim słowie myślałem już o obiedzie.",
+      "answerBy": "yoel"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "nuria",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "yoel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "javier",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "ola",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "ola"
+        }
+      ],
+      "prompt": "Nuria mówi: „Pierwsza klientka tej piekarni oddała chleb. Mój dziadek się z nią ożenił.”. Co odpowiada Ola?",
+      "answer": "Ya está. Ahora no miran el móvil. Te miran a ti.",
+      "answerMeaning": "I gotowe. Teraz nie patrzą w telefon. Patrzą na ciebie.",
+      "answerBy": "ola"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Twoja kolej",
+      "body": "Przećwicz te zdania w zadaniach pod filmem.",
+      "say": "Teraz twoja kolej: przećwicz te zdania w zadaniach pod filmem."
+    }
+  ]
+}
