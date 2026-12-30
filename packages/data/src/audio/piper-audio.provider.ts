@@ -73,7 +73,7 @@ const SAFE_PATH = /^[A-Za-z]:[\\/][^'"`$]*$/;
 const TIMEOUT_MS = 120_000;
 
 /** C:\x\y → /mnt/c/x/y, so WSL reads and writes where Windows does. */
-function toWsl(windowsPath: string): string {
+export function toWsl(windowsPath: string): string {
   const [drive, ...rest] = windowsPath.split(":");
   return `/mnt/${(drive ?? "c").toLowerCase()}${rest.join(":").replace(/\\/g, "/")}`;
 }

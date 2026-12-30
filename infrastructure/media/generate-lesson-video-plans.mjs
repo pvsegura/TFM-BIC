@@ -168,7 +168,11 @@ const slug = (s) =>
 const hash = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const words = (s) => s.toLowerCase().split(/[^\p{L}]+/u);
 
+/** Where the dialogue happens, read lesson by lesson; the guess below is only for lessons not listed. */
+const PLACES = JSON.parse(readFileSync(new URL("./lesson-places.json", import.meta.url), "utf8"));
+
 function environmentOf(lesson) {
+  if (PLACES[lesson.id]) return PLACES[lesson.id];
   const intro = lesson.blocks.find((b) => b.type === "explanation")?.text ?? "";
   for (const text of [lesson.title, intro]) {
     const t = text.toLowerCase();

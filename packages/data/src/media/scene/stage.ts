@@ -2,7 +2,7 @@ import type { TimedLine } from "@verbysia/application";
 import type { Stage, VideoScript } from "@verbysia/domain";
 
 import { actorTransform, type ActorState, type SceneTimeline } from "./actions.js";
-import { MOUTH, characterMetrics, characterSvg } from "./characters.js";
+import { MOUTH, characterMetrics, characterSvg, lookFor } from "./characters.js";
 import { environmentSvg, FLOOR_Y } from "./environments.js";
 import { escapeHtml, HEIGHT, n, scopeIds, WIDTH } from "./markup.js";
 import { countedProp, propSvg } from "./props.js";
@@ -30,14 +30,15 @@ export function stageMarkup(
     .map((a) => {
       const member = script.cast.find((c) => c.id === a.id);
       if (!member) throw new Error(`Actor "${a.id}" is not in the cast.`);
-      const m = characterMetrics(member.look);
+      const look = lookFor(member);
+      const m = characterMetrics(look);
       const dir: 1 | -1 = a.facing === "right" ? 1 : -1;
       // Someone facing right walks in from the left, and vice versa.
       const x = a.offstage ? (a.facing === "right" ? -160 : WIDTH + 160) : a.x;
-      const st: ActorState = { x, dir, scale: m.scale, look: member.look };
+      const st: ActorState = { x, dir, scale: m.scale, look };
       states.set(a.id, st);
       return `<ellipse id="${prefix}-a-${a.id}-hl" cx="${n(a.x)}" cy="${n(FLOOR_Y - m.headTop / 2)}" rx="${n(80 * m.scale)}" ry="${n(m.headTop / 2 + 20)}" fill="#e2559b" fill-opacity="0.12" stroke="#e2559b" stroke-width="5" opacity="0"/>
-        <g id="${prefix}-a-${a.id}" transform="${actorTransform(st)}"><g id="${prefix}-a-${a.id}-flip" transform="scale(${String(dir)} 1)">${characterSvg(`${prefix}-a-${a.id}`, member.look)}</g></g>
+        <g id="${prefix}-a-${a.id}" transform="${actorTransform(st)}"><g id="${prefix}-a-${a.id}-flip" transform="scale(${String(dir)} 1)">${characterSvg(`${prefix}-a-${a.id}`, look)}</g></g>
         <g id="${prefix}-z-${a.id}" opacity="0" transform="translate(${n(a.x + 40)} ${n(FLOOR_Y - m.headTop - 10)})"><g class="zz">${propSvg("sleep-z")}</g></g>`;
     })
     .join("");

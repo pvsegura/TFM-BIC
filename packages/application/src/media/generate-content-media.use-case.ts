@@ -102,6 +102,7 @@ export class GenerateContentMediaUseCase {
   constructor(private readonly deps: GenerateContentMediaDependencies) {}
 
   sourceHashOf(script: VideoScript): string {
+    const extra = this.deps.renderer.extraSource?.(script);
     return this.deps.hash(
       JSON.stringify({
         script,
@@ -110,6 +111,7 @@ export class GenerateContentMediaUseCase {
           .sort()
           .map((voice) => this.deps.narration.fingerprint(voice)),
         renderer: this.deps.renderer.version,
+        ...(extra ? { extra } : {}),
       }),
     );
   }

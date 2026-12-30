@@ -106,11 +106,22 @@ export class StoredNarrationSynthesizer implements NarrationSynthesizer {
     await rename(`${this.indexFile}.tmp`, this.indexFile);
   }
 
+  private keyOf(request: NarrationRequest, text: string): string {
+    const identity = [this.fingerprint(request.narratorId), request.language, text];
+    return sha(JSON.stringify(identity)).slice(0, 16);
+  }
+
+  /** Whether this exact line already has a clip (so speaking it again would cost nothing). */
+  async has(request: NarrationRequest): Promise<boolean> {
+    const text = request.text.replace(/\s+/g, " ").trim();
+    return this.keyOf(request, text) in (await this.loadIndex());
+  }
+
   async synthesize(request: NarrationRequest): Promise<NarrationClip> {
     const text = request.text.replace(/\s+/g, " ").trim();
     if (text.length === 0) throw new Error("Empty narration line.");
     const fingerprint = this.fingerprint(request.narratorId);
-    const key = sha(JSON.stringify([fingerprint, request.language, text])).slice(0, 16);
+    const key = this.keyOf(request, text);
     const index = await this.loadIndex();
 
     const existing = index[key];

@@ -3,7 +3,7 @@ import type { Stage, VideoScript } from "@verbysia/domain";
 
 import { SceneTimeline } from "./actions.js";
 import { environmentSvg } from "./environments.js";
-import { escapeHtml, HEIGHT, n, q, scopeIds, WIDTH } from "./markup.js";
+import { escapeHtml, HEIGHT, n, oneFullStop, q, scopeIds, WIDTH } from "./markup.js";
 import { contrastScene, focusScene, retrievalScene, situationScene } from "./scenes.js";
 import { STYLE } from "./styles.js";
 
@@ -136,6 +136,8 @@ export function buildWebVtt(cues: { start: number; end: number; text: string }[]
   };
   const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   return `WEBVTT\n\n${cues
-    .map((c, i) => `${String(i + 1)}\n${ts(c.start)} --> ${ts(c.end)}\n${esc(c.text)}\n`)
+    .map(
+      (c, i) => `${String(i + 1)}\n${ts(c.start)} --> ${ts(c.end)}\n${esc(oneFullStop(c.text))}\n`,
+    )
     .join("\n")}`;
 }

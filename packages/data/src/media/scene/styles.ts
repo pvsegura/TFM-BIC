@@ -11,7 +11,7 @@ body{margin:0;background:#efe9fb}
 #level{position:absolute;left:28px;top:22px;z-index:20;font-weight:800;font-size:21px;letter-spacing:0.06em;color:#ffffff;background:linear-gradient(135deg,#7c4dd6,#b24fc7);border-radius:14px;padding:5px 14px;box-shadow:0 6px 16px rgba(60,20,120,0.3)}
 #progress{position:absolute;left:0;bottom:0;height:6px;width:1280px;background:linear-gradient(90deg,#ff8a5b,#e2559b,#7c4dd6);transform-origin:0 50%;z-index:20}
 .overlay-title{position:absolute;left:112px;top:24px;font-size:23px;font-weight:700;color:#3b2566;background:rgba(255,255,255,0.88);border-radius:14px;padding:6px 16px;opacity:0;box-shadow:0 6px 16px rgba(60,20,120,0.18)}
-.phrase-card{position:absolute;transform:translateX(-50%);min-width:180px;max-width:440px;background:#ffffff;border:3px solid #5b3da0;border-radius:22px;padding:12px 24px;text-align:center;opacity:0;box-shadow:0 10px 24px rgba(60,20,120,0.25),0 4px 0 rgba(91,61,160,0.25)}
+.phrase-card{position:absolute;transform:translateX(-50%);min-width:180px;max-width:640px;background:#ffffff;border:3px solid #5b3da0;border-radius:22px;padding:12px 24px;text-align:center;opacity:0;box-shadow:0 10px 24px rgba(60,20,120,0.25),0 4px 0 rgba(91,61,160,0.25)}
 .phrase-card::after{content:"";position:absolute;left:50%;bottom:-14px;margin-left:-12px;border:12px solid transparent;border-top-color:#5b3da0;border-bottom:0}
 .phrase-card{width:max-content}.phrase-card .said{display:block;font-size:40px;font-weight:800;line-height:1.1;white-space:nowrap;color:#2a1d3d}
 .phrase-card.long{max-width:640px}.phrase-card.long .said{white-space:normal;font-size:32px}

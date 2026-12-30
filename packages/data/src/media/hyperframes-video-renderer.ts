@@ -12,7 +12,8 @@ import {
 import type { VideoScript } from "@verbysia/domain";
 
 import { HyperframesCli } from "./hyperframes-cli.js";
-import { extractPoster, fastStart, type FfmpegTools } from "./ffmpeg.js";
+import { extractPoster, fastStart, joinVideos, type FfmpegTools } from "./ffmpeg.js";
+import { findOpeningClip, withOpeningCues } from "./opening-clip.js";
 import {
   HEIGHT,
   TEMPLATE_VERSION,
@@ -27,12 +28,22 @@ export const HYPERFRAMES_VERSION: string = (
   require("hyperframes/package.json") as { version: string }
 ).version;
 
+/** "www.verbysia.com" in the top right corner (asked for by the owner on 2026-12-24). */
+const WATERMARK = path.resolve(
+  import.meta.dirname,
+  "../../../../infrastructure/media/watermark.png",
+);
+
 export interface HyperframesVideoRendererOptions {
   /** The committed media root (content/media). Clips are read from it; outputs are written to it. */
   mediaRoot: string;
   /** Scratch folder for render projects (git-ignored). */
   buildRoot: string;
   ffmpeg: FfmpegTools;
+  /** Finished 3D opening clips (`<content id>.mp4` + `.json`); a lesson without one starts in 2D. */
+  openingClipsRoot?: string;
+  /** Transparent 1280×720 picture laid over lesson videos that open with a 3D clip. */
+  watermark?: string;
   localeOf: (language: string) => string;
   /** Verified `render` flags; defaults suit short flat-graphics lesson videos. */
   renderArgs?: readonly string[];
@@ -66,8 +77,17 @@ export class HyperframesVideoRenderer implements EducationalVideoRenderer {
         args: [require.resolve("hyperframes/bin/hyperframes.mjs")],
       },
       renderArgs: options.renderArgs ?? DEFAULT_RENDER_ARGS,
-      timeoutMs: options.timeoutMs ?? 20 * 60 * 1000,
+      timeoutMs: options.timeoutMs ?? 60 * 60 * 1000,
     });
+  }
+
+  private openingClip(script: VideoScript) {
+    const root = this.options.openingClipsRoot;
+    return root ? findOpeningClip(root, script.content.id) : undefined;
+  }
+
+  extraSource(script: VideoScript): string | undefined {
+    return this.openingClip(script)?.hash;
   }
 
   /** Writes the render project (composition, font, GSAP, clips) and returns its folder — no render. */
@@ -113,7 +133,13 @@ export class HyperframesVideoRenderer implements EducationalVideoRenderer {
   }): Promise<RenderedVideo> {
     const { script, timeline } = input;
     const project = await this.writeProject(script, timeline);
-    const rendered = await this.cli.render(project);
+    const main = await this.cli.render(project);
+    const opening = this.openingClip(script);
+    const rendered = opening ? path.join(project, "with-opening.mp4") : main;
+    if (opening) {
+      const watermark = this.options.watermark ?? WATERMARK;
+      await joinVideos(this.options.ffmpeg, { intro: opening.file, main, watermark }, rendered);
+    }
 
     const bytes = await readFile(rendered);
     const hash = createHash("sha256").update(bytes).digest("hex").slice(0, 12);
@@ -131,21 +157,30 @@ export class HyperframesVideoRenderer implements EducationalVideoRenderer {
 
     // Poster: the first moment the main subject is fully on screen (second scene), else 1.5 s in.
     const second = timeline.scenes[1];
-    const posterAt = second ? second.start + Math.min(2.5, second.duration / 2) : 1.5;
+    const posterAt = opening
+      ? (opening.cues[0]?.start ?? 1) + 0.8
+      : second
+        ? second.start + Math.min(2.5, second.duration / 2)
+        : 1.5;
     await extractPoster(
       this.options.ffmpeg,
       path.join(outDir, videoName),
       posterAt,
       path.join(outDir, posterName),
     );
-    await writeFile(path.join(outDir, captionsName), buildWebVtt(captionCues(timeline)), "utf8");
+    await writeFile(
+      path.join(outDir, captionsName),
+      buildWebVtt(withOpeningCues(opening, captionCues(timeline))),
+      "utf8",
+    );
 
     const rel = (name: string) => `${input.outputDir}/${name}`.replaceAll("\\", "/");
     return {
       videoPath: rel(videoName),
       posterPath: rel(posterName),
       captionsPath: rel(captionsName),
-      durationSeconds: timeline.durationSeconds,
+      durationSeconds:
+        Math.round((timeline.durationSeconds + (opening?.durationSeconds ?? 0)) * 1000) / 1000,
       width: WIDTH,
       height: HEIGHT,
     };

@@ -10,6 +10,11 @@ const ESCAPES: Record<string, string> = {
   '"': "&quot;",
   "'": "&#39;",
 };
+/** A quoted sentence inside another keeps only the outer full stop: „Zasnął.”. → „Zasnął”. */
+export function oneFullStop(text: string): string {
+  return text.replace(/(?<!\.)\.([”»])\./g, "$1.");
+}
+
 export function escapeHtml(text: string): string {
   return text.replace(/[&<>"']/g, (c) => ESCAPES[c] ?? c);
 }

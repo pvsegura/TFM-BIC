@@ -126,6 +126,17 @@ export const LOOKS: Record<string, Look> = {
     shortSleeves: true,
     height: 1.02,
   },
+  "barista-f": {
+    skin: "#d9a07b",
+    hair: "#2a1f1a",
+    hairStyle: "bun",
+    top: "#f2efe9",
+    bottom: "#2b2f3a",
+    shoes: "#2a2320",
+    apron: "#5b4bb7",
+    shortSleeves: true,
+    height: 0.96,
+  },
   shopkeeper: {
     skin: "#f0c3a0",
     hair: "#7a4b2a",
@@ -135,6 +146,16 @@ export const LOOKS: Record<string, Look> = {
     shoes: "#2a2320",
     apron: "#e0703d",
     height: 0.96,
+  },
+  "shopkeeper-m": {
+    skin: "#f0c3a0",
+    hair: "#7a4b2a",
+    hairStyle: "short",
+    top: "#f4eee6",
+    bottom: "#3a3f58",
+    shoes: "#2a2320",
+    apron: "#e0703d",
+    height: 1.02,
   },
   "girl-a": {
     skin: "#f1c7a5",
@@ -158,6 +179,16 @@ export const LOOKS: Record<string, Look> = {
     height: 0.72,
   },
 };
+
+/**
+ * The look a cast member is drawn with. "barista" is drawn as a man and "shopkeeper" as a woman; when
+ * the member speaks with a voice of the other sex ("f1", "m2"), the matching variant is used.
+ */
+export function lookFor(member: { look: string; voice?: string | undefined }): string {
+  if (member.look === "barista" && /^f\d$/.test(member.voice ?? "")) return "barista-f";
+  if (member.look === "shopkeeper" && /^m\d$/.test(member.voice ?? "")) return "shopkeeper-m";
+  return member.look;
+}
 
 const INK = "#2a1d3d";
 

@@ -15,7 +15,8 @@ import { createLanguageId, narrationOf, voiceOf, type LanguageId } from "@verbys
 
 import { SystemClock } from "../clock/system-clock.js";
 import { GeminiAudioProvider } from "../audio/gemini-audio.provider.js";
-import { PiperAudioProvider } from "../audio/piper-audio.provider.js";
+import { PiperAudioProvider, wslPiperRun } from "../audio/piper-audio.provider.js";
+import { cachedPiperRun, piperBatch, type PiperLine } from "../audio/piper-batch.js";
 import { DEFAULT_CONTENT_ROOT } from "../content/content-root.js";
 import { loadContentRepositories } from "../content/load-content-repositories.js";
 import { FileMediaManifestRepository } from "./file-media-manifest.repository.js";
@@ -33,6 +34,7 @@ import { StoredNarrationSynthesizer, type NarrationMode } from "./stored-narrati
  *   doctor     check FFmpeg, Hyperframes, the media plan and whether GEMINI_API_KEY is configured
  *   plan       list targets and what generating them would cost in provider calls
  *   audition   one short English and target-language clip per narrator (not published)
+ *   voices     speak every missing Piper line of the targets in one go (local, no provider call)
  *   generate   synthesize, render and publish; skips up-to-date targets
  *
  * The Gemini key is read from the environment, or from the git-ignored `.env.media.local` at the
@@ -42,6 +44,8 @@ import { StoredNarrationSynthesizer, type NarrationMode } from "./stored-narrati
 const REPO_ROOT = path.resolve(DEFAULT_CONTENT_ROOT, "..");
 const ENV_FILE = path.join(REPO_ROOT, ".env.media.local");
 const BUILD_ROOT = path.join(REPO_ROOT, ".media-build");
+const OPENING_CLIPS = path.join(BUILD_ROOT, "clips3d", "out");
+const PIPER_CACHE = path.join(BUILD_ROOT, "piper-cache");
 const DEFAULT_MODEL = "gemini-3.8-flash-tts";
 /** Hard ceilings a flag cannot exceed: a typo must not become hundreds of paid calls. */
 const MAX_LIMIT = 40;
@@ -190,7 +194,10 @@ async function main() {
               const narrator = plan.narrators.get(narratorId);
               if (!narrator) throw new Error(`Unknown narrator ${narratorId}`);
               if (narrator.tts.provider === "piper") {
-                provider = new PiperAudioProvider({ voices: narrator.tts.voices });
+                provider = new PiperAudioProvider({
+                  voices: narrator.tts.voices,
+                  run: cachedPiperRun(PIPER_CACHE, wslPiperRun),
+                });
                 providers.set(narratorId, provider);
                 return provider;
               }
@@ -244,6 +251,7 @@ async function main() {
     plan: planCommand,
     audition,
     compose,
+    voices,
     generate,
   };
   const run = commands[command];
@@ -252,7 +260,7 @@ async function main() {
     return;
   }
   out(
-    "Usage: media <doctor|plan|audition|generate> [--lessons|--vocabulary|--grammar|--only type:id,...] [--category id] [--priority 1-3] [--limit n] [--max-calls n] [--force] [--draft]",
+    "Usage: media <doctor|plan|audition|compose|voices|generate> [--lessons|--vocabulary|--grammar|--only type:id,...] [--category id] [--priority 1-3] [--limit n] [--max-calls n] [--force] [--draft]",
   );
   process.exitCode = command === "help" ? 0 : 2;
 }
@@ -380,6 +388,7 @@ async function compose(ctx: PipelineContext): Promise<void> {
   const renderer = new HyperframesVideoRenderer({
     mediaRoot,
     buildRoot: path.join(BUILD_ROOT, "projects"),
+    openingClipsRoot: OPENING_CLIPS,
     ffmpeg: tools,
     localeOf,
   });
@@ -406,6 +415,38 @@ async function compose(ctx: PipelineContext): Promise<void> {
       );
   }
   out(`Provider calls: ${String(synth.providerCalls)}`);
+}
+
+async function voices(ctx: PipelineContext): Promise<void> {
+  const { repos, plan, filter, synthesizer } = ctx;
+  const { targets, blocked } = await planMediaTargets(repos, plan, filter);
+  for (const b of blocked) out(`${b.key.padEnd(34)} BLOCKED — ${b.reason}`);
+  const synth = synthesizer(undefined);
+  const spoken = targets.flatMap((t) =>
+    isAudioTarget(t)
+      ? t.clips.map((c) => ({ narratorId: t.voice, language: c.language, text: c.text }))
+      : narrationOf(t.script).map((line) => ({
+          narratorId: voiceOf(t.script, line),
+          language: line.language,
+          text: line.text,
+        })),
+  );
+  const lines: PiperLine[] = [];
+  const requests: typeof spoken = [];
+  for (const line of spoken) {
+    const tts = plan.narrators.get(line.narratorId)?.tts;
+    const voice = tts?.provider === "piper" ? tts.voices[line.language] : undefined;
+    if (!voice || (await synth.has(line))) continue;
+    const { model, speaker = 0, lengthScale = 1 } = voice;
+    lines.push({ model, speaker, lengthScale, text: line.text });
+    requests.push(line);
+  }
+  out(`${String(targets.length)} targets, ${String(lines.length)} lines without a clip`);
+  await piperBatch(lines, PIPER_CACHE, (label, count) => {
+    out(`  ${label}: ${String(count)} lines`);
+  });
+  for (const request of requests) await synth.synthesize(request);
+  out(`Clips stored: ${String(requests.length)}`);
 }
 
 async function generate(ctx: PipelineContext): Promise<void> {
@@ -481,6 +522,7 @@ function useCaseFor(
   const renderer = new HyperframesVideoRenderer({
     mediaRoot,
     buildRoot: path.join(BUILD_ROOT, "projects"),
+    openingClipsRoot: OPENING_CLIPS,
     ffmpeg: tools,
     localeOf,
   });

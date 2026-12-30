@@ -22,6 +22,20 @@ export const FRAMING = {
 } as const;
 
 /**
+ * Silence a learner gets around an answer, in seconds: to think and say it, then to repeat it. Both
+ * grow with the sentence — a learner needs about 1.7 times what the voice takes (~14 letters/s).
+ */
+export function recallPauses(answer: string, thinkingSeconds: number) {
+  const saying = (answer.length / 14) * 1.7;
+  const between = (min: number, value: number, max: number) =>
+    Math.round(Math.min(max, Math.max(min, value)) * 10) / 10;
+  return {
+    think: between(6, thinkingSeconds + saying, 15),
+    repeat: between(3.5, 1 + saying, 11),
+  };
+}
+
+/**
  * The language a script may speak in the target language: everything the course content itself
  * contains for that language — lesson examples and dialogue lines, vocabulary lemmas, plurals and
  * examples, phonetic example words — each with its meaning from the content.
@@ -287,6 +301,7 @@ export function buildLessonVideoScript(input: LessonScriptInput): VideoScript {
           );
         }
         const meaning = scene.answerMeaning ?? fullMeaning;
+        const pause = recallPauses(scene.answer, pedagogy.retrievalPauseSeconds);
         return {
           kind: "retrieval",
           segment: scene.segment,
@@ -295,9 +310,13 @@ export function buildLessonVideoScript(input: LessonScriptInput): VideoScript {
           ...(by ? { answerBy: by } : {}),
           answer: { text: scene.answer, ...(meaning ? { meaning } : {}) },
           narration: [
-            { text: scene.prompt, language: en, pauseAfter: pedagogy.retrievalPauseSeconds },
+            { text: scene.prompt, language: en, pauseAfter: pause.think },
             { ...answer, pauseAfter: 0.8 },
-            { text: input.framing?.selfCheck ?? FRAMING.selfCheck, language: en, pauseAfter: 1.8 },
+            {
+              text: input.framing?.selfCheck ?? FRAMING.selfCheck,
+              language: en,
+              pauseAfter: pause.repeat,
+            },
             { ...answer, pauseAfter: 0.6 },
           ],
         };

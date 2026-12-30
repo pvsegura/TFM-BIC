@@ -59,6 +59,11 @@ export interface RenderedVideo {
 export interface EducationalVideoRenderer {
   /** Identifies the renderer and its template version; part of every video's source hash. */
   readonly version: string;
+  /**
+   * What this one video is made from besides its script (e.g. its 3D opening clip); part of its
+   * source hash. Undefined when there is nothing extra.
+   */
+  extraSource?(script: VideoScript): string | undefined;
   render(input: {
     script: VideoScript;
     timeline: VideoTimeline;

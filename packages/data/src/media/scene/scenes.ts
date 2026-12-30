@@ -4,7 +4,7 @@ import type { VideoScene, VideoScript } from "@verbysia/domain";
 import { emitAction, type ActorState, type SceneTimeline } from "./actions.js";
 import { characterMetrics } from "./characters.js";
 import { FLOOR_Y } from "./environments.js";
-import { escapeHtml, n, WIDTH } from "./markup.js";
+import { escapeHtml, n, oneFullStop, WIDTH } from "./markup.js";
 import { liveliness, stageMarkup } from "./stage.js";
 
 /** Phrases longer than this wrap onto two lines in a wider card (B2+ sentences). Shorter ones
@@ -25,7 +25,8 @@ function cardPosition(states: Map<string, ActorState>, speaker: string | undefin
   const st = speaker ? states.get(speaker) : undefined;
   if (!st) return { left: WIDTH / 2, top: long ? 90 : 120 };
   const head = characterMetrics(st.look).headTop;
-  const margin = long ? 330 : 230;
+  // From 18 characters on, a one-line card can be wider than 440 px, so it stays further from the edge.
+  const margin = long ? 330 : text.length > 17 ? 310 : 230;
   return {
     left: Math.min(WIDTH - margin, Math.max(margin, st.x)),
     top: Math.max(long ? 70 : 96, FLOOR_Y - head - (long ? 200 : 150)),
@@ -121,7 +122,7 @@ export function retrievalScene(
   liveliness(tl, states, lines, start, end);
   return `${svg}
     <div class="dim" id="${prefix}-dim"></div>
-    <div class="prompt" id="${prefix}-prompt"><span class="tag">${escapeHtml(script.labels?.yourTurn ?? "Your turn")}</span>${escapeHtml(prompt ? (scene.narration[0]?.text ?? "") : "")}</div>
+    <div class="prompt" id="${prefix}-prompt"><span class="tag">${escapeHtml(script.labels?.yourTurn ?? "Your turn")}</span>${escapeHtml(prompt ? oneFullStop(scene.narration[0]?.text ?? "") : "")}</div>
     <svg class="timer" id="${prefix}-timer" viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" stroke="#e4daf7" stroke-width="6" fill="#ffffff"/><circle id="${prefix}-ring" cx="30" cy="30" r="26" stroke="#7c4dd6" stroke-width="6" fill="none" stroke-dasharray="163" transform="rotate(-90 30 30)"/></svg>
     <div class="phrase-card answer${cardSize(scene.answer.text)}" id="${prefix}-answer" style="left:${String(pos.left)}px;top:${String(pos.top)}px"><span class="ok">✓</span><span class="said" lang="${escapeHtml(script.targetLanguage)}">${escapeHtml(scene.answer.text)}</span>${scene.answer.meaning ? `<span class="gloss" style="opacity:1">${escapeHtml(scene.answer.meaning)}</span>` : ""}</div>
     <div class="check" id="${prefix}-check">${escapeHtml(scene.narration[2]?.text ?? "")}</div>`;
