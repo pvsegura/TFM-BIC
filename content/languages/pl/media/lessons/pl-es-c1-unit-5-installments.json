@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-5-installments",
+  "objective": "Compras un portátil a plazos y expresas condiciones sin gdyby: jak + futuro, imperativo + a, wystarczy, że, o ile, w razie / w przypadku, bo inaczej, w przeciwnym razie, la forma en -ąc y bez + genitivo. Conoces tus derechos de consumidor en Polonia y el BLIK.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "sprzedawca",
+      "name": "Sprzedawca",
+      "look": "shopkeeper",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sprzedawca",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Marzo. A Lucía se le ha roto el portátil y va con Kasia a una tienda de electrónica.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Dzień dobry, w czym mogę pomóc?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "sprzedawca"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Szukam laptopa do pracy. Nie za drogiego, ale żeby wytrzymał kilka lat.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Ten jest teraz w promocji. Jak kupi pani dziś, dostanie pani myszkę gratis.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Trzy tysiące złotych to jednak dużo. Można rozłożyć na raty?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Oczywiście. Raty zero procent na dwadzieścia miesięcy. Wystarczy, że pokaże pani dowód osobisty albo kartę pobytu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "O ile naprawdę nie ma żadnych dodatkowych opłat. Proszę to sprawdzić.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sprzedawca",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Nie ma, pod warunkiem że raty będą płacone w terminie. W przeciwnym razie bank nalicza odsetki.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sprzedawca"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "A w razie awarii?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Ma pani dwa lata na reklamację. Niech pani dokupi przedłużoną gwarancję, a będzie pani spokojna przez pięć lat.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Lucía, nie daj się namówić na wszystko. Bez przedłużonej gwarancji też sobie poradzisz.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dobrze, gwarancji nie biorę. A jeśli w domu okaże się, że mi nie pasuje?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "W sklepie zwrot jest możliwy w ciągu czternastu dni, ale tylko z paragonem i w oryginalnym opakowaniu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sprzedawca",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Czyli paragonu nie wyrzucaj, bo inaczej nic nie załatwisz.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sprzedawca",
+            "target": "Płacąc pierwszą ratę BLIK-iem, dostaje pani jeszcze pięć procent zniżki na akcesoria.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dobrze, biorę laptopa na raty. Ale myszki gratis nie oddam!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sprzedawca",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Sprzedawca dice: «Buenos días, ¿en qué puedo ayudarle?». ¿Qué contesta Lucía?",
+      "answer": "Szukam laptopa do pracy. Nie za drogiego, ale żeby wytrzymał kilka lat.",
+      "answerMeaning": "Busco un portátil para trabajar. No demasiado caro, pero que aguante unos años.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "shop",
+        "time": "day",
+        "actors": [
+          {
+            "id": "sprzedawca",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Ahora eres Lucía. ¿Qué dices?",
+      "answer": "Dobrze, biorę laptopa na raty. Ale myszki gratis nie oddam!",
+      "answerMeaning": "Vale, me llevo el portátil a plazos. ¡Pero el ratón gratis no lo devuelvo!",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

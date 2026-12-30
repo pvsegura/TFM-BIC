@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-10-vacuum",
+  "objective": "Un robot aspirador se escapa del piso y Lucía sigue su rastro. Dominas las construcciones con -ąc y -wszy / -łszy: qué acción va antes, quién es el sujeto, la causa (nie mając, będąc) y el error clásico: Wracając do domu, zaczął padać deszcz.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "ewa",
+      "name": "Ewa",
+      "look": "woman-d",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ewa",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Diciembre.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Zniknął. Wychodząc rano do pracy, włączyłem go, a teraz go nie ma.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Kto zniknął? Kot? Przecież nie masz kota.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Odkurzacz! Najnowszy model, ze sztuczną inteligencją.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Widać inteligentny, skoro uciekł. Masz aplikację? Sprawdźmy trasę.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jest raport: „Nie znalazłszy brudu w salonie, urządzenie przeszło do przedpokoju”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Bo rano sam posprzątałem. Nie chciałem, żeby źle o mnie pomyślał.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ewa",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Czytaj dalej: „Wyjechawszy na korytarz przez otwarte drzwi, kontynuowało pracę”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zostawiłeś otwarte drzwi?! Tomek!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Spieszyłem się. Nie mając czasu, człowiek nie myśli o odkurzaczach.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Tu jest najlepsze: „Mijając mieszkanie numer pięć, urządzenie wykryło silne zabrudzenie”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Numer pięć to pan Zbyszek! Czyli wjechał do niego?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Dzwoni. „Panie Tomku, przyszedł do mnie jakiś talerz i sprząta. Dałem mu na imię Franek”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ewa",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ewa",
+            "target": "I co, odda go?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Mówi, że dopiero po obiedzie. Podobno Franek jeszcze nie skończył kuchni.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ewa",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Tomek dice: «Ha desaparecido. Al salir esta mañana a trabajar lo encendí, y ahora no está.». ¿Qué contesta Lucía?",
+      "answer": "Kto zniknął? Kot? Przecież nie masz kota.",
+      "answerMeaning": "¿Quién ha desaparecido? ¿El gato? Si no tienes gato.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "office",
+        "time": "day",
+        "actors": [
+          {
+            "id": "tomek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "ewa",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomek"
+        }
+      ],
+      "prompt": "Ewa dice: «¿Y qué, lo va a devolver?». ¿Qué contesta Tomek?",
+      "answer": "Mówi, że dopiero po obiedzie. Podobno Franek jeszcze nie skończył kuchni.",
+      "answerMeaning": "Dice que después de comer. Parece que Franek aún no ha terminado la cocina.",
+      "answerBy": "tomek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

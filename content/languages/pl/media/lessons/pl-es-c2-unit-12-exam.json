@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-12-exam",
+  "objective": "Examen de práctica al terminar el nivel C2 y todo el curso de polaco (modelo propio, no oficial): lectura, comprensión auditiva, gramática y estilo, escritura y expresión oral. Aquí cuenta lo que se dice y también lo que se calla.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "wojtek",
+      "name": "Wojtek",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "marsza-ek",
+      "name": "Marszałek",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "opozycja",
+      "name": "Opozycja",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "propozycja",
+      "name": "Propozycja",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "sasiadka",
+      "name": "Sąsiadka",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "sasiad",
+      "name": "Sąsiad",
+      "look": "man-b",
+      "voice": "m2"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marsza-ek",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "opozycja",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "propozycja",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiadka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiad",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Es un examen de práctica de todo el C2: un modelo propio de Verbysia, no el examen oficial de polaco como lengua extranjera. Parte 1: lectura (3 textos, 12 preguntas). Parte 2: comprensión auditiva (3 grabaciones, 8 preguntas).",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "No hej, słychać mnie? Słuchaj, z tym piątkiem to nie dam rady. Znaczy dam, ale wieczorem.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "wojtek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Pociąg mam o ósmej, tfu, miałem o ósmej, teraz jest o drugiej. A to śnieg, a to lokomotywa… Szkoda gadać.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Nie czekaj na mnie na polu, bo zmarzniesz. Zostaw mi klucz u pana Zbyszka, co?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "U niego nie, no bo opowie ci o schodach i nie prześpisz nocy. Zostawię u pani Zofii.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Dobra. A niech mi tylko znowu odwołają ten pociąg…",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marsza-ek",
+            "target": "Debatujemy nad tezą: „Ta izba zakazałaby głośników na plaży”. Głos ma opozycja.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marsza-ek",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "opozycja",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "propozycja",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiadka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiad",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "opozycja",
+            "target": "Usłyszeliśmy, że hałas przeszkadza. Owszem, przeszkadza. Ale to, że coś przeszkadza, nie znaczy jeszcze, że trzeba tego zakazać.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "opozycja"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "propozycja",
+            "target": "Czy przyjmie pani pytanie? Skoro nie zakaz, to kto poprosi o ciszę dwudziestu obcych ludzi?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "opozycja",
+            "target": "Ten, kto dziś prosi ich o sprzątnięcie śmieci. A nawet jeśli przyjmiemy, że nikt nie posłucha, zakazu bez strażnika też nie słychać.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sasiadka",
+            "target": "Jak pięknie pana córka gra już na trąbce! U mnie w sypialni słychać każdy postęp.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sasiadka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sasiad",
+            "target": "Dziękuję. Dużo ćwiczy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sasiadka",
+            "target": "Wiem. Nawet w niedziele. O ósmej.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marsza-ek",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "opozycja",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "propozycja",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiadka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiad",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "sasiad",
+            "target": "…Prosiłem ją, żeby zaczynała później.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sasiad"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sasiadka",
+            "target": "Ależ ja nic nie mówię! Proszę pana, i bardzo panu współczuję z powodu taty. Dowiedziałam się dopiero wczoraj.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sasiad",
+            "target": "Dziękuję pani. To była jego trąbka.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "sasiadka",
+            "target": "…To niech gra. Ósma to bardzo dobra pora.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "sasiadka"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marsza-ek",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "opozycja",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "propozycja",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiadka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiad",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Wojtek dice: «No me esperes en la calle, que te vas a helar. Déjame la llave en casa de pan Zbyszek, ¿vale?». ¿Qué contesta Lucía?",
+      "answer": "U niego nie, no bo opowie ci o schodach i nie prześpisz nocy. Zostawię u pani Zofii.",
+      "answerMeaning": "En la suya no, que te contará lo de la escalera y no pegarás ojo. La dejo en casa de pani Zofia.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "marsza-ek",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "opozycja",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "propozycja",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiadka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "sasiad",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "sasiadka"
+        }
+      ],
+      "prompt": "Sąsiad dice: «Se lo agradezco. Era su trompeta.». ¿Qué contesta Sąsiadka?",
+      "answer": "…To niech gra. Ósma to bardzo dobra pora.",
+      "answerMeaning": "…Pues que toque. Las ocho es muy buena hora.",
+      "answerBy": "sasiadka"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

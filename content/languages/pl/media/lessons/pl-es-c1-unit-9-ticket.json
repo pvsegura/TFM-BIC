@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-9-ticket",
+  "objective": "El revisor pilla a Lucía sin su abono: la tarjeta viaja por Berlín en el abrigo que le prestó a Kasia. Aprendes a dar causas con precisión (z powodu, wskutek, przez, dzięki, z braku), a recurrir (odwołać się od… do…) y a pedir por escrito: wnoszę o anulowanie.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "asia",
+      "name": "Asia",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Finales de noviembre. Lucía llega a casa con un papel del revisor: requerimiento de pago por viajar sin billete. Pero ella tiene un abono mensual en vigor.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dostałam mandat w tramwaju. A przecież mam bilet miesięczny!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "Pokaż. To nie mandat, tylko wezwanie do zapłaty. Mandat daje policja.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Brzmi ładniej, a kosztuje tak samo. Szukałam karty we wszystkich kieszeniach.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "W tym płaszczu? A nie nosiłaś ostatnio tego zielonego?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zielony pożyczyłam Kasi w piątek na wyjazd, bo w Berlinie… O nie. O nie, nie, nie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Twoja karta miejska zwiedza Berlin. Przynajmniej ktoś ma wakacje.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Wszystko przez moje dobre serce! Muszę teraz zapłacić?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "Niekoniecznie. Jeśli bilet był ważny w chwili kontroli, możesz się odwołać.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Od czego się odwołać? I do kogo?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "Od wezwania, do przewoźnika. Piszesz: „Wnoszę o anulowanie wezwania” i podajesz powód.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "asia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Powód: „z powodu płaszcza”?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "„Wskutek pomyłki karta została w innym płaszczu”. O Berlinie lepiej nie wspominaj.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dzwoni Kasia! „Znalazłam w kieszeni twoją kartę. Dzięki tobie mam zniżkę do muzeum?”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "Powiedz jej, że dzięki niej uczysz się prawa administracyjnego.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "asia"
+        }
+      ],
+      "prompt": "Lucía dice: «Me han puesto una multa en el tranvía. ¡Y eso que tengo el abono mensual!». ¿Qué contesta Asia?",
+      "answer": "Pokaż. To nie mandat, tylko wezwanie do zapłaty. Mandat daje policja.",
+      "answerMeaning": "Enséñamelo. No es una multa, es un requerimiento de pago. Las multas las pone la policía.",
+      "answerBy": "asia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "asia"
+        }
+      ],
+      "prompt": "Ahora eres Asia. ¿Qué dices?",
+      "answer": "Powiedz jej, że dzięki niej uczysz się prawa administracyjnego.",
+      "answerMeaning": "Dile que gracias a ella estás aprendiendo derecho administrativo.",
+      "answerBy": "asia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

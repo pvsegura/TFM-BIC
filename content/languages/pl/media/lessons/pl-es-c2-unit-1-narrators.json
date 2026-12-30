@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-1-narrators",
+  "objective": "Primera lección de C2: un club de lectura discute un cuento policíaco cuyo narrador oculta algo. Distingues tipos de narrador, oyes los pensamientos ajenos en la mowa pozornie zależna y descubres por qué el polaco, al contrario que el español, no retrasa los tiempos.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "ewa",
+      "name": "Ewa",
+      "look": "woman-d",
+      "voice": "f1"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "pan-zbyszek",
+      "name": "Pan Zbyszek",
+      "look": "man-b",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ewa",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Octubre. En la biblioteca del barrio empieza un club de lectura.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Czytam początek: „W domu zginął sernik. Od razu mówię, że to nie ja”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Klasyczny kryminał. Narrator jest detektywem.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Detektywem? Nikt go o nic nie pytał, a on już się tłumaczy. Ja mu nie wierzę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-zbyszek",
+            "target": "A mnie się podoba. Porządny człowiek, codziennie wychodzi na spacer o siódmej.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pan-zbyszek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Dalej: „Pani Halina weszła do kuchni. Gdzie jest ten sernik? Przecież wczoraj tu stał! No nic, upiecze drugi”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Chwila. Kto mówi „przecież wczoraj tu stał”? Narrator czy Halina?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ewa",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "ewa",
+            "target": "To myśli Haliny, tylko bez cudzysłowu. Mowa pozornie zależna.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Po hiszpańsku byłoby „¿dónde estaba?” i „haría otro”. A tu czas się nie cofnął!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Po co miałby się cofać? Halina myśli teraz.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "ewa",
+            "target": "Słuchajcie: „Spojrzała na mnie z góry. Zawsze patrzą na mnie z góry. Taki mój los”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "ewa"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-zbyszek",
+            "target": "Biedak. Pewnie niski.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Spacer o siódmej, patrzą z góry, ucho mu drży, gdy ktoś otwiera lodówkę… Panie Zbyszku, narrator jest psem!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ewa",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "tomek",
+            "target": "To dlatego na końcu „sprawiedliwości stało się zadość, a brzuch mnie bolał do rana”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-zbyszek",
+            "target": "I tak uważam, że to porządny człowiek.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ewa",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomek"
+        }
+      ],
+      "prompt": "Ewa dice: «Leo el principio: En casa ha desaparecido una tarta de queso. Digo desde ya que no he sido yo.». ¿Qué contesta Tomek?",
+      "answer": "Klasyczny kryminał. Narrator jest detektywem.",
+      "answerMeaning": "Un policíaco clásico. El narrador es el detective.",
+      "answerBy": "tomek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "ewa",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 980,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pan-zbyszek"
+        }
+      ],
+      "prompt": "Tomek dice: «Por eso al final se hizo justicia, y a mí me dolió la barriga hasta la mañana.». ¿Qué contesta Pan Zbyszek?",
+      "answer": "I tak uważam, że to porządny człowiek.",
+      "answerMeaning": "Pues yo sigo pensando que es un hombre como es debido.",
+      "answerBy": "pan-zbyszek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

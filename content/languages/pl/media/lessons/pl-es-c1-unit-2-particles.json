@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-2-particles",
+  "objective": "Opinas con matices como un polaco: przecież (pero si…), chyba (creo que), raczej (más bien), w sumie (bien pensado), niby (en teoría), właściwie (en realidad), akurat (justo / ¡sí, hombre!), aż (hasta) y bynajmniej (en absoluto), la partícula que muchos polacos usan mal.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Diciembre, Varsovia. Lucía, Kasia y Tomek salen del cine Muranów después de ver una película polaca de autor.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No i jak? Podobało ci się?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "W sumie tak. Zdjęcia były piękne, ale film był chyba trochę za długi.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Za długi? Przecież trwał tylko półtorej godziny!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Niby tak, ale miałam wrażenie, że nic się nie dzieje.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Bo to akurat jest kino autorskie. Tu nie chodzi o akcję.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Właściwie to zgadzam się z Lucią. Raczej się nudziłem.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Ty? Przecież sam wybrałeś ten film!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "No, wybrałem, bo recenzje były świetne. Ale bynajmniej nie mówię, że jest zły.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Ja też nie. Aktorka była rewelacyjna. Aż się popłakałam w scenie na dworcu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No widzisz. Czyli jednak ci się podobał.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Podobał, podobał. Ale drugi raz raczej go nie obejrzę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "To może następnym razem komedia?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Komedia? Akurat! Ostatnio też tak mówiłeś i poszliśmy na horror.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Kasia dice: «¿Y bien? ¿Te ha gustado?». ¿Qué contesta Lucía?",
+      "answer": "W sumie tak. Zdjęcia były piękne, ale film był chyba trochę za długi.",
+      "answerMeaning": "Bien pensado, sí. La fotografía era preciosa, pero creo que la película era un poco larga.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "street",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kasia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "tomek",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Tomek dice: «¿Y si la próxima vez vemos una comedia?». ¿Qué contesta Kasia?",
+      "answer": "Komedia? Akurat! Ostatnio też tak mówiłeś i poszliśmy na horror.",
+      "answerMeaning": "¿Comedia? ¡Sí, hombre! La última vez también dijiste eso y acabamos en una de terror.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

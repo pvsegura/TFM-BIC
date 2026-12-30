@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-5-fast-speech",
+  "objective": "Kuba llama desde un tren que pierde la cobertura y habla como si pagara por segundos. Aprendes a reconstruir lo que el polaco rápido se come (pszpani, czeba, wogle), a leer mensajes como «wgl nwm» y a sentir las partículas no bo, ale ci, też mi coś.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "kuba",
+      "name": "Kuba",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Kuba viaja de Berlín a Varsovia y llama a Kasia, que pone el altavoz para que lo oiga Lucía. La cobertura va y viene.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Halo? Słychać mnie? Bo zaraz tunel. Słuchaj, jest taka sprawa, no bo… halo?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Jesteś, jesteś. Mów, tylko wolniej, bo Lucía też słucha.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "O, hej! No to tak: siedzę se w wagonie, nie? Podchodzi konduktor i mi tu: „Bilecik poproszę”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "A ty nie masz.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Mam! W telefonie. A telefon co? Trzy procent. Ale ci się spociłem!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Czekaj, komu się spociłeś? Kasi?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Nikomu. To „ci” jest dla ozdoby. Znaczy: „wyobraź sobie”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "No i trzeba było kupić drugi. Kartą nie idzie, gotówki brak, wogle dramat. Pożyczyła mi taka jedna pani.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Obca pani? Ile?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Dwie stówy. I teraz siedzi naprzeciwko i się na mnie patrzy. Będziesz na dworcu? Z kasą?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kuba"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Też mi coś! Nie dzwoni trzy tygodnie, a jak dzwoni, to po dwieście złotych.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "No weź, Kaśka… Halo? Bo przerywa. A, i pani pyta, czy wy też jesteście takie… kszszsz…",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Takie co? Miłe? Rozrzutne?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Tunel. Akurat teraz. On ma ten tunel nagrany, mówię ci.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Kuba dice: «¿Hola? ¿Se me oye? Que ahora viene un túnel. Oye, mira, es que pasa una cosa… ¿hola?». ¿Qué contesta Kasia?",
+      "answer": "Jesteś, jesteś. Mów, tylko wolniej, bo Lucía też słucha.",
+      "answerMeaning": "Sí, sí, se te oye. Habla, pero más despacio, que Lucía también está escuchando.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "kuba",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "kasia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kasia"
+        }
+      ],
+      "prompt": "Lucía dice: «¿Tan qué? ¿Amables? ¿Derrochadoras?». ¿Qué contesta Kasia?",
+      "answer": "Tunel. Akurat teraz. On ma ten tunel nagrany, mówię ci.",
+      "answerMeaning": "El túnel. Justo ahora. Ese túnel lo tiene grabado, te lo digo yo.",
+      "answerBy": "kasia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-9-book-review",
+  "objective": "Lucía reseña para la biblioteca una novela policíaca, y alguien ha escrito a lápiz el nombre del asesino en la página doce. Aprendes a contar una trama sin arruinarla, a decir cómo «se lee» un libro y a medir el elogio con godny, wart, zasługiwać na y daleki od.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "asia",
+      "name": "Asia",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "kuba",
+      "name": "Kuba",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "babcia-zofia",
+      "name": "Babcia Zofia",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "pan-zbyszek",
+      "name": "Pan Zbyszek",
+      "look": "man-a",
+      "voice": "m1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "kuba",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "babcia-zofia",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Escucha la conversación.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Proszę spojrzeć. Strona dwunasta. Ołówkiem: „To ogrodnik!”",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "Kto robi takie rzeczy? To gorsze niż morderstwo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Czekaj, nie mów! Ja to właśnie czytam! Jestem na jedenastej!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Przez trzysta stron śledziłam ogrodnika. Podlewał róże w grudniu!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "I co, to on?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Nie! To w ogóle nie ogrodnik! Ktoś nakłamał!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "kuba",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "babcia-zofia",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "babcia-zofia",
+            "target": "Zbyszek. On tak pisze w każdej książce. Zawsze „to ogrodnik”. Nawet w książce kucharskiej.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "babcia-zofia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pan-zbyszek",
+            "target": "Dbam o napięcie. Kryminał bez podejrzanego nie jest wart ceny papieru.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "No dobrze, a jak ci się czytało?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Początek ciężko. Same nazwiska na -ski. Ale od połowy czytało się jednym tchem.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "asia",
+            "target": "Czyli arcydzieło?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Daleko jej do arcydzieła. Ale zasługuje na trzecią herbatę i na to, żeby zarwać noc.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "kuba",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "babcia-zofia",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "asia",
+            "target": "Napisz to dokładnie tak. I ani słowa o zakończeniu.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "asia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kuba",
+            "target": "Czyli to nie ogrodnik. No i świetnie. Dziękuję wam bardzo.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "kuba",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "babcia-zofia",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "asia"
+        }
+      ],
+      "prompt": "Lucía dice: «Mire. Página doce. A lápiz: ¡Es el jardinero!.». ¿Qué contesta Asia?",
+      "answer": "Kto robi takie rzeczy? To gorsze niż morderstwo.",
+      "answerMeaning": "¿Quién hace esas cosas? Es peor que un asesinato.",
+      "answerBy": "asia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "asia",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "kuba",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "babcia-zofia",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "pan-zbyszek",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "kuba"
+        }
+      ],
+      "prompt": "Asia dice: «Escríbelo exactamente así. Y ni una palabra del final.». ¿Qué contesta Kuba?",
+      "answer": "Czyli to nie ogrodnik. No i świetnie. Dziękuję wam bardzo.",
+      "answerMeaning": "O sea que no es el jardinero. Pues estupendo. Muchísimas gracias a todos.",
+      "answerBy": "kuba"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

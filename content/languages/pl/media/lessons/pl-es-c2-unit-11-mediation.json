@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-11-mediation",
+  "objective": "El padre de Lucía visita Varsovia, come demasiado y acaba en la consulta del doctor Zieliński sin saber polaco. Aprendes a transmitir en polaco lo que alguien dice en español: resumir, precisar, explicar y no quitarle importancia a lo que la tiene.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "doktor-zielinski",
+      "name": "Doktor Zieliński",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "doktor-zielinski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "El padre de Lucía solo habla español, así que en el diálogo lo oyes por boca de su hija; sus palabras reales están en la tabla de la tercera parte.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "Dzień dobry. Co panu dolega?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "doktor-zielinski"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Tata nie mówi po polsku, będę tłumaczyć. Mówi, że boli go brzuch, ale że to nic takiego.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "Mówił dużo dłużej. Proszę powtórzyć wszystko, nawet jeśli wydaje się nieważne.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "No dobrze. Kłuje go po prawej stronie, od wczoraj wieczorem. Dosłownie powiedział: „pinchacito”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "„Pinchacito”, czyli?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Coś w rodzaju „ukłucia, ale malutkiego”. Tyle że tata tak samo mówił, jak złamał rękę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "doktor-zielinski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "Rozumiem. Proszę zapytać, czy bierze jakieś leki.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "doktor-zielinski"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Mówi, że żadnych. To znaczy… tylko „te od ciśnienia”. Już pytam o nazwę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "Dlatego pytam zawsze dwa razy. Co jadł wczoraj?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "W skrócie: wszystko. Bigos, żurek i dwadzieścia trzy pierogi. Liczył.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "Zbadam pana i zrobimy USG. Proszę uprzedzić tatę, że żel będzie zimny.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Pyta, czy po badaniu będzie mógł zjeść resztę bigosu. Przysięgam, to jego słowa.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "doktor-zielinski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "doktor-zielinski",
+            "target": "Proszę przetłumaczyć bardzo dokładnie: nie.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "doktor-zielinski"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zrozumiał bez tłumaczenia. Chodzi mu teraz o to, żeby mama się nie dowiedziała.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "doktor-zielinski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Doktor Zieliński dice: «Buenos días. ¿Qué le ocurre?». ¿Qué contesta Lucía?",
+      "answer": "Tata nie mówi po polsku, będę tłumaczyć. Mówi, że boli go brzuch, ale że to nic takiego.",
+      "answerMeaning": "Mi padre no habla polaco, yo traduzco. Dice que le duele la tripa, pero que no es nada.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "doktor-zielinski",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Doktor Zieliński dice: «Tradúzcalo con toda exactitud: no.». ¿Qué contesta Lucía?",
+      "answer": "Zrozumiał bez tłumaczenia. Chodzi mu teraz o to, żeby mama się nie dowiedziała.",
+      "answerMeaning": "Lo ha entendido sin traducción. Ahora lo que quiere es que mi madre no se entere.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

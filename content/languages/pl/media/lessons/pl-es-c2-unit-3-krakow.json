@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-3-krakow",
+  "objective": "Lucía pasa un fin de semana en Cracovia y descubre que allí se sale «al campo» en plena ciudad. Aprendes las palabras que separan Mazovia de la Pequeña Polonia, la partícula -że (chodźże!, któż?) y por qué brat ojca no suena igual en las dos ciudades.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "wojtek",
+      "name": "Wojtek",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Kasia y Lucía visitan a Wojtek, el primo cracoviano de Kasia. Antes de llegar al desayuno ya han discutido por tres palabras.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "No chodźże, Lucía, siadaj! Zjemy coś i idziemy na pole.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "wojtek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Na pole? Nie wzięłam kaloszy. Daleko to?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "On chce powiedzieć: na dwór. Na zewnątrz. Nikt tu nie będzie orał.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Na dwór to wychodzi hrabia. Normalny człowiek wychodzi na pole.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "wojtek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Słyszysz? I tak od trzydziestu lat, każda Wigilia.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Weźże wekę, Kasiu, i pokrój. A dla Lucíi mam pierogi z borówkami.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Z borówkami? Przecież to są jagody!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Borówki. Rosną w lesie, brudzą zęby. Borówki.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Nie wygrasz z nim. Jedz, póki ciepłe.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "A ta „weka” to zwykła bułka? Taka długa?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Zwykła? Dajże spokój! Spróbuj z masłem, zobaczysz.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dobre! To kto ma rację: Warszawa czy Kraków?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Warszawa.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "kasia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "wojtek",
+            "target": "Któż by inny! No, ubierajcie się, bo na polu zimno.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Wojtek dice: «¡Venga, Lucía, pasa, siéntate! Comemos algo y salimos.». ¿Qué contesta Lucía?",
+      "answer": "Na pole? Nie wzięłam kaloszy. Daleko to?",
+      "answerMeaning": "¿Al campo? No me he traído las botas de agua. ¿Está lejos?",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "wojtek",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "wojtek"
+        }
+      ],
+      "prompt": "Kasia dice: «Varsovia.». ¿Qué contesta Wojtek?",
+      "answer": "Któż by inny! No, ubierajcie się, bo na polu zimno.",
+      "answerMeaning": "¡Quién si no! Venga, abrigaos, que en la calle hace frío.",
+      "answerBy": "wojtek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

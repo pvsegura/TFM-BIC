@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c2-unit-3-silesia",
+  "objective": "El abuelo de Tomek fue minero y recibe a Lucía en su lengua. Aprendes a entender lo esencial de la godka silesia, a tratar de «vosotros» a una sola persona mayor y a despegar las terminaciones del pasado: gdzieś ty był?, cóżeś zrobił?",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "opa-alojz",
+      "name": "Opa Alojz",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "opa-alojz",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "4 de diciembre, santa Bárbara, patrona de los mineros. Tomek lleva a Lucía a Nikiszowiec, un barrio minero de Katowice, a casa de su abuelo Alojz, minero jubilado.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "opa-alojz",
+            "target": "No, pódźcie sam! Kaj żeście tak długo byli?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "opa-alojz"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Opa, nie gniewajcie się, pociąg się spóźnił. To jest Lucía.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "opa-alojz",
+            "target": "Gryfno dziołcha! Siednij se. Dej jij szolka tyju, Tomek.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Dziękuję! Zrozumiałam „siednij” i „Tomek”. Reszta to był polski?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Oficjalnie dialekt. Dla opy język. Przy obiedzie lepiej nie pytaj.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "opa-alojz",
+            "target": "Jo żech robił na grubie trzidzieści lot. Na dole żodyn nie pytoł, eli to jynzyk.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "opa-alojz",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "„Na grubie”? Na grubej… czym?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Gruba to kopalnia, z niemieckiego. Opa, mówcie trochę wolniej.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Tomek, dlaczego mówisz do dziadka „mówcie”? Przecież jest jeden.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Z szacunku. U nas do starszych mówi się przez „wy”. Mama też tak mówi.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jak w starym hiszpańskim „vos”! Panie Alojzy, a wy… byliście kiedyś w Hiszpanii?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "opa-alojz",
+            "target": "Ja, na wczasach. Gorko, a kluski bez dziury!",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "opa-alojz",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Bez dziury? A po co w klusce dziura?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "opa-alojz",
+            "target": "Na zołza, dziołcho! Na zołza! Tomek, kajżeś ty ją znalazł?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "opa-alojz",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomek"
+        }
+      ],
+      "prompt": "Opa Alojz dice: «¡Venga, venid aquí! ¿Dónde habéis estado tanto tiempo?». ¿Qué contesta Tomek?",
+      "answer": "Opa, nie gniewajcie się, pociąg się spóźnił. To jest Lucía.",
+      "answerMeaning": "Abuelo, no se enfade, el tren ha llegado tarde. Esta es Lucía.",
+      "answerBy": "tomek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "opa-alojz",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "opa-alojz"
+        }
+      ],
+      "prompt": "Lucía dice: «¿Sin agujero? ¿Y para qué quiere un ñoqui un agujero?». ¿Qué contesta Opa Alojz?",
+      "answer": "Na zołza, dziołcho! Na zołza! Tomek, kajżeś ty ją znalazł?",
+      "answerMeaning": "¡Para la salsa, muchacha! ¡Para la salsa! Tomek, ¿dónde la has encontrado?",
+      "answerBy": "opa-alojz"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

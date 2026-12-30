@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-2-reproaches",
+  "objective": "Hablas de lo que debería haber pasado y no pasó: powinienem był, mogłaś zapytać, trzeba było powiedzieć!, nie musiałaś kupować, miałem zadzwonić, lepiej było poczekać. Aprendes que el polaco no tiene «haber dicho»: lo hace con el pasado del verbo modal.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "tomek",
+      "name": "Tomek",
+      "look": "man-a",
+      "voice": "m3"
+    },
+    {
+      "id": "kasia",
+      "name": "Kasia",
+      "look": "woman-e",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Diciembre. Lucía, Kasia y Tomek van a pasar el fin de año en Zakopane. Lucía ya ha comprado los billetes de tren, pero la reserva de la pensión empieza un día más tarde y Tomek no se lo había dicho.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Tomek, rezerwacja w Zakopanem jest od trzydziestego pierwszego? Kupiłam bilety na trzydziesty!",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Ojej. Powinienem był ci powiedzieć. Pensjonat miał wolne pokoje dopiero od trzydziestego pierwszego.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "No to trzeba było powiedzieć! Teraz muszę zmieniać bilety.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Wiem, wiem. Ale nie musiałaś ich kupować tak wcześnie.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "tomek"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jak to nie? Przecież Kasia mówiła, że przed świętami wszystko się wyprzedaje.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "To prawda, tak mówiłam. Ale mogłaś mnie zapytać o datę, zanim kupiłaś.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Mogłam, masz rację. Powinnam była poczekać na maila od Tomka.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Jakiego maila? Ja go chyba w ogóle nie wysłałem. Miałem to zrobić w poniedziałek i musiałem zapomnieć.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "No pięknie. To da się zmienić te bilety?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Da się, ale za dopłatą. Lepiej było poczekać z zakupem.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Dopłatę biorę na siebie. To moja wina.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "kasia",
+            "target": "Dobra, nie kłóćmy się. Ale następnym razem najpierw rezerwacja, potem bilety.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zgoda. A ty, Tomek, miałeś też kupić szampana. Kupiłeś?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "tomek",
+            "target": "Zaraz idę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Tomek dice: «Uy. Te lo tendría que haber dicho. La pensión solo tenía habitaciones libres a partir del treinta y uno.». ¿Qué contesta Lucía?",
+      "answer": "No to trzeba było powiedzieć! Teraz muszę zmieniać bilety.",
+      "answerMeaning": "¡Pues haberlo dicho! Ahora tengo que cambiar los billetes.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "lucia",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "tomek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "kasia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "tomek"
+        }
+      ],
+      "prompt": "Lucía dice: «De acuerdo. Y tú, Tomek, también ibas a comprar el cava. ¿Lo has comprado?». ¿Qué contesta Tomek?",
+      "answer": "Zaraz idę.",
+      "answerMeaning": "Ahora mismo voy.",
+      "answerBy": "tomek"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

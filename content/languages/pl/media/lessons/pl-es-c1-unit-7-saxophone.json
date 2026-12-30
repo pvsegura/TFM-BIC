@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-7-saxophone",
+  "objective": "Marek se deja el saxofón en el tranvía y acaba en el periódico. Aprendes a leer y escribir la frase de prensa: complementos entre el participio y el nombre (znaleziony w tramwaju saksofon), participios en -ły (przybyły, zbiegły) y titulares sin verbo.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "agnieszka",
+      "name": "Agnieszka",
+      "look": "woman-c",
+      "voice": "f1"
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "look": "man-c",
+      "voice": "m2"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agnieszka",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Finales de julio. Marek perdió ayer su saxofón, y hoy la historia sale en el periódico. Agnieszka la lee en voz alta mientras Lucía intenta entender unas frases larguísimas.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Marek, jesteś sławny! „Znaleziony w tramwaju saksofon wrócił do właściciela”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "agnieszka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "O nie. Napisali moje nazwisko?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Nie, jesteś „wracającym z próby muzykiem”. Brzmi nieźle.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Czekajcie, nie nadążam. Najpierw „wracającym z próby”, a muzyk dopiero na końcu?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Tak piszą w gazetach. Szukaj rzeczownika, a potem wracaj do początku.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "„Zostawiony na siedzeniu instrument zauważyła jadąca do pracy pielęgniarka”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agnieszka",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Czyli pielęgniarka jechała do pracy i zobaczyła saksofon. Dlaczego nie piszą po ludzku?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Bo tak jest krócej. Czytaj dalej, teraz będzie o motorniczym.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "„Zaskoczony motorniczy otworzył futerał. W środku leżała podpisana przez dzieci kartka: Tato, nie zgub!”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Marek! Twoje dzieci dobrze cię znają.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Na szczęście na odwrocie był numer telefonu. Zadzwonił pan motorniczy i zagrał mi do słuchawki.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zagrał? Na twoim saksofonie?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agnieszka",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "agnieszka",
+            "target": "Jest i to! „Przybyły na zajezdnię właściciel usłyszał z daleka znajomą melodię”.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "agnieszka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marek",
+            "target": "Gra lepiej ode mnie. Od września mamy w zespole nowego saksofonistę.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Już widzę tytuł: „Zgubiony instrument, odnaleziony talent”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agnieszka",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "marek"
+        }
+      ],
+      "prompt": "Agnieszka dice: «¡Marek, eres famoso! El saxofón encontrado en un tranvía vuelve a su dueño.». ¿Qué contesta Marek?",
+      "answer": "O nie. Napisali moje nazwisko?",
+      "answerMeaning": "Ay, no. ¿Han puesto mi apellido?",
+      "answerBy": "marek"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "home",
+        "time": "day",
+        "actors": [
+          {
+            "id": "agnieszka",
+            "x": 400,
+            "facing": "right"
+          },
+          {
+            "id": "marek",
+            "x": 640,
+            "facing": "left"
+          },
+          {
+            "id": "lucia",
+            "x": 880,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Marek dice: «Toca mejor que yo. Desde septiembre tenemos un saxofonista nuevo en el grupo.». ¿Qué contesta Lucía?",
+      "answer": "Już widzę tytuł: „Zgubiony instrument, odnaleziony talent”.",
+      "answerMeaning": "Ya veo el titular: «Instrumento perdido, talento encontrado».",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

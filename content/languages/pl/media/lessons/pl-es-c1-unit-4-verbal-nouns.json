@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-4-verbal-nouns",
+  "objective": "Escribes en estilo académico con sustantivos verbales en -nie / -cie: czytanie, pisanie, zamknięcie, uczenie się. Aprendes a formarlos, a conservar el aspecto (rozumienie / zrozumienie) y el się, a declinarlos (do czytania, przed spaniem, po zamknięciu) y conoces la universidad polaca.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "pani-nowicka",
+      "name": "Pani Nowicka",
+      "look": "woman-a",
+      "voice": "f3"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "look": "woman-b",
+      "voice": "f1"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-nowicka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Febrero. Lucía estudia por las tardes un curso de polaco académico en la Universidad de Varsovia. Su profesora, la señora Nowicka, comenta con ella su redacción sobre por qué los españoles aprenden polaco.",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Przeczytałam pani wypracowanie. Treść jest bardzo ciekawa, ale styl jest trochę za potoczny.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "pani-nowicka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Za potoczny? Starałam się pisać bardzo poprawnie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Poprawnie, tak. Ale proszę spojrzeć na to zdanie: „Kiedy ktoś uczy się polskiego, musi być cierpliwy”. W tekście akademickim napisalibyśmy: „Uczenie się języka polskiego wymaga cierpliwości”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Czyli zamiast czasownika rzeczownik.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Właśnie. Uczyć się – uczenie się, czytać – czytanie. To rzeczowniki odczasownikowe.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "A to zdanie? „Polacy często zmieniają końcówki i dlatego trudno zrozumieć słowa”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-nowicka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Jak by pani to napisała?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pani-nowicka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "„Zmienianie końcówek utrudnia rozumienie słów”?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Bardzo dobrze. Można też: „Odmiana wyrazów utrudnia ich zrozumienie”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Zrozumienie, nie rozumienie?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Oba są poprawne, ale znaczą co innego. Rozumienie to proces, a zrozumienie to efekt. Tak jak czytanie i przeczytanie.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "To trudniejsze niż w hiszpańskim. U nas jest po prostu „la comprensión”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-nowicka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Za to w polskim forma jest przewidywalna: prawie zawsze -nie albo -cie. I proszę nie przesadzać: zdanie z pięcioma rzeczownikami na -nie brzmi jak pismo z urzędu.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "pani-nowicka"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "Jak „Zakaz palenia i parkowania”?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Mniej więcej. W tytule i we wnioskach rzeczowniki, w środku czasowniki.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "lucia",
+            "target": "A mój tytuł? „Dlaczego Hiszpanie uczą się polskiego?”",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "lucia"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "pani-nowicka",
+            "target": "Lepiej: „Motywacje Hiszpanów do uczenia się języka polskiego”.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-nowicka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "lucia"
+        }
+      ],
+      "prompt": "Ahora eres Lucía. ¿Qué dices?",
+      "answer": "Za potoczny? Starałam się pisać bardzo poprawnie.",
+      "answerMeaning": "¿Demasiado coloquial? He intentado escribir muy correctamente.",
+      "answerBy": "lucia"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "pani-nowicka",
+            "x": 500,
+            "facing": "right"
+          },
+          {
+            "id": "lucia",
+            "x": 780,
+            "facing": "left"
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "pani-nowicka"
+        }
+      ],
+      "prompt": "¿Qué dice ahora esta persona?",
+      "answer": "Lepiej: „Motywacje Hiszpanów do uczenia się języka polskiego”.",
+      "answerMeaning": "Mejor: «Las motivaciones de los españoles para aprender polaco».",
+      "answerBy": "pani-nowicka"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}

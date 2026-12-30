@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 2,
+  "contentId": "pl-es-c1-unit-12-exam",
+  "objective": "Examen de práctica al terminar el nivel C1 de polaco, con formato inspirado en los exámenes certificados (modelo propio, no oficial): lectura, comprensión auditiva, gramática y léxico, escritura y expresión oral.",
+  "narrator": "carmen",
+  "cast": [
+    {
+      "id": "marta",
+      "name": "Marta",
+      "look": "woman-a",
+      "voice": "f1"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "look": "man-c",
+      "voice": "m3"
+    },
+    {
+      "id": "spiker",
+      "name": "Spiker",
+      "look": "man-a",
+      "voice": "m1"
+    },
+    {
+      "id": "spikerka",
+      "name": "Spikerka",
+      "look": "woman-b",
+      "voice": "f3"
+    },
+    {
+      "id": "dziennikarz",
+      "name": "Dziennikarz",
+      "look": "man-b",
+      "voice": "m2"
+    },
+    {
+      "id": "prezeska",
+      "name": "Prezeska",
+      "look": "man-c",
+      "voice": "m3"
+    }
+  ],
+  "targetVocabularyIds": [],
+  "scenes": [
+    {
+      "kind": "situation",
+      "segment": "situation",
+      "overlayTitle": true,
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "daniel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "spiker",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "spikerka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "dziennikarz",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "prezeska",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "say": "Es un examen de práctica de todo el nivel C1. Tiene cinco partes y es un modelo propio de Verbysia, no el examen oficial de polaco como lengua extranjera. Parte 1: lectura (3 textos, 12 preguntas). Parte 2: comprensión auditiva (3 grabaciones, 8 preguntas).",
+            "leadIn": 0.3
+          }
+        },
+        {
+          "line": {
+            "say": "Escucha la conversación."
+          }
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Daniel, jak tam nowe mieszkanie?",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "wave",
+              "actor": "marta"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "daniel",
+            "target": "Cudownie. Jest widok na jezioro, jeśli wejdziesz na pralkę. Też mi okazja!",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "marta",
+            "target": "Trzeba było je obejrzeć przed podpisaniem umowy.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "daniel",
+            "target": "Widziałem tylko zdjęcia. A na zdjęciach nie słychać, że sąsiad gra na perkusji.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "daniel"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "spiker",
+            "target": "W szkolnej stołówce odnaleziono obraz, który zaginął trzydzieści lat temu.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "spikerka",
+            "target": "Według policji miał go tam powiesić dawny woźny, żeby zasłonić plamę wilgoci.",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "daniel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "spiker",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "spikerka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "dziennikarz",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "prezeska",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "spiker",
+            "target": "Muzeum nie potwierdziło, że to oryginał. Wyniki badań poznamy jesienią.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "spiker"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dziennikarz",
+            "target": "Pani firma od roku jest w piątki zamknięta. Czy pracuje się mniej?",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "prezeska",
+            "target": "Mniej godzin, a to nie to samo. Co innego siedzieć w biurze, a co innego pracować.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dziennikarz",
+            "target": "Niektórzy powiedzą, że to luksus.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "dziennikarz"
+            }
+          ],
+          "card": true
+        },
+        {
+          "line": {
+            "by": "prezeska",
+            "target": "Owszem, szpitala nie da się zamknąć w piątek. My jednak nie tylko nie straciliśmy klientów, ale zyskaliśmy czterech.",
+            "leadIn": 0.3
+          },
+          "card": true
+        },
+        {
+          "line": {
+            "by": "dziennikarz",
+            "target": "A co pani robi w piątki?",
+            "leadIn": 0.3
+          },
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "situation",
+      "segment": "conversation",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "daniel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "spiker",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "spikerka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "dziennikarz",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "prezeska",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "beats": [
+        {
+          "line": {
+            "by": "prezeska",
+            "target": "Obawiam się, że odpisuję na maile. Tylko ja jedna niczego się nie nauczyłam.",
+            "leadIn": 0.3
+          },
+          "actions": [
+            {
+              "when": "with",
+              "do": "nod",
+              "actor": "prezeska"
+            }
+          ],
+          "card": true
+        }
+      ]
+    },
+    {
+      "kind": "retrieval",
+      "segment": "retrieval",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "daniel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "spiker",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "spikerka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "dziennikarz",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "prezeska",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "daniel"
+        }
+      ],
+      "prompt": "Marta dice: «Daniel, ¿qué tal el piso nuevo?». ¿Qué contesta Daniel?",
+      "answer": "Cudownie. Jest widok na jezioro, jeśli wejdziesz na pralkę. Też mi okazja!",
+      "answerMeaning": "De maravilla. Hay vistas al lago, si te subes a la lavadora. ¡Vaya ganga!",
+      "answerBy": "daniel"
+    },
+    {
+      "kind": "retrieval",
+      "segment": "recap",
+      "stage": {
+        "environment": "school",
+        "time": "day",
+        "actors": [
+          {
+            "id": "marta",
+            "x": 300,
+            "facing": "right"
+          },
+          {
+            "id": "daniel",
+            "x": 520,
+            "facing": "right"
+          },
+          {
+            "id": "spiker",
+            "x": 760,
+            "facing": "left"
+          },
+          {
+            "id": "spikerka",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          },
+          {
+            "id": "dziennikarz",
+            "x": 980,
+            "facing": "left"
+          },
+          {
+            "id": "prezeska",
+            "x": 1400,
+            "facing": "left",
+            "offstage": true
+          }
+        ],
+        "props": []
+      },
+      "setup": [
+        {
+          "do": "highlight",
+          "target": "prezeska"
+        }
+      ],
+      "prompt": "Dziennikarz dice: «¿Y qué hace usted los viernes?». ¿Qué contesta Prezeska?",
+      "answer": "Obawiam się, że odpisuję na maile. Tylko ja jedna niczego się nie nauczyłam.",
+      "answerMeaning": "Me temo que contestar correos. La única que no ha aprendido nada soy yo.",
+      "answerBy": "prezeska"
+    },
+    {
+      "kind": "next-step",
+      "segment": "recap",
+      "heading": "Tu turno",
+      "body": "Practica estas frases en los ejercicios debajo del vídeo.",
+      "say": "Ahora te toca a ti: practica estas frases en los ejercicios debajo del vídeo."
+    }
+  ]
+}
