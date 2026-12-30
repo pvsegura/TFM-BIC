@@ -9,6 +9,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useRef, useState } from "react";
 
 import { Link } from "../components/app-link.js";
+import { useCourse } from "../course/use-course.js";
 import { useUserScopedQuery } from "../hooks/use-user-scoped-query.js";
 import { formatPercent, m } from "../i18n/index.js";
 import { errorMessage } from "../services/api-error.js";
@@ -132,6 +133,7 @@ function newReviewId(): string {
 }
 
 function StudySession({ onFinished }: { onFinished: () => void }) {
+  const { language } = useCourse();
   const queryClient = useQueryClient();
   const session = useUserScopedQuery(SESSION_KEY, () => fetchMemorySession(20));
   const [queue, setQueue] = useState<MemoryCardResponse[] | null>(null);
@@ -197,7 +199,9 @@ function StudySession({ onFinished }: { onFinished: () => void }) {
   }
 
   const total = done + cards.length;
-  const hint = card.lemma.replace(/^(el|la|los|las)\s+/i, "").slice(0, 2);
+  const word = card.lemma.replace(/^(el|la|los|las)\s+/i, "");
+  // Never the whole word: "bo" or "té" would be given away by two letters.
+  const hint = word.slice(0, word.length > 2 ? 2 : 1);
 
   return (
     <div className="mt-6 max-w-xl">
@@ -223,7 +227,7 @@ function StudySession({ onFinished }: { onFinished: () => void }) {
         {hintShown && !revealed ? (
           <p className="mt-3 text-sm">
             {t.hintLabel}:{" "}
-            <span lang="es" className="font-bold">
+            <span lang={language} className="font-bold">
               {hint}…
             </span>
           </p>
@@ -235,7 +239,7 @@ function StudySession({ onFinished }: { onFinished: () => void }) {
             role="status"
           >
             <p
-              lang="es"
+              lang={language}
               className="font-display text-3xl font-bold text-accent-ink dark:text-accent"
             >
               {card.lemma}
@@ -243,7 +247,8 @@ function StudySession({ onFinished }: { onFinished: () => void }) {
             {card.note ? <p className="mt-2">{card.note}</p> : null}
             {card.example ? (
               <p className="mt-2 text-sm">
-                {t.example}: <span lang="es">{card.example.text}</span> — {card.example.translation}
+                {t.example}: <span lang={language}>{card.example.text}</span> —{" "}
+                {card.example.translation}
               </p>
             ) : null}
           </div>

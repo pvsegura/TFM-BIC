@@ -8,10 +8,11 @@ import {
   type MemoryStatsResponse,
 } from "@verbysia/contracts";
 
+import { ACTIVE_COURSE } from "../course/courses.js";
 import { requestJson } from "./api-request.js";
 
-/** The course language the memory trainer works on (Spanish for Polish speakers). */
-export const MEMORY_LANGUAGE = "es";
+/** The trainer practises the language of the page's course, the one its question names. */
+const MEMORY_LANGUAGE = ACTIVE_COURSE.language;
 
 export async function fetchMemorySession(limit = 20): Promise<MemorySessionResponse> {
   return memorySessionResponseSchema.parse(

@@ -139,6 +139,12 @@ describe("memory trainer routes", () => {
       await built.app.inject({ method: "GET", url: "/memory/stats?language=pl", cookies })
     ).json<MemoryStatsResponse>();
     expect(stats).toMatchObject({ totalCards: 1, reviewsToday: 1, newAvailable: 1, streakDays: 1 });
+
+    // The other course's statistics do not count these answers.
+    const other = (
+      await built.app.inject({ method: "GET", url: "/memory/stats?language=xx", cookies })
+    ).json<MemoryStatsResponse>();
+    expect(other).toMatchObject({ reviewsToday: 0, retention30d: null, streakDays: 0 });
   });
 
   it("opens level-less entries only with Premium", async () => {

@@ -235,10 +235,13 @@ export class GetMemoryStatsUseCase {
     const cards = (await this.cards.listByUser(input.userId)).filter((card) =>
       items.has(card.vocabularyItemId),
     );
-    const reviews = await this.cards.listReviewsSince(
-      input.userId,
-      new Date(now.getTime() - 30 * DAY_MS),
+    // Reviews of this language only: a learner may take both courses.
+    const languageItems = new Set(
+      (await this.vocabulary.listItems(input.languageId)).map((item) => item.id),
     );
+    const reviews = (
+      await this.cards.listReviewsSince(input.userId, new Date(now.getTime() - 30 * DAY_MS))
+    ).filter((review) => languageItems.has(review.vocabularyItemId));
 
     const today = utcDay(now);
     const reviewDays = new Set(reviews.map((review) => utcDay(review.reviewedAt)));
